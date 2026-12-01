@@ -3,11 +3,14 @@
 // same file runs in the browser and under `node --test`. The DOM
 // and Supabase wiring lives in account.js; this file only decides.
 //
-// The gate list (owner rulings, 2026-11-30): domain filtering, time
-// range selection, and digest topic selection are Pro, and color
-// schemes joined them as cheap personalization. The reader's
-// bar, the score, its reasoning, and the source links are never
-// gated, by the panel's convergence and the owner's direction.
+// The gate list (owner rulings, 2026-11-30): domain filtering and
+// digest topic selection are Pro, and color schemes joined them as
+// cheap personalization. The reader's bar, the score, its
+// reasoning, and the source links are never gated, by the panel's
+// convergence and the owner's direction. Time was narrowed the
+// next night (iteration 14, owner ruling, 2026-12-01): Day, Week,
+// and Month are free for every reader; only the Everything so far
+// window is Pro, gated under its own key, "everything".
 (function (global) {
   "use strict";
 
@@ -17,7 +20,7 @@
   // ride on personalization and delivery over the centrally scored
   // events instead. Color schemes joined the gate list the same
   // evening: personalization over the same pass, at no extra cost.
-  var GATED_FEATURES = ["domains", "timeframe", "digest-domains", "bars", "export", "color-schemes"];
+  var GATED_FEATURES = ["domains", "everything", "digest-domains", "bars", "export", "color-schemes"];
 
   // pro: { active:boolean } as get_my_pro() returns it (plus the
   // signed_in flag). Anything not clearly active is free.

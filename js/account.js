@@ -76,26 +76,41 @@
     return P.canUse(state.pro, feature);
   }
 
+  // The lock and the word Pro, together (iteration 14, owner
+  // ruling): a lock alone left readers guessing which controls
+  // were gated and what the mark meant, so every gated control
+  // carries both, in the same small muted treatment. It stays
+  // small; it just stops being ambiguous.
   function lockSpan() {
     var span = document.createElement("span");
     span.className = "pro-lock";
     span.setAttribute("role", "img");
     span.setAttribute("aria-label", "Pro");
     span.title = "Pro";
-    span.textContent = "🔒";
+    span.textContent = "🔒 Pro";
     return span;
   }
 
-  // The small lock rides the gated control itself: the Domains and
-  // Timeframe legends on the feed, the digest domains legend on the
-  // Digest page. It is present exactly while the reader is not Pro.
+  // The mark rides beside the gated control's own name: inside
+  // its legend where the control is a fieldset (the Domains
+  // fieldset on the feed, the digest domains on the Digest
+  // page), inside its heading where the control is a settings
+  // section, inside the option's own label where the control is
+  // a single option (Everything so far), and on the host itself
+  // otherwise. It is present exactly while the reader cannot use
+  // that control's feature.
   function decorateGates() {
-    var locked = !state.pro.active;
     document
       .querySelectorAll("[data-pro-gate]")
       .forEach(function (host) {
+        var locked = !canUse(host.getAttribute("data-pro-gate"));
         var mark = host.querySelector(".pro-lock");
-        if (locked && !mark) host.appendChild(lockSpan());
+        if (locked && !mark) {
+          var label =
+            host.querySelector("legend, .filter-group-label, h2, h3") ||
+            host;
+          label.appendChild(lockSpan());
+        }
         if (!locked && mark) mark.remove();
         host.classList.toggle("is-locked", locked);
       });

@@ -613,8 +613,34 @@
     var s = document.createElement("span");
     s.className = "swipe-stamp swipe-stamp-" + kind;
     s.setAttribute("aria-hidden", "true");
-    s.innerHTML = kind === "save" ? STAMP_SAVE_SVG : STAMP_DISMISS_SVG;
+    if (kind === "unsave") {
+      // The unsave answer (iteration 14): not a symbol but the
+      // word itself, a small pill in the save stamp's place.
+      s.textContent = "Unsaved";
+    } else {
+      s.innerHTML = kind === "save" ? STAMP_SAVE_SVG : STAMP_DISMISS_SVG;
+    }
     return s;
+  }
+
+  // Flash a stamp on a card from outside the gesture layer: the
+  // Save button's answer (iteration 14). The save stamp lands on
+  // a save; the Unsaved pill lands on an unsave, in the same
+  // place, with the same brief stay. Finds the gesture layer's
+  // stamps when they exist, builds its own when they do not.
+  function flashStamp(node, kind) {
+    if (!node) return;
+    var stamp = findByClass(node, "swipe-stamp-" + kind);
+    if (!stamp) {
+      stamp = makeStamp(kind);
+      node.appendChild(stamp);
+    }
+    stamp.style.opacity = "1";
+    node.classList.add("stamp-" + kind);
+    setTimeout(function () {
+      node.classList.remove("stamp-" + kind);
+      stamp.style.opacity = "";
+    }, 950);
   }
 
   function attachSwipe(node, handlers) {
@@ -625,14 +651,17 @@
     var dragging = false;
     var stampSave = null;
     var stampDismiss = null;
+    var stampUnsave = null;
     var flashTimer = null;
 
     function stamps() {
       if (stampSave) return;
       stampSave = makeStamp("save");
       stampDismiss = makeStamp("dismiss");
+      stampUnsave = makeStamp("unsave");
       node.appendChild(stampSave);
       node.appendChild(stampDismiss);
+      node.appendChild(stampUnsave);
     }
 
     function interactive(target) {
@@ -666,18 +695,26 @@
       node.style.transform = "";
       if (stampSave) stampSave.style.opacity = "";
       if (stampDismiss) stampDismiss.style.opacity = "";
+      if (stampUnsave) stampUnsave.style.opacity = "";
     }
 
     // The landed stamp: it stays on the settled card a moment,
-    // long enough to be read as the gesture's answer.
+    // long enough to be read as the gesture's answer. A right
+    // swipe on an already saved story unsaves it (iteration 14),
+    // and its answer is the Unsaved pill, not the bookmark.
     function flashStamp(kind) {
       stamps();
-      var stamp = kind === "save" ? stampSave : stampDismiss;
+      var stamp =
+        kind === "save"
+          ? stampSave
+          : kind === "unsave"
+            ? stampUnsave
+            : stampDismiss;
       stamp.style.opacity = "1";
       node.classList.add("stamp-" + kind);
       if (flashTimer) clearTimeout(flashTimer);
       flashTimer = setTimeout(function () {
-        node.classList.remove("stamp-save", "stamp-dismiss");
+        node.classList.remove("stamp-save", "stamp-dismiss", "stamp-unsave");
         stamp.style.opacity = "";
       }, 950);
     }
@@ -687,9 +724,10 @@
       if (interactive(e.target)) return;
       if (flashTimer) {
         clearTimeout(flashTimer);
-        node.classList.remove("stamp-save", "stamp-dismiss");
+        node.classList.remove("stamp-save", "stamp-dismiss", "stamp-unsave");
         if (stampSave) stampSave.style.opacity = "";
         if (stampDismiss) stampDismiss.style.opacity = "";
+        if (stampUnsave) stampUnsave.style.opacity = "";
       }
       startX = e.clientX;
       startY = e.clientY;
@@ -720,7 +758,13 @@
       node.style.transform =
         "translateX(" + dx + "px) rotate(" + tilt + "deg)";
       var p = Math.min(1, Math.abs(dx) / SWIPE_THRESHOLD);
-      if (stampSave) stampSave.style.opacity = dx > 8 ? String(p) : "";
+      // Dragging right on a saved story is an unsave in the
+      // making: its pill fades in where the bookmark would.
+      var rightStamp =
+        handlers.isSaved && handlers.isSaved() ? stampUnsave : stampSave;
+      var otherStamp = rightStamp === stampSave ? stampUnsave : stampSave;
+      if (rightStamp) rightStamp.style.opacity = dx > 8 ? String(p) : "";
+      if (otherStamp) otherStamp.style.opacity = "";
       if (stampDismiss)
         stampDismiss.style.opacity = dx < -8 ? String(p) : "";
     }
@@ -737,8 +781,13 @@
       }
       if (finalDx >= SWIPE_THRESHOLD) {
         clearGesture();
-        flashStamp("save");
-        if (handlers.onSwipeSave) handlers.onSwipeSave();
+        // The handler answers what the gesture did: "unsaved"
+        // when the story was already saved and the swipe let it
+        // go, anything else (including no answer) reads as a save.
+        var outcome = handlers.onSwipeSave
+          ? handlers.onSwipeSave()
+          : undefined;
+        flashStamp(outcome === "unsaved" ? "unsave" : "save");
       } else if (finalDx <= -SWIPE_THRESHOLD) {
         if (reducedMotion()) {
           clearGesture();
@@ -748,6 +797,7 @@
           // the X riding it off the screen.
           if (stampDismiss) stampDismiss.style.opacity = "1";
           if (stampSave) stampSave.style.opacity = "";
+          if (stampUnsave) stampUnsave.style.opacity = "";
           node.classList.remove("swiping");
           node.classList.add("card-leaving");
           requestAnimationFrame(function () {
@@ -931,10 +981,17 @@
     // owner ruling): the face is exactly three things, the one
     // small top line (subject, how long ago, the score tile),
     // the title, and the short description. Everything else
-    // waits in a region the card's own arrow opens in place;
-    // the arrow sits quietly at the card's foot. The list form
-    // is the feed's density form; the stage form is the full
-    // screen card view's card, the same face at that size.
+    // waits in a region the card opens in place. Iteration 14
+    // makes the opening unmissable (owner ruling): the whole
+    // card face is the tap target, and the cue is a More line
+    // centered at the foot of the card, chevron and word, at
+    // least 40px tall, styled as part of the card. In card view
+    // the line sits in the card's flow, above the stage's
+    // navigation overlay, so no other control can cover it (the
+    // iteration 13 corner arrow sat under the Next button there,
+    // and no stage card could be opened by tap at all). The list
+    // form is the feed's density form; the stage form is the
+    // full screen card view's card, the same face at that size.
     var stage = !!opts.stage;
     if (stage) card.className += " card-stage";
     else card.className += " card-list";
@@ -947,24 +1004,27 @@
     expandBtn.type = "button";
     expandBtn.setAttribute("aria-expanded", "false");
     expandBtn.setAttribute("aria-label", "Show the full story");
-    var arrow = el("span", "expand-arrow", "▾");
-    arrow.setAttribute("aria-hidden", "true");
-    expandBtn.appendChild(arrow);
-    expandBtn.appendChild(
-      el("span", "visually-hidden", "Show the full story")
-    );
-    expandBtn.addEventListener("click", function () {
+    var chevron = el("span", "expand-chevron");
+    chevron.setAttribute("aria-hidden", "true");
+    chevron.innerHTML = EXPAND_CHEVRON_SVG;
+    expandBtn.appendChild(chevron);
+    expandBtn.appendChild(el("span", "expand-word", "More"));
+    function toggleExpand() {
       var nowOpen = setCardExpanded(card, region.hidden === true);
       if (opts.onToggleExpand) opts.onToggleExpand(card, nowOpen);
-    });
+    }
+    expandBtn.addEventListener("click", toggleExpand);
     card.appendChild(expandBtn);
+    attachFaceTap(card, toggleExpand);
     return card;
   }
 
   // Open or close a list card's expanded region, keeping the
-  // control's state and arrow in step. Returns the state it set.
-  // The feed uses this to hold one card open at a time; the card's
-  // own control uses it to toggle.
+  // control's state and word in step: the More line reads Less
+  // while the story is open, and its chevron flips (the flip is
+  // the stylesheet's, keyed on aria-expanded). Returns the state
+  // it set. The feed uses this to hold one card open at a time;
+  // the card's own control and face use it to toggle.
   function setCardExpanded(node, open) {
     if (!node) return false;
     var region = findByClass(node, "card-more");
@@ -979,12 +1039,79 @@
       for (var j = 0; j < btn.children.length; j++) {
         var part = btn.children[j];
         if (
-          (" " + (part.className || "") + " ").indexOf(" expand-arrow ") !== -1
+          (" " + (part.className || "") + " ").indexOf(" expand-word ") !== -1
         )
-          part.textContent = open ? "▴" : "▾";
+          part.textContent = open ? "Less" : "More";
       }
     }
     return open;
+  }
+
+  var EXPAND_CHEVRON_SVG =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" ' +
+    'aria-hidden="true"><path d="M5 9.5l7 7 7-7"/></svg>';
+
+  // Whether a tap target is one of the card's own interactive
+  // pieces (a link, the subject tile, a button, the More line
+  // itself): those keep their own behavior, and the face tap
+  // below never doubles them.
+  function isInteractiveWithin(root, target) {
+    var n = target;
+    while (n && n !== root) {
+      var tag = n.tagName;
+      if (
+        tag === "A" ||
+        tag === "BUTTON" ||
+        tag === "INPUT" ||
+        tag === "SELECT" ||
+        tag === "TEXTAREA" ||
+        tag === "SUMMARY" ||
+        tag === "LABEL"
+      )
+        return true;
+      n = n.parentNode;
+    }
+    return false;
+  }
+
+  // The whole card face as the expand tap target (iteration 14).
+  // A tap anywhere on the card that is not on an interactive
+  // piece toggles the story open or closed. A press that moves
+  // is not a tap: a swipe, a scroll of the page, or a scroll
+  // inside an expanded stage card all travel, and the click that
+  // trails a drag is swallowed by the drag guard, so gesturing
+  // never opens or closes a story by accident.
+  function attachFaceTap(card, toggle) {
+    var downX = null;
+    var downY = null;
+    var dragged = false;
+    var dragEndAt = 0;
+    card.addEventListener("pointerdown", function (e) {
+      downX = e.clientX;
+      downY = e.clientY;
+      dragged = false;
+    });
+    card.addEventListener("pointermove", function (e) {
+      if (downX == null) return;
+      if (
+        Math.abs(e.clientX - downX) > 10 ||
+        Math.abs(e.clientY - downY) > 10
+      )
+        dragged = true;
+    });
+    function endPress() {
+      if (dragged) dragEndAt = Date.now();
+      downX = null;
+      dragged = false;
+    }
+    card.addEventListener("pointerup", endPress);
+    card.addEventListener("pointercancel", endPress);
+    card.addEventListener("click", function (e) {
+      if (Date.now() - dragEndAt < 500) return;
+      if (isInteractiveWithin(card, e.target)) return;
+      toggle();
+    });
   }
 
   var Cards = {
@@ -1008,6 +1135,7 @@
     sourcesList: sourcesList,
     applySeen: applySeen,
     setCardExpanded: setCardExpanded,
+    flashStamp: flashStamp,
     setSavedState: setSavedState,
     attachSwipe: attachSwipe,
     SWIPE_THRESHOLD: SWIPE_THRESHOLD,
