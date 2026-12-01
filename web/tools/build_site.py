@@ -10,6 +10,9 @@ Usage:
     python3 tools/build_site.py              # use the rich local fixture
     python3 tools/build_site.py --demo       # use the pipeline demo output
     python3 tools/build_site.py --feed PATH  # use any feed.json
+    python3 tools/build_site.py --feed PATH --fixture
+        stamp the feed as fixture data (the CI demo mode does this, so
+        demonstration output is labeled as such wherever it is served)
 
 Outputs:
     web/data/feed.json            the feed the app loads
@@ -20,6 +23,10 @@ Outputs:
                                   removed when the source has none, so
                                   the How scoring works page never shows
                                   a stale run
+    web/data/events/<id>.json     the run's per event files, copied from
+                                  the events folder beside the feed
+                                  source when one exists; removed when
+                                  the source has none, same rule as stats
     web/data/archive/index.json   [{date, story_count, file}]
     web/data/archive/<date>.json  one file per day, same event shape
     web/manifest.webmanifest      generated; never hand-edit
@@ -27,6 +34,7 @@ Outputs:
 import argparse
 import json
 import re
+import shutil
 import sys
 from pathlib import Path
 
@@ -55,6 +63,8 @@ def main():
     group.add_argument("--demo", action="store_true",
                        help="copy app/output/demo/feed.json")
     group.add_argument("--feed", type=Path, help="copy this feed.json")
+    ap.add_argument("--fixture", action="store_true",
+                    help="stamp the feed as fixture (demonstration) data")
     args = ap.parse_args()
 
     if args.demo:
@@ -69,6 +79,8 @@ def main():
     feed = json.loads(source.read_text())
     name = product_name()
     feed["product"] = name
+    if args.fixture:
+        feed["fixture"] = True
 
     data_dir = WEB / "data"
     archive_dir = data_dir / "archive"
@@ -89,6 +101,24 @@ def main():
         stats_target.unlink()
         print("stats: no stats.json beside the feed source; "
               "data/stats.json removed")
+
+    events_source = source.parent / "events"
+    events_target = data_dir / "events"
+    if events_source.is_dir() and \
+            events_source.resolve() != events_target.resolve():
+        events_target.mkdir(parents=True, exist_ok=True)
+        for old in events_target.glob("*.json"):
+            old.unlink()
+        copied = 0
+        for event_file in sorted(events_source.glob("*.json")):
+            (events_target / event_file.name).write_text(
+                event_file.read_text())
+            copied += 1
+        print(f"events: {copied} files -> data/events/")
+    elif events_target.exists():
+        shutil.rmtree(events_target)
+        print("events: no events folder beside the feed source; "
+              "data/events removed")
 
     index = []
     for date, day_events in sorted(group_by_date(feed["events"]).items(),
