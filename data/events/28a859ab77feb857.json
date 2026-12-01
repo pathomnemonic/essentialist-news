@@ -1,0 +1,79 @@
+{
+ "id": "28a859ab77feb857",
+ "headline": "College Board reports AI-assisted data breach affecting student accounts and financial aid systems",
+ "consensus_summary": "The College Board announced that hackers utilized sophisticated AI tools to breach its systems, compromising names and email addresses of students and professionals connected to the SAT and Advanced Placement exams. The incident temporarily disrupted the financial aid portal and the CSS Profile, prompting mandatory password resets for test takers just ahead of scheduled exams.",
+ "summary_long": "The College Board, a major nonprofit organization overseeing standardized testing and college admissions resources in the United States, suffered a cyberattack that compromised user data and forced the temporary shutdown of critical portals. According to the organization, the attackers deployed sophisticated artificial intelligence tools to gain unauthorized access to student and professional accounts associated with the SAT and Advanced Placement programs. The breach impacted the CSS Profile, a detailed financial aid application utilized by numerous institutions, and disrupted account access for students preparing for upcoming examinations. While the organization initiated password resets and secured its systems, the incident highlights ongoing vulnerabilities in educational infrastructure and the growing employment of AI-driven tactics by malicious actors against high-value data repositories.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets place varying emphasis on whether the primary impact was the exposure of test-taker contact details or the immediate disruption to financial aid and upcoming exam logistics."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.8,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "regions": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Axios",
+  "NYT U.S.",
+  "The Verge (AI)",
+  "Washington Post National"
+ ],
+ "links": [
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai",
+   "title": "SAT, college aid hub probes possible cyberattack",
+   "tier": 2
+  },
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+   "title": "The College Board says SAT test taker data was breached with help from AI",
+   "tier": 2
+  },
+  {
+   "source": "NYT U.S.",
+   "url": "https://www.nytimes.com/2026/11/30/us/college-board-hacked-data-ai.html",
+   "title": "College Board Says Hackers Used A.I. Tool to Access Student Accounts",
+   "tier": 2
+  },
+  {
+   "source": "Washington Post National",
+   "url": "https://www.washingtonpost.com/education/2026/11/30/students-taking-sat-this-week-must-update-accounts-after-hack-college-board-says",
+   "title": "Students taking SAT this week must update accounts after hack, College Board says",
+   "tier": 2
+  }
+ ],
+ "primary_link": "https://www.axios.com/2026/11/30/college-board-possible-cyberattack-ai",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-11-30T14:17:11+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-11-30T14:17:11+00:00"
+}
