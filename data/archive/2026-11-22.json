@@ -1,116 +1,142 @@
 {
  "product": "Essentialist News",
  "date": "2026-11-22",
- "fixture": true,
+ "fixture": false,
  "events": [
   {
-   "id": "fixture-05",
-   "headline": "Independent group replicates Alzheimer's antibody biomarker results",
-   "consensus_summary": "An independent research group replicated the trial's biomarker findings in a separate cohort, strengthening the case that the antibody's effect on amyloid markers is real, while noting the clinical benefit remains to be confirmed at scale.",
-   "summary_long": "An independent research group replicated the trial's biomarker findings in a separate cohort, confirming that the antibody lowers the amyloid markers it is designed to target. Replication by a group with no stake in the drug is the step that turns a company's claim into a finding other scientists can build on. The group is careful to note that biomarker movement is not the same as clinical benefit: whether patients decline more slowly is a question only the larger outcome trial can answer. That trial is still running.",
-   "sources_differ": null,
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5,
-   "pre_score": 4.2,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "fixture",
-   "domains": [
-    "Science & Medicine"
-   ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 2,
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Science",
-    "STAT"
-   ],
-   "links": [
+   "id": "046799d72681867e",
+   "headline": "COP31 Climate Summit Collapses Without Agreement on Fossil Fuels or Finance",
+   "consensus_summary": "The United Nations COP31 climate summit in Antalya, Turkey, ended in failure after delegates failed to reach a consensus on a final pact. Negotiations broke down primarily over deep divisions regarding the exclusion of explicit references to phasing out fossil fuels in the draft text and disagreements between wealthy nations and developing states over climate adaptation financing targets.",
+   "summary_long": "The COP31 climate summit in Antalya concluded without a binding agreement after marathon negotiations collapsed over fundamental disagreements on energy transitions and financial commitments. The European Union and vulnerable island nations rejected the proposed Antalya Pact, arguing that omitting references to fossil fuels and failing to scale up adaptation financing for developing countries rendered the text unacceptable. Conversely, oil-producing nations defended the omission, asserting that countries should determine their own emission-reduction pathways. While peripheral initiatives such as voluntary electrification pledges and national transition roadmaps advanced outside formal talks, the breakdown highlights severe fractures in multilateral climate diplomacy as global temperatures continue to rise.",
+   "sources_differ": [
     {
-     "source": "Science",
-     "url": "https://fixture.example/articles/alz-replication",
-     "title": "Independent group replicates Alzheimer's antibody biomarker results",
-     "tier": 1
+     "type": "framing",
+     "text": "Some outlets emphasize the EU's refusal to compromise on fossil fuel language, while others focus on wealthy nations' resistance to increased adaptation finance."
     },
     {
-     "source": "STAT",
-     "url": "https://fixture.example/articles/alz-replication-stat",
-     "title": "Independent group replicates Alzheimer's antibody biomarker results",
-     "tier": 2
+     "type": "interpretation",
+     "text": "Certain reports view the collapse as a fatal blow to multilateral climate cooperation, whereas others frame it as a temporary diplomatic standoff while decentralized initiatives continue elsewhere."
     }
    ],
-   "primary_link": "https://fixture.example/articles/alz-replication",
-   "story_arc_id": "arc-alzheimers-trial",
-   "score_history": [
-    {
-     "at": "2026-11-22T01:00:00Z",
-     "scale": 4.5,
-     "permanence": 4.5,
-     "composite": 4.5
-    }
-   ],
-   "event_date": "2026-11-22T01:00:00Z"
-  },
-  {
-   "id": "fixture-30",
-   "headline": "Parliament enacts a comprehensive digital privacy law",
-   "consensus_summary": "Parliament passed a comprehensive digital privacy law giving residents deletion and portability rights over their data, with enforcement handed to a new regulator funded from fines.",
-   "summary_long": "Parliament passed a comprehensive digital privacy law giving residents deletion and portability rights over their data, with enforcement handed to a new regulator funded from fines. The law replaces a patchwork of sector rules with one framework, and its rights apply to every firm handling residents' data, including firms based elsewhere. Statutes like this one tend to outlast the parliaments that pass them: the regulator, once staffed, becomes a permanent feature firms must design around. The open questions are practical ones the text leaves to the regulator, including how quickly deletion requests must be honored and how the fines scale for repeat offenders. Companies have a transition period before enforcement begins.",
-   "sources_differ": null,
-   "scale": 6.5,
-   "permanence": 7.5,
-   "composite": 7.0,
-   "pre_score": 6.7,
+   "scale": 7.5,
+   "permanence": 5.0,
+   "composite": 6.2,
+   "pre_score": 5.8,
    "score_flags": [],
    "summary_kind": "llm",
-   "scored_by": "fixture",
+   "scored_by": "gemini",
    "domains": [
+    "Climate & Energy",
     "Policy & Law"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
+   "source_count": 7,
+   "outlet_count": 7,
+   "lineage_count": 12,
+   "languages": [
+    "en"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "The Guardian",
-    "Reuters",
-    "BBC News"
+    "BBC Science",
+    "Carbon Brief",
+    "Deutsche Welle",
+    "Dialogue Earth",
+    "Grist",
+    "The Conversation",
+    "The Guardian Science"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://fixture.example/articles/privacy-law",
-     "title": "Parliament enacts a comprehensive digital privacy law",
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
+     "title": "COP31 climate talks end without consensus on how to fund vulnerable countries or move the world away from coal, oil and gas use",
      "tier": 2
     },
     {
-     "source": "Reuters",
-     "url": "https://fixture.example/articles/privacy-law-reuters",
-     "title": "Parliament enacts a comprehensive digital privacy law",
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cm75237wlp3lo?at_medium=RSS&at_campaign=rss",
+     "title": "Five takeaways from the failed climate talks COP31",
      "tier": 2
     },
     {
-     "source": "BBC News",
-     "url": "https://fixture.example/articles/privacy-law-bbc",
-     "title": "Parliament enacts a comprehensive digital privacy law",
+     "source": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya",
+     "title": "COP31: Key outcomes agreed at the UN climate talks in Antalya",
      "tier": 2
+    },
+    {
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cky970n83rvjo?at_medium=RSS&at_campaign=rss",
+     "title": "What failure of COP31 reveals about a divided world",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian Science",
+     "url": "https://www.theguardian.com/science/video/2026/nov/23/cop31-failed-what-happens-now-video",
+     "title": "Cop31 failed. What happens now? - video",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian Science",
+     "url": "https://www.theguardian.com/science/audio/2026/nov/23/cop31-failed-what-happens-now-podcast",
+     "title": "Cop31 failed. What happens now? – podcast",
+     "tier": 2
+    },
+    {
+     "source": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/cop31-key-outcomes-for-food-forests-oceans-and-nature-at-the-un-climate-talks-in-antalya",
+     "title": "COP31: Key outcomes for food, forests, oceans and nature at the UN climate talks in Antalya",
+     "tier": 2
+    },
+    {
+     "source": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/cb-live-carbon-brief-journalists-discuss-key-cop31-outcomes",
+     "title": "CB Live: Carbon Brief journalists discuss key COP31 outcomes",
+     "tier": 2
+    },
+    {
+     "source": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/media-reaction-who-is-to-blame-for-cop31-failure",
+     "title": "Media reaction: Who is to blame for COP31 ‘failure’?",
+     "tier": 2
+    },
+    {
+     "source": "The Conversation",
+     "url": "https://theconversation.com/how-did-the-cop31-climate-agreement-fall-apart-and-what-happens-now-296994",
+     "title": "How did the COP31 climate agreement fall apart – and what happens now?",
+     "tier": 3
+    },
+    {
+     "source": "Dialogue Earth",
+     "url": "https://dialogue.earth/en/climate/chinas-south-south-climate-cooperation-came-to-the-fore-at-cop31",
+     "title": "China’s South-South climate cooperation came to the fore at COP31",
+     "tier": 3
+    },
+    {
+     "source": "Grist",
+     "url": "https://grist.org/cop31/how-cop31-became-climate-diplomacys-darkest-moment",
+     "title": "How COP31 became climate diplomacy’s ‘darkest moment’",
+     "tier": 3
+    },
+    {
+     "source": "Dialogue Earth",
+     "url": "https://dialogue.earth/en/climate/cop31-exposed-the-cracks-in-climate-negotiation-not-in-cooperation",
+     "title": "COP31 exposed the cracks in climate negotiation, not in cooperation",
+     "tier": 3
     }
    ],
-   "primary_link": "https://fixture.example/articles/privacy-law",
+   "primary_link": "https://www.dw.com/en/cop31-climate-talks-end-without-consensus-on-how-to-fund-vulnerable-countries-or-move-the-world-away-from-coal-oil-and-gas-use/a-80003610?maca=en-rss-en-all-1573-rdf",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-22T23:00:00Z",
-     "scale": 6.5,
-     "permanence": 7.5,
-     "composite": 7.0
+     "at": "2026-11-22T13:18:00+00:00",
+     "scale": 7.5,
+     "permanence": 5.0,
+     "composite": 6.2
     }
    ],
-   "event_date": "2026-11-22T23:00:00Z"
+   "event_date": "2026-11-22T13:18:00+00:00"
   }
  ]
 }
