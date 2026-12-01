@@ -29,6 +29,11 @@
         var size = localStorage.getItem("text_size");
         if (size === "compact" || size === "large")
           document.documentElement.setAttribute("data-text-size", size);
+        var layout = localStorage.getItem("essentialist_layout");
+        document.documentElement.setAttribute(
+          "data-layout",
+          ["top", "top-bottom", "bottom"].indexOf(layout) !== -1
+            ? layout : "top-bottom");
       } catch (e) { /* storage unavailable: the defaults apply */ }
     })();
   </script>
@@ -60,8 +65,8 @@
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
       <a href="index.html">Feed</a>
-      <a href="local.html">Local</a>
-      <a href="ideas.html" aria-current="page">Ideas</a>
+      <a href="local.html">Local <span class="menu-pro-tag">Pro</span></a>
+      <a href="ideas.html" aria-current="page">Ideas <span class="menu-pro-tag">Pro</span></a>
       <a href="archive.html">Archive</a>
       <a href="about.html">Scoring</a>
       <a href="settings.html">Settings</a>
@@ -75,17 +80,25 @@
 
   <main id="main">
     <h1 class="page-title">Ideas</h1>
-    <p class="lede">Essays from a curated shelf of blogs, ranked by
-      breakout rather than fame: a post earns its place by far
-      outrunning its own blog's usual reach, or by being picked up
-      across the shelf, and then by whether it will still matter
-      in a year. A small blog's standout week beats a famous name's
-      ordinary one.</p>
-    <p class="field-note">Ideas is a Pro feature with a free
-      taste: free shows the year's ten best essays, refreshed
-      once a year. Pro refreshes daily.</p>
+    <p class="lede">Essays that broke out far beyond their own
+      blog's usual reach.</p>
+    <details class="how-it-works">
+      <summary>How this works</summary>
+      <p>Essays from a curated shelf of blogs, ranked by breakout
+        rather than fame: a post earns its place by far
+        outrunning its own blog's usual reach, or by being
+        picked up across the shelf, and then by whether it will
+        still matter in a year. A small blog's standout week
+        beats a famous name's ordinary one.</p>
+      <p>Ideas is a Pro feature with a free taste: free shows a
+        snapshot of the year's ten best essays, refreshed
+        once a year. Pro refreshes daily.</p>
+    </details>
 
-    <p id="side-cadence" class="feed-updated" hidden></p>
+    <div class="side-cadence-row">
+      <span id="side-cadence-chip" class="cadence-chip" hidden></span>
+      <p id="side-cadence" class="side-cadence-line" hidden></p>
+    </div>
     <div id="side-empty" class="quiet-state" hidden>
       <p class="quiet-title">Nothing to show yet.</p>
       <p class="quiet-line">The essay shelf is being restocked.

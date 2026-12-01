@@ -1,18 +1,27 @@
-// The Local and Ideas tab pages (2026-12-01). One script serves
-// both; the page names its lane in <body data-side-lane>.
+// The Local and Ideas tab pages (2026-12-01; the deck form is
+// iteration 23). One script serves both; the page names its
+// lane in <body data-side-lane>.
 //
 // What a reader sees is decided by SideFeedLogic.visibleItems:
 // Pro readers get the live file, everyone else gets the baked
 // yearly snapshot, and the live file is not even fetched until
-// the account state says Pro. There is no refresh button, no
-// filter, and no bar on these pages: nothing here can widen a
-// free reader's set past the snapshot's ten.
+// the account state says Pro. There is no filter and no bar on
+// these pages: nothing here can widen a free reader's set past
+// the snapshot's ten.
+//
+// The stories render through the same card deck as the main
+// feed (iteration 23, owner ruling): one stage card at a time,
+// the same gestures, the same save store. Lane differences are
+// the ruled ones only, and they live in cards.js. A dismissal
+// here lasts for the visit; the lanes keep no dismissal store
+// of their own.
 (function () {
   "use strict";
 
   var cfg = window.AppConfig;
   var S = window.SideFeedLogic;
   var C = window.Cards;
+  var F = window.Filters;
 
   var lane = document.body.getAttribute("data-side-lane") || "local";
   var regionsDoc = null;
@@ -20,6 +29,13 @@
   var liveDoc = null;
   var liveRequested = false;
   var biasIndex = null;
+
+  var deckEvents = [];
+  var deckIndex = 0;
+  var deckExpanded = false;
+  var lastNavDir = 0;
+  var dismissedHere = {};
+  var stageWrap = null;
 
   function loadPrefs() {
     try {
@@ -93,16 +109,209 @@
     return node;
   }
 
-  function render() {
-    var list = document.getElementById("side-list");
-    var status = document.getElementById("side-status");
-    var cadence = document.getElementById("side-cadence");
+  // The save store is the main feed's own (same key, same
+  // helpers, same account sync), so a story saved here is
+  // saved everywhere.
+  function loadSavedStories() {
+    try {
+      return F.parseSavedStories(localStorage.getItem(cfg.SAVED_KEY));
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function isSaved(id) {
+    return F.savedIds(loadSavedStories()).indexOf(id) !== -1;
+  }
+
+  function toggleSave(ev, node) {
+    var stories = loadSavedStories();
+    var outcome;
+    if (F.savedIds(stories).indexOf(ev.id) !== -1) {
+      stories = F.removeSavedStory(stories, ev.id);
+      outcome = "unsaved";
+    } else {
+      stories = F.upsertSavedStory(stories, ev);
+      outcome = "saved";
+    }
+    try {
+      localStorage.setItem(cfg.SAVED_KEY, JSON.stringify(stories));
+    } catch (e) { /* storage unavailable; the mark lives for the visit */ }
+    if (window.EssentialistAccount) {
+      window.EssentialistAccount.syncSavedStories(stories);
+    }
+    if (node) C.setSavedState(node, outcome === "saved");
+    return outcome;
+  }
+
+  // The stage takes the room between its own top and the top
+  // of the fixed bottom bar, measured where both actually are:
+  // the same fit the main deck uses (iteration 23).
+  function fitDeck(wrap) {
+    stageWrap = wrap;
+    wrap._fit = function () {
+      if (!wrap.isConnected) return;
+      var viewport = window.visualViewport;
+      var viewportHeight = viewport
+        ? viewport.height
+        : document.documentElement.clientHeight;
+      var bar = document.getElementById("bottom-bar");
+      var bottom = viewportHeight;
+      if (bar && !bar.hidden) {
+        bottom = Math.min(bottom, bar.getBoundingClientRect().top);
+      }
+      var available = Math.max(0, bottom - wrap.getBoundingClientRect().top);
+      wrap.style.height = available + "px";
+    };
+    requestAnimationFrame(wrap._fit);
+  }
+
+  function goDeck(dir) {
+    var target = deckIndex + dir;
+    if (target < 0 || target >= deckEvents.length) return;
+    deckIndex = target;
+    lastNavDir = dir;
+    renderDeck();
+    lastNavDir = 0;
+  }
+
+  function dismissCurrent() {
+    var ev = deckEvents[deckIndex];
+    if (!ev) return;
+    dismissedHere[ev.id] = true;
+    deckEvents.splice(deckIndex, 1);
+    if (deckIndex >= deckEvents.length) {
+      deckIndex = Math.max(0, deckEvents.length - 1);
+    }
+    renderDeckOrEmpty();
+  }
+
+  function renderDeckOrEmpty() {
     var empty = document.getElementById("side-empty");
+    if (!deckEvents.length) {
+      var list = document.getElementById("side-list");
+      if (list) list.textContent = "";
+      if (empty) {
+        var line = empty.querySelector(".quiet-line");
+        if (line) {
+          line.textContent =
+            "You have dismissed everything here for now. " +
+            "It all comes back on your next visit.";
+        }
+        empty.hidden = false;
+      }
+      return;
+    }
+    if (empty) empty.hidden = true;
+    renderDeck();
+  }
+
+  function renderDeck() {
+    var list = document.getElementById("side-list");
     if (!list) return;
+    list.textContent = "";
+    if (deckIndex >= deckEvents.length) {
+      deckIndex = Math.max(0, deckEvents.length - 1);
+    }
+    if (deckIndex < 0) deckIndex = 0;
+    deckExpanded = false;
+    var ev = deckEvents[deckIndex];
+    if (!ev) return;
+    var wrap = el("div", "card-stage-wrap");
+    var node = C.eventCard(ev, {
+      stage: true,
+      now: Date.now(),
+      biasIndex: biasIndex,
+      saved: isSaved(ev.id),
+      onToggleExpand: function (cardNode, open) {
+        deckExpanded = open;
+      },
+      onSave: function () {
+        C.flashStamp(node, toggleSave(ev, node) === "unsaved"
+          ? "unsave"
+          : "save");
+      },
+      onDismiss: function () {
+        dismissCurrent();
+      },
+    });
+    node.setAttribute("data-event-id", ev.id);
+    if (lastNavDir) {
+      node.classList.add(
+        "deck-enter",
+        lastNavDir > 0 ? "deck-enter-next" : "deck-enter-prev"
+      );
+    }
+    C.attachStageRipple(node);
+    var remaining = F.readingMinutes(deckEvents.slice(deckIndex));
+    C.setStageProgress(
+      node,
+      deckIndex + 1,
+      deckEvents.length,
+      remaining > 0
+        ? "about " + remaining + (remaining === 1 ? " minute" : " minutes")
+        : ""
+    );
+    wrap.appendChild(node);
+    list.appendChild(wrap);
+    C.attachDeckGestures(node, {
+      isExpanded: function () {
+        return deckExpanded;
+      },
+      onNav: function (dir) {
+        goDeck(dir);
+      },
+      atBoundary: function (dir) {
+        return dir < 0
+          ? deckIndex <= 0
+          : deckIndex >= deckEvents.length - 1;
+      },
+      onBoundary: function (dir) {
+        C.showDeckBoundary(
+          dir < 0
+            ? "You've reached the first card"
+            : "You've reached the end of the deck"
+        );
+      },
+      onDoubleTap: function () {
+        C.flashStamp(node, toggleSave(ev, node) === "unsaved"
+          ? "unsave"
+          : "save");
+      },
+      onDismiss: function () {
+        dismissCurrent();
+      },
+      onToggleExpand: function () {
+        if (node._toggleExpand) node._toggleExpand();
+      },
+    });
+    fitDeck(wrap);
+  }
+
+  function render() {
+    var status = document.getElementById("side-status");
+    var chip = document.getElementById("side-cadence-chip");
+    var line = document.getElementById("side-cadence");
+    var empty = document.getElementById("side-empty");
     var view = S.visibleItems(isPro(), snapshotDoc, liveDoc);
-    if (cadence) {
-      cadence.textContent = S.cadenceLine(lane, view.kind);
-      cadence.hidden = view.kind === "none";
+    if (chip && line) {
+      if (view.kind === "live") {
+        chip.textContent = "Live";
+        chip.hidden = false;
+        line.textContent = S.cadenceLine(lane, "live");
+        line.hidden = false;
+      } else if (view.kind === "snapshot") {
+        chip.textContent = "Yearly snapshot";
+        chip.hidden = false;
+        line.textContent =
+          S.snapshotHeadline(lane, view.items) +
+          " " +
+          S.proRefreshLine(lane);
+        line.hidden = false;
+      } else {
+        chip.hidden = true;
+        line.hidden = true;
+      }
     }
     if (status && lane === "local") {
       var region = currentRegion();
@@ -113,15 +322,22 @@
             : "")
         : "";
     }
-    list.textContent = "";
-    view.items.forEach(function (item) {
-      var ev = S.toFeedEvent(item);
-      if (!ev) return;
-      var node = C.eventCard(ev, { now: Date.now(), biasIndex: biasIndex });
-      node.setAttribute("data-event-id", ev.id);
-      list.appendChild(node);
-    });
-    if (empty) empty.hidden = view.items.length > 0;
+    deckEvents = view.items
+      .map(function (item) { return S.toFeedEvent(item); })
+      .filter(function (ev) { return ev && !dismissedHere[ev.id]; });
+    if (deckIndex >= deckEvents.length) {
+      deckIndex = Math.max(0, deckEvents.length - 1);
+    }
+    if (empty && deckEvents.length) empty.hidden = true;
+    if (empty && !deckEvents.length && !view.items.length) {
+      empty.hidden = false;
+    }
+    if (deckEvents.length) {
+      renderDeck();
+    } else {
+      var list = document.getElementById("side-list");
+      if (list) list.textContent = "";
+    }
   }
 
   function wireZipForm() {
@@ -148,6 +364,8 @@
       next.regionId = region.id;
       savePrefs(next);
       if (note) note.hidden = true;
+      dismissedHere = {};
+      deckIndex = 0;
       snapshotDoc = null;
       liveDoc = null;
       loadDocs();
@@ -174,6 +392,14 @@
       });
     } else {
       loadDocs();
+    }
+    window.addEventListener("resize", function () {
+      if (stageWrap && stageWrap._fit) stageWrap._fit();
+    });
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener("resize", function () {
+        if (stageWrap && stageWrap._fit) stageWrap._fit();
+      });
     }
     // Pro arriving after sign in upgrades the page from the
     // snapshot to the live set through the same selection rule.

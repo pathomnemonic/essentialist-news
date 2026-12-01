@@ -29,6 +29,11 @@
         var size = localStorage.getItem("text_size");
         if (size === "compact" || size === "large")
           document.documentElement.setAttribute("data-text-size", size);
+        var layout = localStorage.getItem("essentialist_layout");
+        document.documentElement.setAttribute(
+          "data-layout",
+          ["top", "top-bottom", "bottom"].indexOf(layout) !== -1
+            ? layout : "top-bottom");
       } catch (e) { /* storage unavailable: the defaults apply */ }
     })();
   </script>
@@ -60,8 +65,8 @@
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
       <a href="index.html">Feed</a>
-      <a href="local.html" aria-current="page">Local</a>
-      <a href="ideas.html">Ideas</a>
+      <a href="local.html" aria-current="page">Local <span class="menu-pro-tag">Pro</span></a>
+      <a href="ideas.html">Ideas <span class="menu-pro-tag">Pro</span></a>
       <a href="archive.html">Archive</a>
       <a href="about.html">Scoring</a>
       <a href="settings.html">Settings</a>
@@ -76,13 +81,17 @@
   <main id="main">
     <h1 class="page-title">Local</h1>
     <p class="lede">The news of your own place, scored for what
-      matters there: how widely your region's own outlets covered
-      it, and how plainly it is your region's story. A local score
-      is its own lane, never the global bar.</p>
-    <p class="field-note">Local is a Pro feature with a free
-      taste: free shows your region's top stories of the past
-      year, refreshed once a year. Pro refreshes every six
-      hours.</p>
+      matters there.</p>
+    <details class="how-it-works">
+      <summary>How this works</summary>
+      <p>Each story is scored for its own place: how widely your
+        region's own outlets covered it, and how plainly it is
+        your region's story. A local score is its own lane,
+        never the global bar.</p>
+      <p>Local is a Pro feature with a free taste: free shows a
+        snapshot of your region's top stories, refreshed
+        once a year. Pro refreshes every six hours.</p>
+    </details>
 
     <form id="zip-form" class="zip-form">
       <label class="filter-group-label" for="zip-input">Your ZIP code
@@ -98,7 +107,10 @@
       <p id="side-status" class="filter-note" role="status"></p>
     </form>
 
-    <p id="side-cadence" class="feed-updated" hidden></p>
+    <div class="side-cadence-row">
+      <span id="side-cadence-chip" class="cadence-chip" hidden></span>
+      <p id="side-cadence" class="side-cadence-line" hidden></p>
+    </div>
     <div id="side-empty" class="quiet-state" hidden>
       <p class="quiet-title">Nothing to show yet.</p>
       <p class="quiet-line">Set your ZIP above and your region's

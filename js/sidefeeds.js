@@ -154,8 +154,52 @@
       lane: item.lane || "",
       lane_label: item.lane === "local" ? "Local" : "Ideas",
       lane_why: item.why || "",
+      hn_points: item.hn_points != null ? item.hn_points : null,
+      reach_multiplier:
+        item.reach_multiplier != null ? item.reach_multiplier : null,
+      lane_source: item.source || "",
       region_name: item.region_name || "",
     };
+  }
+
+
+  var MONTH_NAMES = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November",
+    "December"
+  ];
+
+  // The free set's honest span (iteration 23, owner flag): the
+  // bank is young, so the label names the real window from the
+  // earliest story the set itself carries. "Past year" is said
+  // only once the bank truly covers a year.
+  function snapshotHeadline(lane, items, nowMs) {
+    var earliest = null;
+    (items || []).forEach(function (item) {
+      var t = Date.parse(item && item.published_at);
+      if (!isNaN(t) && (earliest === null || t < earliest)) earliest = t;
+    });
+    var lead =
+      lane === "local"
+        ? "Your region's top stories"
+        : "The top essays";
+    if (earliest === null) return lead + " of the year so far.";
+    var now = nowMs != null ? nowMs : Date.now();
+    if (now - earliest >= 364 * 24 * 60 * 60 * 1000) {
+      return lead + " of the past year.";
+    }
+    return (
+      lead +
+      " of the year so far, since " +
+      MONTH_NAMES[new Date(earliest).getUTCMonth()] +
+      "."
+    );
+  }
+
+  function proRefreshLine(lane) {
+    return lane === "local"
+      ? "Pro refreshes every six hours."
+      : "Pro refreshes daily.";
   }
 
   var SideFeedLogic = {
@@ -168,6 +212,8 @@
     visibleItems: visibleItems,
     capFreeItems: capFreeItems,
     cadenceLine: cadenceLine,
+    snapshotHeadline: snapshotHeadline,
+    proRefreshLine: proRefreshLine,
     toFeedEvent: toFeedEvent,
   };
 

@@ -578,6 +578,7 @@ a:hover { text-decoration-thickness: 2px; }
   border-top: 1px solid var(--border);
   z-index: 30;
 }
+.bottom-bar[hidden] { display: none; }
 .deck-counter {
   color: var(--muted);
   font-size: 0.95rem;
@@ -1838,39 +1839,6 @@ a.source-bias:hover {
 }
 .site-footer a { color: inherit; }
 
-/* The zen focus fade (iteration 22, owner ruling): while the
- * reader works the deck, the furniture (header, status row,
- * the bars above the feed, the bottom bar, the small print
- * under the deck, the footer) fades toward the black the page
- * ground itself becomes, so the card sits in a darkened stage.
- * The fade is slow in both directions, a breath, never a cut;
- * the furniture never leaves the layout and never stops being
- * tappable, and a tap outside the card restores it whole (the
- * state machine is in app.js). Reduced motion never engages
- * it: app.js refuses the state, and the global rule below
- * would still any transition regardless. */
-body {
-  transition: background-color 0.9s var(--ease), color 0.6s var(--ease);
-}
-body.focus-mode { background: #000; }
-.site-header,
-.status-row,
-.subject-bar,
-.dismiss-bar,
-.bottom-bar,
-.card-bottom-meta,
-.site-footer {
-  transition: opacity 0.9s var(--ease);
-}
-body.focus-mode .site-header,
-body.focus-mode .status-row,
-body.focus-mode .subject-bar,
-body.focus-mode .dismiss-bar,
-body.focus-mode .bottom-bar,
-body.focus-mode .card-bottom-meta,
-body.focus-mode .site-footer {
-  opacity: 0.1;
-}
 
 /* The stepped view tour (iteration 22): short steps in the pop
  * up's register, a Back and Next row, and the step's own
@@ -2640,3 +2608,320 @@ body.intro-open {
 .intro-shelf-head { margin: 1.1rem 0 0.2rem; font-size: 1rem; }
 .intro-shelf-list { margin: 0.3rem 0 0.4rem; padding-left: 1.2rem; }
 .intro-shelf-list li { margin: 0.25rem 0; line-height: 1.4; }
+
+/* The bar layouts (iteration 23): the reader's Pro choice rides
+ * on <html> as data-layout, set before first paint. The header
+ * stays in flow in the two layouts that have one; the wordmark
+ * shows only in top and bottom, the split the wordmark was
+ * designed for; bottom bar only has no header at all, and the
+ * drawer chrome.js lifts out of it carries the navigation. The
+ * body's bottom padding (5.5rem, set with the body rule) already
+ * reserves the fixed bottom bar; with no bottom bar the reserve
+ * shrinks to ordinary page end room. */
+html[data-layout="bottom"] .site-header { display: none; }
+html:not([data-layout="top-bottom"]) .brand { display: none; }
+html[data-layout="top"] body { padding-bottom: 1.5rem; }
+.topbar-controls { flex-wrap: wrap; justify-content: flex-end; }
+.info-glyph {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* The information sheet (iteration 23): a half screen panel
+ * rising from the bottom over a dimmed ground, carrying the
+ * feed's status, funnel, and Updated lines and the scoring
+ * link. It rises on the app's own ease and simply appears
+ * under reduced motion. */
+.info-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  background: rgba(5, 12, 25, 0.48);
+}
+.info-backdrop[hidden] { display: none; }
+.info-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 71;
+  box-sizing: border-box;
+  width: min(46rem, 100%);
+  height: 50vh;
+  height: 50dvh;
+  min-height: 240px;
+  margin: 0 auto;
+  padding: 1.1rem 1.2rem calc(1rem + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 18px 18px 0 0;
+  box-shadow: var(--shadow);
+  animation: info-sheet-rise 420ms var(--ease) both;
+}
+.info-sheet[hidden] { display: none; }
+.info-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+.info-sheet-head h2 { font-size: 1.1rem; margin: 0; }
+.info-sheet-close {
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+}
+.info-sheet p { margin: 0.6rem 0; line-height: 1.5; color: var(--muted); }
+.info-sheet a { color: var(--accent-strong); }
+@keyframes info-sheet-rise {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+/* The brand splash (iteration 23): the mark over the room as a
+ * page loads, fading on the app's ease. It never takes a tap
+ * (pointer events pass through), and reduced motion removes
+ * it whole, in chrome.js and here alike. */
+.brand-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  background: var(--bg);
+  opacity: 1;
+  transition: opacity 500ms var(--ease);
+}
+.brand-splash img { display: block; width: min(190px, 48vw); height: auto; }
+.brand-splash.is-gone { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .brand-splash { display: none !important; }
+  .info-sheet { animation: none; }
+}
+
+/* The subject pill's close control and the deck boundary
+ * message (iteration 23): the close target carries a full
+ * 44px; the boundary message sits in the visible viewport's
+ * center, never in the card's flow, and fades on its own. */
+.subject-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 44px;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 22px;
+  cursor: pointer;
+}
+.deck-boundary-message {
+  position: fixed;
+  z-index: 100;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  max-width: calc(100vw - 40px);
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  text-align: center;
+  pointer-events: none;
+  animation: deck-boundary-out 1.1s var(--ease) forwards;
+}
+@keyframes deck-boundary-out {
+  0%, 65% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .deck-boundary-message { animation: none; }
+}
+
+/* The save confirmation, the deck progress, the ripple, and
+ * the breath (iteration 23): the confirmation is fixed to the
+ * viewport and centered, above everything, and takes no
+ * input; the progress rides the stage card's sticky foot at
+ * its bottom right corner; the ripple is one soft disc from
+ * the tap point; the opened story's continuation fades in on
+ * the house ease, and a dismissed card leaves on the slower
+ * dismissing transition. Reduced motion stills all of it. */
+.save-confirmation {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  pointer-events: none;
+  color: var(--ink);
+  animation: save-confirmation-in 0.22s var(--ease) both;
+}
+.save-confirmation-mark {
+  display: grid;
+  place-items: center;
+  width: 5.5rem;
+  height: 5.5rem;
+  border-radius: 50%;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 32px rgb(0 0 0 / 18%);
+}
+.save-confirmation-mark svg { display: block; width: 3rem; height: 3rem; }
+.save-confirmation-label {
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 18px rgb(0 0 0 / 12%);
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+@keyframes save-confirmation-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.card-stage { position: relative; }
+.card-stage .card-progress {
+  position: absolute;
+  right: 0;
+  bottom: 0.2rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.card-ripple {
+  position: absolute;
+  z-index: 1;
+  width: 1rem;
+  height: 1rem;
+  margin: -0.5rem 0 0 -0.5rem;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.13;
+  pointer-events: none;
+  transform: scale(0);
+  animation: card-ripple-out 0.72s var(--ease) forwards;
+}
+@keyframes card-ripple-out {
+  from { opacity: 0.13; transform: scale(0); }
+  to { opacity: 0; transform: scale(15); }
+}
+.card-stage .card-more:not([hidden]) {
+  animation: card-more-in 0.5s var(--ease) both;
+}
+@keyframes card-more-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.card-stage.deck-dismissing {
+  transition: transform 0.43s var(--ease), opacity 0.43s var(--ease);
+}
+@media (prefers-reduced-motion: reduce) {
+  .save-confirmation { animation: none; }
+  .card-ripple { display: none; animation: none; }
+  .card-stage .card-more:not([hidden]) { animation: none; }
+}
+
+/* Slice C (iteration 23): the side pages' cadence row and
+ * disclosure, the Ideas numbers and blog link, the translated
+ * tag, the menu's Pro tags, and the control ripple. */
+.side-cadence-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin: 0.4rem 0 0.8rem;
+}
+.cadence-chip {
+  flex: none;
+  padding: 0.18rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent-strong);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+.side-cadence-line {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.how-it-works {
+  margin: 0.2rem 0 1rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+.how-it-works summary {
+  cursor: pointer;
+  color: var(--accent-strong);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+.how-it-works p { margin: 0.4rem 0; max-width: 62ch; }
+.tag-translated {
+  border: 1px solid var(--border);
+  color: var(--muted);
+}
+button.score-tile.ideas-num {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+}
+.ideas-chip { margin-left: 0.35rem; }
+.ideas-blog-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.menu-pro-tag {
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.05rem 0.45rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  vertical-align: 0.12em;
+}
+.ripple-host { position: relative; overflow: hidden; }
+.control-ripple {
+  position: absolute;
+  z-index: 0;
+  width: 0.9rem;
+  height: 0.9rem;
+  margin: -0.45rem 0 0 -0.45rem;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.14;
+  pointer-events: none;
+  transform: scale(0);
+  animation: card-ripple-out 0.65s var(--ease) forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  .control-ripple { display: none; animation: none; }
+}

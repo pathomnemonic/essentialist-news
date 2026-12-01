@@ -37,6 +37,11 @@
         var size = localStorage.getItem("text_size");
         if (size === "compact" || size === "large")
           document.documentElement.setAttribute("data-text-size", size);
+        var layout = localStorage.getItem("essentialist_layout");
+        document.documentElement.setAttribute(
+          "data-layout",
+          ["top", "top-bottom", "bottom"].indexOf(layout) !== -1
+            ? layout : "top-bottom");
       } catch (e) { /* storage unavailable: the defaults apply */ }
     })();
   </script>
@@ -67,8 +72,8 @@
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
       <a href="index.html">Feed</a>
-      <a href="local.html">Local</a>
-      <a href="ideas.html">Ideas</a>
+      <a href="local.html">Local <span class="menu-pro-tag">Pro</span></a>
+      <a href="ideas.html">Ideas <span class="menu-pro-tag">Pro</span></a>
       <a href="archive.html">Archive</a>
       <a href="about.html">Scoring</a>
       <a href="settings.html" aria-current="page">Settings</a>
@@ -132,6 +137,15 @@
       <h2>Appearance</h2>
       <p>The light and dark switch lives in the menu, one tap from
         every page, so the room can change without a trip here.</p>
+      <div data-pro-gate="layout">
+        <h3 class="settings-subhead">Layout</h3>
+        <p>Where the bars sit: everything at the top, everything
+          at the bottom, or split between the two. Top and bottom
+          is where every reader starts.</p>
+        <div id="layout-list" class="scheme-list" role="radiogroup"
+             aria-label="Layout"></div>
+        <p class="settings-note" id="layout-note" role="status"></p>
+      </div>
       <div data-pro-gate="color-schemes">
         <h3 class="settings-subhead">Color scheme</h3>
         <p>The room's colors, in light and dark alike. The score
@@ -209,8 +223,8 @@
 
     <section class="settings-section">
       <h2>Side feeds</h2>
-      <p>Two more shelves live in the menu: <a href="local.html">Local</a>,
-        the news of your own place, and <a href="ideas.html">Ideas</a>,
+      <p>Two more shelves live in the menu: <a href="local.html">Local <span class="menu-pro-tag">Pro</span></a>,
+        the news of your own place, and <a href="ideas.html">Ideas <span class="menu-pro-tag">Pro</span></a>,
         essays ranked by breakout rather than fame. Both are Pro
         features with a free taste: the year's top ten, refreshed
         once a year. Pro refreshes Local every six hours and Ideas

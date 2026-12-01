@@ -276,6 +276,58 @@
   // once (chrome.js owns the attribute the stylesheet reads) and
   // persists under the config's key, so every page renders at
   // the reader's size from then on.
+  // --- Navigation layout (iteration 23) --------------------------------
+  // The bars' shape, a Pro choice stored on device by chrome.js.
+  // Locked readers see the default selected and the buttons
+  // disabled, the established gate pattern; choosing one saves
+  // the value and reloads, so the shell rebuilds in the new
+  // shape rather than rearranging itself live.
+  var LAYOUT_OPTIONS = [
+    { id: "top", name: "Top bar only" },
+    { id: "top-bottom", name: "Top and bottom" },
+    { id: "bottom", name: "Bottom bar only" }
+  ];
+
+  function storedLayout() {
+    var chrome = window.EssentialistChrome;
+    if (chrome && chrome.currentLayout) return chrome.currentLayout();
+    var saved = null;
+    try {
+      saved = localStorage.getItem("essentialist_layout");
+    } catch (e) { /* storage unavailable */ }
+    return LAYOUT_OPTIONS.some(function (o) { return o.id === saved; })
+      ? saved : "top-bottom";
+  }
+
+  function renderLayouts() {
+    var host = el("layout-list");
+    if (!host) return;
+    var locked = A ? !A.canUse("layout") : true;
+    var current = locked ? "top-bottom" : storedLayout();
+    host.textContent = "";
+    LAYOUT_OPTIONS.forEach(function (option) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "scheme-option" +
+        (option.id === current ? " is-selected" : "");
+      button.setAttribute("role", "radio");
+      button.setAttribute(
+        "aria-checked", option.id === current ? "true" : "false");
+      button.disabled = locked;
+      button.appendChild(document.createTextNode(option.name));
+      button.addEventListener("click", function () {
+        if (locked) return;
+        try {
+          localStorage.setItem("essentialist_layout", option.id);
+        } catch (e) { /* the reload below still applies it if stored */ }
+        var note = el("layout-note");
+        if (note) note.textContent = "Layout: " + option.name + ".";
+        window.location.reload();
+      });
+      host.appendChild(button);
+    });
+  }
+
   function renderTextSizes() {
     var host = el("text-size-list");
     if (!host) return;
@@ -743,6 +795,7 @@
     initExport();
     renderSchemes();
     renderTextSizes();
+    renderLayouts();
     renderPersonalization();
     document.addEventListener("essentialist-state-changed", function () {
       renderAccountLine();
@@ -750,6 +803,7 @@
       renderBars();
       renderSchemes();
       renderTextSizes();
+      renderLayouts();
       renderPersonalization();
       renderSideFeeds();
     });
