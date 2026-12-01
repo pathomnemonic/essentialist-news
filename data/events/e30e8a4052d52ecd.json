@@ -1,0 +1,369 @@
+{
+ "id": "e30e8a4052d52ecd",
+ "headline": "Anthropic reveals theoretical vulnerability in post-quantum cryptography and delays next model training",
+ "consensus_summary": "Anthropic announced that its AI systems discovered a theoretical method for attacking post-quantum cryptography, though independent cryptographers and the company itself confirmed the finding poses no immediate or practical risk to current security standards. Alongside the cryptographic disclosure, Anthropic CEO Dario Amodei announced a delay in training the company's next frontier model to implement stricter safety guardrails and proposed five principles for potential government legislation on AI development.",
+ "summary_long": "Anthropic researchers have uncovered a theoretical weakness in certain forms of post-quantum cryptography, sparking widespread speculation and internet rumors over the weekend regarding a potential collapse of digital encryption standards. However, both the company and independent security experts quickly clarified that the attack vector is massively impractical and leaves current encryption\u2014including widely used protocols and emerging post-quantum standards\u2014secure in the real world. In conjunction with the announcement, Anthropic CEO Dario Amodei revealed that the company is delaying the pretraining of its next frontier AI model by at least six weeks to prioritize internal safety and address risks related to autonomous self-improvement. Amodei also published a policy essay outlining five principles intended to guide potential government regulation of advanced artificial intelligence development.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some financial and tech outlets emphasized immediate market reactions and fears of an encryption crisis, while scientific and cybersecurity reports focused on the theoretical and impractical nature of the math breakthrough."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 7.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 34,
+ "outlet_count": 34,
+ "lineage_count": 47,
+ "item_count": 47,
+ "languages": [
+  "en"
+ ],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Legislation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Al Jazeera",
+  "Ars Technica",
+  "Axios",
+  "Benzinga",
+  "Business Insider",
+  "Business Standard",
+  "CNBC Top News",
+  "CoinDesk",
+  "Cointelegraph",
+  "Financial Times",
+  "Hacker News",
+  "MIT Technology Review",
+  "MacRumors",
+  "MarketWatch",
+  "NPR",
+  "NPR News",
+  "New Scientist",
+  "PYMNTS",
+  "Politico Europe",
+  "RNZ",
+  "Rappler",
+  "Reason",
+  "Reuters",
+  "Scientific American",
+  "SiliconANGLE",
+  "TechCrunch",
+  "The Guardian",
+  "The Guardian Technology",
+  "The Hill",
+  "The New Stack",
+  "The Register",
+  "The Verge",
+  "The Verge (AI)",
+  "Wired"
+ ],
+ "links": [
+  {
+   "source": "RNZ",
+   "url": "https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm",
+   "title": "Rumours of encryption breakthrough spark alarm",
+   "tier": 1
+  },
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+   "title": "Anthropic\u2019s CEO is still calling for someone to put the brakes on AI",
+   "tier": 2
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption",
+   "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
+   "tier": 2
+  },
+  {
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "tier": 2
+  },
+  {
+   "source": "Wired",
+   "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research",
+   "title": "Relax, Anthropic Probably Didn\u2019t Break Encryption. But It Could Pose a Post-Quantum Threat",
+   "tier": 2
+  },
+  {
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "title": "Anthropic has found a theoretical way to crack advanced encryption",
+   "tier": 2
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
+   "title": "Anthropic CEO delays model training, urges AI guardrails",
+   "tier": 2
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+   "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+   "tier": 2
+  },
+  {
+   "source": "MarketWatch",
+   "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+   "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
+   "tier": 2
+  },
+  {
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption",
+   "title": "Anthropic AI challenges the math behind quantum-safe encryption",
+   "tier": 2
+  },
+  {
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+   "title": "Anthropic says its AI hasn\u2019t broken current encryption standards",
+   "tier": 2
+  },
+  {
+   "source": "New Scientist",
+   "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
+   "title": "AI threat to cryptography revealed as massively impractical",
+   "tier": 2
+  },
+  {
+   "source": "The Guardian Technology",
+   "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+   "title": "Anthropic says it has cracked form of advanced data protection encryption",
+   "tier": 2
+  },
+  {
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/ai-encryption-post-quantum-cryptography-internet-secrets-safe-rsa-anthropic-2026-11",
+   "title": "The internet's secrets are still safe \u2014 at least, for now",
+   "tier": 2
+  },
+  {
+   "source": "Financial Times",
+   "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
+   "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
+   "tier": 2
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
+   "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+   "tier": 2
+  },
+  {
+   "source": "Rappler",
+   "url": "https://www.rappler.com/technology/anthropic-mathematical-find-raises-questions-post-quantum-encryption",
+   "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+   "tier": 2
+  },
+  {
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+   "title": "Microsoft\u2019s AI CEO says Anthropic\u2019s efforts to protect Claude\u2019s feelings are \u2018very dangerous\u2019",
+   "tier": 2
+  },
+  {
+   "source": "Politico Europe",
+   "url": "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks",
+   "title": "Anthropic delays release of its next models by at least 6 weeks",
+   "tier": 2
+  },
+  {
+   "source": "Politico Europe",
+   "url": "https://www.politico.com/news/2026/11/30/anthropic-post-quantum-encryption-01185734",
+   "title": "Anthropic sends \u2018warning shot\u2019 of cracks in advanced encryption",
+   "tier": 2
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest",
+   "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler\u2019s Digest",
+   "tier": 3
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5",
+   "title": "Anthropic says mathematical find raises questions about some forms of post-quantum encryption",
+   "tier": 3
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+   "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+   "tier": 3
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeHlpOUdkVWFLTjRYMF9oQVdHZ3p6aEZCU1E5N2hOZDc2cFZiUDVmejJ4Sng1N281dXZxaTVoc25TM0hHOHhkdlFobWFoNkhUZ1d4N0pDdVRBaEZ5U1BYVEVoQnhDcWpHYjc3bUZFRlM1Q2lLVkNWT1FxaWJ6SUVnN2dEQndaWW9VX2lzdl80Yk1BS3BLNGfSAZsBQVVfeXFMT1JYMWZ6SmJDMi1oakpUd3N3bzZwdktUcElRaDF6TnNKRUxwcTZuSGdrLUNiMURETl9NLWhLei1tLXl3X3BneDNOMUpyQWVvenJOTU1mU2pGV0REck5RdnhJSGpyWFp4VnRwSVNUTXJIVnNnZ29Wd0x2UDUzZEFEbGNCblhUZ1BFUXlMUHNMMENRNWliR2t4SU15dmM?oc=5",
+   "title": "Here\u2019s what you need to know about AI\u2019s potential threat to encryption",
+   "tier": 3
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100",
+   "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+   "tier": 3
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/anthropic-claude-dependency-security",
+   "title": "Anthropic found 18,000 security holes in its own systems",
+   "tier": 3
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaVBXR1lVNWwxLVBxYWd1RzJVdVotanlncHA3SXVtZlh6akdGWmhCZkxTaTVFS0ZSR1NES0YtekN6ZlJyU3VVMWFmVXhlT2g3aGpzQ1VBQkM2TlZCdmZHVzVsaVh2SV8xenBWdGdjRUlPLWhKMFVBUFNRWV9GcGpTUWo3U0ZyaUVOeXpfRE85Nk9wUUp2YkFqSXBQWE1DeUZSR0hMemdHbXZpRHPSAbABQVVfeXFMTXNlRE9oanJPX0lTRU8wbzJxTkQ1cjhYb3VvZGtMUGdudGhySmhKUURPbmI0X2o4X3g4dS15RlpweWtDYU1mbDMxWUpKV1VXVU9FWW00YllySEZrMTltQk1RZFFWM2NZaTBENl9QSGozSHlQUkttWjdDMkJ6YU03SFByeUNtdkdrM2ZyYmZLYXRzREtYX3FWMThXT25CUXJiVGhOLUdNeTNQYlljdkhwMFg?oc=5",
+   "title": "Anthropic delays AI model release to focus on safer technology",
+   "tier": 3
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ1I2a3FEWXdoX0NNdFZuMk0xWi1KU0o3QTM4NGJZTGNDZWZfdHpMb2hqZGJpRTZGdmcycHFPakwyTUxzSmxyaEhQQWdiOHllLWN4SEVxQjF5cVhYQTVRWjBwSXpiNjNCSF9YQ3RncjFPQlFOOEtKTk03dWdBU0g5Ul9fLVBJSi0zNjJ1M29BS2VEQnUtYnkwTU83RF9yTGdkY1Z2ZWphNFhnNEpQQzBFRjYyMzJYZG1aVlB0WS1IVmYtZFUtTVhINFpROG4tZ0NPb0l6X0xkRjliaDRw?oc=5",
+   "title": "Anthropic says it has cracked form of advanced data protection encryption",
+   "tier": 3
+  },
+  {
+   "source": "The Guardian",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORFBmaTZwRmtfaVZVS2FwUS00Z3dpVGNsejhBSkUyempqVnQ2ZWhlbGxJMmRtX2lkZGV5Y0RLUlZLM2NSbW9LMFE0cm5PNUpJQXA2NTRqUzB1TlFLeFdFRnRuZ1VuVzhvX3hfaE5TTnQ5ZVRQVHlCSW5pcXRkRjhkd1dzSlJJVzFBOWtqblJrb195NG1zRzdHSm5aaXpveGpGR1NYWGRKSFVKcEdaMjZvZEg2VFVoNmVaTXhkeGJJOE45ZzlvalNYdmZfdTUwXzYwM09yOA?oc=5",
+   "title": "What is Anthropic\u2019s encryption breakthrough and how will it affect data security?",
+   "tier": 3
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules",
+   "title": "Anthropic CEO outlines 5 principles for AI legislation",
+   "tier": 3
+  },
+  {
+   "source": "NPR",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEZ3UXo2MFdMQU5Ddk9LNlpSQmhmdHBCcndWSUtiaFhyWEN2bU9odlR1Vk5SblhwdnFFQnFLd3l5amlJbFFOZko1V1M2U0diRUl3Z3F2Q1Jkb3g4ZE0xMzBCTzNnaVhmemZQSENNX3ZVRkg4anRFMXhUb2NuZWFHZ0NRZ1NPZnA2Um9QTDd3?oc=5",
+   "title": "Anthropic has found a theoretical way to crack advanced encryption",
+   "tier": 3
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "tier": 3
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters",
+   "title": "Anthropic plans announcement on post-quantum encryption security: Reuters",
+   "tier": 3
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/11/30/dario-amodei-outlines-ai-policy-suggestions-anthropics-internal-safety-efforts",
+   "title": "Dario Amodei outlines AI policy suggestions, Anthropic\u2019s internal safety efforts",
+   "tier": 3
+  },
+  {
+   "source": "Reason",
+   "url": "https://reason.com/2026/11/30/anthropics-ceo-wants-the-government-to-decide-which-ai-models-reach-the-market",
+   "title": "Anthropic's CEO Wants the Government To Decide Which AI Models Reach the Market",
+   "tier": 3
+  },
+  {
+   "source": "Hacker News",
+   "url": "https://cirg.org/statements/1",
+   "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+   "tier": 3
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "tier": 3
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay",
+   "title": "Anthropic Delays Next Claude Model, Wants Rivals to Follow",
+   "tier": 3
+  },
+  {
+   "source": "New Scientist",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlZIQjR4Z19wMkNRUjMtMWpZWUdJR0VSdGhfZ25ZUWVSb2xlVWM5c01DNERtbllsVEUtZ3hwSmhLcVRUNGt5WEVBUUU2OFBtaFpOaDcyYUN2Uk1UR1FyNE1rWF8wOUlHb0NLYy1GSGg4Z3dmU2JfbGdWTGxVSm0yelJsY3VvSjIxZzhldTRiVlBGUFRkSF9FLWdoTEtXQ0JRb0YtZXMxX3c?oc=5",
+   "title": "AI threat to cryptography revealed as massively impractical",
+   "tier": 3
+  },
+  {
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ai-math-breakthroughs-put-bank-encryption-on-notice",
+   "title": "AI Math Breakthroughs Put Bank Encryption on Notice",
+   "tier": 3
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+   "title": "Anthropic tests 14-day \u2018speed limit\u2019 on AI models building successors",
+   "tier": 3
+  },
+  {
+   "source": "Hacker News",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe",
+   "title": "Post-quantum cryptography is still safe",
+   "tier": 3
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZlhDeEszVHdNWF95Y0RTU0RjRVRCa0FsMXBfcnFuRndRNGU4MEViUWNKQkNGRW9aQU5ZdXUyUVdjNW9tQklaWDIzQU9kYTkxdkRkUW0tdVF1SU5GZ2JIaEZlOFV5b3c4cHFjd21LamtlYUdSX1R3WjhHMnktMVpQckJyS3pMY081VjNoVW5WbFo0c1VZWUdjbkxocUVTeXJyb1ZVbk8yR2liTm1nR0RXNFNSdmNoaUZUaUZZ0gHAAUFVX3lxTE5Dc3dQdVJhZ0xOY09OX1A0eUFWakswTUVqN2xTZE9vMUYzU0JCVUhRTURoaF91VVhQeEIxMXJrelVYZjh1d1NINlBIR0NfREpzUmtMaFVhY1dVZ2ZHRnU2ZWJCeEZEaGJJUXMtLUdXdXNkTEVneXhnLWE0YjRTOGY2WW1CTWZjUmNHdVoyeDZjaTJKZHBnSTJ6dmhhVDJCT3drVDRMS0s3WnQ2TjRIWWN6ZGJLTi1mZnItUFBxZDgxNQ?oc=5",
+   "title": "Anthropic unveils method to theoretically break post-quantum encryption",
+   "tier": 3
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561",
+   "title": "Phew! AI hasn\u2019t broken encryption and thrown the world into chaos",
+   "tier": 3
+  },
+  {
+   "source": "Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWW93REMxelFHNHBsWFRwZkJ6TWh6YXE3WTRHMVNDMlJjSmViQ3ctVFhWWllKd3EtVGxheGotR05jZDBlUkpNbGFFandFQlVaeXJ1WmdRY2lhbHI2WVluUjVIYnBzUmpyZTVibmI2OTl0eUtLVm1SVEw1U05aTWxObWFXY3IwaXJqdEtvU1BqN21QaHY4T21qSzV4OE5oY1pNOGd6ODNiNUE4cDFRRU5LdmEySDZtRWdTVVBfMGNVTUk0QnJNWnFoTUk2eUhJOE03azNjN1VBaGlLSlhxM3NvWUg2TWxPTUVvQ2VUY3NqalFXSGtSWGfSAfsBQVVfeXFMTnIxVzQtNlhKelJkQ0JRMVZoWUg5RWUtMnI3cmlYYlR6VGE2RXRONVBwRjZxOUdUeWZ1aUtwdkFPUGRPaUtWQU9nbE1EZDRucVVHT1BLUG1MWGZ1NHlRNkhPZVp4MG9qUUV2LWVEZjh3Mmhjc2JwblpCVGlYamd4RktDVWZTeDJLZ0plRVpfdjBLaGZWUTMxaVJuSUN1S1JOb0lXNmtHVzVQN0VNaXRRY0ZIQ1R3aThicnh0QnNMTXZiNEtEeDhIU2hRUk0wcVNORldOYlVrZl84eE1QME10RmxfN0hoQXEzeExOdWtIR1lLek42SEZUUjBRNU0?oc=5",
+   "title": "Found theoretical way to crack encryption that protects internet: Anthropic",
+   "tier": 3
+  },
+  {
+   "source": "Benzinga",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbjNzRlE5US1HaXlCeHpYdnQ3ZGFxQm4xQlJaYWRZSkl1bjFlRHIwUUJzMWRXZFNyNmRCQmk2blJkazBNVGFqRnRWMUVrdVlvaktDcGdpeXlvcXpWYlhLMGl4NW1WODdlYWRUTXJlQ0FzcUxFV1p3d2JvZExvVURTcy1PUjhNRmZmSjNDaTNYOGlIYjFJV3Q4c3dZZ1lYMXJfc2hVSk9UY1Q3dTBQVDk2NXJqWU1nZGN1YnNmTlJQT3d0ME8xa0ZCZg?oc=5",
+   "title": "David Sacks Disputes Anthropic CEO Dario Amodei's AI Regulation Claims - Anthropic (NASDAQ:ANT)",
+   "tier": 3
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
+   "title": "Bitcoin reclaims $60,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+   "tier": 3
+  }
+ ],
+ "primary_link": "https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-11-29T23:10:47+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-11-29T23:10:47+00:00"
+}
