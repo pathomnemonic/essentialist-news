@@ -188,3 +188,81 @@ test("biasFilterName keeps the four values and falls back to any", () => {
   assert.equal(B.biasFilterName("bogus"), "any");
   assert.equal(B.biasFilterName(undefined), "any");
 });
+
+const BREAKDOWN = {
+  outlet: "Al Jazeera",
+  feed_id: "aljazeera",
+  rating: "Slight Left",
+  position: -1,
+  agreement: "Near",
+  country_frame: "Qatar",
+  date_rated: "2026-11-30",
+  cycle: 1,
+  raters: [
+    { model: "Claude Opus 4.6", rating: "Slight Left", position: -1, confidence: "Low", round: 1, reasons: ["r1"] },
+    { model: "GPT 6.1 Sol", rating: "Center", position: 0, confidence: "Low", round: 1, reasons: ["r2"] },
+    { model: "Claude Opus 4.6", rating: "Slight Left", position: -1, confidence: "Low", round: 2, reasons: ["r3", "r4"] },
+    { model: "No Reasons", rating: "Left", position: -3, confidence: "Low", reasons: [] },
+    { rating: "Left", reasons: ["no model"] },
+    null,
+  ],
+  aggregation: "Round two converged on the median.",
+  evidence: {
+    corrections_and_standards: "Corrections text.",
+    ownership_and_funding: "Ownership text.",
+    story_selection_and_language: "Selection text.",
+    endorsement_history: "   ",
+  },
+};
+
+test("breakdownUrl accepts feed ids and rejects anything else", () => {
+  assert.equal(B.breakdownUrl("reuters"), "bias.html?outlet=reuters");
+  assert.equal(B.breakdownUrl("guardian-world"), "bias.html?outlet=guardian-world");
+  assert.equal(B.breakdownUrl("../feed"), null);
+  assert.equal(B.breakdownUrl(""), null);
+  assert.equal(B.breakdownUrl(null), null);
+  assert.equal(B.breakdownUrl("Reuters"), null);
+  const index = B.buildIndex(RATINGS);
+  assert.equal(B.breakdownUrlFor(B.ratingFor(index, "NPR")), "bias.html?outlet=npr-news");
+  assert.equal(B.breakdownUrlFor(null), null);
+});
+
+test("breakdownView normalizes raters, rounds, and evidence order", () => {
+  const view = B.breakdownView(BREAKDOWN);
+  assert.equal(view.outlet, "Al Jazeera");
+  assert.equal(view.feedId, "aljazeera");
+  assert.equal(view.rating, "Slight Left");
+  // Raters without reasons or a model are dropped; round marks survive.
+  assert.equal(view.raters.length, 3);
+  assert.equal(view.raters[2].round, 2);
+  assert.deepEqual(view.raters[2].reasons, ["r3", "r4"]);
+  assert.equal(view.raters[0].condensed, false);
+  // Evidence comes out in the design's order; blank sections drop.
+  assert.deepEqual(
+    view.evidence.map((s) => s.key),
+    ["ownership_and_funding", "story_selection_and_language", "corrections_and_standards"]
+  );
+  assert.equal(view.evidence[0].title, "Ownership and funding");
+  assert.equal(view.aggregation, "Round two converged on the median.");
+  assert.equal(view.opinionNote, null);
+});
+
+test("breakdownView drops a malformed aggregate whole", () => {
+  assert.equal(B.breakdownView(null), null);
+  assert.equal(B.breakdownView({}), null);
+  assert.equal(B.breakdownView(Object.assign({}, BREAKDOWN, { position: "left" })), null);
+  assert.equal(B.breakdownView(Object.assign({}, BREAKDOWN, { agreement: "" })), null);
+  assert.equal(B.breakdownView(Object.assign({}, BREAKDOWN, { feed_id: "" })), null);
+});
+
+test("ratedOutlets lists the rated outlets with breakdown addresses", () => {
+  const list = B.ratedOutlets(RATINGS);
+  assert.deepEqual(
+    list.map((o) => o.feedId),
+    ["reuters", "guardian-world", "bbc-world", "npr-news", "daily-wire"]
+  );
+  assert.equal(list[0].url, "bias.html?outlet=reuters");
+  assert.equal(list[3].rating, "Lean Left");
+  assert.deepEqual(B.ratedOutlets(null), []);
+  assert.deepEqual(B.ratedOutlets({ ratings: { x: { outlet: "Bad" } } }), []);
+});

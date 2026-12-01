@@ -1191,6 +1191,42 @@ button.tag:active {
 .coverage-text { margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--muted); }
 .coverage-note { margin: 0.2rem 0 0; font-size: 0.8rem; color: var(--muted); }
 
+/* The breakdown links (iteration 16): the face line and the
+ * source label keep their quiet muted register exactly; being a
+ * link is carried by a faint underline, never by color or weight,
+ * so a rating still reads as a fact, not a call to action. */
+.bias-line-link, a.source-bias {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 0.18em;
+}
+.bias-line-link:hover, a.source-bias:hover {
+  text-decoration-color: currentColor;
+}
+
+/* The breakdown view (iteration 16, bias.html): the verdict in
+ * the prose's own voice, each rater's call as a quiet block with
+ * its cited reasons, and the rated outlets list as plain rows. */
+.breakdown-verdict { font-size: 1.15rem; font-weight: 600; color: var(--ink); }
+.breakdown-meta, .breakdown-status { color: var(--muted); }
+.breakdown-rater { margin: 0 0 0.9rem; }
+.breakdown-rater-name { font-size: 0.95rem; font-weight: 600; margin: 0 0 0.3rem; color: var(--ink); }
+.breakdown-rater ul { margin: 0; padding-left: 1.1rem; }
+.breakdown-method { color: var(--muted); font-size: 0.9rem; }
+.bias-outlets { list-style: none; margin: 0.4rem 0 0; padding: 0; }
+.bias-outlets li { margin: 0.15rem 0; }
+.bias-outlet-link {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.35rem 0;
+  color: var(--ink);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+}
+.bias-outlet-rating { color: var(--muted); font-size: 0.9rem; }
+
 /* Below the bar (iteration 15): a story the subject view's
  * reveal let in under the reader's bar reads quieter than the
  * stories that cleared it: the whole card steps back a little,

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Why an outlet carries the bias rating it does: the panel's own calls, how they were combined, and the evidence behind them.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#edf3fa">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1e3f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Essentialist News">
+  <meta property="og:title" content="Essentialist News — Why this rating?">
+  <meta property="og:description" content="How an outlet's bias rating was decided, in full.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>Why this rating?</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+  <script src="js/bias.js"></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/bias-breakdown.js" defer></script>
+  <script src="js/intro.js" defer></script>
+</head>
+<body data-title-suffix="Why this rating?">
+  <a class="skip-link" href="#main">Skip to the breakdown</a>
+  <header class="site-header">
+    <div class="topbar">
+      <button type="button" class="menu-button" data-menu-toggle
+              aria-expanded="false" aria-controls="site-menu"
+              aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+      <div class="topbar-controls">
+      </div>
+    </div>
+    <nav id="site-menu" class="site-menu" hidden aria-label="Main">
+      <a href="index.html">Feed</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">Scoring</a>
+      <a href="settings.html">Settings</a>
+      <a href="saved.html">Saved</a>
+      <a href="digest.html">Digest</a>
+      <a href="account.html">Account</a>
+      <button type="button" class="site-menu-item" data-intro-open>Introduction</button>
+      <button type="button" class="site-menu-item theme-menu-item" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg><span data-theme-label>Dark mode</span></button>
+    </nav>
+  </header>
+
+  <main id="main" class="prose">
+    <h1 class="page-title">Why this rating?</h1>
+    <div id="bias-breakdown">
+      <p class="breakdown-status">Loading the breakdown…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-product-name></span> — no ads, no tracking.
+      <a href="about.html">How scoring works</a> ·
+      <a href="index.html">Back to the feed</a>.</p>
+  </footer>
+</body>
+</html>

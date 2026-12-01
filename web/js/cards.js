@@ -245,12 +245,27 @@
     // small muted text beside its name, with the agreement state
     // where it is not Agreed (the settled design). An outlet the
     // panel has not rated shows nothing: no placeholder, no guess.
+    // The label is a link (iteration 16): tapping it opens the
+    // outlet's breakdown, the "Why this rating?" view, per the
+    // settled design's breakdown ruling. Its text is unchanged.
     var bl = BL();
-    var biasLabel =
-      biasIndex && bl
-        ? bl.sourceBiasLabel(bl.ratingFor(biasIndex, link.source))
-        : null;
-    if (biasLabel) li.appendChild(el("span", "source-bias", biasLabel));
+    var biasEntry =
+      biasIndex && bl ? bl.ratingFor(biasIndex, link.source) : null;
+    var biasLabel = bl ? bl.sourceBiasLabel(biasEntry) : null;
+    if (biasLabel) {
+      var biasUrl = bl.breakdownUrlFor(biasEntry);
+      if (biasUrl) {
+        var biasLink = el("a", "source-bias", biasLabel);
+        biasLink.href = biasUrl;
+        biasLink.setAttribute(
+          "aria-label",
+          "Why this rating? " + biasEntry.outlet + ": " + biasLabel
+        );
+        li.appendChild(biasLink);
+      } else {
+        li.appendChild(el("span", "source-bias", biasLabel));
+      }
+    }
     // The outlet's own headline shows only when it says something
     // the consensus headline does not; when every outlet ran the
     // same headline, repeating it under each name is just stacking.
@@ -958,10 +973,27 @@
     // Sources list.
     var blFace = BL();
     if (blFace && opts.biasIndex) {
-      var faceBias = blFace.faceBiasText(
-        blFace.primaryRating(opts.biasIndex, ev)
-      );
-      if (faceBias) card.appendChild(el("p", "bias-line", faceBias));
+      var faceEntry = blFace.primaryRating(opts.biasIndex, ev);
+      var faceBias = blFace.faceBiasText(faceEntry);
+      if (faceBias) {
+        // The line is a link (iteration 16): the same quiet words,
+        // now opening the lead outlet's breakdown, the "Why this
+        // rating?" view. The face text itself is unchanged.
+        var faceUrl = blFace.breakdownUrlFor(faceEntry);
+        if (faceUrl) {
+          var faceLine = el("p", "bias-line");
+          var faceLink = el("a", "bias-line-link", faceBias);
+          faceLink.href = faceUrl;
+          faceLink.setAttribute(
+            "aria-label",
+            "Why this rating? " + faceEntry.outlet + ": " + faceEntry.rating
+          );
+          faceLine.appendChild(faceLink);
+          card.appendChild(faceLine);
+        } else {
+          card.appendChild(el("p", "bias-line", faceBias));
+        }
+      }
     }
 
     // The headline opens the article (owner ruling, iteration 10):

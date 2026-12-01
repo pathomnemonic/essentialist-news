@@ -205,6 +205,136 @@
       : "Coverage of this story leans right: the rated sources sit mostly on one side.";
   }
 
+  // The breakdown view (iteration 16, the settled design's
+  // section 7): tapping a rating opens how it was decided. The
+  // view is its own page, bias.html, addressed by feed id
+  // ("bias.html?outlet=reuters"), because the breakdown files are
+  // keyed by feed id and a reader may also arrive from the
+  // Scoring page's rated outlets list with no story in hand.
+  function breakdownUrl(feedId) {
+    if (typeof feedId !== "string" || !/^[a-z0-9][a-z0-9-]*$/.test(feedId))
+      return null;
+    return "bias.html?outlet=" + feedId;
+  }
+
+  function breakdownUrlFor(entry) {
+    return entry ? breakdownUrl(entry.feedId) : null;
+  }
+
+  // The evidence sections the breakdown shows, in the design's
+  // order, with their reader facing titles. The breakdown file's
+  // evidence keys map onto these; a section the file does not
+  // carry is simply absent from the view, never padded.
+  var EVIDENCE_SECTIONS = [
+    ["ownership_and_funding", "Ownership and funding"],
+    ["endorsement_history", "Endorsement history"],
+    ["story_selection_and_language", "Story selection and language"],
+    ["corrections_and_standards", "Corrections and standards"],
+  ];
+
+  // Normalize one per outlet breakdown file into the view model
+  // the page renders. The aggregate half is validated the same
+  // way buildIndex validates a ratings record: a breakdown
+  // missing its outlet, its word, its position, or its agreement
+  // state is not a breakdown a surface may show, and the whole
+  // thing is dropped (null). Raters are kept only with a model
+  // name, a rating word, and at least one cited reason; round two
+  // entries keep their round mark. Evidence sections come out in
+  // the design's order, carrying only non empty text.
+  function breakdownView(data) {
+    if (!data || typeof data !== "object") return null;
+    if (typeof data.outlet !== "string" || !data.outlet) return null;
+    if (typeof data.rating !== "string" || !data.rating) return null;
+    if (typeof data.position !== "number" || !isFinite(data.position))
+      return null;
+    if (typeof data.agreement !== "string" || !data.agreement) return null;
+    if (typeof data.feed_id !== "string" || !data.feed_id) return null;
+    var raters = [];
+    (Array.isArray(data.raters) ? data.raters : []).forEach(function (r) {
+      if (!r || typeof r !== "object") return;
+      if (typeof r.model !== "string" || !r.model) return;
+      if (typeof r.rating !== "string" || !r.rating) return;
+      var reasons = (Array.isArray(r.reasons) ? r.reasons : []).filter(
+        function (s) {
+          return typeof s === "string" && s.trim();
+        }
+      );
+      if (!reasons.length) return;
+      raters.push({
+        model: r.model,
+        rating: r.rating,
+        confidence:
+          typeof r.confidence === "string" && r.confidence
+            ? r.confidence
+            : null,
+        reasons: reasons,
+        round: typeof r.round === "number" ? r.round : null,
+        condensed: r.condensed === true,
+      });
+    });
+    var evidence = [];
+    var rawEvidence =
+      data.evidence && typeof data.evidence === "object" ? data.evidence : {};
+    EVIDENCE_SECTIONS.forEach(function (pair) {
+      var text = rawEvidence[pair[0]];
+      if (typeof text === "string" && text.trim()) {
+        evidence.push({ key: pair[0], title: pair[1], text: text });
+      }
+    });
+    return {
+      feedId: data.feed_id,
+      outlet: data.outlet,
+      rating: data.rating,
+      position: data.position,
+      agreement: data.agreement,
+      countryFrame:
+        typeof data.country_frame === "string" && data.country_frame
+          ? data.country_frame
+          : null,
+      dateRated:
+        typeof data.date_rated === "string" && data.date_rated
+          ? data.date_rated
+          : null,
+      cycle: typeof data.cycle === "number" ? data.cycle : null,
+      opinionNote:
+        typeof data.opinion_note === "string" && data.opinion_note
+          ? data.opinion_note
+          : null,
+      aggregation:
+        typeof data.aggregation === "string" && data.aggregation
+          ? data.aggregation
+          : null,
+      raters: raters,
+      evidence: evidence,
+    };
+  }
+
+  // The rated outlets list for the Scoring page: every rated
+  // outlet with its word, its agreement state, and its breakdown
+  // address, in the ratings file's own order (the pilot's order,
+  // most seen first). Built from the same validated index the
+  // cards read, so the list can never name an outlet the cards
+  // would not label.
+  function ratedOutlets(data) {
+    var index = buildIndex(data);
+    var out = [];
+    var ratings = (data && data.ratings) || {};
+    Object.keys(ratings).forEach(function (feedId) {
+      var rec = ratings[feedId];
+      if (!rec || typeof rec.outlet !== "string") return;
+      var entry = index.byName[normalizeOutletName(rec.outlet)];
+      if (!entry) return;
+      out.push({
+        feedId: entry.feedId,
+        outlet: entry.outlet,
+        rating: entry.rating,
+        agreement: entry.agreement,
+        url: breakdownUrl(entry.feedId),
+      });
+    });
+    return out;
+  }
+
   // The Filters control's values: any lead outlet, or a lead
   // outlet whose rating falls in one band.
   var BIAS_FILTERS = { any: true, left: true, center: true, right: true };
@@ -227,6 +357,11 @@
     coverage: coverage,
     coverageText: coverageText,
     coverageNote: coverageNote,
+    breakdownUrl: breakdownUrl,
+    breakdownUrlFor: breakdownUrlFor,
+    breakdownView: breakdownView,
+    ratedOutlets: ratedOutlets,
+    EVIDENCE_SECTIONS: EVIDENCE_SECTIONS,
     biasFilterName: biasFilterName,
     COVERAGE_MIN_RATED: COVERAGE_MIN_RATED,
   };
