@@ -898,12 +898,23 @@ test("threshold wording matches the rule: at the bar clears it", () => {
   assert.equal(Filters.belowBarCount(atBar, criteria), 0);
 
   // The status line uses the clearing verb, in the exact form the
-  // feed shows it.
+  // feed shows it. Iteration 12 (owner direction 2026-11-30): the
+  // line is the only line under the header now, and it names the
+  // window when the window is a plain span of time: "cleared your
+  // bar this week".
+  assert.equal(Filters.statusLine(13, 3, "this week"),
+    "13 stories cleared your bar this week · about 3 minutes of reading.");
+  assert.equal(Filters.statusLine(1, 1, "today"),
+    "1 story cleared your bar today · about a minute of reading.");
+  assert.equal(Filters.statusLine(2, 0, "this month"),
+    "2 stories cleared your bar this month.");
   assert.equal(Filters.statusLine(13, 3),
-    "13 stories clear your bar · about 3 minutes of reading.");
-  assert.equal(Filters.statusLine(1, 1),
-    "1 story clears your bar · about a minute of reading.");
-  assert.equal(Filters.statusLine(2, 0), "2 stories clear your bar.");
+    "13 stories cleared your bar · about 3 minutes of reading.");
+  assert.equal(Filters.statusWindowWord("24h"), "today");
+  assert.equal(Filters.statusWindowWord("7d"), "this week");
+  assert.equal(Filters.statusWindowWord("30d"), "this month");
+  assert.equal(Filters.statusWindowWord("all"), null);
+  assert.equal(Filters.statusWindowWord("major"), null);
   assert.ok(!Filters.statusLine(13, 3).includes("above"),
     "the status line must not say above: at the bar clears it");
 
@@ -1300,23 +1311,29 @@ test("the funnel line states the latest run from the stats the file carries", ()
   // 150 scored.
   const stats = JSON.parse(
     readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
+  // Iteration 12 (owner ruling 2026-11-30, 6:55 PM): the line
+  // states all three stages in one breath: items read, events
+  // they covered, and how many of those scored at or above the bar.
   assert.equal(
     Filters.funnelLine(stats),
-    "In the latest run, 1,560 items were read and 35 events " +
-      "scored at or above 5.5.");
+    "In the latest run, 1,560 items were read, covering 150 " +
+      "events; 35 of them scored at or above 5.5.");
   // Singular forms agree with their counts.
   assert.equal(
     Filters.funnelLine({
-      default_bar: 5.5, totals: { raw_items: 1, above_bar: 1 },
+      default_bar: 5.5,
+      totals: { raw_items: 1, events_published: 1, above_bar: 1 },
     }),
-    "In the latest run, 1 item was read and 1 event scored at or above 5.5.");
+    "In the latest run, 1 item was read, covering 1 event; " +
+      "1 of them scored at or above 5.5.");
   // Thousands carry their separator; the bar keeps its decimal.
   assert.equal(
     Filters.funnelLine({
-      default_bar: 8, totals: { raw_items: 30125, above_bar: 0 },
+      default_bar: 8,
+      totals: { raw_items: 30125, events_published: 900, above_bar: 0 },
     }),
-    "In the latest run, 30,125 items were read and 0 events " +
-      "scored at or above 8.0.");
+    "In the latest run, 30,125 items were read, covering 900 " +
+      "events; 0 of them scored at or above 8.0.");
 });
 
 test("the funnel line is absent when the stats do not carry its numbers", () => {
@@ -1329,6 +1346,13 @@ test("the funnel line is absent when the stats do not carry its numbers", () => 
   assert.equal(
     Filters.funnelLine({
       default_bar: "5.5", totals: { raw_items: 10, above_bar: 2 },
+    }),
+    null);
+  // The events stage is required now (iteration 12): without the
+  // covered count the line would skip the middle of the funnel.
+  assert.equal(
+    Filters.funnelLine({
+      default_bar: 5.5, totals: { raw_items: 10, above_bar: 2 },
     }),
     null);
 });
@@ -1372,17 +1396,19 @@ test("the completion run line states the run's scale from the stats", () => {
   // (owner ruling, 2026-11-30): 150 events scored, 35 above the bar.
   const stats = JSON.parse(
     readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
+  // Iteration 12 (owner ruling 2026-11-30, 6:55 PM): the same
+  // three stages as the funnel line, in one breath.
   assert.equal(
     Filters.completionRunLine(stats),
-    "In the latest run, 1,560 items were read and 150 events " +
-      "were scored; 35 of them cleared the default bar of 5.5.");
+    "In the latest run, 1,560 items were read, covering 150 " +
+      "events; 35 of them cleared the default bar of 5.5.");
   // Singular forms agree with their counts.
   assert.equal(
     Filters.completionRunLine({
       default_bar: 5.5,
       totals: { raw_items: 1, events_published: 1, above_bar: 1 },
     }),
-    "In the latest run, 1 item was read and 1 event was scored; " +
+    "In the latest run, 1 item was read, covering 1 event; " +
       "1 of them cleared the default bar of 5.5.");
   // The title it rides under is untouched.
   assert.equal(Filters.SILENCE_TITLES["caught-up"], "You are all caught up.");
@@ -1478,4 +1504,180 @@ test("view state parses tolerantly and the deck math holds its ends", () => {
   // The position reads in the reader's terms.
   assert.equal(Filters.cardPositionText(0, 13), "Story 1 of 13");
   assert.equal(Filters.cardPositionText(12, 13), "Story 13 of 13");
+});
+
+test("all time: every age is in scope, and the bar stays the reader's", () => {
+  // Iteration 12 (owner ruling 2026-11-30): a plain All time
+  // timeframe exists alongside the windows. It scopes by age not
+  // at all, so even the oldest sample event is in; the effective
+  // floor is the reader's own bar, never the major preset's 8.0.
+  const out = Filters.filterEvents(SAMPLE, {
+    minScore: 0, domains: [], timeframe: "all", now: NOW,
+  });
+  assert.deepEqual(out.map((e) => e.id).sort(),
+    ["arc-new", "arc-old", "high", "low", "mid"]);
+  assert.equal(
+    Filters.effectiveFloor({ minScore: 5.5, timeframe: "all" }), 5.5);
+  assert.equal(
+    Filters.effectiveFloor({ minScore: 7.5, timeframe: "all" }), 7.5);
+  assert.equal(
+    Filters.effectiveFloor({ minScore: 5.5, timeframe: "major" }), 8.0);
+  // The view names it, the quiet titles cover it, and a stored
+  // All time view restores as itself.
+  assert.equal(Filters.TIMEFRAME_LABELS.all, "All time");
+  assert.equal(Filters.quietDayTitle("all"), "A quiet run.");
+  const restored = Filters.restoreView(
+    { minScore: 8.0, domains: [], timeframe: "all" },
+    { minScore: 5.5, domains: null, timeframe: "7d" },
+    Config);
+  assert.equal(restored.timeframe, "all");
+  assert.equal(restored.minScore, 8.0);
+  // Choosing All time differs from the defaults, so the Filters
+  // control says so.
+  const defaults = {
+    minScore: Config.DEFAULT_MIN_SCORE,
+    timeframe: Filters.DEFAULT_TIMEFRAME,
+    domainTotal: Config.DOMAINS.length,
+  };
+  assert.equal(
+    Filters.filtersControlText(
+      { minScore: 8.0, domains: Config.DOMAINS, timeframe: "all" },
+      defaults),
+    "Filters · set");
+});
+
+test("dismissed ids: parse, add, remove, and the cap", () => {
+  // Iteration 12: the dismissal store is a plain id list, parsed
+  // as strictly as the rest of the reader's state.
+  assert.deepEqual(Filters.parseDismissed(null), []);
+  assert.deepEqual(Filters.parseDismissed("not json"), []);
+  assert.deepEqual(Filters.parseDismissed('{"a":1}'), []);
+  assert.deepEqual(Filters.parseDismissed('["a", 2, "b", "a"]'),
+    ["a", "b"]);
+  let ids = Filters.addDismissedId([], "x");
+  ids = Filters.addDismissedId(ids, "x");
+  assert.deepEqual(ids, ["x"], "adding twice keeps one entry");
+  ids = Filters.addDismissedId(ids, "y");
+  assert.deepEqual(Filters.removeDismissedId(ids, "x"), ["y"]);
+  assert.deepEqual(Filters.removeDismissedId(ids, "gone"), ["x", "y"]);
+  // The cap keeps the most recent dismissals.
+  let many = [];
+  for (let i = 0; i < Filters.DISMISSED_CAP + 5; i++) {
+    many = Filters.addDismissedId(many, "id-" + i);
+  }
+  assert.equal(many.length, Filters.DISMISSED_CAP);
+  assert.equal(many[many.length - 1], "id-" + (Filters.DISMISSED_CAP + 4));
+});
+
+test("saved stories: snapshots, most recent first, one per story", () => {
+  // Iteration 12: saving keeps the whole event record, so the
+  // Saved view can render a story whole after it leaves the feed.
+  const a = { id: "a", headline: "A" };
+  const b = { id: "b", headline: "B" };
+  let stories = Filters.upsertSavedStory([], a);
+  stories = Filters.upsertSavedStory(stories, b);
+  assert.deepEqual(Filters.savedIds(stories), ["b", "a"]);
+  // Saving the same story again refreshes its snapshot and moves
+  // it to the front, never duplicates it.
+  stories = Filters.upsertSavedStory(stories,
+    { id: "a", headline: "A, updated" });
+  assert.deepEqual(Filters.savedIds(stories), ["a", "b"]);
+  assert.equal(stories[0].headline, "A, updated");
+  stories = Filters.removeSavedStory(stories, "a");
+  assert.deepEqual(Filters.savedIds(stories), ["b"]);
+  // Parsing is as strict as the rest of the store: only records
+  // with a string id survive, and junk yields an empty list.
+  assert.deepEqual(Filters.parseSavedStories(null), []);
+  assert.deepEqual(Filters.parseSavedStories("[1, 2]"), []);
+  assert.deepEqual(
+    Filters.savedIds(Filters.parseSavedStories(
+      '[{"id":"x","headline":"X"},{"headline":"no id"}]')),
+    ["x"]);
+});
+
+test("the score histogram: real bands, real heights, the bar placed", () => {
+  // Iteration 12: the Scoring page's histogram geometry is a pure
+  // builder over the run's band counts. Heights are relative to
+  // the tallest band; the bar's position is its score as a share
+  // of the 0 to 10 scale, because the bands are uniform.
+  const stats = JSON.parse(
+    readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
+  const hist = Filters.scoreHistogram(stats, 5.5);
+  assert.equal(hist.bands.length, 10);
+  assert.equal(hist.total, 150);
+  assert.equal(hist.total,
+    hist.bands.reduce((sum, b) => sum + b.count, 0));
+  const tallest = Math.max(...hist.bands.map((b) => b.count));
+  for (const band of hist.bands) {
+    assert.equal(band.heightPct,
+      Math.round((band.count / tallest) * 1000) / 10);
+  }
+  assert.equal(hist.barPct, 55);
+  assert.equal(hist.barAlign, "center");
+  // Edge bars keep their labels inside the chart.
+  assert.equal(Filters.scoreHistogram(stats, 0.5).barAlign, "start");
+  assert.equal(Filters.scoreHistogram(stats, 9.5).barAlign, "end");
+  // The bar is clamped to the scale.
+  assert.equal(Filters.scoreHistogram(stats, 12).bar, 10);
+  assert.equal(Filters.scoreHistogram(stats, -2).bar, 0);
+  // Missing or malformed bands render nothing.
+  assert.equal(Filters.scoreHistogram(null, 5.5), null);
+  assert.equal(Filters.scoreHistogram({}, 5.5), null);
+  assert.equal(Filters.scoreHistogram({ score_bands: [] }, 5.5), null);
+  assert.equal(
+    Filters.scoreHistogram({ score_bands: [{ min: 0, max: 1 }] }, 5.5),
+    null);
+});
+
+test("card actions: Save and Dismiss ride only when handlers are given", () => {
+  // Iteration 12: the non touch form of the two gestures. Feed
+  // cards (list and full) carry the actions row; a card built
+  // without the handlers (the archive) carries none.
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const base = {
+      id: "card-actions-1",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 2, outlet_count: 2, lineage_count: 2,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      sources_differ: null,
+      links: [{ source: "A", url: "https://x.example/1", title: "t" }],
+      primary_link: "https://x.example/1",
+    };
+    const findByClass = (node, cls) => {
+      if ((node.className || "").split(" ").includes(cls)) return node;
+      for (const child of node.children || []) {
+        const hit = findByClass(child, cls);
+        if (hit) return hit;
+      }
+      return null;
+    };
+    const withActions = Cards.eventCard(base, {
+      now: NOW,
+      saved: true,
+      onSave() {},
+      onDismiss() {},
+    });
+    const row = findByClass(withActions, "card-actions");
+    assert.ok(row, "the actions row renders when handlers are given");
+    const save = findByClass(row, "card-action-save");
+    const dismiss = findByClass(row, "card-action-dismiss");
+    assert.ok(save && dismiss, "both actions render");
+    assert.equal(save.textContent, "Saved");
+    assert.equal(save.attributes["aria-pressed"], "true");
+    assert.equal(dismiss.textContent, "Dismiss");
+    const plain = Cards.eventCard(base, { now: NOW });
+    assert.equal(findByClass(plain, "card-actions"), null,
+      "no handlers, no actions row");
+  } finally {
+    delete globalThis.document;
+  }
 });

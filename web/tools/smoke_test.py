@@ -24,30 +24,44 @@ def product_name():
 CHECKS = [
     ("/", ["feed-list", "domain-chips", 'name="timeframe"',
            "filter-toggle", "Filters", "feed-funnel",
-           "view-toggle", "subject-bar"]),
+           "view-toggle", "subject-bar",
+           "data-menu-toggle", "site-menu", "dismiss-bar",
+           'value="all"', "saved.html", "js/intro.js"]),
     ("/index.html", ["arc-drawer", "min-score"]),
-    ("/archive.html", ["archive-list"]),
-    ("/settings.html", ["prefs-form", "rss-link", "noise-floor"]),
+    ("/archive.html", ["archive-list", "site-menu"]),
+    ("/settings.html", ["prefs-form", "rss-link", "noise-floor",
+                        "site-menu", "data-intro-open"]),
+    ("/saved.html", ["saved-list", "saved-empty", "site-menu",
+                     "js/saved.js"]),
     ("/about.html", ["How scoring works", "Scale", "Permanence",
                      "What the feed saw", "feed-stats",
                      "A story clears the bar when its significance "
                      "score is at or above it"]),
     ("/css/styles.css", ["--bg", ":focus-visible", '[data-theme="dark"]',
-                         ".card-headline a::after", "button.tag::after"]),
+                         ".card-headline a::after", "button.tag::after",
+                         ".site-menu", ".card-actions", ".histogram",
+                         ".intro-word"]),
     ("/js/config.js", ["PRODUCT_NAME"]),
     ("/js/filters.js", ["filterEvents", "filtersControlText", "funnelLine",
                         "completionRunLine", "subjectCriteria",
                         "parseViewState", "restoreView",
-                        "initialDigestDomains", "digestDomainsError"]),
+                        "initialDigestDomains", "digestDomainsError",
+                        "parseDismissed", "parseSavedStories",
+                        "scoreHistogram", "statusWindowWord"]),
     ("/js/cards.js", ["eventCard", "formatRelative", "card-seen",
-                      "setCardExpanded", "summary_long"]),
+                      "setCardExpanded", "summary_long",
+                      "attachSwipe", "card-actions", "setSavedState"]),
     ("/js/app.js", ["arc_follows", "filtersControlText", "funnelLine",
                     "completionRunLine", "renderCardView", "restoreView"]),
     ("/js/archive.js", ["ARCHIVE_INDEX_URL"]),
     ("/js/settings.js", ["user_preferences", "digest_cadence",
                          "initialDigestDomains", "digestDomainsError"]),
-    ("/js/chrome.js", ["data-theme"]),
-    ("/js/stats.js", ["STATS_URL", "feed-stats"]),
+    ("/js/chrome.js", ["data-theme", "data-menu-toggle"]),
+    ("/js/stats.js", ["STATS_URL", "feed-stats", "scoreHistogram"]),
+    ("/js/saved.js", ["parseSavedStories", "saved-list"]),
+    ("/js/intro.js", ["Welcome", "significance score", "Swipe right",
+                      "intro_seen"]),
+    ("/sw.js", ["addEventListener"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),
@@ -93,6 +107,21 @@ def main():
     except Exception as e:  # noqa: BLE001
         failures.append(f"manifest: {e}")
         print(f"FAIL /manifest.webmanifest: {e}")
+
+    # Iteration 12: the feed opening carries no manifesto heading;
+    # the header and one status line are all that stand above the
+    # first story.
+    try:
+        _, body = get("/")
+        text = body.decode("utf-8", "replace")
+        assert "What actually happened" not in text, \
+            "the manifesto heading is still on the feed"
+        assert 'class="page-title"' not in text, \
+            "the feed still carries a page title block"
+        print("ok   / (no manifesto heading above the feed)")
+    except Exception as e:  # noqa: BLE001
+        failures.append(f"shell: {e}")
+        print(f"FAIL / shell: {e}")
 
     for logo_path in ("/assets/logo.svg", "/assets/logo-light.svg"):
         try:

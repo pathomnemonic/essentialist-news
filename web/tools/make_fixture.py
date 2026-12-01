@@ -3137,6 +3137,24 @@ def load_feed_list():
         ]
 
 
+def score_bands(events):
+    """The pipeline's band arithmetic, mirrored: the run's scored
+    events counted into one point bands, [0,1) through [9,10], for
+    the Scoring page's distribution histogram (iteration 12)."""
+    counts = [0] * 10
+    for e in events:
+        idx = int(e["composite"])
+        if idx < 0:
+            idx = 0
+        elif idx > 9:
+            idx = 9
+        counts[idx] += 1
+    return [
+        {"min": float(i), "max": float(i + 1), "count": counts[i]}
+        for i in range(10)
+    ]
+
+
 def build_stats(events):
     """The pipeline stats shape, computed from the fixture events the
     same way run.build_stats computes it: an event counts once in each
@@ -3168,6 +3186,7 @@ def build_stats(events):
                 1 for e in events if e["composite"] >= DEFAULT_BAR
             ),
         },
+        "score_bands": score_bands(events),
         "feeds": load_feed_list(),
     }
 

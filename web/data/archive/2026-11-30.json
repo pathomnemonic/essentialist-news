@@ -1,1846 +1,311 @@
 {
  "product": "Essentialist News",
  "date": "2026-11-30",
- "fixture": false,
+ "fixture": true,
  "events": [
   {
-   "id": "6879a92425be3f20",
-   "headline": "Israel approves initial deployment of international stabilization force to Gaza",
-   "consensus_summary": "Israel's cabinet has authorized an initial pilot deployment of an international stabilization force into the Gaza Strip, following months of pressure from the U.S. and a UN-backed board. The multinational force, which includes personnel from countries such as Morocco, has a restricted mandate focused specifically on disarming Hamas, while broader reconstruction remains barred and ongoing hostilities persist.",
-   "summary_long": "Israel's cabinet has authorized an initial pilot deployment of a multinational international stabilization force to enter the Gaza Strip, marking a procedural step in a U.S.-brokered peace plan overseen by a Board of Peace. The initial mission of the incoming foreign troops is strictly limited to disarming Hamas, with the broader Israeli policy continuing to bar major reconstruction and maintaining restrictions on aid access while low-level strikes and active military operations persist. The deployment follows months of diplomatic maneuvering and pressure from international mediators, though significant humanitarian challenges remain as hundreds of thousands of displaced residents face ongoing deprivation in makeshift shelters.",
+   "id": "fixture-13",
+   "headline": "Gene therapy restores hearing in children born with a rare deafness gene",
+   "consensus_summary": "Children born with a rare genetic form of deafness gained functional hearing after a one-time gene therapy, in results clinicians called the strongest evidence yet that the approach works for this condition.",
+   "summary_long": "Children born with a rare genetic form of deafness gained functional hearing after a one-time gene therapy, in results clinicians called the strongest evidence yet that the approach works for this condition. The therapy delivers a working copy of the gene to the inner ear, and the children treated, most of them toddlers, began responding to sound within weeks. Clinical coverage reports 11 of 12 children responding; one outlet counts 10, excluding a child whose follow-up is incomplete. The condition is rare, so the number of children this helps directly is small, but the result is a proof of principle for gene therapy in the inner ear, a site long considered out of reach. How long the effect lasts is not yet known.",
    "sources_differ": [
     {
-     "type": "framing",
-     "text": "Some outlets emphasize the breakthrough of foreign peacekeepers entering Gaza, while others highlight the strict limitations, ongoing military strikes, and exclusion of reconstruction."
+     "type": "fact",
+     "text": "Clinical coverage reports 11 of 12 children responding; one outlet counts 10, excluding a child whose follow-up is incomplete."
     }
    ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 6.1,
+   "scale": 6.5,
+   "permanence": 7.5,
+   "composite": 7.0,
+   "pre_score": 6.7,
    "score_flags": [],
    "summary_kind": "llm",
-   "scored_by": "gemini",
+   "scored_by": "fixture",
    "domains": [
-    "Geopolitics",
-    "Policy & Law"
-   ],
-   "source_count": 7,
-   "outlet_count": 7,
-   "lineage_count": 9,
-   "languages": [
-    "en"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Al Jazeera",
-    "Dawn",
-    "France 24",
-    "South China Morning Post",
-    "The Hill",
-    "The Japan Times",
-    "UN News"
-   ],
-   "links": [
-    {
-     "source": "UN News",
-     "url": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-     "title": "Security Council LIVE: First foreign troops cleared for Gaza as peace plan hangs in the balance",
-     "tier": 1
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss",
-     "title": "Board of Peace officials brief Trump on Gaza stabilization force",
-     "tier": 2
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261130-board-of-peace-officials-brief-trump-as-israel-approves-international-stabilisation-force-in-gaza",
-     "title": "Board of Peace officials brief Trump as Israel approves deployment of foreign peacekeepers to Gaza",
-     "tier": 2
-    },
-    {
-     "source": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/foreign-peacekeepers-gaza-january",
-     "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
-     "tier": 2
-    },
-    {
-     "source": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/trump-board-of-peace-gaza",
-     "title": "Trump meets ‘Board of Peace’ on Gaza as peacekeeping plan inches forward",
-     "tier": 2
-    },
-    {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2048253/peace-force-gets-limited-approval-to-enter-gaza",
-     "title": "Peace force gets ‘limited approval’ to enter Gaza",
-     "tier": 2
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/homenews/6247491-israeli-cabinet-backs-international-forces-initial-gaza-deployment",
-     "title": "Israeli cabinet backs international force’s initial Gaza deployment",
-     "tier": 3
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376349/board-peace-officials-are-briefing-trump-and-un-gaza-developments",
-     "title": "‘Board of Peace’ officials brief Trump and UN on Gaza plan",
-     "tier": 3
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/policy/defense/6249506-trump-peace-plan-gaza-security",
-     "title": "Israel greenlights ‘initial pilot’ of foreign peacekeepers in Gaza",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://news.un.org/feed/view/en/story/2026/11/1168899",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T00:17:02+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-11-30T00:17:02+00:00"
-  },
-  {
-   "id": "012f762319fc701b",
-   "headline": "North Korean Leader Kim Jong-un Departs for State Visit to China",
-   "consensus_summary": "North Korean leader Kim Jong-un has boarded his private train to travel to China for a state visit with Chinese President Xi Jinping. State media from both countries confirmed the upcoming talks, which mark Kim's second trip to China in recent months and his first formal state visit there. The meeting follows a recent U.S.-China summit and precedes upcoming international gatherings, drawing intense regional and international interest regarding potential coordination on diplomacy with Washington and economic cooperation.",
-   "summary_long": "North Korean leader Kim Jong-un departed Pyongyang via private train for a state visit to China at the invitation of President Xi Jinping. Outlets across multiple jurisdictions confirmed the deployment, noting that the diplomatic engagement comes shortly after a major U.S.-China summit in Shenzhen and ahead of the upcoming G20 summit. Analysts and intelligence agencies suggest the talks will likely focus on aligning geopolitical strategies, exploring economic partnerships, and establishing potential preconditions for future diplomatic engagement with the United States. While Beijing and Pyongyang frame the meeting around strengthening bilateral ties, regional observers in Seoul and Washington are monitoring the developments closely to assess impacts on Korean Peninsula security dynamics.",
-   "sources_differ": [
-    {
-     "type": "interpretation",
-     "text": "Some regional analysts view the timing primarily as an effort to coordinate preconditions for renewed Trump-Kim diplomacy, while others emphasize broader economic alignment and geopolitical positioning ahead of the G20."
-    }
-   ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 7.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics"
-   ],
-   "source_count": 22,
-   "outlet_count": 22,
-   "lineage_count": 38,
-   "languages": [
-    "en",
-    "es",
-    "id",
-    "pt",
-    "ro"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "ABC Color",
-    "BBC World",
-    "CNA",
-    "CNN Indonesia",
-    "Deutsche Welle",
-    "Deutsche Welle (Español)",
-    "Digi24",
-    "El País",
-    "El Universal",
-    "Euronews",
-    "Financial Times",
-    "Gestión",
-    "Hong Kong Free Press",
-    "La Nación",
-    "NPR News",
-    "Nikkei Asia",
-    "Poder360",
-    "South China Morning Post",
-    "The Guardian World",
-    "The Japan Times",
-    "Yonhap News",
-    "detikNews"
-   ],
-   "links": [
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261130003753315",
-     "title": "(2nd LD) N. Korea's Kim to visit China 'soon' at Xi's invitation",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261130006800320",
-     "title": "(URGENT) N. Korea's Kim set to head for China later Mon. via train: spy agency",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261130003754315",
-     "title": "(3rd LD) N. Korea's Kim to visit China 'soon' at Xi's invitation",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261130006900315",
-     "title": "N. Korea's Kim calls for training weapons experts, marks air force anniversary",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261130003755315",
-     "title": "(4th LD) N. Korea's Kim to head to China for state visit as early as Mon.",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261130006951315",
-     "title": "(LEAD) N. Korea's Kim calls for training weapons experts, marks air force anniversary",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261130003756315",
-     "title": "(5th LD) N. Korea's Kim to embark on trip to China, starting Monday at earliest",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261201000300315",
-     "title": "N. Korean leader apparently crosses border into China for state visit: report",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261201000600315",
-     "title": "(URGENT) N. Korea's Kim leaves for China via train",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261201000400315",
-     "title": "N.K. leader's China visit may signal Beijing's bid to broker renewed Trump-Kim diplomacy: experts",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261201000351315",
-     "title": "(LEAD) N. Korean leader leaves for China by private train: KCNA",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261201000352315",
-     "title": "(2nd LD) N. Korean leader leaves for China by private train: KCNA",
-     "tier": 1
-    },
-    {
-     "source": "Yonhap News",
-     "url": "https://en.yna.co.kr/view/AEN20261201000353315",
-     "title": "(3rd LD) N. Korean leader expected in Beijing later Tue. for talks with Xi",
-     "tier": 1
-    },
-    {
-     "source": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/politics/international-relations/north-korea-s-kim-jong-un-to-visit-china-soon-at-invitation-of-xi",
-     "title": "North Korea's Kim Jong Un to visit China 'soon' at invitation of Xi",
-     "tier": 2
-    },
-    {
-     "source": "Euronews",
-     "url": "https://www.euronews.com/2026/11/30/north-korean-leader-kim-jong-un-to-visit-china-on-state-visit",
-     "title": "North Korean leader Kim Jong-un to head to China on state visit",
-     "tier": 2
-    },
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/coreea-de-nord/kim-jong-un-si-xi-jinping-se-vor-intalni-pentru-a-doua-oara-in-acest-an-liderul-nord-coreean-va-merge-in-china-4058185",
-     "title": "Kim Jong Un și Xi Jinping se vor întâlni pentru a doua oară în acest an. Liderul nord-coreean va merge în China",
-     "tier": 2
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o?at_medium=RSS&at_campaign=rss",
-     "title": "Will Kim Jong Un's visit to China set up Trump meeting?",
-     "tier": 2
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/en/kim-jong-un-to-make-first-state-visit-to-china-s-xi-jinping-in-bid-to-strengthen-ties/a-80095243?maca=en-rss-en-all-1573-rdf",
-     "title": "Kim Jong Un to make first state visit to China's Xi Jinping in bid to strengthen ties",
-     "tier": 2
-    },
-    {
-     "source": "El País",
-     "url": "https://elpais.com/internacional/2026-11-30/kim-jong-un-viajara-a-china-en-la-primera-visita-de-estado-de-un-lider-norcoreano-en-mas-de-cuatro-decadas.html",
-     "title": "Kim Jong-un viajará a China en la primera visita de Estado de un líder norcoreano en más de cuatro décadas",
-     "tier": 2
-    },
-    {
-     "source": "detikNews",
-     "url": "https://news.detik.com/foto-news/d-8776085/kabar-kim-jong-un-bertemu-xi-jinping-di-tiongkok-jadi-sorotan-di-seoul",
-     "title": "Kabar Kim Jong Un Bertemu Xi Jinping di Tiongkok Jadi Sorotan di Seoul",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
-     "title": "Xi Jinping invites Kim Jong-un to China for state visit",
-     "tier": 2
-    },
-    {
-     "source": "CNN Indonesia",
-     "url": "https://www.cnnindonesia.com/internasional/20261130150758-115-1433262/foto-tiga-hari-kim-jong-un-ke-china-dunia-menanti-pesan-untuk-trump",
-     "title": "FOTO: Tiga Hari Kim Jong Un ke China, Dunia Menanti Pesan untuk Trump",
-     "tier": 2
-    },
-    {
-     "source": "detikNews",
-     "url": "https://news.detik.com/internasional/d-8777427/temui-xi-jinping-kim-jong-un-pergi-ke-china-dengan-kereta-pribadi",
-     "title": "Temui Xi Jinping, Kim Jong Un Pergi ke China dengan Kereta Pribadi",
-     "tier": 2
-    },
-    {
-     "source": "Deutsche Welle (Español)",
-     "url": "https://www.dw.com/es/el-norcoreano-kim-jong-un-viaja-de-pyongyang-a-pekín-para-reunirse-con-el-presidente-chino-xi-jinping/a-80102561?maca=spa-rss-sp-all-1122-rdf",
-     "title": "El norcoreano Kim Jong-un viaja de Pyongyang a Pekín para reunirse con el presidente chino Xi Jinping",
-     "tier": 2
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/11/30/kim-jong-un-parte-hacia-china-para-primera-visita-oficial-de-lider-norcoreano-en-44-anos",
-     "title": "Kim Jong-un parte hacia China para primera visita oficial de líder norcoreano en 44 años",
-     "tier": 2
-    },
-    {
-     "source": "Gestión",
-     "url": "https://gestion.pe/mundo/internacional/kim-jong-un-rumbo-a-china-para-primera-visita-oficial-de-lider-norcoreano-en-44-anos-noticia",
-     "title": "Kim Jong-un rumbo a China para primera visita oficial de líder norcoreano en 44 años",
-     "tier": 2
-    },
-    {
-     "source": "Financial Times",
-     "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706",
-     "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
-     "tier": 2
-    },
-    {
-     "source": "El Universal",
-     "url": "https://www.eluniversal.com.mx/mundo/kim-jong-un-parte-hacia-china-para-su-primera-visita-oficial-en-44-anos-encuentro-con-xi-jinping-busca-estrechar-la-cooperacion",
-     "title": "Kim Jong-un parte hacia China para primera visita oficial de líder norcoreano en 44 años; sostendrá encuentro con Xi Jinping",
-     "tier": 2
-    },
-    {
-     "source": "CNA",
-     "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-1-live-blog-6593571",
-     "title": "CNA Now: Kim Jong Un makes first state visit to China, plus other news as it happens",
-     "tier": 2
-    },
-    {
-     "source": "La Nación",
-     "url": "https://www.lanacion.com.ar/el-mundo/kim-jong-un-partio-rumbo-a-china-para-reencontrarse-por-segunda-vez-en-el-ano-con-xi-jinping-nid30112026",
-     "title": "Kim Jong-un partió rumbo a China para reencontrarse por segunda vez en el año con Xi Jinping",
-     "tier": 2
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-     "title": "North Korea's Kim Jong Un heads to China for state visit",
-     "tier": 2
-    },
-    {
-     "source": "NPR News",
-     "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
-     "title": "North Korea's Kim Jong Un heads to China for first state visit",
-     "tier": 2
-    },
-    {
-     "source": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/01/asia-pacific/politics/kim-jong-un-china-xi-visit",
-     "title": "Kim Jong Un heads to China for state visit at Xi’s invite",
-     "tier": 2
-    },
-    {
-     "source": "CNN Indonesia",
-     "url": "https://www.cnnindonesia.com/internasional/20261201102102-113-1433544/kim-jong-un-naik-kereta-pribadi-berangkat-ke-china-temui-xi-jinping",
-     "title": "Penampakan Kereta Mewah Angkut Kim Jong Un Menuju China",
-     "tier": 2
-    },
-    {
-     "source": "detikNews",
-     "url": "https://news.detik.com/internasional/d-8777677/kim-jong-un-naik-kereta-ke-china-untuk-temui-xi-jinping-bakal-bahas-apa",
-     "title": "Kim Jong Un Naik Kereta ke China untuk Temui Xi Jinping, Bakal Bahas Apa?",
-     "tier": 2
-    },
-    {
-     "source": "CNA",
-     "url": "https://www.channelnewsasia.com/east-asia/kim-jong-un-china-first-state-visit-stakes-6595041",
-     "title": "Kim Jong Un's first state visit to China: What's at stake for Beijing and Pyongyang?",
-     "tier": 2
-    },
-    {
-     "source": "Hong Kong Free Press",
-     "url": "https://hongkongfp.com/2026/11/30/north-korea-leader-to-visit-china-for-second-time-in-months-as-pyongyang-and-beijing-draw-closer",
-     "title": "North Korea leader to visit China for second time in months, as Pyongyang and Beijing draw closer",
-     "tier": 3
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3376313/north-korean-leader-kim-jong-uns-china-trip-linked-xi-trump-summit",
-     "title": "Is North Korean leader Kim Jong-un’s China trip linked to the Xi-Trump summit?",
-     "tier": 3
-    },
-    {
-     "source": "Poder360",
-     "url": "https://www.poder360.com.br/poder-internacional/kim-jong-un-viaja-a-china-em-visita-a-xi-as-vesperas-do-g20",
-     "title": "Kim Jong-un viaja à China em visita a Xi às vésperas do G20",
-     "tier": 3
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/week-asia/politics/article/3376337/south-koreas-dilemma-over-kims-china-trip-peace-hope-or-nuclear-threat",
-     "title": "South Korea’s dilemma over Kim’s China trip: peace hope or nuclear threat?",
-     "tier": 3
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
-     "title": "North Korea’s Kim Jong-un takes overnight train to China for first state visit",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://en.yna.co.kr/view/AEN20261130003753315",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T02:43:00+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-11-30T02:43:00+00:00"
-  },
-  {
-   "id": "7574694100eb7cd4",
-   "headline": "Chilean peso depreciates to historic lows as copper prices tumble and global dollar strengthens",
-   "consensus_summary": "The Chilean peso experienced its sixth consecutive month of losses, with the US dollar closing at 1,035.80 pesos—near daily highs and maintaining levels above 1,000 pesos. The depreciation was driven by a strengthening global dollar index, anticipation of upcoming US Federal Reserve interest rate hikes, and a sharp drop in copper prices, which fell over 16% during the month. Analysts note that these currency pressures reflect broader macroeconomic headwinds impacting commodity-dependent emerging markets.",
-   "summary_long": "The Chilean peso weakened significantly against the US dollar at the close of November, crossing a key psychological threshold to trade above 1,000 pesos per dollar. The depreciation was propelled by a combination of external factors, including a robust global dollar index trading near twenty-month highs and market consensus pricing in additional interest rate hikes by the United States Federal Reserve. Domestically and regionally, the decline was exacerbated by a substantial 16.22% monthly drop in the price of copper—Chile's primary export—marking its largest monthly decline since mid-2022. While foreign exchange markets adjusted to these commodity shocks, currency analysts highlighted that emerging market currencies face sustained downward pressure as global monetary tightening cycles continue to favor dollar-denominated assets.",
-   "sources_differ": null,
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 6.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Macroeconomics"
-   ],
-   "source_count": 12,
-   "outlet_count": 12,
-   "lineage_count": 45,
-   "languages": [
-    "es"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "20minutos",
-    "ABC Color",
-    "BBC Mundo",
-    "EFE Verde",
-    "El Comercio (Perú)",
-    "El Heraldo",
-    "El País",
-    "Gestión",
-    "Infobae",
-    "La Tercera",
-    "Semana",
-    "Ámbito"
-   ],
-   "links": [
-    {
-     "source": "La Tercera",
-     "url": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-30-de-noviembre-de-2026",
-     "title": "El dólar cerró al alza por sexto mes consecutivo, con su mayor salto en ocho meses",
-     "tier": 2
-    },
-    {
-     "source": "El País",
-     "url": "https://elpais.com/mexico/2026-11-30/un-sismo-de-68-sacude-el-sur-de-mexico.html",
-     "title": "Un sismo de magnitud 6,8 sacude Chiapas y dispara la alerta en varias partes de México",
-     "tier": 2
-    },
-    {
-     "source": "Gestión",
-     "url": "https://gestion.pe/mix/respuestas/temblor-en-mexico-hoy-lunes-30-de-noviembre-2026-magnitud-hora-exacta-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-ssn-chiapas-oaxaca-nnda-nnrt-noticia",
-     "title": "Temblor en México hoy, lunes 30 de noviembre 2026: magnitud, hora exacta y dónde fue el epicentro del último sismo vía el SSN",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-en-vivo-gratis-lunes-30-de-noviembre-predicciones-segun-tu-signo-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia",
-     "title": "Horóscopo del lunes 30 de noviembre: predicciones en el amor según tu signo",
-     "tier": 2
-    },
-    {
-     "source": "El Heraldo",
-     "url": "https://www.elheraldo.co/mundo/2026/11/30/sismo-de-magnitud-68-sacudio-este-lunes-el-sur-de-mexico",
-     "title": "Sismo de magnitud 6,8 sacudió este lunes el sur de México",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-lunes-30-noviembre-n6350621",
-     "title": "Dólar blue hoy: a cuánto opera este lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-lunes-30-noviembre-n6350620",
-     "title": "Dólar hoy: a cuánto cotiza este lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "Gestión",
-     "url": "https://gestion.pe/economia/mercados/tipo-de-cambio-dolar-hoy-en-peru-cuanto-esta-el-precio-del-dolar-este-lunes-30-de-noviembre-dolares-a-soles-compra-y-venta-bcrp-noticia",
-     "title": "Dólar en Perú cierra noviembre al alza ¿en cuánto terminó el tipo de cambio?",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-cerro-este-lunes-30-noviembre-n6350905",
-     "title": "Dólar blue hoy: a cuánto cerró este lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El País",
-     "url": "https://elpais.com/sorteos/2026-11-30/la-primitiva-sorteo-del-lunes-30-de-noviembre.html",
-     "title": "La Primitiva: comprobar sorteo del lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/dolar-hoy-y-dolar-blue-hoy-minuto-minuto-cuanto-opera-este-lunes-30-noviembre-n6350641",
-     "title": "Dólar hoy y dólar blue hoy minuto a minuto: a cuánto opera este lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/euro-hoy-y-euro-blue-hoy-cuanto-cotizo-este-lunes-30-noviembre-n6350979",
-     "title": "Euro hoy y Euro blue hoy: a cuánto cotizó este lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/real-blue-cuanto-opero-este-lunes-30-noviembre-n6350981",
-     "title": "Real blue: a cuánto operó este lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/economia/peru/precio-del-dolar-moneda-cierra-este-lunes-30-de-noviembre-en-s347-l-cotizacion-del-dolar-l-dolar-l-ultimas-noticia",
-     "title": "Precio del dólar: moneda cierra este lunes 30 de noviembre en S/3,47",
-     "tier": 2
-    },
-    {
-     "source": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o?at_medium=RSS&at_campaign=rss",
-     "title": "Un terremoto de magnitud 6,8 sacude el sur de México y se siente en la capital",
-     "tier": 2
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/politica/2026/11/30/pedro-alliana-su-agenda-oficial-para-el-dia-01-de-diciembre",
-     "title": "Pedro Alliana: su agenda oficial para el día 01 de diciembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-29-y-30-de-noviembre-2026-epicentro-hora-exacta-y-magnitud-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia",
-     "title": "Temblor en California EN VIVO hoy, 30 de noviembre 2026 - epicentro, hora exacta y magnitud del último sismo vía el USGS",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-2026-a-cuanto-esta-el-dolar-este-lunes-30-de-noviembre-tipo-de-cambio-segun-el-bcrp-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia",
-     "title": "Precio del dólar en Perú: cuál fue el tipo de cambio del lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/informacion-general/quiniela-hoy-vivo-resultados-la-nacional-y-provincial-lunes-30-noviembre-n6350656",
-     "title": "Quiniela de hoy, en vivo: resultados de la Nacional y Provincial lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/venezuela/tasa-de-dolar-bcv-hoy-tipo-de-cambio-en-venezuela-dolares-a-bolivares-dolartoday-bitcoin-tdpe-noticia",
-     "title": "Precio del dólar BCV hoy, lunes 30 de noviembre: ¿cuál es su valor en Venezuela?",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia",
-     "title": "Temblor en México: sismos reportados el lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-magnitud-intensidad-y-epicentro-del-ultimo-sismo-reportado-el-29-y-30-de-noviembre-de-2026-segun-el-sgc-servicio-geologico-colombiano-choco-lbposting-noticia",
-     "title": "Temblor en Colombia: sismos reportados el lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-hoy-en-venezuela-ultimos-sismos-del-29-y-30-de-noviembre-hora-epicentro-y-magnitud-segun-reporte-del-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia",
-     "title": "Temblor en Venezuela: sismos reportados el lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/peru/consulta-temblor-de-hoy-en-peru-en-vivo-reportes-del-igp-lugar-hora-y-magnitud-tdpe-noticia",
-     "title": "Temblor en Perú hoy, lunes 30 de noviembre: epicentro, hora y magnitud del sismo",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-ultimos-sismos-1-y-2-de-diciembre-hora-exacta-epicentro-y-magnitud-segun-reporte-del-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia",
-     "title": "Temblor en Colombia: sismos recientes reportados por el SGC",
-     "tier": 2
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/mexico/2026/11/30/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-30-de-noviembre",
-     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy 30 de noviembre: cierran la México-Cuernavaca",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-martes-1-diciembre-n6351049",
-     "title": "Dólar hoy: a cuánto cotiza este martes 1 de diciembre",
-     "tier": 2
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-martes-1-diciembre-n6351050",
-     "title": "Dólar blue hoy: a cuánto opera este martes 1 de diciembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-ultimos-sismos-1-y-2-de-diciembre-2026-hora-exacta-epicentro-y-magnitud-segun-reporte-del-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia",
-     "title": "Temblor en México: sismos recientes reportados por el SSN",
-     "tier": 2
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/mexico/2026/12/01/resultados-del-chispazo-numeros-ganadores-del-sorteo-de-hoy-30-de-noviembre",
-     "title": "Resultados del Chispazo: números ganadores del sorteo de hoy 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/mexico/2026/11/30/temblor-hoy-en-mexico-noticias-actividad-sismica-30-de-noviembre-de-2026",
-     "title": "Temblor hoy 30 de noviembre en México: sismo de 6.8 se percibe en 124 municipios de Chiapas y deja cuatro lesionados",
-     "tier": 2
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/01/resultado-sinuano-noche-hoy-30-de-noviembre",
-     "title": "Resultado Sinuano Noche hoy 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-29-y-30-de-noviembre-hora-exacta-epicentro-y-magnitud-segun-el-csn-centro-sismologico-nacional-socaire-ollague-lbposting-noticia",
-     "title": "Temblor en Chile del lunes 30 de noviembre: ver reporte de epicentro según el CSN",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/temblor-hoy-en-peru-en-vivo-ultimos-sismos-29-y-30-de-noviembre-2026-hora-epicentro-y-magnitud-segun-el-igp-instituto-geofisico-del-peru-lima-junin-pasco-lbposting-noticia",
-     "title": "Temblor en Perú del lunes 30 de noviembre: ver reporte de epicentro según el IGP",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/luces/vida-social/horoscopo-de-hoy-en-vivo-gratis-martes-1-de-diciembre-predicciones-segun-tu-signo-aries-tauro-geminis-cancer-leo-virgo-libra-escorpio-sagitario-capricornio-acuario-piscis-lbposting-noticia",
-     "title": "Horóscopo del martes 1 diciembre: predicciones en el amor y trabajo según tu signo",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-1-y-2-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-ssn-microsismo-cdmx-nnda-nnrt-noticia",
-     "title": "Temblor en México EN VIVO hoy, 1 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía SSN",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-1-y-2-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia",
-     "title": "Temblor en EE.UU. EN VIVO hoy, 1 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS",
-     "tier": 2
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/horoscopo/2026/12/01/horoscopo-de-hoy-dia-martes-01-de-diciembre-para-todos-los-signos",
-     "title": "Horóscopo de hoy: día martes 01 de diciembre para todos los signos",
-     "tier": 2
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/mexico/2026/12/01/donde-ver-el-tris-en-vivo-y-la-lista-de-ganadores-de-hoy-30-de-noviembre",
-     "title": "Dónde ver el Tris en vivo y la lista de ganadores de hoy 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/colombia/loteria-sinuano-en-vivo-hoy-ultimos-resultados-y-ganadores-sinuano-dia-y-noche-tdpe-noticia",
-     "title": "Lotería Sinuano EN VIVO: Últimos resultados de hoy, lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-1-y-2-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia",
-     "title": "Temblor en Colombia EN VIVO hoy, 1 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SGC",
-     "tier": 2
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/01/resultado-super-astro-luna-hoy-numero-ganador-del-lunes-30-de-noviembre",
-     "title": "Resultado Super Astro Luna HOY: número ganador del lunes 30 de noviembre",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-1-y-2-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-nnda-nnrt-noticia",
-     "title": "Temblor en Chile EN VIVO hoy, 1 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-2026-a-cuanto-esta-el-dolar-este-martes-1-de-diciembre-tipo-de-cambio-segun-el-bcrp-tasa-cotizacion-compra-y-venta-segun-bcrp-dolares-a-soles-sbs-ocona-lbposting-noticia",
-     "title": "Precio del dólar en Perú: consulta la cotización en compra y venta del martes 1 de diciembre",
-     "tier": 2
-    },
-    {
-     "source": "EFE Verde",
-     "url": "https://efeverde.com/seismo-sur-de-mexico",
-     "title": "Un seísmo de magnitud 6,8 sacude el sur de México",
-     "tier": 3
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/loterias/articulo/loteria-chontico-dia-y-noche-resultados-de-ambas-ediciones-este-lunes-30-de-noviembre-de-2026/202658",
-     "title": "Lotería Chontico Día y Noche: resultados de ambas ediciones este lunes 30 de noviembre de 2026",
-     "tier": 3
-    },
-    {
-     "source": "20minutos",
-     "url": "https://www.20minutos.es/gente/tu-horoscopo-diario-martes-1-diciembre-2026_7067881_0.html",
-     "title": "Consulta tu horóscopo de este martes 1 de diciembre de 2026",
-     "tier": 3
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/loterias/articulo/super-astro-sol-estos-son-los-numeros-ganadores-del-30-de-noviembre-de-2026/202635",
-     "title": "Super Astro Sol: estos son los números ganadores del 30 de noviembre de 2026",
-     "tier": 3
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/gente/articulo/horoscopo-y-numeros-de-la-suerte-de-walter-mercado-del-martes-1-de-diciembre-para-los-12-signos-del-zodiaco/202620",
-     "title": "Horóscopo y números de la suerte de Walter Mercado del martes 1 de diciembre para los 12 signos del zodiaco",
-     "tier": 3
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/loterias/articulo/cayo-el-premio-mayor-conozca-el-numero-ganador-de-la-loteria-de-cundinamarca-del-30-de-noviembre/202644",
-     "title": "Cayó el premio mayor: conozca el número ganador de la Lotería de Cundinamarca del 30 de noviembre",
-     "tier": 3
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/loterias/articulo/loteria-del-tolima-resultados-de-este-lunes-30-de-noviembre-de-2026/202636",
-     "title": "Lotería del Tolima: resultados de este lunes, 30 de noviembre de 2026",
-     "tier": 3
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/loterias/articulo/resultado-del-super-astro-luna-del-lunes-30-de-noviembre-de-2026-fue-ganador/202622",
-     "title": "Resultado del Super Astro Luna del lunes 30 de noviembre de 2026: ¿Fue ganador?",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://www.latercera.com/pulso/noticia/el-valor-del-dolar-en-chile-el-30-de-noviembre-de-2026",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T13:51:05+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-11-30T13:51:05+00:00"
-  },
-  {
-   "id": "aa6602798e421cb2",
-   "headline": "Anthropic delays model training and proposes safety limits on AI self-improvement",
-   "consensus_summary": "Artificial intelligence lab Anthropic has announced a proactive delay to the pre-training of its next frontier model and introduced a temporary waiting period before using newly trained models to accelerate further research. Chief Executive Officer Dario Amodei published an essay outlining five legislative principles focused on mitigating risks from recursive self-improvement, positioning the company's internal delays alongside a push for formal government regulation.",
-   "summary_long": "Artificial intelligence developer Anthropic has implemented a series of self-imposed operational delays aimed at addressing safety risks related to autonomous capability growth. Chief Executive Officer Dario Amodei announced that the company is pushing back the pre-training schedule for its upcoming frontier model by at least six weeks and instituting a 14-day waiting period during which newly trained advanced models will not be utilized to accelerate subsequent research. The measures are designed to serve as a tactical speed limit against recursive self-improvement, a process wherein advanced systems enhance their own engineering capabilities. Alongside these operational changes, Amodei published a policy framework intended to guide federal legislation for the sector. While independent outlets generally concur on the operational delays and the regulatory proposals, coverage diverges slightly on the broader implications: some reports emphasize the technical risk mitigation of self-improvement, whereas others focus on the competitive dynamics and lobbying efforts surrounding proposed statutory guardrails.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize internal safety protocols and technical guardrails, while others highlight corporate lobbying strategies and draft legislation."
-    }
-   ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 5.3,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology",
-    "Policy & Law"
-   ],
-   "source_count": 7,
-   "outlet_count": 7,
-   "lineage_count": 7,
-   "languages": [
-    "en"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Al Jazeera",
-    "Ars Technica",
-    "CNBC Top News",
-    "Dawn",
-    "Financial Times",
-    "TechCrunch",
-    "The Hill"
-   ],
-   "links": [
-    {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2048135/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself",
-     "title": "Anthropic CEO Amodei outlines plan to put 'speed limit' on AI improving itself",
-     "tier": 2
-    },
-    {
-     "source": "Financial Times",
-     "url": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1",
-     "title": "Anthropic delays next model to improve safety",
-     "tier": 2
-    },
-    {
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
-     "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-     "tier": 2
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss",
-     "title": "Anthropic delays AI model release to focus on safer technology",
-     "tier": 2
-    },
-    {
-     "source": "CNBC Top News",
-     "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-     "tier": 2
-    },
-    {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
-     "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
-     "tier": 3
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules",
-     "title": "Anthropic CEO outlines 5 principles for AI legislation",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://www.dawn.com/news/2048135/anthropic-ceo-amodei-outlines-plan-to-put-speed-limit-on-ai-improving-itself",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T14:13:21+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-11-30T14:13:21+00:00"
-  },
-  {
-   "id": "96ee98614de1f387",
-   "headline": "Estonia closes land border with Russia following sabotage incidents",
-   "consensus_summary": "Estonia has officially closed all of its land border crossings with Russia for an initial period of six months, severing one of the few remaining overland travel routes between the European Union and Russia. The decision by the Estonian government follows an investigated sabotage attempt directed at an Estonian defense manufacturing company, which authorities attribute to Russian intelligence. Ukrainian officials have publicly endorsed the move, urging other European nations to adopt similar restrictive measures.",
-   "summary_long": "Estonia has shut down its remaining land border crossings with Russia for at least six months, citing national security concerns stemming from recent aggressive acts and a thwarted sabotage attempt against a domestic defense technology firm. The closure eliminates a key transit corridor between Russia and the European Union, impacting families and cross-border travelers while prompting diplomatic friction. Estonian leadership maintains that the border will remain sealed until the regional security environment improves. Meanwhile, Ukrainian foreign ministry officials have voiced strong support for Tallinn's actions, calling on broader European alignment against alleged Russian sabotage campaigns. While framed by Estonia as an emergency protective measure, the prolonged disruption underscores the deepening physical and logistical separation between Russia and Western states.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize the humanitarian impact on families, while others focus primarily on geopolitical tensions and the response to alleged Russian sabotage."
-    }
-   ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 5.4,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Policy & Law"
-   ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 8,
-   "languages": [
-    "en"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Al Jazeera",
-    "BBC World",
-    "Deutsche Welle",
-    "Meduza (English)",
-    "South China Morning Post",
-    "Ukrainska Pravda (English)"
-   ],
-   "links": [
-    {
-     "source": "Ukrainska Pravda (English)",
-     "url": "https://www.pravda.com.ua/eng/news/2026/11/30/8065405",
-     "title": "Ukrainian foreign minister urges European countries to follow Estonia's example and take decisive action against Russia",
-     "tier": 2
-    },
-    {
-     "source": "Meduza (English)",
-     "url": "https://meduza.io/en/news/2026/11/30/estonia-shuts-its-border-with-russia-closing-moscow-s-main-overland-route-to-europe",
-     "title": "Estonia officially shuts its border with Russia, closing the main overland route between Moscow and Europe",
-     "tier": 2
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-rdf",
-     "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
-     "tier": 2
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-     "title": "Estonia's border shutdown with Russia poses dilemma for families",
-     "tier": 2
-    },
-    {
-     "source": "Meduza (English)",
-     "url": "https://meduza.io/en/feature/2026/12/01/estonia-s-border-crossings-with-russia-sit-nearly-empty-on-their-final-day-after-people-waited-in-line-for-a-day-or-more-last-week",
-     "title": "Estonia’s border crossings with Russia sit nearly empty on their final day after people waited in line for a day or more last week",
-     "tier": 2
-    },
-    {
-     "source": "Meduza (English)",
-     "url": "https://meduza.io/en/feature/2026/12/01/estonia-has-closed-its-land-border-with-russia-for-at-least-six-months-photos-capture-the-scene-at-crossings-before-they-closed",
-     "title": "Estonia has closed its land border with Russia for at least six months. Photos capture the scene at crossings before they closed.",
-     "tier": 2
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss",
-     "title": "Estonia shuts its border with Russia",
-     "tier": 2
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376346/estonia-prepares-shut-russia-border-amid-ukraine-war-tensions",
-     "title": "Estonia closes Russia border over Ukraine war, alleged sabotage",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://www.pravda.com.ua/eng/news/2026/11/30/8065405",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T17:45:15+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-11-30T17:45:15+00:00"
-  },
-  {
-   "id": "7098531c950c192a",
-   "headline": "Anthropic publishes research detailing theoretical vulnerabilities in post-quantum lattice cryptography",
-   "consensus_summary": "AI company Anthropic has released theoretical research demonstrating a mathematical approach that targets lattice-based cryptography, a family of security protocols designed to protect data against future quantum computers. Multiple outlets and cryptographic experts confirmed that while the findings highlight unexpected vulnerabilities in certain post-quantum algorithms, the attack method is purely theoretical and has no immediate practical impact on current internet security or existing cryptographic standards.",
-   "summary_long": "Anthropic has released a set of theoretical research papers demonstrating a mathematical approach targeting lattice-based cryptography, a foundational component of proposed post-quantum security frameworks. The findings, which initially circulated as rumors before official publication, examine mathematical hardness assumptions underlying protocols like ML-KEM and ML-DSA. Independent cryptographers and security experts emphasized that the research does not threaten current encryption methods such as RSA or elliptic curve cryptography, nor does it pose an immediate risk to data security since practical code-breaking quantum computers do not yet exist. The discovery serves as a cautionary signal regarding the security margins of post-quantum standards, prompting recommendations for continued cryptographic agility and hybrid defense strategies rather than immediate panic.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets initially emphasized alarmist fears of an imminent encryption breakdown, while others immediately stressed the theoretical and impractical nature of the findings."
-    }
-   ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 5.5,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology",
     "Science & Medicine"
    ],
-   "source_count": 8,
-   "outlet_count": 8,
-   "lineage_count": 8,
-   "languages": [
-    "en"
-   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "ABC News Australia",
-    "Al Jazeera",
-    "Financial Times",
-    "Hacker News",
-    "NPR News",
-    "New Scientist",
-    "The Guardian Technology",
-    "Wired"
+    "Nature",
+    "STAT",
+    "BBC News"
    ],
    "links": [
     {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research",
-     "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-     "tier": 2
-    },
-    {
-     "source": "NPR News",
-     "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
-     "title": "Anthropic has found a theoretical way to crack advanced encryption",
-     "tier": 2
-    },
-    {
-     "source": "New Scientist",
-     "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
-     "title": "AI threat to cryptography revealed as massively impractical",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
-     "title": "Anthropic says it has cracked form of advanced data protection encryption",
-     "tier": 2
-    },
-    {
-     "source": "Financial Times",
-     "url": "https://www.ft.com/content/525a1f3d-6348-4b15-8f0f-d36919c108e7?syn-25a6b1a6=1",
-     "title": "Anthropic discovers theoretical way to solve complex maths used in encryption",
-     "tier": 2
-    },
-    {
-     "source": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-01/anthropic-found-way-to-crack-encryption-that-protects-internet/107446598",
-     "title": "Anthropic says AI could crack encryption protecting the internet",
-     "tier": 2
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/1/anthropic-unveils-algorithm-that-could-theoretically-break-post-quantum-enc?traffic_source=rss",
-     "title": "Anthropic unveils method to theoretically break post-quantum encryption",
-     "tier": 2
-    },
-    {
-     "source": "Hacker News",
-     "url": "https://blog.cloudflare.com/pq-is-still-safe",
-     "title": "Post-quantum cryptography is still safe",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T18:02:03+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-11-30T18:02:03+00:00"
-  },
-  {
-   "id": "87d2015bd5e04af3",
-   "headline": "French appeals court upholds former President Sarkozy's conviction over Libyan campaign funds",
-   "consensus_summary": "A Paris appeals court has upheld the criminal conspiracy conviction and five-year prison sentence of former French President Nicolas Sarkozy for seeking illegal campaign financing from the late Libyan leader Muammar Gaddafi during his 2007 presidential run. Sarkozy, who denies wrongdoing, remains free pending a final appeal to France's highest court, the Court of Cassation.",
-   "summary_long": "A Paris appeals court has upheld the criminal conspiracy conviction and five-year prison sentence of former French President Nicolas Sarkozy for attempting to secure illegal campaign financing from late Libyan dictator Muammar Gaddafi during the 2007 presidential election. The court ruled that Sarkozy played a decisive role in the scheme, marking an unprecedented legal chapter for a former leader of the Fifth Republic. Although the initial lower court ruling last year briefly sent Sarkozy to prison before his release pending appeal, the latest ruling does not include an immediate incarceration order. Sarkozy's defense team announced plans to contest the decision in France's highest court, the Court of Cassation, meaning the sentence will not be enforced until that final review concludes. The former president also faces additional legal challenges, including an upcoming trial related to alleged witness tampering in the same Libyan financing case.",
-   "sources_differ": null,
-   "scale": 4.0,
-   "permanence": 5.0,
-   "composite": 4.5,
-   "pre_score": 6.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 9,
-   "languages": [
-    "en",
-    "tr"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "BBC World",
-    "Dawn",
-    "Deutsche Welle",
-    "France 24",
-    "Hürriyet",
-    "South China Morning Post"
-   ],
-   "links": [
-    {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing",
-     "title": "French court upholds former French president Sarkozy's jail term over Libya financing",
-     "tier": 2
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/en/france-appeals-court-upholds-sarkozy-s-5-year-conspiracy-jail-term/a-80098612?maca=en-rss-en-all-1573-rdf",
-     "title": "France: Appeals court upholds Sarkozy's 5-year conspiracy jail term",
-     "tier": 2
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
-     "title": "Court rejects Sarkozy appeal in Libya campaign financing case",
-     "tier": 2
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261130-paris-appeals-court-sentences-sarkozy-to-five-years-in-jail",
-     "title": "Paris appeals court sentences Sarkozy to five years in jail",
-     "tier": 2
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/france/20261130-former-french-president-sarkozy-loses-appeal-against-conspiracy-conviction-will-go-to-top-court",
-     "title": "Former French president Sarkozy loses appeal against conspiracy conviction, will go to top court",
-     "tier": 2
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261130-sarkozy-guilty-of-criminal-conspiracy-what-does-ruling-mean-for-former-french-president",
-     "title": "Sarkozy guilty of criminal conspiracy: What does ruling mean for former French president?",
-     "tier": 2
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/sarkozy-not-remorseful-after-sentence-upheld-uta-772-victims-association-president-says",
-     "title": "Sarkozy 'not remorseful' after sentence upheld, UTA 772 victims' association president says",
-     "tier": 2
-    },
-    {
-     "source": "Hürriyet",
-     "url": "https://www.hurriyet.com.tr/yazarlar/hande-firat/libya-artik-sadece-libya-degil-43396785",
-     "title": "Libya artık sadece Libya değil",
-     "tier": 2
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3376319/former-french-president-sarkozy-could-return-jail-over-alleged-libya-deal",
-     "title": "French court upholds Sarkozy’s 5-year sentence over Libya financing",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://www.dawn.com/news/2048139/french-court-upholds-former-french-president-sarkozys-jail-term-over-libya-financing",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T12:05:05+00:00",
-     "scale": 4.0,
-     "permanence": 5.0,
-     "composite": 4.5
-    }
-   ],
-   "event_date": "2026-11-30T12:05:05+00:00"
-  },
-  {
-   "id": "08e4d1882a24f489",
-   "headline": "Ecuadorian ruling party secures wins in regional and local elections",
-   "consensus_summary": "Ecuador held local and regional elections to renew municipal councils, prefectures, and other local bodies amidst states of exception in eight provinces and the impact of the El Niño phenomenon. Preliminary results indicate that the ruling party, Acción Democrática Nacional (ADN), achieved significant victories, winning several key provincial prefectures. Following the vote, regional leaders offered congratulations to President Daniel Noboa, highlighting the outcome as a demonstration of popular backing for the administration's stability and security agenda.",
-   "summary_long": "Ecuadorian voters participated in regional and local elections to select municipal authorities, parish boards, and provincial prefects. The electoral process took place across the country despite localized logistical challenges, states of exception spanning eight provinces, and weather disruptions linked to El Niño. The ruling Acción Democrática Nacional (ADN) movement performed strongly, securing victories in multiple provincial prefectures. International and regional figures quickly acknowledged the results, framing the outcome as an endorsement of President Daniel Noboa's governance and security initiatives. The local elections serve as an important mid-term indicator of political alignment within the Andean nation as the administration continues to navigate persistent domestic security and economic pressures.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize the procedural hurdles and states of exception during the vote, while others focus primarily on the political victory of the ruling party."
-    }
-   ],
-   "scale": 4.0,
-   "permanence": 4.5,
-   "composite": 4.2,
-   "pre_score": 5.2,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law",
-    "Geopolitics"
-   ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 7,
-   "languages": [
-    "es"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "ABC Color",
-    "El Comercio (Ecuador)",
-    "El Comercio (Perú)",
-    "El Heraldo",
-    "La Jornada",
-    "Semana"
-   ],
-   "links": [
-    {
-     "source": "La Jornada",
-     "url": "https://www.jornada.com.mx/2026/11/30/mundo/024n1mun?partner=rss",
-     "title": "Candidatos de Daniel Noboa en Ecuador sufren dura derrota",
-     "tier": 2
-    },
-    {
-     "source": "El Heraldo",
-     "url": "https://www.elheraldo.co/mundo/2026/11/30/vivimos-en-una-democracia-plena-daniel-noboa-tras-los-comicios-locales-en-ecuador",
-     "title": "“Vivimos en una democracia plena”: Daniel Noboa tras los comicios locales en Ecuador",
-     "tier": 2
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/11/30/de-la-espriella-felicita-a-noboa-por-triunfo-del-oficialismo-en-las-regionales-de-ecuador",
-     "title": "De la Espriella felicita a Noboa por triunfo del oficialismo en las regionales de Ecuador",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Ecuador)",
-     "url": "https://www.elcomercio.com/elecciones/de-la-espriella-felicita-noboa-triunfo-elecciones-de-ecuador-2026",
-     "title": "De la Espriella felicita a Noboa por triunfo en las elecciones de Ecuador",
-     "tier": 2
-    },
-    {
-     "source": "El Heraldo",
-     "url": "https://www.elheraldo.co/colombia/2026/12/01/de-la-espriella-felicita-a-noboa-por-triunfo-del-oficialismo-en-las-elecciones-regionales-de-ecuador",
-     "title": "De la Espriella felicita a Noboa por triunfo del oficialismo en las elecciones regionales de Ecuador",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mundo/latinoamerica/elecciones-en-ecuador-abelardo-de-la-espriella-felicita-a-daniel-noboa-por-triunfo-del-oficialismo-en-las-regionales-accion-democratica-nacional-adn-ultimas-noticia",
-     "title": "De la Espriella felicita a Noboa por triunfo del oficialismo en las regionales de Ecuador",
-     "tier": 2
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/politica/articulo/de-la-espriella-envio-mensaje-a-daniel-noboa-por-resultados-electorales-en-ecuador-cuente-con-mi-gobierno/202647",
-     "title": "De La Espriella envió mensaje a Daniel Noboa por resultados electorales en Ecuador: “Cuente con mi Gobierno”",
-     "tier": 3
-    }
-   ],
-   "primary_link": "https://www.jornada.com.mx/2026/11/30/mundo/024n1mun?partner=rss",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T08:35:58+00:00",
-     "scale": 4.0,
-     "permanence": 4.5,
-     "composite": 4.2
-    }
-   ],
-   "event_date": "2026-11-30T08:35:58+00:00"
-  },
-  {
-   "id": "986f5ff7b55300c8",
-   "headline": "Global oil prices drop sharply in November amid steady Middle East supply and US rate hike expectations",
-   "consensus_summary": "Oil prices experienced significant monthly declines in November, with Brent crude falling roughly 19% and US crude dropping about 21%, despite ongoing military tensions in the Middle East. The downturn was driven by consistent regional export flows, declining US strategic petroleum reserves, and strengthening expectations of a US Federal Reserve interest rate increase. Concurrently, gold prices retreated for a third consecutive month under pressure from higher yield alternatives, while the US dollar climbed to a 20-month high.",
-   "summary_long": "Global oil markets registered their first monthly losses since June as Brent crude fell approximately 19% and West Texas Intermediate dropped about 21% through November. Despite ongoing military conflicts in the Middle East and concerns over energy infrastructure, actual crude exports from the region remained steady, counterbalancing earlier supply fears that had pushed prices above $110 per barrel in October. This downward pressure coincided with a stronger US dollar, which reached a 20-month high driven by robust tech sector equities and market pricing that fully anticipates an upcoming Federal Reserve interest rate hike. Meanwhile, gold prices continued a multi-month slide, losing over 30% from earlier yearly peaks as higher borrowing costs increased the opportunity cost of holding non-yielding assets, though central bank accumulation and geopolitical uncertainty sustained long-term supportive forecasts.",
-   "sources_differ": null,
-   "scale": 5.0,
-   "permanence": 2.5,
-   "composite": 3.8,
-   "pre_score": 7.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Macroeconomics"
-   ],
-   "source_count": 24,
-   "outlet_count": 24,
-   "lineage_count": 1,
-   "languages": [
-    "ar"
-   ],
-   "single_source": true,
-   "early_developing": false,
-   "sources": [
-    "Aaj Tak",
-    "Al Jazeera (Arabic)",
-    "Amar Ujala",
-    "BBC Arabic",
-    "BBC Bangla",
-    "BBC Chinese",
-    "BBC Hindi",
-    "BBC Persian",
-    "BBC Russian",
-    "BBC Urdu",
-    "CNN Arabic",
-    "Deutsche Welle (Arabic)",
-    "Habr",
-    "Independent Arabia",
-    "Lianhe Zaobao",
-    "Meduza",
-    "NHK News",
-    "Naftemporiki",
-    "Prothom Alo",
-    "Sky News Arabia",
-    "The Asahi Shimbun",
-    "To Vima",
-    "Ukrainska Pravda",
-    "Yonhap News (Korean)"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera (Arabic)",
-     "url": "https://www.aljazeera.net/ebusiness/2026/12/1/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%88%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9%d8%a7%d9%86-%d9%88%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%b9%d9%86%d8%af?traffic_source=rss",
-     "title": "النفط والذهب يتراجعان والدولار عند أعلى مستوى في 20 شهرا",
-     "tier": 1
-    }
-   ],
-   "primary_link": "https://www.aljazeera.net/ebusiness/2026/12/1/%d8%a7%d9%84%d9%86%d9%81%d8%b7-%d9%88%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d9%8a%d8%aa%d8%b1%d8%a7%d8%ac%d8%b9%d8%a7%d9%86-%d9%88%d8%a7%d9%84%d8%af%d9%88%d9%84%d8%a7%d8%b1-%d8%b9%d9%86%d8%af?traffic_source=rss",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T18:25:22+00:00",
-     "scale": 5.0,
-     "permanence": 2.5,
-     "composite": 3.8
-    }
-   ],
-   "event_date": "2026-11-30T18:25:22+00:00"
-  },
-  {
-   "id": "2953cd72f9f3b39c",
-   "headline": "Argentina denounces unauthorized flight to Falkland Islands and announces legal action",
-   "consensus_summary": "The Argentine government has filed a criminal complaint and announced administrative sanctions following the detection of an unauthorized aircraft flying between Punta Arenas, Chile, and the Falkland Islands (Malvinas). According to the administration of President Javier Milei, the flight proceeded without an approved flight plan or communication with Argentine air traffic control, which lost radar contact during the journey. The incident unfolds amid bilateral discussions between Chile and Argentina regarding the prospective reactivation of commercial air routes to the archipelago.",
-   "summary_long": "The Argentine government announced legal and administrative actions following an unauthorized flight from Punta Arenas, Chile, to the Falkland Islands. According to an official statement from the presidency, the aircraft completed the route without an accepted flight plan or communication with Argentine aeronautical authorities, causing air traffic control to lose radar visibility. In response, the administration initiated criminal complaints and sanctions, reiterating its stance that any commercial or private flights utilizing the islands must obtain prior authorization from Buenos Aires. This event follows a similar enforcement action taken in September against a British-registered company operating in the same airspace. Meanwhile, diplomatic channels between Argentina and Chile are simultaneously attempting to establish bilateral protocols to navigate tensions surrounding the contentious commercial air routes without escalating regional friction.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Argentine outlets emphasize the sovereignty defense and legal measures, while Chilean reports focus on the bilateral diplomatic friction and the ongoing investigation by Chile's Chancellery."
-    }
-   ],
-   "scale": 2.5,
-   "permanence": 2.5,
-   "composite": 2.5,
-   "pre_score": 5.2,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Policy & Law"
-   ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 8,
-   "languages": [
-    "es"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "ABC Color",
-    "El Heraldo",
-    "El Universal",
-    "La Nación",
-    "La Tercera",
-    "Ámbito"
-   ],
-   "links": [
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/politica/el-gobierno-denuncio-la-violacion-del-espacio-aereo-las-islas-malvinas-y-presentara-una-denuncia-penal-n6350973",
-     "title": "El Gobierno denunció la violación del espacio áereo de las islas Malvinas y presentará una denuncia penal",
-     "tier": 2
-    },
-    {
-     "source": "El Universal",
-     "url": "https://www.eluniversal.com.mx/mundo/argentina-detecta-vuelo-no-autorizado-en-la-ruta-punta-arenas-islas-malvinas-anuncia-sanciones-y-denuncia-penal",
-     "title": "Argentina detecta vuelo no autorizado en la ruta Punta Arenas-Islas Malvinas; anuncia sanciones y denuncia penal",
-     "tier": 2
-    },
-    {
-     "source": "La Tercera",
-     "url": "https://www.latercera.com/mundo/noticia/gobierno-de-milei-denuncia-violacion-del-espacio-aereo-argentino-por-vuelo-entre-punta-arenas-y-las-malvinas-y-anuncia-acciones-penales",
-     "title": "Gobierno de Milei denuncia violación del espacio aéreo argentino por vuelo entre Punta Arenas y las Malvinas y anuncia acciones penales",
-     "tier": 2
-    },
-    {
-     "source": "La Tercera",
-     "url": "https://www.latercera.com/politica/noticia/cancilleria-inicia-indagaciones-tras-denuncia-argentina-por-vuelo-entre-punta-arenas-y-las-malvinas",
-     "title": "Cancillería inicia indagaciones tras denuncia argentina por vuelo entre Punta Arenas y las Malvinas",
-     "tier": 2
-    },
-    {
-     "source": "La Nación",
-     "url": "https://www.lanacion.com.ar/politica/el-gobierno-denuncio-una-operacion-aerea-no-autorizada-entre-punta-arenas-y-las-islas-malvinas-nid30112026",
-     "title": "El Gobierno denunció una operación aérea no autorizada entre Punta Arenas y las Islas Malvinas",
-     "tier": 2
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/11/30/chile-abre-investigacion-sobre-vuelo-no-autorizado-hacia-malvinas-denunciado-por-argentina",
-     "title": "Chile abre investigación sobre vuelo no autorizado hacia Malvinas denunciado por Argentina",
-     "tier": 2
-    },
-    {
-     "source": "El Heraldo",
-     "url": "https://www.elheraldo.co/mundo/2026/12/01/cancilleria-chilena-indaga-presunto-vuelo-irregular-a-malvinas-denunciado-por-javier-milei",
-     "title": "Cancillería chilena indaga presunto vuelo irregular a Malvinas denunciado por Javier Milei",
-     "tier": 2
-    },
-    {
-     "source": "La Tercera",
-     "url": "https://www.latercera.com/politica/noticia/milei-afirma-que-argentina-y-chile-trabajan-protocolo-para-evitar-conflictos-diplomaticos-por-ruta-comercial-a-las-malvinas",
-     "title": "Milei afirma que Argentina y Chile trabajan protocolo para evitar conflictos diplomáticos por ruta comercial a las Malvinas",
-     "tier": 2
-    }
-   ],
-   "primary_link": "https://www.ambito.com/politica/el-gobierno-denuncio-la-violacion-del-espacio-aereo-las-islas-malvinas-y-presentara-una-denuncia-penal-n6350973",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T21:55:00+00:00",
-     "scale": 2.5,
-     "permanence": 2.5,
-     "composite": 2.5
-    }
-   ],
-   "event_date": "2026-11-30T21:55:00+00:00"
-  },
-  {
-   "id": "2ddbd6070c427d92",
-   "headline": "U.S. court temporarily halts execution of Fort Hood shooter Nidal Hasan",
-   "consensus_summary": "A federal judge in Kansas has temporarily halted the scheduled firing-squad execution of former U.S. Army major Nidal Hasan, convicted of killing 13 people in a 2009 shooting rampage at Fort Hood, Texas. The stay grants Hasan until June to file a habeas corpus petition challenging the constitutionality of his death sentence and claims of unlawful command influence, delaying what would have been the U.S. military's first execution in decades.",
-   "summary_long": "A federal judge in Kansas has issued a temporary stay halting the planned execution of Nidal Hasan, a former U.S. Army psychiatrist who was scheduled to be put to death by firing squad. Hasan was convicted by a military court in 2013 for the 2009 mass shooting at Fort Hood, Texas, which left 13 people dead and dozens injured. The execution, recently authorized by the Trump administration, would have marked the first military execution in the United States since 1961. The district judge granted the stay to allow Hasan time to prepare a habeas corpus petition and contest the legality of his sentence and alleged command influence, pushing potential further legal proceedings out to mid-2027.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize the rare nature of the military firing squad, while others focus primarily on the legal debate surrounding executive influence and the right to appeal."
-    }
-   ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 7.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 22,
-   "outlet_count": 22,
-   "lineage_count": 23,
-   "languages": [
-    "de",
-    "en",
-    "es"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "20minutos",
-    "ABC Color",
-    "Al Jazeera",
-    "BBC World",
-    "CBC Top Stories",
-    "Daily Maverick",
-    "Der Spiegel",
-    "Deutsche Welle",
-    "Die Zeit",
-    "El Comercio (Perú)",
-    "El País",
-    "El Universal",
-    "Euronews",
-    "France 24",
-    "Frankfurter Allgemeine",
-    "Handelsblatt",
-    "La Tercera",
-    "La Vanguardia",
-    "ORF",
-    "South China Morning Post",
-    "The Guardian World",
-    "tagesschau"
-   ],
-   "links": [
-    {
-     "source": "ORF",
-     "url": "https://orf.at/stories/3449744",
-     "title": "Gericht stoppt vorerst Militärhinrichtung in Texas",
+     "source": "Nature",
+     "url": "https://fixture.example/articles/gene-therapy-hearing",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
      "tier": 1
     },
     {
-     "source": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/us-gericht-stoppt-militraerhinrichtung-von-attentaeter-100.html",
-     "title": "US-Gericht stoppt Militärhinrichtung von Attentäter vorerst",
-     "tier": 1
-    },
-    {
-     "source": "El País",
-     "url": "https://elpais.com/us/2026-11-30/un-juez-pausa-la-ejecucion-por-fusilamiento-del-autor-de-la-matanza-de-fort-hood.html",
-     "title": "Un juez pausa la ejecución por fusilamiento del autor de la matanza de Fort Hood",
+     "source": "STAT",
+     "url": "https://fixture.example/articles/gene-therapy-stat",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
      "tier": 2
     },
     {
-     "source": "CBC Top Stories",
-     "url": "https://www.cbc.ca/news/world/nidal-hasan-execution-temporarily-halted-9.7442492?cmp=rss",
-     "title": "U.S. judge temporarily halts firing squad execution of Fort Hood shooter Nidal Hasan",
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/gene-therapy-bbc",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
      "tier": 2
-    },
-    {
-     "source": "El Universal",
-     "url": "https://www.eluniversal.com.mx/mundo/juez-frena-ejecucion-de-nidal-hasan-por-matanza-de-fort-hood-permite-revisar-legalidad-del-castigo",
-     "title": "Juez frena ejecución de Nidal Hasan por matanza de Fort Hood; permite revisar legalidad del castigo",
-     "tier": 2
-    },
-    {
-     "source": "Handelsblatt",
-     "url": "https://www.handelsblatt.com/politik/international/todesstrafe-gericht-stoppt-vorerst-militaerhinrichtung-in-texas/100273918.html",
-     "title": "Todesstrafe: Gericht stoppt vorerst Militärhinrichtung in Texas",
-     "tier": 2
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/11/30/juez-suspende-el-fusilamiento-del-autor-de-la-matanza-de-2009-en-una-base-militar-en-texas",
-     "title": "Juez suspende el fusilamiento del autor de la matanza de 2009 en una base militar en Texas",
-     "tier": 2
-    },
-    {
-     "source": "Der Spiegel",
-     "url": "https://www.spiegel.de/ausland/fort-hood-gericht-stoppt-hinrichtung-von-attentaeter-nidal-hasan-vorerst-a-311add19-c139-4f4d-bca4-77a737099bc8",
-     "title": "Fort Hood: Gericht stoppt Hinrichtung von Attentäter Nidal Hasan vorerst",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian World",
-     "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
-     "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
-     "tier": 2
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution",
-     "title": "Judge temporarily halts Fort Hood Nidal Hasan's firing squad execution",
-     "tier": 2
-    },
-    {
-     "source": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/internacional/20261201/11697733/juez-suspende-primera-ejecucion-fusilamiento-militar-ee-uu-segunda-guerra-mundial.html",
-     "title": "Un juez suspende la primera ejecución por fusilamiento militar en EE.UU. desde la Segunda Guerra Mundial",
-     "tier": 2
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss",
-     "title": "US judge temporarily halts execution of Fort Hood shooter Nidal Hasan",
-     "tier": 2
-    },
-    {
-     "source": "Die Zeit",
-     "url": "https://www.zeit.de/politik/ausland/2026-11/nidal-hasan-fort-hood-hinrichtung-us-militaer",
-     "title": "Nidal Hasan: Gericht setzt Hinrichtung des Amokläufers von Fort Hood vorerst aus",
-     "tier": 2
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-     "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-     "tier": 2
-    },
-    {
-     "source": "La Tercera",
-     "url": "https://www.latercera.com/mundo/noticia/tribunal-de-kansas-frena-ejecucion-por-fusilamiento-de-nidal-hasan-y-le-da-plazo-para-presentar-recurso",
-     "title": "Tribunal de Kansas frena ejecución por fusilamiento de Nidal Hasan y le da plazo para presentar recurso",
-     "tier": 2
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
-     "title": "US judge pauses execution of Fort Hood shooter",
-     "tier": 2
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mundo/eeuu/nidal-hasan-juez-suspende-el-fusilamiento-del-autor-de-la-matanza-de-2009-en-una-base-militar-en-texas-estados-unidos-anthony-mattivi-ultimas-noticia",
-     "title": "Juez suspende el fusilamiento de Nidal Hasan, autor de la matanza en la base militar de Fort Hood en el 2009",
-     "tier": 2
-    },
-    {
-     "source": "Frankfurter Allgemeine",
-     "url": "https://www.faz.net/aktuell/gesellschaft/kansas-gericht-setzt-erschiessung-von-attentaeter-nidal-hasan-vorerst-aus-accg-201732341.html",
-     "title": "Attentäter von 2009: Gericht stoppt vorerst Militärhinrichtung in Texas",
-     "tier": 2
-    },
-    {
-     "source": "Die Zeit",
-     "url": "https://www.zeit.de/politik/ausland/2026-12/wlfi-trump-krypto-fort-hood-hinrichtung-spacex",
-     "title": "US-Überblick am Morgen: US-Gericht setzt Hinrichtung aus, Trumps Kryptowährung stürzt ab",
-     "tier": 2
-    },
-    {
-     "source": "Euronews",
-     "url": "https://www.euronews.com/2026/12/01/us-judge-pauses-scheduled-firing-squad-execution-of-fort-hood-shooter",
-     "title": "US judge pauses scheduled firing-squad execution of Fort Hood shooter",
-     "tier": 2
-    },
-    {
-     "source": "20minutos",
-     "url": "https://www.20minutos.es/internacional/un-juez-suspende-fusilamiento-autor-matanza-una-base-militar-texas_7067891_0.html",
-     "title": "Un juez suspende el fusilamiento del autor de la matanza en una base militar de Texas",
-     "tier": 3
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376357/us-judge-delays-firing-squad-execution-fort-hood-shooter-nidal-hasan",
-     "title": "Judge delays firing squad execution of US military base mass shooter",
-     "tier": 3
-    },
-    {
-     "source": "Daily Maverick",
-     "url": "https://www.dailymaverick.co.za/article/2026-12-01-us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan",
-     "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-     "tier": 3
     }
    ],
-   "primary_link": "https://orf.at/stories/3449744",
+   "primary_link": "https://fixture.example/articles/gene-therapy-hearing",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T16:29:05+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "at": "2026-11-30T08:00:00Z",
+     "scale": 6.5,
+     "permanence": 7.5,
+     "composite": 7.0
     }
    ],
-   "event_date": "2026-11-30T16:29:05+00:00"
+   "event_date": "2026-11-30T08:00:00Z"
   },
   {
-   "id": "f348fc0a615ba78b",
-   "headline": "Lucasfilm releases first teaser trailer for Star Wars: Starfighter starring Ryan Gosling",
-   "consensus_summary": "Lucasfilm has released the first teaser trailer for Star Wars: Starfighter, directed by Shawn Levy and starring Ryan Gosling as a cynical rogue named Kade Auberon. Set five years after the events of The Rise of Skywalker on a new watery planet, the film operates as an independent story unrelated to the core Skywalker trilogies. The project was initially previewed at the D23 fan event, with a cast that includes Flynn Gray, Amy Adams, Matt Smith, and Mia Goth.",
-   "summary_long": "Lucasfilm has released the first teaser trailer for Star Wars: Starfighter, an upcoming standalone film in the franchise directed by Shawn Levy. Ryan Gosling stars as Kade Auberon, described as a cynical rogue whose mysterious past draws him into an adventure involving a high-speed starfighter. The narrative is set five or six years after the conclusion of The Rise of Skywalker and takes place on a watery planet, marking a fresh period in the fictional timeline that is disconnected from the nine-film Skywalker Saga. Alongside Gosling, the film features an ensemble cast including Flynn Gray, Amy Adams, Matt Smith, Mia Goth, Aaron Pierre, Simon Bird, Jamael Westman, and Daniel Ings. Production details and plot specifics remain largely under wraps as the studio builds toward the theatrical release.",
+   "id": "fixture-18",
+   "headline": "Open-weight model matches frontier systems on independent benchmarks",
+   "consensus_summary": "An open-weight AI model released this week matched the leading proprietary systems on a suite of independently run benchmarks, narrowing a capability gap that had defined the industry's economics.",
+   "summary_long": "An open-weight AI model released this week matched the leading proprietary systems on a suite of independently run benchmarks. The result narrows a capability gap that had defined the industry's economics: if the best openly available model is as capable as the best rented one, the case for building products on closed systems weakens. Benchmark coverage differs: two outlets report parity on the full suite, while one notes the open model still trails on long horizon agentic tasks, the kind that matter most for automation. Benchmarks also age quickly, and parity this month has been overtaken within a quarter before. What is harder to reverse is the release itself: the weights are public and cannot be withdrawn.",
    "sources_differ": [
     {
-     "type": "framing",
-     "text": "Some international outlets emphasize the broader ensemble cast and the directorial background of Shawn Levy, while others focus primarily on Ryan Gosling's character details."
+     "type": "fact",
+     "text": "Benchmark coverage differs: two outlets report parity on the full suite; one notes the open model still trails on long horizon agentic tasks."
     }
    ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 5.2,
+   "scale": 7.0,
+   "permanence": 6.0,
+   "composite": 6.5,
+   "pre_score": 6.2,
    "score_flags": [],
    "summary_kind": "llm",
-   "scored_by": "gemini",
+   "scored_by": "fixture",
    "domains": [
     "AI & Technology"
    ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 6,
-   "languages": [
-    "en",
-    "es"
-   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 2,
    "single_source": false,
-   "early_developing": false,
+   "early_developing": true,
    "sources": [
-    "20minutos",
     "Ars Technica",
-    "CBC Top Stories",
-    "El Universal",
-    "La Tercera",
-    "Ámbito"
+    "Reuters",
+    "The Guardian"
    ],
    "links": [
     {
      "source": "Ars Technica",
-     "url": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here",
-     "title": "The Star Wars: Starfighter teaser is finally here",
+     "url": "https://fixture.example/articles/open-model-benchmarks",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
      "tier": 2
     },
     {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/espectaculos/disney-presento-el-primer-trailer-star-wars-starfighter-ryan-gosling-como-protagonista-n6350861",
-     "title": "Disney presentó el primer tráiler de \"Star Wars: Starfighter\" con Ryan Gosling como protagonista",
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/open-model-reuters",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
      "tier": 2
     },
     {
-     "source": "El Universal",
-     "url": "https://www.eluniversal.com.mx/espectaculos/la-aventura-independiente-de-ryan-gosling-en-star-wars-starfighter-comienza-disney-lanza-primer-trailer",
-     "title": "La \"aventura independiente\" de Ryan Gosling en \"Star Wars: Starfighter\" comienza; Disney lanza primer tráiler",
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/open-model-guardian",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
      "tier": 2
-    },
-    {
-     "source": "CBC Top Stories",
-     "url": "https://www.cbc.ca/news/entertainment/ryan-gosling-star-wars-9.7442155?cmp=rss",
-     "title": "Star Wars: Starfighter trailer features Ryan Gosling, ships, sabers and plenty of speed",
-     "tier": 2
-    },
-    {
-     "source": "La Tercera",
-     "url": "https://www.latercera.com/culto/noticia/ryan-gosling-protagoniza-primer-trailer-de-star-wars-starfighter-la-nueva-pelicula-de-la-saga-espacial",
-     "title": "Ryan Gosling protagoniza primer tráiler de “Star Wars: Starfighter”, la nueva película de la saga espacial",
-     "tier": 2
-    },
-    {
-     "source": "20minutos",
-     "url": "https://www.20minutos.es/cinemania/noticias/teaser-trailer-star-wars-starfigther-ryan-gosling_7067829_0.html",
-     "title": "Teaser de 'Star Wars: Starfigther': \"En una galaxia llena de gente...\"",
-     "tier": 3
     }
    ],
-   "primary_link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here",
+   "primary_link": "https://fixture.example/articles/open-model-benchmarks",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T18:18:28+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "at": "2026-11-30T19:00:00Z",
+     "scale": 7.0,
+     "permanence": 6.0,
+     "composite": 6.5
     }
    ],
-   "event_date": "2026-11-30T18:18:28+00:00"
+   "event_date": "2026-11-30T19:00:00Z"
   },
   {
-   "id": "cfc2cca84bf886bb",
-   "headline": "Severe winter storm prompts emergency declarations and evacuations in Los Angeles",
-   "consensus_summary": "Authorities in Los Angeles declared a local emergency and issued evacuation warnings for specific burn-scar areas as a powerful El Niño-fueled winter storm brought threats of life-threatening flash flooding, mudslides, and high winds to Southern California.",
-   "summary_long": "A powerful winter storm driven by a robust El Niño climate pattern has prompted severe weather alerts, emergency declarations, and targeted evacuation warnings across the Los Angeles area. City officials and the National Weather Service urged residents to stay home and avoid travel as torrential rainfall threatened areas susceptible to mudslides, particularly hillsides stripped of vegetation by recent wildfires. While the immediate storm conditions are expected to pass within days, the event highlights ongoing regional vulnerabilities to extreme weather events linked to shifting climate patterns.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize the broader El Niño climate context, while others focus strictly on immediate local emergency measures and traffic disruptions."
-    }
-   ],
-   "scale": 2.0,
+   "id": "fixture-21",
+   "headline": "Undersea cable fault slows traffic between two continents for a day",
+   "consensus_summary": "A fault on a major undersea cable slowed internet traffic between two continents for roughly a day before repair ships restored full capacity, with no data loss reported.",
+   "summary_long": "A fault on a major undersea cable slowed internet traffic between two continents for roughly a day before repair ships restored full capacity. Traffic rerouted onto other cables automatically, which is why the effect was slower service rather than an outage, and no data loss was reported. Faults of this kind happen several times a year across the global cable network, most often from anchors and fishing gear. The cause of this one has not been announced. By the time the repair finished, the incident had no remaining effect on anyone's connection.",
+   "sources_differ": null,
+   "scale": 4.0,
    "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 5.3,
+   "composite": 3.0,
+   "pre_score": 2.7,
    "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
+   "summary_kind": "extractive",
+   "scored_by": "fixture",
    "domains": [
-    "Climate & Energy"
+    "AI & Technology"
    ],
-   "source_count": 7,
-   "outlet_count": 7,
-   "lineage_count": 7,
-   "languages": [
-    "en"
-   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Al Jazeera",
-    "BBC World",
-    "Courthouse News Service",
-    "Mint",
-    "The Guardian Environment",
-    "The Hill",
-    "Wired"
+    "BBC News",
+    "Reuters"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
-     "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/cable-fault",
+     "title": "Undersea cable fault slows traffic between two continents for a day",
      "tier": 2
     },
     {
-     "source": "The Guardian Environment",
-     "url": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
-     "title": "Los Angeles residents urged to work from home amid ‘life-threatening’ storm",
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/cable-fault-reuters",
+     "title": "Undersea cable fault slows traffic between two continents for a day",
      "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm",
-     "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
-     "tier": 2
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-     "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-     "tier": 2
-    },
-    {
-     "source": "Mint",
-     "url": "https://www.livemint.com/news/us-news/los-angeles-on-alert-for-life-threatening-flooding-mudslides-11796065629682.html",
-     "title": "Los Angeles on Alert for Life-Threatening Flooding, Mudslides",
-     "tier": 3
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/homenews/state-watch/6249315-nws-warns-southern-california-flooding",
-     "title": "NWS warns of ‘life-threatening flash flooding’ in Southern California",
-     "tier": 3
-    },
-    {
-     "source": "Courthouse News Service",
-     "url": "https://www.courthousenews.com/mayor-urges-angelenos-to-stay-home-tuesday-as-city-braces-for-insane-storm",
-     "title": "Mayor urges Angelenos to stay home Tuesday as city braces for ‘insane’ storm",
-     "tier": 3
     }
    ],
-   "primary_link": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+   "primary_link": "https://fixture.example/articles/cable-fault",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T19:07:09+00:00",
-     "scale": 2.0,
+     "at": "2026-11-30T00:00:00Z",
+     "scale": 4.0,
      "permanence": 2.0,
-     "composite": 2.0
+     "composite": 3.0
     }
    ],
-   "event_date": "2026-11-30T19:07:09+00:00"
+   "event_date": "2026-11-30T00:00:00Z"
+  },
+  {
+   "id": "fixture-22",
+   "headline": "Central bank raises rates by half a point, citing sticky inflation",
+   "consensus_summary": "The central bank raised its benchmark rate by half a percentage point, its largest move this cycle, citing inflation that has stayed above target for nine consecutive months.",
+   "summary_long": "The central bank raised its benchmark rate by half a percentage point, its largest move this cycle, citing inflation that has stayed above target for nine consecutive months. A half point move signals the bank thinks smaller steps were not working, and it raises borrowing costs across mortgages, business loans, and government debt within weeks. Rate decisions are also reversible: the same committee can cut at its next meetings if the data turn, and markets are already pricing the path after this move rather than the move itself. Markets coverage is split on whether this ends the tightening cycle; the bank's own statement pointedly does not say.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "Markets coverage is split on whether this ends the tightening cycle; the bank's own statement pointedly does not say."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Bloomberg",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/rates-hike-ft",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 3
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/rates-hike-bb",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/rates-hike-reuters",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/rates-hike-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T14:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-30T14:00:00Z"
+  },
+  {
+   "id": "fixture-27",
+   "headline": "Fusion pilot plant reports net energy gain for a full hour",
+   "consensus_summary": "A fusion pilot plant sustained net energy gain for a full hour, ten times longer than any previous run, a milestone engineers said moves the technology from physics demonstration toward engineering.",
+   "summary_long": "A fusion pilot plant sustained net energy gain for a full hour, ten times longer than any previous run. Duration is the point: earlier gains lasted seconds, and a power plant needs a reaction that holds steady while heat is drawn off and equipment wears. Specialist coverage urges caution on the headline figure, because the gain counts energy at the plasma, not net electricity delivered to the grid, and the plant's total draw from the grid during the run was larger than what the reaction produced. That gap is the engineering problem the field has always said comes next. A milestone in the physics is not a power station, but the list of things fusion has never done keeps getting shorter.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Specialist coverage urges caution: the gain figure counts energy at the plasma, not net electricity to the grid."
+    }
+   ],
+   "scale": 7.5,
+   "permanence": 6.5,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "Reuters",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/fusion-hour",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
+     "tier": 1
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/fusion-reuters",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/fusion-bbc",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/fusion-hour",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T22:00:00Z",
+     "scale": 7.5,
+     "permanence": 6.5,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-11-30T22:00:00Z"
   }
  ]
 }

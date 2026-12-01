@@ -35,6 +35,11 @@
     FEED_URL: "data/feed.json",
     STATS_URL: "data/stats.json",
     ARCHIVE_INDEX_URL: "data/archive/index.json",
+    // The on device store's keys for the gesture model (iteration
+    // 12): saved story snapshots, and the dismissed id list. One
+    // spelling, read by the feed, the Saved view, and the tutorial.
+    SAVED_KEY: "saved_stories",
+    DISMISSED_KEY: "feed_dismissed",
   };
 
   global.AppConfig = AppConfig;

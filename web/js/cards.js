@@ -480,6 +480,188 @@
     if (!marked) meta.appendChild(el("span", "seen-marker", "Read"));
   }
 
+  // The card's gesture actions row (iteration 12): the non touch
+  // equivalents of the swipe model, present wherever the page
+  // wires them (the feed wires both; the Saved view wires the
+  // save toggle as its way back out). Save is a toggle: at rest it
+  // reads Save, saved it reads Saved and carries the pressed
+  // state. Dismiss takes the story out of the feed. Quiet text
+  // buttons in the register of the Filters control; the row adds
+  // no chrome to cards whose page wires no actions (the archive).
+  function actionsRow(ev, opts) {
+    var row = el("div", "card-actions");
+    if (opts.onSave) {
+      var save = el(
+        "button",
+        "card-action card-action-save",
+        opts.saved ? "Saved" : "Save"
+      );
+      save.type = "button";
+      save.setAttribute("aria-pressed", opts.saved ? "true" : "false");
+      save.setAttribute(
+        "aria-label",
+        opts.saved ? "Remove from saved" : "Save for later"
+      );
+      save.addEventListener("click", function () {
+        opts.onSave(ev);
+      });
+      row.appendChild(save);
+    }
+    if (opts.onDismiss) {
+      var dismiss = el("button", "card-action card-action-dismiss", "Dismiss");
+      dismiss.type = "button";
+      dismiss.setAttribute("aria-label", "Dismiss from the feed");
+      dismiss.addEventListener("click", function () {
+        opts.onDismiss(ev);
+      });
+      row.appendChild(dismiss);
+    }
+    return row;
+  }
+
+  // Bring a rendered card's save control in line with the store,
+  // in place, the way applySeen brings the seen treatment: the
+  // feed calls this when a swipe or a button changes the state,
+  // so the card never has to rebuild to say it is saved.
+  function setSavedState(node, saved) {
+    if (!node) return;
+    for (var i = 0; i < node.children.length; i++) {
+      var row = node.children[i];
+      if (
+        (" " + (row.className || "") + " ").indexOf(" card-actions ") === -1
+      )
+        continue;
+      for (var j = 0; j < row.children.length; j++) {
+        var btn = row.children[j];
+        if (
+          (" " + (btn.className || "") + " ").indexOf(
+            " card-action-save "
+          ) !== -1
+        ) {
+          btn.textContent = saved ? "Saved" : "Save";
+          btn.setAttribute("aria-pressed", saved ? "true" : "false");
+          btn.setAttribute(
+            "aria-label",
+            saved ? "Remove from saved" : "Save for later"
+          );
+        }
+      }
+    }
+  }
+
+  // The swipe model (iteration 12), shared by every card that
+  // carries the actions: a horizontal drag moves the card with
+  // the finger; past the threshold, right saves and left
+  // dismisses. The card carries its hint at its edges while it
+  // moves (the stylesheet's swipe-save and swipe-dismiss states).
+  // A drag that starts on anything interactive (a link, a button,
+  // a disclosure) is never a swipe, and a mostly vertical drag is
+  // the page's scroll, untouched: the card claims only clearly
+  // horizontal movement. Dismissal animates the card out before
+  // the handler hears about it; under reduced motion the handler
+  // hears at once. Returns a detach function.
+  var SWIPE_THRESHOLD = 72;
+
+  function attachSwipe(node, handlers) {
+    if (!node || !handlers || !node.addEventListener) return function () {};
+    var startX = null;
+    var startY = null;
+    var dx = 0;
+    var dragging = false;
+
+    function interactive(target) {
+      var n = target;
+      while (n && n !== node) {
+        var tag = n.tagName;
+        if (
+          tag === "A" ||
+          tag === "BUTTON" ||
+          tag === "INPUT" ||
+          tag === "SELECT" ||
+          tag === "TEXTAREA" ||
+          tag === "SUMMARY" ||
+          tag === "LABEL"
+        )
+          return true;
+        n = n.parentNode;
+      }
+      return false;
+    }
+
+    function clearGesture() {
+      node.classList.remove("swiping", "swipe-save", "swipe-dismiss");
+      node.style.transform = "";
+    }
+
+    function onDown(e) {
+      if (e.button != null && e.button !== 0) return;
+      if (interactive(e.target)) return;
+      startX = e.clientX;
+      startY = e.clientY;
+      dx = 0;
+      dragging = false;
+    }
+
+    function onMove(e) {
+      if (startX == null) return;
+      var mx = e.clientX - startX;
+      var my = e.clientY - startY;
+      if (!dragging) {
+        if (Math.abs(mx) < 12 || Math.abs(mx) < Math.abs(my) * 1.4) return;
+        dragging = true;
+        dx = mx;
+        node.classList.add("swiping");
+        if (node.setPointerCapture && e.pointerId != null) {
+          try {
+            node.setPointerCapture(e.pointerId);
+          } catch (err) {
+            /* capture is an enhancement */
+          }
+        }
+      }
+      dx = mx;
+      node.style.transform = "translateX(" + dx + "px)";
+      node.classList.toggle("swipe-save", dx > 24);
+      node.classList.toggle("swipe-dismiss", dx < -24);
+    }
+
+    function onUp() {
+      if (startX == null) return;
+      var wasDragging = dragging;
+      var finalDx = dx;
+      startX = null;
+      dragging = false;
+      clearGesture();
+      if (!wasDragging) return;
+      if (finalDx >= SWIPE_THRESHOLD) {
+        if (handlers.onSwipeSave) handlers.onSwipeSave();
+      } else if (finalDx <= -SWIPE_THRESHOLD) {
+        var reduced =
+          window.matchMedia &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        if (reduced) {
+          if (handlers.onSwipeDismiss) handlers.onSwipeDismiss();
+        } else {
+          node.classList.add("card-leaving");
+          setTimeout(function () {
+            if (handlers.onSwipeDismiss) handlers.onSwipeDismiss();
+          }, 190);
+        }
+      }
+    }
+
+    node.addEventListener("pointerdown", onDown);
+    node.addEventListener("pointermove", onMove);
+    node.addEventListener("pointerup", onUp);
+    node.addEventListener("pointercancel", onUp);
+    return function () {
+      node.removeEventListener("pointerdown", onDown);
+      node.removeEventListener("pointermove", onMove);
+      node.removeEventListener("pointerup", onUp);
+      node.removeEventListener("pointercancel", onUp);
+    };
+  }
+
   // Build one event card. opts.onArcClick(arcId), when given, is wired to
   // the "Previously on this story" button for events that belong to an arc.
   // opts.arcStatus, when given, is the arc's lifecycle status; a resolved
@@ -502,6 +684,10 @@
   // opts.onSubjectClick(domain), when given, makes each subject
   // label a button that reads just that subject (the feed passes
   // it; the archive does not, and its labels stay labels).
+  // opts.onSave(ev) and opts.onDismiss(ev), when given, add the
+  // gesture actions row (iteration 12): the Save toggle and the
+  // Dismiss button, the swipe model's non touch equivalents.
+  // opts.saved marks the story as one the reader has saved.
   function eventCard(ev, opts) {
     opts = opts || {};
     var full = !!opts.full;
@@ -613,6 +799,8 @@
       if (metaText) assess.appendChild(el("p", "meta-line", metaText));
       card.appendChild(assess);
       appendRest(card, false);
+      if (opts.onSave || opts.onDismiss)
+        card.appendChild(actionsRow(ev, opts));
       return card;
     }
 
@@ -625,6 +813,8 @@
     region.hidden = true;
     appendRest(region, true);
     card.appendChild(region);
+    if (opts.onSave || opts.onDismiss)
+      card.appendChild(actionsRow(ev, opts));
     var expandBtn = el("button", "card-expand");
     expandBtn.type = "button";
     expandBtn.setAttribute("aria-expanded", "false");
@@ -690,6 +880,9 @@
     moreSourcesLabel: moreSourcesLabel,
     applySeen: applySeen,
     setCardExpanded: setCardExpanded,
+    setSavedState: setSavedState,
+    attachSwipe: attachSwipe,
+    SWIPE_THRESHOLD: SWIPE_THRESHOLD,
     extendedBlock: extendedBlock,
     FACE_SOURCE_NAMES: FACE_SOURCE_NAMES,
     linkLabels: linkLabels,

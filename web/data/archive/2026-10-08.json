@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-08",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-146",
+   "headline": "Phone maker commits to ten years of software updates",
+   "consensus_summary": "A phone maker committed to ten years of software updates for its new models, the longest pledge in the industry and a direct answer to regulators pressing on waste.",
+   "summary_long": "A phone maker committed to ten years of software updates for its new models. It is the longest pledge in the industry, and it answers regulators pressing on electronic waste with the mechanism that actually retires most phones: not broken hardware but abandoned software, after which banking and messaging apps stop working. A decade of updates changes the economics of a phone, making an old device a rational purchase rather than a compromise. The pledge covers security and system updates; whether the maker's successors honor it in year nine is a question only time and competition can answer.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5,
+   "pre_score": 2.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/ten-year-updates",
+     "title": "Phone maker commits to ten years of software updates",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/ten-year-updates-bbc",
+     "title": "Phone maker commits to ten years of software updates",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/ten-year-updates",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-08T17:00:00Z",
+     "scale": 3.0,
+     "permanence": 2.0,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-10-08T17:00:00Z"
+  }
+ ]
+}

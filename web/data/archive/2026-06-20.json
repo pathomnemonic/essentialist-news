@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-06-20",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-40",
+   "headline": "Large trial finds vitamin D supplements do not prevent fractures",
+   "consensus_summary": "A trial of more than twenty thousand adults found that vitamin D supplements did not reduce fractures in generally healthy people, adding weight to guidance that routine supplementation is unnecessary for most.",
+   "summary_long": "A trial of more than twenty thousand adults found that vitamin D supplements did not reduce fractures in generally healthy people. The result is the latest from a large trial programme that has tested the supplement against several outcomes and found little, and it matters because vitamin D is among the most widely taken supplements in the world. The finding applies to people without a diagnosed deficiency, who were most of the participants; doctors continue to recommend supplements for those who are deficient or at high risk. Guidance bodies are expected to narrow their advice accordingly.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 5.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "STAT"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/vitamin-d-trial",
+     "title": "Large trial finds vitamin D supplements do not prevent fractures",
+     "tier": 1
+    },
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/vitamin-d-stat",
+     "title": "Large trial finds vitamin D supplements do not prevent fractures",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/vitamin-d-trial",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-20T13:00:00Z",
+     "scale": 4.5,
+     "permanence": 5.5,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-06-20T13:00:00Z"
+  }
+ ]
+}

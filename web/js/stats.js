@@ -1,6 +1,7 @@
 // "What the feed saw" on the How scoring works page: the latest run's
 // counts, straight from data/stats.json, which the pipeline emits next
-// to feed.json on every run. Plain text and numbers only. If the file
+// to feed.json on every run: the run's three stages, the score
+// distribution histogram, and the per domain counts. If the file
 // is missing or unreadable, the section simply never appears.
 (function () {
   "use strict";
@@ -28,6 +29,85 @@
     });
   }
 
+  // The reader's own bar, for the histogram's mark: the stored
+  // view inside the seen state is the same record the feed
+  // restores (the one the settings persistence keeps true), so
+  // the mark sits where their feed actually cuts. Falls back to
+  // the run's default bar.
+  function readerBar(data) {
+    var fallback =
+      typeof data.default_bar === "number" ? data.default_bar : 5.5;
+    try {
+      var F = window.Filters;
+      if (!F || !F.restoreView || !F.parseSeenState) return fallback;
+      var seen = F.parseSeenState(localStorage.getItem("feed_seen_state"));
+      var view = F.restoreView(seen && seen.view, {
+        minScore: fallback,
+        timeframe: null,
+        allDomains: (window.AppConfig || {}).DOMAINS || [],
+      });
+      return view && typeof view.minScore === "number"
+        ? view.minScore
+        : fallback;
+    } catch (e) {
+      return fallback;
+    }
+  }
+
+  // The honest picture of the filter (iteration 12): a histogram
+  // of every event the run scored, by score band, from the run's
+  // own band counts, with the reader's bar marked on it and the
+  // real counts labeled. Nothing is fitted or smoothed; a curve
+  // over a few dozen events would claim a precision the data does
+  // not have. Renders nothing when the run carried no band counts.
+  function renderHistogram(host, data) {
+    var F = window.Filters;
+    if (!F || !F.scoreHistogram) return;
+    var hist = F.scoreHistogram(data, readerBar(data));
+    if (!hist) return;
+    var caption =
+      "Every event the latest run scored, by score band: " +
+      hist.total +
+      " in all. Your bar, " +
+      hist.bar.toFixed(1) +
+      ", is the marked line; the bands at and above it are the " +
+      "ones your feed can draw from.";
+    var wrap = el("div");
+    wrap.className = "histogram-wrap";
+    wrap.setAttribute("role", "img");
+    wrap.setAttribute("aria-label", caption);
+    var chart = el("div");
+    chart.className = "histogram";
+    hist.bands.forEach(function (band) {
+      var col = el("div");
+      col.className = "histogram-col";
+      var count = el("span", String(band.count));
+      count.className = "histogram-count";
+      col.appendChild(count);
+      var barEl = el("div");
+      barEl.className = "histogram-bar";
+      barEl.style.height = band.heightPct + "%";
+      col.appendChild(barEl);
+      var label = el("span", String(Math.round(band.min)));
+      label.className = "histogram-band";
+      col.appendChild(label);
+      chart.appendChild(col);
+    });
+    var mark = el("div");
+    mark.className = "histogram-mark";
+    mark.style.left = hist.barPct + "%";
+    var markLabel = el("span", "Your bar " + hist.bar.toFixed(1));
+    markLabel.className = "histogram-mark-label";
+    markLabel.style.textAlign = hist.barAlign;
+    mark.appendChild(markLabel);
+    chart.appendChild(mark);
+    wrap.appendChild(chart);
+    var captionEl = el("p", caption);
+    captionEl.className = "histogram-caption";
+    wrap.appendChild(captionEl);
+    host.appendChild(wrap);
+  }
+
   function render(data) {
     var section = document.getElementById("feed-stats");
     var host = document.getElementById("stats-content");
@@ -52,9 +132,7 @@
     // The counts below describe one pipeline run: everything it
     // published, whatever the age of the stories. The feed view counts
     // only the window chosen there, so its number is usually smaller;
-    // the copy says so, so the two never read as contradicting. The
-    // raw items the run read stay out of the reader facing lines: that
-    // is machinery, not reassurance.
+    // the copy says so, so the two never read as contradicting.
     var runDay = data.generated_at ? formatDay(data.generated_at) : null;
     if (typeof bar === "number") {
       // One short line directly under the heading, before anything
@@ -68,18 +146,25 @@
       barNote.className = "stats-bar-note";
       host.appendChild(barNote);
     }
-    // The run's facts get a paragraph of their own: when the run
-    // happened, what it published, and how much of that cleared the
-    // default bar. Stage words are used only where stats.json
-    // carries the number: it carries events published and the count
-    // above the bar, and no separate reviewed or scored count
-    // exists, so those words never appear.
+    // The run's facts get a paragraph of their own, and they state
+    // all three stages of the filter in one breath (owner ruling
+    // 2026-11-30): how many items the run read, how many events
+    // they covered, and how many of those cleared the bar. The
+    // items stage appears only where stats.json carries the count.
+    var itemsTotal =
+      typeof totals.raw_items === "number" ? totals.raw_items : null;
     var facts =
-      "In the most recent run" +
-      (runDay ? ", on " + runDay : "") +
-      ", the feed published " +
-      stories(publishedTotal) +
-      ".";
+      "In the most recent run" + (runDay ? ", on " + runDay : "") + ", ";
+    if (itemsTotal !== null) {
+      facts +=
+        itemsTotal.toLocaleString("en-US") +
+        (itemsTotal === 1 ? " item was" : " items were") +
+        " read, covering " +
+        stories(publishedTotal) +
+        ".";
+    } else {
+      facts += "the feed published " + stories(publishedTotal) + ".";
+    }
     if (typeof bar === "number") {
       facts +=
         " " +
@@ -105,6 +190,8 @@
         )
       );
     }
+
+    renderHistogram(host, data);
 
     // One section per domain, carrying everything the page says
     // about that domain: its story counts in its header, and its

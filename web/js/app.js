@@ -49,10 +49,6 @@
   var seenState = loadSeenState();
   var priorSeenIds = seenState.ids.slice();
   var sessionSeenIds = seenState.ids.slice();
-  // Decided from the state as it stood when the page opened, before
-  // this visit writes its own record: a first visit shows the
-  // manifesto line under the heading.
-  var firstVisit = F.isFirstVisit(seenState);
 
   // The reader's own view, restored from the stored state (owner
   // bug report, 2026-11-30: a refresh lost the bar, the domains,
@@ -147,7 +143,6 @@
       return [];
     }
   }
-
   function saveFollows() {
     try {
       localStorage.setItem("arc_follows", JSON.stringify(follows));
@@ -177,6 +172,99 @@
       });
     }
     saveFollows();
+  }
+
+  // --- Saved and dismissed (iteration 12) ---------------------------------
+  //
+  // The gesture model's marks, kept on this device in the same
+  // store family as the rest of the reader's state. Saved stories
+  // are snapshots of the event records (the feed file only carries
+  // the recent run; a saved story must stay whole), reviewed in
+  // the Saved view. Dismissed stories leave the feed and stay out:
+  // the dismissal is the reader's, and it persists like their
+  // other settings. The most recent dismissal can be taken back
+  // from the dismiss bar, in either view; in the card view the
+  // deck returns to the restored story.
+  var savedStories = loadSavedStories();
+  var dismissedIds = loadDismissed();
+  var lastDismissedId = null;
+
+  function loadSavedStories() {
+    try {
+      return F.parseSavedStories(localStorage.getItem(cfg.SAVED_KEY));
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function storeSavedStories() {
+    try {
+      localStorage.setItem(cfg.SAVED_KEY, JSON.stringify(savedStories));
+    } catch (e) {
+      /* storage unavailable; the marks live for this session */
+    }
+  }
+
+  function loadDismissed() {
+    try {
+      return F.parseDismissed(localStorage.getItem(cfg.DISMISSED_KEY));
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function storeDismissed() {
+    try {
+      localStorage.setItem(cfg.DISMISSED_KEY, JSON.stringify(dismissedIds));
+    } catch (e) {
+      /* ignore */
+    }
+  }
+
+  function isSaved(id) {
+    return F.savedIds(savedStories).indexOf(id) !== -1;
+  }
+
+  function toggleSave(ev, node) {
+    if (isSaved(ev.id)) {
+      savedStories = F.removeSavedStory(savedStories, ev.id);
+    } else {
+      savedStories = F.upsertSavedStory(savedStories, ev);
+    }
+    storeSavedStories();
+    if (node) C.setSavedState(node, isSaved(ev.id));
+  }
+
+  function showDismissBar() {
+    var bar = document.getElementById("dismiss-bar");
+    if (bar) bar.hidden = false;
+  }
+
+  function hideDismissBar() {
+    var bar = document.getElementById("dismiss-bar");
+    if (bar) bar.hidden = true;
+  }
+
+  function dismissStory(ev) {
+    dismissedIds = F.addDismissedId(dismissedIds, ev.id);
+    storeDismissed();
+    lastDismissedId = ev.id;
+    showDismissBar();
+    render();
+  }
+
+  function undoDismiss() {
+    if (lastDismissedId == null) return;
+    var id = lastDismissedId;
+    dismissedIds = F.removeDismissedId(dismissedIds, id);
+    storeDismissed();
+    lastDismissedId = null;
+    hideDismissBar();
+    // In the card view the reader goes back to the story they
+    // just dismissed (owner ruling, 2026-11-30): the deck reopens
+    // on it, through the same remembered place the view restores.
+    if (state.viewMode === "cards") pendingCardId = id;
+    render();
   }
 
   // The filters live behind one quiet control on the status row.
@@ -282,7 +370,18 @@
         // where they resume.
         radio.checked = radio.value === state.timeframe;
         radio.addEventListener("change", function () {
+          var was = state.timeframe;
           state.timeframe = radio.value;
+          // All time (iteration 12, owner ruling 2026-11-30):
+          // choosing it moves the bar to 8.0 as a starting
+          // position, and leaves the bar fully the reader's from
+          // there. Adjusting the bar afterward does not leave the
+          // All time view; the preset is a position, not a lock.
+          if (radio.value === "all" && was !== "all") {
+            state.minScore = 8.0;
+            slider.value = "8";
+            out.textContent = state.minScore.toFixed(1);
+          }
           render();
         });
       });
@@ -472,6 +571,21 @@
   // full story at a time; the rest stay one arrow away.
   var openCard = null;
 
+  // The swipe model, wired the same in both views (iteration 12):
+  // right saves the story, left dismisses it. The card's own Save
+  // and Dismiss buttons, wired where the card is built, are the
+  // non touch equivalents.
+  function attachCardGestures(node, ev) {
+    C.attachSwipe(node, {
+      onSwipeSave: function () {
+        toggleSave(ev, node);
+      },
+      onSwipeDismiss: function () {
+        dismissStory(ev);
+      },
+    });
+  }
+
   function trackOpenCard(node, open) {
     if (open) {
       if (openCard && openCard !== node) C.setCardExpanded(openCard, false);
@@ -555,9 +669,15 @@
       arcStatus: arc ? arc.status : null,
       now: state.now,
       onSubjectClick: setSubject,
+      saved: isSaved(ev.id),
+      onSave: function (e) {
+        toggleSave(e, node);
+      },
+      onDismiss: dismissStory,
     });
     node.setAttribute("data-event-id", ev.id);
     list.appendChild(node);
+    attachCardGestures(node, ev);
     // The story on the screen counts as read, for the list's
     // muted treatment and for the completion state; the deck
     // itself never grays the story being read.
@@ -612,7 +732,13 @@
     renderSubjectBar();
     updateViewControl();
     var criteria = currentCriteria();
-    var visible = F.sortForFeed(F.filterEvents(state.events, criteria));
+    var inView = F.sortForFeed(F.filterEvents(state.events, criteria));
+    // Dismissed stories are out of the feed (iteration 12): the
+    // criteria decide what the view holds, and the reader's own
+    // dismissals leave it, in either reading mode.
+    var visible = inView.filter(function (ev) {
+      return dismissedIds.indexOf(ev.id) === -1;
+    });
     var belowCount = F.belowBarCount(state.events, criteria);
     lastVisible = visible;
     openCard = null;
@@ -631,7 +757,16 @@
 
     if (visible.length === 0) {
       status.textContent = "";
-      if (F.silenceKind(state.events, cfg.DEFAULT_MIN_SCORE) === "quiet-day") {
+      if (inView.length > 0) {
+        // The view held stories and the reader dismissed every
+        // one of them: that is a finish, not an empty result, and
+        // it reads as the completion state.
+        closingBlock = completionBlock(belowCount);
+        closingBlock.hidden = false;
+        list.appendChild(closingBlock);
+      } else if (
+        F.silenceKind(state.events, cfg.DEFAULT_MIN_SCORE) === "quiet-day"
+      ) {
         list.appendChild(quietDayBlock());
       } else {
         list.appendChild(
@@ -642,7 +777,11 @@
     }
 
     var minutes = F.readingMinutes(visible);
-    status.textContent = F.statusLine(visible.length, minutes);
+    status.textContent = F.statusLine(
+      visible.length,
+      minutes,
+      F.statusWindowWord(state.timeframe)
+    );
 
     if (state.viewMode === "cards") {
       renderCardView(list, visible, belowCount);
@@ -673,9 +812,15 @@
         seen: sessionSeenIds.indexOf(ev.id) !== -1,
         onSubjectClick: setSubject,
         onToggleExpand: trackOpenCard,
+        saved: isSaved(ev.id),
+        onSave: function (e) {
+          toggleSave(e, node);
+        },
+        onDismiss: dismissStory,
       });
       node.setAttribute("data-event-id", ev.id);
       list.appendChild(node);
+      attachCardGestures(node, ev);
       cards.push(node);
     }
     if (split) {
@@ -944,48 +1089,34 @@
         /* a malformed link names nothing; the feed opens whole */
       }
     }
-    // The card view's other ways through: a horizontal swipe on
-    // the deck, and the arrow keys. Both move the way the buttons
-    // do, and both stand down at the deck's ends.
-    var touchX = null;
-    document.addEventListener(
-      "touchstart",
-      function (e) {
-        touchX = e.changedTouches ? e.changedTouches[0].clientX : null;
-      },
-      { passive: true }
-    );
-    document.addEventListener("touchend", function (e) {
-      if (touchX == null) return;
-      var startX = touchX;
-      touchX = null;
-      if (state.viewMode !== "cards") return;
-      var endX = e.changedTouches ? e.changedTouches[0].clientX : null;
-      if (endX == null) return;
-      var dx = endX - startX;
-      if (dx <= -48) goCard(1);
-      else if (dx >= 48) goCard(-1);
-    });
+    // The dismiss bar's way back (iteration 12).
+    var dismissUndo = document.getElementById("dismiss-undo");
+    if (dismissUndo) dismissUndo.addEventListener("click", undoDismiss);
+    // The card view's keys: arrows move through the deck, and
+    // "s" saves or unsaves the story on screen, the keyboard twin
+    // of the swipe right (iteration 12). The deck's own swipes are
+    // the card gestures now (right saves, left dismisses), wired
+    // where each card is built; the iteration 11 document swipe
+    // that turned the deck is gone, so a swipe means the same
+    // thing in both views.
     document.addEventListener("keydown", function (e) {
       if (state.viewMode !== "cards") return;
-      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
       var drawer = document.getElementById("arc-drawer");
       if (drawer && !drawer.hidden) return;
       var target = e.target;
       var tag = target && target.tagName;
       if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT")
         return;
-      goCard(e.key === "ArrowRight" ? 1 : -1);
+      if (e.key === "ArrowRight") goCard(1);
+      else if (e.key === "ArrowLeft") goCard(-1);
+      else if (e.key === "s" || e.key === "S") {
+        var ev = lastVisible[state.cardIndex];
+        if (ev) {
+          var node = document.querySelector("#feed-list .card");
+          toggleSave(ev, node);
+        }
+      }
     });
-    // The manifesto line under the heading belongs to the first
-    // visit; after that the heading stands alone.
-    if (!firstVisit) {
-      var lede = document.querySelector(".lede");
-      if (lede) lede.hidden = true;
-      // A return visit gets the slimmer title treatment: the reader
-      // came for the stories, and the stack above them shrinks.
-      document.body.classList.add("return-visit");
-    }
     document
       .getElementById("arc-close")
       .addEventListener("click", closeArc);

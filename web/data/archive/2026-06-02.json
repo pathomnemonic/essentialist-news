@@ -1,0 +1,77 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-06-02",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-33",
+   "headline": "Nations sign the first binding treaty banning autonomous weapons",
+   "consensus_summary": "More than sixty states signed a treaty banning weapons that select and engage targets without human control, the first binding international agreement on autonomous weapons, with verification inspections to begin next year.",
+   "summary_long": "More than sixty states signed a treaty banning weapons that select and engage targets without human control. The negotiation took four years and nearly failed twice over verification: how inspectors confirm a system cannot fire on its own is a harder problem than counting missiles. The treaty answers it with design audits and a standing inspectorate, the first of its kind for software. One outlet counts 64 signatories while the depositary's own list names 61. Signing is not ratification, and several large military powers stayed outside the room, which is where the treaty's real test will come.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "One outlet counts 64 signatories; the depositary's published list names 61 states."
+    }
+   ],
+   "scale": 8.0,
+   "permanence": 8.0,
+   "composite": 8.0,
+   "pre_score": 7.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "BBC News",
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/autonomy-treaty",
+     "title": "Nations sign the first binding treaty banning autonomous weapons",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/autonomy-treaty-bbc",
+     "title": "Nations sign the first binding treaty banning autonomous weapons",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/autonomy-treaty-aj",
+     "title": "Nations sign the first binding treaty banning autonomous weapons",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/autonomy-treaty-guardian",
+     "title": "Nations sign the first binding treaty banning autonomous weapons",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/autonomy-treaty",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-02T18:00:00Z",
+     "scale": 8.0,
+     "permanence": 8.0,
+     "composite": 8.0
+    }
+   ],
+   "event_date": "2026-06-02T18:00:00Z"
+  }
+ ]
+}

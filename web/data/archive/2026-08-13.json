@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-13",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-85",
+   "headline": "Development banks agree to forgive a tranche of climate debt",
+   "consensus_summary": "A group of development banks agreed to forgive a tranche of debt for states hit by climate disasters, the first time forgiveness rather than rescheduling was offered at this scale.",
+   "summary_long": "A group of development banks agreed to forgive a tranche of debt for states hit by climate disasters. Forgiveness rather than rescheduling is the novelty: past practice lent disaster struck states more money to repay the old money, deepening the hole the storm dug. The tranche is modest against total climate debt, and the banks present it as a template, with eligibility tied to the disaster's measured scale so the next case does not need a new negotiation. Whether finance ministries treat it as precedent or exception is the question that follows.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5,
+   "pre_score": 5.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/climate-debt-ft",
+     "title": "Development banks agree to forgive a tranche of climate debt",
+     "tier": 3
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/climate-debt-aj",
+     "title": "Development banks agree to forgive a tranche of climate debt",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/climate-debt-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-13T20:00:00Z",
+     "scale": 5.5,
+     "permanence": 5.5,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-08-13T20:00:00Z"
+  }
+ ]
+}

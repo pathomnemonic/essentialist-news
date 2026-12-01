@@ -149,6 +149,30 @@ def _absorb_into_arc(arc: Arc, record: dict, result: dict, records_by_id: dict) 
         headline["score_history"] = [dict(e) for e in arc.score_history]
 
 
+def score_bands(events) -> list:
+    """The run's scored events counted into one point score bands.
+
+    The honest form of the distribution visual the owner asked for
+    (2026-11-30): our unit is clustered events, not raw articles, so
+    a fitted curve would overstate the data; the stats carry real
+    counts per band and the Scoring page draws exactly those. Bands
+    are [0,1), [1,2), ..., [9,10]: the last band closes the scale,
+    so a composite of exactly 10.0 still lands inside it.
+    """
+    counts = [0] * 10
+    for e in events:
+        idx = int(e["composite"])
+        if idx < 0:
+            idx = 0
+        elif idx > 9:
+            idx = 9
+        counts[idx] += 1
+    return [
+        {"min": float(i), "max": float(i + 1), "count": counts[i]}
+        for i in range(10)
+    ]
+
+
 def build_stats(feeds, raw_items, events, now) -> dict:
     """The run's transparency counts, for the How scoring works page.
 
@@ -189,6 +213,7 @@ def build_stats(feeds, raw_items, events, now) -> dict:
             "events_published": len(events),
             "above_bar": sum(1 for e in events if e["composite"] >= bar),
         },
+        "score_bands": score_bands(events),
         "feeds": [
             {
                 "name": feed.name,

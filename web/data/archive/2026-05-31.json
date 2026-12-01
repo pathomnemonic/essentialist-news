@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-05-31",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-47",
+   "headline": "Grain prices ease after a larger than expected harvest forecast",
+   "consensus_summary": "Global grain prices eased after forecasters raised their harvest estimates for the coming season, citing good rains across two of the largest exporting regions.",
+   "summary_long": "Global grain prices eased after forecasters raised their harvest estimates for the coming season. Good rains across two of the largest exporting regions lifted expected wheat and maize yields, and futures markets moved within the day. Prices remain well above their level of five years ago, and the forecast is a forecast: a dry month in either region would reverse it, which is why traders treat the first estimate of a season as the least reliable. For importing countries, even a small easing matters, since grain is bought in dollars on thin budgets.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/grain-prices-reuters",
+     "title": "Grain prices ease after a larger than expected harvest forecast",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/grain-prices-bb",
+     "title": "Grain prices ease after a larger than expected harvest forecast",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/grain-prices-reuters",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-05-31T19:00:00Z",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-05-31T19:00:00Z"
+  }
+ ]
+}

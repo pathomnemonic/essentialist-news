@@ -1,50 +1,103 @@
 {
- "product": "Essentialist News",
- "generated_at": "2026-12-01T04:37:05.744777+00:00",
+ "product": "see PRODUCT_NAME in pipeline config",
+ "generated_at": "2026-12-01T04:00:00Z",
+ "fixture": true,
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 6291,
-   "events_published": 6,
-   "above_bar": 0
+   "raw_items": 412,
+   "events_published": 32,
+   "above_bar": 10
   },
   {
    "domain": "Science & Medicine",
-   "raw_items": 580,
-   "events_published": 1,
-   "above_bar": 0
+   "raw_items": 286,
+   "events_published": 31,
+   "above_bar": 9
   },
   {
    "domain": "AI & Technology",
-   "raw_items": 2144,
-   "events_published": 7,
-   "above_bar": 2
+   "raw_items": 354,
+   "events_published": 25,
+   "above_bar": 5
   },
   {
    "domain": "Macroeconomics",
-   "raw_items": 1271,
-   "events_published": 3,
-   "above_bar": 1
+   "raw_items": 198,
+   "events_published": 24,
+   "above_bar": 7
   },
   {
    "domain": "Climate & Energy",
-   "raw_items": 388,
-   "events_published": 2,
-   "above_bar": 1
+   "raw_items": 167,
+   "events_published": 28,
+   "above_bar": 9
   },
   {
    "domain": "Policy & Law",
-   "raw_items": 271,
-   "events_published": 12,
-   "above_bar": 2
+   "raw_items": 143,
+   "events_published": 26,
+   "above_bar": 5
   }
  ],
  "totals": {
-  "raw_items": 10945,
-  "events_published": 20,
-  "above_bar": 3
+  "raw_items": 1560,
+  "events_published": 150,
+  "above_bar": 35
  },
+ "score_bands": [
+  {
+   "min": 0.0,
+   "max": 1.0,
+   "count": 0
+  },
+  {
+   "min": 1.0,
+   "max": 2.0,
+   "count": 1
+  },
+  {
+   "min": 2.0,
+   "max": 3.0,
+   "count": 27
+  },
+  {
+   "min": 3.0,
+   "max": 4.0,
+   "count": 29
+  },
+  {
+   "min": 4.0,
+   "max": 5.0,
+   "count": 33
+  },
+  {
+   "min": 5.0,
+   "max": 6.0,
+   "count": 32
+  },
+  {
+   "min": 6.0,
+   "max": 7.0,
+   "count": 12
+  },
+  {
+   "min": 7.0,
+   "max": 8.0,
+   "count": 12
+  },
+  {
+   "min": 8.0,
+   "max": 9.0,
+   "count": 4
+  },
+  {
+   "min": 9.0,
+   "max": 10.0,
+   "count": 0
+  }
+ ],
  "feeds": [
   {
    "name": "BBC World",
@@ -387,7 +440,7 @@
    "language": "en"
   },
   {
-   "name": "El Pa\u00eds (English)",
+   "name": "El País (English)",
    "domain": "Geopolitics",
    "language": "en"
   },
@@ -497,7 +550,7 @@
    "language": "bn"
   },
   {
-   "name": "\u010cT24",
+   "name": "ČT24",
    "domain": "Geopolitics",
    "language": "cs"
   },
@@ -552,7 +605,7 @@
    "language": "de"
   },
   {
-   "name": "S\u00fcddeutsche Zeitung",
+   "name": "Süddeutsche Zeitung",
    "domain": "Geopolitics",
    "language": "de"
   },
@@ -582,7 +635,7 @@
    "language": "es"
   },
   {
-   "name": "ABC (Espa\u00f1a)",
+   "name": "ABC (España)",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -597,12 +650,12 @@
    "language": "es"
   },
   {
-   "name": "Clar\u00edn",
+   "name": "Clarín",
    "domain": "Geopolitics",
    "language": "es"
   },
   {
-   "name": "Deutsche Welle (Espa\u00f1ol)",
+   "name": "Deutsche Welle (Español)",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -612,7 +665,7 @@
    "language": "es"
   },
   {
-   "name": "El Comercio (Per\u00fa)",
+   "name": "El Comercio (Perú)",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -627,12 +680,12 @@
    "language": "es"
   },
   {
-   "name": "El Nuevo D\u00eda",
+   "name": "El Nuevo Día",
    "domain": "Geopolitics",
    "language": "es"
   },
   {
-   "name": "El Pa\u00eds",
+   "name": "El País",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -657,7 +710,7 @@
    "language": "es"
   },
   {
-   "name": "La Naci\u00f3n",
+   "name": "La Nación",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -817,7 +870,7 @@
    "language": "pl"
   },
   {
-   "name": "RTP Not\u00edcias",
+   "name": "RTP Notícias",
    "domain": "Geopolitics",
    "language": "pt"
   },
@@ -827,7 +880,7 @@
    "language": "pt"
   },
   {
-   "name": "Deutsche Welle (Portugu\u00eas)",
+   "name": "Deutsche Welle (Português)",
    "domain": "Geopolitics",
    "language": "pt"
   },
@@ -837,12 +890,12 @@
    "language": "pt"
   },
   {
-   "name": "Correio da Manh\u00e3",
+   "name": "Correio da Manhã",
    "domain": "Geopolitics",
    "language": "pt"
   },
   {
-   "name": "Metr\u00f3poles",
+   "name": "Metrópoles",
    "domain": "Geopolitics",
    "language": "pt"
   },
@@ -877,17 +930,17 @@
    "language": "sv"
   },
   {
-   "name": "Anadolu Ajans\u0131",
+   "name": "Anadolu Ajansı",
    "domain": "Geopolitics",
    "language": "tr"
   },
   {
-   "name": "BBC T\u00fcrk\u00e7e",
+   "name": "BBC Türkçe",
    "domain": "Geopolitics",
    "language": "tr"
   },
   {
-   "name": "H\u00fcrriyet",
+   "name": "Hürriyet",
    "domain": "Geopolitics",
    "language": "tr"
   },
@@ -1037,17 +1090,17 @@
    "language": "de"
   },
   {
-   "name": "Expansi\u00f3n",
+   "name": "Expansión",
    "domain": "Macroeconomics",
    "language": "es"
   },
   {
-   "name": "Gesti\u00f3n",
+   "name": "Gestión",
    "domain": "Macroeconomics",
    "language": "es"
   },
   {
-   "name": "\u00c1mbito",
+   "name": "Ámbito",
    "domain": "Macroeconomics",
    "language": "es"
   },
@@ -1082,7 +1135,7 @@
    "language": "es"
   },
   {
-   "name": "Mongabay (Espa\u00f1ol)",
+   "name": "Mongabay (Español)",
    "domain": "Climate & Energy",
    "language": "es"
   },

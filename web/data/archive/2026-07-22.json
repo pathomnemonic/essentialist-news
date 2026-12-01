@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-22",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-65",
+   "headline": "Insurers publish the first standard for climate risk disclosure",
+   "consensus_summary": "A group of large insurers published the first shared standard for disclosing climate risk in their portfolios, giving investors a common way to compare exposure.",
+   "summary_long": "A group of large insurers published the first shared standard for disclosing climate risk in their portfolios. Standards matter in finance because they decide what can be compared: until now each insurer described its exposure in its own way, which made the numbers decorative. A common standard lets investors and regulators see whose book is concentrated in flood plains and carbon heavy assets. Insurers are a useful place for this to start, since they pay for climate damage directly and have the data to price it.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 5.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Bloomberg",
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/climate-disclosure-bb",
+     "title": "Insurers publish the first standard for climate risk disclosure",
+     "tier": 3
+    },
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/climate-disclosure-ft",
+     "title": "Insurers publish the first standard for climate risk disclosure",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/climate-disclosure-bb",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-22T22:00:00Z",
+     "scale": 4.5,
+     "permanence": 5.5,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-07-22T22:00:00Z"
+  }
+ ]
+}

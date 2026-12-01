@@ -1,13 +1,14 @@
 /* Service worker: cache the app shell cache-first, and the feed and
  * archive data network-first with a cache fallback, so the last feed you
  * loaded stays readable offline. Bump VERSION when the shell changes. */
-var VERSION = "shell-v13";
+var VERSION = "shell-v14";
 var SHELL = [
   "./",
   "index.html",
   "archive.html",
   "settings.html",
   "about.html",
+  "saved.html",
   "css/styles.css",
   "js/config.js",
   "js/filters.js",
@@ -17,6 +18,8 @@ var SHELL = [
   "js/app.js",
   "js/archive.js",
   "js/settings.js",
+  "js/saved.js",
+  "js/intro.js",
   "favicon.svg",
   "favicon.ico",
   "assets/logo.svg",
