@@ -113,6 +113,20 @@
         }
         if (!locked && mark) mark.remove();
         host.classList.toggle("is-locked", locked);
+        // The unlock line (iteration 21, owner ruling): every
+        // locked gate says how it opens, in one quiet line after
+        // the gated block, present exactly while it is locked.
+        var note = host.nextElementSibling;
+        var hasNote = note && note.classList &&
+          note.classList.contains("pro-unlock-note");
+        if (locked && !hasNote) {
+          var p = document.createElement("p");
+          p.className = "pro-unlock-note";
+          p.textContent =
+            "Part of Pro. It unlocks with a Pro plan on your account.";
+          host.parentNode.insertBefore(p, host.nextSibling);
+        }
+        if (!locked && hasNote) note.remove();
       });
   }
 
@@ -344,6 +358,15 @@
   function syncPrefsUp() {
     if (!state.user) return Promise.resolve();
     var d = readDeviceState();
+    // The shared domains column may never carry an empty list
+    // (owner ruling, 2026-12-01): the digest form guards its own
+    // submit, but this sync writes the feed view's domains into
+    // the same column unguarded, and an empty list stored here
+    // came back as a feed with no domains. An empty view list
+    // syncs as every domain, which is what empty means.
+    if (d.view && Array.isArray(d.view.domains) && d.view.domains.length === 0) {
+      d.view = Object.assign({}, d.view, { domains: cfg.DOMAINS.slice() });
+    }
     var row = P.prefsRowFromState(d.view, d.digest, d.sub, d.theme, d.scheme);
     row.user_id = state.user.id;
     return client().then(function (sb) {

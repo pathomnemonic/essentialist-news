@@ -19,6 +19,25 @@
   opacity: 0.85;
 }
 
+/* Locked means visibly greyed (iteration 21, owner ruling,
+   superseding the iteration 18 contrast compromise for gated
+   blocks): a locked Pro control or section renders desaturated
+   and dimmed, its controls disabled by the surfaces that own
+   them, while staying fully visible with its Pro mark. Pro
+   readers see the same blocks in full color. The single gated
+   option inside a larger control (Everything so far's label)
+   greys on its own, not the whole control around it. */
+[data-pro-gate].is-locked,
+#pro-subfilters.is-locked {
+  filter: saturate(0.15);
+  opacity: 0.78;
+}
+.pro-unlock-note {
+  font-size: 0.85em;
+  color: var(--muted);
+  margin: 0.35rem 0 0.9rem;
+}
+
 #pro-subfilters .subfilter-group {
   margin-top: 0.9em;
 }

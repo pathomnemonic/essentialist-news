@@ -454,6 +454,72 @@
     return wrap;
   }
 
+  // The bias pill's pop up (iteration 21): one shared dialog for
+  // every card on the page. It names the outlet, its rating in
+  // words, and how the rating was reached, in plain language and
+  // naming no outside organization (the standing rule for public
+  // surfaces). The full breakdown stays one tap further, on the
+  // outlet's own page.
+  var biasPop = null;
+
+  function closeBiasPop() {
+    if (biasPop) {
+      biasPop.remove();
+      biasPop = null;
+      document.removeEventListener("keydown", biasPopKey);
+    }
+  }
+
+  function biasPopKey(e) {
+    if (e.key === "Escape") closeBiasPop();
+  }
+
+  function openBiasPop(entry) {
+    var bl = BL();
+    if (!bl || !entry) return;
+    closeBiasPop();
+    var overlay = el("div", "bias-pop-overlay");
+    var pop = el("div", "bias-pop");
+    pop.setAttribute("role", "dialog");
+    pop.setAttribute("aria-modal", "true");
+    pop.setAttribute("aria-label", "How " + entry.outlet + " was rated");
+    pop.appendChild(el("h3", "bias-pop-title", entry.outlet));
+    pop.appendChild(el(
+      "p", "bias-pop-rating",
+      "Rated " + entry.rating + " · " + entry.agreement
+    ));
+    pop.appendChild(el(
+      "p", "bias-pop-text",
+      "This is our own rating. A panel of three AI reviewers rated " +
+        "this outlet independently, each working from an evidence pack " +
+        "covering its ownership, funding and sponsorships, endorsement " +
+        "history, and corrections practice. The published rating is " +
+        "the panel's middle rating; where reviewers disagreed by two " +
+        "steps or more, the outlet went back for a second round with " +
+        "shared evidence before anything was published."
+    ));
+    var agreement = bl.agreementText(entry.agreement);
+    if (agreement) pop.appendChild(el("p", "bias-pop-text", agreement));
+    var url = bl.breakdownUrlFor(entry);
+    if (url) {
+      var link = el("a", "bias-pop-link", "The full breakdown");
+      link.href = url;
+      pop.appendChild(link);
+    }
+    var close = el("button", "bias-pop-close", "Close");
+    close.type = "button";
+    close.addEventListener("click", closeBiasPop);
+    pop.appendChild(close);
+    overlay.appendChild(pop);
+    overlay.addEventListener("click", function (e) {
+      if (e.target === overlay) closeBiasPop();
+    });
+    document.body.appendChild(overlay);
+    biasPop = overlay;
+    document.addEventListener("keydown", biasPopKey);
+    close.focus();
+  }
+
   // The reader's own marks on a story (iteration 21, gap G9): a
   // watch word they named appears in this story, or an outlet
   // they boosted is among its sources. One quiet line in the
@@ -996,38 +1062,7 @@
     meta.appendChild(tile);
     card.appendChild(meta);
 
-    // The lead outlet's panel bias rating (iteration 15): one
-    // quiet line under the top line, factual and nothing more:
-    // the outlet, its rating word, and how much the panel agreed
-    // ("Lead source Reuters · Center · Agreed"). Built only when
-    // the caller passes a ratings index and the lead outlet is
-    // rated; an unrated lead outlet leaves the face exactly as it
-    // was. The full per outlet labels live in the expansion's
-    // Sources list.
-    var blFace = BL();
-    if (blFace && opts.biasIndex) {
-      var faceEntry = blFace.primaryRating(opts.biasIndex, ev);
-      var faceBias = blFace.faceBiasText(faceEntry);
-      if (faceBias) {
-        // The line is a link (iteration 16): the same quiet words,
-        // now opening the lead outlet's breakdown, the "Why this
-        // rating?" view. The face text itself is unchanged.
-        var faceUrl = blFace.breakdownUrlFor(faceEntry);
-        if (faceUrl) {
-          var faceLine = el("p", "bias-line");
-          var faceLink = el("a", "bias-line-link", faceBias);
-          faceLink.href = faceUrl;
-          faceLink.setAttribute(
-            "aria-label",
-            "Why this rating? " + faceEntry.outlet + ": " + faceEntry.rating
-          );
-          faceLine.appendChild(faceLink);
-          card.appendChild(faceLine);
-        } else {
-          card.appendChild(el("p", "bias-line", faceBias));
-        }
-      }
-    }
+    // The lead outlet's pill is built after the summary, below.
 
     // The headline opens the article (owner ruling, iteration 10):
     // the event's primary link, in a new tab, with the source
@@ -1051,6 +1086,39 @@
     // headline, before any assessment. What happened, then why it
     // matters and how it was assessed, then the supporting evidence.
     card.appendChild(el("p", "summary", ev.consensus_summary));
+
+    // The lead outlet's pill (iteration 21, owner ruling, replacing
+    // the iteration 15 face line and the Filters bias picker):
+    // under the story, a small pill naming the outlet whose
+    // reporting leads this story, colored by that outlet's panel
+    // rating, blue to red at the rating's intensity, so the lean
+    // reads at a glance. Tapping it opens the rating pop up.
+    // Built only when the caller passes a ratings index and the
+    // lead outlet is rated; an unrated lead outlet gets no pill
+    // and no placeholder.
+    var blFace = BL();
+    if (blFace && opts.biasIndex) {
+      var pillEntry = blFace.primaryRating(opts.biasIndex, ev);
+      if (pillEntry) {
+        var pillColors = blFace.pillColors(pillEntry.position);
+        var pill = el("button", "bias-pill", pillEntry.outlet);
+        pill.type = "button";
+        pill.style.background = pillColors.background;
+        pill.style.color = pillColors.color;
+        pill.setAttribute(
+          "aria-label",
+          pillEntry.outlet + ", rated " + pillEntry.rating +
+            ". How this rating was reached"
+        );
+        (function (entry) {
+          pill.addEventListener("click", function (event) {
+            event.stopPropagation();
+            openBiasPop(entry);
+          });
+        })(pillEntry);
+        card.appendChild(pill);
+      }
+    }
 
     // The assessment block: the significance line and the trust
     // and arc line, grouped as one quieter unit. Since iteration

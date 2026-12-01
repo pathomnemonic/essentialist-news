@@ -1181,15 +1181,44 @@ button.tag:active {
 .source-list { list-style: none; margin: 0; padding: 0; }
 .source-list li { margin: 0.3rem 0; }
 
-/* Panel bias ratings (iteration 15). The card face's line: one
- * quiet factual line under the top line, in the muted register,
- * naming the lead outlet, its rating word, and the panel's
- * agreement. Nothing about it competes with the headline. */
-.bias-line {
-  margin: 0 0 0.45rem;
+/* Panel bias ratings. The lead outlet's pill (iteration 21,
+ * replacing the iteration 15 face line): the outlet's name on a
+ * ground colored by its rating, blue to red at the rating's
+ * intensity; the colors arrive inline from bias.js pillColors.
+ * Under the story, small, and tappable to the rating pop up. */
+.bias-pill {
+  display: inline-block;
+  margin: 0.15rem 0 0.55rem;
+  padding: 0.22rem 0.65rem;
+  border: none;
+  border-radius: 999px;
   font-size: 0.78rem;
-  color: var(--muted);
+  font-weight: 600;
+  cursor: pointer;
 }
+.bias-pop-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 20, 35, 0.5);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  z-index: 60;
+}
+.bias-pop {
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 16px;
+  padding: 1.2rem 1.3rem;
+  max-width: 26rem;
+  width: 100%;
+  box-shadow: var(--shadow, 0 12px 40px rgba(10, 20, 35, 0.3));
+}
+.bias-pop-title { margin: 0 0 0.3rem; font-size: 1.15rem; }
+.bias-pop-rating { margin: 0 0 0.7rem; font-weight: 600; }
+.bias-pop-text { margin: 0 0 0.7rem; line-height: 1.6; color: var(--ink); }
+.bias-pop-link { display: inline-block; margin: 0.2rem 0 0.9rem; }
+.bias-pop-close { display: block; }
 /* The per outlet label in the Sources list: the rating word in
  * small muted text beside the outlet's name, never a badge, never
  * a color: the rating is a fact about the outlet, not a verdict
@@ -1220,17 +1249,17 @@ button.tag:active {
 .coverage-text { margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--muted); }
 .coverage-note { margin: 0.2rem 0 0; font-size: 0.8rem; color: var(--muted); }
 
-/* The breakdown links (iteration 16): the face line and the
- * source label keep their quiet muted register exactly; being a
- * link is carried by a faint underline, never by color or weight,
- * so a rating still reads as a fact, not a call to action. */
-.bias-line-link, a.source-bias {
+/* The breakdown links (iteration 16): the source label keeps
+ * its quiet muted register exactly; being a link is carried by
+ * a faint underline, never by color or weight, so a rating
+ * still reads as a fact, not a call to action. */
+a.source-bias {
   color: inherit;
   text-decoration: underline;
   text-decoration-color: var(--border);
   text-underline-offset: 0.18em;
 }
-.bias-line-link:hover, a.source-bias:hover {
+a.source-bias:hover {
   text-decoration-color: currentColor;
 }
 
@@ -2220,3 +2249,51 @@ body.intro-open {
 .funnel-walk li { line-height: 1.5; }
 .funnel-walk strong { font-weight: 700; }
 
+
+/* Digest background samples (iteration 21): one tappable sample
+ * story block per candidate background on the Digest page. The
+ * block's colors arrive inline from the candidate's own token
+ * set (digest.js mirrors the email template's BACKGROUNDS); the
+ * layout lives here. The score tile keeps its heat colors. */
+.digest-bg-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.7rem;
+  margin: 0 0 0.7rem;
+  cursor: pointer;
+}
+.digest-bg-option.is-selected { outline: 2px solid var(--accent); }
+.digest-bg-option:disabled { cursor: default; opacity: 0.85; }
+.digest-bg-card {
+  display: block;
+  border-radius: 10px;
+  padding: 0.8rem 0.9rem;
+}
+.digest-bg-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.8rem;
+  margin-bottom: 0.4rem;
+}
+.digest-bg-tile {
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 0.05rem 0.4rem;
+  font-size: 0.85rem;
+  background: var(--heat-bg);
+  color: var(--heat-ink);
+}
+.digest-bg-headline {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.35;
+  margin-bottom: 0.3rem;
+}
+.digest-bg-summary { display: block; font-size: 0.88rem; line-height: 1.5; }
+.digest-bg-name { display: block; margin-top: 0.55rem; font-size: 0.85rem; }

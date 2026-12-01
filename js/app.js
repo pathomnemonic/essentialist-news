@@ -483,6 +483,17 @@
         ) {
           return;
         }
+        // The last domain cannot be switched off (owner ruling,
+        // 2026-12-01): a zero domain selection may not be saved
+        // from any surface, and an empty list means all domains
+        // everywhere it is read, so a chip click that would empty
+        // the set simply does not happen.
+        if (
+          state.domains.length === 1 &&
+          state.domains[0] === domain
+        ) {
+          return;
+        }
         state.domains = F.toggleDomain(state.domains, domain);
         state.revealLevels = 0;
         state.subjectReveal = false;
@@ -614,24 +625,10 @@
       });
     });
 
-    // The lead source bias control (iteration 15): any lead
-    // outlet, or only stories whose lead outlet's panel rating
-    // falls in one band. It rides the same segmented pattern as
-    // the order option and persists with the rest of the view.
-    // Free for every reader: it filters the same centrally
-    // scored stories by a published rating, like the bar itself.
-    document.querySelectorAll('input[name="bias"]').forEach(function (radio) {
-      radio.checked = radio.value === state.bias;
-      radio.addEventListener("change", function () {
-        state.bias = window.BiasLogic
-          ? window.BiasLogic.biasFilterName(radio.value)
-          : "any";
-        state.revealLevels = 0;
-        state.subjectReveal = false;
-        state.cardIndex = 0;
-        render();
-      });
-    });
+    // The lead source bias picker is gone (iteration 21, owner
+    // ruling): bias is no longer a filter. Each story carries a
+    // pill naming its lead outlet, colored by that outlet's
+    // rating, built in cards.js from the same ratings index.
   }
 
   // --- Feed rendering -----------------------------------------------------
@@ -653,19 +650,6 @@
       timeframe: state.timeframe,
       now: state.now || Date.now(),
     };
-    // The lead source bias control (iteration 15): with a band
-    // chosen and the ratings loaded, each event's lead band is
-    // resolved here, once per render, and the matcher in
-    // filters.js compares plain values. An event whose lead
-    // outlet is unrated resolves to null and matches no band.
-    if (state.bias !== "any" && state.biasIndex && window.BiasLogic) {
-      var byEvent = {};
-      state.events.forEach(function (ev) {
-        byEvent[ev.id] = window.BiasLogic.primaryBand(state.biasIndex, ev);
-      });
-      criteria.biasBand = state.bias;
-      criteria.biasByEvent = byEvent;
-    }
     // Subject reading narrows the domains to the one subject, over
     // the reader's saved switches: reading intent wins for this
     // view (Filters.subjectCriteria). The bar and the window stay
@@ -711,7 +695,9 @@
           // view to this.
           domains: state.subject ? [state.subject] : state.domains,
           domainTotal: cfg.DOMAINS.length,
-          noDomains: state.subject ? false : state.domains.length === 0,
+          // There is no no domains state (owner ruling,
+          // 2026-12-01): an empty domain list means all domains.
+          noDomains: false,
           timeframe: state.timeframe,
         })
       )
