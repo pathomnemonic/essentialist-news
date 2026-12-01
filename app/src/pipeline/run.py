@@ -74,6 +74,7 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
         "source_count": cluster.source_count,
         "outlet_count": cluster.outlet_count,
         "lineage_count": cluster.lineage_count,
+        "languages": cluster.languages,
         "single_source": flags["single_source"],
         "early_developing": flags["early_developing"],
         "sources": cluster.sources,
@@ -187,7 +188,12 @@ def build_stats(feeds, raw_items, events, now) -> dict:
             "above_bar": sum(1 for e in events if e["composite"] >= bar),
         },
         "feeds": [
-            {"name": feed.name, "domain": feed.domain} for feed in feeds
+            {
+                "name": feed.name,
+                "domain": feed.domain,
+                "language": feed.language,
+            }
+            for feed in feeds
         ],
     }
 

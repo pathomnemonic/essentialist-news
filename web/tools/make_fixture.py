@@ -523,7 +523,12 @@ def load_feed_list():
         sys.modules[spec.name] = module
         spec.loader.exec_module(module)
         return [
-            {"name": feed.name, "domain": feed.domain} for feed in module.FEEDS
+            {
+                "name": feed.name,
+                "domain": feed.domain,
+                "language": feed.language,
+            }
+            for feed in module.FEEDS
         ]
     except Exception:
         seen = {}
@@ -531,7 +536,8 @@ def load_feed_list():
             for name, _slug in row[7]:
                 seen.setdefault(name, row[5][0])
         return [
-            {"name": name, "domain": domain} for name, domain in seen.items()
+            {"name": name, "domain": domain, "language": "en"}
+            for name, domain in seen.items()
         ]
 
 

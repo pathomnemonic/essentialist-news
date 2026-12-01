@@ -23,7 +23,7 @@ def product_name():
 
 CHECKS = [
     ("/", ["feed-list", "domain-chips", 'name="timeframe"',
-           "filter-toggle", "Filters"]),
+           "filter-toggle", "Filters", "feed-funnel"]),
     ("/index.html", ["arc-drawer", "min-score"]),
     ("/archive.html", ["archive-list"]),
     ("/settings.html", ["prefs-form", "rss-link", "noise-floor"]),
@@ -33,9 +33,9 @@ CHECKS = [
                      "score is at or above it"]),
     ("/css/styles.css", ["--bg", ":focus-visible", '[data-theme="dark"]']),
     ("/js/config.js", ["PRODUCT_NAME"]),
-    ("/js/filters.js", ["filterEvents", "filtersControlText"]),
-    ("/js/cards.js", ["eventCard"]),
-    ("/js/app.js", ["arc_follows", "filtersControlText"]),
+    ("/js/filters.js", ["filterEvents", "filtersControlText", "funnelLine"]),
+    ("/js/cards.js", ["eventCard", "formatRelative"]),
+    ("/js/app.js", ["arc_follows", "filtersControlText", "funnelLine"]),
     ("/js/archive.js", ["ARCHIVE_INDEX_URL"]),
     ("/js/settings.js", ["user_preferences", "digest_cadence"]),
     ("/js/chrome.js", ["data-theme"]),

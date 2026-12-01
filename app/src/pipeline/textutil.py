@@ -2,6 +2,19 @@
 
 Everything here is pure and reproducible: the same input always yields the
 same output, which is what makes the pre-LLM funnel testable.
+
+Language note (iteration 9): these helpers were written for English and
+still assume it. The token pattern is ASCII, so accented letters are
+dropped or split at word edges; the stopword set is English; entity
+extraction leans on English capitalization habits. Since iteration 9
+the feed list carries many other languages, and items in those
+languages flow through here unchanged in behavior: nothing in this
+module branches on the item's language tag yet. The practical effect
+is that non English text yields poorer tokens, keywords, and SimHash
+fingerprints than English text does, so cross language matching is
+weaker than same language matching. That is a known limitation to
+fix deliberately in a later round, not something to paper over here;
+the English fixture corpus behaves exactly as before.
 """
 
 from __future__ import annotations

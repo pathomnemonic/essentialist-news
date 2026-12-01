@@ -46,6 +46,16 @@ class Cluster:
         return len(self.sources)
 
     @property
+    def languages(self) -> list[str]:
+        """The languages this event's reporting arrived in, sorted.
+
+        Carried from the feeds through ingest; recorded on the event
+        so later rounds can weigh coverage across languages. It plays
+        no part in clustering or scoring today.
+        """
+        return sorted({item.language for item in self.items})
+
+    @property
     def outlet_count(self) -> int:
         """Distinct mastheads carrying the event, wire copies included."""
         return self.source_count
@@ -171,6 +181,12 @@ def cluster_items(
     kept, extra_sources, _ = collapse_near_duplicates(items)
 
     docs = [f"{i.title} {i.title} {i.summary}" for i in kept]
+    # The vectorizer's stop words are English (iteration 9 note): a
+    # non English document keeps its function words as features,
+    # which dilutes its similarity to everything, and two reports of
+    # the same event in different languages share few tokens, so
+    # they rarely cluster together. Same language clustering is
+    # unaffected in kind. See textutil.py's language note.
     vectorizer = TfidfVectorizer(stop_words="english", min_df=1)
     try:
         matrix = vectorizer.fit_transform(docs)

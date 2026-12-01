@@ -893,3 +893,92 @@ test("card order: story first, then the assessment block, then evidence", () => 
     delete globalThis.document;
   }
 });
+
+test("card time is an age while fresh, a short date inside a week, a full date beyond", () => {
+  // NOW is pinned at 2026-11-30T12:00:00Z at the top of this file.
+  const at = (msAgo) => new Date(NOW - msAgo).toISOString();
+  const MIN = 60e3, HOUR = 3600e3, DAY = 24 * HOUR;
+  // Under a minute, and the singular forms.
+  assert.equal(Cards.formatRelative(at(30e3), NOW), "just now");
+  assert.equal(Cards.formatRelative(at(1 * MIN), NOW), "1 minute ago");
+  assert.equal(Cards.formatRelative(at(40 * MIN), NOW), "40 minutes ago");
+  // The boundaries the format turns on.
+  assert.equal(Cards.formatRelative(at(59 * MIN), NOW), "59 minutes ago");
+  assert.equal(Cards.formatRelative(at(1 * HOUR), NOW), "1 hour ago");
+  assert.equal(Cards.formatRelative(at(3 * HOUR), NOW), "3 hours ago");
+  assert.equal(Cards.formatRelative(at(23 * HOUR), NOW), "23 hours ago");
+  assert.equal(Cards.formatRelative(at(24 * HOUR), NOW), "Nov 29");
+  assert.equal(Cards.formatRelative(at(6 * DAY), NOW), "Nov 24");
+  assert.equal(Cards.formatRelative(at(7 * DAY), NOW), "Nov 23, 2026");
+  // An unparseable date falls back to the full form, untouched.
+  assert.equal(Cards.formatRelative("not a date", NOW), "not a date");
+});
+
+test("a built card carries the relative time judged against the given clock", () => {
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const card = Cards.eventCard({
+      id: "card-rel",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: new Date(NOW - 3 * 3600e3).toISOString(),
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 2, outlet_count: 2, lineage_count: 2,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [],
+      sources_differ: null,
+      links: [
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+      ],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+    }, { now: NOW });
+    const meta = card.children[0];
+    const date = meta.children.find((n) => n.className === "card-date");
+    assert.equal(date.textContent, "3 hours ago");
+  } finally {
+    delete globalThis.document;
+  }
+});
+
+test("the funnel line states the latest run from the stats the file carries", () => {
+  // Against the shipped fixture stats, word for word.
+  const stats = JSON.parse(
+    readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
+  assert.equal(
+    Filters.funnelLine(stats),
+    "In the latest run, 1,560 items were read and 26 events " +
+      "scored at or above 5.5.");
+  // Singular forms agree with their counts.
+  assert.equal(
+    Filters.funnelLine({
+      default_bar: 5.5, totals: { raw_items: 1, above_bar: 1 },
+    }),
+    "In the latest run, 1 item was read and 1 event scored at or above 5.5.");
+  // Thousands carry their separator; the bar keeps its decimal.
+  assert.equal(
+    Filters.funnelLine({
+      default_bar: 8, totals: { raw_items: 30125, above_bar: 0 },
+    }),
+    "In the latest run, 30,125 items were read and 0 events " +
+      "scored at or above 8.0.");
+});
+
+test("the funnel line is absent when the stats do not carry its numbers", () => {
+  assert.equal(Filters.funnelLine(null), null);
+  assert.equal(Filters.funnelLine({}), null);
+  assert.equal(Filters.funnelLine({ totals: {} }), null);
+  assert.equal(
+    Filters.funnelLine({ default_bar: 5.5, totals: { raw_items: 10 } }),
+    null);
+  assert.equal(
+    Filters.funnelLine({
+      default_bar: "5.5", totals: { raw_items: 10, above_bar: 2 },
+    }),
+    null);
+});

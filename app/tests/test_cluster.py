@@ -169,3 +169,11 @@ def test_coverage_flags_well_corroborated_fresh_event_is_not_early():
     assert cluster.lineage_count == 3
     flags = coverage_flags(cluster, composite=7.5, now=REF)
     assert flags == {"single_source": False, "early_developing": False}
+
+
+def test_cluster_records_the_languages_of_its_items():
+    a, b = _rates_pair()
+    b.language = "es"
+    clusters = cluster_items([a, b], reference=REF)
+    big = max(clusters, key=lambda c: c.source_count)
+    assert big.languages == ["en", "es"]

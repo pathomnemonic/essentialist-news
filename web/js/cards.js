@@ -40,6 +40,36 @@
     });
   }
 
+  var MINUTE_MS = 60 * 1000;
+  var HOUR_MS = 60 * MINUTE_MS;
+  var DAY_MS = 24 * HOUR_MS;
+
+  // The card's time, in the reader's terms: an age while the event
+  // is fresh ("40 minutes ago", "3 hours ago"), the short date
+  // inside the first week ("Nov 28"), and the full date only beyond
+  // that. A full date and time on every card read like a records
+  // system; an age reads like news. now is milliseconds since the
+  // epoch: the feed passes the clock it froze when the page opened,
+  // so the words agree with the briefing on screen. Display only:
+  // nothing here feeds the filters, the grouping, or the seen
+  // state, and an unparseable date falls back to the full form.
+  function formatRelative(iso, now) {
+    var t = Date.parse(iso);
+    if (isNaN(t)) return formatDateTime(iso);
+    var ageMs = (typeof now === "number" ? now : Date.now()) - t;
+    if (ageMs < MINUTE_MS) return "just now";
+    if (ageMs < HOUR_MS) {
+      var minutes = Math.floor(ageMs / MINUTE_MS);
+      return minutes + (minutes === 1 ? " minute ago" : " minutes ago");
+    }
+    if (ageMs < DAY_MS) {
+      var hours = Math.floor(ageMs / HOUR_MS);
+      return hours + (hours === 1 ? " hour ago" : " hours ago");
+    }
+    if (ageMs < 7 * DAY_MS) return formatShortDate(iso);
+    return formatDate(iso);
+  }
+
   // Order links so the pipeline's primary link (the representative
   // item: highest tier source, earliest first) comes first, as the
   // product promises primary sources first.
@@ -383,6 +413,8 @@
   // the "Previously on this story" button for events that belong to an arc.
   // opts.arcStatus, when given, is the arc's lifecycle status; a resolved
   // or gone quiet arc names itself on the face (see arcStatusText).
+  // opts.now, when given, is the clock the card's relative time is
+  // judged against (the feed's frozen briefing clock).
   function eventCard(ev, opts) {
     opts = opts || {};
     var card = el("article", "card");
@@ -392,7 +424,9 @@
     (ev.domains || []).forEach(function (d) {
       meta.appendChild(el("span", "tag", d));
     });
-    meta.appendChild(el("span", "card-date", formatDateTime(ev.event_date)));
+    meta.appendChild(
+      el("span", "card-date", formatRelative(ev.event_date, opts.now))
+    );
     card.appendChild(meta);
 
     var headline = el("h2", "card-headline", ev.headline);
@@ -462,6 +496,7 @@
     formatDate: formatDate,
     formatDateTime: formatDateTime,
     formatShortDate: formatShortDate,
+    formatRelative: formatRelative,
     orderedLinks: orderedLinks,
     trustLine: trustLine,
     trustLineText: trustLineText,

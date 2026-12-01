@@ -77,8 +77,8 @@ def test_demo_run_emits_stats_with_shape_and_counts(tmp_path):
             "domain", "raw_items", "events_published", "above_bar",
         }
     assert stats["feeds"] == [
-        {"name": "Fixture Wire", "domain": "Macroeconomics"},
-        {"name": "Fixture Gazette", "domain": "Macroeconomics"},
+        {"name": "Fixture Wire", "domain": "Macroeconomics", "language": "en"},
+        {"name": "Fixture Gazette", "domain": "Macroeconomics", "language": "en"},
     ]
 
     # Counts against the demo run itself: both fixture feeds are
@@ -274,3 +274,11 @@ def test_run_untouched_arcs_go_stalled_then_faded(tmp_path):
     differ_types = [d["type"] for d in treaty["sources_differ"]]
     assert "fact" in differ_types
     assert "framing" in differ_types
+
+
+def test_demo_run_events_carry_languages(tmp_path):
+    run_demo(tmp_path)
+    feed = json.loads((tmp_path / "feed.json").read_text(encoding="utf-8"))
+    assert feed["events"]
+    for event in feed["events"]:
+        assert event["languages"] == ["en"]

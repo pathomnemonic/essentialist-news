@@ -35,6 +35,10 @@ class RawItem:
     summary: str
     published_at: str | None  # ISO 8601 UTC
     fetched_at: str  # ISO 8601 UTC
+    # The publishing feed's language (ISO 639-1), stamped at parse
+    # time from the Feed record. Defaults to English so items built
+    # by hand (tests, older JSONL) stay valid.
+    language: str = "en"
 
     def published_dt(self) -> datetime | None:
         if not self.published_at:
@@ -107,6 +111,7 @@ def parse_feed(xml_text: str, feed: Feed, fetched_at: str | None = None) -> list
                 summary=summary,
                 published_at=_entry_datetime(entry),
                 fetched_at=fetched_at,
+                language=feed.language,
             )
         )
     return items
