@@ -126,7 +126,7 @@
         indexCache = index;
         if (!index.length) {
           list.appendChild(
-            C.el("li", null, "No past digests yet.")
+            C.el("li", null, "No days in the archive yet.")
           );
           return;
         }

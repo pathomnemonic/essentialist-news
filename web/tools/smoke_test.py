@@ -42,7 +42,10 @@ CHECKS = [
     ("/archive.html", ["archive-list", "site-menu",
                        "archive-search-input", "account.html",
                        # The bias module rides the archive's cards too.
-                       "js/bias.js"]),
+                       "js/bias.js",
+                       # The lede names what the archive is: the
+                       # scored record, not digests (iteration 19).
+                       "Every event the pipeline scored"]),
     ("/settings.html", ["settings-section", "site-menu",
                         "data-intro-open", "digest.html",
                         "settings-account-line", "bars-list",
@@ -52,7 +55,11 @@ CHECKS = [
                         "text-size-list"]),
     ("/digest.html", ["prefs-form", "rss-link", "noise-floor",
                       "site-menu", "Digest", 'value="daily"',
-                      "digest-domains-error", "account.html"]),
+                      "digest-domains-error", "account.html",
+                      # The honest cadence and storage words
+                      # (iteration 19): no Sunday the sender does
+                      # not keep, no schema name in reader copy.
+                      "at most one digest a week"]),
     ("/account.html", ["auth-form", "auth-google", "auth-apple",
                        "account-rss-link", "site-menu",
                        "js/account-page.js"]),
@@ -66,7 +73,13 @@ CHECKS = [
                      # The bias ratings section and its outlets
                      # list (iteration 16).
                      "Outlet bias ratings", "bias-outlets",
-                     "js/bias.js", "js/bias-breakdown.js"]),
+                     "js/bias.js", "js/bias-breakdown.js",
+                     # The hostile reviewer fixes (iteration 19):
+                     # the run scale the funnel on this page
+                     # proves, and the rated set's smallness
+                     # stated where the ratings are explained.
+                     "tens of thousands of articles",
+                     "The rated set is still small"]),
     ("/bias.html", ["Why this rating?", "bias-breakdown",
                     "js/bias.js", "js/bias-breakdown.js"]),
     ("/css/styles.css", ["--bg", ":focus-visible", '[data-theme="dark"]',
@@ -109,19 +122,31 @@ CHECKS = [
                       "setCardExpanded", "summary_long",
                       "attachSwipe", "card-actions", "setSavedState",
                       "swipe-stamp", "score-tile", "scoreHeatClass",
-                      "expand-word", "Unsaved", "flashStamp"]),
+                      "expand-word", "Unsaved", "flashStamp",
+                      # The Scoring page named in the why-score
+                      # text is a real link (iteration 19).
+                      "scoringLink"]),
     ("/js/app.js", ["arc_follows", "filtersControlText",
                     "renderCardView", "restoreView",
                     "floorOverride", "sortEvents", "EssentialistFeed",
                     "subjectRevealBlock", "BIAS_RATINGS_URL",
-                    "feed-updated"]),
-    ("/js/archive.js", ["ARCHIVE_INDEX_URL", "BIAS_RATINGS_URL"]),
+                    "feed-updated",
+                    # The follow note tells the truth about
+                    # accounts and push (iteration 19).
+                    "push alert to signed in readers"]),
+    ("/js/archive.js", ["ARCHIVE_INDEX_URL", "BIAS_RATINGS_URL",
+                        # The archive is the judged record, not
+                        # digests (iteration 19).
+                        "No days in the archive yet."]),
     ("/js/settings.js", ["settings-account-line", "listBars",
                          "exportWeekText", "bar-form", "renderSchemes",
                          "renderTextSizes",
                          "color-schemes"]),
     ("/js/digest.js", ["user_preferences", "digest_cadence",
-                       "initialDigestDomains", "digestDomainsError"]),
+                       "initialDigestDomains", "digestDomainsError",
+                       # No placeholder RSS address offered as a
+                       # link while signed out (iteration 19).
+                       "Sign in to see your personal RSS address"]),
     ("/js/pro.js", ["canUse", "applySubfilters", "accountPlan",
                     "stateFromPrefsRow", "prefsRowFromState",
                     "color-schemes", "color_scheme"]),
@@ -137,7 +162,10 @@ CHECKS = [
                      "breakdownView", "breakdownUrl", "ratedOutlets"]),
     ("/js/bias-breakdown.js", ["bias-breakdown", "bias-outlets",
                                "breakdownView", "ratedOutlets",
-                               "Why this rating?"]),
+                               "Why this rating?",
+                               # The index says the rated set is
+                               # partial (iteration 19).
+                               "rated so far"]),
     ("/data/bias-ratings.json", ["ratings", "agreement", "position"]),
     ("/data/bias-breakdowns/reuters.json", ["raters", "evidence",
                                             "aggregation"]),
@@ -146,7 +174,7 @@ CHECKS = [
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
     ("/js/intro.js", ["Welcome", "significance score", "Swipe right",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v21", "no-cache"]),
+    ("/sw.js", ["shell-v22", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

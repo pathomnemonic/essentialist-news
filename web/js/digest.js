@@ -95,11 +95,19 @@
   function renderRss() {
     var link = document.getElementById("rss-link");
     if (!link) return;
-    var token = cfg.RSS_TOKEN_PLACEHOLDER;
-    if (A && A.state.profile && A.state.profile.rss_token) {
-      token = A.state.profile.rss_token;
+    // Signed out there is no token, and the placeholder address
+    // is not a real feed: showing it as a link would offer the
+    // reader a dead address dressed as theirs. It renders as
+    // plain words until a signed in profile supplies the token.
+    if (!(A && A.state.profile && A.state.profile.rss_token)) {
+      link.removeAttribute("href");
+      link.textContent = "Sign in to see your personal RSS address";
+      return;
     }
-    var url = cfg.RSS_URL_TEMPLATE.replace("{token}", token);
+    var url = cfg.RSS_URL_TEMPLATE.replace(
+      "{token}",
+      A.state.profile.rss_token
+    );
     link.textContent = url;
     link.setAttribute("href", url);
   }

@@ -1404,12 +1404,12 @@
           "p",
           "follow-note",
           isFollowing(arcId)
-            ? "Saved on this device only. When accounts launch, this " +
-              "follow moves to your account and the story's resolution " +
-              "will trigger a notification. Nothing can be sent yet."
-            : "Following is saved on this device only for now. When " +
-              "accounts launch, the story's resolution will trigger an " +
-              "email or push notification; no notification can be sent yet."
+            ? "Saved on this device, and on your account when you " +
+              "are signed in. When this story resolves, signed in " +
+              "readers with push alerts on are told; nothing is emailed."
+            : "Following is saved on this device, and on your " +
+              "account when you are signed in. A resolution sends a " +
+              "push alert to signed in readers who have push on."
         )
       );
     }
