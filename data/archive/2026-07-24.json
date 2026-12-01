@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-24",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-66",
+   "headline": "Open speech model released for forty low resource languages",
+   "consensus_summary": "Researchers released an open speech recognition model covering forty languages that commercial systems largely ignore, trained on radio archives donated by public broadcasters.",
+   "summary_long": "Researchers released an open speech recognition model covering forty languages that commercial systems largely ignore. The languages are spoken by hundreds of millions of people, but they lack the transcribed audio that training requires, so the team built the corpus from radio archives donated by public broadcasters. An open model matters here because the communities involved can adapt it themselves, for transcription, education, and access tools, without waiting for a platform to find their language profitable. Accuracy still trails the big commercial languages by a wide margin.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/speech-model",
+     "title": "Open speech model released for forty low resource languages",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/speech-model-guardian",
+     "title": "Open speech model released for forty low resource languages",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/speech-model",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-24T17:00:00Z",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-07-24T17:00:00Z"
+  }
+ ]
+}

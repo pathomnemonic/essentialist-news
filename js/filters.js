@@ -5,7 +5,7 @@
   "use strict";
 
   var HOUR_MS = 60 * 60 * 1000;
-  var TIMEFRAME_HOURS = { "24h": 24, "7d": 24 * 7, "30d": 24 * 30 };
+  var TIMEFRAME_HOURS = { "24h": 24, "7d": 24 * 7, "30d": 24 * 30, all: Infinity };
   var MAJOR_FLOOR = 8.0; // "All-Time Major Events" means composite >= 8.0.
 
   // The default window is the week (owner ruling, 2026-11-30,
@@ -18,7 +18,7 @@
   var DEFAULT_TIMEFRAME = "7d";
 
   // criteria: { minScore:number, domains:string[] (empty = all),
-  //             timeframe:'24h'|'7d'|'30d'|'major', now:number (ms epoch) }
+  //             timeframe:'24h'|'7d'|'30d'|'major'|'all', now:number (ms epoch) }
 
   // The effective score floor for a view: the major view never drops
   // below MAJOR_FLOOR, whatever the slider says.
@@ -39,10 +39,11 @@
     if (criteria.noDomains) return false;
     var domains = criteria.domains || [];
     var now = criteria.now;
-    var maxAgeMs =
-      criteria.timeframe === "major"
-        ? Infinity
-        : TIMEFRAME_HOURS[criteria.timeframe] * HOUR_MS;
+    // The major view and the plain All time view (iteration 12)
+    // carry no age limit at all; the windowed views read their
+    // span from the table.
+    var hours = TIMEFRAME_HOURS[criteria.timeframe];
+    var maxAgeMs = hours == null ? Infinity : hours * HOUR_MS;
     if (domains.length > 0) {
       var hit = (ev.domains || []).some(function (d) {
         return domains.indexOf(d) !== -1;
@@ -121,6 +122,7 @@
     "7d": "the last 7 days",
     "30d": "the last 30 days",
     major: "the full run",
+    all: "the full run",
   };
 
   // The quiet state's title names the span it was judged on, the way
@@ -134,6 +136,7 @@
     "7d": "A quiet week.",
     "30d": "A quiet month.",
     major: "A quiet run.",
+    all: "A quiet run.",
   };
 
   function quietDayTitle(timeframe) {
@@ -184,13 +187,18 @@
   // exact for the same reason (composite < floor). These builders
   // own the wording so the tests can pin it word for word.
 
-  // The feed's status line: how many stories clear the reader's bar,
-  // and the reading time they add up to.
-  function statusLine(count, minutes) {
+  // The feed's status line: how many stories cleared the reader's
+  // bar, and the reading time they add up to. Since iteration 12
+  // this line is the feed's only line under the header, and it is
+  // worded on the owner's pattern (2026-11-30): "5 stories cleared
+  // your bar this week · about 10 minutes of reading." Past tense:
+  // the run has happened; the stories are what it left standing.
+  function statusLine(count, minutes, windowWord) {
     var line =
       count +
-      (count === 1 ? " story clears" : " stories clear") +
+      (count === 1 ? " story cleared" : " stories cleared") +
       " your bar";
+    if (windowWord) line += " " + windowWord;
     if (minutes > 0) {
       line +=
         minutes === 1
@@ -200,6 +208,24 @@
       line += ".";
     }
     return line;
+  }
+
+  // The status line's window word, on the owner's pattern: the
+  // default view reads "this week". The major and all time views
+  // carry no window word; their span is the whole run, and the
+  // line does not pretend otherwise.
+  var STATUS_WINDOW_WORDS = {
+    "24h": "today",
+    "7d": "this week",
+    "30d": "this month",
+    major: null,
+    all: null,
+  };
+
+  function statusWindowWord(timeframe) {
+    return Object.prototype.hasOwnProperty.call(STATUS_WINDOW_WORDS, timeframe)
+      ? STATUS_WINDOW_WORDS[timeframe]
+      : null;
   }
 
   // The line under the caught up title.
@@ -224,13 +250,13 @@
 
   // The completion state's second line: the run's scale, stated at
   // the moment the reader finishes, so the filtering is visible
-  // there and not only in the funnel line at the top. Built only
-  // from numbers stats.json actually carries: the raw items the
-  // latest run read, the events it scored and published, how many
-  // of them cleared the default bar, and that bar. Returns null
-  // when the stats do not carry those numbers, so the completion
-  // state simply leaves the line out, the way the funnel line
-  // leaves itself out.
+  // there and not only in the funnel line at the top. All three
+  // stages in one breath, like the funnel line (owner ruling,
+  // 2026-11-30): the raw items the latest run read, the events
+  // they covered, how many of them cleared the default bar, and
+  // that bar. Returns null when the stats do not carry those
+  // numbers, so the completion state simply leaves the line out,
+  // the way the funnel line leaves itself out.
   function completionRunLine(stats) {
     if (!stats || typeof stats !== "object") return null;
     var totals = stats.totals || {};
@@ -249,10 +275,10 @@
       "In the latest run, " +
       formatCount(raw) +
       (raw === 1 ? " item was" : " items were") +
-      " read and " +
+      " read, covering " +
       scored +
-      (scored === 1 ? " event was" : " events were") +
-      " scored; " +
+      (scored === 1 ? " event" : " events") +
+      "; " +
       above +
       " of them cleared the default bar of " +
       bar.toFixed(1) +
@@ -449,7 +475,9 @@
   // and the matcher reads it through criteriaDomains as none).
   // Unknown domain names are dropped. defaults is
   // { minScore, timeframe, allDomains }.
-  var TIMEFRAME_NAMES = { "24h": true, "7d": true, "30d": true, major: true };
+  var TIMEFRAME_NAMES = {
+    "24h": true, "7d": true, "30d": true, major: true, all: true,
+  };
 
   function restoreView(view, defaults) {
     var all = (defaults.allDomains || []).slice();
@@ -516,6 +544,7 @@
     "7d": "Last 7 days",
     "30d": "Last 30 days",
     major: "All-time major (sets your bar to 8.0)",
+    all: "All time",
   };
 
   // Shorter words for the one line summary of a view, so the line
@@ -526,6 +555,7 @@
     "7d": "7 days",
     "30d": "30 days",
     major: "Major events",
+    all: "All time",
   };
 
   // Domain chip state. The chips are checkboxes over the full domain
@@ -699,25 +729,31 @@
     return n.toLocaleString("en-US");
   }
 
-  // The funnel, stated where the reader lands: how much the latest
-  // run read, and how little of it scored at or above the default
-  // bar. One quiet line of editorial furniture under the status
-  // row, in the same register as the updated line. It is built only
-  // from numbers stats.json actually carries: the run's raw item
-  // total, its count of events at or above the default bar, and
-  // that bar. Returns null when the stats do not carry those
-  // numbers, so the feed leaves the line out entirely, the way the
-  // Scoring page leaves its run section out when the file is
-  // missing. The reader's own window counts never appear here; the
-  // status line already speaks for the view.
+  // The funnel, stated where the reader lands, in all three of
+  // its stages in one breath (owner ruling, 2026-11-30, 6:55 PM
+  // MST): how many items the latest run read, how many events
+  // they covered, and how many of those scored at or above the
+  // default bar. The middle stage is the one the old wording
+  // skipped, and skipping it misled: the run's items and the
+  // reader's window counts never reconciled on the face of it.
+  // Built only from numbers stats.json actually carries: the
+  // run's raw item total, its scored event total, its count at
+  // or above the default bar, and that bar. Returns null when
+  // the stats do not carry those numbers, so the feed leaves the
+  // line out entirely, the way the Scoring page leaves its run
+  // section out when the file is missing. The reader's own
+  // window counts never appear here; the status line already
+  // speaks for the view.
   function funnelLine(stats) {
     if (!stats || typeof stats !== "object") return null;
     var totals = stats.totals || {};
     var raw = totals.raw_items;
+    var scored = totals.events_published;
     var above = totals.above_bar;
     var bar = stats.default_bar;
     if (
       typeof raw !== "number" ||
+      typeof scored !== "number" ||
       typeof above !== "number" ||
       typeof bar !== "number"
     )
@@ -726,13 +762,180 @@
       "In the latest run, " +
       formatCount(raw) +
       (raw === 1 ? " item was" : " items were") +
-      " read and " +
+      " read, covering " +
+      scored +
+      (scored === 1 ? " event" : " events") +
+      "; " +
       above +
-      (above === 1 ? " event" : " events") +
-      " scored at or above " +
+      " of them scored at or above " +
       bar.toFixed(1) +
       "."
     );
+  }
+
+  // --- Saved and dismissed (iteration 12) ------------------------------
+  //
+  // The gesture model's two marks, kept on this device only (the
+  // same store the reader's settings live in, per the owner's
+  // persistence ruling): a swipe right, or the Save button, keeps
+  // a story for later; a swipe left, or the Dismiss button, takes
+  // it out of the feed. Saved stories are kept as snapshots of the
+  // event records themselves, because the feed file only carries
+  // the recent run: a story saved this month must still be whole
+  // when the reader comes back for it. Dismissals need only the
+  // ids. Both lists are bounded, like the seen list, so storage
+  // stays small forever. Storage lives in the pages; these are
+  // only the shapes.
+
+  var DISMISSED_CAP = 500;
+  var SAVED_CAP = 200;
+
+  function parseIdList(raw, cap) {
+    var limit = cap || DISMISSED_CAP;
+    if (!raw) return [];
+    var data;
+    try {
+      data = JSON.parse(raw);
+    } catch (e) {
+      return [];
+    }
+    if (!Array.isArray(data)) return [];
+    var seen = {};
+    var out = [];
+    data.forEach(function (id) {
+      if (typeof id !== "string" || seen[id]) return;
+      seen[id] = true;
+      out.push(id);
+    });
+    return out.length > limit ? out.slice(out.length - limit) : out;
+  }
+
+  function parseDismissed(raw) {
+    return parseIdList(raw, DISMISSED_CAP);
+  }
+
+  function addDismissedId(ids, id) {
+    var out = (ids || []).filter(function (x) {
+      return x !== id;
+    });
+    out.push(id);
+    return out.length > DISMISSED_CAP
+      ? out.slice(out.length - DISMISSED_CAP)
+      : out;
+  }
+
+  function removeDismissedId(ids, id) {
+    return (ids || []).filter(function (x) {
+      return x !== id;
+    });
+  }
+
+  // The saved stories: whole event records, most recently saved
+  // first. A stored entry counts only if it is an object carrying
+  // a string id; anything else is dropped on the floor here rather
+  // than breaking the Saved view later.
+  function parseSavedStories(raw) {
+    if (!raw) return [];
+    var data;
+    try {
+      data = JSON.parse(raw);
+    } catch (e) {
+      return [];
+    }
+    if (!Array.isArray(data)) return [];
+    var seen = {};
+    var out = [];
+    data.forEach(function (entry) {
+      if (!entry || typeof entry !== "object") return;
+      if (typeof entry.id !== "string" || seen[entry.id]) return;
+      seen[entry.id] = true;
+      out.push(entry);
+    });
+    return out.slice(0, SAVED_CAP);
+  }
+
+  function savedIds(stories) {
+    return (stories || []).map(function (entry) {
+      return entry.id;
+    });
+  }
+
+  // Save (or re-save) a story: its snapshot goes to the front, any
+  // older snapshot of the same story goes away, and the list stays
+  // inside its cap.
+  function upsertSavedStory(stories, ev) {
+    if (!ev || typeof ev.id !== "string") return (stories || []).slice();
+    var out = [ev].concat(
+      (stories || []).filter(function (entry) {
+        return entry.id !== ev.id;
+      })
+    );
+    return out.slice(0, SAVED_CAP);
+  }
+
+  function removeSavedStory(stories, id) {
+    return (stories || []).filter(function (entry) {
+      return entry.id !== id;
+    });
+  }
+
+  // --- Score distribution (iteration 12) -------------------------------
+  //
+  // The Scoring page's histogram model: the run's scored events in
+  // one point bands, drawn as real counts, never a fitted curve
+  // (owner direction, 2026-11-30: our unit is clustered events, so
+  // a smooth curve would overstate the data). The pipeline emits
+  // the bands in stats.score_bands; this builder validates them
+  // and works out the drawing geometry: each band's height as a
+  // percentage of the tallest band, and where the reader's bar
+  // falls across the 0 to 10 scale, with its label's alignment so
+  // the label never spills off either end. Returns null when the
+  // stats carry no usable bands, so the page leaves the chart out.
+  function scoreHistogram(stats, bar) {
+    if (!stats || !Array.isArray(stats.score_bands)) return null;
+    if (!stats.score_bands.length) return null;
+    var bands = [];
+    for (var i = 0; i < stats.score_bands.length; i++) {
+      var b = stats.score_bands[i];
+      if (
+        !b ||
+        typeof b.min !== "number" ||
+        typeof b.max !== "number" ||
+        typeof b.count !== "number" ||
+        !isFinite(b.min) ||
+        !isFinite(b.max) ||
+        !isFinite(b.count)
+      )
+        return null;
+      bands.push({ min: b.min, max: b.max, count: b.count });
+    }
+    var total = 0;
+    var tallest = 0;
+    bands.forEach(function (b) {
+      total += b.count;
+      if (b.count > tallest) tallest = b.count;
+    });
+    bands.forEach(function (b) {
+      b.heightPct = tallest > 0 ? Math.round((b.count / tallest) * 1000) / 10 : 0;
+    });
+    var cleanBar =
+      typeof bar === "number" && isFinite(bar)
+        ? Math.min(10, Math.max(0, bar))
+        : null;
+    return {
+      bands: bands,
+      total: total,
+      bar: cleanBar,
+      barPct: cleanBar == null ? null : cleanBar * 10,
+      barAlign:
+        cleanBar == null
+          ? null
+          : cleanBar <= 1.2
+            ? "start"
+            : cleanBar >= 8.8
+              ? "end"
+              : "center",
+    };
   }
 
   var Filters = {
@@ -746,6 +949,7 @@
     quietDayLine: quietDayLine,
     noMatchesCause: noMatchesCause,
     statusLine: statusLine,
+    statusWindowWord: statusWindowWord,
     completionLine: completionLine,
     completionRunLine: completionRunLine,
     noMatchesBelowLine: noMatchesBelowLine,
@@ -776,6 +980,16 @@
     filtersDiffer: filtersDiffer,
     filtersControlText: filtersControlText,
     funnelLine: funnelLine,
+    parseDismissed: parseDismissed,
+    addDismissedId: addDismissedId,
+    removeDismissedId: removeDismissedId,
+    parseSavedStories: parseSavedStories,
+    savedIds: savedIds,
+    upsertSavedStory: upsertSavedStory,
+    removeSavedStory: removeSavedStory,
+    scoreHistogram: scoreHistogram,
+    DISMISSED_CAP: DISMISSED_CAP,
+    SAVED_CAP: SAVED_CAP,
     DEFAULT_TIMEFRAME: DEFAULT_TIMEFRAME,
     TIMEFRAME_LABELS: TIMEFRAME_LABELS,
     MAJOR_FLOOR: MAJOR_FLOOR,

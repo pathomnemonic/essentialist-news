@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-06-15",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-52",
+   "headline": "Researchers publish the genome of an endangered frog species",
+   "consensus_summary": "Researchers published the full genome of an endangered frog species, a reference they said will help breeding programmes avoid inbreeding in the remaining population.",
+   "summary_long": "Researchers published the full genome of an endangered frog species. The species survives in a handful of ponds, and its captive breeding programme has struggled with the quiet problem of small populations: without a genome, keepers cannot tell which pairings avoid inbreeding. The reference sequence lets them plan pairings across zoos and reserves as one managed population. Genomes of this kind have become routine to produce; what remains rare is the follow through, turning a sequence into breeding decisions year after year.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 3.5,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Science",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/frog-genome",
+     "title": "Researchers publish the genome of an endangered frog species",
+     "tier": 1
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/frog-genome-nature",
+     "title": "Researchers publish the genome of an endangered frog species",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/frog-genome",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-15T22:00:00Z",
+     "scale": 2.5,
+     "permanence": 3.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-06-15T22:00:00Z"
+  }
+ ]
+}

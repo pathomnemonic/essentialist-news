@@ -1023,3 +1023,450 @@ button.tag:active {
   .card-headline { font-size: 1.13rem; }
   .meter-row { grid-template-columns: 5.5rem 1fr 2.2rem; }
 }
+
+/* Iteration 12: the app shell and the gestures. The top bar is
+   three things only: the hamburger on the left, the wordmark, and
+   the page's quiet controls on the right (the theme toggle
+   everywhere; on the feed, the Filters control beside it).
+   Navigation lives in the menu the hamburger opens. Cards take
+   the swipe model in both views, with the Save and Dismiss
+   buttons as the non touch form of the same two gestures. The
+   introduction is a full screen overlay: a zen welcome, a short
+   spiel, and a hands on tutorial on one real story. */
+
+/* --- The top bar and the menu --- */
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.topbar .brand {
+  margin: 0;
+}
+
+.topbar-controls {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.menu-button {
+  width: 2.3rem;
+  height: 2.3rem;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  padding: 0;
+}
+
+.menu-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  display: block;
+}
+
+.site-menu {
+  margin-top: 0.6rem;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 0.4rem;
+  animation: menu-in 180ms var(--ease);
+}
+
+.site-menu[hidden] {
+  display: none;
+}
+
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+.site-menu a,
+.site-menu-item {
+  padding: 0.55rem 0.8rem;
+  border-radius: calc(var(--radius) - 8px);
+  color: var(--ink);
+  text-decoration: none;
+  font: inherit;
+  background: none;
+  border: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.site-menu a:hover,
+.site-menu-item:hover {
+  background: var(--accent-soft);
+}
+
+.site-menu a[aria-current="page"] {
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
+/* --- The dismiss bar --- */
+
+.dismiss-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0 0 1rem;
+  padding: 0.6rem 0.9rem;
+  background: var(--accent-soft);
+  border-radius: var(--radius);
+  animation: menu-in 180ms var(--ease);
+}
+
+.dismiss-bar[hidden],
+.subject-bar[hidden] {
+  display: none;
+}
+
+.dismiss-line {
+  margin: 0;
+}
+
+/* --- Card gestures and actions --- */
+
+.card {
+  position: relative;
+  touch-action: pan-y;
+}
+
+.card::before,
+.card::after {
+  position: absolute;
+  top: 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity 120ms linear;
+  pointer-events: none;
+}
+
+.card::before {
+  content: "Save";
+  left: 1rem;
+  color: var(--accent-strong);
+}
+
+.card::after {
+  content: "Dismiss";
+  right: 1rem;
+  color: var(--muted);
+}
+
+.card.swipe-save::before,
+.card.swipe-dismiss::after {
+  opacity: 1;
+}
+
+.card-leaving {
+  transition:
+    transform 190ms var(--ease),
+    opacity 190ms var(--ease);
+  transform: translateX(-24px);
+  opacity: 0;
+}
+
+.card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.card-action {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.card-action:hover {
+  color: var(--accent-strong);
+  border-color: var(--accent);
+}
+
+.card-action[aria-pressed="true"] {
+  color: var(--accent-strong);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+
+/* --- The Saved view's quiet state --- */
+
+.quiet-state {
+  text-align: center;
+  padding: 3rem 1rem;
+}
+
+/* --- The score histogram (Scoring page) --- */
+
+.histogram-wrap {
+  margin: 1.4rem 0 0.4rem;
+}
+
+.histogram {
+  position: relative;
+  display: flex;
+  gap: 4px;
+  height: 10rem;
+  /* The bar mark's label rides in this top band, clear of the
+     counts that crown the tallest bars. */
+  padding-top: 1.35rem;
+}
+
+.histogram-col {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-rows: 1.15rem 1fr 1.15rem;
+  justify-items: center;
+}
+
+.histogram-count {
+  font-size: 0.8rem;
+  color: var(--muted);
+  align-self: end;
+}
+
+.histogram-bar {
+  width: 72%;
+  max-width: 2.4rem;
+  min-height: 2px;
+  background: var(--accent);
+  border-radius: 5px 5px 0 0;
+  align-self: end;
+}
+
+.histogram-band {
+  font-size: 0.8rem;
+  color: var(--muted);
+  align-self: start;
+}
+
+.histogram-mark {
+  position: absolute;
+  top: 0;
+  bottom: 1.15rem;
+  width: 0;
+  border-left: 2px solid var(--ink);
+}
+
+.histogram-mark-label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--bg);
+  padding: 0 0.3rem;
+}
+
+.histogram-caption {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 0.6rem 0 0;
+}
+
+/* --- The introduction --- */
+
+body.intro-open {
+  overflow: hidden;
+}
+
+.intro {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: var(--bg);
+  overflow-y: auto;
+  display: flex;
+}
+
+.intro[hidden] {
+  display: none;
+}
+
+.intro-skip {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font: inherit;
+  font-size: 0.9rem;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0.4rem 0.6rem;
+}
+
+.intro-stage {
+  margin: auto;
+  width: 100%;
+  max-width: 34rem;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.intro-step {
+  animation: intro-fade 600ms var(--ease) both;
+}
+
+.intro-welcome {
+  text-align: center;
+  padding-top: 10vh;
+}
+
+.intro-word {
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 12vw, 4.2rem);
+  line-height: 1.1;
+  margin: 0;
+  animation: intro-arrive 2.8s var(--ease) both;
+}
+
+@keyframes intro-arrive {
+  from {
+    opacity: 0;
+    letter-spacing: 0.14em;
+  }
+  to {
+    opacity: 1;
+    letter-spacing: 0.01em;
+  }
+}
+
+.intro-sub {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin: 0.9rem 0 2.4rem;
+  animation: intro-fade 1.6s var(--ease) 0.9s both;
+}
+
+.intro-welcome .intro-primary {
+  animation: intro-fade 1.6s var(--ease) 1.5s both;
+}
+
+@keyframes intro-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.intro-primary {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.6rem 1.4rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+  cursor: pointer;
+}
+
+.intro-quiet {
+  font: inherit;
+  background: none;
+  border: 0;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0.5rem 0.7rem;
+}
+
+.intro-spiel .intro-line {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  margin: 0 0 1.2rem;
+  animation: intro-fade 1.2s var(--ease) both;
+}
+
+.intro-spiel .intro-line:nth-child(2) {
+  animation-delay: 0.45s;
+}
+
+.intro-spiel .intro-line:nth-child(3) {
+  animation-delay: 0.9s;
+}
+
+.intro-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.8rem;
+}
+
+.intro-caption {
+  font-size: 1.02rem;
+  line-height: 1.6;
+  margin: 0 0 1rem;
+  min-height: 3.2em;
+}
+
+.intro-dots {
+  display: flex;
+  gap: 0.45rem;
+  justify-content: center;
+  margin-top: 1.2rem;
+}
+
+.intro-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--border);
+}
+
+.intro-dot-on {
+  background: var(--accent);
+}
+
+.intro-spot {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.intro-gone {
+  transform: translateX(-30%);
+  opacity: 0;
+  transition:
+    transform 500ms var(--ease),
+    opacity 500ms var(--ease);
+}
+
+.intro-nofeed {
+  color: var(--muted);
+}
+

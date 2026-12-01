@@ -1,502 +1,118 @@
 {
  "product": "Essentialist News",
  "date": "2026-11-28",
- "fixture": false,
+ "fixture": true,
  "events": [
   {
-   "id": "e9e1904ddc97d721",
-   "headline": "UK and Canadian governments report AI-enabled cyberattacks targeting public sector digital infrastructure",
-   "consensus_summary": "The UK Department for Work and Pensions and the Canadian federal government both experienced cyber intrusions that officials confirmed were enabled or assisted by artificial intelligence tools. The attacks forced the UK to take online pension and welfare systems offline temporarily, while Canada warned that public websites and services may face similar outages as a precaution. In response, UK Prime Minister Andy Burnham called for international cooperation and tighter controls on AI development to prevent systemic security failures.",
-   "summary_long": "Governments in the United Kingdom and Canada have disclosed that state digital infrastructure was targeted by cyberattacks utilizing artificial intelligence. In the UK, a hack crippled parts of the Department for Work and Pensions' IT systems, forcing authorities to shut down online welfare and pension portals and deploy hundreds of extra staff to manage backlogs. British Prime Minister Andy Burnham confirmed the incident was AI-enabled and warned that advanced technology is rapidly outpacing human control, calling for a G20 accord and international standards to manage security risks. Concurrently, the Canadian government detected unauthorized activity in its networks involving AI tools, prompting precautionary measures that may temporarily suspend certain public web pages and services. Cybersecurity experts note that these incidents underscore the growing vulnerability of legacy government systems to automated, AI-driven hacking techniques.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets focus primarily on the domestic operational fallout and welfare payment delays in the UK, while others emphasize the broader geopolitical and regulatory warnings regarding AI safety."
-    }
-   ],
-   "scale": 6.5,
-   "permanence": 6.0,
-   "composite": 6.2,
-   "pre_score": 6.0,
+   "id": "fixture-19",
+   "headline": "Chip export rules tightened to cover a new class of accelerators",
+   "consensus_summary": "Export authorities extended chip controls to a newer class of AI accelerators, closing a gap that had let restricted buyers acquire near-frontier compute through intermediaries.",
+   "summary_long": "Export authorities extended chip controls to a newer class of AI accelerators, closing a gap that had let restricted buyers acquire near-frontier compute through intermediaries. Each round of controls so far has been answered by a new workaround within a year or so, and this round is written against the last workaround specifically. The rules raise the cost and delay of acquiring the chips rather than making it impossible, which officials describe privately as the actual goal. Rules of this kind are also regularly revised, widened, or loosened as administrations and negotiations change, so the durable fact is the direction of travel, not this particular list.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
-   "scored_by": "gemini",
+   "scored_by": "fixture",
    "domains": [
     "AI & Technology",
-    "Policy & Law"
+    "Geopolitics"
    ],
-   "source_count": 12,
-   "outlet_count": 12,
-   "lineage_count": 19,
-   "languages": [
-    "en"
-   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Al Jazeera",
-    "BBC Business",
-    "BBC Technology",
-    "CBC Top Stories",
-    "CNA",
-    "Euronews",
-    "South China Morning Post",
-    "TechCrunch",
-    "The Guardian Politics",
-    "The Guardian Technology",
-    "The Guardian World",
-    "The Japan Times"
+    "Bloomberg",
+    "Reuters"
    ],
    "links": [
     {
-     "source": "BBC Technology",
-     "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-     "title": "Pensions and benefits services still down after 'cyber incident'",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-     "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-     "tier": 2
-    },
-    {
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-     "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/politics/2026/nov/30/burnham-must-prioritise-ai-protect-british-people-jobs-liz-kendall",
-     "title": "Burnham must change AI strategy to protect British people and jobs, says Kendall",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/society/2026/nov/30/benefits-recipients-warned-about-risk-amid-dwp-hack",
-     "title": "Benefits recipients warned about fraud risk amid DWP hack",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Politics",
-     "url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
-     "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Politics",
-     "url": "https://www.theguardian.com/politics/audio/2026/nov/30/podcast-andy-burnham-grilling-mps",
-     "title": "How well can Andy Burnham handle a 90-minute grilling from MPs? – podcast",
-     "tier": 2
-    },
-    {
-     "source": "BBC Technology",
-     "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
-     "title": "DWP cyber attack likely carried out using AI, says Burnham",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm",
-     "title": "Burnham calls for global action on AI to avoid ‘significant harm’",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/politics/video/2026/nov/30/uks-burnham-confirms-ai-enabled-hack-on-government-video",
-     "title": "UK's Burnham confirms AI enabled hack on government - video",
-     "tier": 2
-    },
-    {
-     "source": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/01/world/politics/uk-burnham-ai-human-control",
-     "title": "U.K.’s Burnham warns AI could outpace human control, calls for global action",
-     "tier": 2
-    },
-    {
-     "source": "CNA",
-     "url": "https://www.channelnewsasia.com/world/canada-detects-ai-enabled-cyber-intrusion-public-websites-6594701",
-     "title": "Canada detects AI-enabled cyber intrusion, may take public websites offline",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
-     "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
-     "tier": 2
-    },
-    {
-     "source": "CBC Top Stories",
-     "url": "https://www.cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795?cmp=rss",
-     "title": "Ottawa says it has detected suspected AI-assisted cyberattack, may take some services offline",
-     "tier": 2
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
-     "title": "Canada says some websites may go offline after ‘AI-enabled’ cyberattacks",
-     "tier": 2
-    },
-    {
-     "source": "Euronews",
-     "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
-     "title": "Canadian government says it was targeted by 'AI-enabled' cyberattack",
-     "tier": 2
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/europe/article/3376342/uks-burnham-warns-ai-could-outpace-human-control-calls-global-action",
-     "title": "UK’s Burnham warns AI could outpace human control, calls for global action",
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/chip-rules",
+     "title": "Chip export rules tightened to cover a new class of accelerators",
      "tier": 3
     },
     {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled",
-     "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-     "tier": 3
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
-     "title": "Canadian government detects suspected AI-assisted cyberattack",
-     "tier": 3
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/chip-rules-reuters",
+     "title": "Chip export rules tightened to cover a new class of accelerators",
+     "tier": 2
     }
    ],
-   "primary_link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+   "primary_link": "https://fixture.example/articles/chip-rules",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-28T16:01:09+00:00",
-     "scale": 6.5,
-     "permanence": 6.0,
-     "composite": 6.2
+     "at": "2026-11-28T20:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-11-28T16:01:09+00:00"
+   "event_date": "2026-11-28T20:00:00Z"
   },
   {
-   "id": "d705153088b4a648",
-   "headline": "Major tech publications publish extensive consumer product discounts for Black Friday and Cyber Monday",
-   "consensus_summary": "Major technology and lifestyle media outlets including Wired, Ars Technica, The Verge, and Golem published extensive shopping guides and curated lists of discounts for consumer electronics, appliances, and subscriptions during the annual Black Friday and Cyber Monday retail period in late 2026.",
-   "summary_long": "As the annual holiday shopping season reached its peak following Thanksgiving, major technology publications disseminated a wave of curated product discount roundups and live updates for Black Friday and Cyber Monday. Outlets highlighted deals on a wide array of consumer hardware—ranging from Bluetooth speakers, e-readers, and cameras to laptops, smartphones, and home automation devices. These shopping guides functioned as seasonal consumer advice columns, indexing promotional prices from major online retailers and manufacturers. The widespread publication of these commercial roundups is an established annual media cycle intended to capture referral traffic and assist holiday shoppers navigating extensive retail discounts.",
+   "id": "fixture-23",
+   "headline": "Two largest economies sign a tariff standstill agreement",
+   "consensus_summary": "The world's two largest economies agreed to freeze tariffs at current levels for two years and reopen a trade dialogue, pausing an escalation that had begun to rewire supply chains.",
+   "summary_long": "The world's two largest economies agreed to freeze tariffs at current levels for two years and reopen a trade dialogue, pausing an escalation that had begun to rewire supply chains. A standstill is not a rollback: every tariff imposed during the escalation stays in place, and the agreement's value is that firms can plan two years ahead without pricing in the next round. Supply chains that already moved will not move back for a pause, which is why trade economists quoted in coverage describe the deal as stopping the damage rather than repairing it. The dialogue reopening matters if it produces the sector agreements the standstill itself does not contain.",
    "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 5.2,
+   "scale": 6.0,
+   "permanence": 4.0,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
-   "scored_by": "gemini",
+   "scored_by": "fixture",
    "domains": [
-    "AI & Technology"
+    "Macroeconomics",
+    "Geopolitics"
    ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 46,
-   "languages": [
-    "de",
-    "en"
-   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Ars Technica",
-    "Golem.de",
-    "TechCrunch",
-    "The Guardian Technology",
-    "The Verge",
-    "Wired"
+    "Financial Times",
+    "Reuters",
+    "Bloomberg"
    ],
    "links": [
     {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26",
-     "title": "Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-black-friday-camera-deals-11-28-26",
-     "title": "The Best Black Friday Action Camera Deals (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-keychron-black-friday-deals-11-2026",
-     "title": "Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026",
-     "title": "The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/amazon-kindle-2026-cyber-monday-sale",
-     "title": "The New Amazon Kindle is On Sale (20% off) for Cyber Monday (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026",
-     "title": "Best Last-Minute Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026",
-     "title": "Best Cyber Monday Robot Vacuum Deals from Roborock: Last Chance for up to 60% Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-dyson-vacuum-deals-11-30-2026",
-     "title": "Last Call for Dyson Vacuum Cyber Monday Deals (2026): Up to $400 Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/amazon-cyber-monday-deals-11-30-2026",
-     "title": "The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-tech-deals-11-30-26",
-     "title": "Last Call: I Found the 55 Best Cyber Monday Tech Deals, Up to 50% Off (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26",
-     "title": "I Found the Best Cyber Monday Phone Deals (2026): Last Chance for up to 50% Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026",
-     "title": "Best Cyber Monday Nintendo Switch 2 Deals (2026): Last Call for $50 Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/live/cyber-monday-live-2026",
-     "title": "Cyber Monday Deals, Curated Live by Our Experts (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-tv-deals-11-30-2026",
-     "title": "The 18 Best Cyber Monday TV Deals (2026): Last Chance to Save up to 60%",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-headphone-deals-11-30-26",
-     "title": "17 Best Cyber Monday Headphone Deals (2026): Last Chance to Save up to 57%",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-deals-under-100-11-30-2026",
-     "title": "30 Best Cyber Monday Deals Under $100 (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026",
-     "title": "Last Chance: Save Up to 38% on WIRED-Tested Espresso Machines (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-best-buy-deals-11-30-2026",
-     "title": "Last Call for Best Buy Cyber Monday Deals on Hot Tech (2026): Up to 65% Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/currentbody-cyber-monday-deals-11-30-2026",
-     "title": "Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-gaming-deals-11-30-2026",
-     "title": "Last Call for the Best Cyber Monday Gaming Deals I’ve Found (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-streaming-deals-11-30-2026",
-     "title": "The Best Last-Minute Cyber Monday Streaming Deals (2026): Up to 62% Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026",
-     "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $150",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-airpods-deals-11-30-2026",
-     "title": "Best Cyber Monday AirPods Deals (2026): Last Call for up to $150 Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26",
-     "title": "Last Call for the Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/thefilter-us/2026/nov/27/best-black-friday-sales-deals-50",
-     "title": "30+ cheap US Cyber Monday deals: the best sales on heated blankets, packing cubes, sleep masks and more",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026",
-     "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26",
-     "title": "Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Games",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026",
-     "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find",
-     "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026",
-     "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026",
-     "title": "Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/gallery/best-standing-desks",
-     "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026",
-     "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-cyber-monday-deals-under-20",
-     "title": "Cyber Monday deals under $20: Bubble blankets, Disney+, Thule packing cubes and more",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026",
-     "title": "The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off",
-     "tier": 2
-    },
-    {
-     "source": "Wired",
-     "url": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026",
-     "title": "Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
-     "tier": 2
-    },
-    {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/thefilter-us/2026/nov/30/best-black-friday-cyber-monday-deals",
-     "title": "The 300 very best Cyber Monday deals ending tonight – vetted by Guardian US",
-     "tier": 2
-    },
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-     "title": "The 72 best last-minute Cyber Monday deals still available for $100 or less",
-     "tier": 2
-    },
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
-     "title": "The SE 3 is the Apple Watch most people should buy on Cyber Monday",
-     "tier": 2
-    },
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
-     "title": "Many of our favorite holiday gifts are heavily discounted for Cyber Monday",
-     "tier": 2
-    },
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
-     "title": "These are the Switch 2 deals we’d pick up before Cyber Monday closes out",
-     "tier": 2
-    },
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
-     "title": "Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday",
-     "tier": 2
-    },
-    {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-     "title": "The best last-minute deals to grab before Cyber Monday ends",
-     "tier": 2
-    },
-    {
-     "source": "Golem.de",
-     "url": "https://www.golem.de/news/anzeige-bluetooth-lautsprecher-bose-soundlink-flex-am-cyber-monday-erstmals-unter-90-euro-bei-amazon-2611-215799.html",
-     "title": "Anzeige: Bluetooth-Lautsprecher Bose SoundLink Flex am Cyber Monday erstmals unter 90 Euro bei ...",
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/tariff-standstill",
+     "title": "Two largest economies sign a tariff standstill agreement",
      "tier": 3
     },
     {
-     "source": "Golem.de",
-     "url": "https://www.golem.de/news/anzeige-black-friday-endet-das-sind-die-besten-30-deals-am-cyber-monday-2611-215817.html",
-     "title": "Anzeige: Black Friday endet - das sind die besten 30 Deals am Cyber Monday",
-     "tier": 3
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/tariff-reuters",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 2
     },
     {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo",
-     "title": "I love my Kindle. I hate Amazon. Can I switch to Kobo?",
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/tariff-bloomberg",
+     "title": "Two largest economies sign a tariff standstill agreement",
      "tier": 3
     }
    ],
-   "primary_link": "https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26",
+   "primary_link": "https://fixture.example/articles/tariff-standstill",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-28T19:00:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "at": "2026-11-28T03:00:00Z",
+     "scale": 6.0,
+     "permanence": 4.0,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-11-28T19:00:00+00:00"
+   "event_date": "2026-11-28T03:00:00Z"
   }
  ]
 }

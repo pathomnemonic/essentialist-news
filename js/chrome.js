@@ -1,6 +1,9 @@
 // Shared page chrome for every view: product name from the single config
-// constant, light/dark theme (system by default, manual toggle), and
-// service worker registration. Loaded on all pages.
+// constant, light/dark theme (system by default, manual toggle), the
+// hamburger menu that carries the navigation (iteration 12: navigation
+// leaves the top row; the top bar is the menu button, the wordmark,
+// and the page's own quiet controls), and service worker registration.
+// Loaded on all pages.
 (function () {
   "use strict";
 
@@ -60,6 +63,48 @@
     });
   }
 
+  function initMenu() {
+    var toggle = document.querySelector("[data-menu-toggle]");
+    var menu = document.getElementById("site-menu");
+    if (!toggle || !menu) return;
+
+    function setOpen(open) {
+      menu.hidden = !open;
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    }
+    function isOpen() {
+      return !menu.hidden;
+    }
+
+    toggle.addEventListener("click", function () {
+      setOpen(!isOpen());
+    });
+    // A choice inside the menu ends the menu: links navigate away,
+    // and the Introduction button hands over to the introduction,
+    // which closes the menu behind it here.
+    menu.addEventListener("click", function (e) {
+      var n = e.target;
+      while (n && n !== menu) {
+        if (n.tagName === "A" || n.tagName === "BUTTON") {
+          setOpen(false);
+          return;
+        }
+        n = n.parentNode;
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && isOpen()) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+    document.addEventListener("pointerdown", function (e) {
+      if (!isOpen()) return;
+      if (menu.contains(e.target) || toggle.contains(e.target)) return;
+      setOpen(false);
+    });
+  }
+
   function registerServiceWorker() {
     if ("serviceWorker" in navigator) {
       navigator.serviceWorker.register("sw.js").catch(function () {
@@ -71,6 +116,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     applyBrand();
     initTheme();
+    initMenu();
     registerServiceWorker();
   });
 })();

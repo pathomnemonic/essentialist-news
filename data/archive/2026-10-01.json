@@ -1,0 +1,78 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-01",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-129",
+   "headline": "Nations adopt a binding global treaty on plastic pollution",
+   "consensus_summary": "Negotiators adopted a binding global treaty on plastic pollution, capping virgin plastic production and setting collection targets, after a final round that ran two days past its deadline.",
+   "summary_long": "Negotiators adopted a binding global treaty on plastic pollution after a final round that ran two days past its deadline. The treaty caps virgin plastic production and sets collection targets, addressing the material at its source rather than only at the shoreline where it is photographed. Most outlets lead on the production cap; industry coverage stresses that the targets bind only after ratification by sixty states, which is the treaty's soft underbelly and its drafters' deliberate choice, since a weaker text that enters into force beats a stronger one that waits. The petrochemical states that resisted the cap signed in the end, in exchange for the timeline.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Most outlets lead on the production cap; industry coverage stresses that the treaty's targets bind only after ratification by sixty states."
+    }
+   ],
+   "scale": 8.0,
+   "permanence": 8.0,
+   "composite": 8.0,
+   "pre_score": 7.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "The Guardian",
+    "Al Jazeera",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/plastics-treaty-reuters",
+     "title": "Nations adopt a binding global treaty on plastic pollution",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/plastics-treaty",
+     "title": "Nations adopt a binding global treaty on plastic pollution",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/plastics-treaty-aj",
+     "title": "Nations adopt a binding global treaty on plastic pollution",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/plastics-treaty-bbc",
+     "title": "Nations adopt a binding global treaty on plastic pollution",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/plastics-treaty-reuters",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-01T18:00:00Z",
+     "scale": 8.0,
+     "permanence": 8.0,
+     "composite": 8.0
+    }
+   ],
+   "event_date": "2026-10-01T18:00:00Z"
+  }
+ ]
+}

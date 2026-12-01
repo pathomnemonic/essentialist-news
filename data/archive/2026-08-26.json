@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-26",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-92",
+   "headline": "Hospital network adopts a sepsis early warning system",
+   "consensus_summary": "A hospital network adopted an early warning system for sepsis across its wards, after a pilot cut the time from first signs to antibiotics by a third.",
+   "summary_long": "A hospital network adopted an early warning system for sepsis across its wards. Sepsis kills through delay: the infection is survivable early and often not later, so the system's value is measured in hours, and the pilot cut the time from first signs to antibiotics by a third. The tool watches vital signs and lab results for the pattern nurses are trained to catch, and raises it sooner and without tiring. Alert fatigue is the known failure mode of such systems, and the network says it tuned the threshold on the pilot wards before rolling it out.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 3.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/sepsis-system-stat",
+     "title": "Hospital network adopts a sepsis early warning system",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/sepsis-system-bbc",
+     "title": "Hospital network adopts a sepsis early warning system",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/sepsis-system-stat",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-26T14:00:00Z",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-08-26T14:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-09-02",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-120",
+   "headline": "National archive releases millions of declassified documents online",
+   "consensus_summary": "A national archive released millions of declassified documents online, the largest single release in its history, covering diplomacy and science from the last century.",
+   "summary_long": "A national archive released millions of declassified documents online. It is the largest single release in the archive's history, covering diplomacy and science from the last century, and it arrives because digitization finally outpaced the backlog that kept releases small. Historians will mine it for years; the immediate effect is on arguments already running, where claims that rested on absent documents can now be checked. The archive redacted names of living people and a small share of pages, and publishes its redaction rules with the release, which researchers say is nearly as valuable.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/declassified-archive",
+     "title": "National archive releases millions of declassified documents online",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/declassified-npr",
+     "title": "National archive releases millions of declassified documents online",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/declassified-archive",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-09-02T19:00:00Z",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-09-02T19:00:00Z"
+  }
+ ]
+}

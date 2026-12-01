@@ -20,19 +20,31 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/config.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/cards.js"></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/stats.js" defer></script>
+  <script src="js/intro.js" defer></script>
 </head>
 <body data-title-suffix="How scoring works">
   <a class="skip-link" href="#main">Skip to the explanation</a>
   <header class="site-header">
-    <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
-    <nav aria-label="Main">
+    <div class="topbar">
+      <button type="button" class="menu-button" data-menu-toggle
+              aria-expanded="false" aria-controls="site-menu"
+              aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+      <div class="topbar-controls">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+      </div>
+    </div>
+    <nav id="site-menu" class="site-menu" hidden aria-label="Main">
       <a href="index.html">Feed</a>
       <a href="archive.html">Archive</a>
       <a href="about.html" aria-current="page">Scoring</a>
       <a href="settings.html">Settings</a>
-      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+      <a href="saved.html">Saved</a>
+      <button type="button" class="site-menu-item" data-intro-open>Introduction</button>
     </nav>
   </header>
 

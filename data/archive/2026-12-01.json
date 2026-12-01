@@ -1,0 +1,51 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-12-01",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-17",
+   "headline": "Regional observatory reports a rare comet brightening sharply",
+   "consensus_summary": "A regional observatory reported that a little watched comet has brightened far beyond its forecast as it approaches the sun, a claim no other observatory has yet confirmed; others are checking tonight.",
+   "summary_long": "A regional observatory reported that a little watched comet has brightened far beyond its forecast as it approaches the sun. Comets do sometimes flare when a pocket of ice gives way, and a genuine outburst would make this one visible far earlier than expected. But the claim rests on one observatory's instruments, no other observatory has confirmed it, and brightening estimates are easy to get wrong when a comet is near the sun's glare. Other observatories are checking tonight, and their readings will decide whether this is an event or a measurement error.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 2.5,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 1,
+   "outlet_count": 1,
+   "lineage_count": 1,
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "Sky & Telescope"
+   ],
+   "links": [
+    {
+     "source": "Sky & Telescope",
+     "url": "https://fixture.example/articles/comet-brightening",
+     "title": "Regional observatory reports a rare comet brightening sharply",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/comet-brightening",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-01T01:00:00Z",
+     "scale": 3.5,
+     "permanence": 2.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-01T01:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-15",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-150",
+   "headline": "Embassies hold a joint open day for the public",
+   "consensus_summary": "Embassies in one capital held a joint open day, with thousands of visitors touring chanceries that are normally closed to the public.",
+   "summary_long": "Embassies in one capital held a joint open day. Thousands of visitors toured chanceries that are normally closed to the public, in an exercise diplomats describe as soft power at its most literal: queues, gardens, and national food stands. The open day began years ago with a handful of missions and now includes most of the diplomatic corps, partly because embassies noticed the goodwill and partly because no mission wants to be the closed door on the street. For residents it is a peculiar holiday, a walk through other countries without leaving their own.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 1.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Associated Press",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/embassy-open-day-ap",
+     "title": "Embassies hold a joint open day for the public",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/embassy-open-day-npr",
+     "title": "Embassies hold a joint open day for the public",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/embassy-open-day-ap",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-15T16:00:00Z",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-10-15T16:00:00Z"
+  }
+ ]
+}

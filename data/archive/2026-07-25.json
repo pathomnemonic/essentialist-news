@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-25",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-80",
+   "headline": "Town adopts a four day week for its own offices",
+   "consensus_summary": "A town council adopted a four day week for its own staff, saying a trial period kept services running while cutting overtime costs.",
+   "summary_long": "A town council adopted a four day week for its own staff. The decision follows a trial in which services stayed open by staggering days off, and the council says overtime costs fell while waiting times held steady. Small public employers have become the testing ground for shorter weeks because their results are legible: residents notice quickly if a service slips. The council's report is candid that two departments, both facing backlogs, are excluded for now, which is the detail that makes the rest of the claim credible.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 1.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NPR",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/four-day-week-npr",
+     "title": "Town adopts a four day week for its own offices",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/four-day-week-bbc",
+     "title": "Town adopts a four day week for its own offices",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/four-day-week-npr",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-25T20:00:00Z",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-07-25T20:00:00Z"
+  }
+ ]
+}
