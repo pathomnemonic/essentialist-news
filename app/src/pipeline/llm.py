@@ -1,0 +1,446 @@
+"""LLM provider abstraction: one strict JSON contract, three backends.
+
+Every provider implements ``score_and_synthesize(payload) -> dict`` and the
+result must pass ``validate_result``. The ScoringService adds pacing,
+exponential backoff on 429s, a per-run call budget, a provider fallback
+chain, and a file-backed pending queue: when the budget is gone or every
+provider is down, clusters are queued to disk and scored on a later run
+instead of being lost or guessed at.
+
+No API keys are needed to import this module or to run the tests: the
+FakeProvider implements the same contract deterministically.
+"""
+
+from __future__ import annotations
+
+import json
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+from . import config
+
+
+class ContractError(ValueError):
+    """A provider returned JSON that violates the scoring contract."""
+
+
+class RateLimitError(Exception):
+    """Provider returned 429 / quota exhausted."""
+
+
+class ProviderError(Exception):
+    """Any other provider failure."""
+
+
+def validate_result(obj) -> dict:
+    """Validate one scoring result against the strict contract."""
+    if not isinstance(obj, dict):
+        raise ContractError("result is not a JSON object")
+    required = {
+        "headline", "consensus_summary", "sources_differ", "scale",
+        "permanence", "scale_anchor", "permanence_anchor", "domains",
+        "arc_match", "arc_synthesis",
+    }
+    missing = required - set(obj)
+    if missing:
+        raise ContractError(f"missing keys: {sorted(missing)}")
+    if not isinstance(obj["headline"], str) or not obj["headline"].strip():
+        raise ContractError("headline must be a non-empty string")
+    if not isinstance(obj["consensus_summary"], str) or not obj["consensus_summary"].strip():
+        raise ContractError("consensus_summary must be a non-empty string")
+    differ = obj["sources_differ"]
+    if differ is not None:
+        # The differ note is a list of typed entries, never a bare string:
+        # output in the older untyped shape fails here with a ContractError
+        # (a clean provider failure the service can fall back from), it
+        # does not crash the run.
+        if not isinstance(differ, list) or not 1 <= len(differ) <= 4:
+            raise ContractError(
+                "sources_differ must be null or a list of 1-4 typed entries"
+            )
+        for entry in differ:
+            if not isinstance(entry, dict) or "type" not in entry or "text" not in entry:
+                raise ContractError(
+                    "each sources_differ entry needs a type and a text"
+                )
+            if entry["type"] not in config.DIFFER_TYPES:
+                raise ContractError(
+                    f"sources_differ type must be one of {config.DIFFER_TYPES}"
+                )
+            if not isinstance(entry["text"], str) or not entry["text"].strip():
+                raise ContractError("sources_differ text must be a non-empty string")
+    for axis in ("scale", "permanence"):
+        value = obj[axis]
+        if not isinstance(value, (int, float)) or isinstance(value, bool):
+            raise ContractError(f"{axis} must be a number")
+        if not 0.0 <= float(value) <= 10.0:
+            raise ContractError(f"{axis} out of range: {value}")
+        if abs(float(value) * 2 - round(float(value) * 2)) > 1e-9:
+            raise ContractError(f"{axis} must be in half-point steps: {value}")
+    for anchor in ("scale_anchor", "permanence_anchor"):
+        if not isinstance(obj[anchor], str) or not obj[anchor].strip():
+            raise ContractError(f"{anchor} must cite the rubric anchors")
+    domains = obj["domains"]
+    if (
+        not isinstance(domains, list)
+        or not 1 <= len(domains) <= 2
+        or any(d not in config.DOMAINS for d in domains)
+    ):
+        raise ContractError(f"domains must be 1-2 of {config.DOMAINS}")
+    arc = obj["arc_match"]
+    if not isinstance(arc, dict) or "arc_id" not in arc or "confidence" not in arc:
+        raise ContractError("arc_match must have arc_id and confidence")
+    if arc["arc_id"] is not None and not isinstance(arc["arc_id"], str):
+        raise ContractError("arc_match.arc_id must be a string or null")
+    if not isinstance(arc["confidence"], (int, float)) or not 0.0 <= float(arc["confidence"]) <= 1.0:
+        raise ContractError("arc_match.confidence must be between 0 and 1")
+    _validate_arc_synthesis(obj["arc_synthesis"], arc["arc_id"])
+    return obj
+
+
+def _validate_arc_synthesis(synth, arc_id) -> None:
+    """The arc judgment that rides on the same call as the arc match.
+
+    It exists exactly when the call names an arc: null with no match, an
+    object with one. Malformed shapes raise ContractError, a clean
+    provider failure the service can fall back from.
+    """
+    if arc_id is None:
+        if synth is not None:
+            raise ContractError(
+                "arc_synthesis must be null when arc_match.arc_id is null"
+            )
+        return
+    if not isinstance(synth, dict):
+        raise ContractError(
+            "arc_synthesis must be an object when arc_match names an arc"
+        )
+    unknown = synth.get("still_unknown")
+    if (
+        not isinstance(unknown, list)
+        or len(unknown) > 6
+        or any(not isinstance(q, str) or not q.strip() for q in unknown)
+    ):
+        raise ContractError(
+            "arc_synthesis.still_unknown must be a list of at most 6 "
+            "non-empty strings"
+        )
+    if not isinstance(synth.get("what_would_resolve"), str) or not synth[
+        "what_would_resolve"
+    ].strip():
+        raise ContractError(
+            "arc_synthesis.what_would_resolve must be a non-empty string"
+        )
+    if not isinstance(synth.get("resolved"), bool):
+        raise ContractError("arc_synthesis.resolved must be a boolean")
+    note = synth.get("resolution_note")
+    if synth["resolved"]:
+        if not isinstance(note, str) or not note.strip():
+            raise ContractError(
+                "arc_synthesis.resolution_note is required when resolved "
+                "is true"
+            )
+    elif note is not None:
+        raise ContractError(
+            "arc_synthesis.resolution_note must be null when resolved "
+            "is false"
+        )
+
+
+def _post_json(url: str, body: dict, headers: dict) -> dict:
+    request = urllib.request.Request(
+        url,
+        data=json.dumps(body).encode("utf-8"),
+        headers={"Content-Type": "application/json", **headers},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            return json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        if exc.code == 429:
+            raise RateLimitError(f"HTTP 429 from {url}") from exc
+        raise ProviderError(f"HTTP {exc.code} from {url}") from exc
+    except (urllib.error.URLError, TimeoutError) as exc:
+        raise ProviderError(f"request failed: {exc}") from exc
+
+
+class GeminiProvider:
+    """Google AI Studio, Gemini Flash-Lite free tier (primary)."""
+
+    name = "gemini"
+
+    def __init__(self, api_key: str, model: str = config.GEMINI_MODEL):
+        self.api_key = api_key
+        self.model = model
+
+    def score_and_synthesize(self, payload: dict) -> dict:
+        from .score import build_scoring_prompt
+
+        prompt = build_scoring_prompt(
+            payload["cluster"], payload.get("extracted_text"), payload.get("open_arcs", [])
+        )
+        url = (
+            "https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{self.model}:generateContent?key={self.api_key}"
+        )
+        data = _post_json(
+            url,
+            {
+                "contents": [{"parts": [{"text": prompt}]}],
+                "generationConfig": {"responseMimeType": "application/json"},
+            },
+            {},
+        )
+        try:
+            text = data["candidates"][0]["content"]["parts"][0]["text"]
+            return validate_result(json.loads(text))
+        except (KeyError, IndexError, json.JSONDecodeError) as exc:
+            raise ContractError(f"gemini response unusable: {exc}") from exc
+
+
+class GroqProvider:
+    """Groq free tier (fallback 1), OpenAI-compatible chat endpoint."""
+
+    name = "groq"
+
+    def __init__(self, api_key: str, model: str = config.GROQ_MODEL):
+        self.api_key = api_key
+        self.model = model
+
+    def score_and_synthesize(self, payload: dict) -> dict:
+        from .score import build_scoring_prompt
+
+        prompt = build_scoring_prompt(
+            payload["cluster"], payload.get("extracted_text"), payload.get("open_arcs", [])
+        )
+        data = _post_json(
+            "https://api.groq.com/openai/v1/chat/completions",
+            {
+                "model": self.model,
+                "messages": [{"role": "user", "content": prompt}],
+                "response_format": {"type": "json_object"},
+            },
+            {"Authorization": f"Bearer {self.api_key}"},
+        )
+        try:
+            text = data["choices"][0]["message"]["content"]
+            return validate_result(json.loads(text))
+        except (KeyError, IndexError, json.JSONDecodeError) as exc:
+            raise ContractError(f"groq response unusable: {exc}") from exc
+
+
+def _fake_differences(cluster) -> list[dict] | None:
+    """Deterministic typed differences for the FakeProvider.
+
+    Compares one representative item per reporting lineage (wire copies
+    have nothing to differ with — they are the same report):
+    - fact: the lineages cite different figures, i.e. the numeric tokens
+      in their titles and summaries are not the same set.
+    - framing: the lineages lead their headlines with different content
+      words, i.e. they open on different aspects of the story.
+    One lineage, or lineages that agree on both checks, returns None.
+    """
+    import re
+
+    from .textutil import keywords, tokenize
+
+    reps = [
+        sorted(group, key=lambda i: (i.source_tier, i.published_at or i.fetched_at))[0]
+        for group in cluster.lineage_groups
+    ]
+    if len(reps) < 2:
+        return None
+    entries: list[dict] = []
+    figures = [
+        set(re.findall(r"\d+(?:\.\d+)?", f"{r.title} {r.summary}")) for r in reps
+    ]
+    if any(f != figures[0] for f in figures[1:]):
+        entries.append(
+            {
+                "type": "fact",
+                "text": "Outlets give different figures for key numbers in this story.",
+            }
+        )
+    leads = []
+    for rep in reps:
+        title_keywords = keywords(rep.title)
+        leads.append(
+            next((t for t in tokenize(rep.title) if t in title_keywords), None)
+        )
+    if len(set(leads)) > 1:
+        entries.append(
+            {
+                "type": "framing",
+                "text": "Outlets lead with different aspects of the story.",
+            }
+        )
+    return entries or None
+
+
+def _fake_arc_judgment(payload: dict, cluster) -> tuple[dict, dict | None]:
+    """Deterministic arc match + synthesis for the FakeProvider.
+
+    Suggests the open arc whose title keywords the cluster's text covers
+    best (at least half of the title's keywords must appear), and judges
+    that arc still open with plainly generic lines. Real providers write
+    the real judgments; the fake only keeps the contract honest end to
+    end. Returns (arc_match, arc_synthesis).
+    """
+    from .textutil import keywords
+
+    no_match = ({"arc_id": None, "confidence": 0.0}, None)
+    open_arcs = payload.get("open_arcs") or []
+    if not open_arcs:
+        return no_match
+    words = keywords(cluster.text())
+    best, best_cover = None, 0.0
+    for arc in open_arcs:
+        title_words = keywords(arc["title"])
+        if not title_words:
+            continue
+        cover = len(words & title_words) / len(title_words)
+        if cover > best_cover:
+            best, best_cover = arc, cover
+    if best is None or best_cover < 0.5:
+        return no_match
+    return (
+        {"arc_id": best["id"], "confidence": 0.7},
+        {
+            "still_unknown": [
+                "The final outcome of this story is not yet known."
+            ],
+            "what_would_resolve": (
+                "A decisive development that settles the open questions "
+                "in this story."
+            ),
+            "resolved": False,
+            "resolution_note": None,
+        },
+    )
+
+
+class FakeProvider:
+    """Deterministic stand-in implementing the same contract. For tests/demo.
+
+    Scores derive only from the cluster's corroboration and rubric keyword
+    signals, so the demo output is stable and the contract tests are real.
+    """
+
+    name = "fake"
+
+    def score_and_synthesize(self, payload: dict) -> dict:
+        from .extract import first_sentence, strip_title_prefix
+        from .score import deterministic_pre_score, snap_half
+
+        cluster = payload["cluster"]
+        pre = deterministic_pre_score(cluster)
+        rep = cluster.representative
+        text = payload.get("extracted_text") or rep.summary or rep.title
+        text = strip_title_prefix(text, rep.title)
+        scale = snap_half(pre + 0.5)
+        permanence = snap_half(max(0.5, pre - 0.5))
+        domains = [payload["feed_domain"]] if payload.get("feed_domain") in config.DOMAINS else [config.DOMAINS[0]]
+        arc_match, arc_synthesis = _fake_arc_judgment(payload, cluster)
+        return validate_result(
+            {
+                "headline": rep.title,
+                "consensus_summary": first_sentence(text),
+                "sources_differ": _fake_differences(cluster),
+                "scale": scale,
+                "permanence": permanence,
+                "scale_anchor": "fake provider: derived from deterministic pre-score",
+                "permanence_anchor": "fake provider: derived from deterministic pre-score",
+                "domains": domains,
+                "arc_match": arc_match,
+                "arc_synthesis": arc_synthesis,
+            }
+        )
+
+
+class PendingQueue:
+    """File-backed queue of cluster payloads waiting for LLM capacity."""
+
+    def __init__(self, directory: Path):
+        self.directory = Path(directory)
+        self.directory.mkdir(parents=True, exist_ok=True)
+
+    def _path(self, cluster_id: str) -> Path:
+        return self.directory / f"{cluster_id}.json"
+
+    def enqueue(self, cluster_id: str, payload: dict) -> None:
+        record = {
+            "cluster_id": cluster_id,
+            "titles": [i.title for i in payload["cluster"].items],
+            "sources": payload["cluster"].sources,
+            "extracted_text": payload.get("extracted_text"),
+            "feed_domain": payload.get("feed_domain"),
+        }
+        self._path(cluster_id).write_text(json.dumps(record, indent=1), encoding="utf-8")
+
+    def pending_ids(self) -> list[str]:
+        return sorted(p.stem for p in self.directory.glob("*.json"))
+
+    def remove(self, cluster_id: str) -> None:
+        self._path(cluster_id).unlink(missing_ok=True)
+
+    def __len__(self) -> int:
+        return len(self.pending_ids())
+
+
+class ScoringService:
+    """Fallback chain + pacing + backoff + per-run budget + pending queue."""
+
+    def __init__(
+        self,
+        providers: list,
+        budget: int = config.LLM_CALLS_PER_RUN_BUDGET,
+        queue: PendingQueue | None = None,
+        sleeper=time.sleep,
+        min_interval: float = config.LLM_MIN_INTERVAL_SECONDS,
+        max_retries: int = config.LLM_MAX_RETRIES,
+    ):
+        self.providers = providers
+        self.budget = budget
+        self.queue = queue
+        self.sleeper = sleeper
+        self.min_interval = min_interval
+        self.max_retries = max_retries
+        self.calls_used = 0
+        self._last_call_at: float | None = None
+
+    def _pace(self) -> None:
+        if self._last_call_at is not None and self.min_interval > 0:
+            self.sleeper(self.min_interval)
+        self._last_call_at = 0.0  # pacing is interval-based; value unused beyond set-ness
+
+    def score(self, payload: dict) -> tuple[dict, str] | None:
+        """Score one cluster payload.
+
+        Returns (result, provider_name), or None when the budget is exhausted
+        or every provider failed — in which case the payload is queued.
+        """
+        cluster_id = payload["cluster"].id
+        if self.calls_used >= self.budget:
+            if self.queue is not None:
+                self.queue.enqueue(cluster_id, payload)
+            return None
+        for provider in self.providers:
+            for attempt in range(self.max_retries):
+                if self.calls_used >= self.budget:
+                    break
+                self._pace()
+                self.calls_used += 1
+                try:
+                    return provider.score_and_synthesize(payload), provider.name
+                except RateLimitError:
+                    if attempt < self.max_retries - 1:
+                        self.sleeper(min(60.0, 2.0 * (2**attempt)))
+                    continue
+                except (ProviderError, ContractError):
+                    break  # try the next provider
+        if self.queue is not None:
+            self.queue.enqueue(cluster_id, payload)
+        return None

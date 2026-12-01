@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Fixture Wire</title>
+    <link>https://fixture.example/</link>
+    <description>Fixture feed for offline demo and tests</description>
+    <item>
+      <title>Central bank raises interest rates by half a point to fight inflation</title>
+      <link>https://fixture.example/articles/central-bank-rates</link>
+      <guid>w1</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 GMT</pubDate>
+      <description>The central bank raised its benchmark interest rate by half a percentage point on Monday, citing persistent inflation, in a move that will affect millions of borrowers and mortgage holders across the country.</description>
+    </item>
+    <item>
+      <title>Nations sign treaty to phase out coal power by 2040</title>
+      <link>https://fixture.example/articles/coal-treaty</link>
+      <guid>w2</guid>
+      <pubDate>Mon, 30 Nov 2026 07:30:00 GMT</pubDate>
+      <description>41 countries signed a treaty in Geneva to phase out coal power by 2040, a structural shift in global energy policy that climate ministers called irreversible.</description>
+    </item>
+    <item>
+      <title>River floods displace thousands after levee breach in the north</title>
+      <link>https://fixture.example/articles/river-floods</link>
+      <guid>w3</guid>
+      <pubDate>Mon, 30 Nov 2026 10:30:00 GMT</pubDate>
+      <description>Floods displaced thousands of residents after a river levee breached in the north on Monday, with rescue teams moving people from low-lying districts as waters rose through the night.</description>
+    </item>
+    <item>
+      <title>Central bank raises interest rates by half a point to fight inflation</title>
+      <link>https://fixture.example/articles/central-bank-rates?utm_source=newsletter&amp;utm_medium=email</link>
+      <guid>w1-duplicate</guid>
+      <pubDate>Mon, 30 Nov 2026 08:05:00 GMT</pubDate>
+      <description>Syndicated copy of the rates story, carrying tracking parameters.</description>
+    </item>
+  </channel>
+</rss>

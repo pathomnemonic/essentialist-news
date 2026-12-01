@@ -1,0 +1,473 @@
+// Event card rendering, shared by the feed and the archive pages.
+// DOM-building only; all decision logic lives in filters.js.
+(function (global) {
+  "use strict";
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text != null) node.textContent = text;
+    return node;
+  }
+
+  function formatDate(iso) {
+    var d = new Date(Date.parse(iso));
+    if (isNaN(d.getTime())) return iso;
+    return d.toLocaleDateString(undefined, {
+      year: "numeric",
+      month: "short",
+      day: "numeric",
+    });
+  }
+
+  function formatDateTime(iso) {
+    var d = new Date(Date.parse(iso));
+    if (isNaN(d.getTime())) return iso;
+    return (
+      formatDate(iso) +
+      ", " +
+      d.toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" })
+    );
+  }
+
+  // "Nov 28" style, for the compact score history line.
+  function formatShortDate(iso) {
+    var d = new Date(Date.parse(iso));
+    if (isNaN(d.getTime())) return iso;
+    return d.toLocaleDateString(undefined, {
+      month: "short",
+      day: "numeric",
+    });
+  }
+
+  // Order links so the pipeline's primary link (the representative
+  // item: highest tier source, earliest first) comes first, as the
+  // product promises primary sources first.
+  function orderedLinks(ev) {
+    var links = (ev.links || []).slice();
+    links.sort(function (a, b) {
+      var ap = a.url === ev.primary_link ? 0 : 1;
+      var bp = b.url === ev.primary_link ? 0 : 1;
+      return ap - bp;
+    });
+    return links;
+  }
+
+  function scoreMeter(label, value) {
+    var row = el("div", "meter-row");
+    row.appendChild(el("span", "meter-label", label));
+    // The track carries its scale with it: a quiet 0 and 10 at the
+    // ends, so the fill's length means something without the rubric.
+    var mid = el("span", "meter-mid");
+    var track = el("span", "meter-track");
+    var fill = el("span", "meter-fill");
+    fill.style.width = Math.max(0, Math.min(10, value)) * 10 + "%";
+    track.appendChild(fill);
+    mid.appendChild(track);
+    var ends = el("span", "meter-ends");
+    ends.appendChild(el("span", null, "0"));
+    ends.appendChild(el("span", null, "10"));
+    mid.appendChild(ends);
+    row.appendChild(mid);
+    row.appendChild(el("span", "meter-value", value.toFixed(1)));
+    return row;
+  }
+
+  // The "why this score" breakdown: both axes with their bars, and the
+  // corroboration behind the event (outlets and independent reports).
+  // The composite itself rides on the mark above, so it gets no bar
+  // here. Honest about machine scoring.
+  function scoreBreakdown(ev) {
+    var details = el("details", "why-score");
+    // Each name and value pair stays unbroken: the pairs are nowrap
+    // spans, so at phone width the label wraps between pairs, never
+    // inside "Permanence 5.5".
+    var summary = el("summary");
+    summary.appendChild(document.createTextNode("Why this score? "));
+    summary.appendChild(
+      el("span", "score-pair", "Scale " + ev.scale.toFixed(1))
+    );
+    summary.appendChild(document.createTextNode(" · "));
+    summary.appendChild(
+      el("span", "score-pair", "Permanence " + ev.permanence.toFixed(1))
+    );
+    details.appendChild(summary);
+    var body = el("div", "why-body");
+    body.appendChild(scoreMeter("Scale", ev.scale));
+    body.appendChild(scoreMeter("Permanence", ev.permanence));
+    var facts = el("p", "why-facts");
+    var reported;
+    if (ev.lineage_count != null) {
+      var outlets = ev.outlet_count != null ? ev.outlet_count : ev.source_count;
+      reported =
+        "Reported by " +
+        outlets +
+        (outlets === 1 ? " outlet" : " outlets") +
+        " in " +
+        ev.lineage_count +
+        (ev.lineage_count === 1
+          ? " independent report"
+          : " independent reports") +
+        " (wire copies of one report count once). ";
+    } else {
+      reported =
+        "Reported by " +
+        ev.source_count +
+        (ev.source_count === 1 ? " source" : " sources") +
+        ". ";
+    }
+    facts.textContent =
+      reported +
+      "The significance score is the average of Scale (how many " +
+      "people and systems an event touches) and Permanence (how long " +
+      "its effects last). Scores " +
+      "are assigned by an AI model against a fixed rubric; see " +
+      "“How scoring works”.";
+    body.appendChild(facts);
+    if (ev.summary_kind === "extractive") {
+      body.appendChild(
+        el(
+          "p",
+          "why-facts",
+          "The summary below is extractive: it is the lead of the primary " +
+            "source, shown because no AI summary was available. It is not " +
+            "an AI-written consensus summary."
+        )
+      );
+    }
+    if (Array.isArray(ev.score_history) && ev.score_history.length > 1) {
+      // How this judgment has moved as the story developed. Only shown
+      // when there is movement to show: a single entry is just the score.
+      body.appendChild(el("p", "why-facts score-history", scoreHistoryText(ev)));
+    }
+    details.appendChild(body);
+    return details;
+  }
+
+  // The score history line. Dates and scores are joined by arrows,
+  // which say what the line means (the judgment moved) and keep
+  // colons out of it entirely: "Score history: Nov 25: 6.0" stacked
+  // two colons against each other and read as a typo.
+  function scoreHistoryText(ev) {
+    return (
+      "Score history · " +
+      (ev.score_history || [])
+        .map(function (entry) {
+          return (
+            formatShortDate(entry.at) +
+            " · " +
+            Number(entry.composite).toFixed(1)
+          );
+        })
+        .join(" → ")
+    );
+  }
+
+  // The labels a source link has honestly earned, from the metadata
+  // the pipeline actually emits. One label is backed today:
+  //
+  //   "Primary document" — the link's source is a tier 1 feed in the
+  //   curated list: an institution publishing its own material (a
+  //   central bank's release, a statistics office's figures, a
+  //   journal's paper, an agency's announcement). The tier rides on
+  //   every emitted link as link.tier.
+  //
+  // Two labels the panel suggested have no data behind them anywhere,
+  // so they are never rendered: "Original reporting" (nothing in the
+  // pipeline says which link reported first hand; lineage counts are
+  // per event, not per link) and "Free to read" (no paywall or access
+  // field exists in ingest, clustering, or the emitted JSON). The old
+  // single badge claimed both halves of "Primary / open access" on
+  // the strength of neither; it is gone.
+  function linkLabels(link) {
+    if (link && link.tier === 1) return ["Primary document"];
+    return [];
+  }
+
+  // The card's sources, one entry per outlet: the outlet's first link
+  // in pipeline order, its earned labels, and its own headline where
+  // that says something the consensus headline does not.
+  function sourceEntries(ev) {
+    var seenOutlets = {};
+    var entries = [];
+    orderedLinks(ev).forEach(function (link) {
+      // Each outlet appears once, however many links it contributed.
+      if (seenOutlets[link.source]) return;
+      seenOutlets[link.source] = true;
+      entries.push(link);
+    });
+    return entries;
+  }
+
+  function sourceListItem(link, ev) {
+    var li = el("li");
+    var a = el("a", null, link.source);
+    a.href = link.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
+    li.appendChild(a);
+    linkLabels(link).forEach(function (label) {
+      li.appendChild(el("span", "source-badge", label));
+    });
+    // The outlet's own headline shows only when it says something
+    // the consensus headline does not; when every outlet ran the
+    // same headline, repeating it under each name is just stacking.
+    if (
+      link.title &&
+      link.title !== link.source &&
+      link.title !== ev.headline
+    ) {
+      li.appendChild(el("span", "source-headline", link.title));
+    }
+    return li;
+  }
+
+  // How many outlet names the card face names before the rest fold
+  // behind the "and N more" control.
+  var FACE_SOURCE_NAMES = 2;
+
+  function sourcesBlock(ev) {
+    var wrap = el("div", "sources");
+    wrap.appendChild(el("h3", "sources-title", "Sources"));
+    var entries = sourceEntries(ev);
+    var list = el("ul", "source-list");
+    entries.forEach(function (link) {
+      list.appendChild(sourceListItem(link, ev));
+    });
+    if (entries.length <= FACE_SOURCE_NAMES) {
+      // Few enough to read at a glance: the list itself is the face.
+      wrap.appendChild(list);
+      return wrap;
+    }
+    // The face stays compact: the count, the first names as links,
+    // and one quiet control that opens the full list in place. The
+    // sources stay on the face, as the product promises; the wall of
+    // names is one tap away, not stacked under every card.
+    var compact = el("p", "sources-compact");
+    entries.slice(0, FACE_SOURCE_NAMES).forEach(function (link, i) {
+      if (i > 0) compact.appendChild(document.createTextNode(", "));
+      var a = el("a", null, link.source);
+      a.href = link.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      compact.appendChild(a);
+    });
+    var rest = entries.length - FACE_SOURCE_NAMES;
+    var more = el(
+      "button",
+      "sources-more",
+      "and " + rest + " more"
+    );
+    more.type = "button";
+    more.setAttribute("aria-expanded", "false");
+    compact.appendChild(document.createTextNode(" · "));
+    compact.appendChild(more);
+    wrap.appendChild(compact);
+    list.hidden = true;
+    more.addEventListener("click", function () {
+      var open = list.hidden;
+      list.hidden = !open;
+      more.setAttribute("aria-expanded", open ? "true" : "false");
+      more.textContent = open ? "Show fewer" : "and " + rest + " more";
+    });
+    wrap.appendChild(list);
+    return wrap;
+  }
+
+  // Plain-word labels for the typed difference entries the pipeline emits.
+  var DIFFER_LABELS = {
+    fact: "Facts differ",
+    framing: "Framing differs",
+    interpretation: "Interpretation differs",
+    forecast: "Forecasts differ",
+  };
+
+  function differBlock(ev) {
+    var differ = ev.sources_differ;
+    if (!differ) return null;
+    var entries;
+    if (Array.isArray(differ)) {
+      entries = differ.filter(function (entry) {
+        return entry && entry.text;
+      });
+    } else {
+      // Older data carried the note as one plain string; show it unlabeled.
+      entries = String(differ)
+        .split(/\n+/)
+        .map(function (s) {
+          return s.replace(/^[-•*]\s*/, "").trim();
+        })
+        .filter(Boolean)
+        .map(function (text) {
+          return { type: null, text: text };
+        });
+    }
+    if (!entries.length) return null;
+    var wrap = el("aside", "differ");
+    wrap.appendChild(el("h3", "differ-title", "Where sources differ"));
+    var ul = el("ul");
+    entries.forEach(function (entry) {
+      var li = el("li");
+      var label = entry.type && DIFFER_LABELS[entry.type];
+      if (label) {
+        li.appendChild(el("span", "differ-kind", label + ": "));
+      }
+      li.appendChild(document.createTextNode(entry.text));
+      ul.appendChild(li);
+    });
+    wrap.appendChild(ul);
+    return wrap;
+  }
+
+  // The quiet trust line under the score, in two tiers. The card face
+  // carries only what should give the reader pause: the caution flags,
+  // when they apply. When neither flag applies and the reporting behind
+  // the card is broad (three or more independent reports), it carries
+  // one short conclusion instead. The counts themselves live in the
+  // why this score section, not here. Returns the line's text, or null
+  // when the face should carry nothing.
+  function trustLineText(ev) {
+    var parts = [];
+    if (ev.single_source) parts.push("Single source");
+    if (ev.early_developing) parts.push("Still developing");
+    if (parts.length) return parts.join(" · ");
+    if (ev.lineage_count != null && ev.lineage_count >= 3)
+      return "Well sourced";
+    return null;
+  }
+
+  function trustLine(ev) {
+    var text = trustLineText(ev);
+    if (text == null) return null;
+    return el("p", "trust-line", text);
+  }
+
+  // The words the card face carries for the score: the cue a new
+  // reader needs, as quiet text, with the scale stated. "Significance
+  // 6.0 of 10", never a pill.
+  function scoreFaceText(ev) {
+    return "Significance " + ev.composite.toFixed(1) + " of 10";
+  }
+
+  // The card face marker for a story arc that has reached an end:
+  // resolved, or gone quiet. Developing and faded arcs carry nothing;
+  // the face stays clean while a story is simply in motion. The
+  // wording is plain and small, a status, not a headline.
+  var ARC_FACE_LABELS = {
+    resolved: "Arc resolved",
+    stalled: "Story gone quiet",
+  };
+
+  function arcStatusText(status) {
+    return ARC_FACE_LABELS[status] || null;
+  }
+
+  // The card face's one metadata line: the trust words and the arc's
+  // end, joined on a single row ("Well sourced · Arc resolved"). Two
+  // stacked lines cost vertical space on every card that carried
+  // both, for no gain in clarity. The caution flags still lead: when
+  // the trust words are a caution, they come first on the line, and
+  // the arc's status follows. Returns null when the face should
+  // carry no line at all.
+  function metaLineText(ev, arcStatus) {
+    var parts = [];
+    var trust = trustLineText(ev);
+    if (trust) parts.push(trust);
+    var arc = arcStatus ? arcStatusText(arcStatus) : null;
+    if (arc) parts.push(arc);
+    return parts.length ? parts.join(" · ") : null;
+  }
+
+  // Build one event card. opts.onArcClick(arcId), when given, is wired to
+  // the "Previously on this story" button for events that belong to an arc.
+  // opts.arcStatus, when given, is the arc's lifecycle status; a resolved
+  // or gone quiet arc names itself on the face (see arcStatusText).
+  function eventCard(ev, opts) {
+    opts = opts || {};
+    var card = el("article", "card");
+    card.setAttribute("aria-labelledby", "h-" + ev.id);
+
+    var meta = el("p", "card-meta");
+    (ev.domains || []).forEach(function (d) {
+      meta.appendChild(el("span", "tag", d));
+    });
+    meta.appendChild(el("span", "card-date", formatDateTime(ev.event_date)));
+    card.appendChild(meta);
+
+    var headline = el("h2", "card-headline", ev.headline);
+    headline.id = "h-" + ev.id;
+    card.appendChild(headline);
+
+    // The score on the face is quiet text beside a small dot:
+    // "Significance 6.0 of 10", no pill, no fill. Every part of it
+    // sits at the same weight and color: the number is a fact in the
+    // sentence, not a badge shouting over the word. The mark's label
+    // states the scale for assistive tech, and the full explanation
+    // lives in the why this score section.
+    var scoreLine = el("p", "score-line");
+    var mark = el("span", "score-mark");
+    mark.setAttribute("role", "img");
+    mark.setAttribute(
+      "aria-label",
+      "Significance score " + ev.composite.toFixed(1) + " of 10"
+    );
+    var dot = el("span", "score-dot");
+    dot.setAttribute("aria-hidden", "true");
+    mark.appendChild(dot);
+    mark.appendChild(el("span", "score-word", "Significance"));
+    mark.appendChild(
+      el("span", "score-num", ev.composite.toFixed(1))
+    );
+    mark.appendChild(el("span", "score-of", "of 10"));
+    scoreLine.appendChild(mark);
+    card.appendChild(scoreLine);
+
+    // One metadata line under the score: trust, then the arc's end.
+    var metaText = metaLineText(ev, opts.arcStatus);
+    if (metaText) card.appendChild(el("p", "meta-line", metaText));
+
+    card.appendChild(el("p", "summary", ev.consensus_summary));
+    card.appendChild(scoreBreakdown(ev));
+
+    var differ = differBlock(ev);
+    if (differ) card.appendChild(differ);
+
+    card.appendChild(sourcesBlock(ev));
+
+    if (ev.story_arc_id && opts.onArcClick) {
+      var arcBtn = el("button", "arc-button", "Previously on this story");
+      arcBtn.type = "button";
+      arcBtn.addEventListener("click", function () {
+        opts.onArcClick(ev.story_arc_id, ev.id);
+      });
+      card.appendChild(arcBtn);
+    }
+    return card;
+  }
+
+  var Cards = {
+    el: el,
+    eventCard: eventCard,
+    formatDate: formatDate,
+    formatDateTime: formatDateTime,
+    formatShortDate: formatShortDate,
+    orderedLinks: orderedLinks,
+    trustLine: trustLine,
+    trustLineText: trustLineText,
+    metaLineText: metaLineText,
+    scoreFaceText: scoreFaceText,
+    scoreHistoryText: scoreHistoryText,
+    sourceEntries: sourceEntries,
+    FACE_SOURCE_NAMES: FACE_SOURCE_NAMES,
+    linkLabels: linkLabels,
+    arcStatusText: arcStatusText,
+    ARC_FACE_LABELS: ARC_FACE_LABELS,
+    differBlock: differBlock,
+    DIFFER_LABELS: DIFFER_LABELS,
+  };
+
+  global.Cards = Cards;
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = Cards;
+  }
+})(typeof window !== "undefined" ? window : globalThis);

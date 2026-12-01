@@ -1,0 +1,53 @@
+name: pipeline
+
+# Scheduled pipeline for a future PUBLIC repository. Public repos get free,
+# unlimited standard-runner minutes; a private repo would need a payment
+# method on file past the included allowance, which breaks the $0 rule.
+#
+# Cron uses an off-hour minute on purpose: GitHub documents that scheduled
+# runs can be delayed or dropped under load at the top of the hour. The
+# workflow's own output commits count as repository activity, which keeps
+# the schedule from being auto-disabled after 60 idle days.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -e ./app
+
+      - name: Tests (gate)
+        working-directory: app
+        run: |
+          pip install pytest
+          python -m pytest
+
+      - name: Run pipeline
+        working-directory: app
+        env:
+          # Free-tier keys, created by the owner; see BUILD-LOG.md.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python -m pipeline.run --live --out output/site
+
+      - name: Commit static output
+        run: |
+          git config user.name "pipeline-bot"
+          git config user.email "pipeline-bot@users.noreply.github.com"
+          git add app/output/site
+          git diff --cached --quiet || git commit -m "pipeline: scheduled run output"
+          git push

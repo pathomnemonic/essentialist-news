@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Local static-server smoke test for the web app. No external network:
+serves web/ on a loopback port and checks every page, data file, and
+asset the app needs, plus a few content markers.
+
+    python3 tools/smoke_test.py
+"""
+import json
+import re
+import threading
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+from urllib.request import urlopen
+
+WEB = Path(__file__).resolve().parent.parent
+
+
+def product_name():
+    config = (WEB.parent / "app" / "src" / "pipeline" / "config.py").read_text()
+    return re.search(r'^PRODUCT_NAME\s*=\s*"([^"]+)"', config, re.M).group(1)
+
+
+CHECKS = [
+    ("/", ["feed-list", "domain-chips", 'name="timeframe"']),
+    ("/index.html", ["arc-drawer", "min-score"]),
+    ("/archive.html", ["archive-list"]),
+    ("/settings.html", ["prefs-form", "rss-link", "noise-floor"]),
+    ("/about.html", ["How scoring works", "Scale", "Permanence",
+                     "What the feed saw", "feed-stats"]),
+    ("/css/styles.css", ["--bg", ":focus-visible", '[data-theme="dark"]']),
+    ("/js/config.js", ["PRODUCT_NAME"]),
+    ("/js/filters.js", ["filterEvents"]),
+    ("/js/cards.js", ["eventCard"]),
+    ("/js/app.js", ["arc_follows"]),
+    ("/js/archive.js", ["ARCHIVE_INDEX_URL"]),
+    ("/js/settings.js", ["user_preferences", "digest_cadence"]),
+    ("/js/chrome.js", ["data-theme"]),
+    ("/js/stats.js", ["STATS_URL", "feed-stats"]),
+    ("/sw.js", ["addEventListener"]),
+    ("/favicon.svg", ["<svg"]),
+    ("/favicon.ico", []),
+    ("/icons/icon-192.png", []),
+    ("/icons/icon-512.png", []),
+    ("/icons/apple-touch-icon.png", []),
+    ("/assets/logo.svg", ["<svg"]),
+    ("/assets/logo-light.svg", ["<svg"]),
+    ("/assets/og-image.png", []),
+]
+
+
+def main():
+    handler = partial(SimpleHTTPRequestHandler, directory=str(WEB))
+    server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    port = server.server_address[1]
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{port}"
+    failures = []
+
+    def get(path):
+        with urlopen(base + path, timeout=10) as r:
+            return r.status, r.read()
+
+    for path, markers in CHECKS:
+        try:
+            status, body = get(path)
+            assert status == 200, f"HTTP {status}"
+            text = body.decode("utf-8", "replace")
+            for marker in markers:
+                assert marker in text, f"missing marker {marker!r}"
+            print(f"ok   {path}")
+        except Exception as e:  # noqa: BLE001 - report and continue
+            failures.append(f"{path}: {e}")
+            print(f"FAIL {path}: {e}")
+
+    try:
+        _, body = get("/manifest.webmanifest")
+        manifest = json.loads(body)
+        assert manifest["name"] == product_name(), "manifest name mismatch"
+        assert manifest["display"] == "standalone"
+        print("ok   /manifest.webmanifest (name matches pipeline config)")
+    except Exception as e:  # noqa: BLE001
+        failures.append(f"manifest: {e}")
+        print(f"FAIL /manifest.webmanifest: {e}")
+
+    for logo_path in ("/assets/logo.svg", "/assets/logo-light.svg"):
+        try:
+            _, body = get(logo_path)
+            assert product_name() in body.decode("utf-8", "replace"), \
+                "logo wordmark does not carry the product name"
+            print(f"ok   {logo_path} (wordmark matches pipeline config)")
+        except Exception as e:  # noqa: BLE001
+            failures.append(f"logo: {e}")
+            print(f"FAIL {logo_path}: {e}")
+
+    try:
+        _, body = get("/data/stats.json")
+        stats = json.loads(body)
+        assert len(stats["domains"]) == 6, "stats must cover six domains"
+        for entry in stats["domains"]:
+            for key in ("domain", "raw_items", "events_published",
+                        "above_bar"):
+                assert key in entry, f"stats domain missing {key}"
+        assert stats["feeds"], "stats feed list empty"
+        for feed_entry in stats["feeds"]:
+            assert "name" in feed_entry and "domain" in feed_entry
+        print(f"ok   /data/stats.json "
+              f"({len(stats['feeds'])} feeds, "
+              f"{stats['totals']['events_published']} events)")
+    except Exception as e:  # noqa: BLE001
+        failures.append(f"stats: {e}")
+        print(f"FAIL /data/stats.json: {e}")
+
+    try:
+        _, body = get("/data/feed.json")
+        feed = json.loads(body)
+        assert feed["events"], "feed has no events"
+        _, body = get("/data/archive/index.json")
+        index = json.loads(body)
+        assert index, "archive index empty"
+        _, body = get("/" + index[0]["file"])
+        day = json.loads(body)
+        assert day["date"] == index[0]["date"]
+        print(f"ok   /data/feed.json + archive ({len(index)} days)")
+    except Exception as e:  # noqa: BLE001
+        failures.append(f"data: {e}")
+        print(f"FAIL data files: {e}")
+
+    server.shutdown()
+    if failures:
+        print(f"\n{len(failures)} check(s) failed")
+        raise SystemExit(1)
+    print("\nAll smoke checks passed.")
+
+
+if __name__ == "__main__":
+    main()

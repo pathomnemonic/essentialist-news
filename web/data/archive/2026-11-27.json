@@ -1,0 +1,133 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-27",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-06",
+   "headline": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+   "consensus_summary": "The Phase III trial met its primary endpoint, confirming a clinically meaningful slowing of decline, and the sponsor said it will file for approval in the US and Europe this year.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Medical press reports a 31 percent slowing; the company's release says 35 percent, using a different analysis population."
+    }
+   ],
+   "scale": 7.5,
+   "permanence": 7.5,
+   "composite": 7.5,
+   "pre_score": 7.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Reuters",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-phase3-stat",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/alz-phase3-reuters",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 2
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/alz-phase3-nature",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/alz-phase3-stat",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-25T18:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    },
+    {
+     "at": "2026-11-27T18:00:00Z",
+     "scale": 7.5,
+     "permanence": 7.5,
+     "composite": 7.5
+    }
+   ],
+   "event_date": "2026-11-27T18:00:00Z"
+  },
+  {
+   "id": "fixture-23",
+   "headline": "Two largest economies sign a tariff standstill agreement",
+   "consensus_summary": "The world's two largest economies agreed to freeze tariffs at current levels for two years and reopen a trade dialogue, pausing an escalation that had begun to rewire supply chains.",
+   "sources_differ": null,
+   "scale": 8.0,
+   "permanence": 6.0,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Reuters",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/tariff-standstill",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/tariff-reuters",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/tariff-bloomberg",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/tariff-standstill",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-27T22:00:00Z",
+     "scale": 8.0,
+     "permanence": 6.0,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-11-27T22:00:00Z"
+  }
+ ]
+}

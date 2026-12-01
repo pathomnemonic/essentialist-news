@@ -1,0 +1,1905 @@
+{
+ "product": "see PRODUCT_NAME in pipeline config",
+ "generated_at": "2026-11-30T23:00:00Z",
+ "fixture": true,
+ "note": "FIXTURE DATA for local development. All events, outlets, and URLs are invented; do not publish.",
+ "events": [
+  {
+   "id": "fixture-01",
+   "headline": "Coal phase-out talks open with forty countries at the table",
+   "consensus_summary": "Negotiators from more than forty countries opened talks in Geneva on a treaty that would commit signatories to end coal power by 2040, with financing for grid transitions in lower-income countries the central point of contention.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 4.0,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "BBC News",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/coal-talks-open",
+     "title": "Coal phase-out talks open with forty countries at the table",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/coal-talks-geneva",
+     "title": "Coal phase-out talks open with forty countries at the table",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/coal-talks-financing",
+     "title": "Coal phase-out talks open with forty countries at the table",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/coal-talks-open",
+   "story_arc_id": "arc-coal-treaty",
+   "score_history": [
+    {
+     "at": "2026-11-02T23:00:00Z",
+     "scale": 6.0,
+     "permanence": 4.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-02T23:00:00Z"
+  },
+  {
+   "id": "fixture-02",
+   "headline": "Draft coal treaty text agreed after two weeks of negotiation",
+   "consensus_summary": "Negotiators agreed a draft treaty text that keeps the 2040 phase-out date, adds a compensation fund for coal-dependent regions, and leaves the enforcement mechanism to a follow-up protocol.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Wire reports describe the compensation fund as agreed; two outlets note its size is still bracketed in the text and not final."
+    }
+   ],
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "The Guardian",
+    "Associated Press"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/coal-draft-agreed",
+     "title": "Draft coal treaty text agreed after two weeks of negotiation",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/coal-draft-text",
+     "title": "Draft coal treaty text agreed after two weeks of negotiation",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/coal-draft-ap",
+     "title": "Draft coal treaty text agreed after two weeks of negotiation",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/coal-draft-agreed",
+   "story_arc_id": "arc-coal-treaty",
+   "score_history": [
+    {
+     "at": "2026-11-17T23:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-11-17T23:00:00Z"
+  },
+  {
+   "id": "fixture-03",
+   "headline": "Nations sign treaty to phase out coal power by 2040",
+   "consensus_summary": "More than forty countries signed a treaty in Geneva committing them to phase out coal power by 2040, the first binding international agreement on coal, with a financed transition fund for developing economies.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Most outlets lead on the 2040 deadline; energy press coverage stresses that the enforcement protocol is still unwritten."
+    },
+    {
+     "type": "fact",
+     "text": "One outlet reports 43 signatories; the treaty secretariat's own list shows 41."
+    }
+   ],
+   "scale": 8.5,
+   "permanence": 8.5,
+   "composite": 8.5,
+   "pre_score": 8.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "BBC News",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/coal-treaty-signed",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/coal-treaty-bbc",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/coal-treaty-guardian",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/coal-treaty-aljazeera",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/coal-treaty-signed",
+   "story_arc_id": "arc-coal-treaty",
+   "score_history": [
+    {
+     "at": "2026-11-29T17:00:00Z",
+     "scale": 8.5,
+     "permanence": 8.5,
+     "composite": 8.5
+    }
+   ],
+   "event_date": "2026-11-29T17:00:00Z"
+  },
+  {
+   "id": "fixture-04",
+   "headline": "Phase II results show Alzheimer's antibody slows decline by a third",
+   "consensus_summary": "A Phase II trial of a second-generation Alzheimer's antibody reported a 34 percent slowing of cognitive decline over 18 months, with a side effect profile the investigators described as manageable.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5,
+   "pre_score": 5.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-phase2-stat",
+     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
+     "tier": 2
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/alz-phase2-nature",
+     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/alz-phase2-stat",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-09T23:00:00Z",
+     "scale": 6.0,
+     "permanence": 5.0,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-11-09T23:00:00Z"
+  },
+  {
+   "id": "fixture-05",
+   "headline": "Independent group replicates Alzheimer's antibody biomarker results",
+   "consensus_summary": "An independent research group replicated the trial's biomarker findings in a separate cohort, strengthening the case that the antibody's effect on amyloid markers is real, while noting the clinical benefit remains to be confirmed at scale.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5,
+   "pre_score": 5.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Science",
+    "STAT"
+   ],
+   "links": [
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/alz-replication",
+     "title": "Independent group replicates Alzheimer's antibody biomarker results",
+     "tier": 1
+    },
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-replication-stat",
+     "title": "Independent group replicates Alzheimer's antibody biomarker results",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/alz-replication",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-21T23:00:00Z",
+     "scale": 5.5,
+     "permanence": 5.5,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-11-21T23:00:00Z"
+  },
+  {
+   "id": "fixture-06",
+   "headline": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+   "consensus_summary": "The Phase III trial met its primary endpoint, confirming a clinically meaningful slowing of decline, and the sponsor said it will file for approval in the US and Europe this year.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Medical press reports a 31 percent slowing; the company's release says 35 percent, using a different analysis population."
+    }
+   ],
+   "scale": 7.5,
+   "permanence": 7.5,
+   "composite": 7.5,
+   "pre_score": 7.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Reuters",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-phase3-stat",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/alz-phase3-reuters",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 2
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/alz-phase3-nature",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/alz-phase3-stat",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-25T18:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    },
+    {
+     "at": "2026-11-27T18:00:00Z",
+     "scale": 7.5,
+     "permanence": 7.5,
+     "composite": 7.5
+    }
+   ],
+   "event_date": "2026-11-27T18:00:00Z"
+  },
+  {
+   "id": "fixture-07",
+   "headline": "Continental court accepts landmark privacy case against AI platforms",
+   "consensus_summary": "The continental court agreed to hear a case on whether AI platforms must delete personal data collected without consent for model training, setting up a ruling with consequences for every large model trained on scraped data.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5,
+   "pre_score": 6.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law",
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Associated Press",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/privacy-case-filed",
+     "title": "Continental court accepts landmark privacy case against AI platforms",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/privacy-case-guardian",
+     "title": "Continental court accepts landmark privacy case against AI platforms",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/privacy-case-filed",
+   "story_arc_id": "arc-privacy-case",
+   "score_history": [
+    {
+     "at": "2026-10-21T23:00:00Z",
+     "scale": 6.5,
+     "permanence": 6.5,
+     "composite": 6.5
+    }
+   ],
+   "event_date": "2026-10-21T23:00:00Z"
+  },
+  {
+   "id": "fixture-08",
+   "headline": "Judges signal skepticism of platform defenses in privacy case hearing",
+   "consensus_summary": "At a two-day hearing, judges questioned platform lawyers sharply on whether consent can be retroactive, a line of questioning legal analysts read as unfavorable to the platforms ahead of the ruling.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 6.0,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law",
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/privacy-hearing",
+     "title": "Judges signal skepticism of platform defenses in privacy case hearing",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/privacy-hearing-bb",
+     "title": "Judges signal skepticism of platform defenses in privacy case hearing",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/privacy-hearing",
+   "story_arc_id": "arc-privacy-case",
+   "score_history": [
+    {
+     "at": "2026-11-12T23:00:00Z",
+     "scale": 6.0,
+     "permanence": 6.0,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-11-12T23:00:00Z"
+  },
+  {
+   "id": "fixture-09",
+   "headline": "Court rules platforms must delete non-consented training data",
+   "consensus_summary": "The continental court ruled that AI platforms must delete personal data collected without consent and may not use it in future models, a binding precedent across the bloc that takes effect immediately.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Legal coverage agrees on the deletion duty; outlets differ on whether existing trained models must be retrained, which the judgment leaves to regulators."
+    }
+   ],
+   "scale": 8.5,
+   "permanence": 8.5,
+   "composite": 8.5,
+   "pre_score": 8.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law",
+    "AI & Technology"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "Associated Press",
+    "The Guardian",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/privacy-ruling-reuters",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/privacy-ruling-ap",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/privacy-ruling-guardian",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/privacy-ruling-bloomberg",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/privacy-ruling-reuters",
+   "story_arc_id": "arc-privacy-case",
+   "score_history": [
+    {
+     "at": "2026-11-28T20:00:00Z",
+     "scale": 8.5,
+     "permanence": 8.5,
+     "composite": 8.5
+    }
+   ],
+   "event_date": "2026-11-28T20:00:00Z"
+  },
+  {
+   "id": "fixture-10",
+   "headline": "River border agreement ends a thirty-year dispute between two states",
+   "consensus_summary": "Two neighboring states signed an agreement demarcating their river border, ending a dispute that has closed crossings and stalled trade for three decades, with a joint commission to manage the waterway.",
+   "sources_differ": null,
+   "scale": 7.0,
+   "permanence": 8.0,
+   "composite": 7.5,
+   "pre_score": 7.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC News",
+    "Al Jazeera",
+    "Associated Press"
+   ],
+   "links": [
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/river-border",
+     "title": "River border agreement ends a thirty-year dispute between two states",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/river-border-aj",
+     "title": "River border agreement ends a thirty-year dispute between two states",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/river-border-ap",
+     "title": "River border agreement ends a thirty-year dispute between two states",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/river-border",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-25T21:00:00Z",
+     "scale": 7.0,
+     "permanence": 8.0,
+     "composite": 7.5
+    }
+   ],
+   "event_date": "2026-11-25T21:00:00Z"
+  },
+  {
+   "id": "fixture-11",
+   "headline": "Regional bloc agrees a joint air-defense procurement pact",
+   "consensus_summary": "Six countries agreed to buy and operate air-defense systems jointly, pooling procurement in a way officials said would cut costs by a fifth and bind their militaries closer together.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/air-defense-pact",
+     "title": "Regional bloc agrees a joint air-defense procurement pact",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/air-defense-bbc",
+     "title": "Regional bloc agrees a joint air-defense procurement pact",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/air-defense-pact",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-19T23:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-11-19T23:00:00Z"
+  },
+  {
+   "id": "fixture-12",
+   "headline": "Ceasefire monitoring mission extended for another year",
+   "consensus_summary": "The international body voted to extend a ceasefire monitoring mission for twelve months, keeping observers in place while talks on a permanent settlement remain stalled.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Associated Press",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/ceasefire-extended",
+     "title": "Ceasefire monitoring mission extended for another year",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/ceasefire-aj",
+     "title": "Ceasefire monitoring mission extended for another year",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/ceasefire-extended",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-14T23:00:00Z",
+     "scale": 5.0,
+     "permanence": 4.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-11-14T23:00:00Z"
+  },
+  {
+   "id": "fixture-13",
+   "headline": "Gene therapy restores hearing in children born with a rare deafness gene",
+   "consensus_summary": "Children born with a rare genetic form of deafness gained functional hearing after a one-time gene therapy, in results clinicians called the strongest evidence yet that the approach works for this condition.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Clinical coverage reports 11 of 12 children responding; one outlet counts 10, excluding a child whose follow-up is incomplete."
+    }
+   ],
+   "scale": 7.5,
+   "permanence": 8.5,
+   "composite": 8.0,
+   "pre_score": 7.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "STAT",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/gene-therapy-hearing",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
+     "tier": 1
+    },
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/gene-therapy-stat",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/gene-therapy-bbc",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/gene-therapy-hearing",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T03:00:00Z",
+     "scale": 7.5,
+     "permanence": 8.5,
+     "composite": 8.0
+    }
+   ],
+   "event_date": "2026-11-30T03:00:00Z"
+  },
+  {
+   "id": "fixture-14",
+   "headline": "New antibiotic class kills drug-resistant bacteria in early trials",
+   "consensus_summary": "A new class of antibiotic killed several drug-resistant pathogens in early human trials without the toxicity that ended earlier attempts, addressing one of the most urgent gaps in medicine.",
+   "sources_differ": null,
+   "scale": 7.0,
+   "permanence": 7.0,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Science",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/antibiotic-class",
+     "title": "New antibiotic class kills drug-resistant bacteria in early trials",
+     "tier": 1
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/antibiotic-nature",
+     "title": "New antibiotic class kills drug-resistant bacteria in early trials",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/antibiotic-class",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-26T16:00:00Z",
+     "scale": 7.0,
+     "permanence": 7.0,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-11-26T16:00:00Z"
+  },
+  {
+   "id": "fixture-15",
+   "headline": "Malaria vaccine rollout reaches ten million children",
+   "consensus_summary": "The malaria vaccine programme passed ten million children immunized across the rollout countries, with early data showing a measurable drop in severe cases in the first districts covered.",
+   "sources_differ": null,
+   "scale": 7.5,
+   "permanence": 6.5,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "BBC News",
+    "Associated Press"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/malaria-rollout",
+     "title": "Malaria vaccine rollout reaches ten million children",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/malaria-bbc",
+     "title": "Malaria vaccine rollout reaches ten million children",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/malaria-ap",
+     "title": "Malaria vaccine rollout reaches ten million children",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/malaria-rollout",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-22T23:00:00Z",
+     "scale": 7.5,
+     "permanence": 6.5,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-11-22T23:00:00Z"
+  },
+  {
+   "id": "fixture-16",
+   "headline": "Study links ultra-processed diets to earlier cognitive decline",
+   "consensus_summary": "A long-running cohort study found that diets high in ultra-processed food were associated with measurably earlier cognitive decline, an observational result the authors caution cannot prove causation.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Health coverage is split: some outlets present the link as established; the study's own authors stress it is an association."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/upf-study",
+     "title": "Study links ultra-processed diets to earlier cognitive decline",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/upf-study-npr",
+     "title": "Study links ultra-processed diets to earlier cognitive decline",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/upf-study",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-24T22:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-24T22:00:00Z"
+  },
+  {
+   "id": "fixture-17",
+   "headline": "Regional observatory reports a rare comet brightening sharply",
+   "consensus_summary": "A regional observatory reported that a little watched comet has brightened far beyond its forecast as it approaches the sun, a claim no other observatory has yet confirmed; others are checking tonight.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 1,
+   "outlet_count": 1,
+   "lineage_count": 1,
+   "single_source": true,
+   "early_developing": true,
+   "sources": [
+    "Sky & Telescope"
+   ],
+   "links": [
+    {
+     "source": "Sky & Telescope",
+     "url": "https://fixture.example/articles/comet-brightening",
+     "title": "Regional observatory reports a rare comet brightening sharply",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/comet-brightening",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T20:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-11-30T20:00:00Z"
+  },
+  {
+   "id": "fixture-18",
+   "headline": "Open-weight model matches frontier systems on independent benchmarks",
+   "consensus_summary": "An open-weight AI model released this week matched the leading proprietary systems on a suite of independently run benchmarks, narrowing a capability gap that had defined the industry's economics.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Benchmark coverage differs: two outlets report parity on the full suite; one notes the open model still trails on long horizon agentic tasks."
+    }
+   ],
+   "scale": 8.0,
+   "permanence": 7.0,
+   "composite": 7.5,
+   "pre_score": 7.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "Reuters",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/open-model-benchmarks",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/open-model-reuters",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/open-model-guardian",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/open-model-benchmarks",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T14:00:00Z",
+     "scale": 8.0,
+     "permanence": 7.0,
+     "composite": 7.5
+    }
+   ],
+   "event_date": "2026-11-30T14:00:00Z"
+  },
+  {
+   "id": "fixture-19",
+   "headline": "Chip export rules tightened to cover a new class of accelerators",
+   "consensus_summary": "Export authorities extended chip controls to a newer class of AI accelerators, closing a gap that had let restricted buyers acquire near-frontier compute through intermediaries.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5,
+   "pre_score": 6.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology",
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/chip-rules",
+     "title": "Chip export rules tightened to cover a new class of accelerators",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/chip-rules-reuters",
+     "title": "Chip export rules tightened to cover a new class of accelerators",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/chip-rules",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-28T15:00:00Z",
+     "scale": 6.5,
+     "permanence": 6.5,
+     "composite": 6.5
+    }
+   ],
+   "event_date": "2026-11-28T15:00:00Z"
+  },
+  {
+   "id": "fixture-20",
+   "headline": "Industry adopts a shared standard for AI content credentials",
+   "consensus_summary": "Major platforms and camera makers adopted a shared cryptographic standard for labeling AI-generated content, the first provenance system with commitments from both producers and distributors.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 6.5,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/content-credentials",
+     "title": "Industry adopts a shared standard for AI content credentials",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/credentials-bbc",
+     "title": "Industry adopts a shared standard for AI content credentials",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/content-credentials",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-18T23:00:00Z",
+     "scale": 5.5,
+     "permanence": 6.5,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-11-18T23:00:00Z"
+  },
+  {
+   "id": "fixture-21",
+   "headline": "Undersea cable fault slows traffic between two continents for a day",
+   "consensus_summary": "A fault on a major undersea cable slowed internet traffic between two continents for roughly a day before repair ships restored full capacity, with no data loss reported.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 2.5,
+   "composite": 3.5,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC News",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/cable-fault",
+     "title": "Undersea cable fault slows traffic between two continents for a day",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/cable-fault-reuters",
+     "title": "Undersea cable fault slows traffic between two continents for a day",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/cable-fault",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-29T19:00:00Z",
+     "scale": 4.5,
+     "permanence": 2.5,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-11-29T19:00:00Z"
+  },
+  {
+   "id": "fixture-22",
+   "headline": "Central bank raises rates by half a point, citing sticky inflation",
+   "consensus_summary": "The central bank raised its benchmark rate by half a percentage point, its largest move this cycle, citing inflation that has stayed above target for nine consecutive months.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "Markets coverage is split on whether this ends the tightening cycle; the bank's own statement pointedly does not say."
+    }
+   ],
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5,
+   "pre_score": 5.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Bloomberg",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/rates-hike-ft",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 3
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/rates-hike-bb",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/rates-hike-reuters",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/rates-hike-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T09:00:00Z",
+     "scale": 6.0,
+     "permanence": 5.0,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-11-30T09:00:00Z"
+  },
+  {
+   "id": "fixture-23",
+   "headline": "Two largest economies sign a tariff standstill agreement",
+   "consensus_summary": "The world's two largest economies agreed to freeze tariffs at current levels for two years and reopen a trade dialogue, pausing an escalation that had begun to rewire supply chains.",
+   "sources_differ": null,
+   "scale": 8.0,
+   "permanence": 6.0,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Reuters",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/tariff-standstill",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/tariff-reuters",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/tariff-bloomberg",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/tariff-standstill",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-27T22:00:00Z",
+     "scale": 8.0,
+     "permanence": 6.0,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-11-27T22:00:00Z"
+  },
+  {
+   "id": "fixture-24",
+   "headline": "Sovereign fund rules rewritten to bar fossil fuel holdings",
+   "consensus_summary": "One of the world's largest sovereign wealth funds adopted binding rules barring new fossil fuel holdings, a change its board said reflects long-run return expectations rather than politics.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 7.0,
+   "composite": 6.5,
+   "pre_score": 6.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics",
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/sovereign-fund",
+     "title": "Sovereign fund rules rewritten to bar fossil fuel holdings",
+     "tier": 3
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/sovereign-guardian",
+     "title": "Sovereign fund rules rewritten to bar fossil fuel holdings",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/sovereign-fund",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-15T23:00:00Z",
+     "scale": 6.0,
+     "permanence": 7.0,
+     "composite": 6.5
+    }
+   ],
+   "event_date": "2026-11-15T23:00:00Z"
+  },
+  {
+   "id": "fixture-25",
+   "headline": "Currency union ministers agree admission terms for two candidate states",
+   "consensus_summary": "Finance ministers of a regional currency union agreed the admission terms for two candidate states, setting debt and deficit criteria the candidates must meet at a first review after joining.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 6.0,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/currency-terms",
+     "title": "Currency union ministers agree admission terms for two candidate states",
+     "tier": 2
+    },
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/currency-terms-ft",
+     "title": "Currency union ministers agree admission terms for two candidate states",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/currency-terms",
+   "story_arc_id": "arc-currency-union",
+   "score_history": [
+    {
+     "at": "2026-11-04T23:00:00Z",
+     "scale": 6.0,
+     "permanence": 6.0,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-11-04T23:00:00Z"
+  },
+  {
+   "id": "fixture-26",
+   "headline": "Regional currency union admits two new member states",
+   "consensus_summary": "A regional currency union admitted two new members, extending the shared currency to twenty million more people and completing a decade-long convergence process.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 7.5,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/currency-union",
+     "title": "Regional currency union admits two new member states",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/currency-union-bbc",
+     "title": "Regional currency union admits two new member states",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/currency-union",
+   "story_arc_id": "arc-currency-union",
+   "score_history": [
+    {
+     "at": "2026-11-11T23:00:00Z",
+     "scale": 6.5,
+     "permanence": 7.5,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-11-11T23:00:00Z"
+  },
+  {
+   "id": "fixture-27",
+   "headline": "Fusion pilot plant reports net energy gain for a full hour",
+   "consensus_summary": "A fusion pilot plant sustained net energy gain for a full hour, ten times longer than any previous run, a milestone engineers said moves the technology from physics demonstration toward engineering.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Specialist coverage urges caution: the gain figure counts energy at the plasma, not net electricity to the grid."
+    }
+   ],
+   "scale": 8.5,
+   "permanence": 7.5,
+   "composite": 8.0,
+   "pre_score": 7.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "Reuters",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/fusion-hour",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
+     "tier": 1
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/fusion-reuters",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/fusion-bbc",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/fusion-hour",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T17:00:00Z",
+     "scale": 8.5,
+     "permanence": 7.5,
+     "composite": 8.0
+    }
+   ],
+   "event_date": "2026-11-30T17:00:00Z"
+  },
+  {
+   "id": "fixture-28",
+   "headline": "Grid battery storage passes a tenth of evening demand in one market",
+   "consensus_summary": "Battery storage supplied more than a tenth of evening peak demand in a major grid market for the first time, a threshold operators said changes how they plan for still, hot evenings.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5,
+   "pre_score": 5.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/grid-batteries",
+     "title": "Grid battery storage passes a tenth of evening demand in one market",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/grid-batteries-bb",
+     "title": "Grid battery storage passes a tenth of evening demand in one market",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/grid-batteries",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-23T20:00:00Z",
+     "scale": 5.5,
+     "permanence": 5.5,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-11-23T20:00:00Z"
+  },
+  {
+   "id": "fixture-29",
+   "headline": "Island states win a binding loss-and-damage payout mechanism",
+   "consensus_summary": "Small island states secured a binding mechanism that pays out automatically after extreme weather events, converting a decade of negotiation into an operating fund with pre-agreed triggers.",
+   "sources_differ": null,
+   "scale": 7.0,
+   "permanence": 7.0,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Al Jazeera",
+    "The Guardian",
+    "Associated Press"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/loss-damage",
+     "title": "Island states win a binding loss-and-damage payout mechanism",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/loss-damage-guardian",
+     "title": "Island states win a binding loss-and-damage payout mechanism",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/loss-damage-ap",
+     "title": "Island states win a binding loss-and-damage payout mechanism",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/loss-damage",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-20T23:00:00Z",
+     "scale": 7.0,
+     "permanence": 7.0,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-11-20T23:00:00Z"
+  },
+  {
+   "id": "fixture-30",
+   "headline": "Parliament enacts a comprehensive digital privacy law",
+   "consensus_summary": "Parliament passed a comprehensive digital privacy law giving residents deletion and portability rights over their data, with enforcement handed to a new regulator funded from fines.",
+   "sources_differ": null,
+   "scale": 7.0,
+   "permanence": 8.0,
+   "composite": 7.5,
+   "pre_score": 7.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "Reuters",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/privacy-law",
+     "title": "Parliament enacts a comprehensive digital privacy law",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/privacy-law-reuters",
+     "title": "Parliament enacts a comprehensive digital privacy law",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/privacy-law-bbc",
+     "title": "Parliament enacts a comprehensive digital privacy law",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/privacy-law",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-26T21:00:00Z",
+     "scale": 7.0,
+     "permanence": 8.0,
+     "composite": 7.5
+    }
+   ],
+   "event_date": "2026-11-26T21:00:00Z"
+  },
+  {
+   "id": "fixture-31",
+   "headline": "Electoral commission orders a full recount in a disputed region",
+   "consensus_summary": "The electoral commission ordered a full recount of ballots in a disputed region after an audit found mismatched tallies, delaying certification of the national result by at least a week.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "One outlet reports the mismatch affects 2 percent of ballots; the commission's statement says 'a small number of precincts' without a figure."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 3.5,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 1,
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "Associated Press",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/recount-ordered",
+     "title": "Electoral commission orders a full recount in a disputed region",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/recount-bbc",
+     "title": "Electoral commission orders a full recount in a disputed region",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/recount-ordered",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-29T14:00:00Z",
+     "scale": 5.5,
+     "permanence": 3.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-11-29T14:00:00Z"
+  },
+  {
+   "id": "fixture-32",
+   "headline": "City network agrees binding rules for short-term rentals",
+   "consensus_summary": "A network of forty cities adopted binding shared rules for short-term rentals, including registration and night caps, in the first coordinated attempt to treat the platforms as one market.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 5.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/rental-rules",
+     "title": "City network agrees binding rules for short-term rentals",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/rental-rules-npr",
+     "title": "City network agrees binding rules for short-term rentals",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/rental-rules",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-08T23:00:00Z",
+     "scale": 4.5,
+     "permanence": 5.5,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-08T23:00:00Z"
+  }
+ ],
+ "story_arcs": [
+  {
+   "id": "arc-coal-treaty",
+   "title": "The coal phase-out treaty",
+   "summary": "Negotiations toward a binding treaty to phase out coal power by 2040, from the opening talks to the signing.",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "status": "developing",
+   "still_unknown": [
+    "Whether the enforcement protocol will carry real penalties.",
+    "How many signatories will ratify the treaty in their own parliaments."
+   ],
+   "what_would_resolve": "The story resolves when the enforcement protocol is adopted and the first ratifications are deposited, or when signatories begin formally withdrawing.",
+   "resolved_at": null,
+   "resolution_summary": null,
+   "resolution_note": null,
+   "created_at": "2026-11-02T23:00:00Z",
+   "updated_at": "2026-11-29T17:00:00Z",
+   "headline_event_id": "fixture-03",
+   "score_history": [
+    {
+     "at": "2026-11-29T17:00:00Z",
+     "scale": 8.5,
+     "permanence": 8.5,
+     "composite": 8.5
+    }
+   ]
+  },
+  {
+   "id": "arc-alzheimers-trial",
+   "title": "The lecanemab successor trial",
+   "summary": "A multi-year trial programme for a second-generation Alzheimer's antibody, followed from Phase II through the Phase III readout.",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "status": "developing",
+   "still_unknown": [
+    "Whether regulators approve the drug, and with what restrictions.",
+    "Whether the benefit holds in broader, less selected patient groups."
+   ],
+   "what_would_resolve": "The story resolves when regulators decide on approval and the first real world outcome data is published.",
+   "resolved_at": null,
+   "resolution_summary": null,
+   "resolution_note": null,
+   "created_at": "2026-11-09T23:00:00Z",
+   "updated_at": "2026-11-27T18:00:00Z",
+   "headline_event_id": "fixture-06",
+   "score_history": [
+    {
+     "at": "2026-11-25T18:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    },
+    {
+     "at": "2026-11-27T18:00:00Z",
+     "scale": 7.5,
+     "permanence": 7.5,
+     "composite": 7.5
+    }
+   ]
+  },
+  {
+   "id": "arc-privacy-case",
+   "title": "The continental privacy case",
+   "summary": "A landmark case on whether platforms must delete training data collected without consent, from filing to final ruling.",
+   "domains": [
+    "Policy & Law",
+    "AI & Technology"
+   ],
+   "status": "resolved",
+   "still_unknown": [
+    "Whether regulators will require existing trained models to be retrained."
+   ],
+   "what_would_resolve": "A final ruling from the continental court.",
+   "resolved_at": "2026-11-28T20:00:00Z",
+   "resolution_summary": "The court ruled that training data collected without consent must be deleted and barred its use in future models, ending the case.",
+   "resolution_note": "Early coverage treated the deletion duty as settled for models already trained; the judgment in fact left that question to regulators.",
+   "created_at": "2026-10-21T23:00:00Z",
+   "updated_at": "2026-11-28T20:00:00Z",
+   "headline_event_id": "fixture-09",
+   "score_history": [
+    {
+     "at": "2026-11-28T20:00:00Z",
+     "scale": 8.5,
+     "permanence": 8.5,
+     "composite": 8.5
+    }
+   ]
+  },
+  {
+   "id": "arc-currency-union",
+   "title": "The currency union expansion",
+   "summary": "A regional currency union admits two new member states, completing a decade-long convergence process; nothing has been heard since the admission.",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "status": "stalled",
+   "still_unknown": [
+    "Whether the two new members meet the debt criteria at the first annual review.",
+    "Whether the shared central bank adjusts its rate path for the enlarged bloc."
+   ],
+   "what_would_resolve": "The story resolves at the first annual review of the new members, when the union confirms their membership terms or suspends them.",
+   "resolved_at": null,
+   "resolution_summary": null,
+   "resolution_note": null,
+   "created_at": "2026-11-04T23:00:00Z",
+   "updated_at": "2026-11-11T23:00:00Z",
+   "headline_event_id": "fixture-26",
+   "score_history": [
+    {
+     "at": "2026-11-11T23:00:00Z",
+     "scale": 6.5,
+     "permanence": 7.5,
+     "composite": 7.0
+    }
+   ]
+  }
+ ]
+}

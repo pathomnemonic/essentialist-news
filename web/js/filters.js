@@ -1,0 +1,421 @@
+// Pure filter and grouping logic for the feed. No DOM, no network, no
+// globals mutated: every function takes plain data and returns plain data,
+// so the same file runs in the browser and under `node --test`.
+(function (global) {
+  "use strict";
+
+  var HOUR_MS = 60 * 60 * 1000;
+  var TIMEFRAME_HOURS = { "24h": 24, "7d": 24 * 7, "30d": 24 * 30 };
+  var MAJOR_FLOOR = 8.0; // "All-Time Major Events" means composite >= 8.0.
+
+  // criteria: { minScore:number, domains:string[] (empty = all),
+  //             timeframe:'24h'|'7d'|'30d'|'major', now:number (ms epoch) }
+
+  // The effective score floor for a view: the major view never drops
+  // below MAJOR_FLOOR, whatever the slider says.
+  function effectiveFloor(criteria) {
+    return criteria.timeframe === "major"
+      ? Math.max(criteria.minScore, MAJOR_FLOOR)
+      : criteria.minScore;
+  }
+
+  // Domain and timeframe match only, with no score floor. The score
+  // floor is what separates "in this view" from "below the bar".
+  // criteria.noDomains is the explicit none state: the reader has
+  // switched every domain off, so nothing is in scope. It exists
+  // because an empty domains list already means all domains, and the
+  // two must never be confused (the panel caught the chip set and the
+  // summary disagreeing about exactly this).
+  function inScope(ev, criteria) {
+    if (criteria.noDomains) return false;
+    var domains = criteria.domains || [];
+    var now = criteria.now;
+    var maxAgeMs =
+      criteria.timeframe === "major"
+        ? Infinity
+        : TIMEFRAME_HOURS[criteria.timeframe] * HOUR_MS;
+    if (domains.length > 0) {
+      var hit = (ev.domains || []).some(function (d) {
+        return domains.indexOf(d) !== -1;
+      });
+      if (!hit) return false;
+    }
+    var t = Date.parse(ev.event_date);
+    if (isNaN(t)) return false;
+    if (now - t > maxAgeMs) return false;
+    if (t - now > HOUR_MS) return false; // tolerate 1h clock skew, no more
+    return true;
+  }
+
+  function filterEvents(events, criteria) {
+    var floor = effectiveFloor(criteria);
+    return events.filter(function (ev) {
+      if (ev.composite < floor) return false;
+      return inScope(ev, criteria);
+    });
+  }
+
+  // How many events sit in the view's scope (same domains, same
+  // timeframe) but under its score floor. The completion block quotes
+  // this number: the stories that happened and did not need the reader.
+  function belowBarCount(events, criteria) {
+    var floor = effectiveFloor(criteria);
+    return events.filter(function (ev) {
+      return ev.composite < floor && inScope(ev, criteria);
+    }).length;
+  }
+
+  // How many events are in the view's scope at all, whatever their
+  // score: the visible set plus the below bar set.
+  function scopeCount(events, criteria) {
+    return events.filter(function (ev) {
+      return inScope(ev, criteria);
+    }).length;
+  }
+
+  // Which silence an empty view is. Two different things can leave a
+  // view empty, and they read differently:
+  //
+  //   "quiet-day"   the run itself produced nothing at or above the
+  //                 app's own floor (appFloor, the default bar a new
+  //                 reader starts with). No choice of the reader's
+  //                 caused this; the world was simply quiet.
+  //   "no-matches"  the run did produce stories above the app's
+  //                 floor, but the reader's own bar, domains, or
+  //                 timeframe leave none of them in this view.
+  //
+  // Judged on the whole loaded feed, never on the filtered view: a
+  // quiet day stays a quiet day whatever the reader filters by.
+  // Consulted only when the visible set is empty.
+  function silenceKind(events, appFloor) {
+    var anyAbove = events.some(function (ev) {
+      return ev.composite >= appFloor;
+    });
+    return anyAbove ? "no-matches" : "quiet-day";
+  }
+
+  // The three silences have three titles, as distinct as their logic.
+  // The feed renders these words and nothing warmer: no reassurance
+  // lines, no claims about what the reader needed.
+  var SILENCE_TITLES = {
+    "caught-up": "You are all caught up.",
+    "no-matches": "Nothing matches this view.",
+    "quiet-day": "A quiet day.",
+  };
+
+  // The window a timeframe covers, in words, so a state can name the
+  // span it was actually computed on instead of saying "today" about
+  // a seven day view.
+  var WINDOW_PHRASES = {
+    "24h": "the last 24 hours",
+    "7d": "the last 7 days",
+    "30d": "the last 30 days",
+    major: "the full run",
+  };
+
+  // The quiet day's one line: what the state means, over the window
+  // it was judged on, and nothing else.
+  function quietDayLine(timeframe) {
+    var window = WINDOW_PHRASES[timeframe] || WINDOW_PHRASES["7d"];
+    return "Nothing in " + window + " cleared the bar.";
+  }
+
+  // The no matches cause, stated plainly: the reader's bar and the
+  // reader's domain choices are what emptied the view, so the copy
+  // names both. view is the filter view (minScore, domains as the
+  // explicit included list, domainTotal, noDomains, timeframe).
+  function noMatchesCause(view) {
+    var floor = effectiveFloor(view).toFixed(1);
+    var domains = view.domains || [];
+    var phrase;
+    if (view.noDomains) {
+      phrase = "this view includes no domains";
+    } else if (
+      domains.length === 0 ||
+      (view.domainTotal && domains.length >= view.domainTotal)
+    ) {
+      phrase = "this view covers every domain";
+    } else if (domains.length === 1) {
+      phrase = "this view covers only " + domains[0];
+    } else if (domains.length === 2) {
+      phrase = "this view covers only " + domains[0] + " and " + domains[1];
+    } else {
+      phrase =
+        "this view covers only the " + domains.length + " domains you chose";
+    }
+    return "Your bar is " + floor + ", and " + phrase + ".";
+  }
+
+  // Feed order: newest day first; within a day, highest composite
+  // first, then newest first. A significance filter leads with what
+  // matters most that day, not with whatever happened latest: the
+  // panel caught a 6.0 comet leading a 7.5 drug readout purely
+  // because it was newer. Days keep their order, so the day groups
+  // groupByDate builds read the same way the flat feed does.
+  function dayKey(ev) {
+    var d = new Date(Date.parse(ev.event_date));
+    return isNaN(d.getTime()) ? "" : d.toISOString().slice(0, 10);
+  }
+
+  function sortForFeed(events) {
+    return events.slice().sort(function (a, b) {
+      var da = dayKey(a);
+      var db = dayKey(b);
+      if (da !== db) return da < db ? 1 : -1;
+      if (b.composite !== a.composite) return b.composite - a.composite;
+      return Date.parse(b.event_date) - Date.parse(a.event_date);
+    });
+  }
+
+  // Oldest first (timeline order for "Previously on this story").
+  function sortForTimeline(events) {
+    return events.slice().sort(function (a, b) {
+      return Date.parse(a.event_date) - Date.parse(b.event_date);
+    });
+  }
+
+  // Events belonging to one arc, in timeline order.
+  function arcEvents(events, arcId) {
+    return sortForTimeline(
+      events.filter(function (ev) {
+        return ev.story_arc_id === arcId;
+      })
+    );
+  }
+
+  // Group events by UTC calendar date (YYYY-MM-DD), newest date first.
+  // Returns [{ date, events }] with each day's events in feed order.
+  function groupByDate(events) {
+    var byDate = {};
+    events.forEach(function (ev) {
+      var d = new Date(Date.parse(ev.event_date));
+      if (isNaN(d.getTime())) return;
+      var key = d.toISOString().slice(0, 10);
+      if (!byDate[key]) byDate[key] = [];
+      byDate[key].push(ev);
+    });
+    return Object.keys(byDate)
+      .sort()
+      .reverse()
+      .map(function (date) {
+        return { date: date, events: sortForFeed(byDate[date]) };
+      });
+  }
+
+  // --- Seen state and reading time ---------------------------------------
+  //
+  // Seen state is the reader's own record, kept on the device: which
+  // event ids have been in front of them, and when they last visited.
+  // It drives the split between new and earlier stories and the
+  // completion state at the end of the feed. Nothing here touches the
+  // network or the DOM; storage lives in app.js.
+
+  var WORDS_PER_MINUTE = 200; // plain reading pace, stated in the UI copy
+  var SEEN_CAP = 1000; // keep the stored id list bounded
+
+  function countWords(text) {
+    if (!text) return 0;
+    return String(text)
+      .split(/\s+/)
+      .filter(function (w) {
+        return w.length > 0;
+      }).length;
+  }
+
+  // Estimated minutes to read a set of events, headline plus summary.
+  // Zero only when there is nothing to read; any real text rounds up
+  // to at least one minute.
+  function readingMinutes(events, wpm) {
+    var words = 0;
+    events.forEach(function (ev) {
+      words += countWords(ev.headline) + countWords(ev.consensus_summary);
+    });
+    if (words === 0) return 0;
+    return Math.max(1, Math.round(words / (wpm || WORDS_PER_MINUTE)));
+  }
+
+  function idLookup(ids) {
+    var map = {};
+    (ids || []).forEach(function (id) {
+      map[id] = true;
+    });
+    return map;
+  }
+
+  // Split a feed ordered list into the events the reader has not seen
+  // in any earlier session (fresh) and the ones they have (earlier).
+  // Order is preserved inside each group.
+  function partitionBySeen(events, seenIds) {
+    var seen = idLookup(seenIds);
+    var fresh = [];
+    var earlier = [];
+    events.forEach(function (ev) {
+      if (seen[ev.id]) earlier.push(ev);
+      else fresh.push(ev);
+    });
+    return { fresh: fresh, earlier: earlier };
+  }
+
+  // True when every event in the list is in the seen set. An empty
+  // list is vacuously complete; the caller decides what an empty
+  // view means (the quiet state, not the completion state).
+  function allSeen(events, seenIds) {
+    var seen = idLookup(seenIds);
+    return events.every(function (ev) {
+      return !!seen[ev.id];
+    });
+  }
+
+  // Merge newly seen ids into the stored list: no duplicates, first
+  // seen order kept, new ids appended, and the list capped at the
+  // most recent SEEN_CAP entries so storage stays small forever.
+  function mergeSeenIds(priorIds, addIds, cap) {
+    var limit = cap || SEEN_CAP;
+    var seen = {};
+    var out = [];
+    (priorIds || []).concat(addIds || []).forEach(function (id) {
+      if (typeof id !== "string" || seen[id]) return;
+      seen[id] = true;
+      out.push(id);
+    });
+    return out.length > limit ? out.slice(out.length - limit) : out;
+  }
+
+  // Parse the stored seen state. Accepts the raw localStorage string
+  // (or null) and always returns a clean shape:
+  // { ids: string[], lastVisit: number|null, view: object|null }.
+  // The view field records the filter settings in force when the
+  // state was last written; it is context, not a key.
+  function parseSeenState(raw) {
+    var empty = { ids: [], lastVisit: null, view: null };
+    if (!raw) return empty;
+    var data;
+    try {
+      data = JSON.parse(raw);
+    } catch (e) {
+      return empty;
+    }
+    if (!data || !Array.isArray(data.ids)) return empty;
+    return {
+      ids: mergeSeenIds(
+        data.ids.filter(function (id) {
+          return typeof id === "string";
+        }),
+        []
+      ),
+      lastVisit: typeof data.lastVisit === "number" ? data.lastVisit : null,
+      view: data.view && typeof data.view === "object" ? data.view : null,
+    };
+  }
+
+  // True on the reader's first ever visit: no stored visit timestamp.
+  // The feed uses this twice: the manifesto line under the heading is
+  // shown only on that visit, and the filter bar starts open only then.
+  function isFirstVisit(seenState) {
+    return !seenState || seenState.lastVisit == null;
+  }
+
+  var TIMEFRAME_LABELS = {
+    "24h": "Last 24 hours",
+    "7d": "Last 7 days",
+    "30d": "Last 30 days",
+    major: "All-time major (sets your bar to 8.0)",
+  };
+
+  // Shorter words for the one line summary, so the collapsed line
+  // stays on a single row at phone width: the panel caught "Last 7
+  // days" wrapping with "days" alone on a second line.
+  var SUMMARY_TIMEFRAME_LABELS = {
+    "24h": "24 hours",
+    "7d": "7 days",
+    "30d": "30 days",
+    major: "Major events",
+  };
+
+  // Domain chip state. The chips are checkboxes over the full domain
+  // set: the reader starts with every domain included, every chip
+  // carries its check, and tapping one switches that domain off or
+  // back on. state.domains in the app is this explicit included list,
+  // never the empty list of the older convention.
+  function toggleDomain(selected, domain) {
+    var out = (selected || []).slice();
+    var i = out.indexOf(domain);
+    if (i === -1) out.push(domain);
+    else out.splice(i, 1);
+    return out;
+  }
+
+  // Translate the explicit included list into filter criteria. All
+  // included becomes the empty list the matcher reads as all; none
+  // included becomes the noDomains flag, so an empty view can never
+  // be misread as an all domains view.
+  function criteriaDomains(selected, total) {
+    var list = selected || [];
+    if (total && list.length >= total) return { domains: [], noDomains: false };
+    if (list.length === 0) return { domains: [], noDomains: true };
+    return { domains: list.slice(), noDomains: false };
+  }
+
+  // The one line summary of the current filter view, shown when the
+  // filter bar is collapsed: the effective bar (the major view raises
+  // it), the domain choice in words, and the timeframe label. One or
+  // two chosen domains are named; three or more become a count, so the
+  // line stays short enough to scan. The words must agree with the
+  // chips in every state: all included reads "All" (the view carries
+  // domainTotal so a full explicit list can say so), none included
+  // reads "No domains" (the view carries noDomains).
+  function summarizeFilters(view) {
+    var domains = view.domains || [];
+    var domainText;
+    if (view.noDomains) domainText = "No domains";
+    else if (domains.length === 0) domainText = "All";
+    else if (view.domainTotal && domains.length >= view.domainTotal)
+      domainText = "All";
+    else if (domains.length <= 2) domainText = domains.join(", ");
+    else domainText = domains.length + " domains";
+    var label = SUMMARY_TIMEFRAME_LABELS[view.timeframe] || view.timeframe;
+    return (
+      "Bar " +
+      effectiveFloor(view).toFixed(1) +
+      " · " +
+      domainText +
+      " · " +
+      label
+    );
+  }
+
+  var Filters = {
+    filterEvents: filterEvents,
+    effectiveFloor: effectiveFloor,
+    belowBarCount: belowBarCount,
+    scopeCount: scopeCount,
+    silenceKind: silenceKind,
+    SILENCE_TITLES: SILENCE_TITLES,
+    quietDayLine: quietDayLine,
+    noMatchesCause: noMatchesCause,
+    toggleDomain: toggleDomain,
+    criteriaDomains: criteriaDomains,
+    sortForFeed: sortForFeed,
+    sortForTimeline: sortForTimeline,
+    arcEvents: arcEvents,
+    groupByDate: groupByDate,
+    countWords: countWords,
+    readingMinutes: readingMinutes,
+    partitionBySeen: partitionBySeen,
+    allSeen: allSeen,
+    mergeSeenIds: mergeSeenIds,
+    parseSeenState: parseSeenState,
+    isFirstVisit: isFirstVisit,
+    summarizeFilters: summarizeFilters,
+    TIMEFRAME_LABELS: TIMEFRAME_LABELS,
+    MAJOR_FLOOR: MAJOR_FLOOR,
+    TIMEFRAME_HOURS: TIMEFRAME_HOURS,
+    WORDS_PER_MINUTE: WORDS_PER_MINUTE,
+    SEEN_CAP: SEEN_CAP,
+  };
+
+  global.Filters = Filters;
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = Filters;
+  }
+})(typeof window !== "undefined" ? window : globalThis);

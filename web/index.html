@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Only the news that matters, scored for significance. No noise, no ads.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#edf3fa">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1e3f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Essentialist News">
+  <meta property="og:title" content="Essentialist News">
+  <meta property="og:description" content="Only the news that matters, scored for significance.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>Feed</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body data-title-suffix="Feed">
+  <a class="skip-link" href="#main">Skip to the feed</a>
+  <header class="site-header">
+    <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+    <nav aria-label="Main">
+      <a href="index.html" aria-current="page">Feed</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">Scoring</a>
+      <a href="settings.html">Settings</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1 class="page-title">What actually happened</h1>
+    <p class="lede">A short feed of the world's most significant events,
+      scored against a fixed rubric. Most days, most news is not here.
+      That is the point.</p>
+    <section class="filter-bar" aria-label="Feed filters">
+      <div class="filter-toolbar">
+      <button type="button" id="filter-toggle" class="filter-summary"
+              aria-expanded="true" aria-controls="filter-controls">
+        <span id="filter-summary-text"></span>
+        <span id="filter-toggle-label" class="filter-toggle-label">Close</span>
+      </button>
+      <p id="feed-generated" class="feed-generated"></p>
+      </div>
+      <div id="filter-controls">
+      <div class="filter-row">
+        <label for="min-score">Your bar:
+          <output id="min-score-value" for="min-score">5.5</output>
+        </label>
+        <input type="range" id="min-score" min="0" max="10" step="0.5"
+               value="5.5" aria-describedby="min-score-value">
+      </div>
+      <fieldset class="filter-row">
+        <legend>Domains</legend>
+        <div id="domain-chips" class="chips"></div>
+      </fieldset>
+      <fieldset class="filter-row">
+        <legend>Timeframe</legend>
+        <div class="segmented" role="radiogroup" aria-label="Timeframe">
+          <label><input type="radio" name="timeframe" value="24h"> Last 24 hours</label>
+          <label><input type="radio" name="timeframe" value="7d" checked> Last 7 days</label>
+          <label><input type="radio" name="timeframe" value="30d"> Last 30 days</label>
+          <label><input type="radio" name="timeframe" value="major"> All-time major (sets your bar to 8.0)</label>
+        </div>
+      </fieldset>
+      </div>
+    </section>
+
+    <p id="feed-status" class="feed-status" role="status"></p>
+    <div id="feed-list" class="feed-list"></div>
+  </main>
+
+  <aside id="arc-drawer" class="drawer" hidden role="dialog"
+         aria-modal="false" aria-labelledby="arc-title">
+    <div class="drawer-head">
+      <h2 id="arc-title">This story so far</h2>
+      <button type="button" id="arc-close" class="drawer-close"
+              aria-label="Close story timeline">Close</button>
+    </div>
+    <div id="arc-body" class="drawer-body"></div>
+  </aside>
+
+  <footer class="site-footer">
+    <p><span data-product-name></span> — no ads, no tracking.
+      Summaries are AI-generated from the linked sources;
+      <a href="about.html">how scoring works</a>.</p>
+  </footer>
+</body>
+</html>

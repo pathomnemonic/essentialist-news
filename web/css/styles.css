@@ -1,0 +1,773 @@
+/* Typography-first reader. No images, no webfonts, no decoration that is
+ * not information. The register is zen, after meditation apps: soft muted
+ * color, generous empty space, rounded shapes, quiet type, slow and soft
+ * transitions.
+ *
+ * Iteration 3: the blue system. Essentialist News takes blue, the free
+ * lane in the fleet (Dx Dash purple, Language Dash cream and navy,
+ * Roundsy teal green, Cathology red and gold, Improv cream and coral).
+ * The old cream, charcoal, and dark amber tokens are gone. Light mode is
+ * a pale sky mist with true white cards; dark mode is a deep dusk navy
+ * in the Calm family. One dusk blue accent, spent only on the score
+ * fill, links, the follow control, and one primary action per screen.
+ * Atmosphere lives behind the masthead only: a soft aurora wash, and one
+ * small breathing dot beside the wordmark. The feed itself stays flat.
+ *
+ * Contrast (WCAG, computed 2026-11-30):
+ *   light: ink 12.9:1 on bg, 14.4:1 on surface; muted 5.2:1 on bg,
+ *     5.8:1 on surface; accent 5.0:1 on bg, 5.6:1 on surface, white on
+ *     accent 5.6:1; accent-strong 6.3:1 on accent-soft, 7.0:1 on bg;
+ *     footer 4.9:1 on bg; accent fill 3.9:1 against the meter track.
+ *   dark: ink 14.8:1 on bg, 12.4:1 on surface; muted 8.5:1 on bg,
+ *     7.2:1 on surface; accent 7.9:1 on bg, 6.6:1 on surface, bg color
+ *     on accent 7.9:1; accent-strong 8.0:1 on accent-soft; footer 6.9:1
+ *     on bg; accent fill 5.8:1 against the meter track.
+ * Body text stays at or above 7:1, secondary text at or above 4.5:1. */
+
+:root {
+  --bg: #edf3fa;
+  --surface: #ffffff;
+  --ink: #1c2b3a;
+  --muted: #52687f;
+  --border: #d3e0ef;
+  --accent: #2565c7; /* dusk blue, one step deeper than Calm's #2A6FD6
+    so it holds AA as text on the pale ground */
+  --accent-strong: #1d4fa3; /* accent text on soft fills and on the ground */
+  --accent-soft: #dce8f7; /* meter track, selected chips, status blocks */
+  --accent-ink: #ffffff;
+  --focus: #1d4fa3;
+  --meter-track: #dce8f7;
+  --footer-ink: #556c84; /* dimmer than --muted, still AA on --bg */
+  --aurora-1: rgba(37, 101, 199, 0.13);
+  --aurora-2: rgba(138, 180, 255, 0.16);
+  --aurora-wash: #d9e8f9;
+  --shadow: 0 1px 2px rgba(28, 50, 84, 0.05),
+    0 10px 30px rgba(28, 50, 84, 0.07);
+  --ease: cubic-bezier(0.22, 0.8, 0.28, 1); /* the Calm layer easing */
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  /* Deep dusk navy ground, lifted navy surfaces, a soft sky accent
+   * with no neon. Contrast holds: ink 14.8:1, muted 8.5:1 and accent
+   * 7.9:1 on --bg. */
+  --bg: #0b1e3f;
+  --surface: #152c52;
+  --ink: #edf3fc;
+  --muted: #a9bcd6;
+  --border: #27436e;
+  --accent: #8ab4ff;
+  --accent-strong: #b9d2ff;
+  --accent-soft: #1c3560;
+  --accent-ink: #0b1e3f;
+  --focus: #8ab4ff;
+  --meter-track: #1c3560;
+  --footer-ink: #93a9c6;
+  --aurora-1: rgba(37, 101, 199, 0.24);
+  --aurora-2: rgba(138, 180, 255, 0.13);
+  --aurora-wash: #12294d;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0 auto;
+  max-width: 46rem;
+  padding: 0 1rem 3.5rem;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+  transition: background-color 0.6s var(--ease), color 0.6s var(--ease);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--surface);
+  color: var(--ink);
+  padding: 0.5rem 1rem;
+  z-index: 20;
+}
+.skip-link:focus { left: 0; }
+
+a { color: var(--accent); }
+a:hover { text-decoration-thickness: 2px; }
+
+/* Header ------------------------------------------------------------------ */
+
+/* The masthead carries the app's only atmosphere: two soft aurora
+ * radials and a wash from the top, all behind the brand row. Below the
+ * header the ground is flat, for reading. */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  padding: 0.85rem 0 0.95rem;
+  border-bottom: 1px solid var(--border);
+  background:
+    radial-gradient(34rem 12rem at 12% -30%, var(--aurora-1), transparent 62%),
+    radial-gradient(30rem 11rem at 88% -40%, var(--aurora-2), transparent 62%),
+    linear-gradient(180deg, var(--aurora-wash), transparent);
+}
+
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 0;
+}
+.brand a {
+  color: var(--ink);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+/* The one living element: a small dot beside the wordmark that breathes
+ * on an eight second cycle. Everything else on the page is still, and
+ * the reduced motion rule at the bottom stills this too. */
+.breath-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.55;
+  animation: breathe 8s var(--ease) infinite alternate;
+}
+@keyframes breathe {
+  from { transform: scale(1); opacity: 0.5; }
+  to { transform: scale(1.45); opacity: 0.95; }
+}
+
+/* Brand logo: the light theme shows the ink logo; the dark theme swaps
+ * in the reversed variant so the mark and wordmark stay legible on the
+ * near black ground. chrome.js owns the data-theme attribute. */
+.brand-logo { display: block; height: 2.1rem; width: auto; }
+.brand-logo-dark { display: none; }
+[data-theme="dark"] .brand-logo-dark { display: block; }
+[data-theme="dark"] .brand-logo-light { display: none; }
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  align-items: baseline;
+}
+.site-header nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+.site-header nav a:hover { text-decoration: underline; }
+.site-header nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+}
+
+/* The theme toggle is a quiet icon control in the masthead: a moon
+ * in light mode, a sun in dark, each naming the theme a tap brings.
+ * chrome.js keeps the accessible label in words. */
+.theme-toggle {
+  background: none;
+  border: none;
+  border-radius: 999px;
+  color: var(--muted);
+  cursor: pointer;
+  font: inherit;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.3rem;
+  transition: color 0.5s var(--ease);
+}
+.theme-toggle:hover { color: var(--ink); }
+.theme-icon { display: block; width: 19px; height: 19px; }
+.theme-icon-sun { display: none; }
+[data-theme="dark"] .theme-icon-sun { display: block; }
+[data-theme="dark"] .theme-icon-moon { display: none; }
+
+/* Feed -------------------------------------------------------------------- */
+
+.page-title {
+  font-size: 2rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  margin: 1.5rem 0 0.6rem;
+}
+.lede { color: var(--muted); margin: 0 0 0.5rem; }
+/* The updated line rides in the filter toolbar row (see below), in
+ * the date's short form: no paragraph of its own in the stack. */
+.feed-generated {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin: 0;
+  white-space: nowrap;
+  flex: none;
+}
+.feed-status { color: var(--muted); margin: 0.15rem 0 0.9rem; }
+
+/* A return visit slims the title treatment: smaller, closer, the
+ * reader came for the stories. The first visit keeps the full title
+ * and the manifesto line under it. */
+.return-visit .page-title {
+  font-size: 1.45rem;
+  margin: 0.85rem 0 0.35rem;
+}
+
+.filter-bar {
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 1rem 1.25rem;
+  margin: 0.7rem 0 0.9rem;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: background-color 0.6s var(--ease),
+    border-color 0.6s var(--ease), padding 0.5s var(--ease);
+}
+/* Collapsed, the bar is a compact toolbar rather than a padded card:
+ * a slim pill holding the summary line and the Adjust control, so a
+ * return visit reaches the first story quickly. */
+.filter-bar.is-collapsed {
+  border-radius: 999px;
+  padding: 0.4rem 0.95rem;
+  box-shadow: none;
+}
+/* The collapsed state is one slim line: the view in words, and the
+ * Adjust affordance. The same button stays on top when the bar is
+ * open, relabeled Close. The line never wraps: the summary text is one
+ * row, shortened in words by Filters.summarizeFilters, with an
+ * ellipsis as a backstop on very narrow screens. */
+/* The toolbar row: the summary toggle and the updated line share
+ * the toolbar. At phone width the updated line wraps to a second
+ * slim line inside the pill rather than squeezing the summary into
+ * an ellipsis; on a wide screen they sit on one row. */
+.filter-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.9rem;
+}
+.filter-summary {
+  display: flex;
+  flex: 1 1 11rem;
+  min-width: 0;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  background: none;
+  border: none;
+  padding: 0.15rem 0;
+  font: inherit;
+  color: var(--ink);
+  cursor: pointer;
+  text-align: left;
+}
+#filter-summary-text {
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.filter-toggle-label {
+  flex: none;
+  color: var(--accent);
+  font-size: 0.95rem;
+}
+.filter-summary:hover .filter-toggle-label { text-decoration: underline; }
+#filter-controls { margin-top: 0.5rem; }
+.filter-row { margin: 0.5rem 0; border: none; padding: 0; }
+.filter-row legend { font-weight: 600; padding: 0; margin-bottom: 0.35rem; }
+.filter-row label { font-weight: 600; }
+.filter-row input[type="range"] { width: 100%; accent-color: var(--accent); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.chip {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.3rem 0.85rem;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.5s var(--ease), color 0.5s var(--ease),
+    border-color 0.5s var(--ease);
+}
+.chip[aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  border-color: var(--accent);
+}
+/* Selection is also a check mark, not color alone. */
+.chip-check { display: none; margin-right: 0.35rem; }
+.chip[aria-pressed="true"] .chip-check { display: inline; }
+
+.segmented { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; }
+.segmented label { font-weight: 400; cursor: pointer; }
+.segmented input { accent-color: var(--accent); }
+
+.feed-list { display: grid; gap: 1.75rem; }
+
+@keyframes card-arrive {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 1.5rem 1.6rem;
+  box-shadow: var(--shadow);
+  animation: card-arrive 0.8s var(--ease) both;
+  transition: background-color 0.6s var(--ease),
+    border-color 0.6s var(--ease);
+}
+
+/* The split between stories new since the last visit and earlier ones:
+ * a quiet label on a hairline, never a banner. */
+.feed-group-label {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin: 0.25rem 0 0;
+}
+.feed-group-label::before,
+.feed-group-label::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid var(--border);
+}
+
+/* The end of the briefing, and the quiet day. Both are calm statements
+ * in open space, marked by a single soft dot. Nothing follows them:
+ * no suggestions, no counts designed to pull the reader back in. The
+ * serif lives here, and in the wordmark: large, rare, and quiet. */
+.quiet-state,
+.completion-state {
+  text-align: center;
+  color: var(--muted);
+  padding: 3.5rem 1.5rem;
+}
+.completion-state { padding: 2rem 1.5rem 0.5rem; }
+.quiet-state::before,
+.completion-state::before {
+  content: "";
+  display: block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.55;
+  margin: 0 auto 1.25rem;
+}
+.quiet-title,
+.completion-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  line-height: 1.35;
+  color: var(--ink);
+  margin: 0 0 0.5rem;
+}
+.quiet-line,
+.completion-line { margin: 0.25rem 0; }
+/* The no matches state's way back to the controls: one quiet pill,
+ * in the register of the arc button. */
+.quiet-adjust {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  margin-top: 0.9rem;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  transition: background-color 0.5s var(--ease);
+}
+.quiet-adjust:hover { background: var(--accent-soft); }
+
+/* A quiet day gets a designed moment of its own: the message is the
+ * screen's primary content, in generous open space, with the
+ * breathing dot present at a larger size. Nothing competes with it:
+ * no cards, no counts, and the filter bar starts closed above it. */
+.quiet-day {
+  text-align: center;
+  color: var(--muted);
+  padding: 5.5rem 1.5rem 4.5rem;
+}
+.quiet-day-dot {
+  display: block;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.55;
+  margin: 0 auto 1.75rem;
+  animation: breathe 8s var(--ease) infinite alternate;
+}
+.quiet-day-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.7rem;
+  line-height: 1.3;
+  color: var(--ink);
+  margin: 0 0 0.75rem;
+}
+.quiet-day-line { margin: 0.3rem 0; }
+.card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  align-items: baseline;
+  margin: 0 0 0.4rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.tag {
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0 0.55rem;
+  font-size: 0.8rem;
+  color: var(--ink);
+}
+.card-headline {
+  font-size: 1.45rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+  margin: 0 0 0.5rem;
+}
+.score-line { margin: 0 0 0.6rem; }
+/* The score on the card face is quiet text beside a small dot:
+ * "Significance 6.0 of 10", all one weight and color, with no pill
+ * and no fill anywhere in it. */
+.score-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+  font-variant-numeric: tabular-nums;
+}
+/* The number sits at the same weight and color as the word beside
+ * it: one quiet sentence, not a badge. */
+.score-num { font-variant-numeric: tabular-nums; }
+.score-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.75;
+}
+.summary { margin: 0 0 0.75rem; }
+/* One metadata line under the score: the trust words, then the
+ * arc's end, on a single row. */
+.meta-line { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.88rem; }
+.differ-kind { font-weight: 600; color: var(--ink); }
+
+.why-score { margin: 0 0 0.75rem; }
+.why-score summary { cursor: pointer; color: var(--accent); font-size: 0.95rem; }
+/* Name and value pairs never split across lines. */
+.score-pair { white-space: nowrap; }
+.why-body { padding: 0.5rem 0 0; }
+.meter-row {
+  display: grid;
+  grid-template-columns: 6.5rem 1fr 2.2rem;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+}
+.meter-mid { display: block; }
+.meter-track {
+  display: block;
+  height: 0.55rem;
+  background: var(--meter-track);
+  border-radius: 999px;
+  overflow: hidden;
+}
+/* The scale's ends, stated once under each track. */
+.meter-ends {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1;
+  margin-top: 0.18rem;
+}
+.meter-fill {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  transition: width 0.7s var(--ease);
+}
+.meter-value { text-align: right; font-variant-numeric: tabular-nums; }
+.why-facts { color: var(--muted); font-size: 0.9rem; margin: 0.5rem 0 0; }
+
+.differ {
+  border-left: 3px solid var(--border);
+  padding: 0.25rem 0 0.25rem 0.9rem;
+  margin: 0 0 0.75rem;
+}
+.differ-title, .sources-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+  color: var(--ink);
+}
+.differ p, .differ ul { margin: 0; }
+.differ ul { padding-left: 1.1rem; }
+
+.source-list { list-style: none; margin: 0; padding: 0; }
+.source-list li { margin: 0.3rem 0; }
+/* The compact face form: the first names as links, then one quiet
+ * control that opens the full list in place. */
+.sources-compact { margin: 0; color: var(--muted); }
+.sources-more {
+  font: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--accent);
+  cursor: pointer;
+}
+.sources-more:hover { text-decoration: underline; }
+.source-badge {
+  display: inline-block;
+  margin-left: 0.5rem;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  border-radius: 999px;
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.source-headline { display: block; color: var(--muted); font-size: 0.88rem; }
+
+/* Pill actions. Quiet ones rest on a soft border; the follow control
+ * carries the accent, as one of the few places the accent is spent;
+ * the save button is the settings page's one primary action. */
+.arc-button, .follow-button, .save-button, .archive-day-button {
+  font: inherit;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 0.5rem 1.1rem;
+  margin-top: 0.5rem;
+  transition: background-color 0.5s var(--ease), color 0.5s var(--ease),
+    border-color 0.5s var(--ease);
+}
+.arc-button, .archive-day-button {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+}
+.arc-button:hover, .archive-day-button:hover {
+  background: var(--accent-soft);
+}
+.follow-button {
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+}
+.follow-button:hover { background: var(--accent-soft); }
+.follow-button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.save-button {
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+.save-button:hover {
+  background: var(--accent-strong);
+  border-color: var(--accent-strong);
+  color: var(--accent-ink);
+}
+[data-theme="dark"] .save-button:hover { color: var(--bg); }
+
+/* Arc drawer --------------------------------------------------------------- */
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(26rem, 92vw);
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  box-shadow: -8px 0 24px rgba(8, 24, 48, 0.22);
+  padding: 1rem 1.25rem;
+  overflow-y: auto;
+  z-index: 10;
+}
+.drawer-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.drawer-head h2 {
+  font-size: 1.3rem;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+.drawer-close {
+  font: inherit;
+  font-size: 0.9rem;
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--ink);
+  cursor: pointer;
+  padding: 0.25rem 0.8rem;
+}
+.arc-summary { color: var(--muted); }
+.arc-unknown { margin: 0.3rem 0 0.9rem; padding-left: 1.2rem; }
+.arc-unknown li { margin: 0.2rem 0; }
+.arc-resolve-when { margin: 0.3rem 0 0.9rem; }
+/* Every lifecycle status gets the same contained block: a soft accent
+ * tint, rounded, the status word as its heading. */
+.arc-status-block {
+  background: var(--accent-soft);
+  border-radius: 20px;
+  padding: 0.85rem 1.05rem;
+  margin: 0.75rem 0;
+}
+.arc-status-block h3 { margin: 0 0 0.3rem; }
+.arc-status-block p { margin: 0.2rem 0; }
+.arc-resolution-note { color: var(--muted); }
+.arc-resolved-date { color: var(--muted); font-size: 0.9rem; }
+/* On a resolved arc, the questions nobody answered sit below a quiet
+ * divider, named for what they are. */
+.arc-open-questions {
+  border-top: 1px solid var(--border);
+  margin-top: 1.1rem;
+  padding-top: 0.9rem;
+}
+.follow-note { color: var(--muted); font-size: 0.9rem; }
+
+.timeline { list-style: none; margin: 0; padding: 0 0 0 1rem; }
+.timeline-item {
+  border-left: 2px solid var(--border);
+  padding: 0 0 1rem 1rem;
+  position: relative;
+}
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: 0.35rem;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+.timeline-current::before { background: var(--accent); }
+.timeline-date { color: var(--muted); font-size: 0.85rem; margin: 0; }
+.timeline-headline { font-weight: 600; margin: 0.15rem 0; }
+.timeline-score { color: var(--muted); font-size: 0.9rem; margin: 0; }
+
+/* Archive ------------------------------------------------------------------ */
+
+.archive-list { list-style: none; padding: 0; margin: 1rem 0; }
+.archive-list li { margin: 0.4rem 0; }
+.archive-day-button { margin-top: 0; width: 100%; text-align: left; }
+#archive-day { display: grid; gap: 1.75rem; margin-top: 1.5rem; }
+.fixture-note { color: var(--muted); }
+
+/* Settings ----------------------------------------------------------------- */
+
+.storage-note, .field-note, .save-status { color: var(--muted); }
+#prefs-form fieldset {
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  margin: 1rem 0;
+  padding: 0.75rem 1rem 1rem;
+  background: var(--surface);
+}
+#prefs-form legend { font-weight: 700; padding: 0 0.3rem; }
+.check-row { display: block; margin: 0.45rem 0; font-weight: 400; cursor: pointer; }
+.check-row input { accent-color: var(--accent); }
+#prefs-form input[type="number"] {
+  font: inherit;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--ink);
+  width: 6rem;
+}
+.rss-row { word-break: break-all; }
+
+/* Prose (about) ------------------------------------------------------------ */
+
+.prose h2 {
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  margin: 1.6rem 0 0.4rem;
+}
+.prose p, .prose li { max-width: 40rem; }
+
+/* What the feed saw (about page, filled from data/stats.json) ------------ */
+
+#feed-stats h3 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 1.4rem 0 0.3rem;
+}
+/* One section per domain: counts in the header, sources inside as
+ * a plain list, one name per line. */
+.stats-domain {
+  border-bottom: 1px solid var(--border);
+  padding: 0.5rem 0;
+}
+.stats-domain summary { cursor: pointer; color: var(--ink); }
+.stats-source-list {
+  list-style: none;
+  margin: 0.45rem 0 0.25rem;
+  padding: 0;
+  color: var(--muted);
+}
+.stats-source-list li { margin: 0.2rem 0; }
+
+/* Footer ------------------------------------------------------------------- */
+
+.site-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 5rem;
+  padding-top: 1rem;
+  color: var(--footer-ink);
+  font-size: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (max-width: 34rem) {
+  .page-title { font-size: 1.6rem; }
+  .card-headline { font-size: 1.25rem; }
+  .meter-row { grid-template-columns: 5.5rem 1fr 2.2rem; }
+}

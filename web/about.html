@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How significance scoring works: the rubric, in plain words.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#edf3fa">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1e3f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Essentialist News">
+  <meta property="og:title" content="Essentialist News — How scoring works">
+  <meta property="og:description" content="How significance scoring works: the rubric, in plain words.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>How scoring works</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/stats.js" defer></script>
+</head>
+<body data-title-suffix="How scoring works">
+  <a class="skip-link" href="#main">Skip to the explanation</a>
+  <header class="site-header">
+    <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+    <nav aria-label="Main">
+      <a href="index.html">Feed</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html" aria-current="page">Scoring</a>
+      <a href="settings.html">Settings</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+    </nav>
+  </header>
+
+  <main id="main" class="prose">
+    <h1 class="page-title">How scoring works</h1>
+
+    <p>Every day, thousands of news items are published. Almost all of
+      them will not matter in a month. This product reads them so you do
+      not have to: it groups reports of the same event together, scores
+      the event, and shows you only what clears the bar.</p>
+
+    <h2>Two scores, one average</h2>
+    <p>Each event gets two scores from 0 to 10:</p>
+    <ul>
+      <li><strong>Scale</strong> — how much of the world an event touches:
+        how many people, economies, or ecosystems are affected, and how
+        directly. A city plant closure is about a 2. A national policy
+        change is about a 5. An event affecting hundreds of millions of
+        people is an 8. A 10 is reserved for events that change the
+        trajectory of the species, perhaps once a year.</li>
+      <li><strong>Permanence</strong> — how long the effects last. A market
+        dip on a rumor is a 2: gone in a week. A change that lasts a few
+        years is a 5. A structural change that is still true in a decade
+        is an 8. A 10 is irreversible.</li>
+    </ul>
+    <p>The headline number, the <strong>composite</strong>, is simply the
+      average of the two. A story has to be both big and lasting to score
+      high.</p>
+
+    <h2>Rules that keep scores honest</h2>
+    <ul>
+      <li>Scores are anchored: the scorer must compare each event to fixed
+        reference examples before assigning a number, which keeps scores
+        from inflating over time.</li>
+      <li>An event reported by only one outlet can never score above 6.0,
+        however dramatic it sounds. Unverified drama is exactly the noise
+        this product filters.</li>
+      <li>Outrage earns nothing. Celebrity, virality, and emotional heat
+        add zero to either score.</li>
+      <li>Announcements are scored as announcements. A proposed law is not
+        a passed law, and its Permanence score says so.</li>
+      <li>Most candidate events score below 5. Only about one in a hundred
+        reaches 8.5 or higher. If everything is significant, nothing is.</li>
+    </ul>
+
+    <h2>Who writes the summaries?</h2>
+    <p>An AI model writes each consensus summary from the linked source
+      reports, and notes where sources disagree under “Where sources
+      differ”. AI can make mistakes: that is why every card links its
+      sources, with primary sources listed first, so you
+      can check anything in one click. Occasionally a card is labeled as
+      an extractive summary — that means it shows the lead of the primary
+      source directly because no AI summary was available, and it is never
+      dressed up as one.</p>
+    <p>Scores are structured judgments, not measurements. Two reasonable
+      readers can disagree with a score; the rubric above is published so
+      you can see exactly what the number claims to mean.</p>
+
+    <section id="feed-stats" hidden>
+      <h2>What the feed saw</h2>
+      <div id="stats-content"></div>
+    </section>
+
+    <h2>Privacy</h2>
+    <p>There are no ads and no trackers. Reading the feed sends nothing
+      about you anywhere. If you create an account later, we store only
+      your digest preferences and the stories you choose to follow.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-product-name></span> — no ads, no tracking.
+      <a href="index.html">Back to the feed</a>.</p>
+  </footer>
+</body>
+</html>
