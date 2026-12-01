@@ -20,7 +20,7 @@
   // ride on personalization and delivery over the centrally scored
   // events instead. Color schemes joined the gate list the same
   // evening: personalization over the same pass, at no extra cost.
-  var GATED_FEATURES = ["domains", "everything", "digest-domains", "bars", "export", "color-schemes", "personalization"];
+  var GATED_FEATURES = ["domains", "everything", "digest-domains", "bars", "export", "color-schemes", "personalization", "side-feeds"];
 
   // pro: { active:boolean } as get_my_pro() returns it (plus the
   // signed_in flag). Anything not clearly active is free.

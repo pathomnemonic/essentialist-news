@@ -42,6 +42,87 @@
     return C.el(tag, className, text);
   }
 
+  // --- The shelves step's data (2026-12-01) ----------------------
+  //
+  // Snapshot files only, loaded the first time the step shows.
+  // The Ideas list is the free yearly top ten; the Local list is
+  // the entered region's yearly snapshot. Nothing here can reach
+  // a live side file: the introduction must not be a backdoor.
+  var shelvesLoaded = false;
+  var shelvesRegionsDoc = null;
+  var shelvesIdeasList = null;
+  var shelvesLocalList = null;
+  var shelvesLocalNote = null;
+  var shelvesZipInput = null;
+
+  function shelfTitles(listEl, doc) {
+    listEl.textContent = "";
+    ((doc && doc.items) || []).slice(0, 10).forEach(function (item) {
+      var li = document.createElement("li");
+      var a = document.createElement("a");
+      a.href = item.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = item.headline;
+      li.appendChild(a);
+      listEl.appendChild(li);
+    });
+  }
+
+  function loadShelves() {
+    if (shelvesLoaded || !window.SideFeedLogic) return;
+    shelvesLoaded = true;
+    fetch("data/side/ideas-snapshot.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (doc) {
+        if (shelvesIdeasList) shelfTitles(shelvesIdeasList, doc);
+      })
+      .catch(function () { /* the copy alone still introduces it */ });
+    fetch("data/side/regions.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (doc) { shelvesRegionsDoc = doc; })
+      .catch(function () { /* the ZIP can be set later instead */ });
+    // A reader who already set their region sees it named here.
+    try {
+      var prefs = window.SideFeedLogic.parsePrefs(
+        localStorage.getItem(window.SideFeedLogic.PREFS_KEY));
+      if (prefs.zip && shelvesZipInput) shelvesZipInput.value = prefs.zip;
+      if (prefs.regionId) showShelvesRegion();
+    } catch (e) { /* storage unavailable */ }
+  }
+
+  function showShelvesRegion() {
+    var S = window.SideFeedLogic;
+    if (!S || !shelvesZipInput) return;
+    var zip = (shelvesZipInput.value || "").trim();
+    var region = S.regionForZip(shelvesRegionsDoc, zip);
+    if (!region) {
+      if (shelvesLocalNote) {
+        shelvesLocalNote.textContent = shelvesRegionsDoc
+          ? "That does not look like a US ZIP code."
+          : "The region table is still loading; try again in a moment.";
+      }
+      return;
+    }
+    try {
+      var prefs = S.parsePrefs(localStorage.getItem(S.PREFS_KEY));
+      prefs.zip = zip;
+      prefs.regionId = region.id;
+      localStorage.setItem(S.PREFS_KEY, JSON.stringify(prefs));
+    } catch (e) { /* storage unavailable */ }
+    if (shelvesLocalNote) {
+      shelvesLocalNote.textContent =
+        "Your region: " + region.name + ", " + region.state +
+        ". Its top stories of the year:";
+    }
+    fetch("data/side/local/" + region.id + ".snapshot.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (doc) {
+        if (shelvesLocalList) shelfTitles(shelvesLocalList, doc);
+      })
+      .catch(function () { /* the tab will show it later */ });
+  }
+
   // --- The overlay steps: welcome, spiel, orientation -----------
 
   var overlay = null;
@@ -71,6 +152,7 @@
     });
     if (step === "orient") enterOrient();
     else leaveOrient();
+    if (step === "shelves") loadShelves();
   }
 
   // The orientation step: the overlay turns clear and the real
@@ -183,15 +265,82 @@
       showStep();
     });
     spielNav.appendChild(spielBack);
-    var toOrient = el("button", "intro-primary", "See how it works");
+    var toOrient = el("button", "intro-primary", "Two more shelves");
     toOrient.type = "button";
     toOrient.addEventListener("click", function () {
-      step = "orient";
+      step = "shelves";
       showStep();
     });
     spielNav.appendChild(toOrient);
     spiel.appendChild(spielNav);
     stage.appendChild(spiel);
+
+    // The shelves (2026-12-01): the two side feeds, introduced
+    // with their free taste and nothing else. Ideas shows the
+    // year's top ten, the same fixed set everyone gets; Local
+    // offers the optional ZIP and answers with that region's
+    // yearly snapshot. Both lists come from the baked snapshot
+    // files alone, so the tour can never become a way to fetch
+    // fresh side content. Skipping the ZIP leaves Local
+    // unconfigured, which the tab itself explains later.
+    var shelves = el("section", "intro-step intro-shelves");
+    shelves.setAttribute("data-step", "shelves");
+    shelves.hidden = true;
+    shelves.appendChild(
+      el("p", "intro-line",
+         "Two more shelves live in the menu, each with its own bar.")
+    );
+    shelves.appendChild(el("h3", "intro-shelf-head", "Ideas"));
+    shelves.appendChild(
+      el("p", "intro-line",
+         "Essays ranked by breakout, not fame: a post far beyond " +
+         "its own blog's usual reach. This year's ten best, free " +
+         "for everyone, refreshed once a year. Pro refreshes daily.")
+    );
+    shelvesIdeasList = el("ul", "intro-shelf-list");
+    shelves.appendChild(shelvesIdeasList);
+    shelves.appendChild(el("h3", "intro-shelf-head", "Local"));
+    shelves.appendChild(
+      el("p", "intro-line",
+         "The news of your own place, judged by the coverage " +
+         "around it. Enter a ZIP to see your region's top stories " +
+         "of the year, or skip it and set it later. Pro refreshes " +
+         "Local every six hours.")
+    );
+    var zipRow = el("div", "zip-row");
+    shelvesZipInput = el("input", "intro-zip");
+    shelvesZipInput.type = "text";
+    shelvesZipInput.setAttribute("inputmode", "numeric");
+    shelvesZipInput.setAttribute("autocomplete", "postal-code");
+    shelvesZipInput.setAttribute("placeholder", "ZIP code");
+    shelvesZipInput.setAttribute("maxlength", "10");
+    zipRow.appendChild(shelvesZipInput);
+    var zipGo = el("button", "intro-quiet", "Show my region");
+    zipGo.type = "button";
+    zipGo.addEventListener("click", showShelvesRegion);
+    zipRow.appendChild(zipGo);
+    shelves.appendChild(zipRow);
+    shelvesLocalNote = el("p", "intro-line");
+    shelves.appendChild(shelvesLocalNote);
+    shelvesLocalList = el("ul", "intro-shelf-list");
+    shelves.appendChild(shelvesLocalList);
+    var shelvesNav = el("div", "intro-nav");
+    var shelvesBack = el("button", "intro-quiet", "Back");
+    shelvesBack.type = "button";
+    shelvesBack.addEventListener("click", function () {
+      step = "spiel";
+      showStep();
+    });
+    shelvesNav.appendChild(shelvesBack);
+    var shelvesNext = el("button", "intro-primary", "See how it works");
+    shelvesNext.type = "button";
+    shelvesNext.addEventListener("click", function () {
+      step = "orient";
+      showStep();
+    });
+    shelvesNav.appendChild(shelvesNext);
+    shelves.appendChild(shelvesNav);
+    stage.appendChild(shelves);
 
     // The orientation: before the reading lessons, the chrome
     // itself. The overlay turns clear for this step, the real

@@ -625,9 +625,118 @@
     }
   }
 
+  // --- Side feeds (2026-12-01) -----------------------------------
+  //
+  // The ZIP and region half is free (it chooses which yearly
+  // snapshot the Local tab shows); the fold into the main feed
+  // half is Pro, gated like every other Pro control: visible,
+  // greyed by the gate decoration, and disabled while locked.
+  // Choices live in the side_feeds store beside the other device
+  // preferences (sidefeeds.js owns the shape).
+  var sideRegionsDoc = null;
+
+  function sidePrefs() {
+    if (!window.SideFeedLogic) return null;
+    try {
+      return window.SideFeedLogic.parsePrefs(
+        localStorage.getItem(window.SideFeedLogic.PREFS_KEY));
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function saveSidePrefs(prefs) {
+    try {
+      localStorage.setItem(
+        window.SideFeedLogic.PREFS_KEY, JSON.stringify(prefs));
+    } catch (e) { /* storage unavailable */ }
+  }
+
+  function renderSideFeeds() {
+    var S = window.SideFeedLogic;
+    var prefs = sidePrefs();
+    if (!S || !prefs) return;
+    var zipInput = el("side-zip-input");
+    if (zipInput && document.activeElement !== zipInput) {
+      zipInput.value = prefs.zip || "";
+    }
+    var note = el("side-zip-note");
+    if (note) {
+      var region = prefs.regionId
+        ? S.regionById(sideRegionsDoc, prefs.regionId)
+        : (prefs.zip ? S.regionForZip(sideRegionsDoc, prefs.zip) : null);
+      note.textContent = region
+        ? "Your region: " + region.name + ", " + region.state + "."
+        : (sideRegionsDoc ? "" : "");
+    }
+    var A = window.EssentialistAccount;
+    var locked = A ? !A.canUse("side-feeds") : true;
+    var localBox = el("side-include-local");
+    var ideasBox = el("side-include-ideas");
+    if (localBox) {
+      localBox.checked = prefs.includeLocalInFeed;
+      localBox.disabled = locked;
+    }
+    if (ideasBox) {
+      ideasBox.checked = prefs.includeIdeasInFeed;
+      ideasBox.disabled = locked;
+    }
+  }
+
+  function initSideFeeds() {
+    var S = window.SideFeedLogic;
+    if (!S) return;
+    fetch("data/side/regions.json")
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (doc) {
+        sideRegionsDoc = doc;
+        renderSideFeeds();
+      })
+      .catch(function () { /* no regions file; the form still stores the ZIP */ });
+    var form = el("side-zip-form");
+    if (form) {
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var prefs = sidePrefs() || S.defaultPrefs();
+        var zip = (el("side-zip-input").value || "").trim();
+        var region = S.regionForZip(sideRegionsDoc, zip);
+        var note = el("side-zip-note");
+        if (!region) {
+          if (note) {
+            note.textContent =
+              "That does not look like a US ZIP code. Check it and try again.";
+          }
+          return;
+        }
+        prefs.zip = zip;
+        prefs.regionId = region.id;
+        saveSidePrefs(prefs);
+        renderSideFeeds();
+      });
+    }
+    [["side-include-local", "includeLocalInFeed"],
+     ["side-include-ideas", "includeIdeasInFeed"]].forEach(function (pair) {
+      var box = el(pair[0]);
+      if (!box) return;
+      box.addEventListener("change", function () {
+        var prefs = sidePrefs() || S.defaultPrefs();
+        prefs[pair[1]] = box.checked;
+        saveSidePrefs(prefs);
+        var note = el("side-include-note");
+        if (note) {
+          note.textContent = box.checked
+            ? "Saved. It joins your feed on its next load."
+            : "Saved.";
+        }
+      });
+    });
+    renderSideFeeds();
+  }
+
   function init() {
     renderAccountLine();
     initDismissed();
+    initSideFeeds();
     renderSavedLine();
     renderBars();
     initBars();
@@ -642,6 +751,7 @@
       renderSchemes();
       renderTextSizes();
       renderPersonalization();
+      renderSideFeeds();
     });
   }
 
