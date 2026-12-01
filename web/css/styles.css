@@ -210,16 +210,41 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 1.5rem 0 0.6rem;
 }
 .lede { color: var(--muted); margin: 0 0 0.5rem; }
-/* The updated line rides in the filter toolbar row (see below), in
- * the date's short form: no paragraph of its own in the stack. */
+/* The status row: the status line and the one quiet Filters
+ * control share a row, the control right aligned. Nothing about
+ * filters is visible in the opening stack beyond that word. */
+.status-row {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 0.15rem 0 0.35rem;
+}
+.feed-status { color: var(--muted); margin: 0; flex: 1 1 auto; }
+/* The Filters control is a quiet text control, in the register of
+ * the old bar's Adjust word: no border, no fill, the accent at
+ * rest, an underline on hover. Closed it reads Filters, or
+ * Filters · set when the view differs from the defaults; open it
+ * reads Close. */
+.filters-button {
+  background: none;
+  border: none;
+  padding: 0.15rem 0;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--accent);
+  cursor: pointer;
+  flex: none;
+  white-space: nowrap;
+}
+.filters-button:hover { text-decoration: underline; }
+/* The updated line sits under the status row, in the date's short
+ * form: a small muted line of its own, as it was before it rode in
+ * the filter toolbar. */
 .feed-generated {
   color: var(--muted);
   font-size: 0.8rem;
-  margin: 0;
-  white-space: nowrap;
-  flex: none;
+  margin: 0 0 0.9rem;
 }
-.feed-status { color: var(--muted); margin: 0.15rem 0 0.9rem; }
 
 /* A return visit slims the title treatment: smaller, closer, the
  * reader came for the stories. The first visit keeps the full title
@@ -229,71 +254,51 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0.85rem 0 0.35rem;
 }
 
+/* The filter panel. It is not part of the opening stack: the
+ * section stays hidden until the Filters control opens it, and
+ * then it is the one padded card, holding the grouped controls
+ * exactly as iteration 7 left them. */
 .filter-bar {
   border: 1px solid var(--border);
   border-radius: 20px;
   padding: 1rem 1.25rem;
-  margin: 0.7rem 0 0.9rem;
+  margin: 0 0 0.9rem;
   background: var(--surface);
   box-shadow: var(--shadow);
   transition: background-color 0.6s var(--ease),
-    border-color 0.6s var(--ease), padding 0.5s var(--ease);
+    border-color 0.6s var(--ease);
 }
-/* Collapsed, the bar is a compact toolbar rather than a padded card:
- * a slim pill holding the summary line and the Adjust control, so a
- * return visit reaches the first story quickly. */
-.filter-bar.is-collapsed {
-  border-radius: 999px;
-  padding: 0.4rem 0.95rem;
-  box-shadow: none;
+/* Iteration 7: the open panel separates its three groups (Your bar,
+ * Domains, Timeframe) with real air between them, and each group
+ * carries one quiet label over it in the same treatment: small,
+ * muted, semibold. The legends and the bar's label share the rule.
+ * No control changed: same slider, same chips, same radios. */
+.filter-row { margin: 1.15rem 0; border: none; padding: 0; }
+.filter-row:first-child { margin-top: 0.35rem; }
+.filter-row:last-child { margin-bottom: 0.15rem; }
+.filter-row legend,
+.filter-group-label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  padding: 0;
+  margin-bottom: 0.4rem;
 }
-/* The collapsed state is one slim line: the view in words, and the
- * Adjust affordance. The same button stays on top when the bar is
- * open, relabeled Close. The line never wraps: the summary text is one
- * row, shortened in words by Filters.summarizeFilters, with an
- * ellipsis as a backstop on very narrow screens. */
-/* The toolbar row: the summary toggle and the updated line share
- * the toolbar. At phone width the updated line wraps to a second
- * slim line inside the pill rather than squeezing the summary into
- * an ellipsis; on a wide screen they sit on one row. */
-.filter-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.1rem 0.9rem;
-}
-.filter-summary {
-  display: flex;
-  flex: 1 1 11rem;
-  min-width: 0;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 1rem;
-  background: none;
-  border: none;
-  padding: 0.15rem 0;
-  font: inherit;
-  color: var(--ink);
-  cursor: pointer;
-  text-align: left;
-}
-#filter-summary-text {
-  min-width: 0;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.filter-toggle-label {
-  flex: none;
-  color: var(--accent);
-  font-size: 0.95rem;
-}
-.filter-summary:hover .filter-toggle-label { text-decoration: underline; }
-#filter-controls { margin-top: 0.5rem; }
-.filter-row { margin: 0.5rem 0; border: none; padding: 0; }
-.filter-row legend { font-weight: 600; padding: 0; margin-bottom: 0.35rem; }
+.filter-group-label { display: block; }
+.filter-group-label output { color: var(--ink); }
 .filter-row label { font-weight: 600; }
 .filter-row input[type="range"] { width: 100%; accent-color: var(--accent); }
+/* The bar slider states its ends the way the score meters do: a
+ * quiet 0 and 10 under the track, so the thumb's position means
+ * something without the rubric. */
+.slider-ends {
+  display: flex;
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1;
+  margin-top: 0.18rem;
+}
 
 .chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
 .chip {
@@ -321,7 +326,12 @@ a:hover { text-decoration-thickness: 2px; }
 .segmented label { font-weight: 400; cursor: pointer; }
 .segmented input { accent-color: var(--accent); }
 
-.feed-list { display: grid; gap: 1.75rem; }
+/* Iteration 6 breathing room: the feed gap, the card padding, and
+ * the spacing between the card's headline, metadata line, score
+ * line, and summary each grew by one measured step (about a quarter
+ * again). Nothing else moved; the rhythm, not the content, was the
+ * register gap the panel named. */
+.feed-list { display: grid; gap: 2.25rem; }
 
 @keyframes card-arrive {
   from { opacity: 0; transform: translateY(8px); }
@@ -332,7 +342,7 @@ a:hover { text-decoration-thickness: 2px; }
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 20px;
-  padding: 1.5rem 1.6rem;
+  padding: 1.9rem 1.75rem;
   box-shadow: var(--shadow);
   animation: card-arrive 0.8s var(--ease) both;
   transition: background-color 0.6s var(--ease),
@@ -406,7 +416,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* A quiet day gets a designed moment of its own: the message is the
  * screen's primary content, in generous open space, with the
  * breathing dot present at a larger size. Nothing competes with it:
- * no cards, no counts, and the filter bar starts closed above it. */
+ * no cards, no counts, and no filter chrome above it. */
 .quiet-day {
   text-align: center;
   color: var(--muted);
@@ -435,25 +445,28 @@ a:hover { text-decoration-thickness: 2px; }
   flex-wrap: wrap;
   gap: 0.4rem 0.75rem;
   align-items: baseline;
-  margin: 0 0 0.4rem;
+  margin: 0 0 0.55rem;
   font-size: 0.85rem;
   color: var(--muted);
 }
+/* Domain tags on a card are labels, not controls: plain quiet
+ * text, no border, no pill shape, no padding, nothing that invites
+ * a tap. The filter chips are the controls, bordered pills with a
+ * check; the two treatments never look alike. */
 .tag {
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  padding: 0 0.55rem;
   font-size: 0.8rem;
-  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--muted);
 }
 .card-headline {
   font-size: 1.45rem;
   font-weight: 650;
   letter-spacing: -0.01em;
   line-height: 1.3;
-  margin: 0 0 0.5rem;
+  margin: 0 0 0.7rem;
 }
-.score-line { margin: 0 0 0.6rem; }
+.score-line { margin: 0 0 0.8rem; }
 /* The score on the card face is quiet text beside a small dot:
  * "Significance 6.0 of 10", all one weight and color, with no pill
  * and no fill anywhere in it. */
@@ -476,16 +489,22 @@ a:hover { text-decoration-thickness: 2px; }
   background: var(--accent);
   opacity: 0.75;
 }
-.summary { margin: 0 0 0.75rem; }
+.summary { margin: 0 0 1rem; }
+/* The assessment block (iteration 7): the significance line and
+ * the trust and arc line grouped under the summary as one quieter
+ * unit. A little more leading above the block than either line
+ * carried in the old stack, and the two lines close together
+ * inside it. */
+.card-assess { margin: 1.15rem 0 0.85rem; }
+.card-assess .score-line { margin: 0 0 0.3rem; }
+.card-assess .meta-line { margin: 0; }
 /* One metadata line under the score: the trust words, then the
  * arc's end, on a single row. */
-.meta-line { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.88rem; }
+.meta-line { margin: 0 0 0.8rem; color: var(--muted); font-size: 0.88rem; }
 .differ-kind { font-weight: 600; color: var(--ink); }
 
 .why-score { margin: 0 0 0.75rem; }
 .why-score summary { cursor: pointer; color: var(--accent); font-size: 0.95rem; }
-/* Name and value pairs never split across lines. */
-.score-pair { white-space: nowrap; }
 .why-body { padding: 0.5rem 0 0; }
 .meter-row {
   display: grid;
@@ -538,17 +557,24 @@ a:hover { text-decoration-thickness: 2px; }
 .source-list { list-style: none; margin: 0; padding: 0; }
 .source-list li { margin: 0.3rem 0; }
 /* The compact face form: the first names as links, then one quiet
- * control that opens the full list in place. */
+ * button that opens the full list in place. It is a button, not a
+ * link: a soft border and a pill shape, in the register of the
+ * other quiet controls, because it expands rather than navigates. */
 .sources-compact { margin: 0; color: var(--muted); }
 .sources-more {
   font: inherit;
+  font-size: 0.9rem;
   background: none;
-  border: none;
-  padding: 0;
-  color: var(--accent);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.28rem 0.8rem;
+  margin-left: 0.6rem;
+  color: var(--ink);
   cursor: pointer;
+  transition: background-color 0.5s var(--ease),
+    border-color 0.5s var(--ease);
 }
-.sources-more:hover { text-decoration: underline; }
+.sources-more:hover { background: var(--accent-soft); }
 .source-badge {
   display: inline-block;
   margin-left: 0.5rem;
@@ -691,7 +717,7 @@ a:hover { text-decoration-thickness: 2px; }
 .archive-list { list-style: none; padding: 0; margin: 1rem 0; }
 .archive-list li { margin: 0.4rem 0; }
 .archive-day-button { margin-top: 0; width: 100%; text-align: left; }
-#archive-day { display: grid; gap: 1.75rem; margin-top: 1.5rem; }
+#archive-day { display: grid; gap: 2.25rem; margin-top: 1.5rem; }
 .fixture-note { color: var(--muted); }
 
 /* Settings ----------------------------------------------------------------- */
@@ -734,30 +760,52 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 650;
   margin: 1.4rem 0 0.3rem;
 }
-/* One section per domain: counts in the header, sources inside as
- * a plain list, one name per line. */
+/* The one line under the What the feed saw heading: the counts are
+ * measured against the default bar. Quiet, and directly under the
+ * heading, so it is read before any count is. */
+.stats-bar-note {
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin: 0.2rem 0 0.6rem;
+}
+/* One section per domain: the name on its own line, the counts on
+ * the line below it, sources inside as a plain list, one name per
+ * line, indented a step under the section heading. */
 .stats-domain {
   border-bottom: 1px solid var(--border);
   padding: 0.5rem 0;
 }
 .stats-domain summary { cursor: pointer; color: var(--ink); }
+.stats-domain-counts {
+  display: block;
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-top: 0.15rem;
+}
 .stats-source-list {
   list-style: none;
   margin: 0.45rem 0 0.25rem;
-  padding: 0;
+  padding: 0 0 0 1rem;
   color: var(--muted);
 }
 .stats-source-list li { margin: 0.2rem 0; }
 
 /* Footer ------------------------------------------------------------------- */
 
+/* The footer disclosure stays, word for word, at a lighter visual
+ * weight (iteration 7): smaller type, more air above it, and its
+ * link in the footer's own ink rather than the accent, so it never
+ * competes with the quiet moment that ends the feed. The text color
+ * already uses --footer-ink, the dimmest text token, measured at
+ * the app's AA floor for secondary text; it does not go dimmer. */
 .site-footer {
   border-top: 1px solid var(--border);
-  margin-top: 5rem;
-  padding-top: 1rem;
+  margin-top: 7rem;
+  padding-top: 1.25rem;
   color: var(--footer-ink);
-  font-size: 0.9rem;
+  font-size: 0.82rem;
 }
+.site-footer a { color: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   * {

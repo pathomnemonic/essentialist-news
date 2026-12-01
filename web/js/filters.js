@@ -96,11 +96,12 @@
 
   // The three silences have three titles, as distinct as their logic.
   // The feed renders these words and nothing warmer: no reassurance
-  // lines, no claims about what the reader needed.
+  // lines, no claims about what the reader needed. The quiet title is
+  // not in this table because it follows the window the state was
+  // computed on; see quietDayTitle.
   var SILENCE_TITLES = {
     "caught-up": "You are all caught up.",
     "no-matches": "Nothing matches this view.",
-    "quiet-day": "A quiet day.",
   };
 
   // The window a timeframe covers, in words, so a state can name the
@@ -113,11 +114,31 @@
     major: "the full run",
   };
 
+  // The quiet state's title names the span it was judged on, the way
+  // its line does: a day for the 24 hour window, a week for seven
+  // days, a month for thirty. The major view has no fixed span, so
+  // its title names the run itself, the word the app already uses
+  // for one pass of the pipeline ("the full run", "the most recent
+  // run"). Claiming a day, a week, or a month there would be false.
+  var QUIET_TITLES = {
+    "24h": "A quiet day.",
+    "7d": "A quiet week.",
+    "30d": "A quiet month.",
+    major: "A quiet run.",
+  };
+
+  function quietDayTitle(timeframe) {
+    return QUIET_TITLES[timeframe] || QUIET_TITLES["7d"];
+  }
+
   // The quiet day's one line: what the state means, over the window
-  // it was judged on, and nothing else.
+  // it was judged on, and nothing else. The feed speaks to the
+  // reader, so the bar here is "your bar", the words every other
+  // feed line uses; the scoring page's system facing lines keep
+  // their own wording.
   function quietDayLine(timeframe) {
     var window = WINDOW_PHRASES[timeframe] || WINDOW_PHRASES["7d"];
-    return "Nothing in " + window + " cleared the bar.";
+    return "Nothing in " + window + " cleared your bar.";
   }
 
   // The no matches cause, stated plainly: the reader's bar and the
@@ -144,6 +165,52 @@
         "this view covers only the " + domains.length + " domains you chose";
     }
     return "Your bar is " + floor + ", and " + phrase + ".";
+  }
+
+  // Threshold wording. The rule in filterEvents is that a score at
+  // the bar clears it (composite >= floor), so the lines that count
+  // the clearing set use the clearing verb, never "above": "above"
+  // would say the boundary story is shut out when it is in. The
+  // lines that count the rest say they sit below the bar, which is
+  // exact for the same reason (composite < floor). These builders
+  // own the wording so the tests can pin it word for word.
+
+  // The feed's status line: how many stories clear the reader's bar,
+  // and the reading time they add up to.
+  function statusLine(count, minutes) {
+    var line =
+      count +
+      (count === 1 ? " story clears" : " stories clear") +
+      " your bar";
+    if (minutes > 0) {
+      line +=
+        minutes === 1
+          ? " · about a minute of reading."
+          : " · about " + minutes + " minutes of reading.";
+    } else {
+      line += ".";
+    }
+    return line;
+  }
+
+  // The line under the caught up title.
+  function completionLine(belowCount) {
+    if (belowCount === 0)
+      return "Nothing sits below your bar in this view.";
+    return (
+      belowCount +
+      (belowCount === 1 ? " story sits" : " stories sit") +
+      " below your bar."
+    );
+  }
+
+  // The below bar line inside the no matches state.
+  function noMatchesBelowLine(belowCount) {
+    return (
+      belowCount +
+      (belowCount === 1 ? " story sits" : " stories sit") +
+      " below your bar in this view."
+    );
   }
 
   // Feed order: newest day first; within a day, highest composite
@@ -309,8 +376,10 @@
   }
 
   // True on the reader's first ever visit: no stored visit timestamp.
-  // The feed uses this twice: the manifesto line under the heading is
-  // shown only on that visit, and the filter bar starts open only then.
+  // The feed uses this for the manifesto line under the heading,
+  // which is shown only on that visit. (Until iteration 8 it also
+  // decided whether the filter bar started open; the bar no longer
+  // leads the page, and the panel starts closed on every visit.)
   function isFirstVisit(seenState) {
     return !seenState || seenState.lastVisit == null;
   }
@@ -322,7 +391,7 @@
     major: "All-time major (sets your bar to 8.0)",
   };
 
-  // Shorter words for the one line summary, so the collapsed line
+  // Shorter words for the one line summary of a view, so the line
   // stays on a single row at phone width: the panel caught "Last 7
   // days" wrapping with "days" alone on a second line.
   var SUMMARY_TIMEFRAME_LABELS = {
@@ -356,14 +425,18 @@
     return { domains: list.slice(), noDomains: false };
   }
 
-  // The one line summary of the current filter view, shown when the
-  // filter bar is collapsed: the effective bar (the major view raises
-  // it), the domain choice in words, and the timeframe label. One or
-  // two chosen domains are named; three or more become a count, so the
-  // line stays short enough to scan. The words must agree with the
-  // chips in every state: all included reads "All" (the view carries
-  // domainTotal so a full explicit list can say so), none included
-  // reads "No domains" (the view carries noDomains).
+  // The one line summary of a filter view: the effective bar (the
+  // major view raises it), the domain choice in words, and the
+  // timeframe label. One or two chosen domains are named; three or
+  // more become a count, so the line stays short enough to scan.
+  // The words must agree with the chips in every state: all included
+  // reads "All" (the view carries domainTotal so a full explicit
+  // list can say so), none included reads "No domains" (the view
+  // carries noDomains). Until iteration 8 this line was rendered on
+  // the feed as the collapsed filter bar; the bar is gone from the
+  // opening stack now, and the function remains as the canonical
+  // words for a view, kept honest by the tests that cross check it
+  // against the chip and criteria logic.
   function summarizeFilters(view) {
     var domains = view.domains || [];
     var domainText;
@@ -384,6 +457,30 @@
     );
   }
 
+  // The Filters control. Since iteration 8 the feed opens onto the
+  // stories, and the filters live behind one quiet text control on
+  // the status row. The control's closed label is plain at the
+  // defaults and marked when the reader's view differs from them,
+  // so a non default view is never invisible: "Filters" at the
+  // defaults, "Filters · set" otherwise. Words, not a dot: the app
+  // already carries one unexplained dot in the masthead, and a
+  // second could read as a live or unread signal; a suffix says
+  // what it means. view is the app state (minScore, the explicit
+  // included domain list, timeframe); defaults is
+  // { minScore, timeframe, domainTotal }.
+  function filtersDiffer(view, defaults) {
+    if (view.minScore !== defaults.minScore) return true;
+    if (view.timeframe !== defaults.timeframe) return true;
+    var domains = view.domains || [];
+    if (defaults.domainTotal && domains.length !== defaults.domainTotal)
+      return true;
+    return false;
+  }
+
+  function filtersControlText(view, defaults) {
+    return filtersDiffer(view, defaults) ? "Filters · set" : "Filters";
+  }
+
   var Filters = {
     filterEvents: filterEvents,
     effectiveFloor: effectiveFloor,
@@ -391,8 +488,12 @@
     scopeCount: scopeCount,
     silenceKind: silenceKind,
     SILENCE_TITLES: SILENCE_TITLES,
+    quietDayTitle: quietDayTitle,
     quietDayLine: quietDayLine,
     noMatchesCause: noMatchesCause,
+    statusLine: statusLine,
+    completionLine: completionLine,
+    noMatchesBelowLine: noMatchesBelowLine,
     toggleDomain: toggleDomain,
     criteriaDomains: criteriaDomains,
     sortForFeed: sortForFeed,
@@ -407,6 +508,8 @@
     parseSeenState: parseSeenState,
     isFirstVisit: isFirstVisit,
     summarizeFilters: summarizeFilters,
+    filtersDiffer: filtersDiffer,
+    filtersControlText: filtersControlText,
     TIMEFRAME_LABELS: TIMEFRAME_LABELS,
     MAJOR_FLOOR: MAJOR_FLOOR,
     TIMEFRAME_HOURS: TIMEFRAME_HOURS,

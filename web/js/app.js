@@ -39,7 +39,7 @@
   var sessionSeenIds = seenState.ids.slice();
   // Decided from the state as it stood when the page opened, before
   // this visit writes its own record: a first visit shows the
-  // manifesto line and starts with the filter bar open.
+  // manifesto line under the heading.
   var firstVisit = F.isFirstVisit(seenState);
 
   function loadSeenState() {
@@ -114,34 +114,42 @@
     saveFollows();
   }
 
-  // The filter bar collapses to one summary line. The toggle stays at
-  // the top of the bar in both states; the controls hide beneath it.
-  var filterOpen = true;
+  // The filters live behind one quiet control on the status row.
+  // The feed opens onto the stories: no filter chrome is visible
+  // until the reader asks for it, on any visit. One open state is
+  // shared by every path that opens the panel: this control, and
+  // the no matches state's own Adjust control. While the panel is
+  // open the control reads Close, the idiom the old bar's toggle
+  // used; closed, it names the filters and marks a non default
+  // view, so the reader's settings are never invisible.
+  var filterOpen = false;
 
-  function updateFilterSummary() {
-    var text = document.getElementById("filter-summary-text");
-    if (text)
-      text.textContent = F.summarizeFilters({
-        minScore: state.minScore,
-        domains: state.domains,
-        domainTotal: cfg.DOMAINS.length,
-        noDomains: state.domains.length === 0,
-        timeframe: state.timeframe,
-      });
+  function updateFilterControl() {
+    var toggle = document.getElementById("filter-toggle");
+    var text = document.getElementById("filter-toggle-text");
+    if (!toggle || !text) return;
+    toggle.setAttribute("aria-expanded", filterOpen ? "true" : "false");
+    text.textContent = filterOpen
+      ? "Close"
+      : F.filtersControlText(
+          {
+            minScore: state.minScore,
+            domains: state.domains,
+            timeframe: state.timeframe,
+          },
+          {
+            minScore: cfg.DEFAULT_MIN_SCORE,
+            timeframe: "7d",
+            domainTotal: cfg.DOMAINS.length,
+          }
+        );
   }
 
   function setFilterOpen(open) {
     filterOpen = open;
-    var controls = document.getElementById("filter-controls");
-    var toggle = document.getElementById("filter-toggle");
-    var label = document.getElementById("filter-toggle-label");
     var bar = document.querySelector(".filter-bar");
-    if (controls) controls.hidden = !open;
-    if (toggle) toggle.setAttribute("aria-expanded", open ? "true" : "false");
-    if (label) label.textContent = open ? "Close" : "Adjust";
-    // Collapsed, the bar renders as a compact pill toolbar; open, it
-    // is a padded card. The class carries that in the stylesheet.
-    if (bar) bar.classList.toggle("is-collapsed", !open);
+    if (bar) bar.hidden = !open;
+    updateFilterControl();
   }
 
   function buildFilterBar() {
@@ -151,8 +159,7 @@
         setFilterOpen(!filterOpen);
       });
     }
-    setFilterOpen(firstVisit);
-    updateFilterSummary();
+    setFilterOpen(false);
 
     var chips = document.getElementById("domain-chips");
     cfg.DOMAINS.forEach(function (domain) {
@@ -252,13 +259,7 @@
     );
     if (belowCount > 0) {
       wrap.appendChild(
-        C.el(
-          "p",
-          "quiet-line",
-          belowCount +
-            (belowCount === 1 ? " story sits" : " stories sit") +
-            " below your bar in this view."
-        )
+        C.el("p", "quiet-line", F.noMatchesBelowLine(belowCount))
       );
     } else if (inScope === 0) {
       wrap.appendChild(
@@ -277,21 +278,22 @@
     return wrap;
   }
 
-  // A quiet day: the run itself produced nothing above the app's own
-  // floor. This is a designed moment, not an empty result: the
-  // message is the screen's primary content, in open space, with the
-  // breathing dot present, and the filter bar is never forced open
-  // above it (init starts it closed on a quiet day, first visit or
-  // not). The copy is the heading and one line, worded from the
-  // window the state was computed on: the heading says what the day
-  // is, the line says over what span, and that is the whole message.
+  // A quiet day: the run itself produced nothing at or above the
+  // app's own floor. This is a designed moment, not an empty result:
+  // the message is the screen's primary content, in open space, with
+  // the breathing dot present, and nothing filter shaped above it:
+  // the panel starts closed on every visit now, quiet day or not.
+  // The copy is the heading and one line, worded from the
+  // window the state was computed on: the heading names the span,
+  // the line says what did not happen in it, and that is the whole
+  // message.
   function quietDayBlock() {
     var wrap = C.el("div", "quiet-day");
     var dot = C.el("span", "quiet-day-dot");
     dot.setAttribute("aria-hidden", "true");
     wrap.appendChild(dot);
     wrap.appendChild(
-      C.el("p", "quiet-day-title", F.SILENCE_TITLES["quiet-day"])
+      C.el("p", "quiet-day-title", F.quietDayTitle(state.timeframe))
     );
     wrap.appendChild(
       C.el("p", "quiet-day-line", F.quietDayLine(state.timeframe))
@@ -305,15 +307,7 @@
       C.el("p", "completion-title", F.SILENCE_TITLES["caught-up"])
     );
     wrap.appendChild(
-      C.el(
-        "p",
-        "completion-line",
-        belowCount === 0
-          ? "Nothing sits below your bar in this view."
-          : belowCount +
-              (belowCount === 1 ? " story sits" : " stories sit") +
-              " below your bar."
-      )
+      C.el("p", "completion-line", F.completionLine(belowCount))
     );
     return wrap;
   }
@@ -356,7 +350,7 @@
   function render() {
     var list = document.getElementById("feed-list");
     var status = document.getElementById("feed-status");
-    updateFilterSummary();
+    updateFilterControl();
     var criteria = currentCriteria();
     var visible = F.sortForFeed(F.filterEvents(state.events, criteria));
     var belowCount = F.belowBarCount(state.events, criteria);
@@ -378,15 +372,7 @@
     }
 
     var minutes = F.readingMinutes(visible);
-    status.textContent =
-      visible.length +
-      (visible.length === 1 ? " story" : " stories") +
-      " above your bar" +
-      (minutes > 0
-        ? minutes === 1
-          ? " · about a minute of reading."
-          : " · about " + minutes + " minutes of reading."
-        : ".");
+    status.textContent = F.statusLine(visible.length, minutes);
 
     // Split new since last visit from earlier, but only when the
     // split says something: a first visit, or a view that is all new
@@ -632,20 +618,11 @@
           state.arcs[arc.id] = arc;
         });
         var gen = document.getElementById("feed-generated");
-        // The updated line rides in the filter toolbar row now, in
-        // the date's short form; the full timestamp lives in the data.
+        // The updated line sits under the status row in the date's
+        // short form; the full timestamp lives in the data.
         if (feed.generated_at)
           gen.textContent = "Updated " + C.formatDate(feed.generated_at);
         if (feed.fixture) gen.textContent += " · Fixture";
-        // On a quiet day the filter bar is never forced open above
-        // the message, even on a first visit: the silence is the
-        // content, and the bar starts closed.
-        if (
-          F.silenceKind(state.events, cfg.DEFAULT_MIN_SCORE) ===
-          "quiet-day"
-        ) {
-          setFilterOpen(false);
-        }
         render();
       })
       .catch(function () {

@@ -243,6 +243,39 @@ test("readingMinutes estimates from headline plus summary words", () => {
   assert.equal(Filters.countWords(null), 0);
 });
 
+test("readingMinutes formula: headline plus summary only, 200 wpm", () => {
+  // The formula, pinned: minutes = 0 when the visible events carry
+  // no headline or summary words at all, else
+  // max(1, round(words / 200)), where words counts the headline and
+  // the consensus summary of each event and nothing else. The
+  // panel's arithmetic (13 stories, about 3 minutes) is this
+  // formula on the shipped data: the default view's stories carry
+  // about 40 headline plus summary words each.
+  assert.equal(Filters.WORDS_PER_MINUTE, 200);
+  const words = (n) => Array(n).fill("word").join(" ");
+  // Rounding: 250 words is 1.25 minutes and reads as 1; 300 words
+  // is 1.5 and reads as 2.
+  assert.equal(
+    Filters.readingMinutes([{ headline: words(50), consensus_summary: words(200) }]),
+    1);
+  assert.equal(
+    Filters.readingMinutes([{ headline: words(50), consensus_summary: words(250) }]),
+    2);
+  // Nothing else on the card counts: not the differ text, not the
+  // source names, not the score words. An event padded with a long
+  // differ note estimates exactly like the same event without it.
+  const lean = { headline: words(10), consensus_summary: words(30) };
+  const padded = {
+    ...lean,
+    sources_differ: [{ type: "fact", text: words(5000) }],
+    sources: ["A Very Long Masthead Name Indeed"],
+  };
+  assert.equal(Filters.readingMinutes([padded]), Filters.readingMinutes([lean]));
+  assert.equal(Filters.readingMinutes([padded]), 1);
+  // An explicit pace overrides the default.
+  assert.equal(Filters.readingMinutes([lean], 20), 2);
+});
+
 test("partitionBySeen splits fresh from earlier, order preserved", () => {
   const out = Filters.partitionBySeen(SAMPLE, ["mid", "arc-old"]);
   assert.deepEqual(out.fresh.map((e) => e.id), ["low", "high", "arc-new"]);
@@ -293,9 +326,12 @@ test("parseSeenState is tolerant and round trips", () => {
   });
 });
 
-test("summarizeFilters words the collapsed filter line", () => {
-  // Short words throughout, so the one line never wraps at phone
-  // width: "All" for all domains, bare spans for the timeframes.
+test("summarizeFilters words a filter view in one line", () => {
+  // Short words throughout, so the one line stays short: "All" for
+  // all domains, bare spans for the timeframes. Since iteration 8
+  // the feed no longer renders this line (the collapsed bar is
+  // gone); the words remain the canonical description of a view,
+  // cross checked against the chip and criteria logic below.
   assert.equal(
     Filters.summarizeFilters({ minScore: 5.5, domains: [], timeframe: "7d" }),
     "Bar 5.5 · All · 7 days");
@@ -323,6 +359,45 @@ test("summarizeFilters words the collapsed filter line", () => {
   assert.equal(
     Filters.summarizeFilters({ minScore: 5.5, domains: [], timeframe: "major" }),
     "Bar 8.0 · All · Major events");
+});
+
+test("filters control: plain at the defaults, marked when the view differs", () => {
+  const all = Config.DOMAINS; // six domains, all included at rest
+  const defaults = {
+    minScore: Config.DEFAULT_MIN_SCORE, timeframe: "7d",
+    domainTotal: all.length,
+  };
+  const view = (over) => ({
+    minScore: Config.DEFAULT_MIN_SCORE, domains: all, timeframe: "7d",
+    ...over,
+  });
+  // At the defaults the control is one plain word: the reader's
+  // view is the standard view, and nothing needs marking.
+  assert.equal(Filters.filtersDiffer(view({}), defaults), false);
+  assert.equal(Filters.filtersControlText(view({}), defaults), "Filters");
+  // A moved bar marks the control.
+  assert.equal(Filters.filtersDiffer(view({ minScore: 6.5 }), defaults), true);
+  assert.equal(
+    Filters.filtersControlText(view({ minScore: 10 }), defaults),
+    "Filters · set");
+  // One domain switched off marks it; so does every domain off.
+  assert.equal(
+    Filters.filtersDiffer(
+      view({ domains: all.filter((d) => d !== "Geopolitics") }), defaults),
+    true);
+  assert.equal(Filters.filtersDiffer(view({ domains: [] }), defaults), true);
+  // A different window marks it, including the major view, whose
+  // slider value alone would look default.
+  assert.equal(Filters.filtersDiffer(view({ timeframe: "24h" }), defaults), true);
+  assert.equal(Filters.filtersDiffer(view({ timeframe: "30d" }), defaults), true);
+  assert.equal(
+    Filters.filtersControlText(view({ timeframe: "major" }), defaults),
+    "Filters · set");
+  // Back at the defaults in every part, the mark clears.
+  assert.equal(
+    Filters.filtersControlText(
+      view({ minScore: 5.5, domains: all.slice(), timeframe: "7d" }), defaults),
+    "Filters");
 });
 
 test("isFirstVisit reads the stored seen state", () => {
@@ -562,7 +637,13 @@ test("each silence carries the copy its selection logic earns", () => {
   assert.equal(Filters.SILENCE_TITLES["caught-up"], "You are all caught up.");
   assert.equal(
     Filters.SILENCE_TITLES["no-matches"], "Nothing matches this view.");
-  assert.equal(Filters.SILENCE_TITLES["quiet-day"], "A quiet day.");
+  // The quiet title follows the window the state was computed on:
+  // a day, a week, a month, and for the major view, which has no
+  // fixed span, the run itself.
+  assert.equal(Filters.quietDayTitle("24h"), "A quiet day.");
+  assert.equal(Filters.quietDayTitle("7d"), "A quiet week.");
+  assert.equal(Filters.quietDayTitle("30d"), "A quiet month.");
+  assert.equal(Filters.quietDayTitle("major"), "A quiet run.");
 
   // Quiet day: silenceKind says the run itself was quiet, and the one
   // line names the window the state was computed on, never "today"
@@ -572,13 +653,13 @@ test("each silence carries the copy its selection logic earns", () => {
   ];
   assert.equal(Filters.silenceKind(quietRun, 5.5), "quiet-day");
   assert.equal(Filters.quietDayLine("24h"),
-    "Nothing in the last 24 hours cleared the bar.");
+    "Nothing in the last 24 hours cleared your bar.");
   assert.equal(Filters.quietDayLine("7d"),
-    "Nothing in the last 7 days cleared the bar.");
+    "Nothing in the last 7 days cleared your bar.");
   assert.equal(Filters.quietDayLine("30d"),
-    "Nothing in the last 30 days cleared the bar.");
+    "Nothing in the last 30 days cleared your bar.");
   assert.equal(Filters.quietDayLine("major"),
-    "Nothing in the full run cleared the bar.");
+    "Nothing in the full run cleared your bar.");
   for (const tf of ["24h", "7d", "30d", "major"])
     assert.ok(!Filters.quietDayLine(tf).includes("today"),
       `${tf}: the quiet day line must not say today`);
@@ -632,6 +713,10 @@ test("each silence carries the copy its selection logic earns", () => {
   // None of the silence copy reassures or over claims.
   const copy = [
     ...Object.values(Filters.SILENCE_TITLES),
+    Filters.quietDayTitle("24h"),
+    Filters.quietDayTitle("7d"),
+    Filters.quietDayTitle("30d"),
+    Filters.quietDayTitle("major"),
     Filters.quietDayLine("7d"),
     Filters.noMatchesCause({
       minScore: 10, domains: all, domainTotal: all.length,
@@ -693,4 +778,118 @@ test("domain chips: toggle, criteria, and summary agree in every state", () => {
     "Bar 5.5 · Geopolitics · 7 days");
   assert.equal(
     Filters.summarizeFilters(view([])), "Bar 5.5 · No domains · 7 days");
+});
+
+test("threshold wording matches the rule: at the bar clears it", () => {
+  // The rule itself: a story scored exactly at the bar is in the
+  // clearing set, and not in the below bar set.
+  const atBar = [ev("edge", 5.5, ["Geopolitics"], 2)];
+  const criteria = {
+    minScore: 5.5, domains: [], timeframe: "30d", now: NOW,
+  };
+  assert.deepEqual(
+    Filters.filterEvents(atBar, criteria).map((e) => e.id), ["edge"]);
+  assert.equal(Filters.belowBarCount(atBar, criteria), 0);
+
+  // The status line uses the clearing verb, in the exact form the
+  // feed shows it.
+  assert.equal(Filters.statusLine(13, 3),
+    "13 stories clear your bar · about 3 minutes of reading.");
+  assert.equal(Filters.statusLine(1, 1),
+    "1 story clears your bar · about a minute of reading.");
+  assert.equal(Filters.statusLine(2, 0), "2 stories clear your bar.");
+  assert.ok(!Filters.statusLine(13, 3).includes("above"),
+    "the status line must not say above: at the bar clears it");
+
+  // The caught up line and the no matches line keep "sit below".
+  assert.equal(Filters.completionLine(3),
+    "3 stories sit below your bar.");
+  assert.equal(Filters.completionLine(1),
+    "1 story sits below your bar.");
+  assert.equal(Filters.completionLine(0),
+    "Nothing sits below your bar in this view.");
+  assert.equal(Filters.noMatchesBelowLine(16),
+    "16 stories sit below your bar in this view.");
+  assert.equal(Filters.noMatchesBelowLine(1),
+    "1 story sits below your bar in this view.");
+});
+
+test("sources expansion label agrees with its count", () => {
+  // One hidden source is singular; every other count is plural.
+  // The feed and the archive share this builder, so both carry the
+  // same words.
+  assert.equal(Cards.moreSourcesLabel(1), "Show 1 more source");
+  assert.equal(Cards.moreSourcesLabel(2), "Show 2 more sources");
+  assert.equal(Cards.moreSourcesLabel(12), "Show 12 more sources");
+});
+
+// A minimal DOM stub, just enough for Cards.eventCard to build a
+// card under node: elements record their children in order, which
+// is all the structure test reads.
+function fakeElement(tag) {
+  return {
+    tagName: tag.toUpperCase(),
+    className: "",
+    children: [],
+    style: {},
+    attributes: {},
+    appendChild(child) { this.children.push(child); return child; },
+    setAttribute(name, value) { this.attributes[name] = value; },
+    addEventListener() {},
+  };
+}
+
+test("card order: story first, then the assessment block, then evidence", () => {
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const card = Cards.eventCard({
+      id: "card-1",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 3, outlet_count: 3, lineage_count: 3,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [{ at: "2026-11-29T10:00:00Z", composite: 7.5 }],
+      sources_differ: [{ type: "fact", text: "Reports differ on the toll." }],
+      links: [
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+        { source: "B", url: "https://x.example/2", title: "A headline", tier: 2 },
+        { source: "C", url: "https://x.example/3", title: "A headline", tier: 1 },
+      ],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+    }, {});
+    // The order, top to bottom: tags and date, headline, summary,
+    // the assessment block, the scoring disclosure, the differ
+    // block, the sources. Every string is the string the card
+    // carried before the reorder.
+    assert.deepEqual(
+      card.children.map((n) => n.className),
+      ["card-meta", "card-headline", "summary", "card-assess",
+       "why-score", "differ", "sources"]);
+    assert.equal(card.children[1].textContent, "A headline");
+    assert.equal(card.children[2].textContent, "A summary.");
+    // Inside the block: the significance line, then the trust and
+    // arc line, close together.
+    const assess = card.children[3];
+    assert.deepEqual(
+      assess.children.map((n) => n.className), ["score-line", "meta-line"]);
+    assert.equal(assess.children[1].textContent, "Well sourced");
+    // Three outlets, two named on the face: the expansion control
+    // carries the singular form in the built card, not just in the
+    // builder.
+    const sources = card.children[6];
+    const compact = sources.children.find(
+      (n) => n.className === "sources-compact");
+    const button = compact.children.find((n) => n.tagName === "BUTTON");
+    assert.equal(button.textContent, "Show 1 more source");
+  } finally {
+    delete globalThis.document;
+  }
 });

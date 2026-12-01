@@ -56,31 +56,64 @@
     // raw items the run read stay out of the reader facing lines: that
     // is machinery, not reassurance.
     var runDay = data.generated_at ? formatDay(data.generated_at) : null;
-    var intro =
+    if (typeof bar === "number") {
+      // One short line directly under the heading, before anything
+      // else: these counts are measured against the default bar, not
+      // the reader's own, and a reader landing mid page should not
+      // have to carry that down from the intro.
+      var barNote = el(
+        "p",
+        "The counts below use the default bar of " + bar.toFixed(1) + "."
+      );
+      barNote.className = "stats-bar-note";
+      host.appendChild(barNote);
+    }
+    // The run's facts get a paragraph of their own: when the run
+    // happened, what it published, and how much of that cleared the
+    // default bar. Stage words are used only where stats.json
+    // carries the number: it carries events published and the count
+    // above the bar, and no separate reviewed or scored count
+    // exists, so those words never appear.
+    var facts =
       "In the most recent run" +
       (runDay ? ", on " + runDay : "") +
       ", the feed published " +
       stories(publishedTotal) +
       ".";
     if (typeof bar === "number") {
-      intro +=
+      facts +=
         " " +
         aboveTotal +
         " of them cleared the default bar of " +
         bar.toFixed(1) +
-        ". These counts cover the whole run; the feed itself shows " +
-        "only the window you choose there, so its count is usually " +
-        "smaller. An event counts once in each domain it carries, so " +
-        "the domain lines below can add up to more than the total.";
+        ".";
     }
-    host.appendChild(el("p", intro));
+    host.appendChild(el("p", facts));
+    if (typeof bar === "number") {
+      // The counting notes ride apart from the facts: which run the
+      // counts describe, why the feed's own count differs, how an
+      // event in several domains counts, and where the method lives.
+      host.appendChild(
+        el(
+          "p",
+          "These counts describe the latest run only. They cover the " +
+            "whole run; the feed itself shows only the window you " +
+            "choose there, so its count is usually smaller. An event " +
+            "counts once in each domain it carries, so the domain " +
+            "lines below can add up to more than the total. The method " +
+            "behind the scores is the rubric above."
+        )
+      );
+    }
 
     // One section per domain, carrying everything the page says
-    // about that domain: the story counts in its header, and its
+    // about that domain: its story counts in its header, and its
     // sources inside, collapsed until opened, one name per line.
     // The page used to list every domain twice (counts first, then
     // sources by domain) and ran the names together as comma prose;
-    // both are gone.
+    // both are gone. The header keeps the domain name on its own
+    // line and the counts on the line below, so nothing wraps mid
+    // phrase at phone width.
     data.domains.forEach(function (d) {
       var names = data.feeds
         .filter(function (f) {
@@ -92,20 +125,24 @@
       var det = document.createElement("details");
       det.className = "stats-domain";
       var sum = document.createElement("summary");
-      var name = el("strong", d.domain);
-      sum.appendChild(name);
-      sum.appendChild(
-        document.createTextNode(
-          " — " +
-            stories(d.events_published || 0) +
-            " published · " +
-            (d.above_bar || 0) +
-            " above the bar" +
-            (names.length
-              ? " · " + names.length + (names.length === 1 ? " source" : " sources")
-              : "")
-        )
-      );
+      sum.appendChild(el("strong", d.domain));
+      var cleared = d.above_bar || 0;
+      var counts =
+        stories(d.events_published || 0) +
+        " published · " +
+        cleared +
+        (cleared === 1 ? " clears" : " clear") +
+        " the bar";
+      if (names.length) {
+        counts +=
+          " · " +
+          names.length +
+          (names.length === 1 ? " source followed" : " sources followed");
+      }
+      var countsEl = document.createElement("span");
+      countsEl.className = "stats-domain-counts";
+      countsEl.textContent = counts;
+      sum.appendChild(countsEl);
       det.appendChild(sum);
       if (names.length) {
         var listEl = el("ul");
