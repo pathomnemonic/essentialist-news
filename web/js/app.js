@@ -50,6 +50,15 @@
     // arrives; null until then, and every bias surface stays
     // absent without it.
     biasIndex: null,
+    // Side feed items admitted into the main feed (2026-12-01):
+    // the converted live Local and Ideas items for this reader's
+    // Pro toggles, loaded by loadSideEvents. Kept out of
+    // state.events so every count the feed prints (the status
+    // line, the below bar count, the funnel) describes the main
+    // filter alone. sideKey remembers what they were loaded for
+    // (Pro state, toggles, region) so a re render never refetches.
+    sideEvents: [],
+    sideKey: "",
     // The subject view's below bar reveal (iteration 15): whether
     // this subject view is showing the stories under the reader's
     // bar. Per view session state, like revealLevels: changing
@@ -1468,6 +1477,27 @@
           visible, persNow, readCounts());
       }
     }
+    // Side feed items in the main feed (2026-12-01): a Pro reader
+    // who turned a lane on (Settings, Side feeds) gets its live
+    // items here, badged, joining the reader's order by their
+    // lane score. They merge after the main transforms on
+    // purpose: the account subfilters and outlet controls speak
+    // about main lane events (regions, subtopics, led outlets),
+    // and a lane item must not be silently removed by a system
+    // that was never about it; its toggle is its whole gate.
+    // Inside a subject view there are no side items: a subject
+    // view is one subject, and the lanes are not subjects.
+    // Counts below are computed from state.events alone, so the
+    // status line and the funnel keep describing the main
+    // filter's work, never the lanes'.
+    if (!state.subject && state.sideEvents && state.sideEvents.length) {
+      var laneVisible = state.sideEvents.filter(function (ev) {
+        return dismissedIds.indexOf(ev.id) === -1;
+      });
+      if (laneVisible.length) {
+        visible = F.sortEvents(visible.concat(laneVisible), state.sort);
+      }
+    }
     // The below your bar count (iteration 13, owner ruling):
     // only stories inside this view's own criteria, the saved
     // bar (never the reveal's lowered floor), and not stories
@@ -2058,6 +2088,7 @@
           updated.hidden = false;
         }
         render();
+        loadSideEvents();
       })
       .catch(function () {
         document.getElementById("feed-status").textContent =
@@ -2174,9 +2205,78 @@
     removePracticeCard: removePracticeCard,
   };
 
+  // --- Side feeds in the main feed (2026-12-01) -------------------
+  //
+  // Pro readers may fold the Local and Ideas lanes into this feed
+  // (Settings, Side feeds). The live files are fetched only when
+  // the reader's own Pro state is active and a toggle is on; a
+  // free reader's browser never requests them from here. The
+  // items land in state.sideEvents, apart from state.events, and
+  // render() merges them under the placement rule stated there.
+  function sidePrefs() {
+    if (!window.SideFeedLogic) return null;
+    try {
+      return window.SideFeedLogic.parsePrefs(
+        localStorage.getItem(window.SideFeedLogic.PREFS_KEY));
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function loadSideEvents() {
+    var S = window.SideFeedLogic;
+    var prefs = sidePrefs();
+    var A = window.EssentialistAccount;
+    var pro = Boolean(A && A.state && A.state.pro && A.state.pro.active);
+    if (!S || !prefs || !pro ||
+        (!prefs.includeLocalInFeed && !prefs.includeIdeasInFeed)) {
+      if (state.sideEvents.length) {
+        state.sideEvents = [];
+        state.sideKey = "";
+        render();
+      }
+      return;
+    }
+    var key = [
+      prefs.includeLocalInFeed ? "L" : "",
+      prefs.includeIdeasInFeed ? "I" : "",
+      prefs.regionId || "",
+    ].join("|");
+    if (key === state.sideKey) return;
+    state.sideKey = key;
+    var jobs = [];
+    function grab(url, lane) {
+      jobs.push(
+        fetch(url)
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (doc) {
+            if (!doc || !Array.isArray(doc.items)) return [];
+            return doc.items
+              .map(function (item) { return S.toFeedEvent(item); })
+              .filter(Boolean);
+          })
+          .catch(function () { return []; })
+      );
+    }
+    if (prefs.includeLocalInFeed && prefs.regionId) {
+      grab("data/side/local/" + prefs.regionId + ".live.json", "local");
+    }
+    if (prefs.includeIdeasInFeed) {
+      grab("data/side/ideas-live.json", "ideas");
+    }
+    Promise.all(jobs).then(function (sets) {
+      if (state.sideKey !== key) return; // the toggles moved on
+      state.sideEvents = sets.reduce(function (all, set) {
+        return all.concat(set);
+      }, []);
+      render();
+    });
+  }
+
   // Account state changes (sign in, Pro granted, subfilters set)
   // re-render the feed through the same path as any filter change.
   document.addEventListener("essentialist-state-changed", function () {
+    loadSideEvents();
     if (state.events) render();
   });
 

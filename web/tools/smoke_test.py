@@ -95,6 +95,17 @@ CHECKS = [
                      "The rated set is still small"]),
     ("/bias.html", ["Why this rating?", "bias-breakdown",
                     "js/bias.js", "js/bias-breakdown.js"]),
+    # The side feeds (2026-12-01): both tabs carry the lane's
+    # list host and the shared page script, and state the free
+    # cadence in plain words on the page itself.
+    ("/local.html", ["side-list", "zip-form", "side-cadence",
+                     "js/sidefeeds.js", "js/sidefeeds-page.js",
+                     "once a year"]),
+    ("/ideas.html", ["side-list", "side-cadence",
+                     "js/sidefeeds.js", "js/sidefeeds-page.js",
+                     "once a year"]),
+    ("/js/sidefeeds.js", ["visibleItems", "regionForZip", "toFeedEvent",
+                          "cadenceLine", "FREE_SET_SIZE"]),
     ("/css/styles.css", ["--bg", ":focus-visible", '[data-theme="dark"]',
                          '[data-scheme="forest"]', '[data-scheme="ember"]',
                          '[data-scheme="plum"]', '[data-scheme="rose"]',
@@ -114,6 +125,9 @@ CHECKS = [
                          "overscroll-behavior-y: none",
                          ".card-below-bar", '[data-text-size="large"]',
                          "--reader-scale",
+                         # The side feeds (2026-12-01): the lane
+                         # badge and the ZIP form row.
+                         ".tag-lane", ".zip-row",
                          ".breakdown-verdict", ".bias-outlets",
                          ".bias-pop", ".lean-bar", ".view-icon-button",
                          ".card-bottom-meta", "[data-scheme=\"white\"]",
@@ -210,7 +224,7 @@ CHECKS = [
     ("/js/intro.js", ["Welcome", "significance score", "double tap saves",
                       "Restore dismissed stories", "intro_autostart",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v27", "no-cache"]),
+    ("/sw.js", ["shell-v28", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

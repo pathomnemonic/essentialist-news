@@ -1463,6 +1463,16 @@
     card.setAttribute("aria-labelledby", "h-" + ev.id);
 
     var meta = el("p", "card-meta");
+    // Side feed items (2026-12-01) carry their lane as a badge in
+    // the same row: a Local story in the main feed (or on its own
+    // tab) is never mistaken for a main lane story, and its score
+    // is read as its lane's score.
+    if (ev.lane) {
+      meta.appendChild(el(
+        "span", "tag tag-lane tag-lane-" + ev.lane,
+        ev.lane === "local" ? "Local" : "Ideas"
+      ));
+    }
     (ev.domains || []).forEach(function (d) {
       if (opts.onSubjectClick) {
         var tag = el("button", "tag tag-link tag-domain-" + domainSlug(d), d);
@@ -1562,6 +1572,12 @@
       // keeps the caution and arc line only.
       var assess = el("div", "card-assess");
       if (metaText) assess.appendChild(el("p", "meta-line", metaText));
+      // A side item says why its lane surfaced it, in the same
+      // quiet register: "Covered by 6 outlets around Tucson",
+      // "Broke out at 12 times its blog's usual reach".
+      if (ev.lane && ev.lane_why) {
+        assess.appendChild(el("p", "meta-line lane-why", ev.lane_why));
+      }
       return assess;
     }
 

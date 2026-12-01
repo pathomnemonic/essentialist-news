@@ -56,6 +56,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 import urllib.error
 import urllib.parse
@@ -64,7 +65,7 @@ import uuid
 from datetime import datetime, timezone
 
 from . import config
-from .accounts_io import PROJECT_URL, SupabaseREST, load_published_events, parse_dt, service_key
+from .accounts_io import PROJECT_URL, WEB_DATA, SupabaseREST, load_published_events, parse_dt, service_key
 from .digest import DigestEvent, UserPreferences, cadence_due, closest_events, closest_limit, plan_daily_sends, qualifying_events, send_digest, should_send_digest, styled_stories, watch_word_hits
 from .email_template import primary_link, render_digest_email
 
@@ -170,6 +171,9 @@ def prefs_from_row(row: dict) -> UserPreferences:
         digest_format=row.get("digest_format") or "list",
         watch_words=list(row.get("watch_words") or []),
         digest_background=row.get("digest_background") or "dusk",
+        digest_include_local=bool(row.get("digest_include_local")),
+        digest_include_ideas=bool(row.get("digest_include_ideas")),
+        local_region=row.get("local_region") or "",
     )
 
 
@@ -234,6 +238,40 @@ def period_label(prefs: UserPreferences, now: datetime) -> str:
     return f"since your last digest · {day}"
 
 
+SIDE_SECTION_SIZE = 5
+_REGION_STEM = re.compile(r"^[a-z0-9][a-z0-9-]*$")
+
+
+def _load_side_items(path, limit: int = SIDE_SECTION_SIZE) -> list[dict]:
+    try:
+        doc = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    items = doc.get("items") if isinstance(doc, dict) else None
+    return list(items)[:limit] if isinstance(items, list) else []
+
+
+def side_sections_for(prefs: UserPreferences) -> list[dict]:
+    """The side feed sections this reader asked the digest to carry
+    (2026-12-01, Pro): the Local lane's live stories for their
+    region and the Ideas lane's live essays, read from the same
+    published files the site serves. A section with nothing in it
+    is omitted rather than padded. The region id is a file stem
+    from the pipeline's own table; anything else is refused, so a
+    stored value can never wander the filesystem."""
+    base = WEB_DATA / "side"
+    sections = []
+    if prefs.digest_include_local and _REGION_STEM.match(prefs.local_region or ""):
+        items = _load_side_items(base / "local" / f"{prefs.local_region}.live.json")
+        if items:
+            sections.append({"lane": "local", "title": "Local", "items": items})
+    if prefs.digest_include_ideas:
+        items = _load_side_items(base / "ideas-live.json")
+        if items:
+            sections.append({"lane": "ideas", "title": "Ideas", "items": items})
+    return sections
+
+
 def render_email(
     prefs: UserPreferences, stories: list[dict], hits: list[dict],
     now: datetime | None = None, closest: list[dict] | None = None,
@@ -248,6 +286,7 @@ def render_email(
         grouped=prefs.digest_format == "grouped",
         closest=closest or [],
         background=prefs.digest_background,
+        side_sections=side_sections_for(prefs),
     )
 
 

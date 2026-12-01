@@ -2623,3 +2623,20 @@ body.intro-open {
 }
 .digest-bg-summary { display: block; font-size: 0.88rem; line-height: 1.5; }
 .digest-bg-name { display: block; margin-top: 0.55rem; font-size: 0.85rem; }
+
+/* Side feeds (2026-12-01): the lane badge on a card's meta row,
+   and the Local tab's ZIP form. The badge borrows the tag shape
+   and takes the accent, so a side story reads as kin to the main
+   feed but never as one of its subjects. */
+.tag-lane { --tag-c: var(--accent); --tag-bg: var(--accent-soft, transparent); }
+.lane-why { color: var(--muted); }
+.zip-form { margin: 0 0 1.2rem; }
+.zip-row { display: flex; gap: 0.6rem; align-items: center; margin-top: 0.45rem; }
+.zip-row input {
+  font: inherit; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--border); border-radius: 10px;
+  padding: 0.5rem 0.7rem;
+}
+.intro-shelf-head { margin: 1.1rem 0 0.2rem; font-size: 1rem; }
+.intro-shelf-list { margin: 0.3rem 0 0.4rem; padding-left: 1.2rem; }
+.intro-shelf-list li { margin: 0.25rem 0; line-height: 1.4; }

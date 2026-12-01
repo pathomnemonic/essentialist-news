@@ -47,6 +47,7 @@
   <script src="js/cards.js" defer></script>
   <script src="js/pro.js" defer></script>
   <script src="js/personalize.js" defer></script>
+  <script src="js/sidefeeds.js" defer></script>
   <script src="js/supabase.js" defer></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/account.js" defer></script>
@@ -66,6 +67,8 @@
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
       <a href="index.html">Feed</a>
+      <a href="local.html">Local</a>
+      <a href="ideas.html">Ideas</a>
       <a href="archive.html">Archive</a>
       <a href="about.html">Scoring</a>
       <a href="settings.html">Settings</a>
@@ -198,6 +201,22 @@
           never change; they carry meaning.</p>
         <div id="digest-backgrounds"></div>
         <p class="settings-note" id="digest-background-note" role="status"></p>
+      </fieldset>
+
+      <fieldset data-pro-gate="side-feeds">
+        <legend>Side feeds in my digest</legend>
+        <label class="check-row">
+          <input type="checkbox" id="digest-include-local"> Local — my region's top stories
+        </label>
+        <label class="check-row">
+          <input type="checkbox" id="digest-include-ideas"> Ideas — the week's standout essays
+        </label>
+        <p class="field-note">Sections from the two side feeds,
+          added at the foot of your digest under their own
+          headings, each story badged with its lane. Local uses
+          the region from your ZIP (set it on the Local tab or in
+          Settings). They never replace the stories that cleared
+          your bar; they ride along when you ask for them.</p>
       </fieldset>
 
       <fieldset data-pro-gate="digest-domains">

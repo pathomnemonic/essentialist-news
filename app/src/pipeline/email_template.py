@@ -342,6 +342,7 @@ def render_digest_email(
     grouped: bool = False,
     closest: list[dict] | None = None,
     background: str = "dusk",
+    side_sections: list[dict] | None = None,
 ) -> tuple[str, str, str]:
     """(subject, html, text) for one reader's digest.
 
@@ -485,6 +486,8 @@ def render_digest_email(
             if i:
                 h.append('<div style="padding-top:12px;"></div>')
             h.append(_update_html(update))
+    for section in side_sections or []:
+        h.append(_side_section_html(section))
     # Footer, inside the card's foot then the page foot.
     h.append(
         f'<div class="divider" style="border-top:1px solid {BORDER};'
@@ -510,7 +513,7 @@ def render_digest_email(
     text_out = _render_text(
         product=product, bar=bar, period_label=period_label,
         stories=stories, updates=updates, digest_url=digest_url,
-        grouped=grouped, closest=closest,
+        grouped=grouped, closest=closest, side_sections=side_sections,
     )
     return subject, html_out, text_out
 
@@ -538,8 +541,60 @@ def _story_text(lines, event, bar=None):
     lines.append("")
 
 
+def _side_section_html(section: dict) -> str:
+    """One side feed section in the digest (2026-12-01): the lane's
+    own heading, and each story badged with its lane, the same
+    identity the site gives it. Side stories are not scored on the
+    main scale, so they carry their lane's why instead of a tile:
+    coverage around the reader's place, or a breakout multiple."""
+    label = section.get("title") or "Side feed"
+    parts = [
+        f'<div style="font-family:{SANS};font-size:11px;font-weight:700;'
+        f"letter-spacing:1.4px;text-transform:uppercase;color:{MUTED};"
+        f'padding:26px 0 12px 0;">{_esc(label)}</div>'
+    ]
+    for i, item in enumerate(section.get("items") or []):
+        if i:
+            parts.append('<div style="padding-top:14px;"></div>')
+        badge = (
+            f'<span style="font-family:{SANS};font-size:10.5px;font-weight:700;'
+            f"letter-spacing:0.8px;text-transform:uppercase;color:{ACCENT_STRONG};"
+            f'border:1px solid {ACCENT_STRONG};border-radius:999px;'
+            f'padding:2px 8px;">{_esc(label)}</span>'
+        )
+        headline = _esc(item.get("headline") or "")
+        url = item.get("url") or ""
+        title = (
+            f'<a href="{_esc(url)}" style="color:{INK};text-decoration:none;">'
+            f"{headline}</a>" if url else headline
+        )
+        parts.append(
+            f'<div>{badge}</div>'
+            f'<div class="ink" style="font-family:{SERIF};font-size:17px;'
+            f'line-height:1.35;color:{INK};padding:6px 0 0 0;">{title}</div>'
+        )
+        if item.get("summary"):
+            parts.append(
+                f'<div class="muted" style="font-family:{SANS};font-size:13.5px;'
+                f"line-height:1.6;color:{MUTED};padding:4px 0 0 0;\">"
+                f"{_esc(item['summary'])}</div>"
+            )
+        meta = " · ".join(
+            part for part in [
+                _esc(item.get("source") or ""),
+                _esc(item.get("why") or ""),
+            ] if part
+        )
+        if meta:
+            parts.append(
+                f'<div class="muted" style="font-family:{SANS};font-size:12.5px;'
+                f"color:{MUTED};padding:4px 0 0 0;\">{meta}</div>"
+            )
+    return "".join(parts)
+
+
 def _render_text(*, product, bar, period_label, stories, updates, digest_url,
-                 grouped=False, closest=None):
+                 grouped=False, closest=None, side_sections=None):
     lines = [product, "=" * len(product), ""]
     lines.append(
         f"Your bar is {score_text(bar)} · {period_label} · "
@@ -591,6 +646,22 @@ def _render_text(*, product, bar, period_label, stories, updates, digest_url,
                 lines.append(update["summary"])
             if update.get("url"):
                 lines.append(f"Read the latest: {update['url']}")
+            lines.append("")
+    for section in side_sections or []:
+        label = section.get("title") or "Side feed"
+        lines.append(label.upper())
+        lines.append("")
+        for item in section.get("items") or []:
+            lines.append(f"[{label}] {item.get('headline') or ''}")
+            if item.get("summary"):
+                lines.append(item["summary"])
+            if item.get("why"):
+                lines.append(item["why"])
+            if item.get("url"):
+                lines.append(
+                    f"Read at {item.get('source') or 'the source'}: "
+                    f"{item['url']}"
+                )
             lines.append("")
     lines.append("Scores are significance, 0 to 10.")
     lines.append("")

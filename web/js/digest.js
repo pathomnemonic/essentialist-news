@@ -39,6 +39,11 @@
     digest_length: "essentials",
     digest_format: "list",
     digest_background: "dusk",
+    // Side feed sections in the digest (2026-12-01, Pro): the
+    // reader's Local lane (their region's live stories) and Ideas
+    // lane ride at the foot of the email, badged as their lanes.
+    digest_include_local: false,
+    digest_include_ideas: false,
   };
 
   // Digest backgrounds (iteration 21, owner addition): the
@@ -184,6 +189,10 @@
     form.querySelectorAll('input[name="digest-format"]').forEach(function (radio) {
       radio.checked = radio.value === (prefs.digest_format || "list");
     });
+    var incLocal = document.getElementById("digest-include-local");
+    if (incLocal) incLocal.checked = Boolean(prefs.digest_include_local);
+    var incIdeas = document.getElementById("digest-include-ideas");
+    if (incIdeas) incIdeas.checked = Boolean(prefs.digest_include_ideas);
     return initialDigestDomains(prefs, cfg.DOMAINS);
   }
 
@@ -201,6 +210,14 @@
     });
     var emailBox = document.getElementById("channel-email");
     if (emailBox) emailBox.disabled = !inNow;
+    // The side feed sections are Pro: visible and greyed by the
+    // gate decoration, and disabled while the reader cannot use
+    // them, like every other gated control.
+    var sideLocked = !(A && A.canUse("side-feeds"));
+    ["digest-include-local", "digest-include-ideas"].forEach(function (id) {
+      var box = document.getElementById(id);
+      if (box) box.disabled = sideLocked;
+    });
     var offer = document.getElementById("digest-apply-offer");
     if (offer) offer.hidden = !(inNow && loadDeviceChoices());
   }
@@ -374,6 +391,10 @@
           form.querySelector('input[name="digest-format"]:checked') || {}
         ).value || "list",
         digest_background: chosenBackground,
+        digest_include_local: Boolean(
+          (document.getElementById("digest-include-local") || {}).checked),
+        digest_include_ideas: Boolean(
+          (document.getElementById("digest-include-ideas") || {}).checked),
       };
       var ok = savePrefs(next);
       var status = document.getElementById("save-status");

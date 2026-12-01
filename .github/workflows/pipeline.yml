@@ -123,12 +123,26 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: python -m src.pipeline.rss_gen
 
+      # Side feeds (2026-12-01): the Local and Ideas lanes. Local
+      # live rebuilds every run (the 6 hour Pro rhythm rides the
+      # pipeline's own cadence), Ideas live rebuilds when the
+      # Pacific day turns, and the free yearly snapshots rebuild
+      # only when the yearly gate in the state file says they are
+      # due. The step never fails the run: a lane that errors is
+      # reported in its summary and the previous files stand.
+      - name: Build side feeds
+        if: steps.keys.outputs.ready == 'true'
+        working-directory: app
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m src.pipeline.sidefeeds --live
+
       - name: Commit site data to main
         if: steps.keys.outputs.ready == 'true'
         run: |
           git config user.name "pipeline-bot"
           git config user.email "pipeline-bot@users.noreply.github.com"
-          git add web/data web/manifest.webmanifest app/llm-budget.json
+          git add web/data web/manifest.webmanifest app/llm-budget.json app/side-state.json
           # web/rss exists only when the RSS step generated or the
           # checkout already carried it; a bare pathspec for a
           # missing directory fails the whole add (hit 2026-12-01,

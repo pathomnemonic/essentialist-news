@@ -57,6 +57,13 @@ class UserPreferences:
     # sender only carries it to render_digest_email, which falls
     # back to Dusk for unknown names.
     digest_background: str = "dusk"
+    # Side feed sections (2026-12-01, Pro): whether the digest
+    # carries a Local section and an Ideas section at its foot,
+    # and the region id the reader's Local lane reads (a stem
+    # from the pipeline's region table, e.g. 'tucson-az').
+    digest_include_local: bool = False
+    digest_include_ideas: bool = False
+    local_region: str = ""
 
 
 # The essentials length of a digest: the top stories only. The
