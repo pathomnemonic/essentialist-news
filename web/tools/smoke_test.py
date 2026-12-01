@@ -26,7 +26,7 @@ CHECKS = [
            "filter-toggle", "Filters", "feed-updated",
            "filter-close", "filter-backdrop", 'name="sort"',
            "Everything so far",
-           "view-reset", "view-cards", "view-list", "feed-funnel", "subject-bar",
+           "view-reset", "view-toggle-btn", "bottom-bar", "deck-counter", "feed-funnel", "subject-bar",
            "data-menu-toggle", "site-menu", "dismiss-bar",
            'value="all"', "saved.html", "digest.html", "js/intro.js",
            "pro-subfilters", "account.html", 'data-pro-gate="domains"',
@@ -104,6 +104,14 @@ CHECKS = [
                          ".intro-word", ".swipe-stamp", ".score-tile",
                          ".heat-red", ".reveal-button", ".filter-bar",
                          ".bias-pill", ".source-bias", ".coverage-bar",
+                         # Iteration 22: the bottom bar, the focus
+                         # fade, the deck's throw, the lean slot's
+                         # plain state, and the root overscroll
+                         # rule that keeps pull to refresh out of
+                         # the card's gestures.
+                         ".bottom-bar", ".deck-counter", ".focus-mode",
+                         ".deck-throwing", ".lean-bar-empty",
+                         "overscroll-behavior-y: none",
                          ".card-below-bar", '[data-text-size="large"]',
                          "--reader-scale",
                          ".breakdown-verdict", ".bias-outlets",
@@ -121,6 +129,7 @@ CHECKS = [
                        # accent token (iteration 18).
                        "#b04f2c"]),
     ("/js/filters.js", ["filterEvents", "filtersControlText", "funnelLine",
+                        "deckCounterText", "nextFocusState",
                         "biasBand", "biasByEvent", "windowFunnelLine",
                         "completionRunLine", "subjectCriteria",
                         "parseViewState", "restoreView",
@@ -134,7 +143,10 @@ CHECKS = [
     ("/js/cards.js", ["eventCard", "formatRelative", "card-seen",
                                             "breakdownUrlFor", "openBiasPop", "pillColors",
                       "attachDeckGestures", "continuationText", "openSourcesPop",
-                      "lean-bar", "notWellSourced",
+                      # Iteration 22: the lean slot's plain state
+                      # on every card, below the bar threshold.
+                      "lean-bar", "lean-bar-empty",
+                      "Not enough rated sources yet", "notWellSourced",
                       "setCardExpanded", "summary_long",
                       "attachSwipe", "card-actions", "setSavedState",
                       "swipe-stamp", "score-tile", "scoreHeatClass",
@@ -146,6 +158,10 @@ CHECKS = [
                     "renderCardView", "restoreView",
                     "floorOverride", "sortEvents", "EssentialistFeed",
                     "subjectRevealBlock", "BIAS_RATINGS_URL",
+                    # Iteration 22: the stepped tour's first
+                    # step, the counter, and the focus fade.
+                    "Welcome to list view", "updateDeckCounter",
+                    "nextFocusState",
                     "feed-updated",
                     # The follow note tells the truth about
                     # accounts and push (iteration 19).
@@ -176,6 +192,7 @@ CHECKS = [
                         "data-text-size", "applyTextSize", "data-density", "applyReadingFont",
                         "EssentialistChrome"]),
     ("/js/bias.js", ["BiasLogic", "primaryRating", "coverage",
+                     "coverageCounts",
                      "faceBiasText", "sourceBiasLabel",
                      "breakdownView", "breakdownUrl", "ratedOutlets"]),
     ("/js/bias-breakdown.js", ["bias-breakdown", "bias-outlets",
@@ -193,7 +210,7 @@ CHECKS = [
     ("/js/intro.js", ["Welcome", "significance score", "double tap saves",
                       "Restore dismissed stories", "intro_autostart",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v26", "no-cache"]),
+    ("/sw.js", ["shell-v27", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

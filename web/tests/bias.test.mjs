@@ -145,6 +145,31 @@ test("coverage needs at least 3 rated sources and folds by sign", () => {
   assert.equal(B.coverageNote(cov), null);
 });
 
+test("coverageCounts reports below the bar threshold too (iteration 22)", () => {
+  // The card's lean slot renders on every card now, so the
+  // counts exist even when the bar itself (coverage) does not:
+  // the foot's plain state is chosen from these numbers.
+  const index = B.buildIndex(RATINGS);
+  assert.deepEqual(B.coverageCounts(index, ["Reuters", "BBC News"]), {
+    counts: { left: 0, center: 2, right: 0 },
+    rated: 2,
+  });
+  assert.deepEqual(B.coverageCounts(index, ["The Guardian"]), {
+    counts: { left: 1, center: 0, right: 0 },
+    rated: 1,
+  });
+  // No rated sources at all: still a report, never null, so the
+  // slot can render its one plain state.
+  assert.deepEqual(B.coverageCounts(index, ["Unrated", "Also Unrated"]), {
+    counts: { left: 0, center: 0, right: 0 },
+    rated: 0,
+  });
+  assert.deepEqual(B.coverageCounts(index, []), {
+    counts: { left: 0, center: 0, right: 0 },
+    rated: 0,
+  });
+});
+
 test("coverage counts each rated outlet once, however often named", () => {
   const index = B.buildIndex(RATINGS);
   const cov = B.coverage(index, ["Reuters", "reuters", "BBC News", "NPR"]);

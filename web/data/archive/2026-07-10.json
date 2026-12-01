@@ -1,0 +1,63 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-10",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-74",
+   "headline": "Court rules officials cannot block critics on public accounts",
+   "consensus_summary": "A court ruled that public officials who use social accounts for official business cannot block critics, treating the accounts as public forums under free expression law.",
+   "summary_long": "A court ruled that public officials who use social accounts for official business cannot block critics. The reasoning treats such accounts as public forums: once an official opens one to announce policy and take comment, the comment space belongs to the public, including the hostile parts of it. The ruling follows similar decisions elsewhere and extends them to accounts that mix personal and official posts, which is most of them. Officials can still mute, moderate threats, and run separate personal accounts, lines the judgment draws with some care.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Associated Press",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/blocking-ruling-ap",
+     "title": "Court rules officials cannot block critics on public accounts",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/blocking-ruling",
+     "title": "Court rules officials cannot block critics on public accounts",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
+   "primary_link": "https://fixture.example/articles/blocking-ruling-ap",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-10T22:00:00Z",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-07-10T22:00:00Z",
+   "item_count": 7
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-16",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-135",
+   "headline": "Solar powered desalination plant opens on the coast",
+   "consensus_summary": "A desalination plant powered entirely by solar energy opened on the coast, supplying a tenth of the region's drinking water without the usual energy bill.",
+   "summary_long": "A desalination plant powered entirely by solar energy opened on the coast. Desalination has always been an energy decision disguised as a water decision: the water is there, the power to extract it was the cost. Pairing the plant with solar, and running it hardest when the sun is strongest, brings its water to a price the region's utility can carry, supplying a tenth of drinking water. The brine, desalination's other product, goes to a salt works rather than back to the sea in concentrated form, a detail the operators emphasize because it answers the standard objection.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Al Jazeera",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/desalination-aj",
+     "title": "Solar powered desalination plant opens on the coast",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/desalination-bb",
+     "title": "Solar powered desalination plant opens on the coast",
+     "tier": 3
+    }
+   ],
+   "regions": [],
+   "subtopics": [
+    "Renewables"
+   ],
+   "primary_link": "https://fixture.example/articles/desalination-aj",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-16T13:00:00Z",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-10-16T13:00:00Z",
+   "item_count": 9
+  }
+ ]
+}

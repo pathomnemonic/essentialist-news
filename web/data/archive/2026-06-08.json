@@ -1,0 +1,68 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-06-08",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-35",
+   "headline": "Euro area ministers agree a shared deposit insurance scheme",
+   "consensus_summary": "Finance ministers of the euro area agreed to pool deposit insurance across the bloc, completing a banking union project debated for over a decade and meant to stop bank runs from following national borders.",
+   "summary_long": "Finance ministers of the euro area agreed to pool deposit insurance across the bloc. The scheme means a depositor's guarantee no longer depends on the finances of their own state, which was the link that turned bank failures into sovereign crises a decade ago. It completes the banking union project in its third and most argued over part: supervision and resolution were pooled years ago, while insurance stayed national because richer states feared paying for weaker banks. The pooled fund builds up over eight years, which is where arguments about the transition are likely to return.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Reuters",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/deposit-insurance-ft",
+     "title": "Euro area ministers agree a shared deposit insurance scheme",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/deposit-insurance-reuters",
+     "title": "Euro area ministers agree a shared deposit insurance scheme",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/deposit-insurance-bb",
+     "title": "Euro area ministers agree a shared deposit insurance scheme",
+     "tier": 3
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/deposit-insurance-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-08T15:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-06-08T15:00:00Z",
+   "item_count": 17
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-09-13",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-124",
+   "headline": "Botanists rediscover a plant thought extinct for a century",
+   "consensus_summary": "Botanists rediscovered a flowering plant thought extinct for a century, finding a small population in a valley that survey teams had not visited in decades.",
+   "summary_long": "Botanists rediscovered a flowering plant thought extinct for a century. A small population was found in a valley that survey teams had not visited in decades, which is how many rediscoveries happen: the species was not hiding, merely unlooked for. The find matters beyond sentiment, since a living population carries genetic variety that herbarium specimens cannot return to the wild. The team is keeping the location quiet, the standard precaution, because the collector trade that helped empty such valleys still exists.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 3.0,
+   "composite": 2.5,
+   "pre_score": 2.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Science",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/plant-rediscovered",
+     "title": "Botanists rediscover a plant thought extinct for a century",
+     "tier": 1
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/plant-rediscovered-bbc",
+     "title": "Botanists rediscover a plant thought extinct for a century",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/plant-rediscovered",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-09-13T16:00:00Z",
+     "scale": 2.0,
+     "permanence": 3.0,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-09-13T16:00:00Z",
+   "item_count": 6
+  }
+ ]
+}

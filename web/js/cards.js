@@ -1170,24 +1170,46 @@
     };
   }
 
-  // The card view's gesture model (iteration 21, owner ruling,
-  // replacing the shared swipe model there): sideways moves
+  // The card view's gesture model (iteration 21, owner ruling;
+  // iteration 22 makes it physical again): sideways moves
   // between stories and nothing else; a double tap saves or
   // unsaves; swipe down dismisses; swipe up expands or
   // collapses. The four never overlap: direction is decided by
   // the dominant axis past a threshold, a tap is a press with
   // almost no travel, and a cancelled gesture fires nothing.
-  // While the card is expanded, vertical drags scroll the
-  // card's own content instead (the feed reports the state
-  // through isExpanded), so reading a long story never
-  // dismisses it. The card carries touch-action: none (the
-  // stylesheet), so these handlers see the whole gesture.
+  //
+  // Iteration 22, from the owner's live use: the card is a
+  // genuinely movable element again. It follows the finger as
+  // the swipe builds (the list view's swipe never lost this;
+  // the deck's first gesture pass dropped it, and paging read
+  // as a jump cut), and on release past the threshold it is
+  // thrown the rest of the way off with the finger's own
+  // momentum; the incoming card is pulled in from the side it
+  // enters (the feed marks the direction on the new card). A
+  // short swipe settles back. While the card is expanded,
+  // vertical drags scroll the card's own content instead (the
+  // feed reports the state through isExpanded), so reading a
+  // long story never dismisses it; and a reader who keeps
+  // scrolling down on an unexpanded card, by wheel or by the
+  // upward drag that already expands, flows into the full
+  // story (onWheel below). The card carries touch-action: none
+  // and overscroll-behavior: none (the stylesheet), and an
+  // active drag preventDefaults its moves, so the browser
+  // never claims a card gesture for page scroll or pull to
+  // refresh. Text selection is suppressed on the card's own
+  // surface (the stylesheet's user-select, and preventDefault
+  // on the press and the double tap here), so a double tap
+  // saves without also painting the story's words; links and
+  // buttons are never part of a gesture and stay tappable.
   function attachDeckGestures(node, handlers) {
     if (!node || !handlers || !node.addEventListener) return function () {};
     var startX = null;
     var startY = null;
     var lastY = null;
     var lastTapAt = 0;
+    var axis = null; // "x" or "y", once the drag declares itself
+    var samples = []; // recent [time, x, y] for the throw's momentum
+    var thrown = false;
 
     function interactive(target) {
       var n = target;
@@ -1204,24 +1226,116 @@
       return false;
     }
 
+    function reducedMotion() {
+      return !!(
+        window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      );
+    }
+
+    function expanded() {
+      return !!(handlers.isExpanded && handlers.isExpanded());
+    }
+
+    function settle() {
+      node.classList.remove("deck-throwing");
+      node.classList.add("deck-settling");
+      node.style.transform = "";
+      node.style.opacity = "";
+      setTimeout(function () {
+        node.classList.remove("deck-settling");
+      }, 320);
+    }
+
+    // Finish the journey the finger started, then hand the
+    // gesture's meaning to the feed once the card is gone.
+    function throwOut(transform, done) {
+      if (reducedMotion()) {
+        if (done) done();
+        return;
+      }
+      thrown = true;
+      node.classList.add("deck-throwing");
+      requestAnimationFrame(function () {
+        node.style.transform = transform;
+        node.style.opacity = "0";
+      });
+      setTimeout(function () {
+        if (done) done();
+      }, 215);
+    }
+
+    function velocity() {
+      if (samples.length < 2) return { x: 0, y: 0 };
+      var first = samples[0];
+      var last = samples[samples.length - 1];
+      var dt = Math.max(1, last[0] - first[0]);
+      return {
+        x: (last[1] - first[1]) / dt,
+        y: (last[2] - first[2]) / dt,
+      };
+    }
+
     function onDown(e) {
       if (e.button != null && e.button !== 0) return;
       if (interactive(e.target)) return;
+      // The press itself never starts a text selection on the
+      // card's surface (iteration 22): a double tap is two of
+      // these, and the second one's default is what painted
+      // the words. Interactive children returned above, so
+      // links and buttons keep their own behavior whole.
+      if (e.cancelable) e.preventDefault();
       startX = e.clientX;
       startY = e.clientY;
       lastY = e.clientY;
+      axis = null;
+      thrown = false;
+      samples = [[Date.now(), e.clientX, e.clientY]];
+      node.classList.remove("deck-settling", "deck-throwing");
+      node.style.transform = "";
+      node.style.opacity = "";
     }
 
     function onMove(e) {
-      if (startX == null) return;
-      if (
-        handlers.isExpanded &&
-        handlers.isExpanded() &&
-        Math.abs(e.clientY - startY) > Math.abs(e.clientX - startX)
-      ) {
+      if (startX == null || thrown) return;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      samples.push([Date.now(), e.clientX, e.clientY]);
+      if (samples.length > 6) samples.shift();
+      if (!axis) {
+        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) return;
+        axis = Math.abs(dx) > Math.abs(dy) * 1.15 ? "x" : "y";
+        if (node.setPointerCapture && e.pointerId != null) {
+          try {
+            node.setPointerCapture(e.pointerId);
+          } catch (err) {
+            /* capture is an enhancement */
+          }
+        }
+      }
+      // An active card drag is the card's alone: the browser
+      // must not turn it into a page scroll or a pull to
+      // refresh midway (iteration 22, owner found defect).
+      if (e.cancelable) e.preventDefault();
+      if (axis === "y" && expanded()) {
         node.scrollTop -= e.clientY - lastY;
+        lastY = e.clientY;
+        return;
       }
       lastY = e.clientY;
+      if (reducedMotion()) return;
+      if (axis === "x") {
+        var tilt = Math.max(-3, Math.min(3, dx * 0.025));
+        node.style.transform =
+          "translateX(" + dx + "px) rotate(" + tilt + "deg)";
+      } else if (dy > 0) {
+        node.style.transform = "translateY(" + dy + "px)";
+      } else {
+        // Upward drags lean against the expansion rather than
+        // travelling with it: a third of the travel, so the
+        // card strains toward opening without leaving its place.
+        node.style.transform = "translateY(" + Math.round(dy * 0.32) + "px)";
+      }
     }
 
     function onUp(e) {
@@ -1229,45 +1343,85 @@
       var dx = e.clientX - startX;
       var dy = e.clientY - startY;
       startX = null;
+      if (thrown) return;
       var adx = Math.abs(dx);
       var ady = Math.abs(dy);
+      var v = velocity();
       if (adx < 12 && ady < 12) {
         var now = Date.now();
         if (now - lastTapAt < 320) {
           lastTapAt = 0;
+          if (e.cancelable) e.preventDefault();
           if (handlers.onDoubleTap) handlers.onDoubleTap();
         } else {
           lastTapAt = now;
         }
         return;
       }
-      if (adx >= 60 && adx > ady * 1.3) {
-        if (handlers.onNav) handlers.onNav(dx < 0 ? 1 : -1);
+      if (axis === "x" || (adx >= 56 && adx > ady * 1.3)) {
+        var flick = Math.abs(v.x) > 0.45 && adx >= 24;
+        if (adx >= 56 || flick) {
+          var dir = dx < 0 ? 1 : -1;
+          var out =
+            "translateX(" +
+            (dir === 1 ? -1 : 1) * (node.offsetWidth + 90) +
+            "px) rotate(" + (dir === 1 ? -3 : 3) + "deg)";
+          throwOut(out, function () {
+            if (handlers.onNav) handlers.onNav(dir);
+          });
+        } else {
+          settle();
+        }
         return;
       }
-      if (ady >= 60 && ady > adx * 1.3) {
-        if (handlers.isExpanded && handlers.isExpanded()) return;
-        if (dy < 0) {
-          if (handlers.onToggleExpand) handlers.onToggleExpand();
-        } else if (handlers.onDismiss) {
-          handlers.onDismiss();
+      if (ady >= 56 || (Math.abs(v.y) > 0.45 && ady >= 24)) {
+        if (expanded()) {
+          settle();
+          return;
         }
+        if (dy < 0) {
+          settle();
+          if (handlers.onToggleExpand) handlers.onToggleExpand();
+        } else {
+          throwOut("translateY(105%)", function () {
+            if (handlers.onDismiss) handlers.onDismiss();
+          });
+        }
+        return;
       }
+      settle();
     }
 
     function onCancel() {
       startX = null;
+      axis = null;
+      if (!thrown) settle();
+    }
+
+    // Keeping scrolling on an unexpanded card flows into the
+    // full story (iteration 22): a downward wheel over the card
+    // opens it instead of moving the page past it. Once open,
+    // the wheel scrolls the card's own content natively and
+    // this stands aside.
+    function onWheel(e) {
+      if (expanded()) return;
+      if (e.deltaY > 2) {
+        if (e.cancelable) e.preventDefault();
+        if (handlers.onToggleExpand) handlers.onToggleExpand();
+      }
     }
 
     node.addEventListener("pointerdown", onDown);
     node.addEventListener("pointermove", onMove);
     node.addEventListener("pointerup", onUp);
     node.addEventListener("pointercancel", onCancel);
+    node.addEventListener("wheel", onWheel, { passive: false });
     return function () {
       node.removeEventListener("pointerdown", onDown);
       node.removeEventListener("pointermove", onMove);
       node.removeEventListener("pointerup", onUp);
       node.removeEventListener("pointercancel", onCancel);
+      node.removeEventListener("wheel", onWheel);
     };
   }
 
@@ -1440,14 +1594,18 @@
       }
     }
 
-    // The card's foot (iteration 21, owner ruling): the lean
-    // spectrum of the story's rated sources, always visible at
-    // the bottom of the card, and the Sources button beside it.
-    // The spectrum is the at a glance bias read: the rated
-    // sources' Left, Center, and Right shares as one bar, the
-    // counts stated in words. Tapping either opens the Sources
-    // pop up with every source and its pill. No rated sources,
-    // no spectrum; the button still stands.
+    // The card's foot (iteration 21, owner ruling; iteration 22
+    // consistency fix): the lean spectrum of the story's rated
+    // sources, always visible at the bottom of the card, and the
+    // Sources button beside it. The spectrum is the at a glance
+    // bias read: the rated sources' Left, Center, and Right
+    // shares as one bar, the counts stated in words. Tapping
+    // either opens the Sources pop up with every source and its
+    // pill. The slot itself now renders on EVERY card
+    // (iteration 22): below the coverage threshold it carries
+    // one plain line in the same space, so the foot's shape
+    // never changes between stories and its absence never reads
+    // as breakage.
     function buildCardFoot() {
       var foot = el("div", "card-foot");
       var bl = BL();
@@ -1456,6 +1614,13 @@
           return link.source;
         });
         var cov = bl.coverage(opts.biasIndex, names);
+        if (!cov) {
+          var empty = el("span", "lean-bar lean-bar-empty");
+          empty.appendChild(
+            el("span", "lean-text", "Not enough rated sources yet")
+          );
+          foot.appendChild(empty);
+        }
         if (cov) {
           var lean = el("button", "lean-bar");
           lean.type = "button";

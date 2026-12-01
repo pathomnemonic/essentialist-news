@@ -1,49 +1,50 @@
 {
- "product": "Essentialist News",
- "generated_at": "2026-12-01T16:41:07.189627+00:00",
+ "product": "see PRODUCT_NAME in pipeline config",
+ "generated_at": "2026-12-01T05:00:00Z",
+ "fixture": true,
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 10612,
-   "events_published": 31,
-   "above_bar": 7
+   "raw_items": 412,
+   "events_published": 32,
+   "above_bar": 10
   },
   {
    "domain": "Science & Medicine",
-   "raw_items": 3714,
-   "events_published": 12,
-   "above_bar": 1
+   "raw_items": 286,
+   "events_published": 31,
+   "above_bar": 9
   },
   {
    "domain": "AI & Technology",
-   "raw_items": 5185,
-   "events_published": 30,
-   "above_bar": 4
-  },
-  {
-   "domain": "Macroeconomics",
-   "raw_items": 2394,
-   "events_published": 17,
-   "above_bar": 3
-  },
-  {
-   "domain": "Climate & Energy",
-   "raw_items": 1867,
-   "events_published": 20,
+   "raw_items": 354,
+   "events_published": 25,
    "above_bar": 5
   },
   {
+   "domain": "Macroeconomics",
+   "raw_items": 198,
+   "events_published": 24,
+   "above_bar": 7
+  },
+  {
+   "domain": "Climate & Energy",
+   "raw_items": 167,
+   "events_published": 28,
+   "above_bar": 9
+  },
+  {
    "domain": "Policy & Law",
-   "raw_items": 2141,
-   "events_published": 61,
-   "above_bar": 8
+   "raw_items": 143,
+   "events_published": 26,
+   "above_bar": 5
   }
  ],
  "totals": {
-  "raw_items": 26291,
-  "events_published": 110,
-  "above_bar": 17
+  "raw_items": 1560,
+  "events_published": 150,
+  "above_bar": 35
  },
  "score_bands": [
   {
@@ -59,37 +60,37 @@
   {
    "min": 2.0,
    "max": 3.0,
-   "count": 31
+   "count": 27
   },
   {
    "min": 3.0,
    "max": 4.0,
-   "count": 16
+   "count": 29
   },
   {
    "min": 4.0,
    "max": 5.0,
-   "count": 6
+   "count": 33
   },
   {
    "min": 5.0,
    "max": 6.0,
-   "count": 41
+   "count": 32
   },
   {
    "min": 6.0,
    "max": 7.0,
-   "count": 14
+   "count": 12
   },
   {
    "min": 7.0,
    "max": 8.0,
-   "count": 1
+   "count": 12
   },
   {
    "min": 8.0,
    "max": 9.0,
-   "count": 0
+   "count": 4
   },
   {
    "min": 9.0,
@@ -439,7 +440,7 @@
    "language": "en"
   },
   {
-   "name": "El Pa\u00eds (English)",
+   "name": "El País (English)",
    "domain": "Geopolitics",
    "language": "en"
   },
@@ -549,7 +550,7 @@
    "language": "bn"
   },
   {
-   "name": "\u010cT24",
+   "name": "ČT24",
    "domain": "Geopolitics",
    "language": "cs"
   },
@@ -604,7 +605,7 @@
    "language": "de"
   },
   {
-   "name": "S\u00fcddeutsche Zeitung",
+   "name": "Süddeutsche Zeitung",
    "domain": "Geopolitics",
    "language": "de"
   },
@@ -634,7 +635,7 @@
    "language": "es"
   },
   {
-   "name": "ABC (Espa\u00f1a)",
+   "name": "ABC (España)",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -649,12 +650,12 @@
    "language": "es"
   },
   {
-   "name": "Clar\u00edn",
+   "name": "Clarín",
    "domain": "Geopolitics",
    "language": "es"
   },
   {
-   "name": "Deutsche Welle (Espa\u00f1ol)",
+   "name": "Deutsche Welle (Español)",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -664,7 +665,7 @@
    "language": "es"
   },
   {
-   "name": "El Comercio (Per\u00fa)",
+   "name": "El Comercio (Perú)",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -679,12 +680,12 @@
    "language": "es"
   },
   {
-   "name": "El Nuevo D\u00eda",
+   "name": "El Nuevo Día",
    "domain": "Geopolitics",
    "language": "es"
   },
   {
-   "name": "El Pa\u00eds",
+   "name": "El País",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -709,7 +710,7 @@
    "language": "es"
   },
   {
-   "name": "La Naci\u00f3n",
+   "name": "La Nación",
    "domain": "Geopolitics",
    "language": "es"
   },
@@ -869,7 +870,7 @@
    "language": "pl"
   },
   {
-   "name": "RTP Not\u00edcias",
+   "name": "RTP Notícias",
    "domain": "Geopolitics",
    "language": "pt"
   },
@@ -879,7 +880,7 @@
    "language": "pt"
   },
   {
-   "name": "Deutsche Welle (Portugu\u00eas)",
+   "name": "Deutsche Welle (Português)",
    "domain": "Geopolitics",
    "language": "pt"
   },
@@ -889,12 +890,12 @@
    "language": "pt"
   },
   {
-   "name": "Correio da Manh\u00e3",
+   "name": "Correio da Manhã",
    "domain": "Geopolitics",
    "language": "pt"
   },
   {
-   "name": "Metr\u00f3poles",
+   "name": "Metrópoles",
    "domain": "Geopolitics",
    "language": "pt"
   },
@@ -929,17 +930,17 @@
    "language": "sv"
   },
   {
-   "name": "Anadolu Ajans\u0131",
+   "name": "Anadolu Ajansı",
    "domain": "Geopolitics",
    "language": "tr"
   },
   {
-   "name": "BBC T\u00fcrk\u00e7e",
+   "name": "BBC Türkçe",
    "domain": "Geopolitics",
    "language": "tr"
   },
   {
-   "name": "H\u00fcrriyet",
+   "name": "Hürriyet",
    "domain": "Geopolitics",
    "language": "tr"
   },
@@ -1089,17 +1090,17 @@
    "language": "de"
   },
   {
-   "name": "Expansi\u00f3n",
+   "name": "Expansión",
    "domain": "Macroeconomics",
    "language": "es"
   },
   {
-   "name": "Gesti\u00f3n",
+   "name": "Gestión",
    "domain": "Macroeconomics",
    "language": "es"
   },
   {
-   "name": "\u00c1mbito",
+   "name": "Ámbito",
    "domain": "Macroeconomics",
    "language": "es"
   },
@@ -1134,7 +1135,7 @@
    "language": "es"
   },
   {
-   "name": "Mongabay (Espa\u00f1ol)",
+   "name": "Mongabay (Español)",
    "domain": "Climate & Energy",
    "language": "es"
   },
@@ -1167,1226 +1168,16 @@
    "name": "Just Security",
    "domain": "Policy & Law",
    "language": "en"
-  },
-  {
-   "name": "Aftenposten",
-   "domain": "Geopolitics",
-   "language": "nb"
-  },
-  {
-   "name": "Antara News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Astana Times",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Atlantic",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Atlantic Council",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Balkan Insight",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Buenos Aires Times",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "BBC Africa",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "BBC Asia",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "BBC Europe",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "BBC Latin America",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "BBC Middle East",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "BBC UK",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "BBC US & Canada",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Cyprus Mail",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Daily Star (Bangladesh)",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Defense News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Der Standard",
-   "domain": "Geopolitics",
-   "language": "de"
-  },
-  {
-   "name": "Dagens Nyheter",
-   "domain": "Geopolitics",
-   "language": "sv"
-  },
-  {
-   "name": "The Economist The Americas",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Economist Asia",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Economist China",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Economist Europe",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Economist Middle East & Africa",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "ERR News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Eurasianet",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Foreign Affairs",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Google News: Geopolitics",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian Australia",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian UK News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian US News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Hindu (International)",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Hindustan Times",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Helsingin Sanomat",
-   "domain": "Geopolitics",
-   "language": "fi"
-  },
-  {
-   "name": "IRNA (English)",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Irrawaddy",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Jerusalem Post",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Kathmandu Post",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Korea Times",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "LSM (English)",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Malay Mail",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Mehr News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Middle East Monitor",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "NDTV News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The New Yorker (News)",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "NRC",
-   "domain": "Geopolitics",
-   "language": "nl"
-  },
-  {
-   "name": "NYT U.S.",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "NYT World",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "OC Media",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Politiken",
-   "domain": "Geopolitics",
-   "language": "da"
-  },
-  {
-   "name": "Premium Times",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Radio Free Europe/Radio Liberty",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "RT\u00c9 News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "R\u00daV",
-   "domain": "Geopolitics",
-   "language": "is"
-  },
-  {
-   "name": "SBS News",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Straits Times",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Stuff",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Taipei Times",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Times of Israel",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Times of Malta",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "The Express Tribune",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Ukrinform",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Vanguard (Nigeria)",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "VG",
-   "domain": "Geopolitics",
-   "language": "nb"
-  },
-  {
-   "name": "Voice of America",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Washington Post World",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "War on the Rocks",
-   "domain": "Geopolitics",
-   "language": "en"
-  },
-  {
-   "name": "Astronomy Magazine",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "BioPharma Dive",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "CDC Newsroom",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Cell",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Discover Magazine",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "EarthSky",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "The Economist Science & Technology",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "FDA Press Announcements",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Fierce Healthcare",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Genetic Engineering News",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Google News: Science & Medicine",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian Healthcare",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Healthcare Dive",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "KFF Health News",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "MedCity News",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Medical Xpress",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Nature Biotechnology",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Nature Medicine",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "NPR Health",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "NPR Science",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "NYT Well/Health",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "NYT Science",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Physics World",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "PNAS",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Popular Science",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Sci.News",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Scientific American",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Science News",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "ScienceDaily (Health & Medicine)",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Space.com",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "SpaceNews",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "STAT Health",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "The Lancet",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "Universe Today",
-   "domain": "Science & Medicine",
-   "language": "en"
-  },
-  {
-   "name": "9to5Mac",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Amazon Science",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Android Authority",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Android Police",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Apple Newsroom",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "AWS Machine Learning Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Cloudflare Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "CoinDesk",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Cointelegraph",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Computerworld",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Dark Reading",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "DataCenterDynamics",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "EE News",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Engadget",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Eurogamer",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Game Developer",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "GamesIndustry.biz",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "GitHub Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Google AI Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Google News: AI & Technology",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Hugging Face Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Import AI",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "InfoWorld",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Krebs on Security",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Kubernetes Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Light Reading",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "MacRumors",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Mobile World Live",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Microsoft Research",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Netflix Technology Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Network World",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "NVIDIA Developer Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "One Useful Thing",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Platformer",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "PYMNTS",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Rest of World",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Schneier on Security",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Semiconductor Engineering",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "SiliconANGLE",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Stack Overflow Blog",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Stratechery",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "TechRepublic",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "The Record",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "The New Stack",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Tom's Hardware",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "The Verge (AI)",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "XDA Developers",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "ZDNet (AI)",
-   "domain": "AI & Technology",
-   "language": "en"
-  },
-  {
-   "name": "Axios",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Bank of Canada",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Business Insider",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Calculated Risk",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "CNBC Economy",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Econbrowser",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "The Economist Leaders",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Federal Reserve Speeches",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "FT Companies",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "FT Global Economy",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "FT Markets",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "FT World",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "GAO Reports",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Google News: Macroeconomics",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian Money",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Investing.com",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Liberty Street Economics",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Marginal Revolution",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "MarketWatch Top Stories",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Moneycontrol",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "NYT Business",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "NYT Economy",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "OilPrice.com",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Project Syndicate",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "SEC Press Releases",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Seeking Alpha",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "SF Fed",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Washington Post Business",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "Wolf Street",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "WSJ Markets",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "WSJ World News",
-   "domain": "Macroeconomics",
-   "language": "en"
-  },
-  {
-   "name": "ACORE",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Carbon Herald",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "China Dialogue",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Clean Energy Group",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "DeSmog",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "The Economist Climate",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "EIA Today in Energy",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Electrek",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Energy-Storage.News",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "FT Energy",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Google News: Climate & Energy",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Green Car Reports",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian Climate Crisis",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian Energy Industry",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Hydrogen Central",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "InsideEVs",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "IPCC",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "NYT Climate",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Offshore Technology",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "POWER Magazine",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Power Technology",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "PV Tech",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Renewable Energy World",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Rigzone",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "RMI",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "World Nuclear News",
-   "domain": "Climate & Energy",
-   "language": "en"
-  },
-  {
-   "name": "Above the Law",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "ACLU",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "AEI",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "BBC Politics",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Economist Britain",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Economist United States",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "EFF",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "European Commission Press",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "European Parliament Press",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Federal Register",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Google News: Policy & Law",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian Law",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Guardian US Politics",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Human Rights Watch",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "ICIJ",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "ICJ",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Intercept",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Marshall Project",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Mother Jones",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "NYT Health",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "NYT Politics",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "NYT The Upshot",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "OCCRP",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Pew Research Center",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Politico Congress",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Politico Defense",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Reason",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Regulatory Review",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Roll Call",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Slate",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Tax Foundation",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Verfassungsblog",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "The Volokh Conspiracy",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Vox",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Washington Post National",
-   "domain": "Policy & Law",
-   "language": "en"
-  },
-  {
-   "name": "Washington Post Politics",
-   "domain": "Policy & Law",
-   "language": "en"
   }
  ],
  "funnel": {
-  "feeds_read": 456,
-  "items_read": 26291,
-  "items_after_dedup": 25830,
-  "events_grouped": 20349,
-  "candidates_eligible": 1031,
+  "feeds_read": 214,
+  "items_read": 1560,
+  "items_after_dedup": 1502,
+  "events_grouped": 1180,
+  "candidates_eligible": 236,
   "candidates_taken": 150,
-  "events_scored": 110,
-  "events_published": 110
+  "events_scored": 150,
+  "events_published": 150
  }
 }

@@ -1,0 +1,61 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-28",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-94",
+   "headline": "Border towns reopen a weekly market closed since the pandemic",
+   "consensus_summary": "Two border towns reopened their weekly cross border market for the first time since the pandemic, restoring a trade that supported hundreds of small traders on both sides.",
+   "summary_long": "Two border towns reopened their weekly cross border market for the first time since the pandemic. The market was the economic hinge of the area: farmers on one side, processors and traders on the other, and hundreds of small livelihoods built on the crossing. Its closure was a pandemic measure that outlasted the emergency by years because reopening required the two administrations to agree on inspections again. The first market day drew crowds from both sides, and the mayors used it to announce a joint application for a permanent crossing post.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Al Jazeera",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/border-market-aj",
+     "title": "Border towns reopen a weekly market closed since the pandemic",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/border-market-npr",
+     "title": "Border towns reopen a weekly market closed since the pandemic",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/border-market-aj",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-28T12:00:00Z",
+     "scale": 3.5,
+     "permanence": 3.5,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-08-28T12:00:00Z",
+   "item_count": 7
+  }
+ ]
+}

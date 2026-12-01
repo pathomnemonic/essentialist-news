@@ -1,0 +1,61 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-06-12",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-51",
+   "headline": "Messaging app tests disappearing messages as a default for group chats",
+   "consensus_summary": "A widely used messaging app began testing disappearing messages as the default in group chats, a change it said reflects how people already use the feature.",
+   "summary_long": "A widely used messaging app began testing disappearing messages as the default in group chats. The change would make messages vanish after a set period unless users turn the setting off, reversing the current default under which everything is kept. The company says it reflects how people already use the feature in one to one chats. Critics note that defaults are policy: most groups will keep whatever is set for them, which changes what can later be retrieved in disputes, journalism, and court cases, in both directions.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/disappearing-messages",
+     "title": "Messaging app tests disappearing messages as a default for group chats",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/messages-bbc",
+     "title": "Messaging app tests disappearing messages as a default for group chats",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/disappearing-messages",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-12T09:00:00Z",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-06-12T09:00:00Z",
+   "item_count": 7
+  }
+ ]
+}

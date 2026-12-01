@@ -101,6 +101,15 @@
 
   function filterEvents(events, criteria) {
     return events.filter(function (ev) {
+      // Side feed items (Local and Ideas, 2026-12-01) answer to
+      // their own Pro toggle, not to the main criteria: they only
+      // enter the event list at all when the reader turned their
+      // lane on, and their lane score is not the main composite,
+      // so the bar, the domains, and the timeframe (an essay's
+      // date is its publication, not its news window) must not
+      // silently remove what the toggle admitted. They join the
+      // reader's chosen order by their lane score.
+      if (ev.lane) return true;
       if (ev.composite < floorForEvent(criteria, ev)) return false;
       return inScope(ev, criteria);
     });
@@ -111,6 +120,10 @@
   // this number: the stories that happened and did not need the reader.
   function belowBarCount(events, criteria) {
     return events.filter(function (ev) {
+      // Lane items are never "below the bar": they are not main
+      // stories that fell short, and counting them would lie
+      // about the main filter's work.
+      if (ev.lane) return false;
       return ev.composite < floorForEvent(criteria, ev) && inScope(ev, criteria);
     }).length;
   }
@@ -146,6 +159,7 @@
     var lo = Math.max(0, floor - 1);
     var count = 0;
     (events || []).forEach(function (ev) {
+      if (ev.lane) return; // side items are never the reveal's band
       if (ev.composite >= lo && ev.composite < floor && inScope(ev, criteria))
         count += 1;
     });
@@ -1019,6 +1033,30 @@
     return "Story " + (index + 1) + " of " + count;
   }
 
+  // The bottom bar's counter (iteration 22, owner ruling): the
+  // bare fraction, no words. "11 / 14" reads at a glance, and
+  // the bar has no room for more. Index is clamped into the
+  // deck the way clampCardIndex clamps the deck itself, so the
+  // end of deck card reads as the last story's number.
+  function deckCounterText(index, count) {
+    if (!count || count < 1) return "";
+    var n = clampCardIndex(index, count);
+    return n + 1 + " / " + count;
+  }
+
+  // The zen focus fade's state machine (iteration 22, owner
+  // ruling), kept pure so the rule is testable apart from the
+  // DOM: interacting with the card (paging, expanding, saving
+  // from it) fades the furniture out; a tap anywhere outside
+  // the card, on a control included, brings it back. Nothing
+  // else changes the state, so the fade can never land mid tap
+  // on a control: the tap that restores is the tap itself.
+  function nextFocusState(state, event) {
+    if (event === "card") return "faded";
+    if (event === "outside") return "full";
+    return state;
+  }
+
   function formatCount(n) {
     return n.toLocaleString("en-US");
   }
@@ -1262,6 +1300,8 @@
     cardIndexForId: cardIndexForId,
     clampCardIndex: clampCardIndex,
     cardPositionText: cardPositionText,
+    deckCounterText: deckCounterText,
+    nextFocusState: nextFocusState,
     toggleDomain: toggleDomain,
     criteriaDomains: criteriaDomains,
     sortForFeed: sortForFeed,
