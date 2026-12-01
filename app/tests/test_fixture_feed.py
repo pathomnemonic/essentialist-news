@@ -23,7 +23,10 @@ def _events():
 
 def test_every_fixture_event_has_summary_long_and_primary_link():
     events = _events()
-    assert len(events) == 32
+    # 150 since the archive backfill (owner ruling, 2026-11-30):
+    # the original 32 showcase events plus 118 backfilled events
+    # reaching back about six months.
+    assert len(events) == 150
     for event in events:
         assert event["summary_long"].strip(), event["headline"]
         assert len(event["summary_long"]) > len(event["consensus_summary"])

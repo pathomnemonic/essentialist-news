@@ -1,0 +1,65 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-16",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-62",
+   "headline": "Legislature votes to raise the minimum wage over three years",
+   "consensus_summary": "The legislature voted to raise the minimum wage in three steps over three years, a compromise between unions that wanted a faster rise and employers that wanted none.",
+   "summary_long": "The legislature voted to raise the minimum wage in three steps over three years. The phased shape is the compromise: unions wanted a faster rise, employers wanted none, and the steps let both sides claim the schedule bends their way. Economists will argue about employment effects as they always do, though the recent literature on phased rises finds them modest. The first step lands next spring, and the later steps are indexed, which is the detail that decides whether the rise survives inflation or quietly evaporates.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "NPR",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/minimum-wage",
+     "title": "Legislature votes to raise the minimum wage over three years",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/minimum-wage-npr",
+     "title": "Legislature votes to raise the minimum wage over three years",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/minimum-wage-reuters",
+     "title": "Legislature votes to raise the minimum wage over three years",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/minimum-wage",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-16T13:00:00Z",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-07-16T13:00:00Z"
+  }
+ ]
+}

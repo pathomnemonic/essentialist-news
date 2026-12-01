@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-14",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-61",
+   "headline": "Two central banks agree a standing currency swap line",
+   "consensus_summary": "Two central banks made their emergency currency swap line permanent, a backstop that lets each lend the other's currency to its banks during market stress.",
+   "summary_long": "Two central banks made their emergency currency swap line permanent. Swap lines let one central bank lend another's currency to its own banks when markets seize, and they were among the tools that mattered most in past crises. Making the line standing rather than negotiated under pressure removes a step at exactly the moment steps are hardest to take. The amounts involved are small in calm times, which is the point: the line is insurance, and its value is that nobody has to ask for it in public.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5,
+   "pre_score": 5.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/swap-line-ft",
+     "title": "Two central banks agree a standing currency swap line",
+     "tier": 3
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/swap-line-bb",
+     "title": "Two central banks agree a standing currency swap line",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/swap-line-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-14T18:00:00Z",
+     "scale": 5.5,
+     "permanence": 5.5,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-07-14T18:00:00Z"
+  }
+ ]
+}

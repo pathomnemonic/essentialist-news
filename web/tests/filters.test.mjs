@@ -1294,12 +1294,15 @@ test("the funnel line states the latest run from the stats the file carries", ()
   // Against the shipped fixture stats, word for word. The counts
   // are the calibration leg's recalibrated run (2026-11-30):
   // 12 events at or above the bar, where the pre calibration
-  // fixture claimed 26.
+  // fixture claimed 26. The archive backfill (owner ruling,
+  // 2026-11-30) then deepened the fixture to six months: the stats
+  // now total the whole archive, 35 events at or above the bar of
+  // 150 scored.
   const stats = JSON.parse(
     readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
   assert.equal(
     Filters.funnelLine(stats),
-    "In the latest run, 1,560 items were read and 12 events " +
+    "In the latest run, 1,560 items were read and 35 events " +
       "scored at or above 5.5.");
   // Singular forms agree with their counts.
   assert.equal(
@@ -1364,13 +1367,15 @@ test("the completion run line states the run's scale from the stats", () => {
   // Against the shipped fixture stats, word for word: what the
   // run read, what it scored, and how much of that cleared the
   // default bar. This is the line that rides under "You are all
-  // caught up." so the filtering is visible at the finish.
+  // caught up." so the filtering is visible at the finish. The
+  // counts cover the whole fixture archive since the backfill
+  // (owner ruling, 2026-11-30): 150 events scored, 35 above the bar.
   const stats = JSON.parse(
     readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
   assert.equal(
     Filters.completionRunLine(stats),
-    "In the latest run, 1,560 items were read and 32 events " +
-      "were scored; 12 of them cleared the default bar of 5.5.");
+    "In the latest run, 1,560 items were read and 150 events " +
+      "were scored; 35 of them cleared the default bar of 5.5.");
   // Singular forms agree with their counts.
   assert.equal(
     Filters.completionRunLine({

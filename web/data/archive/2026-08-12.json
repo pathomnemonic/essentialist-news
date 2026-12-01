@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-12",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-99",
+   "headline": "Social platform tests a chronological feed as the default",
+   "consensus_summary": "A large social platform began testing a chronological feed as the default for new accounts, reversing a decade of algorithmic ordering for that group.",
+   "summary_long": "A large social platform began testing a chronological feed as the default for new accounts. For a decade the industry moved the other way, ordering posts by predicted interest, so the test reads as a response to regulators and to users who say they cannot tell why they see what they see. Defaults are where platforms keep their real opinions, since most users never change them. The test is limited and the company has not promised to keep it, but even running it concedes the argument that ranking is a choice with public consequences, not a law of nature.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5,
+   "pre_score": 2.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/chronological-feed",
+     "title": "Social platform tests a chronological feed as the default",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/chronological-feed-guardian",
+     "title": "Social platform tests a chronological feed as the default",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/chronological-feed",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-12T10:00:00Z",
+     "scale": 3.0,
+     "permanence": 2.0,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-08-12T10:00:00Z"
+  }
+ ]
+}

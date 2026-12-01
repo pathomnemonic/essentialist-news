@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-30",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-119",
+   "headline": "Unemployment falls to its lowest in a decade in a large economy",
+   "consensus_summary": "Unemployment in a large economy fell to its lowest rate in a decade, with the strongest gains in the regions that had recovered slowest from the last downturn.",
+   "summary_long": "Unemployment in a large economy fell to its lowest rate in a decade. The strongest gains came in the regions that recovered slowest from the last downturn, which economists note is the usual pattern late in an expansion, when employers finally hire in the places they passed over first. A low rate is not the whole story: wage growth and the share of working age people in work at all tell the rest, and both improved more slowly. Still, a decade low is a milestone for the workers it counts, whatever the qualifications.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 2.5,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/unemployment-bb",
+     "title": "Unemployment falls to its lowest in a decade in a large economy",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/unemployment-reuters",
+     "title": "Unemployment falls to its lowest in a decade in a large economy",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/unemployment-bb",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-30T13:00:00Z",
+     "scale": 3.5,
+     "permanence": 2.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-08-30T13:00:00Z"
+  }
+ ]
+}

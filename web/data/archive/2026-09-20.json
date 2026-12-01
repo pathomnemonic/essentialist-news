@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-09-20",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-113",
+   "headline": "Postal banks merge into a single public bank",
+   "consensus_summary": "The country's postal banks merged into a single public bank, keeping branches in every town while combining their back offices and payment systems.",
+   "summary_long": "The country's postal banks merged into a single public bank. Postal banking survives because post offices are everywhere banks are not, and the merged bank keeps a branch in every town while combining the back offices and payment systems that made the regional banks expensive to run. Mergers of public banks are usually where branch closures hide, so the commitment to keep every branch is written into the merger law for five years. The new bank starts as one of the country's largest by customers and smallest by lending, a combination its charter is meant to preserve.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 5.0,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 1,
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/postal-bank-ft",
+     "title": "Postal banks merge into a single public bank",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/postal-bank-reuters",
+     "title": "Postal banks merge into a single public bank",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/postal-bank-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-09-20T15:00:00Z",
+     "scale": 4.0,
+     "permanence": 5.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-09-20T15:00:00Z"
+  }
+ ]
+}

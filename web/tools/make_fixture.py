@@ -11,7 +11,12 @@ pipeline's synthesis contract emits,
 trust fields on every event (outlet and lineage counts, single source
 and early developing flags), score history on every event (two entries
 on the Phase III readout, whose judgment moved as the story developed),
-and one extractive-summary event. Dates are
+and one extractive-summary event. Behind those 32 sits the archive
+backfill (owner ruling, 2026-11-30: the archive needed more depth):
+118 further invented events reaching back about six months, scored
+more sparsely than the recent window, only three of them at 8.0 and
+none above it, so the Archive page and the all time views rest on a
+long, mostly quiet record. Dates are
 relative to generation time so the timeframe filters always have
 something to show. All content is invented fixture data: outlet names
 are illustrative and every URL is on fixture.example. The script also
@@ -847,6 +852,2181 @@ SUMMARY_LONG = {
 }
 
 
+# --- Archive backfill ---------------------------------------------------
+# Owner ruling, 2026-11-30: the archive needed backfilling beyond the
+# six weeks the showcase window covers. These 118 invented events run
+# from about six months ago up to where the window above begins (its
+# oldest event sits 40 days back; the backfill starts at 42). Same
+# tuple shape as EVENTS. The scoring runs sparser than the recent
+# window on purpose: 23 of the 118 clear the 5.5 bar, three reach 8.0,
+# and none goes above 8.0, because a long archive in which most days
+# are quiet is the record the calibration promises. The existing 32
+# events keep their ids (fixture-01 to fixture-32); backfill events
+# are appended after them in main(), so their ids follow on.
+BACKFILL_EVENTS = [
+    # --- About six months ago -------------------------------------------
+    ("Nations sign the first binding treaty banning autonomous weapons",
+     "More than sixty states signed a treaty banning weapons that select "
+     "and engage targets without human control, the first binding "
+     "international agreement on autonomous weapons, with verification "
+     "inspections to begin next year.",
+     [{"type": "fact",
+       "text": "One outlet counts 64 signatories; the depositary's "
+               "published list names 61 states."}],
+     8.0, 8.0, ["Geopolitics"], 24 * 181 + 10,
+     [("Reuters", "autonomy-treaty"), ("BBC News", "autonomy-treaty-bbc"),
+      ("Al Jazeera", "autonomy-treaty-aj"),
+      ("The Guardian", "autonomy-treaty-guardian")],
+     None, "llm", None),
+    ("First recipient of a gene-edited pig kidney leaves hospital well",
+     "The first person to receive a kidney from a gene-edited pig left "
+     "hospital two months after the transplant, with the organ "
+     "functioning and no sign of rejection, in a milestone for "
+     "cross-species transplantation.",
+     None, 7.0, 8.0, ["Science & Medicine"], 24 * 178 + 6,
+     [("Nature", "pig-kidney-nature"), ("STAT", "pig-kidney-stat"),
+      ("BBC News", "pig-kidney-bbc")],
+     None, "llm", None),
+    ("Euro area ministers agree a shared deposit insurance scheme",
+     "Finance ministers of the euro area agreed to pool deposit "
+     "insurance across the bloc, completing a banking union project "
+     "debated for over a decade and meant to stop bank runs from "
+     "following national borders.",
+     None, 6.5, 5.5, ["Macroeconomics"], 24 * 175 + 14,
+     [("Financial Times", "deposit-insurance-ft"),
+      ("Reuters", "deposit-insurance-reuters"),
+      ("Bloomberg", "deposit-insurance-bb")],
+     None, "llm", None),
+    ("North Sea wind auction clears at the lowest prices yet recorded",
+     "An auction for offshore wind sites in the North Sea cleared at "
+     "record low prices, with developers bidding down support payments "
+     "as turbine costs fall and supply chains mature.",
+     None, 5.5, 5.5, ["Climate & Energy"], 24 * 172 + 9,
+     [("The Guardian", "wind-auction"), ("Bloomberg", "wind-auction-bb")],
+     None, "llm", None),
+    ("Supreme court upholds the right to repair law against industry challenge",
+     "The supreme court upheld a law requiring manufacturers to sell "
+     "parts and manuals for the products they make, rejecting an "
+     "industry challenge and settling the law's future after three "
+     "years of litigation.",
+     None, 6.0, 5.0, ["Policy & Law"], 24 * 169 + 16,
+     [("Reuters", "repair-law-reuters"), ("The Guardian", "repair-law"),
+      ("NPR", "repair-law-npr")],
+     None, "llm", None),
+    ("Two states reopen their shared embassy after a six year closure",
+     "Two neighboring states reopened their embassies in each other's "
+     "capitals after a six year closure, restoring direct diplomatic "
+     "channels that had been cut during a dispute over fishing rights.",
+     None, 5.0, 5.0, ["Geopolitics"], 24 * 167 + 8,
+     [("BBC News", "embassy-reopens"), ("Al Jazeera", "embassy-reopens-aj")],
+     None, "llm", None),
+    ("Browser makers agree to phase out third party tracking cookies by 2028",
+     "The makers of the major web browsers agreed a shared timetable to "
+     "end third party tracking cookies by 2028, closing a practice the "
+     "advertising industry has relied on for two decades.",
+     None, 5.5, 4.5, ["AI & Technology"], 24 * 165 + 11,
+     [("Ars Technica", "cookie-phaseout"), ("Reuters", "cookie-reuters")],
+     None, "llm", None),
+    ("Large trial finds vitamin D supplements do not prevent fractures",
+     "A trial of more than twenty thousand adults found that vitamin D "
+     "supplements did not reduce fractures in generally healthy people, "
+     "adding weight to guidance that routine supplementation is "
+     "unnecessary for most.",
+     None, 4.5, 5.5, ["Science & Medicine"], 24 * 163 + 15,
+     [("Nature", "vitamin-d-trial"), ("STAT", "vitamin-d-stat")],
+     None, "llm", None),
+    ("Regional development bank raises its lending ceiling by a fifth",
+     "A regional development bank raised its lending ceiling by twenty "
+     "percent, freeing funds for infrastructure loans its governors "
+     "said would go mainly to water and power projects.",
+     None, 5.0, 4.0, ["Macroeconomics"], 24 * 161 + 7,
+     [("Financial Times", "dev-bank-ceiling"),
+      ("Reuters", "dev-bank-reuters")],
+     None, "llm", None),
+    ("Transit agency takes delivery of its last diesel bus",
+     "A metropolitan transit agency took delivery of its final diesel "
+     "bus, completing a fleet plan under which every replacement from "
+     "now on will be electric or hydrogen powered.",
+     None, 4.5, 4.5, ["Climate & Energy"], 24 * 159 + 13,
+     [("The Guardian", "last-diesel-bus"), ("NPR", "diesel-bus-npr")],
+     None, "llm", None),
+    ("Parliament requires plain language in all public contracts",
+     "Parliament passed a law requiring public contracts to be written "
+     "in plain language, with a readability standard agencies must meet "
+     "before a contract can be signed.",
+     None, 4.0, 5.0, ["Policy & Law"], 24 * 158 + 10,
+     [("The Guardian", "plain-language-law"),
+      ("Reuters", "plain-language-reuters")],
+     None, "llm", None),
+    ("Island nation signs a fishing access deal with its former colonial power",
+     "An island nation signed a five year fishing access agreement with "
+     "its former colonial power, settling fees and quotas that had been "
+     "disputed since independence.",
+     None, 4.5, 3.5, ["Geopolitics"], 24 * 156 + 5,
+     [("Al Jazeera", "fishing-deal-aj"), ("BBC News", "fishing-deal-bbc")],
+     None, "llm", None),
+    ("University consortium releases an open archive of historical newspapers",
+     "A consortium of universities released a searchable open archive of "
+     "historical newspapers spanning two centuries, digitized from "
+     "collections that were previously available only on microfilm.",
+     None, 4.0, 4.0, ["AI & Technology"], 24 * 155 + 17,
+     [("Ars Technica", "newspaper-archive"), ("NPR", "newspaper-npr")],
+     None, "llm", None),
+    ("Study finds microplastic particles in most bottled water samples",
+     "Researchers found microplastic particles in the large majority of "
+     "bottled water samples they tested, at levels they described as "
+     "low, with the health significance still unknown.",
+     [{"type": "interpretation",
+       "text": "Coverage differs on the takeaway: some outlets stress "
+               "that particles were found almost everywhere; the "
+               "researchers stress that no harm at these levels has "
+               "been shown."}],
+     3.5, 4.5, ["Science & Medicine"], 24 * 154 + 12,
+     [("Science", "microplastics-study"), ("The Guardian", "microplastics")],
+     None, "llm", None),
+    ("Grain prices ease after a larger than expected harvest forecast",
+     "Global grain prices eased after forecasters raised their harvest "
+     "estimates for the coming season, citing good rains across two of "
+     "the largest exporting regions.",
+     None, 4.0, 3.0, ["Macroeconomics"], 24 * 183 + 9,
+     [("Reuters", "grain-prices-reuters"), ("Bloomberg", "grain-prices-bb")],
+     None, "extractive", None),
+    ("Town completes its switch to warm spectrum street lighting",
+     "A town completed a three year programme replacing its streetlights "
+     "with warm spectrum lamps, which its council said cut light "
+     "pollution and energy use at the same time.",
+     None, 3.5, 3.5, ["Climate & Energy"], 24 * 180 + 19,
+     [("The Guardian", "street-lighting"), ("NPR", "street-lighting-npr")],
+     None, "llm", None),
+    ("Court dismisses a challenge to the new lobbying register",
+     "A court dismissed a challenge to the new lobbying register, "
+     "ruling that disclosure requirements for paid advocates do not "
+     "breach free expression protections.",
+     None, 3.0, 4.0, ["Policy & Law"], 24 * 177 + 8,
+     [("Reuters", "lobbying-register"), ("Associated Press", "lobbying-ap")],
+     None, "llm", None),
+    ("Leaders agree to hold a summit on regional water sharing next spring",
+     "Leaders of four states sharing a river basin agreed to meet next "
+     "spring for a summit on water sharing, their first such meeting in "
+     "seven years.",
+     None, 3.5, 2.5, ["Geopolitics"], 24 * 174 + 14,
+     [("Al Jazeera", "water-summit-aj"), ("Associated Press", "water-summit-ap")],
+     None, "llm", None),
+    ("Messaging app tests disappearing messages as a default for group chats",
+     "A widely used messaging app began testing disappearing messages as "
+     "the default in group chats, a change it said reflects how people "
+     "already use the feature.",
+     None, 3.0, 3.0, ["AI & Technology"], 24 * 171 + 20,
+     [("Ars Technica", "disappearing-messages"), ("BBC News", "messages-bbc")],
+     None, "llm", None),
+    ("Researchers publish the genome of an endangered frog species",
+     "Researchers published the full genome of an endangered frog "
+     "species, a reference they said will help breeding programmes "
+     "avoid inbreeding in the remaining population.",
+     None, 2.5, 3.5, ["Science & Medicine"], 24 * 168 + 6,
+     [("Science", "frog-genome"), ("Nature", "frog-genome-nature")],
+     None, "llm", None),
+    ("Central bank holds rates steady for a third consecutive meeting",
+     "The central bank held its benchmark rate steady for a third "
+     "meeting, saying inflation is easing slowly and that it wants more "
+     "evidence before moving in either direction.",
+     None, 3.0, 2.0, ["Macroeconomics"], 24 * 166 + 15,
+     [("Bloomberg", "rates-held-bb"), ("Reuters", "rates-held-reuters")],
+     None, "llm", None),
+    ("Utility reports a small fall in household energy use",
+     "A large utility reported that household energy use fell slightly "
+     "last year, a decline it attributed to milder weather and more "
+     "efficient appliances.",
+     None, 2.5, 2.5, ["Climate & Energy"], 24 * 162 + 11,
+     [("Bloomberg", "energy-use-bb"), ("The Guardian", "energy-use")],
+     None, "llm", None),
+    ("Council votes to rename a square after a former mayor",
+     "A city council voted to rename a central square after a former "
+     "mayor, ending a local debate that had run, on and off, for most "
+     "of a decade.",
+     None, 2.0, 3.0, ["Policy & Law"], 24 * 160 + 9,
+     [("NPR", "square-rename-npr"), ("The Guardian", "square-rename")],
+     None, "llm", None),
+    ("Astronomers expect a bright meteor shower this weekend",
+     "Astronomers say a meteor shower peaking this weekend could be the "
+     "brightest in several years if skies are clear, as the Earth "
+     "passes through a dense part of the comet's trail.",
+     None, 2.5, 1.5, ["Science & Medicine"], 24 * 157 + 18,
+     [("Sky & Telescope", "meteor-shower")],
+     None, "llm", None),
+    # --- About five months ago ------------------------------------------
+    ("Two states sign a peace agreement ending a twelve year border conflict",
+     "Two states signed a peace agreement ending a border conflict that "
+     "has flared on and off for twelve years, withdrawing heavy weapons "
+     "from the frontier and reopening two crossings.",
+     [{"type": "framing",
+       "text": "Most coverage leads on the signing ceremony; regional "
+               "outlets stress that the hardest clause, on water from "
+               "the shared river, was deferred to a later protocol."}],
+     7.5, 6.5, ["Geopolitics"], 24 * 150 + 10,
+     [("Reuters", "peace-agreement-reuters"), ("BBC News", "peace-agreement-bbc"),
+      ("Al Jazeera", "peace-agreement-aj")],
+     None, "llm", None),
+    ("Last coal plant in a major economy closes ahead of schedule",
+     "A major economy closed its last coal fired power station two "
+     "years ahead of its own deadline, ending a century and a half of "
+     "coal power in the country that built the first such plant.",
+     None, 7.0, 7.0, ["Climate & Energy", "Geopolitics"], 24 * 147 + 8,
+     [("The Guardian", "last-coal-plant"), ("Reuters", "last-coal-reuters"),
+      ("BBC News", "last-coal-bbc")],
+     None, "llm", None),
+    ("Universal flu vaccine passes its first large efficacy trial",
+     "A vaccine designed to protect against all influenza strains passed "
+     "its first large efficacy trial, cutting confirmed flu cases by "
+     "more than half across two seasons and several circulating strains.",
+     None, 6.5, 6.5, ["Science & Medicine"], 24 * 144 + 13,
+     [("Nature", "flu-vaccine-nature"), ("STAT", "flu-vaccine-stat"),
+      ("Reuters", "flu-vaccine-reuters")],
+     None, "llm", None),
+    ("Regulators on three continents adopt shared rules for AI model audits",
+     "Regulators on three continents adopted a shared framework for "
+     "auditing large AI models, agreeing common tests for safety and "
+     "bias that audited firms can run once and report everywhere.",
+     None, 6.0, 6.0, ["AI & Technology"], 24 * 141 + 16,
+     [("Ars Technica", "ai-audits"), ("Bloomberg", "ai-audits-bb"),
+      ("Reuters", "ai-audits-reuters")],
+     None, "llm", None),
+    ("Two central banks agree a standing currency swap line",
+     "Two central banks made their emergency currency swap line "
+     "permanent, a backstop that lets each lend the other's currency to "
+     "its banks during market stress.",
+     None, 5.5, 5.5, ["Macroeconomics"], 24 * 139 + 7,
+     [("Financial Times", "swap-line-ft"), ("Bloomberg", "swap-line-bb")],
+     None, "llm", None),
+    ("Legislature votes to raise the minimum wage over three years",
+     "The legislature voted to raise the minimum wage in three steps "
+     "over three years, a compromise between unions that wanted a "
+     "faster rise and employers that wanted none.",
+     None, 5.0, 5.0, ["Policy & Law"], 24 * 137 + 12,
+     [("The Guardian", "minimum-wage"), ("NPR", "minimum-wage-npr"),
+      ("Reuters", "minimum-wage-reuters")],
+     None, "llm", None),
+    ("Regional bloc admits a new observer state",
+     "A regional bloc admitted a new observer state, a status that "
+     "carries no vote but opens the door to trade talks the observer "
+     "has sought for years.",
+     None, 5.0, 5.0, ["Geopolitics"], 24 * 135 + 9,
+     [("Al Jazeera", "observer-state-aj"), ("Associated Press", "observer-ap")],
+     None, "llm", None),
+    ("Blood test for early Alzheimer's clears its validation study",
+     "A blood test for early Alzheimer's disease cleared a large "
+     "validation study, matching far more expensive brain scans closely "
+     "enough that regulators are expected to consider approval this year.",
+     None, 5.0, 5.0, ["Science & Medicine"], 24 * 133 + 15,
+     [("STAT", "alz-blood-test-stat"), ("Nature", "alz-blood-test-nature")],
+     None, "llm", None),
+    ("Insurers publish the first standard for climate risk disclosure",
+     "A group of large insurers published the first shared standard for "
+     "disclosing climate risk in their portfolios, giving investors a "
+     "common way to compare exposure.",
+     None, 4.5, 5.5, ["Climate & Energy"], 24 * 131 + 6,
+     [("Bloomberg", "climate-disclosure-bb"),
+      ("Financial Times", "climate-disclosure-ft")],
+     None, "llm", None),
+    ("Open speech model released for forty low resource languages",
+     "Researchers released an open speech recognition model covering "
+     "forty languages that commercial systems largely ignore, trained "
+     "on radio archives donated by public broadcasters.",
+     None, 4.5, 4.5, ["AI & Technology"], 24 * 129 + 11,
+     [("Ars Technica", "speech-model"), ("The Guardian", "speech-model-guardian")],
+     None, "llm", None),
+    ("Housing starts rise for a second consecutive quarter",
+     "Housing starts rose for a second quarter in a row, the first back "
+     "to back increase in four years, driven by apartment building in "
+     "the largest cities.",
+     None, 4.0, 5.0, ["Macroeconomics"], 24 * 127 + 14,
+     [("Bloomberg", "housing-starts-bb"), ("Reuters", "housing-starts-reuters")],
+     None, "llm", None),
+    ("City council bans single use plastics at municipal venues",
+     "A city council voted to ban single use plastics at all municipal "
+     "venues, from stadiums to libraries, with vendors given a year to "
+     "switch suppliers.",
+     None, 4.5, 3.5, ["Policy & Law"], 24 * 126 + 9,
+     [("NPR", "plastics-ban-npr"), ("The Guardian", "plastics-ban")],
+     None, "llm", None),
+    ("Navies agree a code for unplanned encounters at sea",
+     "Navies of nine states agreed a code of conduct for unplanned "
+     "encounters at sea, setting distances and signals meant to keep "
+     "chance meetings from becoming incidents.",
+     None, 4.0, 4.0, ["Geopolitics"], 24 * 125 + 17,
+     [("Reuters", "naval-code-reuters"), ("Associated Press", "naval-code-ap")],
+     None, "llm", None),
+    ("Trial finds a cheap blood pressure drug works as well as a newer one",
+     "A head to head trial found that a decades old blood pressure drug "
+     "costing pennies works as well as a newer patented alternative for "
+     "most patients.",
+     None, 3.5, 4.5, ["Science & Medicine"], 24 * 124 + 8,
+     [("STAT", "bp-drug-stat"), ("Science", "bp-drug-science")],
+     None, "llm", None),
+    ("Farmers begin planting a drought tolerant maize variety at scale",
+     "Farmers across a dry region began planting a drought tolerant "
+     "maize variety at scale for the first time, after two seasons of "
+     "small trials held yields through poor rains.",
+     None, 3.5, 3.5, ["Climate & Energy"], 24 * 152 + 13,
+     [("Al Jazeera", "maize-aj"), ("The Guardian", "maize-guardian")],
+     None, "llm", None),
+    ("Library network finishes digitizing its newspaper archive back to 1900",
+     "A national library network finished digitizing its newspaper "
+     "archive back to 1900, putting more than ten million pages online "
+     "and free to search.",
+     None, 3.0, 4.0, ["AI & Technology"], 24 * 149 + 10,
+     [("NPR", "library-archive-npr"), ("Ars Technica", "library-archive")],
+     None, "llm", None),
+    ("Remittances to low income countries rise slightly",
+     "Money sent home by migrant workers rose slightly last year, "
+     "defying forecasts of a fall, with the largest increases on "
+     "corridors into South Asia and East Africa.",
+     None, 3.5, 2.5, ["Macroeconomics"], 24 * 146 + 16,
+     [("Financial Times", "remittances-ft"), ("Reuters", "remittances-reuters")],
+     None, "llm", None),
+    ("Court rules officials cannot block critics on public accounts",
+     "A court ruled that public officials who use social accounts for "
+     "official business cannot block critics, treating the accounts as "
+     "public forums under free expression law.",
+     None, 3.0, 3.0, ["Policy & Law"], 24 * 143 + 7,
+     [("Associated Press", "blocking-ruling-ap"),
+      ("The Guardian", "blocking-ruling")],
+     None, "llm", None),
+    ("Direct flights resume between two capitals after a long suspension",
+     "Direct flights resumed between two capitals for the first time in "
+     "nine years, after the states restored the air services agreement "
+     "suspended during their dispute.",
+     None, 2.5, 3.5, ["Geopolitics"], 24 * 140 + 12,
+     [("BBC News", "flights-resume-bbc"), ("Al Jazeera", "flights-resume-aj")],
+     None, "llm", None),
+    ("Study suggests regular napping may aid memory in older adults",
+     "A study of older adults found that regular short naps were "
+     "associated with better memory scores, an observational result the "
+     "authors said needs a controlled trial to confirm.",
+     None, 3.0, 2.0, ["Science & Medicine"], 24 * 138 + 15,
+     [("Science", "napping-study"), ("NPR", "napping-npr")],
+     None, "llm", None),
+    ("Beach cleanup removes a record weight of plastic in a single day",
+     "Volunteers removed a record weight of plastic from beaches in a "
+     "single coordinated day, most of it fishing gear and bottles "
+     "washed in over the winter.",
+     None, 2.5, 2.5, ["Climate & Energy"], 24 * 136 + 9,
+     [("The Guardian", "beach-cleanup"), ("BBC News", "beach-cleanup-bbc")],
+     None, "extractive", None),
+    ("Game studio places its classic catalogue in the public domain",
+     "A game studio placed its classic catalogue in the public domain "
+     "on its fortieth anniversary, releasing the source code for "
+     "archivists and players to preserve.",
+     None, 2.0, 3.0, ["AI & Technology"], 24 * 134 + 18,
+     [("Ars Technica", "game-catalogue"), ("NPR", "game-catalogue-npr")],
+     None, "llm", None),
+    ("Stock index closes at a record for the third time this month",
+     "The main stock index closed at a record high for the third time "
+     "this month, extending a run driven by bank and energy shares.",
+     None, 2.5, 1.5, ["Macroeconomics"], 24 * 130 + 11,
+     [("Bloomberg", "index-record-bb"), ("Financial Times", "index-record-ft")],
+     None, "llm", None),
+    ("Town adopts a four day week for its own offices",
+     "A town council adopted a four day week for its own staff, saying "
+     "a trial period kept services running while cutting overtime costs.",
+     None, 2.0, 2.0, ["Policy & Law"], 24 * 128 + 8,
+     [("NPR", "four-day-week-npr"), ("BBC News", "four-day-week-bbc")],
+     None, "llm", None),
+    # --- About four months ago ------------------------------------------
+    ("World health body declares guinea worm disease eradicated",
+     "The world health body declared guinea worm disease eradicated, "
+     "only the second human disease ever wiped out, after three years "
+     "with no confirmed cases anywhere.",
+     [{"type": "fact",
+       "text": "Coverage agrees on the declaration; outlets differ on "
+               "the count of final cases, with one reporting three "
+               "suspected cases still under review at the announcement."}],
+     8.0, 8.0, ["Science & Medicine"], 24 * 120 + 9,
+     [("BBC News", "guinea-worm-bbc"), ("Reuters", "guinea-worm-reuters"),
+      ("STAT", "guinea-worm-stat"), ("The Guardian", "guinea-worm-guardian")],
+     None, "llm", None),
+    ("Nuclear states agree to resume on site weapons inspections",
+     "The major nuclear states agreed to resume on site inspections of "
+     "each other's arsenals after a four year suspension, restoring the "
+     "verification at the heart of their arms control treaty.",
+     None, 7.0, 7.0, ["Geopolitics"], 24 * 117 + 14,
+     [("Reuters", "inspections-reuters"), ("Associated Press", "inspections-ap"),
+      ("BBC News", "inspections-bbc")],
+     None, "llm", None),
+    ("Countries agree a global levy on shipping emissions",
+     "Maritime nations agreed the first global levy on shipping "
+     "emissions, charging large vessels per tonne of carbon and "
+     "directing the revenue to greener fuels and port upgrades.",
+     None, 6.5, 5.5, ["Climate & Energy"], 24 * 114 + 11,
+     [("The Guardian", "shipping-levy"), ("Reuters", "shipping-levy-reuters"),
+      ("Bloomberg", "shipping-levy-bb")],
+     None, "llm", None),
+    ("Appeals court rules AI generated works cannot be copyrighted",
+     "An appeals court ruled that works generated entirely by AI cannot "
+     "be copyrighted, while leaving protection in place for works with "
+     "substantial human authorship.",
+     None, 6.0, 5.0, ["Policy & Law", "AI & Technology"], 24 * 111 + 16,
+     [("Ars Technica", "ai-copyright"), ("Reuters", "ai-copyright-reuters"),
+      ("The Guardian", "ai-copyright-guardian")],
+     None, "llm", None),
+    ("Development banks agree to forgive a tranche of climate debt",
+     "A group of development banks agreed to forgive a tranche of debt "
+     "for states hit by climate disasters, the first time forgiveness "
+     "rather than rescheduling was offered at this scale.",
+     None, 5.5, 5.5, ["Macroeconomics"], 24 * 109 + 8,
+     [("Financial Times", "climate-debt-ft"), ("Al Jazeera", "climate-debt-aj")],
+     None, "llm", None),
+    ("New dengue vaccine shows strong results in adolescents",
+     "A new dengue vaccine showed strong protection in a trial of "
+     "adolescents in endemic countries, where the mosquito borne "
+     "disease hospitalizes hundreds of thousands each year.",
+     None, 5.0, 5.0, ["Science & Medicine"], 24 * 107 + 13,
+     [("Nature", "dengue-vaccine-nature"), ("STAT", "dengue-vaccine-stat")],
+     None, "llm", None),
+    ("Chipmaker announces a fabrication plant powered entirely by geothermal energy",
+     "A chipmaker announced it will build its next fabrication plant "
+     "beside a geothermal field, running the energy hungry facility "
+     "entirely on geothermal power.",
+     None, 4.5, 5.5, ["AI & Technology"], 24 * 105 + 7,
+     [("Ars Technica", "geothermal-fab"), ("Bloomberg", "geothermal-fab-bb")],
+     None, "llm", None),
+    ("States agree a convention to protect undersea cables",
+     "Coastal states agreed a convention to protect undersea cables, "
+     "setting rules for repair access and penalties for deliberate "
+     "damage to the lines that carry most intercontinental data.",
+     None, 5.0, 5.0, ["Geopolitics"], 24 * 103 + 15,
+     [("Reuters", "cable-convention-reuters"), ("BBC News", "cable-convention-bbc"),
+      ("Associated Press", "cable-convention-ap")],
+     None, "llm", 2),
+    ("River basin states agree drought year water sharing rules",
+     "States sharing a major river basin agreed rules for dividing "
+     "water in drought years, replacing ad hoc emergency deals that had "
+     "repeatedly broken down.",
+     None, 4.5, 4.5, ["Climate & Energy"], 24 * 101 + 10,
+     [("Al Jazeera", "drought-rules-aj"), ("Reuters", "drought-rules-reuters")],
+     None, "llm", None),
+    ("Parliament votes to lower the voting age to sixteen",
+     "Parliament voted to lower the voting age to sixteen for national "
+     "elections, a change supporters said matches the age at which "
+     "citizens can work and pay taxes.",
+     None, 4.0, 5.0, ["Policy & Law"], 24 * 99 + 12,
+     [("The Guardian", "voting-age"), ("BBC News", "voting-age-bbc")],
+     None, "llm", None),
+    ("Average cost of sending money home falls below three percent",
+     "The average cost of sending remittances fell below three percent "
+     "for the first time, meeting a long standing international target "
+     "as digital services undercut bank fees.",
+     None, 4.5, 3.5, ["Macroeconomics"], 24 * 97 + 6,
+     [("Financial Times", "remittance-cost-ft"),
+      ("Reuters", "remittance-cost-reuters")],
+     None, "llm", None),
+    ("Hospital network adopts a sepsis early warning system",
+     "A hospital network adopted an early warning system for sepsis "
+     "across its wards, after a pilot cut the time from first signs to "
+     "antibiotics by a third.",
+     None, 4.0, 4.0, ["Science & Medicine"], 24 * 96 + 14,
+     [("STAT", "sepsis-system-stat"), ("BBC News", "sepsis-system-bbc")],
+     None, "llm", None),
+    ("Passkey standard reaches final approval",
+     "The standards body gave final approval to the passkey "
+     "specification, completing the technical work behind the password "
+     "replacement already shipping in major platforms.",
+     None, 3.5, 4.5, ["AI & Technology"], 24 * 95 + 9,
+     [("Ars Technica", "passkey-standard"), ("Reuters", "passkey-reuters")],
+     None, "llm", None),
+    ("Border towns reopen a weekly market closed since the pandemic",
+     "Two border towns reopened their weekly cross border market for "
+     "the first time since the pandemic, restoring a trade that "
+     "supported hundreds of small traders on both sides.",
+     None, 3.5, 3.5, ["Geopolitics"], 24 * 94 + 17,
+     [("Al Jazeera", "border-market-aj"), ("NPR", "border-market-npr")],
+     None, "llm", None),
+    ("Mangrove planting programme passes a million hectares",
+     "A coastal planting programme passed a million hectares of "
+     "restored mangroves, which its coordinators said now protect "
+     "shorelines used by some forty million people.",
+     None, 3.0, 4.0, ["Climate & Energy"], 24 * 122 + 11,
+     [("The Guardian", "mangroves"), ("Al Jazeera", "mangroves-aj")],
+     None, "llm", None),
+    ("Regulator fines a data broker for selling location data",
+     "A privacy regulator fined a data broker for selling location data "
+     "gathered from apps without consent, its largest penalty against "
+     "the trade so far.",
+     None, 3.5, 2.5, ["Policy & Law"], 24 * 119 + 8,
+     [("Reuters", "data-broker-reuters"), ("Ars Technica", "data-broker")],
+     None, "llm", None),
+    ("Coffee prices steady after two volatile seasons",
+     "Coffee prices steadied after two volatile seasons, as a good "
+     "harvest in the largest producing country eased fears of a third "
+     "year of shortages.",
+     None, 3.0, 3.0, ["Macroeconomics"], 24 * 116 + 13,
+     [("Bloomberg", "coffee-prices-bb"), ("Financial Times", "coffee-prices-ft")],
+     None, "llm", None),
+    ("Zoo breeds an endangered tortoise for the first time",
+     "A zoo bred one of the world's rarest tortoises for the first "
+     "time in captivity, hatching three young from a pair assembled a "
+     "decade ago.",
+     None, 2.5, 3.5, ["Science & Medicine"], 24 * 113 + 10,
+     [("BBC News", "tortoise-bbc"), ("Science", "tortoise-science")],
+     None, "llm", None),
+    ("Social platform tests a chronological feed as the default",
+     "A large social platform began testing a chronological feed as the "
+     "default for new accounts, reversing a decade of algorithmic "
+     "ordering for that group.",
+     None, 3.0, 2.0, ["AI & Technology"], 24 * 110 + 15,
+     [("Ars Technica", "chronological-feed"),
+      ("The Guardian", "chronological-feed-guardian")],
+     None, "llm", None),
+    ("School district completes solar panels on forty roofs",
+     "A school district completed solar installations on forty school "
+     "roofs, a programme its board said will cover a third of the "
+     "district's electricity use.",
+     None, 2.5, 2.5, ["Climate & Energy"], 24 * 108 + 7,
+     [("NPR", "school-solar-npr"), ("The Guardian", "school-solar")],
+     None, "llm", None),
+    ("Former rival teams play a friendly football match",
+     "National football teams from two former rival states played a "
+     "friendly match, the first meeting between the sides in twenty "
+     "years, arranged as part of their thaw.",
+     None, 2.0, 3.0, ["Geopolitics"], 24 * 106 + 12,
+     [("BBC News", "friendly-match-bbc"), ("Al Jazeera", "friendly-match-aj")],
+     None, "llm", None),
+    ("National library system abolishes late fines",
+     "A national library system abolished late fines across all its "
+     "branches, saying the charges kept the poorest readers away "
+     "without bringing books back faster.",
+     None, 2.5, 1.5, ["Policy & Law"], 24 * 104 + 9,
+     [("NPR", "library-fines-npr"), ("The Guardian", "library-fines")],
+     None, "llm", None),
+    ("New banknotes enter circulation with tactile features",
+     "New banknotes entered circulation with tactile features for blind "
+     "users and a design drawn from a public competition, replacing a "
+     "series in use for thirty years.",
+     None, 2.0, 2.0, ["Macroeconomics"], 24 * 100 + 14,
+     [("Reuters", "banknotes-reuters"), ("BBC News", "banknotes-bbc")],
+     None, "llm", None),
+    ("Observatory opens a new public viewing dome",
+     "A mountain observatory opened a new public viewing dome, "
+     "restoring night sessions that had been suspended since its old "
+     "telescope was retired.",
+     None, 1.5, 2.5, ["Science & Medicine"], 24 * 98 + 18,
+     [("Sky & Telescope", "viewing-dome"), ("NPR", "viewing-dome-npr")],
+     None, "llm", None),
+    # --- About three months ago -----------------------------------------
+    ("Arctic states sign a binding pact on shipping and oil spills",
+     "The Arctic states signed a binding pact on shipping safety and "
+     "oil spill response in northern waters, the first agreement "
+     "covering the routes opening as the ice retreats.",
+     None, 7.5, 6.5, ["Geopolitics", "Climate & Energy"], 24 * 90 + 10,
+     [("Reuters", "arctic-pact-reuters"), ("BBC News", "arctic-pact-bbc"),
+      ("Al Jazeera", "arctic-pact-aj")],
+     None, "llm", None),
+    ("First treatment for a fatal childhood disease wins approval",
+     "Regulators approved the first treatment for a fatal childhood "
+     "genetic disease, a one time therapy that in trials let most "
+     "treated children reach milestones the disease had made impossible.",
+     [{"type": "fact",
+       "text": "Trial coverage reports the share of children meeting "
+               "the main milestone as between 60 and 75 percent, "
+               "depending on the age group counted."}],
+     7.0, 7.0, ["Science & Medicine"], 24 * 87 + 8,
+     [("Nature", "childhood-therapy-nature"), ("STAT", "childhood-therapy-stat"),
+      ("Reuters", "childhood-therapy-reuters")],
+     None, "llm", None),
+    ("Finance ministers set a start date for the global minimum corporate tax",
+     "Finance ministers agreed the date the global minimum corporate "
+     "tax takes effect, ending years of negotiation over how to stop "
+     "large firms booking profits in low tax jurisdictions.",
+     None, 6.0, 6.0, ["Macroeconomics"], 24 * 84 + 13,
+     [("Financial Times", "minimum-tax-ft"), ("Reuters", "minimum-tax-reuters"),
+      ("Bloomberg", "minimum-tax-bb")],
+     None, "llm", None),
+    ("Bloc adopts binding rules for biometric identification in public",
+     "A bloc of states adopted binding rules restricting biometric "
+     "identification in public spaces, banning real time mass scanning "
+     "while allowing narrow exceptions for serious crime.",
+     None, 5.5, 5.5, ["AI & Technology", "Policy & Law"], 24 * 81 + 16,
+     [("The Guardian", "biometric-rules"), ("Ars Technica", "biometric-rules-at"),
+      ("Reuters", "biometric-rules-reuters")],
+     None, "llm", None),
+    ("Grid operator retires its last oil fired peaker plant",
+     "A grid operator retired its last oil fired peaker plant, "
+     "replacing the capacity kept for the busiest hours with batteries "
+     "and demand response contracts.",
+     None, 5.0, 5.0, ["Climate & Energy"], 24 * 79 + 7,
+     [("Bloomberg", "peaker-plant-bb"), ("The Guardian", "peaker-plant")],
+     None, "llm", None),
+    ("Constitutional court strikes down a blanket data retention law",
+     "The constitutional court struck down a law requiring providers to "
+     "retain all customer data for a year, ruling the blanket "
+     "collection disproportionate to its crime fighting aims.",
+     None, 4.5, 5.5, ["Policy & Law"], 24 * 77 + 12,
+     [("Reuters", "retention-law-reuters"), ("The Guardian", "retention-law")],
+     None, "llm", None),
+    ("Two states exchange ambassadors after a decade without them",
+     "Two states exchanged ambassadors for the first time in a decade, "
+     "completing a normalization process that began with trade talks "
+     "two years ago.",
+     None, 5.0, 5.0, ["Geopolitics"], 24 * 75 + 9,
+     [("Associated Press", "ambassadors-ap"), ("BBC News", "ambassadors-bbc")],
+     None, "llm", None),
+    ("Million patient study links a common drug to lower dementia risk",
+     "A study of more than a million patient records found that a "
+     "common blood pressure drug was associated with lower dementia "
+     "risk, an observational link its authors said justifies a trial.",
+     [{"type": "interpretation",
+       "text": "Some coverage presents the link as a reason to switch "
+               "drugs; the study's authors and independent specialists "
+               "stress it is an association that only a trial can settle."}],
+     4.5, 4.5, ["Science & Medicine"], 24 * 73 + 15,
+     [("STAT", "dementia-link-stat"), ("Science", "dementia-link-science")],
+     None, "llm", None),
+    ("Postal banks merge into a single public bank",
+     "The country's postal banks merged into a single public bank, "
+     "keeping branches in every town while combining their back "
+     "offices and payment systems.",
+     None, 4.0, 5.0, ["Macroeconomics"], 24 * 71 + 10,
+     [("Financial Times", "postal-bank-ft"), ("Reuters", "postal-bank-reuters")],
+     None, "llm", 1),
+    ("Researchers release an open model for sign language translation",
+     "Researchers released an open model that translates sign language "
+     "to text in real time, trained with deaf communities who will "
+     "govern its further development.",
+     None, 4.5, 3.5, ["AI & Technology"], 24 * 70 + 14,
+     [("Ars Technica", "sign-language-model"), ("BBC News", "sign-language-bbc")],
+     None, "llm", None),
+    ("Major insurer stops underwriting new coal projects",
+     "A major insurer said it will stop underwriting new coal projects, "
+     "joining a line of firms that have withdrawn cover from the sector "
+     "over the past five years.",
+     None, 4.0, 4.0, ["Climate & Energy"], 24 * 69 + 8,
+     [("Bloomberg", "coal-insurance-bb"), ("Financial Times", "coal-insurance-ft")],
+     None, "llm", None),
+    ("Election officials adopt paper ballots across the country",
+     "Election officials adopted paper ballots as the standard across "
+     "the country, completing a shift meant to leave every vote with a "
+     "record that can be recounted by hand.",
+     None, 3.5, 4.5, ["Policy & Law"], 24 * 68 + 11,
+     [("Associated Press", "paper-ballots-ap"), ("NPR", "paper-ballots-npr")],
+     None, "llm", None),
+    ("Ferry service resumes between two island states",
+     "A ferry service between two island states resumed after an eight "
+     "year gap, restoring the cheapest link for passengers and freight "
+     "between the islands.",
+     None, 3.5, 3.5, ["Geopolitics"], 24 * 67 + 17,
+     [("Al Jazeera", "ferry-resumes-aj"), ("BBC News", "ferry-resumes-bbc")],
+     None, "llm", None),
+    ("Clinics adopt a shorter tuberculosis treatment course",
+     "Clinics began adopting a tuberculosis treatment course half the "
+     "usual length, after trials showed the shorter regimen cured as "
+     "many patients with fewer dropouts.",
+     None, 3.0, 4.0, ["Science & Medicine"], 24 * 66 + 6,
+     [("STAT", "tb-course-stat"), ("The Guardian", "tb-course")],
+     None, "llm", None),
+    ("Unemployment falls to its lowest in a decade in a large economy",
+     "Unemployment in a large economy fell to its lowest rate in a "
+     "decade, with the strongest gains in the regions that had "
+     "recovered slowest from the last downturn.",
+     None, 3.5, 2.5, ["Macroeconomics"], 24 * 92 + 12,
+     [("Bloomberg", "unemployment-bb"), ("Reuters", "unemployment-reuters")],
+     None, "llm", None),
+    ("National archive releases millions of declassified documents online",
+     "A national archive released millions of declassified documents "
+     "online, the largest single release in its history, covering "
+     "diplomacy and science from the last century.",
+     None, 3.0, 3.0, ["AI & Technology"], 24 * 89 + 9,
+     [("Ars Technica", "declassified-archive"), ("NPR", "declassified-npr")],
+     None, "llm", None),
+    ("Wetland restoration project completes its first phase",
+     "A wetland restoration project completed its first phase, "
+     "reflooding farmland drained a century ago and recording the "
+     "return of breeding birds within a season.",
+     None, 2.5, 3.5, ["Climate & Energy"], 24 * 86 + 14,
+     [("The Guardian", "wetland-restoration"), ("BBC News", "wetland-bbc")],
+     None, "llm", None),
+    ("Regulator opens a consultation on loot boxes in games",
+     "A consumer regulator opened a consultation on loot boxes in video "
+     "games, asking whether the paid random rewards should be treated "
+     "as gambling.",
+     None, 3.0, 2.0, ["Policy & Law"], 24 * 83 + 10,
+     [("BBC News", "loot-boxes-bbc"), ("Ars Technica", "loot-boxes")],
+     None, "llm", None),
+    ("Two cities on different continents sign a twinning agreement",
+     "Two port cities on different continents signed a twinning "
+     "agreement, planning exchanges on flood defenses, the problem both "
+     "were founded to fight.",
+     None, 2.5, 2.5, ["Geopolitics"], 24 * 80 + 8,
+     [("NPR", "twinning-npr"), ("Al Jazeera", "twinning-aj")],
+     None, "llm", None),
+    ("Botanists rediscover a plant thought extinct for a century",
+     "Botanists rediscovered a flowering plant thought extinct for a "
+     "century, finding a small population in a valley that survey teams "
+     "had not visited in decades.",
+     None, 2.0, 3.0, ["Science & Medicine"], 24 * 78 + 13,
+     [("Science", "plant-rediscovered"), ("BBC News", "plant-rediscovered-bbc")],
+     None, "llm", None),
+    ("Fuel prices dip below a symbolic threshold at the pumps",
+     "Fuel prices dipped below a symbolic threshold for the first time "
+     "in two years, as weaker demand and fuller storage worked through "
+     "to the pumps.",
+     None, 2.5, 1.5, ["Macroeconomics"], 24 * 76 + 7,
+     [("Bloomberg", "fuel-prices-bb"), ("Reuters", "fuel-prices-reuters")],
+     None, "llm", None),
+    ("Retro computing fair draws its largest crowd yet",
+     "A retro computing fair drew its largest crowd yet, with restored "
+     "machines from five decades running software their makers last "
+     "updated a generation ago.",
+     None, 2.0, 2.0, ["AI & Technology"], 24 * 74 + 16,
+     [("Ars Technica", "retro-fair"), ("NPR", "retro-fair-npr")],
+     None, "llm", None),
+    ("Community wind farm pays its first dividend to residents",
+     "A community owned wind farm paid its first dividend to the "
+     "residents who funded it, three years after its turbines began "
+     "turning.",
+     None, 1.5, 2.5, ["Climate & Energy"], 24 * 72 + 11,
+     [("The Guardian", "wind-dividend"), ("NPR", "wind-dividend-npr")],
+     None, "llm", None),
+    ("Post office trials evening opening at city branches",
+     "The post office began trialling evening opening at city branches, "
+     "a small change aimed at workers who cannot reach a counter during "
+     "the day.",
+     None, 2.0, 1.0, ["Policy & Law"], 24 * 65 + 9,
+     [("NPR", "post-office-npr"), ("BBC News", "post-office-bbc")],
+     None, "llm", None),
+    # --- About two months ago -------------------------------------------
+    ("Nations adopt a binding global treaty on plastic pollution",
+     "Negotiators adopted a binding global treaty on plastic pollution, "
+     "capping virgin plastic production and setting collection targets, "
+     "after a final round that ran two days past its deadline.",
+     [{"type": "framing",
+       "text": "Most outlets lead on the production cap; industry "
+               "coverage stresses that the treaty's targets bind only "
+               "after ratification by sixty states."}],
+     8.0, 8.0, ["Climate & Energy", "Geopolitics"], 24 * 60 + 10,
+     [("Reuters", "plastics-treaty-reuters"), ("The Guardian", "plastics-treaty"),
+      ("Al Jazeera", "plastics-treaty-aj"), ("BBC News", "plastics-treaty-bbc")],
+     None, "llm", None),
+    ("One dose vaccine prevents a major childhood disease in a large trial",
+     "A single dose vaccine prevented a major childhood disease in a "
+     "large trial across three countries, a result health agencies said "
+     "could transform campaigns that struggle to bring children back "
+     "for second doses.",
+     None, 7.5, 7.5, ["Science & Medicine"], 24 * 57 + 8,
+     [("Nature", "one-dose-vaccine-nature"), ("STAT", "one-dose-vaccine-stat"),
+      ("BBC News", "one-dose-vaccine-bbc")],
+     None, "llm", None),
+    ("Two nuclear states agree to halve their tactical arsenals",
+     "Two nuclear states agreed to halve their tactical nuclear "
+     "arsenals over five years, the first reduction agreement of its "
+     "kind in more than a decade.",
+     None, 6.5, 5.5, ["Geopolitics"], 24 * 54 + 14,
+     [("Reuters", "tactical-cuts-reuters"), ("Associated Press", "tactical-cuts-ap")],
+     None, "llm", None),
+    ("Regional bloc launches a shared instant payment system",
+     "A regional bloc launched a shared instant payment system linking "
+     "its member states' banks, letting people send money across "
+     "borders in seconds at near zero cost.",
+     None, 5.5, 5.5, ["Macroeconomics"], 24 * 51 + 9,
+     [("Financial Times", "instant-payments-ft"),
+      ("Bloomberg", "instant-payments-bb"), ("Reuters", "instant-payments-reuters")],
+     None, "llm", None),
+    ("Cloud providers adopt a common standard for reporting outages",
+     "The largest cloud providers adopted a common standard for "
+     "reporting outages, agreeing to publish causes and durations in a "
+     "shared format their customers had demanded for years.",
+     None, 5.0, 5.0, ["AI & Technology"], 24 * 49 + 13,
+     [("Ars Technica", "outage-standard"), ("Reuters", "outage-standard-reuters")],
+     None, "llm", None),
+    ("Appeals court upholds a ban on targeted advertising to children",
+     "An appeals court upheld a ban on targeted advertising to "
+     "children, ruling that profiling minors for marketing is not "
+     "protected commercial speech.",
+     None, 4.5, 5.5, ["Policy & Law"], 24 * 47 + 7,
+     [("The Guardian", "ad-ban-children"), ("Reuters", "ad-ban-reuters")],
+     None, "llm", None),
+    ("Solar powered desalination plant opens on the coast",
+     "A desalination plant powered entirely by solar energy opened on "
+     "the coast, supplying a tenth of the region's drinking water "
+     "without the usual energy bill.",
+     None, 4.5, 4.5, ["Climate & Energy"], 24 * 45 + 16,
+     [("Al Jazeera", "desalination-aj"), ("Bloomberg", "desalination-bb")],
+     None, "llm", None),
+    ("Generic version of a costly cancer drug reaches pharmacies",
+     "A generic version of a costly cancer drug reached pharmacies at a "
+     "fifth of the branded price, after the patent expired and three "
+     "makers entered the market.",
+     None, 4.0, 5.0, ["Science & Medicine"], 24 * 44 + 10,
+     [("STAT", "generic-cancer-stat"), ("Reuters", "generic-cancer-reuters")],
+     None, "llm", None),
+    ("River states agree to share flow data in real time",
+     "States along a shared river agreed to publish its flow data in "
+     "real time, a transparency step negotiators said took longer to "
+     "win than any quota.",
+     None, 4.5, 3.5, ["Geopolitics"], 24 * 43 + 12,
+     [("Al Jazeera", "river-data-aj"), ("Associated Press", "river-data-ap")],
+     None, "llm", None),
+    ("Credit unions agree to cap overdraft fees",
+     "A federation of credit unions agreed to cap overdraft fees for "
+     "all members, a move its leaders said would save the lowest income "
+     "account holders the most.",
+     None, 4.0, 4.0, ["Macroeconomics"], 24 * 42 + 8,
+     [("NPR", "overdraft-cap-npr"), ("Financial Times", "overdraft-cap-ft")],
+     None, "llm", None),
+    ("Public broadcaster releases its archive under an open licence",
+     "A public broadcaster released a century of radio and television "
+     "archive under an open licence, inviting schools and creators to "
+     "reuse it freely.",
+     None, 3.5, 4.5, ["AI & Technology"], 24 * 62 + 11,
+     [("BBC News", "broadcaster-archive-bbc"), ("Ars Technica", "broadcaster-archive")],
+     None, "llm", None),
+    ("Ombudsman gains power to order refunds from public agencies",
+     "The public ombudsman gained the power to order refunds from "
+     "agencies that wrongly charge citizens, replacing a system in "
+     "which findings were only recommendations.",
+     None, 3.5, 3.5, ["Policy & Law"], 24 * 61 + 15,
+     [("The Guardian", "ombudsman-powers"), ("NPR", "ombudsman-npr")],
+     None, "llm", None),
+    ("Farmers adopt a water saving irrigation standard",
+     "Farmers across a dry basin adopted a shared irrigation standard "
+     "that its trials showed cuts water use by a quarter without "
+     "reducing yields.",
+     None, 3.0, 4.0, ["Climate & Energy"], 24 * 59 + 6,
+     [("Al Jazeera", "irrigation-aj"), ("The Guardian", "irrigation-standard")],
+     None, "llm", None),
+    ("Consulates agree shared visa processing for students",
+     "Consulates of three states agreed to process student visas "
+     "jointly, letting applicants file once for study in any of the three.",
+     None, 2.5, 2.5, ["Geopolitics"], 24 * 59 + 18,
+     [("BBC News", "student-visas-bbc"), ("Reuters", "student-visas-reuters")],
+     None, "llm", None),
+    ("Study links gum disease treatment to fewer heart events",
+     "A study found that patients treated for gum disease had fewer "
+     "heart events in the following years, an association researchers "
+     "said fits the known role of inflammation.",
+     None, 3.5, 2.5, ["Science & Medicine"], 24 * 58 + 13,
+     [("Science", "gum-disease-science"), ("STAT", "gum-disease-stat")],
+     None, "llm", None),
+    ("Two capitals sign a student exchange pact",
+     "Two capitals signed a student exchange pact that will send a "
+     "thousand students each way every year, the largest such scheme "
+     "between the two countries.",
+     None, 3.0, 3.0, ["Geopolitics"], 24 * 56 + 9,
+     [("BBC News", "exchange-pact-bbc"), ("Associated Press", "exchange-pact-ap")],
+     None, "llm", None),
+    ("Night train routes return between three capitals",
+     "Night train services returned between three capitals after a "
+     "decade away, with the first trains sold out as travellers chose "
+     "berths over early flights.",
+     None, 2.5, 3.5, ["Macroeconomics"], 24 * 55 + 17,
+     [("The Guardian", "night-trains"), ("Reuters", "night-trains-reuters")],
+     None, "llm", None),
+    ("Phone maker commits to ten years of software updates",
+     "A phone maker committed to ten years of software updates for its "
+     "new models, the longest pledge in the industry and a direct "
+     "answer to regulators pressing on waste.",
+     None, 3.0, 2.0, ["AI & Technology"], 24 * 53 + 11,
+     [("Ars Technica", "ten-year-updates"), ("BBC News", "ten-year-updates-bbc")],
+     None, "llm", None),
+    ("Court service publishes judgments with plain language summaries",
+     "The court service began publishing plain language summaries "
+     "alongside its judgments, written for the parties and the public "
+     "rather than for lawyers.",
+     None, 2.5, 2.5, ["Policy & Law"], 24 * 52 + 8,
+     [("NPR", "judgment-summaries-npr"), ("The Guardian", "judgment-summaries")],
+     None, "llm", None),
+    ("Rooftop solar passes a million homes in one country",
+     "Rooftop solar installations passed a million homes in one "
+     "country, a milestone the industry reached a year earlier than its "
+     "own forecasts.",
+     None, 2.0, 3.0, ["Climate & Energy"], 24 * 50 + 14,
+     [("Bloomberg", "rooftop-solar-bb"), ("The Guardian", "rooftop-solar")],
+     None, "llm", None),
+    ("Citizen scientists classify a million galaxy images",
+     "Volunteers in a citizen science project classified their "
+     "millionth galaxy image, completing in months a catalogue that "
+     "would have taken a small team years.",
+     None, 2.5, 1.5, ["Science & Medicine"], 24 * 48 + 10,
+     [("Science", "galaxy-images"), ("Sky & Telescope", "galaxy-images-st")],
+     None, "llm", None),
+    ("Embassies hold a joint open day for the public",
+     "Embassies in one capital held a joint open day, with thousands of "
+     "visitors touring chanceries that are normally closed to the public.",
+     None, 2.0, 2.0, ["Geopolitics"], 24 * 46 + 12,
+     [("Associated Press", "embassy-open-day-ap"), ("NPR", "embassy-open-day-npr")],
+     None, "llm", None),
+]
+
+
+# The extended summary for every backfill event, keyed by headline,
+# in the same manner as SUMMARY_LONG; merged into it below.
+BACKFILL_SUMMARY_LONG = {
+    "Nations sign the first binding treaty banning autonomous weapons":
+        "More than sixty states signed a treaty banning weapons that "
+        "select and engage targets without human control. The "
+        "negotiation took four years and nearly failed twice over "
+        "verification: how inspectors confirm a system cannot fire on "
+        "its own is a harder problem than counting missiles. The treaty "
+        "answers it with design audits and a standing inspectorate, the "
+        "first of its kind for software. One outlet counts 64 "
+        "signatories while the depositary's own list names 61. Signing "
+        "is not ratification, and several large military powers stayed "
+        "outside the room, which is where the treaty's real test will "
+        "come.",
+    "First recipient of a gene-edited pig kidney leaves hospital well":
+        "The first person to receive a kidney from a gene-edited pig "
+        "left hospital two months after the transplant. The organ came "
+        "from a pig carrying dozens of edits meant to stop the human "
+        "immune system rejecting it, and it has worked without the "
+        "hyperacute rejection that ended earlier attempts within "
+        "minutes. Two months is a milestone, not a verdict: earlier "
+        "cross species organs have failed later, and the patient "
+        "remains under close monitoring with biopsies on a schedule. "
+        "What the case establishes is that the approach can clear its "
+        "first and hardest hurdle.",
+    "Euro area ministers agree a shared deposit insurance scheme":
+        "Finance ministers of the euro area agreed to pool deposit "
+        "insurance across the bloc. The scheme means a depositor's "
+        "guarantee no longer depends on the finances of their own "
+        "state, which was the link that turned bank failures into "
+        "sovereign crises a decade ago. It completes the banking union "
+        "project in its third and most argued over part: supervision "
+        "and resolution were pooled years ago, while insurance stayed "
+        "national because richer states feared paying for weaker banks. "
+        "The pooled fund builds up over eight years, which is where "
+        "arguments about the transition are likely to return.",
+    "North Sea wind auction clears at the lowest prices yet recorded":
+        "An auction for offshore wind sites in the North Sea cleared at "
+        "record low prices. Developers bid the support they need per "
+        "unit of power, and the winning bids came in below what the "
+        "same sites were expected to fetch two years ago, as turbines "
+        "grew larger and installation became routine. Low auction "
+        "prices are not the same as low system costs: the grid "
+        "connections and backup for still days are paid for elsewhere. "
+        "But the direction is consistent across several recent auctions "
+        "in different countries, which suggests costs really are "
+        "falling rather than one auction going cheap.",
+    "Supreme court upholds the right to repair law against industry challenge":
+        "The supreme court upheld a law requiring manufacturers to sell "
+        "parts and manuals for the products they make. The industry had "
+        "argued the law forced disclosure of trade secrets and "
+        "conflicted with safety rules; the court held that selling a "
+        "part is not publishing a design, and that safety is served by "
+        "repair done with proper manuals rather than without them. The "
+        "ruling settles three years of litigation and applies the law "
+        "as written, including to agricultural machinery, the category "
+        "that drove much of the campaign. Manufacturers have a year to "
+        "comply fully.",
+    "Two states reopen their shared embassy after a six year closure":
+        "Two neighboring states reopened their embassies in each "
+        "other's capitals after a six year closure. The closure began "
+        "with a dispute over fishing rights that escalated through "
+        "expulsions; the reopening follows a fisheries settlement "
+        "reached last year and months of quiet talks. An open embassy "
+        "is infrastructure rather than friendship: it restores the "
+        "channel through which incidents get managed before they become "
+        "crises, and it restarts visa and consular services that "
+        "ordinary travelers and traders had lost. Both sides were "
+        "careful to describe the step as practical, not warm.",
+    "Browser makers agree to phase out third party tracking cookies by 2028":
+        "The makers of the major web browsers agreed a shared timetable "
+        "to end third party tracking cookies by 2028. Cookies of this "
+        "kind are how advertisers follow people between sites, and they "
+        "have been living on borrowed time since the first browser "
+        "blocked them by default years ago. What the agreement adds is "
+        "a common date and common replacement standards, so sites and "
+        "advertisers plan against one transition instead of four. The "
+        "advertising industry gets three more years of the old system, "
+        "which critics call delay and the browsers call the price of "
+        "not breaking the web's funding model.",
+    "Large trial finds vitamin D supplements do not prevent fractures":
+        "A trial of more than twenty thousand adults found that vitamin "
+        "D supplements did not reduce fractures in generally healthy "
+        "people. The result is the latest from a large trial programme "
+        "that has tested the supplement against several outcomes and "
+        "found little, and it matters because vitamin D is among the "
+        "most widely taken supplements in the world. The finding "
+        "applies to people without a diagnosed deficiency, who were "
+        "most of the participants; doctors continue to recommend "
+        "supplements for those who are deficient or at high risk. "
+        "Guidance bodies are expected to narrow their advice accordingly.",
+    "Regional development bank raises its lending ceiling by a fifth":
+        "A regional development bank raised its lending ceiling by "
+        "twenty percent. The change sounds technical and is: the "
+        "ceiling is set by the bank's capital rules, and raising it "
+        "required the governor states to accept more risk on the same "
+        "capital. The practical effect is more loans for water and "
+        "power projects that were queued behind the old limit. "
+        "Development banks have been under pressure since the pandemic "
+        "to lend more against the same balance sheets, and this is one "
+        "of the first to move its ceiling rather than ask shareholders "
+        "for new capital.",
+    "Transit agency takes delivery of its last diesel bus":
+        "A metropolitan transit agency took delivery of its final "
+        "diesel bus. The milestone is the end of a procurement era "
+        "rather than the end of diesel on the road: the buses already "
+        "in the fleet will run for a decade or more, retiring one by "
+        "one. From now on every replacement is electric or hydrogen, "
+        "which shifts the agency's problem from buying buses to "
+        "powering them, since depots need charging capacity sized for a "
+        "whole fleet returning at once. The agency says its first depot "
+        "conversion finishes next year.",
+    "Parliament requires plain language in all public contracts":
+        "Parliament passed a law requiring public contracts to be "
+        "written in plain language. The law sets a readability standard "
+        "and requires agencies to test contracts against it before "
+        "signing, a response to cases in which citizens and small firms "
+        "signed terms neither side could later explain. Plain language "
+        "laws exist elsewhere as guidance; this one has a standard and "
+        "an audit, which is what gives it force. It will not shorten "
+        "contracts much, since the obligations stay the same, but it "
+        "should end the practice of hiding them in syntax.",
+    "Island nation signs a fishing access deal with its former colonial power":
+        "An island nation signed a five year fishing access agreement "
+        "with its former colonial power. The deal sets fees and quotas "
+        "for the larger fleet in the island's waters, a question left "
+        "open since independence and argued over ever since. For the "
+        "island, the fees are a significant share of government "
+        "revenue; for the fleet, the waters are among its richest "
+        "grounds. Five year terms have replaced the annual rows that "
+        "used to follow each season. Whether the quotas hold against "
+        "pressure in a good year is the part to watch.",
+    "University consortium releases an open archive of historical newspapers":
+        "A consortium of universities released a searchable open "
+        "archive of historical newspapers spanning two centuries. The "
+        "pages were digitized from microfilm collections held by dozens "
+        "of libraries, then indexed so names, places, and "
+        "advertisements can be searched rather than only read. "
+        "Historians get a source that used to require travel; everyone "
+        "else gets the small print of ordinary life, which is often the "
+        "part formal records leave out. The consortium says local "
+        "titles from smaller towns are the next tranche, since "
+        "metropolitan papers dominate what has been digitized so far.",
+    "Study finds microplastic particles in most bottled water samples":
+        "Researchers found microplastic particles in the large majority "
+        "of bottled water samples they tested. The particles come "
+        "mostly from the bottles and caps themselves, shed during "
+        "filling and opening. Coverage differs on the takeaway: some "
+        "outlets stress that particles were found almost everywhere, "
+        "while the researchers stress that no harm at these levels has "
+        "been shown, and that the study measured presence, not risk. "
+        "The result adds to a growing list of places microplastics turn "
+        "up, and the open question remains what, if anything, the body "
+        "does with them over a lifetime.",
+    "Grain prices ease after a larger than expected harvest forecast":
+        "Global grain prices eased after forecasters raised their "
+        "harvest estimates for the coming season. Good rains across two "
+        "of the largest exporting regions lifted expected wheat and "
+        "maize yields, and futures markets moved within the day. Prices "
+        "remain well above their level of five years ago, and the "
+        "forecast is a forecast: a dry month in either region would "
+        "reverse it, which is why traders treat the first estimate of a "
+        "season as the least reliable. For importing countries, even a "
+        "small easing matters, since grain is bought in dollars on thin "
+        "budgets.",
+    "Town completes its switch to warm spectrum street lighting":
+        "A town completed a three year programme replacing its "
+        "streetlights with warm spectrum lamps. The new lights point "
+        "down and burn amber rather than blue white, which the council "
+        "said cut both its electricity bill and the sky glow that "
+        "washes out stars and disturbs wildlife. The programme began as "
+        "an energy measure and became a local cause, with residents "
+        "voting on the shade for their own streets. Engineers note the "
+        "same lamps make faces and number plates harder for cameras to "
+        "read, a trade the town accepted openly.",
+    "Court dismisses a challenge to the new lobbying register":
+        "A court dismissed a challenge to the new lobbying register. "
+        "The register requires paid advocates to disclose whom they "
+        "meet and on whose behalf, and the challenge argued that "
+        "disclosure burdens free expression. The court held that the "
+        "public's interest in knowing who seeks to influence lawmaking "
+        "outweighs the burden, which it called modest. Registers of "
+        "this kind tend to change behavior quietly: meetings move to "
+        "channels the register does not reach, which is why its scope, "
+        "covering advisers as well as lobbyists, will be the real test.",
+    "Leaders agree to hold a summit on regional water sharing next spring":
+        "Leaders of four states sharing a river basin agreed to meet "
+        "next spring for a summit on water sharing. It would be their "
+        "first such meeting in seven years, after a long freeze that "
+        "began when an upstream dam started filling. An agreement to "
+        "meet is not an agreement on water, and the basin's allocation "
+        "treaty predates both the dam and the region's population "
+        "growth. Still, summits of this kind are where technical talks "
+        "get political cover, and the announcement alone lowered the "
+        "temperature of the public argument between the states.",
+    "Messaging app tests disappearing messages as a default for group chats":
+        "A widely used messaging app began testing disappearing "
+        "messages as the default in group chats. The change would make "
+        "messages vanish after a set period unless users turn the "
+        "setting off, reversing the current default under which "
+        "everything is kept. The company says it reflects how people "
+        "already use the feature in one to one chats. Critics note that "
+        "defaults are policy: most groups will keep whatever is set for "
+        "them, which changes what can later be retrieved in disputes, "
+        "journalism, and court cases, in both directions.",
+    "Researchers publish the genome of an endangered frog species":
+        "Researchers published the full genome of an endangered frog "
+        "species. The species survives in a handful of ponds, and its "
+        "captive breeding programme has struggled with the quiet "
+        "problem of small populations: without a genome, keepers cannot "
+        "tell which pairings avoid inbreeding. The reference sequence "
+        "lets them plan pairings across zoos and reserves as one "
+        "managed population. Genomes of this kind have become routine "
+        "to produce; what remains rare is the follow through, turning a "
+        "sequence into breeding decisions year after year.",
+    "Central bank holds rates steady for a third consecutive meeting":
+        "The central bank held its benchmark rate steady for a third "
+        "meeting. Its statement said inflation is easing slowly and "
+        "that it wants more evidence before moving in either direction, "
+        "language markets read as a central bank that is done raising "
+        "but in no hurry to cut. A hold is the least informative "
+        "decision a bank makes, and this one was expected by nearly "
+        "every forecaster. The bank's next move matters more for "
+        "borrowers than this one did, and its officials took care to "
+        "keep both directions open.",
+    "Utility reports a small fall in household energy use":
+        "A large utility reported that household energy use fell "
+        "slightly last year. The decline is small and the utility "
+        "attributes it to milder weather and more efficient appliances "
+        "rather than to any change in habits. Reports of this kind are "
+        "worth reading carefully: utilities normalize for weather with "
+        "models of their own choosing, and a mild winter can be made to "
+        "look like an efficiency gain. Even taken at face value, a "
+        "slight fall in one service area says little about the national "
+        "picture, where electrification is pushing demand the other way.",
+    "Council votes to rename a square after a former mayor":
+        "A city council voted to rename a central square after a former "
+        "mayor. The debate had run for most of a decade, through two "
+        "councils and one public consultation that ended in a near tie. "
+        "Renamings are small events with long tails: maps, addresses, "
+        "and habits all change slowly, and the old name usually "
+        "survives in speech for a generation. The mayor in question is "
+        "remembered locally for rebuilding the square itself after a "
+        "fire, which is the argument that finally carried the vote.",
+    "Astronomers expect a bright meteor shower this weekend":
+        "Astronomers say a meteor shower peaking this weekend could be "
+        "the brightest in several years. The Earth is passing through a "
+        "dense part of the parent comet's trail, the geometry that "
+        "produces outbursts rather than the usual steady rate. "
+        "Forecasts of meteor counts are notoriously unreliable, since "
+        "the densest filaments are mapped only roughly, and a bright "
+        "moon or cloud will settle the question locally regardless. The "
+        "report rests on one observatory's bulletin so far, which is "
+        "normal for shower forecasts and a reason to treat the "
+        "predicted rate as a hope rather than a promise.",
+    "Two states sign a peace agreement ending a twelve year border conflict":
+        "Two states signed a peace agreement ending a border conflict "
+        "that has flared on and off for twelve years. The agreement "
+        "withdraws heavy weapons from the frontier, reopens two "
+        "crossings, and sets up a joint patrol for the first year. Most "
+        "coverage leads on the signing ceremony; regional outlets "
+        "stress that the hardest clause, on water from the shared "
+        "river, was deferred to a later protocol, which is where "
+        "agreements of this kind usually fail. The weapons withdrawal "
+        "is verifiable and scheduled first, deliberately, so both "
+        "publics see the change before the hard talks begin.",
+    "Last coal plant in a major economy closes ahead of schedule":
+        "A major economy closed its last coal fired power station two "
+        "years ahead of its own deadline. The country built the world's "
+        "first coal plant a century and a half ago, so the closure "
+        "closes a longer story than the energy transition alone. The "
+        "site will be cleared for a battery plant and a grid connection "
+        "hub, keeping some of its workforce. What replaces coal on the "
+        "stillest winter evenings remains the open engineering question "
+        "for the grid, answered so far with imports, gas, and storage "
+        "in roughly that order.",
+    "Universal flu vaccine passes its first large efficacy trial":
+        "A vaccine designed to protect against all influenza strains "
+        "passed its first large efficacy trial. Universal flu vaccines "
+        "have been a stated goal for decades because the current ones "
+        "must be reformulated each year against guessed strains, and in "
+        "a bad match year they barely work. This candidate targets "
+        "parts of the virus that do not change, and it cut confirmed "
+        "cases by more than half across two seasons. One trial is not a "
+        "product: regulators will want durability data, and "
+        "manufacturing a vaccine like this at flu scale is its own "
+        "problem. But the concept now has evidence behind it.",
+    "Regulators on three continents adopt shared rules for AI model audits":
+        "Regulators on three continents adopted a shared framework for "
+        "auditing large AI models. The framework sets common tests for "
+        "safety and bias and, more importantly, mutual recognition: an "
+        "audit done under it in one jurisdiction is accepted by the "
+        "others, sparing firms three parallel processes and sparing "
+        "regulators three parallel inventions. Shared frameworks of "
+        "this kind live or die on whether the tests stay current as "
+        "models change, and the agreement sets an annual revision cycle "
+        "for that reason. It is the first piece of AI governance built "
+        "as plumbing rather than proclamation.",
+    "Two central banks agree a standing currency swap line":
+        "Two central banks made their emergency currency swap line "
+        "permanent. Swap lines let one central bank lend another's "
+        "currency to its own banks when markets seize, and they were "
+        "among the tools that mattered most in past crises. Making the "
+        "line standing rather than negotiated under pressure removes a "
+        "step at exactly the moment steps are hardest to take. The "
+        "amounts involved are small in calm times, which is the point: "
+        "the line is insurance, and its value is that nobody has to ask "
+        "for it in public.",
+    "Legislature votes to raise the minimum wage over three years":
+        "The legislature voted to raise the minimum wage in three steps "
+        "over three years. The phased shape is the compromise: unions "
+        "wanted a faster rise, employers wanted none, and the steps let "
+        "both sides claim the schedule bends their way. Economists will "
+        "argue about employment effects as they always do, though the "
+        "recent literature on phased rises finds them modest. The first "
+        "step lands next spring, and the later steps are indexed, which "
+        "is the detail that decides whether the rise survives inflation "
+        "or quietly evaporates.",
+    "Regional bloc admits a new observer state":
+        "A regional bloc admitted a new observer state. Observer status "
+        "carries no vote and no obligations, which is why it is granted "
+        "more freely than membership; what it opens is the corridor, "
+        "access to the bloc's trade talks and technical committees. The "
+        "observer has sought the status for years as a step toward the "
+        "membership it ultimately wants. Blocs use observer seats to "
+        "keep neighbors close without committing to them, and the "
+        "states inside will read this as the bloc widening its map "
+        "rather than deepening its union.",
+    "Blood test for early Alzheimer's clears its validation study":
+        "A blood test for early Alzheimer's disease cleared a large "
+        "validation study. The test measures proteins that track the "
+        "disease's brain changes, and in the study it matched far more "
+        "expensive scans closely enough that regulators are expected to "
+        "consider approval this year. A cheap blood test changes who "
+        "gets diagnosed: scanning is rationed to specialists, while a "
+        "blood draw can happen in any clinic, which matters because the "
+        "new treatments for the disease work only early. Validation is "
+        "not the same as usefulness in ordinary clinics, where other "
+        "conditions muddy the signal, and that is the next study to watch.",
+    "Insurers publish the first standard for climate risk disclosure":
+        "A group of large insurers published the first shared standard "
+        "for disclosing climate risk in their portfolios. Standards "
+        "matter in finance because they decide what can be compared: "
+        "until now each insurer described its exposure in its own way, "
+        "which made the numbers decorative. A common standard lets "
+        "investors and regulators see whose book is concentrated in "
+        "flood plains and carbon heavy assets. Insurers are a useful "
+        "place for this to start, since they pay for climate damage "
+        "directly and have the data to price it.",
+    "Open speech model released for forty low resource languages":
+        "Researchers released an open speech recognition model covering "
+        "forty languages that commercial systems largely ignore. The "
+        "languages are spoken by hundreds of millions of people, but "
+        "they lack the transcribed audio that training requires, so the "
+        "team built the corpus from radio archives donated by public "
+        "broadcasters. An open model matters here because the "
+        "communities involved can adapt it themselves, for "
+        "transcription, education, and access tools, without waiting "
+        "for a platform to find their language profitable. Accuracy "
+        "still trails the big commercial languages by a wide margin.",
+    "Housing starts rise for a second consecutive quarter":
+        "Housing starts rose for a second quarter in a row. Two "
+        "quarters is the beginning of a trend rather than a recovery, "
+        "and forecasters were careful to say so, but the composition is "
+        "encouraging: the rise is in apartments in the largest cities, "
+        "where shortages are worst, rather than in detached houses at "
+        "the fringe. Starts are also not completions, and the gap "
+        "between the two has widened as builders struggle for labor. "
+        "Even so, a housing shortage ends only one way, and this is "
+        "what its ending looks like at the start.",
+    "City council bans single use plastics at municipal venues":
+        "A city council voted to ban single use plastics at all "
+        "municipal venues. The ban covers stadiums, libraries, and "
+        "council facilities, with vendors given a year to switch "
+        "suppliers. Municipal bans are small in tonnage and large in "
+        "signal: they give replacement suppliers a guaranteed first "
+        "customer, which is often what a new material needs to reach "
+        "scale. The council's own estimate puts the cost to vendors as "
+        "modest, and the debate instead turned on exemptions, with food "
+        "trucks and medical uses carved out in the final text.",
+    "Navies agree a code for unplanned encounters at sea":
+        "Navies of nine states agreed a code of conduct for unplanned "
+        "encounters at sea. The code sets minimum distances, radio "
+        "protocols, and a rule against aiming fire control radar, the "
+        "gestures most likely to turn a chance meeting into an "
+        "incident. It is not a treaty and binds no one legally; its "
+        "value is that watch officers on both sides now share a script. "
+        "Codes of this kind are written from near misses, and this one "
+        "follows two collisions and a dangerous intercept in the past "
+        "three years.",
+    "Trial finds a cheap blood pressure drug works as well as a newer one":
+        "A head to head trial found that a decades old blood pressure "
+        "drug costing pennies works as well as a newer patented "
+        "alternative for most patients. Trials like this are rarer than "
+        "they should be, because no company profits from proving an old "
+        "drug equal, so this one was funded publicly. The result could "
+        "move prescribing at scale: blood pressure treatment is one of "
+        "the largest drug categories in the world, and even a small "
+        "shift saves health systems real money. The newer drug kept an "
+        "edge for a subgroup with kidney disease, which the authors are "
+        "careful to keep in the headline findings.",
+    "Farmers begin planting a drought tolerant maize variety at scale":
+        "Farmers across a dry region began planting a drought tolerant "
+        "maize variety at scale for the first time. The variety was "
+        "bred over fifteen years and tested in small plots through two "
+        "poor rainy seasons, in which it held yields that local "
+        "varieties lost. Planting at scale is the moment agricultural "
+        "innovations usually meet their real obstacles: seed supply, "
+        "credit, and whether the grain suits local milling and taste. "
+        "Extension workers report waiting lists for seed, which "
+        "suggests the first of those, at least, is being met.",
+    "Library network finishes digitizing its newspaper archive back to 1900":
+        "A national library network finished digitizing its newspaper "
+        "archive back to 1900. More than ten million pages are now "
+        "online and free to search, completing a project that ran for "
+        "over a decade as scanners and funding allowed. Newspaper "
+        "archives are the raw material of social history, and putting "
+        "them online changes who can write that history: a student "
+        "anywhere can now read a century of a town's arguments with "
+        "itself. The network notes the gaps honestly; wartime years and "
+        "small regional titles remain patchy, and fundraising for them "
+        "continues.",
+    "Remittances to low income countries rise slightly":
+        "Money sent home by migrant workers rose slightly last year, "
+        "defying forecasts of a fall. Remittances are among the most "
+        "stable flows in the world economy, larger than foreign aid and "
+        "steadier than investment, and they held up through downturns "
+        "that cut most other transfers. The largest increases ran on "
+        "corridors into South Asia and East Africa, helped by cheaper "
+        "digital sending, which keeps more of each transfer out of "
+        "fees. Forecasters had expected tighter labor markets in "
+        "wealthy countries to bite; the flows suggest migrant workers "
+        "cut their own spending first.",
+    "Court rules officials cannot block critics on public accounts":
+        "A court ruled that public officials who use social accounts "
+        "for official business cannot block critics. The reasoning "
+        "treats such accounts as public forums: once an official opens "
+        "one to announce policy and take comment, the comment space "
+        "belongs to the public, including the hostile parts of it. The "
+        "ruling follows similar decisions elsewhere and extends them to "
+        "accounts that mix personal and official posts, which is most "
+        "of them. Officials can still mute, moderate threats, and run "
+        "separate personal accounts, lines the judgment draws with some "
+        "care.",
+    "Direct flights resume between two capitals after a long suspension":
+        "Direct flights resumed between two capitals for the first time "
+        "in nine years. The air services agreement behind them was "
+        "suspended during the states' dispute and restored as part of "
+        "the same thaw that reopened their embassies. A direct route is "
+        "a small thing with outsized effects: it cuts a day of "
+        "connections into hours, which is what makes family visits, "
+        "funerals, and small trade practical again. The first flights "
+        "were full, and the airlines say a second weekly rotation "
+        "depends on whether that demand holds past the novelty.",
+    "Study suggests regular napping may aid memory in older adults":
+        "A study of older adults found that regular short naps were "
+        "associated with better memory scores. The study is "
+        "observational: it watched people's habits and tested their "
+        "memory, so it cannot say whether naps protect memory or "
+        "whether people with healthier brains nap more comfortably. The "
+        "authors are explicit about that limit and call for a "
+        "controlled trial, which for sleep habits is harder to run than "
+        "it sounds. The finding joins a mixed literature in which the "
+        "length of the nap seems to matter, with short naps helping and "
+        "long ones tracking worse health.",
+    "Beach cleanup removes a record weight of plastic in a single day":
+        "Volunteers removed a record weight of plastic from beaches in "
+        "a single coordinated day. Most of what they collected was "
+        "fishing gear and bottles washed in over the winter, which is "
+        "the cleanup's quiet finding: the plastic arriving on these "
+        "shores is mostly not local litter but the sea's return of what "
+        "went in elsewhere. Cleanups do not solve that, and their "
+        "organizers do not claim otherwise. What the day produces, "
+        "besides cleaner beaches, is a weighed and catalogued record of "
+        "what the ocean carries, which researchers use to track sources.",
+    "Game studio places its classic catalogue in the public domain":
+        "A game studio placed its classic catalogue in the public "
+        "domain on its fortieth anniversary. The release includes "
+        "source code, which is the part archivists value most: games "
+        "preserved only as playable files rot as hardware vanishes, "
+        "while code can be carried forward. Studios almost never do "
+        "this, since old catalogues are usually mined for remasters, so "
+        "the decision drew attention beyond the retro community. The "
+        "studio keeps its trademarks and its newer titles; what it has "
+        "given away is the work that made its name, on the stated "
+        "ground that it belongs to the people who grew up with it.",
+    "Stock index closes at a record for the third time this month":
+        "The main stock index closed at a record high for the third "
+        "time this month. Records in a rising market are arithmetic "
+        "rather than news: an index that trends upward sets them "
+        "regularly, and this run has been driven by bank and energy "
+        "shares on strong earnings. The broader measures of the market "
+        "are less exuberant, with smaller companies lagging, which is "
+        "why analysts describe the rally as narrow. For most households "
+        "the index matters through pension funds, and there the honest "
+        "summary is a good month in a long series, not a turning point.",
+    "Town adopts a four day week for its own offices":
+        "A town council adopted a four day week for its own staff. The "
+        "decision follows a trial in which services stayed open by "
+        "staggering days off, and the council says overtime costs fell "
+        "while waiting times held steady. Small public employers have "
+        "become the testing ground for shorter weeks because their "
+        "results are legible: residents notice quickly if a service "
+        "slips. The council's report is candid that two departments, "
+        "both facing backlogs, are excluded for now, which is the "
+        "detail that makes the rest of the claim credible.",
+    "World health body declares guinea worm disease eradicated":
+        "The world health body declared guinea worm disease "
+        "eradicated. It is only the second human disease ever wiped "
+        "out, after smallpox, and the campaign took nearly four "
+        "decades, village by village, with cloth water filters and "
+        "health education rather than any vaccine or drug. Coverage "
+        "agrees on the declaration; outlets differ on the count of "
+        "final cases, with one reporting three suspected cases still "
+        "under review at the announcement. Eradication is a permanent "
+        "claim that must be defended permanently: surveillance "
+        "continues, because a single missed case in a remote area "
+        "could restart the count.",
+    "Nuclear states agree to resume on site weapons inspections":
+        "The major nuclear states agreed to resume on site inspections "
+        "of each other's arsenals after a four year suspension. "
+        "Inspections are the verification machinery of arms control: "
+        "treaties limit what inspectors can count, and without them "
+        "every limit is an assertion. The suspension had become the "
+        "symbol of the treaty's decay, so resuming visits restores the "
+        "habit even before it restores the numbers. The agreement "
+        "covers the schedule and the inspector lists; the harder "
+        "questions, about newer weapon types the treaty predates, were "
+        "left to a commission that has not yet met.",
+    "Countries agree a global levy on shipping emissions":
+        "Maritime nations agreed the first global levy on shipping "
+        "emissions. Shipping has sat outside national climate pledges "
+        "for decades because no state owns the high seas fleet, which "
+        "made this sector wide charge a long shot that finally landed. "
+        "Large vessels will pay per tonne of carbon, with revenue "
+        "directed to greener fuels and port upgrades in poorer "
+        "countries, the bargain that brought the flag states and the "
+        "island nations into the same text. The rate starts low and "
+        "rises on a schedule, which is where future arguments will "
+        "concentrate.",
+    "Appeals court rules AI generated works cannot be copyrighted":
+        "An appeals court ruled that works generated entirely by AI "
+        "cannot be copyrighted. The judgment draws the line at human "
+        "authorship: protection survives where a person selected, "
+        "arranged, or substantially shaped the work, and vanishes where "
+        "the machine did everything. That middle ground is where most "
+        "commercial use actually lives, so the ruling settles the easy "
+        "case and maps the hard one rather than deciding it. Publishers "
+        "and studios get some certainty for their catalogues; the flood "
+        "of fully generated work gets none, which was rather the point.",
+    "Development banks agree to forgive a tranche of climate debt":
+        "A group of development banks agreed to forgive a tranche of "
+        "debt for states hit by climate disasters. Forgiveness rather "
+        "than rescheduling is the novelty: past practice lent disaster "
+        "struck states more money to repay the old money, deepening the "
+        "hole the storm dug. The tranche is modest against total "
+        "climate debt, and the banks present it as a template, with "
+        "eligibility tied to the disaster's measured scale so the next "
+        "case does not need a new negotiation. Whether finance "
+        "ministries treat it as precedent or exception is the question "
+        "that follows.",
+    "New dengue vaccine shows strong results in adolescents":
+        "A new dengue vaccine showed strong protection in a trial of "
+        "adolescents in endemic countries. Dengue has resisted vaccine "
+        "makers for decades because its four strains interact "
+        "dangerously: a vaccine that protects unevenly can make a later "
+        "infection worse, which ended earlier candidates. This one was "
+        "tested where the disease circulates, in the age group that "
+        "fills hospitals, and protection held across the strains "
+        "present. Regulators in endemic countries are expected to move "
+        "first, and supply, priced for public programmes rather than "
+        "travelers, is the constraint everyone names.",
+    "Chipmaker announces a fabrication plant powered entirely by geothermal energy":
+        "A chipmaker announced it will build its next fabrication plant "
+        "beside a geothermal field. Chip plants are among the most "
+        "energy hungry factories ever built, and their power supply has "
+        "become the binding constraint on where they can go. Geothermal "
+        "offers what wind and solar cannot easily give a fab: the same "
+        "output every hour of the year. The site also brings water for "
+        "cooling and a government eager to host. Construction is years "
+        "long, and the announcement is a commitment of intent and land "
+        "rather than of the full investment, which boards typically "
+        "confirm in stages.",
+    "States agree a convention to protect undersea cables":
+        "Coastal states agreed a convention to protect undersea "
+        "cables. The cables carry most intercontinental data and are "
+        "cut regularly by anchors and trawlers, and occasionally, "
+        "officials suspect, on purpose. The convention sets repair "
+        "access rules so ships can fix breaks without weeks of permits, "
+        "and penalties for deliberate damage, the clause that took "
+        "longest to draft because it touches on state behavior at sea. "
+        "Three of the cable's landing states sent observers rather than "
+        "signatories, which limits the map the convention covers but "
+        "not the norm it sets.",
+    "River basin states agree drought year water sharing rules":
+        "States sharing a major river basin agreed rules for dividing "
+        "water in drought years. The agreement replaces ad hoc "
+        "emergency deals that repeatedly broke down, usually at the "
+        "worst moment, when reservoirs were already low. Its core is a "
+        "formula agreed in advance, when no one knows who the drought "
+        "will hurt, which negotiators describe as the only time such "
+        "formulas can be written. Triggers are tied to measured flows "
+        "rather than declarations, so the rules start themselves. The "
+        "test will be the first dry year, and everyone at the signing "
+        "said so.",
+    "Parliament votes to lower the voting age to sixteen":
+        "Parliament voted to lower the voting age to sixteen for "
+        "national elections. Supporters argued from consistency: "
+        "sixteen year olds can work, pay taxes, and in some cases "
+        "marry, so the franchise was the anomaly. Opponents argued from "
+        "maturity and lost on numbers rather than on the strength of "
+        "feeling, which ran high on both sides. The change takes effect "
+        "at the next election, adding a cohort whose turnout will be "
+        "studied closely; in places that have done this, young voters "
+        "who start at sixteen, while still in school and at home, vote "
+        "at higher rates for life.",
+    "Average cost of sending money home falls below three percent":
+        "The average cost of sending remittances fell below three "
+        "percent for the first time. The three percent figure was set "
+        "as an international target years ago, when the average fee was "
+        "more than double that, and it has been approached slowly as "
+        "digital services undercut the bank and agent networks. Fees "
+        "are not evenly spread: the cheapest corridors are a fraction "
+        "of the target while the most expensive, often into small "
+        "island and landlocked states, remain several times it. "
+        "Averages crossing the line is a milestone for the system, not "
+        "yet for every sender.",
+    "Hospital network adopts a sepsis early warning system":
+        "A hospital network adopted an early warning system for sepsis "
+        "across its wards. Sepsis kills through delay: the infection is "
+        "survivable early and often not later, so the system's value is "
+        "measured in hours, and the pilot cut the time from first signs "
+        "to antibiotics by a third. The tool watches vital signs and "
+        "lab results for the pattern nurses are trained to catch, and "
+        "raises it sooner and without tiring. Alert fatigue is the "
+        "known failure mode of such systems, and the network says it "
+        "tuned the threshold on the pilot wards before rolling it out.",
+    "Passkey standard reaches final approval":
+        "The standards body gave final approval to the passkey "
+        "specification. Passkeys replace passwords with cryptographic "
+        "keys held on a user's devices, unlocked by face or "
+        "fingerprint, and they have been shipping in major platforms "
+        "while the standard finished its formal path. Approval matters "
+        "less for the technology, which already works, than for the "
+        "long tail of banks, governments, and employers that adopt only "
+        "finished standards. Passwords will not vanish; they will "
+        "retreat to the corners where passkeys do not reach, which is "
+        "still a transformation of everyday security.",
+    "Border towns reopen a weekly market closed since the pandemic":
+        "Two border towns reopened their weekly cross border market for "
+        "the first time since the pandemic. The market was the economic "
+        "hinge of the area: farmers on one side, processors and traders "
+        "on the other, and hundreds of small livelihoods built on the "
+        "crossing. Its closure was a pandemic measure that outlasted "
+        "the emergency by years because reopening required the two "
+        "administrations to agree on inspections again. The first "
+        "market day drew crowds from both sides, and the mayors used it "
+        "to announce a joint application for a permanent crossing post.",
+    "Mangrove planting programme passes a million hectares":
+        "A coastal planting programme passed a million hectares of "
+        "restored mangroves. Mangroves protect shorelines from storm "
+        "surge, nurse the fish stocks coastal towns eat, and store "
+        "carbon in their mud at rates few ecosystems match, which is "
+        "why their restoration drew money from climate funds and "
+        "fishing communities alike. Planting is the easy part and the "
+        "programme's own reports say so: survival rates, not planting "
+        "counts, decide success, and this programme publishes them, "
+        "which is rarer than it should be. Its coordinators estimate "
+        "the restored belt now shelters some forty million people.",
+    "Regulator fines a data broker for selling location data":
+        "A privacy regulator fined a data broker for selling location "
+        "data gathered from apps without consent. The data traced "
+        "people's visits to clinics, places of worship, and shelters, "
+        "assembled from ordinary apps whose users had no reason to "
+        "think their movements were a product. The fine is the "
+        "regulator's largest against the location trade, and its order "
+        "goes further than money: the broker must delete the data and "
+        "is barred from selling sensitive location information at all. "
+        "Brokers operate in chains, so the case's discovery, naming the "
+        "apps upstream, may matter more than the penalty.",
+    "Coffee prices steady after two volatile seasons":
+        "Coffee prices steadied after two volatile seasons. A good "
+        "harvest in the largest producing country eased fears of a "
+        "third year of shortages, and the roasters who had been buying "
+        "defensively at any price stood down. Steady is a relative "
+        "term: prices remain high by the standards of a decade ago, and "
+        "the costs growers face, for fertilizer and labor, have risen "
+        "with them. The calm also has a season's length at most, since "
+        "coffee's next forecast argument, about flowering and rain, "
+        "begins within months.",
+    "Zoo breeds an endangered tortoise for the first time":
+        "A zoo bred one of the world's rarest tortoises for the first "
+        "time in captivity. Three young hatched from a pair assembled a "
+        "decade ago, which is the timescale tortoise breeding works on: "
+        "the animals mature slowly, court reluctantly, and incubate for "
+        "months. The species survives in the wild in one valley, "
+        "threatened by collection and habitat loss, so a captive "
+        "population that actually breeds is an insurance policy rather "
+        "than a display. The young will not breed for twenty years, "
+        "which is the other timescale everyone involved has accepted.",
+    "Social platform tests a chronological feed as the default":
+        "A large social platform began testing a chronological feed as "
+        "the default for new accounts. For a decade the industry moved "
+        "the other way, ordering posts by predicted interest, so the "
+        "test reads as a response to regulators and to users who say "
+        "they cannot tell why they see what they see. Defaults are "
+        "where platforms keep their real opinions, since most users "
+        "never change them. The test is limited and the company has not "
+        "promised to keep it, but even running it concedes the argument "
+        "that ranking is a choice with public consequences, not a law "
+        "of nature.",
+    "School district completes solar panels on forty roofs":
+        "A school district completed solar installations on forty "
+        "school roofs. The programme will cover a third of the "
+        "district's electricity use, and its board chose schools "
+        "deliberately: the buildings are public, their roofs are large "
+        "and unshaded, and the savings land in a budget residents can "
+        "inspect. Districts elsewhere have used the same roofs as "
+        "teaching material, with generation data in classrooms. The "
+        "panels went up over three summers to avoid closing schools, "
+        "which stretched the programme but kept it popular, a trade the "
+        "board says it would make again.",
+    "Former rival teams play a friendly football match":
+        "National football teams from two former rival states played a "
+        "friendly match. It was the first meeting between the sides in "
+        "twenty years, arranged as part of the thaw between their "
+        "governments, and it carried the weight such fixtures do: "
+        "anthems, a minute of handshakes, and a crowd determined to be "
+        "on its best behavior. The match itself was unremarkable, which "
+        "everyone agreed was the best possible outcome. Sporting "
+        "contacts of this kind are usually the second step in a thaw, "
+        "after trade and before summits, and their success is measured "
+        "in boredom.",
+    "National library system abolishes late fines":
+        "A national library system abolished late fines across all its "
+        "branches. The evidence behind the move has accumulated for "
+        "years: fines fall hardest on the poorest readers, they do not "
+        "measurably bring books back faster, and they keep away exactly "
+        "the people libraries exist to reach. Systems that abolished "
+        "fines generally report returns holding steady and lapsed "
+        "readers coming back, sometimes with books years overdue, now "
+        "that return carries no charge. The system will still bill for "
+        "books never returned, a line it draws between late and lost.",
+    "New banknotes enter circulation with tactile features":
+        "New banknotes entered circulation with tactile features for "
+        "blind users. The design came from a public competition, the "
+        "first time the issuing authority has opened its currency to "
+        "one, and the winning entry uses local landscapes rather than "
+        "portraits, sidestepping the argument about whose face belongs "
+        "on money. The tactile marks, raised patterns that differ by "
+        "denomination, were tested with blind users' organizations, "
+        "which had campaigned for them through two previous redesigns. "
+        "The old series remains valid and will leave circulation as "
+        "notes wear out, over years.",
+    "Observatory opens a new public viewing dome":
+        "A mountain observatory opened a new public viewing dome. The "
+        "dome restores night sessions suspended since the old telescope "
+        "was retired, and its instrument is deliberately modest: the "
+        "point is the site, high and dark, rather than the glass. "
+        "Public astronomy runs on such places, where a first look at "
+        "Saturn's rings does more for science funding than any "
+        "brochure. The observatory sits in a dark sky reserve, and its "
+        "sessions book out weeks ahead, which its director cites "
+        "whenever the observatory's budget is questioned.",
+    "Arctic states sign a binding pact on shipping and oil spills":
+        "The Arctic states signed a binding pact on shipping safety and "
+        "oil spill response in northern waters. As the ice retreats, "
+        "traffic through the Arctic is growing faster than the rescue "
+        "and cleanup capacity along its coasts, and the pact is the "
+        "first agreement written for the routes as they will be rather "
+        "than as they were. It sets reporting duties, shared response "
+        "equipment, and rules for heavy fuel, the spill that would be "
+        "hardest to clean in ice. Binding is the operative word: "
+        "earlier Arctic agreements were declarations, and this one's "
+        "obligations survive changes of government.",
+    "First treatment for a fatal childhood disease wins approval":
+        "Regulators approved the first treatment for a fatal childhood "
+        "genetic disease. The one time therapy delivers a working copy "
+        "of the faulty gene, and in trials most treated children "
+        "reached milestones, sitting, standing, first words, that the "
+        "disease had made impossible. Trial coverage reports the share "
+        "meeting the main milestone as between 60 and 75 percent, "
+        "depending on the age group counted, with the youngest treated "
+        "children doing best. Approval raises the questions that follow "
+        "every one time therapy: a price in the millions, and "
+        "durability that only years of follow up can prove.",
+    "Finance ministers set a start date for the global minimum corporate tax":
+        "Finance ministers agreed the date the global minimum corporate "
+        "tax takes effect. The tax sets a floor of fifteen percent on "
+        "the profits of large multinationals wherever they are booked, "
+        "ending the era in which a firm could owe almost nothing by "
+        "routing income through a small jurisdiction. Agreeing the "
+        "start date was the last collective step; collection is "
+        "national, and the first assessments will be argued over in "
+        "detail. The agreement's real significance is that it exists at "
+        "all: tax was the field where international coordination was "
+        "said to be impossible.",
+    "Bloc adopts binding rules for biometric identification in public":
+        "A bloc of states adopted binding rules restricting biometric "
+        "identification in public spaces. The rules ban real time mass "
+        "scanning, the practice of identifying everyone passing a "
+        "camera, while allowing narrow exceptions for serious crime "
+        "under judicial order. Delayed identification, from recorded "
+        "footage in a specific investigation, is regulated rather than "
+        "banned, a distinction the drafters defended as the line "
+        "between surveillance and policing. Technology rules date "
+        "quickly, and this one carries a review clause and a list of "
+        "covered techniques meant to be extended as the methods change.",
+    "Grid operator retires its last oil fired peaker plant":
+        "A grid operator retired its last oil fired peaker plant. "
+        "Peakers run only in the busiest hours, a few dozen a year, and "
+        "oil fired ones are the dirtiest capacity on most grids, kept "
+        "because they start fast and sit cheaply. The replacement is a "
+        "portfolio rather than a plant: batteries for the first hours "
+        "of a peak and demand response contracts that pay large users "
+        "to ease off. Whether that portfolio holds through the longest "
+        "heat wave is the question the operator's own planners flag, "
+        "and the plant is being mothballed rather than demolished for "
+        "its first two winters.",
+    "Constitutional court strikes down a blanket data retention law":
+        "The constitutional court struck down a law requiring providers "
+        "to retain all customer data for a year. Blanket retention has "
+        "been struck down by several courts now, on a consistent "
+        "reasoning: collecting everyone's data to investigate a few "
+        "people's crimes reverses the presumption the law is built on. "
+        "The court left targeted retention standing, where a judge "
+        "orders a specific person's data preserved, which investigators "
+        "say covers most real cases anyway. The legislature has a year "
+        "to write a narrower law if it wants one, and the interior "
+        "ministry says it will try.",
+    "Two states exchange ambassadors after a decade without them":
+        "Two states exchanged ambassadors for the first time in a "
+        "decade. The exchange completes a normalization that began with "
+        "trade talks two years ago and proceeded through the usual "
+        "sequence: a liaison office, then consulates, then this. "
+        "Ambassadors matter less for ceremony than for access; an "
+        "ambassador can get a meeting in a crisis that a charge "
+        "d'affaires cannot, and crises are when the channel earns its "
+        "keep. Both foreign ministries published identical statements, "
+        "a small choreographed detail that old hands read as the surest "
+        "sign the process is being managed carefully.",
+    "Million patient study links a common drug to lower dementia risk":
+        "A study of more than a million patient records found that a "
+        "common blood pressure drug was associated with lower dementia "
+        "risk. Studies of this size can find small associations "
+        "reliably, and this one is large enough that the link is "
+        "unlikely to be chance; what it cannot do is show the drug "
+        "caused the protection, since doctors chose who received it for "
+        "reasons that may themselves track dementia risk. Some coverage "
+        "presents the link as a reason to switch drugs; the authors and "
+        "independent specialists stress it is an association that only a "
+        "trial can settle, and one is now being designed.",
+    "Postal banks merge into a single public bank":
+        "The country's postal banks merged into a single public bank. "
+        "Postal banking survives because post offices are everywhere "
+        "banks are not, and the merged bank keeps a branch in every "
+        "town while combining the back offices and payment systems that "
+        "made the regional banks expensive to run. Mergers of public "
+        "banks are usually where branch closures hide, so the "
+        "commitment to keep every branch is written into the merger law "
+        "for five years. The new bank starts as one of the country's "
+        "largest by customers and smallest by lending, a combination "
+        "its charter is meant to preserve.",
+    "Researchers release an open model for sign language translation":
+        "Researchers released an open model that translates sign "
+        "language to text in real time. The model was trained with deaf "
+        "communities, who will govern its further development, an "
+        "arrangement the researchers describe as the difference between "
+        "a tool for deaf people and a tool about them. Sign languages "
+        "are full languages with their own grammars, and they differ by "
+        "country, so the model covers one sign language well and is "
+        "honest about the rest. Its first uses are likely to be "
+        "practical ones: counters, classrooms, and emergency calls, "
+        "where a rough translation now beats none.",
+    "Major insurer stops underwriting new coal projects":
+        "A major insurer said it will stop underwriting new coal "
+        "projects. Insurance is the quiet chokepoint of the energy "
+        "transition: a mine or plant that cannot be insured cannot be "
+        "financed, whatever governments permit. This insurer joins a "
+        "line of firms that have withdrawn from coal over five years, "
+        "usually citing risk rather than principle, since coal assets "
+        "concentrate exactly the transition and liability exposures "
+        "insurers are paid to avoid. Existing policies run to their "
+        "terms, so the effect arrives project by project, at the moment "
+        "each new mine looks for cover.",
+    "Election officials adopt paper ballots across the country":
+        "Election officials adopted paper ballots as the standard "
+        "across the country. The shift completes a retreat from "
+        "paperless electronic voting driven by a simple argument: "
+        "software can be recounted only by trusting software, while "
+        "paper can be recounted by hand in front of observers. The "
+        "standard keeps scanners for counting, with the paper as the "
+        "record of truth, and requires audits that sample ballots "
+        "against machine totals. It is a deliberately conservative "
+        "technology choice, made by officials who concluded that in "
+        "elections, verifiability outranks convenience.",
+    "Ferry service resumes between two island states":
+        "A ferry service between two island states resumed after an "
+        "eight year gap. The route is the cheapest link for passengers "
+        "and freight between the islands, and its absence pushed trade "
+        "onto small aircraft and informal boats, at prices that shaped "
+        "what islanders ate and built with. The service stopped over a "
+        "dispute about port fees and restarted when a new port authority "
+        "split the difference. The first sailings carried a waiting "
+        "list, and the operator, a public company, has promised the "
+        "timetable will survive the winter schedule review.",
+    "Clinics adopt a shorter tuberculosis treatment course":
+        "Clinics began adopting a tuberculosis treatment course half "
+        "the usual length. Tuberculosis treatment fails socially before "
+        "it fails medically: six months of daily pills is a regimen "
+        "many patients, feeling better at two months, quietly abandon, "
+        "breeding resistance. Trials showed the shorter course cured as "
+        "many patients with fewer dropouts, which is why clinics are "
+        "moving before every guideline has caught up. Supply of the "
+        "drug combination is the practical limit, and the global fund "
+        "that buys most of it has begun shifting orders.",
+    "Unemployment falls to its lowest in a decade in a large economy":
+        "Unemployment in a large economy fell to its lowest rate in a "
+        "decade. The strongest gains came in the regions that recovered "
+        "slowest from the last downturn, which economists note is the "
+        "usual pattern late in an expansion, when employers finally "
+        "hire in the places they passed over first. A low rate is not "
+        "the whole story: wage growth and the share of working age "
+        "people in work at all tell the rest, and both improved more "
+        "slowly. Still, a decade low is a milestone for the workers it "
+        "counts, whatever the qualifications.",
+    "National archive releases millions of declassified documents online":
+        "A national archive released millions of declassified documents "
+        "online. It is the largest single release in the archive's "
+        "history, covering diplomacy and science from the last century, "
+        "and it arrives because digitization finally outpaced the "
+        "backlog that kept releases small. Historians will mine it for "
+        "years; the immediate effect is on arguments already running, "
+        "where claims that rested on absent documents can now be "
+        "checked. The archive redacted names of living people and a "
+        "small share of pages, and publishes its redaction rules with "
+        "the release, which researchers say is nearly as valuable.",
+    "Wetland restoration project completes its first phase":
+        "A wetland restoration project completed its first phase, "
+        "reflooding farmland drained a century ago. The drained land "
+        "had been sinking as its peat dried, so the project is as much "
+        "about stopping a slow loss as creating a habitat. Breeding "
+        "birds returned within a season, which ecologists expected and "
+        "still recorded with some ceremony, since return is the metric "
+        "the project's funders will judge it by. Later phases depend on "
+        "buying out more farms at prices the first phase's publicity "
+        "has, awkwardly, raised.",
+    "Regulator opens a consultation on loot boxes in games":
+        "A consumer regulator opened a consultation on loot boxes in "
+        "video games. The question is whether paid random rewards are "
+        "gambling in substance: they cost money, their outcome is "
+        "chance, and their prizes can sometimes be sold, the three "
+        "elements gambling law usually requires. The games industry "
+        "argues the prizes have no cash value and the boxes are "
+        "entertainment. Consultations of this kind precede regulation "
+        "more often than not, and several countries have already "
+        "answered the question in law, in both directions, which gives "
+        "the regulator a worked set of examples.",
+    "Two cities on different continents sign a twinning agreement":
+        "Two port cities on different continents signed a twinning "
+        "agreement. Twinning is often ceremonial, an exchange of "
+        "plaques and school trips, but these two cities have a working "
+        "subject in common: both were founded behind flood defenses and "
+        "both are rebuilding them for a higher sea. Their engineers "
+        "will exchange staff, and their mayors were careful to announce "
+        "the technical programme before the cultural one. Agreements of "
+        "this kind live or die on whether anyone's job depends on them, "
+        "and here, unusually, someone's does.",
+    "Botanists rediscover a plant thought extinct for a century":
+        "Botanists rediscovered a flowering plant thought extinct for a "
+        "century. A small population was found in a valley that survey "
+        "teams had not visited in decades, which is how many "
+        "rediscoveries happen: the species was not hiding, merely "
+        "unlooked for. The find matters beyond sentiment, since a "
+        "living population carries genetic variety that herbarium "
+        "specimens cannot return to the wild. The team is keeping the "
+        "location quiet, the standard precaution, because the collector "
+        "trade that helped empty such valleys still exists.",
+    "Fuel prices dip below a symbolic threshold at the pumps":
+        "Fuel prices dipped below a symbolic threshold for the first "
+        "time in two years. The threshold is symbolic in the precise "
+        "sense: nothing mechanical changes at it, but drivers notice it "
+        "on the signs, and governments that take credit for prices will "
+        "take this one. Behind it sit weaker demand and fuller storage, "
+        "the unglamorous mechanics that actually set pump prices, along "
+        "with a lag of weeks between wholesale and retail that "
+        "motorists suspect, correctly, of being quicker in one "
+        "direction than the other.",
+    "Retro computing fair draws its largest crowd yet":
+        "A retro computing fair drew its largest crowd yet. Restored "
+        "machines from five decades ran software their makers last "
+        "updated a generation ago, kept alive by a hobby that has "
+        "become an archive: the exhibitors repair, document, and "
+        "emulate because no institution was doing it. The crowd skews "
+        "younger than the machines, which the organizers cite as the "
+        "point. Computing is the first technology whose entire history "
+        "is at risk of becoming unreadable within living memory, and "
+        "fairs like this are part of how that loss is being prevented, "
+        "one power supply at a time.",
+    "Community wind farm pays its first dividend to residents":
+        "A community owned wind farm paid its first dividend to the "
+        "residents who funded it. The farm was financed by local "
+        "subscription, an ownership model meant to answer the usual "
+        "objection to turbines, that their profits leave the area that "
+        "hosts them. Three years of turning produced a modest dividend, "
+        "which was always the honest scale of the promise. The model's "
+        "real return may be the planning lesson: the turbines were "
+        "approved with little opposition in a district that had fought "
+        "commercial schemes, and other villages have begun copying the "
+        "structure.",
+    "Post office trials evening opening at city branches":
+        "The post office began trialling evening opening at city "
+        "branches. It is a small change aimed at workers who cannot "
+        "reach a counter during the day, which in practice means most "
+        "of the people who still need counters, for parcels, forms, and "
+        "payments that have not moved online for them. Post offices "
+        "have been closing branches for decades as mail volumes fall; "
+        "evening hours are the opposite bet, that the network's value "
+        "is its presence and its hours should match the lives around "
+        "it. The trial runs for six months in twelve branches.",
+    "Nations adopt a binding global treaty on plastic pollution":
+        "Negotiators adopted a binding global treaty on plastic "
+        "pollution after a final round that ran two days past its "
+        "deadline. The treaty caps virgin plastic production and sets "
+        "collection targets, addressing the material at its source "
+        "rather than only at the shoreline where it is photographed. "
+        "Most outlets lead on the production cap; industry coverage "
+        "stresses that the targets bind only after ratification by "
+        "sixty states, which is the treaty's soft underbelly and its "
+        "drafters' deliberate choice, since a weaker text that enters "
+        "into force beats a stronger one that waits. The petrochemical "
+        "states that resisted the cap signed in the end, in exchange "
+        "for the timeline.",
+    "One dose vaccine prevents a major childhood disease in a large trial":
+        "A single dose vaccine prevented a major childhood disease in a "
+        "large trial across three countries. The result matters as much "
+        "for logistics as for medicine: the children vaccination "
+        "campaigns miss are usually missed at the second visit, so a "
+        "vaccine that finishes in one visit reaches the places multi "
+        "dose schedules cannot. Health agencies said the result could "
+        "transform campaigns in remote regions, and manufacturers will "
+        "now face the production question, since a one dose product "
+        "used worldwide is needed in quantities few plants can make. "
+        "Pricing for public programmes was pledged in principle at the "
+        "announcement.",
+    "Two nuclear states agree to halve their tactical arsenals":
+        "Two nuclear states agreed to halve their tactical nuclear "
+        "arsenals over five years. Tactical weapons, the shorter range "
+        "kind meant for battlefields, have sat outside most arms "
+        "control, counted loosely or not at all, which makes an "
+        "agreement to halve them a first in more than a decade. "
+        "Verification will lean on declared stockpiles and inspections "
+        "whose details are still being written, the part of every such "
+        "agreement where good intentions go to be tested. Even so, a "
+        "signed reduction reverses a long drift in which these arsenals "
+        "only grew and only grew quieter.",
+    "Regional bloc launches a shared instant payment system":
+        "A regional bloc launched a shared instant payment system "
+        "linking its member states' banks. People in the bloc can now "
+        "send money across its internal borders in seconds at near zero "
+        "cost, where the same transfer took days and a percentage not "
+        "long ago. Payment rails are unglamorous and foundational: they "
+        "decide what small trade is worth doing, and cross border fees "
+        "had quietly taxed the bloc's own single market. The system was "
+        "built by the bloc's central banks as public infrastructure, a "
+        "model other regions are watching because private networks had "
+        "not closed the gap.",
+    "Cloud providers adopt a common standard for reporting outages":
+        "The largest cloud providers adopted a common standard for "
+        "reporting outages. Customers have complained for years that "
+        "each provider describes failures in its own language, on its "
+        "own clock, making it impossible to compare reliability or even "
+        "to reconstruct what happened. The standard fixes the format: "
+        "start and end times, affected services, and a cause published "
+        "within a set period. It exists because the largest customers, "
+        "governments among them, demanded it in contracts, which is how "
+        "most useful standards actually arrive. Reliability marketing "
+        "will now have numbers it cannot choose.",
+    "Appeals court upholds a ban on targeted advertising to children":
+        "An appeals court upheld a ban on targeted advertising to "
+        "children. The ruling holds that profiling minors for marketing "
+        "is not protected commercial speech, because children cannot "
+        "meaningfully consent to the tracking the targeting rests on. "
+        "Advertisers may still advertise to children in the older "
+        "sense, placing ads by context rather than by profile, and the "
+        "judgment draws exactly that line. The case is expected to be "
+        "appealed once more, but platforms operating in the "
+        "jurisdiction have already begun adjusting their systems, which "
+        "is often how such rulings take effect before they are final.",
+    "Solar powered desalination plant opens on the coast":
+        "A desalination plant powered entirely by solar energy opened "
+        "on the coast. Desalination has always been an energy decision "
+        "disguised as a water decision: the water is there, the power "
+        "to extract it was the cost. Pairing the plant with solar, and "
+        "running it hardest when the sun is strongest, brings its water "
+        "to a price the region's utility can carry, supplying a tenth "
+        "of drinking water. The brine, desalination's other product, "
+        "goes to a salt works rather than back to the sea in "
+        "concentrated form, a detail the operators emphasize because it "
+        "answers the standard objection.",
+    "Generic version of a costly cancer drug reaches pharmacies":
+        "A generic version of a costly cancer drug reached pharmacies "
+        "at a fifth of the branded price. Three makers entered the "
+        "market as the patent expired, which is the condition under "
+        "which generics actually cut prices rather than shadowing them. "
+        "The drug's branded price had become a public argument about "
+        "access, with patients rationing doses in some health systems; "
+        "at the generic price, the same systems can treat everyone the "
+        "guidelines cover. Oncologists note the molecule is identical "
+        "and the trials are not rerun, which is the quiet machinery by "
+        "which most medicine becomes affordable.",
+    "River states agree to share flow data in real time":
+        "States along a shared river agreed to publish its flow data in "
+        "real time. It sounds like a technicality and negotiators say "
+        "it took longer to win than any quota, because data is power in "
+        "a water dispute: the state that measures the river frames the "
+        "argument about it. Shared gauges, published openly, mean "
+        "droughts and releases can no longer be described differently in "
+        "each capital. The agreement grew out of a flood season in "
+        "which contradictory numbers from two states hampered the "
+        "response, a failure specific enough to build a rule on.",
+    "Credit unions agree to cap overdraft fees":
+        "A federation of credit unions agreed to cap overdraft fees for "
+        "all members. Overdraft fees fall overwhelmingly on the account "
+        "holders with the least money, a pattern regulators have "
+        "documented for years and banks have defended as the price of "
+        "the service. Credit unions, owned by their members, are "
+        "positioned to move first, and their federation says the cap "
+        "will save its lowest income members the most, which is "
+        "arithmetic rather than altruism: those members pay most of the "
+        "fees. Whether the cap pressures the large banks is the "
+        "question consumer advocates are now pressing.",
+    "Public broadcaster releases its archive under an open licence":
+        "A public broadcaster released a century of radio and "
+        "television archive under an open licence. Schools and creators "
+        "may reuse it freely, ending the era in which the nation's "
+        "recorded memory sat behind rights windows and per clip fees. "
+        "The release is partial in the honest ways: music rights and "
+        "some contributors' contracts keep a share of the catalogue "
+        "closed, and the broadcaster publishes the gaps. Even so, it is "
+        "among the largest cultural releases ever made, and its first "
+        "effects are likely to be in classrooms, where teachers have "
+        "waited longest for legal access.",
+    "Ombudsman gains power to order refunds from public agencies":
+        "The public ombudsman gained the power to order refunds from "
+        "agencies that wrongly charge citizens. Until now the "
+        "ombudsman's findings were recommendations, and agencies could "
+        "and did decline them, leaving citizens right in principle and "
+        "out of pocket in fact. An order power changes the office from "
+        "a critic of administration into a small court of last resort, "
+        "which is why the change was debated for years. The first "
+        "orders will be watched for their size and their targets; "
+        "ombudsmen elsewhere say the power is used rarely and obeyed "
+        "almost always, which is the combination the office wants.",
+    "Farmers adopt a water saving irrigation standard":
+        "Farmers across a dry basin adopted a shared irrigation "
+        "standard that trials showed cuts water use by a quarter "
+        "without reducing yields. The standard is mostly about timing "
+        "and measurement: soil moisture read before watering rather "
+        "than after, and deliveries scheduled by need across the basin "
+        "instead of by rotation. Its adoption was voluntary and spread "
+        "farm to farm, which agronomists say is why it is holding. In a "
+        "basin where every user's saving is another's supply, a shared "
+        "standard also gives the river authority numbers it can plan "
+        "against.",
+    "Consulates agree shared visa processing for students":
+        "Consulates of three states agreed to process student visas "
+        "jointly. An applicant files once, at any of the three "
+        "consulates, for study in any of the three, replacing parallel "
+        "applications with different forms, fees, and queues. The "
+        "agreement grew out of the three states' shared university "
+        "programmes, whose students move between campuses and were "
+        "being re vetted at every border. Joint processing requires "
+        "shared standards for refusal, which is the sensitive part the "
+        "negotiators say took longest. Universities in the three states "
+        "expect applications to rise now that the paperwork has halved.",
+    "Study links gum disease treatment to fewer heart events":
+        "A study found that patients treated for gum disease had fewer "
+        "heart events in the following years. The association fits a "
+        "known mechanism, chronic inflammation, and it has appeared in "
+        "smaller studies before; this one follows a large group long "
+        "enough for heart events to accumulate in countable numbers. It "
+        "remains an association: people who get their gums treated "
+        "differ from those who do not in habits and income, and the "
+        "authors say a randomized trial, difficult here, would be "
+        "needed to prove the treatment itself protects the heart. "
+        "Dentists and cardiologists are, unusually, citing the same paper.",
+    "Two capitals sign a student exchange pact":
+        "Two capitals signed a student exchange pact that will send a "
+        "thousand students each way every year. It is the largest such "
+        "scheme between the two countries, and its symmetry is the "
+        "point: exchange programmes that run one way become a form of "
+        "departure, while two way flows build the alumni networks both "
+        "governments say they want. The pact covers tuition recognition "
+        "and visas, the two frictions that kill exchanges in practice. "
+        "Its first cohort leaves next autumn, chosen, the ministries "
+        "say, by lottery among qualified applicants rather than by the "
+        "usual interviews.",
+    "Night train routes return between three capitals":
+        "Night train services returned between three capitals after a "
+        "decade away. The first trains sold out, carrying travellers "
+        "who chose berths over early flights, a market that revived as "
+        "rail operators relearned an old trade: selling sleep and a "
+        "city centre arrival instead of speed. The routes were cut when "
+        "low cost flights made them look obsolete, and their return "
+        "owes something to carbon accounting and something to the "
+        "simple misery of the dawn airport run. Whether the economics "
+        "hold outside the first season of enthusiasm is the operator's "
+        "stated test.",
+    "Phone maker commits to ten years of software updates":
+        "A phone maker committed to ten years of software updates for "
+        "its new models. It is the longest pledge in the industry, and "
+        "it answers regulators pressing on electronic waste with the "
+        "mechanism that actually retires most phones: not broken "
+        "hardware but abandoned software, after which banking and "
+        "messaging apps stop working. A decade of updates changes the "
+        "economics of a phone, making an old device a rational purchase "
+        "rather than a compromise. The pledge covers security and "
+        "system updates; whether the maker's successors honor it in "
+        "year nine is a question only time and competition can answer.",
+    "Court service publishes judgments with plain language summaries":
+        "The court service began publishing plain language summaries "
+        "alongside its judgments. The summaries are written for the "
+        "parties and the public rather than for lawyers, and they state "
+        "the decision, the reasons in ordinary words, and what happens "
+        "next. Judgments have always been public in principle and "
+        "unreadable in practice, which made court reporting a "
+        "translation exercise with errors. Lawyers keep the full text, "
+        "which remains the law; the summary is the door into it. The "
+        "service says summaries will follow judgments within a day, and "
+        "backfill the major cases of recent years.",
+    "Rooftop solar passes a million homes in one country":
+        "Rooftop solar installations passed a million homes in one "
+        "country. The milestone arrived a year earlier than the "
+        "industry's own forecasts, driven less by subsidy than by "
+        "arithmetic: panels grew cheap enough that a roof earns its "
+        "cost back within a mortgage's early years. A million roofs "
+        "also change the grid's shape, since generation now sits behind "
+        "a million meters, peaking at midday when the houses under it "
+        "are often empty. The distribution companies' next problem, "
+        "storing or shifting that noon surplus, is the sequel this "
+        "milestone guarantees.",
+    "Citizen scientists classify a million galaxy images":
+        "Volunteers in a citizen science project classified their "
+        "millionth galaxy image. The catalogue, built by eye because "
+        "galaxy shapes resist tidy algorithms, would have taken a small "
+        "professional team years; volunteers did it in months of spare "
+        "minutes. Citizen science works where the task is human shaped, "
+        "and morphology is exactly that. The completed catalogue feeds "
+        "studies of how galaxies evolve, and the project has already "
+        "moved its volunteers to a harder classification the "
+        "professionals need next, which is the pattern by which these "
+        "projects keep their people.",
+    "Embassies hold a joint open day for the public":
+        "Embassies in one capital held a joint open day. Thousands of "
+        "visitors toured chanceries that are normally closed to the "
+        "public, in an exercise diplomats describe as soft power at its "
+        "most literal: queues, gardens, and national food stands. The "
+        "open day began years ago with a handful of missions and now "
+        "includes most of the diplomatic corps, partly because "
+        "embassies noticed the goodwill and partly because no mission "
+        "wants to be the closed door on the street. For residents it is "
+        "a peculiar holiday, a walk through other countries without "
+        "leaving their own.",
+}
+
+SUMMARY_LONG.update(BACKFILL_SUMMARY_LONG)
+
+
 # The tier each fixture outlet carries, on the same scale as the
 # pipeline's curated feed list (1 = the institution itself publishing
 # its own material, 2 = major outlet, 3 = specialist). The journals
@@ -993,7 +3173,11 @@ def build_stats(events):
 
 
 def main():
-    events = [build_event(i + 1, row) for i, row in enumerate(EVENTS)]
+    # The backfill rides after the showcase window so the original 32
+    # events keep their ids (fixture-01 to fixture-32) and the recent
+    # window the reader opens on is unchanged.
+    events = [build_event(i + 1, row)
+              for i, row in enumerate(EVENTS + BACKFILL_EVENTS)]
     # The Phase III readout was first judged on an early single report
     # and re-judged once the full results were corroborated: its score
     # history carries both judgments.

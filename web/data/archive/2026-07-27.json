@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-27",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-68",
+   "headline": "City council bans single use plastics at municipal venues",
+   "consensus_summary": "A city council voted to ban single use plastics at all municipal venues, from stadiums to libraries, with vendors given a year to switch suppliers.",
+   "summary_long": "A city council voted to ban single use plastics at all municipal venues. The ban covers stadiums, libraries, and council facilities, with vendors given a year to switch suppliers. Municipal bans are small in tonnage and large in signal: they give replacement suppliers a guaranteed first customer, which is often what a new material needs to reach scale. The council's own estimate puts the cost to vendors as modest, and the debate instead turned on exemptions, with food trucks and medical uses carved out in the final text.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 3.5,
+   "composite": 4.0,
+   "pre_score": 3.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NPR",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/plastics-ban-npr",
+     "title": "City council bans single use plastics at municipal venues",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/plastics-ban",
+     "title": "City council bans single use plastics at municipal venues",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/plastics-ban-npr",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-27T16:00:00Z",
+     "scale": 4.5,
+     "permanence": 3.5,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-07-27T16:00:00Z"
+  }
+ ]
+}

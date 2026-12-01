@@ -1,0 +1,65 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-09-07",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-107",
+   "headline": "Finance ministers set a start date for the global minimum corporate tax",
+   "consensus_summary": "Finance ministers agreed the date the global minimum corporate tax takes effect, ending years of negotiation over how to stop large firms booking profits in low tax jurisdictions.",
+   "summary_long": "Finance ministers agreed the date the global minimum corporate tax takes effect. The tax sets a floor of fifteen percent on the profits of large multinationals wherever they are booked, ending the era in which a firm could owe almost nothing by routing income through a small jurisdiction. Agreeing the start date was the last collective step; collection is national, and the first assessments will be argued over in detail. The agreement's real significance is that it exists at all: tax was the field where international coordination was said to be impossible.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 6.0,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Reuters",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/minimum-tax-ft",
+     "title": "Finance ministers set a start date for the global minimum corporate tax",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/minimum-tax-reuters",
+     "title": "Finance ministers set a start date for the global minimum corporate tax",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/minimum-tax-bb",
+     "title": "Finance ministers set a start date for the global minimum corporate tax",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/minimum-tax-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-09-07T12:00:00Z",
+     "scale": 6.0,
+     "permanence": 6.0,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-09-07T12:00:00Z"
+  }
+ ]
+}

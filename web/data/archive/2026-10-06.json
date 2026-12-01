@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-06",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-145",
+   "headline": "Night train routes return between three capitals",
+   "consensus_summary": "Night train services returned between three capitals after a decade away, with the first trains sold out as travellers chose berths over early flights.",
+   "summary_long": "Night train services returned between three capitals after a decade away. The first trains sold out, carrying travellers who chose berths over early flights, a market that revived as rail operators relearned an old trade: selling sleep and a city centre arrival instead of speed. The routes were cut when low cost flights made them look obsolete, and their return owes something to carbon accounting and something to the simple misery of the dawn airport run. Whether the economics hold outside the first season of enthusiasm is the operator's stated test.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 3.5,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/night-trains",
+     "title": "Night train routes return between three capitals",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/night-trains-reuters",
+     "title": "Night train routes return between three capitals",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/night-trains",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-06T08:00:00Z",
+     "scale": 2.5,
+     "permanence": 3.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-10-06T08:00:00Z"
+  }
+ ]
+}
