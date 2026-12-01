@@ -1,0 +1,54 @@
+{
+ "outlet": "Bloomberg",
+ "feed_id": "bloomberg",
+ "rating": "Slight Left",
+ "position": -1,
+ "agreement": "Agreed",
+ "country_frame": "United States",
+ "date_rated": "2026-11-30",
+ "cycle": 1,
+ "raters": [
+  {
+   "model": "Claude Opus 4.6",
+   "rating": "Slight Left",
+   "position": -1,
+   "confidence": "Medium",
+   "reasons": [
+    "The 2019 to 2020 decision not to investigate the owner or other Democratic candidates while continuing to investigate President Trump was an asymmetric selection choice.",
+    "Reviewers scored specific headlines as exhibiting viewpoint placement, alongside neutrally presented market reporting.",
+    "Independent public ratings average slightly left of center (one at Center, others left of center)."
+   ]
+  },
+  {
+   "model": "GPT 6.1 Sol",
+   "rating": "Slight Left",
+   "position": -1,
+   "confidence": "Medium",
+   "reasons": [
+    "During its owner's presidential campaign, its policy excluded investigations of him and other Democratic candidates while continuing to investigate President Trump.",
+    "The evidence records some Trump policy headlines assessed as viewpoint placement, alongside neutrally presented market reporting.",
+    "Its predominantly markets focused coverage and the limited headline sample constrain generalisation."
+   ]
+  },
+  {
+   "model": "Gemini",
+   "rating": "Slight Left",
+   "position": -1,
+   "confidence": "Medium",
+   "reasons": [
+    "The 2019 to 2020 non investigation policy covered the owner and other Democratic candidates while investigations of the sitting president continued.",
+    "Coverage is weighted toward markets and companies, where sampled presentation is mostly neutral.",
+    "Some policy headlines were assessed as viewpoint placement in headline and story ordering."
+   ],
+   "condensed": true
+  }
+ ],
+ "aggregation": "All three raters placed Bloomberg at Slight Left (-1), so the median is Slight Left and the agreement state is Agreed.",
+ "evidence": {
+  "ownership_and_funding": "Bloomberg News is a division of Bloomberg L.P., a privately held company; Michael Bloomberg owns about 88 percent. The Bloomberg Terminal, sold by subscription to financial firms, is the core revenue product. On 24 November 2019, the day he announced his run for the Democratic presidential nomination, the editor in chief told staff Bloomberg News would not investigate its owner or other Democratic candidates, while investigations of President Trump would continue; unsigned editorials were also suspended. He ended the campaign on 4 March 2020.",
+  "endorsement_history": "Bloomberg News publishes no candidate endorsements in its news pages. Endorsement activity sits in opinion content and the owner's own writing: Michael Bloomberg endorsed Hillary Clinton in 2016, Joe Biden in 2020, and stated in October 2024 that he had voted for Kamala Harris.",
+  "story_selection_and_language": "Coverage is weighted toward markets, companies, and economies for professional readers. Outside reviewers scoring its headlines found factual presentation in market items and viewpoint placement in some policy headlines, for example on environmental rules and immigration topics. The 2019 to 2020 non investigation policy is recorded as an omission episode.",
+  "corrections_and_standards": "After a 2013 internal review, Bloomberg created a standards editor role covering accuracy, fairness, balance, and tone, and an independent senior editor outside the newsroom chain to receive complaints. Corrections are appended to items. Its October 2018 “Big Hack” story drew on the record denials from the companies named; Bloomberg did not retract or correct the central claim."
+ },
+ "opinion_note": "The owner's own opinion writing and endorsements favour Democratic presidential candidates (Clinton 2016, Biden 2020, Harris 2024), making the opinion side more overtly partisan than the news reporting."
+}

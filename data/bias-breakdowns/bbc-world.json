@@ -1,0 +1,54 @@
+{
+ "outlet": "BBC News",
+ "feed_id": "bbc-world",
+ "rating": "Center",
+ "position": 0,
+ "agreement": "Agreed",
+ "country_frame": "United Kingdom",
+ "date_rated": "2026-11-30",
+ "cycle": 1,
+ "raters": [
+  {
+   "model": "Claude Opus 4.6",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "Medium",
+   "reasons": [
+    "It publishes no party endorsements and is bound by the broadcasting code's due impartiality requirements and the BBC Charter's impartiality duty.",
+    "Its language policy avoids “terrorist” without attribution, paralleling other neutral wire style approaches.",
+    "Independent public ratings all place it near center.",
+    "Confidence is medium because the story selection evidence is thin: no BBC specific selection data was provided."
+   ]
+  },
+  {
+   "model": "GPT 6.1 Sol",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "Medium",
+   "reasons": [
+    "It does not endorse parties and operates under due impartiality requirements.",
+    "Its language guidance favours specific descriptions over unattributed use of “terrorist”.",
+    "BBC specific story selection evidence is explicitly thin; documented accuracy and impartiality failures provide limited support for a directional rating."
+   ]
+  },
+  {
+   "model": "Gemini",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "Medium",
+   "reasons": [
+    "No party endorsements, with a charter duty of impartiality and external regulation of broadcast output.",
+    "House language rules use specific descriptors instead of unattributed loaded labels.",
+    "A public corrections and clarifications page records significant errors and apologies."
+   ],
+   "condensed": true
+  }
+ ],
+ "aggregation": "All three raters placed BBC News at Center (+0), so the median is Center and the agreement state is Agreed.",
+ "evidence": {
+  "ownership_and_funding": "BBC News is a division of the BBC, a public corporation established under a Royal Charter, with no shareholders, proprietor, or parent company. Funding comes predominantly from the television licence fee (about £3.7 billion a year); the government sets the fee level and leads Charter review, and Ofcom is the external regulator. In 2023 the BBC chair resigned after an inquiry found he had breached appointment rules over a loan guarantee for the prime minister who appointed him.",
+  "endorsement_history": "The BBC publishes no party endorsements. Its global news director has stated: “We don't back any partisan cause... Our job is not to tell people who to vote for.” UK broadcast news must meet due accuracy and due impartiality requirements, stricter during elections. No endorsement of any party in the 2015, 2017, 2019, or 2024 UK general elections is on record.",
+  "story_selection_and_language": "Published election analyses sample BBC bulletins inside a combined television aggregate, so BBC specific selection figures are limited; in that aggregate, coverage was 36 percent electoral process, 9 percent taxation, 5 percent immigration, and 4 percent health. BBC Editorial Guidelines state it should not use “terrorist” without attribution, using specific descriptors such as “bomber” or “attacker” instead.",
+  "corrections_and_standards": "BBC Editorial Guidelines require serious factual errors to be acknowledged and corrected quickly, clearly, and appropriately, and the BBC maintains a public Corrections and Clarifications page going back to 2012. Broadcast output is regulated by Ofcom, which has found breaches in individual cases, including a 2025 documentary the BBC removed with an apology for serious flaws."
+ }
+}
