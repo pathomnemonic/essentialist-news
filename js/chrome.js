@@ -147,6 +147,73 @@
     applyTextSize(saved);
   }
 
+  // Density and reading font (iteration 21, gap G9): two more
+  // appearance choices in the text size's shape, applied as
+  // attributes on <html> that styles.css reads. They live inside
+  // the reader's personalization object (personalize.js owns its
+  // shape; config.js names the storage key), so chrome reads the
+  // two fields plainly and validates them against the config's
+  // lists, the way an unknown scheme or size falls back.
+  function storedPersonalization() {
+    try {
+      var raw = localStorage.getItem(
+        (cfg && cfg.PERSONAL_KEY) || "personalization");
+      return raw ? JSON.parse(raw) : null;
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function normalizeDensity(id) {
+    var known = ((cfg && cfg.DENSITIES) || []).some(function (s) {
+      return s.id === id;
+    });
+    return known ? id : "standard";
+  }
+
+  function normalizeReadingFont(id) {
+    var known = ((cfg && cfg.READING_FONTS) || []).some(function (s) {
+      return s.id === id;
+    });
+    return known ? id : "sans";
+  }
+
+  function applyDensity(id) {
+    var density = normalizeDensity(id);
+    if (density === "standard") {
+      document.documentElement.removeAttribute("data-density");
+    } else {
+      document.documentElement.setAttribute("data-density", density);
+    }
+    return density;
+  }
+
+  function applyReadingFont(id) {
+    var font = normalizeReadingFont(id);
+    if (font === "sans") {
+      document.documentElement.removeAttribute("data-font");
+    } else {
+      document.documentElement.setAttribute("data-font", font);
+    }
+    return font;
+  }
+
+  function currentDensity() {
+    return normalizeDensity(
+      document.documentElement.getAttribute("data-density"));
+  }
+
+  function currentReadingFont() {
+    return normalizeReadingFont(
+      document.documentElement.getAttribute("data-font"));
+  }
+
+  function initPersonalAppearance() {
+    var pers = storedPersonalization();
+    applyDensity(pers ? pers.density : null);
+    applyReadingFont(pers ? pers.readingFont : null);
+  }
+
   window.EssentialistChrome = {
     applyScheme: applyScheme,
     currentScheme: currentScheme,
@@ -154,6 +221,12 @@
     applyTextSize: applyTextSize,
     currentTextSize: currentTextSize,
     normalizeTextSize: normalizeTextSize,
+    applyDensity: applyDensity,
+    currentDensity: currentDensity,
+    normalizeDensity: normalizeDensity,
+    applyReadingFont: applyReadingFont,
+    currentReadingFont: currentReadingFont,
+    normalizeReadingFont: normalizeReadingFont,
   };
 
   function initMenu() {
@@ -237,6 +310,7 @@
     initTheme();
     initScheme();
     initTextSize();
+    initPersonalAppearance();
     initMenu();
     registerServiceWorker();
   });

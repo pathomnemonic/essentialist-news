@@ -24,6 +24,8 @@
     min_stories_per_digest: 5,
     email_enabled: true,
     push_enabled: false,
+    digest_length: "essentials",
+    digest_format: "list",
   };
 
   function loadPrefs() {
@@ -134,6 +136,12 @@
     });
     document.getElementById("channel-email").checked = prefs.email_enabled;
     document.getElementById("channel-push").checked = prefs.push_enabled;
+    form.querySelectorAll('input[name="digest-length"]').forEach(function (radio) {
+      radio.checked = radio.value === (prefs.digest_length || "essentials");
+    });
+    form.querySelectorAll('input[name="digest-format"]').forEach(function (radio) {
+      radio.checked = radio.value === (prefs.digest_format || "list");
+    });
     renderDomainChips(selected);
     renderRss();
 
@@ -174,6 +182,12 @@
           parseInt(document.getElementById("min-stories").value, 10) || 5,
         email_enabled: document.getElementById("channel-email").checked,
         push_enabled: pushOn,
+        digest_length: (
+          form.querySelector('input[name="digest-length"]:checked') || {}
+        ).value || "essentials",
+        digest_format: (
+          form.querySelector('input[name="digest-format"]:checked') || {}
+        ).value || "list",
       };
       var ok = savePrefs(next);
       var status = document.getElementById("save-status");

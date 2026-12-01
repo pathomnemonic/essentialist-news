@@ -10,8 +10,8 @@
  * a pale sky mist with true white cards; dark mode is a deep dusk navy
  * in the Calm family. One dusk blue accent, spent only on the score
  * fill, links, the follow control, and one primary action per screen.
- * Atmosphere lives behind the masthead only: a soft aurora wash, and one
- * small breathing dot beside the wordmark. The feed itself stays flat.
+ * Atmosphere lives behind the masthead only: a soft aurora wash.
+ * The feed itself stays flat.
  *
  * Contrast (WCAG, computed 2026-11-30):
  *   light: ink 12.9:1 on bg, 14.4:1 on surface; muted 5.2:1 on bg,
@@ -286,6 +286,22 @@ html { --reader-scale: 1; }
 html[data-text-size="compact"] { --reader-scale: 0.92; }
 html[data-text-size="large"] { --reader-scale: 1.15; }
 
+/* Density and reading font (iteration 21, gap G9): the reader's
+ * density preset scales the card padding and the feed's gaps
+ * only; the settled Standard density is the default and sets no
+ * attribute. The reading font choice swaps the story text (card
+ * headlines, summaries, and the expansion's body) between the
+ * system sans stack and a system serif stack; nothing is
+ * downloaded, and the chrome keeps the sans it was designed in. */
+html { --density-pad-y: 0.85rem; --density-pad-x: 0.95rem; --density-gap: 0.8rem; }
+html[data-density="compact"] { --density-pad-y: 0.6rem; --density-pad-x: 0.8rem; --density-gap: 0.55rem; }
+html[data-density="roomy"] { --density-pad-y: 1.15rem; --density-pad-x: 1.2rem; --density-gap: 1.1rem; }
+html[data-font="serif"] .card-headline,
+html[data-font="serif"] .card .summary,
+html[data-font="serif"] .card-more {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
 body {
   margin: 0 auto;
   max-width: 46rem;
@@ -351,18 +367,11 @@ a:hover { text-decoration-thickness: 2px; }
   gap: 0.65rem;
 }
 
-/* The one living element: a small dot beside the wordmark that breathes
- * on an eight second cycle. Everything else on the page is still, and
- * the reduced motion rule at the bottom stills this too. */
-.breath-dot {
-  flex: none;
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.55;
-  animation: breathe 8s var(--ease) infinite alternate;
-}
+/* The breathing dot beside the wordmark was removed (iteration
+ * 21, owner ruling): decorative, unexplained, and asked about
+ * more than once. The breathe keyframes stay for the one place
+ * a quiet dot still belongs: the quiet day moment, where the
+ * message around it says what it is. */
 @keyframes breathe {
   from { transform: scale(1); opacity: 0.5; }
   to { transform: scale(1.45); opacity: 0.95; }
@@ -731,8 +740,8 @@ a:hover { text-decoration-thickness: 2px; }
  * rulings): headlines run in full, and the card's foot is the
  * More line, a 40px strip in the card's flow, so the list card's
  * bottom padding no longer needs to clear a floating arrow. */
-.feed-list { display: grid; gap: 0.8rem; }
-.feed-list .card { padding: 0.85rem 0.95rem 0.5rem; }
+.feed-list { display: grid; gap: var(--density-gap, 0.8rem); }
+.feed-list .card { padding: var(--density-pad-y, 0.85rem) var(--density-pad-x, 0.95rem) 0.5rem; }
 .card-list .summary {
   display: -webkit-box;
   -webkit-line-clamp: 3;
@@ -1562,6 +1571,15 @@ button.tag:active {
   display: flex;
   align-items: center;
   gap: 0.6rem;
+  /* The bar spans the masthead's full width (iteration 21, owner
+   * ruling): as a flex child of the header it otherwise sizes to
+   * its content, and the controls' auto margin only pushed the
+   * Filters button to the end of that narrower box, right of
+   * center on a phone. Full width puts the menu at the left
+   * edge, the brand after it, and the Filters button hard
+   * against the right edge. */
+  flex: 1 1 100%;
+  width: 100%;
 }
 
 .topbar .brand {

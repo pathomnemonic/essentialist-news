@@ -454,6 +454,33 @@
     return wrap;
   }
 
+  // The reader's own marks on a story (iteration 21, gap G9): a
+  // watch word they named appears in this story, or an outlet
+  // they boosted is among its sources. One quiet line in the
+  // expansion, never on the face (the face is exactly three
+  // things). Pro only: the marks exist only where the
+  // personalization gate is open, and the logic is
+  // personalize.js's, read from the same device store the feed
+  // reads. Any failure to read it means no line, never an error.
+  function personalNote(ev) {
+    try {
+      var PL = typeof window !== "undefined" ? window.PersonalLogic : null;
+      var A = typeof window !== "undefined" ? window.EssentialistAccount : null;
+      if (!PL || !A || !A.canUse("personalization")) return null;
+      var cfg = window.AppConfig || {};
+      var pers = PL.parsePersonalization(
+        localStorage.getItem(cfg.PERSONAL_KEY || "personalization"));
+      var parts = [];
+      var hit = PL.watchWordHit(ev, pers);
+      if (hit) parts.push("Matches your watch word \u201C" + hit + "\u201D");
+      if (PL.isBoosted(ev, pers)) parts.push("An outlet you boosted reported this");
+      if (!parts.length) return null;
+      return el("p", "trust-line", parts.join(" · "));
+    } catch (e) {
+      return null;
+    }
+  }
+
   // The longer version of the story: the pipeline's summary_long,
   // a fuller consensus telling of several sentences, carried in
   // the expanded state under its own quiet heading (iteration 11,
@@ -1065,6 +1092,8 @@
     function appendRest(parent, stageSources) {
       var extended = extendedBlock(ev);
       if (extended) parent.appendChild(extended);
+      var note = personalNote(ev);
+      if (note) parent.appendChild(note);
       parent.appendChild(scoreBreakdown(ev));
       var differ = differBlock(ev);
       if (differ) parent.appendChild(differ);

@@ -46,6 +46,7 @@
   <script src="js/filters.js" defer></script>
   <script src="js/cards.js" defer></script>
   <script src="js/pro.js" defer></script>
+  <script src="js/personalize.js" defer></script>
   <script src="js/supabase.js" defer></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/account.js" defer></script>
@@ -59,7 +60,7 @@
       <button type="button" class="menu-button" data-menu-toggle
               aria-expanded="false" aria-controls="site-menu"
               aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"></a></p>
       <div class="topbar-controls">
       </div>
     </div>
@@ -143,6 +144,64 @@
       <div id="text-size-list" class="scheme-list" role="radiogroup"
            aria-label="Text size"></div>
       <p class="settings-note" id="text-size-note" role="status"></p>
+    </section>
+
+    <section class="settings-section" data-pro-gate="personalization">
+      <h2>Personalization</h2>
+      <p>Your own shape for the feed, over the same scores everyone
+        gets. Nothing here changes what is scored; it changes how
+        your bar, your subjects, and your outlets arrange it.
+        These choices are saved on this device.</p>
+
+      <h3 class="settings-subhead">A bar for each subject</h3>
+      <p>Set a subject's bar and that subject is judged against it
+        instead of your feed's bar, in the feed and its counts.
+        Subjects you leave alone keep your feed's bar.</p>
+      <div id="subject-bars"></div>
+      <div class="account-actions">
+        <button type="button" id="subject-bars-reset" class="filters-button">Use my feed's bar for every subject</button>
+      </div>
+      <p class="settings-note" id="subject-bars-note" role="status"></p>
+
+      <h3 class="settings-subhead">Watch words</h3>
+      <p>Name a word or phrase. A story that clears your bar and
+        contains it is marked in its expansion, so you notice the
+        ones you asked about.</p>
+      <div id="watch-words"></div>
+
+      <h3 class="settings-subhead">Outlets</h3>
+      <p>Mute an outlet and the stories it leads stop appearing.
+        Boost one and its stories are marked in their expansion
+        and float up inside their subject.</p>
+      <div id="outlet-controls"></div>
+
+      <h3 class="settings-subhead">Subjects first</h3>
+      <p>Pin subjects and the home feed leads with them, in pin
+        order, each stretch still in your chosen sort.</p>
+      <div id="pinned-subjects" class="chips"></div>
+
+      <h3 class="settings-subhead">Density</h3>
+      <p>How much room each story gets in the list.</p>
+      <div id="density-list" class="scheme-list" role="radiogroup"
+           aria-label="Density"></div>
+      <p class="settings-note" id="density-note" role="status"></p>
+
+      <h3 class="settings-subhead">Reading font</h3>
+      <p>The type the stories themselves are set in. Both are
+        system fonts; nothing is downloaded.</p>
+      <div id="font-list" class="scheme-list" role="radiogroup"
+           aria-label="Reading font"></div>
+      <p class="settings-note" id="font-note" role="status"></p>
+
+      <h3 class="settings-subhead">Your front page</h3>
+      <label class="check-row">
+        <input type="checkbox" id="front-page-toggle">
+        Order subjects by what I actually read
+      </label>
+      <p>On this device, the subjects you read most lead the feed.
+        It is your own habit shown back to you, counted here and
+        sent nowhere; turn it off and the plain order returns.</p>
+      <p class="settings-note" id="front-page-note" role="status"></p>
     </section>
 
     <section class="settings-section">
