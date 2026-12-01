@@ -106,12 +106,26 @@ jobs:
             python3 web/tools/build_site.py --feed app/output/site/feed.json --archive-base published/data/archive
           fi
 
+      # Personal RSS feeds (audit gap G6): the generator existed but
+      # nothing ran it, so every signed in reader's feed address 404'd.
+      # It reads the just assembled web/data, writes web/rss/{token}.xml
+      # per profile, and self gates exactly like the digest step: with
+      # no service key it prints a plain no op line and writes nothing.
+      # It runs before the commit and publish steps so the files ride
+      # the same commit to main and the same rsync to gh-pages.
+      - name: Generate personal RSS feeds
+        if: steps.keys.outputs.ready == 'true'
+        working-directory: app
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python -m src.pipeline.rss_gen
+
       - name: Commit site data to main
         if: steps.keys.outputs.ready == 'true'
         run: |
           git config user.name "pipeline-bot"
           git config user.email "pipeline-bot@users.noreply.github.com"
-          git add web/data web/manifest.webmanifest
+          git add web/data web/manifest.webmanifest web/rss
           if git diff --cached --quiet; then
             echo "Site data unchanged; nothing to commit."
           else

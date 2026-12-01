@@ -81,14 +81,23 @@ def main(argv: list[str]) -> int:
     events = load_published_events()
     RSS_DIR.mkdir(parents=True, exist_ok=True)
     written = 0
+    live_tokens: set[str] = set()
     for profile in rest.get("profiles", "select=id,rss_token"):
         token = profile.get("rss_token")
         if not token:
             continue
+        live_tokens.add(token)
         xml = feed_xml(profile, prefs.get(profile["id"]), events)
         (RSS_DIR / f"{token}.xml").write_text(xml, encoding="utf-8")
         written += 1
-    print(f"Wrote {written} personal RSS feed(s).")
+    # A token that no profile carries any more (account deleted, token
+    # rotated) must not leave a readable feed behind at the old address.
+    removed = 0
+    for stale in RSS_DIR.glob("*.xml"):
+        if stale.stem not in live_tokens:
+            stale.unlink()
+            removed += 1
+    print(f"Wrote {written} personal RSS feed(s); removed {removed} stale.")
     return 0
 
 

@@ -162,6 +162,16 @@ create policy arcs_public_read on slow_news.story_arcs
 -- articles and pending_clusters: no policies at all. With RLS on, only the
 -- service role (which bypasses RLS) can touch them. Pipeline-only by design.
 
+-- The account-side runners (digest, push, personal RSS) reach every
+-- slow_news table through PostgREST as service_role. RLS bypass does
+-- not substitute for schema usage and table privileges; the original
+-- application of this schema granted service_role nothing and every
+-- runner call failed with 42501 until these grants were applied live
+-- on 2026-12-01.
+grant usage on schema slow_news to service_role;
+grant select, insert, update, delete on all tables in schema slow_news to service_role;
+grant usage, select on all sequences in schema slow_news to service_role;
+
 -- Owner-only user tables.
 grant select, insert, update, delete on
   slow_news.profiles, slow_news.user_preferences, slow_news.arc_follows,
