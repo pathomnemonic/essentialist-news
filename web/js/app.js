@@ -32,6 +32,16 @@
     // place are the reader's, kept on this device.
     viewMode: "list",
     cardIndex: 0,
+    // One level below (iteration 13): how many score bands below
+    // the reader's bar the end of feed reveal has opened in this
+    // view. Session state only: it is never written to the stored
+    // view, and the bar itself never moves; changing any filter
+    // (the bar, a domain, the timeframe, the subject) closes the
+    // reveal back to the reader's own bar.
+    revealLevels: 0,
+    // The reader's order (iteration 13): one of the Filters
+    // sort values, restored and stored with the rest of the view.
+    sort: "significance-desc",
   };
 
   var follows = loadFollows();
@@ -64,6 +74,7 @@
   state.minScore = restoredView.minScore;
   state.domains = restoredView.domains;
   state.timeframe = restoredView.timeframe;
+  state.sort = restoredView.sort;
 
   function loadSeenState() {
     try {
@@ -84,11 +95,18 @@
             minScore: state.minScore,
             domains: state.domains.slice(),
             timeframe: state.timeframe,
+            sort: state.sort,
           },
         })
       );
     } catch (e) {
       /* storage unavailable; the feed still works */
+    }
+    // Account sync (accounts task): a signed in reader's view
+    // follows their account. Debounced inside account.js; a no-op
+    // signed out and when the module is absent.
+    if (window.EssentialistAccount) {
+      window.EssentialistAccount.noteViewChanged();
     }
   }
 
@@ -149,6 +167,9 @@
     } catch (e) {
       /* ignore */
     }
+    if (window.EssentialistAccount) {
+      window.EssentialistAccount.syncArcFollows(follows);
+    }
   }
 
   function isFollowing(arcId) {
@@ -202,6 +223,11 @@
       localStorage.setItem(cfg.SAVED_KEY, JSON.stringify(savedStories));
     } catch (e) {
       /* storage unavailable; the marks live for this session */
+    }
+    // Pro: saved stories sync through the account (account.js
+    // checks the reader's Pro state itself).
+    if (window.EssentialistAccount) {
+      window.EssentialistAccount.syncSavedStories(savedStories);
     }
   }
 
@@ -282,10 +308,10 @@
     var text = document.getElementById("filter-toggle-text");
     if (!toggle || !text) return;
     toggle.setAttribute("aria-expanded", filterOpen ? "true" : "false");
-    if (filterOpen) {
-      text.textContent = "Close";
-      return;
-    }
+    // The button's words no longer toggle (iteration 13): the
+    // pop up carries its own close X, so the button always names
+    // the filters, and marks a non default view the same way it
+    // always has.
     var label = F.filtersControlText(
       {
         minScore: state.minScore,
@@ -302,27 +328,53 @@
     // defaults, and the control says so the same way.
     if (state.subject) label = "Filters · set";
     text.textContent = label;
+    // The button carries its set state in its fill as well as its
+    // words (iteration 13): a view that differs from the defaults
+    // tints the button, so the state reads at a glance.
+    toggle.classList.toggle("is-set", label !== "Filters");
   }
 
   function setFilterOpen(open) {
     filterOpen = open;
     var bar = document.querySelector(".filter-bar");
     if (bar) bar.hidden = !open;
+    var backdrop = document.getElementById("filter-backdrop");
+    if (backdrop) backdrop.hidden = !open;
     updateFilterControl();
+    if (open) {
+      var close = document.getElementById("filter-close");
+      if (close) close.focus();
+    }
   }
 
   function buildFilterBar() {
     var toggle = document.getElementById("filter-toggle");
     if (toggle) {
       toggle.addEventListener("click", function () {
-        setFilterOpen(!filterOpen);
+        setFilterOpen(true);
       });
     }
+    // The pop up's own ways out (iteration 13): its X, the
+    // backdrop, and Escape. Choosing filters inside never closes
+    // it; the reader closes it when they are done.
+    var closeBtn = document.getElementById("filter-close");
+    if (closeBtn)
+      closeBtn.addEventListener("click", function () {
+        setFilterOpen(false);
+      });
+    var backdrop = document.getElementById("filter-backdrop");
+    if (backdrop)
+      backdrop.addEventListener("click", function () {
+        setFilterOpen(false);
+      });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && filterOpen) setFilterOpen(false);
+    });
     setFilterOpen(false);
 
     var chips = document.getElementById("domain-chips");
     cfg.DOMAINS.forEach(function (domain) {
-      var chip = C.el("button", "chip");
+      var chip = C.el("button", "chip tag-domain-" + C.domainSlug(domain));
       // Selection shows by a check mark as well as by color, so the
       // state reads without relying on the tint. On a first visit
       // every domain is included and every chip starts checked; a
@@ -341,7 +393,17 @@
         state.domains.indexOf(domain) !== -1 ? "true" : "false"
       );
       chip.addEventListener("click", function () {
+        // Domain filtering is Pro (owner ruling, 2026-11-30): a
+        // free reader's domains stay as they are, and the chips
+        // carry the small lock (account.js decorates them).
+        if (
+          window.EssentialistAccount &&
+          !window.EssentialistAccount.canUse("domains")
+        ) {
+          return;
+        }
         state.domains = F.toggleDomain(state.domains, domain);
+        state.revealLevels = 0;
         chip.setAttribute(
           "aria-pressed",
           state.domains.indexOf(domain) !== -1 ? "true" : "false"
@@ -357,6 +419,7 @@
     out.textContent = state.minScore.toFixed(1);
     slider.addEventListener("input", function () {
       state.minScore = parseFloat(slider.value);
+      state.revealLevels = 0;
       out.textContent = state.minScore.toFixed(1);
       render();
     });
@@ -370,8 +433,24 @@
         // where they resume.
         radio.checked = radio.value === state.timeframe;
         radio.addEventListener("change", function () {
+          // Time range selection is Pro (owner ruling, 2026-11-30):
+          // free readers keep the default week. The radios carry
+          // the small lock; choosing one without Pro changes
+          // nothing and the checked radio stays the reader's own.
+          if (
+            window.EssentialistAccount &&
+            !window.EssentialistAccount.canUse("timeframe")
+          ) {
+            document
+              .querySelectorAll('input[name="timeframe"]')
+              .forEach(function (r) {
+                r.checked = r.value === state.timeframe;
+              });
+            return;
+          }
           var was = state.timeframe;
           state.timeframe = radio.value;
+          state.revealLevels = 0;
           // All time (iteration 12, owner ruling 2026-11-30):
           // choosing it moves the bar to 8.0 as a starting
           // position, and leaves the bar fully the reader's from
@@ -385,6 +464,20 @@
           render();
         });
       });
+
+    // The order option (iteration 13, owner ruling): by
+    // significance or by time, each way, persisting with the
+    // rest of the view. The checked radio is the reader's
+    // restored order.
+    document.querySelectorAll('input[name="sort"]').forEach(function (radio) {
+      radio.checked = radio.value === state.sort;
+      radio.addEventListener("change", function () {
+        state.sort = radio.value;
+        state.revealLevels = 0;
+        state.cardIndex = 0;
+        render();
+      });
+    });
   }
 
   // --- Feed rendering -----------------------------------------------------
@@ -492,15 +585,14 @@
     return wrap;
   }
 
-  // The completion state, and under its line the run's scale: how
-  // much the latest run read to find these stories (owner ruling,
-  // 2026-11-30: the bare below bar count made the filtering look
-  // thinner than it is). The run line is built from the run
-  // statistics when they have loaded; until then, and when the
-  // file carries no such numbers, the line simply is not there.
-  var runStats = null;
-
-  function completionBlock(belowCount) {
+  // The completion state (iteration 13, owner ruling): the
+  // title, the below your bar line, and the one level below
+  // button directly under it. Every number here counts the
+  // reader's current view and nothing else: the below count is
+  // computed over the view's own criteria (see render), and the
+  // run totals sentence that used to ride here is gone; the
+  // funnel's three stages live on the Scoring page only.
+  function completionBlock(belowCount, viewCriteria) {
     var wrap = C.el("div", "completion-state");
     wrap.appendChild(
       C.el("p", "completion-title", F.SILENCE_TITLES["caught-up"])
@@ -508,23 +600,9 @@
     wrap.appendChild(
       C.el("p", "completion-line", F.completionLine(belowCount))
     );
-    var runLine = C.el("p", "completion-line completion-run-line");
-    var runText = F.completionRunLine(runStats);
-    runLine.hidden = !runText;
-    if (runText) runLine.textContent = runText;
-    wrap.appendChild(runLine);
+    var reveal = revealBlock(viewCriteria);
+    if (reveal) wrap.appendChild(reveal);
     return wrap;
-  }
-
-  // Fill the completion state's run line from the statistics, in
-  // place: the statistics load on their own schedule, usually
-  // after the feed has already rendered its closing block.
-  function refreshCompletionRunLine() {
-    var node = document.querySelector(".completion-run-line");
-    if (!node) return;
-    var text = F.completionRunLine(runStats);
-    node.hidden = !text;
-    if (text) node.textContent = text;
   }
 
   // Show the closing block once every visible event has been seen.
@@ -578,12 +656,52 @@
   function attachCardGestures(node, ev) {
     C.attachSwipe(node, {
       onSwipeSave: function () {
-        toggleSave(ev, node);
+        saveFromGesture(ev, node);
       },
       onSwipeDismiss: function () {
         dismissStory(ev);
       },
     });
+  }
+
+  // A save, from a swipe, the button, or the keyboard. In the
+  // list it lands where the reader is. In the card view it moves
+  // the reader on (iteration 13): the saved stamp lands, the
+  // story is kept, and the deck steps to the next story, the way
+  // a swipe carries you forward in the apps this view is modeled
+  // on. On the last story there is nowhere to step to, and the
+  // save simply lands.
+  function saveFromGesture(ev, node) {
+    toggleSave(ev, node);
+    if (state.viewMode !== "cards") return;
+    if (state.cardIndex >= lastVisible.length - 1) return;
+    setTimeout(function () {
+      if (state.viewMode === "cards") goCard(1);
+    }, 550);
+  }
+
+  // One level below (iteration 13, owner ruling): at the end of
+  // the articles in the current view, a button offering the next
+  // score band under the view's floor, when stories actually sit
+  // in it under the view's other criteria. Pressing it steps the
+  // session's reveal down one band and the view re renders with
+  // everything already shown still in place; the reader's saved
+  // bar never moves. Null when nothing sits below.
+  function revealBlock(viewCriteria) {
+    var pool = state.events.filter(function (ev) {
+      return dismissedIds.indexOf(ev.id) === -1;
+    });
+    var band = F.bandBelow(pool, viewCriteria);
+    if (!band) return null;
+    var wrap = C.el("div", "reveal-block");
+    var btn = C.el("button", "reveal-button", F.revealLabel(band));
+    btn.type = "button";
+    btn.addEventListener("click", function () {
+      state.revealLevels += 1;
+      render();
+    });
+    wrap.appendChild(btn);
+    return wrap;
   }
 
   function trackOpenCard(node, open) {
@@ -603,7 +721,12 @@
       return;
     }
     bar.hidden = false;
-    document.getElementById("subject-name").textContent = state.subject;
+    var name = document.getElementById("subject-name");
+    name.textContent = state.subject;
+    // The subject's name carries its color family here too
+    // (iteration 13): the header reads in the subject's color,
+    // the way its tag does on every card.
+    name.className = "tag tag-domain-" + C.domainSlug(state.subject);
     var note = document.getElementById("subject-note");
     var text = F.subjectExcludedNote(state.subject, state.domains);
     note.hidden = !text;
@@ -613,6 +736,7 @@
   function setSubject(domain) {
     if (cfg.DOMAINS.indexOf(domain) === -1) return;
     state.subject = domain;
+    state.revealLevels = 0;
     state.cardIndex = 0;
     render();
     var bar = document.getElementById("subject-bar");
@@ -622,6 +746,7 @@
   function clearSubject() {
     if (!state.subject) return;
     state.subject = null;
+    state.revealLevels = 0;
     state.cardIndex = 0;
     // A subject arrived by link (the Scoring page) should not
     // re-enter itself on the next load once the reader has left it.
@@ -651,11 +776,29 @@
     window.scrollTo(0, 0);
   }
 
-  // The card view: one story, in its expanded form, with the way
-  // through the deck kept quiet: a Previous and a Next at the
-  // ends, the position in words between them. Swipe and the arrow
-  // keys move the same way (wired in init).
-  function renderCardView(list, visible, belowCount) {
+  // The card view (iteration 13, owner ruling): one story as one
+  // full screen card, fitted to the screen it is read on. The
+  // card's face holds the whole story at that size; the rest
+  // waits behind its expand arrow, and only then can the card
+  // scroll inside itself. The way through the deck is the swipe
+  // (the card gestures), the keys, and a quiet overlaid way
+  // through kept at the card's foot: a Previous and a Next at
+  // the ends, the position in words between them. On the last
+  // story the one level below offer rides the same foot.
+  var stageWrap = null;
+
+  function fitStage(wrap) {
+    stageWrap = wrap;
+    wrap._fit = function () {
+      if (!wrap.isConnected) return;
+      var top = wrap.getBoundingClientRect().top + window.scrollY;
+      wrap.style.height =
+        Math.max(340, window.innerHeight - top - 10) + "px";
+    };
+    requestAnimationFrame(wrap._fit);
+  }
+
+  function renderCardView(list, visible, belowCount, viewCriteria) {
     if (pendingCardId != null) {
       state.cardIndex = F.cardIndexForId(visible, pendingCardId);
       pendingCardId = null;
@@ -664,26 +807,28 @@
     var ev = visible[state.cardIndex];
     var arc = ev.story_arc_id ? state.arcs[ev.story_arc_id] : null;
     var node = C.eventCard(ev, {
-      full: true,
+      stage: true,
       onArcClick: openArc,
       arcStatus: arc ? arc.status : null,
       now: state.now,
       onSubjectClick: setSubject,
       saved: isSaved(ev.id),
       onSave: function (e) {
-        toggleSave(e, node);
+        saveFromGesture(e, node);
       },
       onDismiss: dismissStory,
     });
     node.setAttribute("data-event-id", ev.id);
-    list.appendChild(node);
+    var wrap = C.el("div", "card-stage-wrap");
+    wrap.appendChild(node);
+    list.appendChild(wrap);
     attachCardGestures(node, ev);
     // The story on the screen counts as read, for the list's
     // muted treatment and for the completion state; the deck
     // itself never grays the story being read.
     markSeen(ev.id);
 
-    var nav = C.el("div", "card-nav");
+    var nav = C.el("div", "card-stage-nav");
     var prev = C.el("button", "arc-button", "Previous");
     prev.type = "button";
     prev.disabled = state.cardIndex <= 0;
@@ -705,9 +850,10 @@
       goCard(1);
     });
     nav.appendChild(next);
-    list.appendChild(nav);
+    wrap.appendChild(nav);
+    fitStage(wrap);
 
-    closingBlock = completionBlock(belowCount);
+    closingBlock = completionBlock(belowCount, viewCriteria);
     closingBlock.hidden = !F.allSeen(visible, sessionSeenIds);
     list.appendChild(closingBlock);
     saveViewState();
@@ -732,14 +878,48 @@
     renderSubjectBar();
     updateViewControl();
     var criteria = currentCriteria();
-    var inView = F.sortForFeed(F.filterEvents(state.events, criteria));
+    // The reveal (iteration 13): the reader's saved bar never
+    // moves. When they have asked to see one level below, the
+    // view's floor steps down by whole score bands for this
+    // render only, through the criteria copy the builders read.
+    var viewCriteria = criteria;
+    if (state.revealLevels > 0) {
+      viewCriteria = Object.assign({}, criteria, {
+        floorOverride: Math.max(
+          0,
+          F.effectiveFloor(criteria) - state.revealLevels
+        ),
+      });
+    }
+    // The reader's order (iteration 13): significance or time,
+    // each way, across the whole window.
+    var inView = F.sortEvents(
+      F.filterEvents(state.events, viewCriteria),
+      state.sort
+    );
     // Dismissed stories are out of the feed (iteration 12): the
     // criteria decide what the view holds, and the reader's own
     // dismissals leave it, in either reading mode.
     var visible = inView.filter(function (ev) {
       return dismissedIds.indexOf(ev.id) === -1;
     });
-    var belowCount = F.belowBarCount(state.events, criteria);
+    // Pro subfilters (accounts task): region, subtopic, hide list,
+    // well sourced only, and language, applied on top of the
+    // reader's own criteria. account.js returns the list unchanged
+    // for free readers and when nothing is set.
+    if (window.EssentialistAccount) {
+      visible = window.EssentialistAccount.applyFeedFilters(visible);
+    }
+    // The below your bar count (iteration 13, owner ruling):
+    // only stories inside this view's own criteria, the saved
+    // bar (never the reveal's lowered floor), and not stories
+    // the reader has dismissed out of the view. The completion
+    // block, the status line, and the visible feed then all
+    // describe the same set.
+    var pool = state.events.filter(function (ev) {
+      return dismissedIds.indexOf(ev.id) === -1;
+    });
+    var belowCount = F.belowBarCount(pool, criteria);
     lastVisible = visible;
     openCard = null;
     // The view on screen is the view that gets kept: saving here,
@@ -761,7 +941,7 @@
         // The view held stories and the reader dismissed every
         // one of them: that is a finish, not an empty result, and
         // it reads as the completion state.
-        closingBlock = completionBlock(belowCount);
+        closingBlock = completionBlock(belowCount, viewCriteria);
         closingBlock.hidden = false;
         list.appendChild(closingBlock);
       } else if (
@@ -770,21 +950,36 @@
         list.appendChild(quietDayBlock());
       } else {
         list.appendChild(
-          noMatchesBlock(belowCount, F.scopeCount(state.events, criteria))
+          noMatchesBlock(
+            belowCount,
+            F.scopeCount(state.events, viewCriteria)
+          )
         );
+        var emptyReveal = revealBlock(viewCriteria);
+        if (emptyReveal) list.appendChild(emptyReveal);
       }
       return;
     }
 
-    var minutes = F.readingMinutes(visible);
+    // The status line counts what cleared the reader's own bar,
+    // never what the reveal let in under it, and its denominator
+    // is the window's true story volume (iteration 13): the
+    // individual stories read and clustered into the events
+    // inside the window, summed from what the events carry.
+    var barFloor = F.effectiveFloor(criteria);
+    var atBar = visible.filter(function (ev) {
+      return ev.composite >= barFloor;
+    });
+    var minutes = F.readingMinutes(atBar);
     status.textContent = F.statusLine(
-      visible.length,
+      atBar.length,
       minutes,
-      F.statusWindowWord(state.timeframe)
+      F.statusWindowWord(state.timeframe),
+      F.windowStoryTotal(state.events, viewCriteria)
     );
 
     if (state.viewMode === "cards") {
-      renderCardView(list, visible, belowCount);
+      renderCardView(list, visible, belowCount, viewCriteria);
       return;
     }
 
@@ -832,7 +1027,7 @@
       visible.forEach(addCard);
     }
 
-    closingBlock = completionBlock(belowCount);
+    closingBlock = completionBlock(belowCount, viewCriteria);
     closingBlock.hidden = true;
     list.appendChild(closingBlock);
 
@@ -1016,54 +1211,13 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
-  // The run line: one quiet line under the status row carrying
-  // the opening's two facts about the run, the funnel and the
-  // updated stamp. Iteration 9 gave each its own line; iteration
-  // 10 merged them at the owner's density ruling, so the numbers
-  // and the stamp survive in a single line. The funnel half reads
-  // data/stats.json, the same file the Scoring page's run section
-  // reads, built by a pure builder from the numbers that file
-  // carries; the stamp half comes from the feed itself, in the
-  // date's short form (the full timestamp lives in the data). The
-  // two halves load independently and the line renders whichever
-  // have arrived; when neither has, the line stays hidden.
-  var funnelText = null;
-  var updatedText = null;
-
-  function renderRunLine() {
-    var node = document.getElementById("feed-funnel");
-    if (!node) return;
-    var parts = [];
-    if (funnelText) parts.push(funnelText);
-    if (updatedText) parts.push(updatedText);
-    if (!parts.length) {
-      node.hidden = true;
-      return;
-    }
-    node.textContent = parts.join(" ");
-    node.hidden = false;
-  }
-
-  function loadFunnelLine() {
-    fetch(cfg.STATS_URL)
-      .then(function (r) {
-        if (!r.ok) throw new Error("stats fetch failed");
-        return r.json();
-      })
-      .then(function (stats) {
-        runStats = stats;
-        funnelText = F.funnelLine(stats);
-        renderRunLine();
-        refreshCompletionRunLine();
-      })
-      .catch(function () {
-        /* No stats file: the funnel half simply never appears. */
-      });
-  }
-
   function init() {
     buildFilterBar();
-    loadFunnelLine();
+    // The full screen card refits when the screen changes size
+    // or turns (iteration 13).
+    window.addEventListener("resize", function () {
+      if (stageWrap && stageWrap._fit) stageWrap._fit();
+    });
     // The view control: one quiet word on the status row, naming
     // the mode a tap brings. The list is the default; the choice
     // is the reader's and persists like the rest of their state.
@@ -1113,7 +1267,7 @@
         var ev = lastVisible[state.cardIndex];
         if (ev) {
           var node = document.querySelector("#feed-list .card");
-          toggleSave(ev, node);
+          saveFromGesture(ev, node);
         }
       }
     });
@@ -1136,12 +1290,15 @@
         (feed.story_arcs || []).forEach(function (arc) {
           state.arcs[arc.id] = arc;
         });
-        // The updated stamp joins the run line under the status
-        // row, after the funnel half when that has loaded.
-        if (feed.generated_at) {
-          updatedText = "Updated " + C.formatDate(feed.generated_at);
-          if (feed.fixture) updatedText += " · Fixture";
-          renderRunLine();
+        // The one quiet line the opening keeps about the run
+        // (iteration 13, owner ruling): how long ago the feed
+        // was made, in the same relative voice as the cards'
+        // own timestamps. No counts, no stamp, no labels.
+        var updated = document.getElementById("feed-updated");
+        if (updated && feed.generated_at) {
+          updated.textContent =
+            "Updated " + C.formatRelative(feed.generated_at, Date.now());
+          updated.hidden = false;
         }
         render();
       })
@@ -1151,6 +1308,88 @@
           "app after visiting once while connected.";
       });
   }
+
+  // --- The tutorial's practice card -----------------------------------
+  //
+  // Iteration 13 (owner ruling): the introduction's lessons run
+  // on a meta practice story, inserted into the real feed by
+  // this hook and removed when the tutorial ends. The card is
+  // wired like a real one (subject path, swipe, expansion), with
+  // two honest differences: its save is local to the tutorial
+  // (the story is not real, so nothing is written to the Saved
+  // store), and it never enters state.events, so no count the
+  // feed prints (the status line, the below bar count, the
+  // completion block) ever includes it. On removal it is marked
+  // seen, like any story practiced on.
+  var practiceNode = null;
+  var practiceSaved = false;
+
+  function insertPracticeCard(ev) {
+    removePracticeCard();
+    var list = document.getElementById("feed-list");
+    if (!list) return null;
+    practiceSaved = false;
+    var node = C.eventCard(ev, {
+      stage: state.viewMode === "cards",
+      now: Date.now(),
+      onSubjectClick: setSubject,
+      saved: false,
+      onSave: function () {
+        practiceSaved = !practiceSaved;
+        C.setSavedState(node, practiceSaved);
+      },
+      onDismiss: function () {
+        removePracticeCard();
+      },
+    });
+    node.setAttribute("data-event-id", ev.id);
+    node.classList.add("practice-card");
+    C.attachSwipe(node, {
+      onSwipeSave: function () {
+        practiceSaved = !practiceSaved;
+        C.setSavedState(node, practiceSaved);
+      },
+      onSwipeDismiss: function () {
+        removePracticeCard();
+      },
+    });
+    if (state.viewMode === "cards") {
+      var wrap = C.el("div", "card-stage-wrap");
+      wrap.appendChild(node);
+      list.textContent = "";
+      closingBlock = null;
+      list.appendChild(wrap);
+      fitStage(wrap);
+    } else {
+      list.insertBefore(node, list.firstChild);
+      node.scrollIntoView({ block: "center" });
+    }
+    practiceNode = node;
+    return node;
+  }
+
+  function removePracticeCard() {
+    if (!practiceNode) return;
+    var node = practiceNode;
+    practiceNode = null;
+    markSeen(node.getAttribute("data-event-id"));
+    if (state.viewMode === "cards") {
+      render(); // hand the deck back to the real stories
+    } else if (node.isConnected) {
+      node.remove();
+    }
+  }
+
+  window.EssentialistFeed = {
+    insertPracticeCard: insertPracticeCard,
+    removePracticeCard: removePracticeCard,
+  };
+
+  // Account state changes (sign in, Pro granted, subfilters set)
+  // re-render the feed through the same path as any filter change.
+  document.addEventListener("essentialist-state-changed", function () {
+    if (state.events) render();
+  });
 
   document.addEventListener("DOMContentLoaded", init);
 })();

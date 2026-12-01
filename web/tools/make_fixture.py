@@ -3050,6 +3050,21 @@ SOURCE_TIERS = {
 }
 
 
+def load_tags_module():
+    """The pipeline's deterministic tagger (app/src/pipeline/tags.py),
+    loaded the same way as the feed list, so fixture events carry the
+    same regions and subtopics a live run would compute."""
+    tags_path = ROOT / "app" / "src" / "pipeline" / "tags.py"
+    spec = importlib.util.spec_from_file_location("fixture_tags", tags_path)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[spec.name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+TAGS = load_tags_module()
+
+
 def build_event(i, row):
     (headline, summary, differ, scale, permanence, domains, hours_ago,
      sources, arc_id, summary_kind, lineages) = row
@@ -3094,6 +3109,12 @@ def build_event(i, row):
         ),
         "sources": [name for name, _ in sources],
         "links": links,
+        # Region and subtopic tags from the pipeline's own rules
+        # (tags.py), so the Pro subfilters have something honest to
+        # bite on in the fixture too. Fixture outlets are names, not
+        # feed ids, so only the gazetteer signal applies.
+        "regions": TAGS.regions_for(headline, summary, []),
+        "subtopics": TAGS.subtopics_for(domains, headline, summary),
         "primary_link": links[0]["url"],
         "story_arc_id": arc_id,
         "score_history": [
@@ -3188,6 +3209,21 @@ def build_stats(events):
         },
         "score_bands": score_bands(events),
         "feeds": load_feed_list(),
+        # The run's funnel stages, in the pipeline's shape (iteration
+        # 13): the fixture models one wide run, so its stage counts
+        # are fixed, plausible, and internally chained: every stage
+        # holds no more than the stage before it, and the last stage
+        # is the published set itself.
+        "funnel": {
+            "feeds_read": len(load_feed_list()),
+            "items_read": sum(RAW_ITEMS.values()),
+            "items_after_dedup": 1502,
+            "events_grouped": 1180,
+            "candidates_eligible": 236,
+            "candidates_taken": len(events),
+            "events_scored": len(events),
+            "events_published": len(events),
+        },
     }
 
 
@@ -3197,6 +3233,29 @@ def main():
     # window the reader opens on is unchanged.
     events = [build_event(i + 1, row)
               for i, row in enumerate(EVENTS + BACKFILL_EVENTS)]
+    # The individual stories read behind each event (iteration 13):
+    # every event carries at least one article per outlet it names,
+    # and the rest of the run's raw intake lands in proportion to
+    # how big the story is (its score times its outlets), allocated
+    # by largest remainder so the counts sum exactly to the stats'
+    # raw total. The feed's status line sums these per window, so
+    # the fixture's denominators reconcile with its funnel counts.
+    total_items = sum(RAW_ITEMS.values())
+    mins = [e["outlet_count"] for e in events]
+    weights = [e["composite"] * e["outlet_count"] for e in events]
+    rest = total_items - sum(mins)
+    raw_shares = [rest * w / sum(weights) for w in weights]
+    extras = [int(x) for x in raw_shares]
+    by_remainder = sorted(
+        range(len(events)),
+        key=lambda i: raw_shares[i] - extras[i],
+        reverse=True,
+    )
+    for i in by_remainder[: rest - sum(extras)]:
+        extras[i] += 1
+    for e, minimum, extra in zip(events, mins, extras):
+        e["item_count"] = minimum + extra
+    assert sum(e["item_count"] for e in events) == total_items
     # The Phase III readout was first judged on an early single report
     # and re-judged once the full results were corroborated: its score
     # history carries both judgments.

@@ -369,6 +369,7 @@ test("a saved view restores the reader's settings on a fresh load", () => {
     minScore: 7.5,
     domains: ["Geopolitics", "Climate & Energy"],
     timeframe: "30d",
+    sort: "significance-desc",
   });
   // A first visit has no stored view and gets the defaults exactly.
   assert.deepEqual(
@@ -377,7 +378,15 @@ test("a saved view restores the reader's settings on a fresh load", () => {
       minScore: Config.DEFAULT_MIN_SCORE,
       domains: Config.DOMAINS,
       timeframe: "7d",
+      sort: "significance-desc",
     });
+  // The sort order (iteration 13) restores like the rest of the
+  // view, and an unknown one falls back to the default.
+  assert.equal(
+    Filters.restoreView({ sort: "time-asc" }, defaults).sort, "time-asc");
+  assert.equal(
+    Filters.restoreView({ sort: "sideways" }, defaults).sort,
+    "significance-desc");
   // A stored empty domain list is a real view (every domain
   // switched off) and is honored, not widened back to all.
   assert.deepEqual(
@@ -390,11 +399,13 @@ test("a saved view restores the reader's settings on a fresh load", () => {
       { minScore: 42, domains: ["Geopolitics", "Nonsense"],
         timeframe: "year" },
       defaults),
-    { minScore: 10, domains: ["Geopolitics"], timeframe: "7d" });
+    { minScore: 10, domains: ["Geopolitics"], timeframe: "7d",
+      sort: "significance-desc" });
   assert.deepEqual(Filters.restoreView("junk", defaults), {
     minScore: Config.DEFAULT_MIN_SCORE,
     domains: Config.DOMAINS,
     timeframe: "7d",
+    sort: "significance-desc",
   });
 });
 
@@ -982,33 +993,43 @@ test("card order: the lean face, then the expand region with the rest", () => {
       primary_link: "https://x.example/1",
       story_arc_id: null,
     };
-    // The list form (iteration 11, owner ruling): the face is the
-    // subject and date line, the headline, the blurb, and the
-    // significance line, then the expand control. Everything else
-    // waits in the region the control opens.
+    // The list form (iteration 13, owner ruling): the face is
+    // exactly three things, the one small top line (subject,
+    // how long ago, the score tile), the title, and the short
+    // description. Everything else waits in the region the
+    // card's own arrow opens.
     const card = Cards.eventCard(event, {});
     assert.deepEqual(
       card.children.map((n) => n.className),
-      ["card-meta", "card-headline", "summary", "card-assess",
-       "card-more", "card-expand"]);
+      ["card-meta", "card-headline", "summary", "card-more",
+       "card-expand"]);
+    // The top line: the subject tile (carrying its color
+    // family), the age, and the score tile carrying just the
+    // number, colored by its heat.
+    const meta = card.children[0];
+    assert.deepEqual(
+      meta.children.map((n) => n.className),
+      ["tag tag-domain-geopolitics", "card-date", "score-tile heat-orange"]);
+    assert.equal(meta.children[2].textContent, "7.5");
     // The headline's words ride in its link (iteration 10): the
     // heading holds one anchor, and the anchor holds the text.
     assert.equal(card.children[1].children.length, 1);
     assert.equal(card.children[1].children[0].textContent, "A headline");
     assert.equal(card.children[2].textContent, "A summary.");
-    // The face's assessment block is the significance line alone.
-    const assess = card.children[3];
-    assert.deepEqual(
-      assess.children.map((n) => n.className), ["score-line"]);
-    // The region starts closed, and carries the rest in the card's
-    // settled order: the trust and arc line, the scoring
+    // The region starts closed, and carries the rest in the
+    // card's settled order: the assessment block (the score
+    // sentence and the trust and arc line), the scoring
     // disclosure, the differ block, the sources.
-    const region = card.children[4];
+    const region = card.children[3];
     assert.equal(region.hidden, true);
     assert.deepEqual(
       region.children.map((n) => n.className),
-      ["meta-line", "why-score", "differ", "sources"]);
-    assert.equal(region.children[0].textContent, "Well sourced");
+      ["card-assess", "why-score", "differ", "sources"]);
+    const assess = region.children[0];
+    assert.deepEqual(
+      assess.children.map((n) => n.className),
+      ["score-line", "meta-line"]);
+    assert.equal(assess.children[1].textContent, "Well sourced");
     // Three outlets, two named on the sources face: the expansion
     // control carries the singular form in the built card.
     const sources = region.children[3];
@@ -1018,7 +1039,7 @@ test("card order: the lean face, then the expand region with the rest", () => {
     assert.equal(button.textContent, "Show 1 more source");
     // The expand control starts closed, and setCardExpanded moves
     // the region, the state, and the arrow together.
-    const expand = card.children[5];
+    const expand = card.children[4];
     assert.equal(expand.attributes["aria-expanded"], "false");
     assert.equal(Cards.setCardExpanded(card, true), true);
     assert.equal(region.hidden, false);
@@ -1028,9 +1049,8 @@ test("card order: the lean face, then the expand region with the rest", () => {
     assert.equal(region.hidden, true);
     assert.equal(expand.children[0].textContent, "▾");
 
-    // The expanded form (the card view's card) is the pre
-    // iteration 11 card whole: no region, no control, the trust
-    // and arc line back in the assessment block.
+    // The full form is the whole card at once: no region, no
+    // control, the assessment block back under the summary.
     const full = Cards.eventCard(event, { full: true });
     assert.deepEqual(
       full.children.map((n) => n.className),
@@ -1070,13 +1090,14 @@ test("the longer version rides in the expanded set, under its heading", () => {
       primary_link: "https://x.example/1",
       story_arc_id: null,
     };
-    // In the list form the longer version leads the expand region.
+    // In the list form the longer version leads the expand
+    // region's story set, right after the assessment block.
     const card = Cards.eventCard(event, {});
     const region = card.children.find((n) => n.className === "card-more");
-    assert.equal(region.children[0].className, "extended");
-    assert.equal(region.children[0].children[0].textContent,
-      "More of the story");
-    assert.equal(region.children[0].children[1].textContent,
+    const extended = region.children.find((n) => n.className === "extended");
+    assert.equal(region.children[0].className, "card-assess");
+    assert.equal(extended.children[0].textContent, "More of the story");
+    assert.equal(extended.children[1].textContent,
       "A longer telling. It runs to several sentences.");
     // In the expanded form it follows the assessment block.
     const full = Cards.eventCard(event, { full: true });
@@ -1098,7 +1119,10 @@ test("the longer version rides in the expanded set, under its heading", () => {
   }
 });
 
-test("a seen story stays in the list and turns quiet, marked Read", () => {
+test("a seen story stays in the list and turns quiet, with no marker word", () => {
+  // Iteration 13 (owner ruling): the word Read came off the face;
+  // it read as a broken control. The muted class alone carries
+  // the seen state now, and its persistence is untouched.
   globalThis.document = {
     createElement: fakeElement,
     createTextNode: (text) => ({ text }),
@@ -1122,28 +1146,23 @@ test("a seen story stays in the list and turns quiet, marked Read", () => {
       primary_link: "https://x.example/1",
       story_arc_id: null,
     };
-    // Built seen: the muted class, and the marker in the meta.
+    const hasMarker = (node) =>
+      (node.className || "").split(" ").includes("seen-marker") ||
+      (node.children || []).some(hasMarker);
+    // Built seen: the muted class, and no marker anywhere.
     const seen = Cards.eventCard(event, { seen: true });
-    assert.equal(seen.className, "card card-seen");
-    const markers = seen.children[0].children.filter(
-      (n) => n.className === "seen-marker");
-    assert.equal(markers.length, 1);
-    assert.equal(markers[0].textContent, "Read");
+    assert.equal(seen.className, "card card-seen card-list");
+    assert.equal(hasMarker(seen), false);
     // Built unseen: neither.
     const fresh = Cards.eventCard(event, {});
-    assert.equal(fresh.className, "card");
-    assert.equal(
-      fresh.children[0].children.some((n) => n.className === "seen-marker"),
-      false);
+    assert.equal(fresh.className, "card card-list");
+    assert.equal(hasMarker(fresh), false);
     // Applied live, as a story scrolls past: the same end state,
-    // and applying it twice marks nothing twice.
+    // and applying it twice changes nothing twice.
     Cards.applySeen(fresh);
     Cards.applySeen(fresh);
-    assert.equal(fresh.className, "card card-seen");
-    assert.equal(
-      fresh.children[0].children.filter(
-        (n) => n.className === "seen-marker").length,
-      1);
+    assert.equal(fresh.className, "card card-list card-seen");
+    assert.equal(hasMarker(fresh), false);
   } finally {
     delete globalThis.document;
   }
@@ -1522,9 +1541,11 @@ test("all time: every age is in scope, and the bar stays the reader's", () => {
     Filters.effectiveFloor({ minScore: 7.5, timeframe: "all" }), 7.5);
   assert.equal(
     Filters.effectiveFloor({ minScore: 5.5, timeframe: "major" }), 8.0);
-  // The view names it, the quiet titles cover it, and a stored
-  // All time view restores as itself.
-  assert.equal(Filters.TIMEFRAME_LABELS.all, "All time");
+  // The view names it (Everything so far since the iteration 13
+  // rename: the app has only been logging recently, and the name
+  // says so), the quiet titles cover it, and a stored view of it
+  // restores as itself.
+  assert.equal(Filters.TIMEFRAME_LABELS.all, "Everything so far");
   assert.equal(Filters.quietDayTitle("all"), "A quiet run.");
   const restored = Filters.restoreView(
     { minScore: 8.0, domains: [], timeframe: "all" },
@@ -1680,4 +1701,275 @@ test("card actions: Save and Dismiss ride only when handlers are given", () => {
   } finally {
     delete globalThis.document;
   }
+});
+
+test("status line: the out of form states the window's true story volume", () => {
+  // Iteration 13 (owner ruling): the denominator is the number
+  // of individual stories read and clustered into the events
+  // inside the window, so a small cleared count reads as strong
+  // filtering. Without a total the plain form stands.
+  assert.equal(
+    Filters.statusLine(6, 1, "this week", 1560),
+    "6 out of 1,560 stories cleared your bar this week · about a minute of reading.");
+  assert.equal(
+    Filters.statusLine(1, 1, "today", 1),
+    "1 out of 1 story cleared your bar today · about a minute of reading.");
+  assert.equal(
+    Filters.statusLine(6, 1, "this week", null),
+    "6 stories cleared your bar this week · about a minute of reading.");
+  assert.equal(
+    Filters.statusLine(6, 1, null, 1560),
+    "6 out of 1,560 stories cleared your bar · about a minute of reading.");
+});
+
+test("window story total: sums what the events carry, never a partial sum", () => {
+  // The honesty rule: the total is the sum of item_count over
+  // the in scope events only, and if any in scope event carries
+  // no count the total is null (the status line then prints no
+  // denominator at all) rather than a padded or partial number.
+  const counted = [
+    { ...ev("a", 7, ["Geopolitics"], 2), item_count: 12 },
+    { ...ev("b", 6, ["Geopolitics"], 3), item_count: 30 },
+    { ...ev("c", 6, ["Climate & Energy"], 3), item_count: 99 },
+  ];
+  const crit = { minScore: 5.5, domains: ["Geopolitics"], timeframe: "7d", now: NOW };
+  assert.equal(Filters.windowStoryTotal(counted, crit), 42);
+  const partial = [
+    { ...ev("a", 7, ["Geopolitics"], 2), item_count: 12 },
+    { ...ev("b", 6, ["Geopolitics"], 3) },
+  ];
+  assert.equal(Filters.windowStoryTotal(partial, crit), null);
+  assert.equal(Filters.windowStoryTotal([], crit), null);
+  // An out of scope event without a count does not poison it.
+  const outsideUncounted = [
+    { ...ev("a", 7, ["Geopolitics"], 2), item_count: 12 },
+    { ...ev("c", 6, ["Climate & Energy"], 3) },
+  ];
+  assert.equal(Filters.windowStoryTotal(outsideUncounted, crit), 12);
+});
+
+test("one level below: the band under the floor, named plainly", () => {
+  // Iteration 13 (owner ruling): a bar of 7.0 offers the 6.0 to
+  // 6.9 band, counting only stories inside the view's other
+  // criteria; the offer steps down band by band and stops at
+  // the floor of the scale and at an empty band.
+  const events = [
+    ev("in-band", 6.5, ["Geopolitics"], 2),
+    ev("in-band-2", 6.0, ["Geopolitics"], 3),
+    ev("at-bar", 7.0, ["Geopolitics"], 2),
+    ev("lower", 5.5, ["Geopolitics"], 2),
+    ev("other-domain", 6.5, ["Climate & Energy"], 2),
+  ];
+  const crit = { minScore: 7.0, domains: ["Geopolitics"], timeframe: "7d", now: NOW };
+  assert.deepEqual(Filters.bandBelow(events, crit), { lo: 6, hi: 7, count: 2 });
+  assert.equal(Filters.revealLabel(Filters.bandBelow(events, crit)),
+    "Show stories scored 6.0 to 6.9");
+  assert.equal(Filters.loweredFloor(crit), 6);
+  // Stepped down once (the override), the next band is 5 to 6.
+  const stepped = { ...crit, floorOverride: 6 };
+  assert.deepEqual(Filters.bandBelow(events, stepped), { lo: 5, hi: 6, count: 1 });
+  // Nothing in the band: no offer. Nothing below zero: no offer.
+  assert.equal(Filters.bandBelow([ev("x", 7.5, ["Geopolitics"], 2)], crit), null);
+  assert.equal(
+    Filters.bandBelow(events, { ...crit, minScore: 0.5, floorOverride: 0 }),
+    null);
+  assert.equal(Filters.revealLabel(null), null);
+});
+
+test("floor override: the reveal lowers a view without touching the bar", () => {
+  const crit = { minScore: 7.0, domains: [], timeframe: "7d", now: NOW };
+  const events = [ev("a", 6.5, ["Geopolitics"], 2), ev("b", 7.5, ["Geopolitics"], 2)];
+  assert.deepEqual(
+    Filters.filterEvents(events, crit).map((e) => e.id), ["b"]);
+  assert.deepEqual(
+    Filters.filterEvents(events, { ...crit, floorOverride: 6 }).map((e) => e.id).sort(),
+    ["a", "b"]);
+  assert.equal(Filters.effectiveFloor({ ...crit, floorOverride: 6 }), 6);
+  // Below counts read the same floor the view reads.
+  assert.equal(Filters.belowBarCount(events, { ...crit, floorOverride: 6 }), 0);
+  assert.equal(Filters.belowBarCount(events, crit), 1);
+});
+
+test("sort orders: significance or time, each way, defaulting to significance down", () => {
+  // Iteration 13 (owner ruling): the reader's order, applied
+  // across the whole window. Ties in significance break by
+  // recency; an unknown order falls back to the default.
+  const events = [
+    ev("old-high", 8.0, ["Geopolitics"], 48),
+    ev("new-mid", 6.0, ["Geopolitics"], 2),
+    ev("mid-high", 8.0, ["Geopolitics"], 24),
+    ev("new-low", 4.0, ["Geopolitics"], 1),
+  ];
+  const ids = (list) => list.map((e) => e.id);
+  assert.deepEqual(ids(Filters.sortEvents(events, "significance-desc")),
+    ["mid-high", "old-high", "new-mid", "new-low"]);
+  assert.deepEqual(ids(Filters.sortEvents(events, "significance-asc")),
+    ["new-low", "new-mid", "mid-high", "old-high"]);
+  assert.deepEqual(ids(Filters.sortEvents(events, "time-desc")),
+    ["new-low", "new-mid", "mid-high", "old-high"]);
+  assert.deepEqual(ids(Filters.sortEvents(events, "time-asc")),
+    ["old-high", "mid-high", "new-mid", "new-low"]);
+  assert.deepEqual(ids(Filters.sortEvents(events, "bogus")),
+    ids(Filters.sortEvents(events, "significance-desc")));
+  assert.equal(Filters.DEFAULT_SORT, "significance-desc");
+});
+
+test("the score tile heat: green low, yellow middle, red at the top", () => {
+  // Iteration 13 (owner ruling): the mapping pinned band by
+  // band, honest to the score bands.
+  assert.equal(Cards.scoreHeatClass(0), "heat-green");
+  assert.equal(Cards.scoreHeatClass(3.9), "heat-green");
+  assert.equal(Cards.scoreHeatClass(4.0), "heat-lime");
+  assert.equal(Cards.scoreHeatClass(4.9), "heat-lime");
+  assert.equal(Cards.scoreHeatClass(5.0), "heat-yellow");
+  assert.equal(Cards.scoreHeatClass(5.9), "heat-yellow");
+  assert.equal(Cards.scoreHeatClass(6.0), "heat-amber");
+  assert.equal(Cards.scoreHeatClass(6.9), "heat-amber");
+  assert.equal(Cards.scoreHeatClass(7.0), "heat-orange");
+  assert.equal(Cards.scoreHeatClass(7.9), "heat-orange");
+  assert.equal(Cards.scoreHeatClass(8.0), "heat-red");
+  assert.equal(Cards.scoreHeatClass(10), "heat-red");
+});
+
+test("domain slugs name the six color families", () => {
+  assert.equal(Cards.domainSlug("Geopolitics"), "geopolitics");
+  assert.equal(Cards.domainSlug("Science & Medicine"), "science-medicine");
+  assert.equal(Cards.domainSlug("AI & Technology"), "ai-technology");
+  assert.equal(Cards.domainSlug("Macroeconomics"), "macroeconomics");
+  assert.equal(Cards.domainSlug("Climate & Energy"), "climate-energy");
+  assert.equal(Cards.domainSlug("Policy & Law"), "policy-law");
+});
+
+test("the stage card: the same three thing face, the full list in its expansion", () => {
+  // Iteration 13 (owner rulings 10 and 13): the card view's
+  // card is the three thing face at full screen size; its
+  // expansion carries the sources as a full list, open, with
+  // no second toggle and no compact line.
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const event = {
+      id: "card-stage-1",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 3, outlet_count: 3, lineage_count: 3,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [],
+      sources_differ: null,
+      links: [
+        { source: "A", url: "https://x.example/1", title: "t", tier: 2 },
+        { source: "B", url: "https://x.example/2", title: "t", tier: 2 },
+        { source: "C", url: "https://x.example/3", title: "t", tier: 1 },
+      ],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+    };
+    const findByClass = (node, cls) => {
+      if ((node.className || "").split(" ").includes(cls)) return node;
+      for (const child of node.children || []) {
+        const hit = findByClass(child, cls);
+        if (hit) return hit;
+      }
+      return null;
+    };
+    const card = Cards.eventCard(event, { stage: true, now: NOW });
+    assert.ok(card.className.includes("card-stage"));
+    assert.deepEqual(
+      card.children.map((n) => n.className),
+      ["card-meta", "card-headline", "summary", "card-more", "card-expand"]);
+    const region = card.children[3];
+    assert.equal(region.children[0].className, "card-assess");
+    const sources = findByClass(region, "sources");
+    assert.ok(sources, "the expansion carries the sources");
+    assert.equal(findByClass(sources, "sources-compact"), null,
+      "no compact line in the stage expansion");
+    const list = findByClass(sources, "source-list");
+    assert.ok(list && !list.hidden, "the full list stands open");
+    assert.equal(list.children.length, 3);
+    // The face's tile carries its heat class.
+    const tile = findByClass(card, "score-tile");
+    assert.ok(tile.className.includes("heat-orange"));
+    assert.equal(tile.textContent, "7.5");
+    // And the subject tag carries its color family.
+    const tag = findByClass(card, "tag");
+    assert.ok(tag.className.includes("tag-domain-geopolitics"));
+  } finally {
+    delete globalThis.document;
+  }
+});
+
+test("setSavedState follows the save button into the expansion", () => {
+  // Iteration 13: the actions live in the expanded set; the
+  // in place save sync finds the button there.
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const event = {
+      id: "card-save-sync",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 2, outlet_count: 2, lineage_count: 2,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [],
+      sources_differ: null,
+      links: [{ source: "A", url: "https://x.example/1", title: "t", tier: 2 }],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+    };
+    const findByClass = (node, cls) => {
+      if ((node.className || "").split(" ").includes(cls)) return node;
+      for (const child of node.children || []) {
+        const hit = findByClass(child, cls);
+        if (hit) return hit;
+      }
+      return null;
+    };
+    const card = Cards.eventCard(event, {
+      now: NOW, saved: false, onSave() {}, onDismiss() {},
+    });
+    // The face carries no actions; the region does.
+    assert.equal(findByClass(card.children[0], "card-actions"), null);
+    const region = findByClass(card, "card-more");
+    assert.ok(findByClass(region, "card-actions"));
+    const save = findByClass(card, "card-action-save");
+    assert.equal(save.textContent, "Save");
+    Cards.setSavedState(card, true);
+    assert.equal(save.textContent, "Saved");
+    assert.equal(save.attributes["aria-pressed"], "true");
+    Cards.setSavedState(card, false);
+    assert.equal(save.textContent, "Save");
+    assert.equal(save.attributes["aria-pressed"], "false");
+  } finally {
+    delete globalThis.document;
+  }
+});
+
+test("subtopic families mirror the taxonomy honestly", () => {
+  const map = Config.SUBTOPIC_DOMAINS;
+  assert.ok(map && typeof map === "object");
+  for (const [subtopic, domain] of Object.entries(map)) {
+    assert.ok(Config.SUBTOPICS.includes(subtopic),
+      subtopic + " is not a known subtopic");
+    assert.ok(Config.DOMAINS.includes(domain),
+      domain + " is not a known domain");
+    // Every mapped subtopic resolves to a real domain color class.
+    assert.ok(Cards.domainSlug(domain), domain + " has no slug");
+  }
+  // Trade sits in two subjects' taxonomies, so it claims neither
+  // family and keeps the neutral chip.
+  assert.equal(map["Trade"], undefined);
+  // Every subtopic but Trade has exactly one home.
+  assert.equal(Object.keys(map).length, Config.SUBTOPICS.length - 1);
 });

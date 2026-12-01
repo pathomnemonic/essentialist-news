@@ -1,0 +1,161 @@
+import { createRequire } from "node:module";
+import test from "node:test";
+import assert from "node:assert/strict";
+
+const require = createRequire(import.meta.url);
+const P = require("../js/pro.js");
+const cfg = require("../js/config.js");
+
+const PRO = { active: true, signed_in: true };
+const FREE = { active: false, signed_in: true };
+const OUT = { active: false, signed_in: false };
+
+test("the gates: domains, timeframe, and digest topics are Pro", () => {
+  for (const feature of ["domains", "timeframe", "digest-domains", "bars", "export", "color-schemes"]) {
+    assert.equal(P.canUse(PRO, feature), true, feature);
+    assert.equal(P.canUse(FREE, feature), false, feature);
+    assert.equal(P.canUse(OUT, feature), false, feature);
+    assert.equal(P.canUse(null, feature), false, feature);
+  }
+});
+
+test("the bar itself is never gated", () => {
+  assert.equal(P.canUse(FREE, "bar"), true);
+  assert.equal(P.canUse(OUT, "score"), true);
+});
+
+test("config mirrors the pipeline taxonomy", () => {
+  assert.equal(cfg.REGIONS.length, 7);
+  assert.ok(cfg.SUBTOPICS.includes("Artificial Intelligence"));
+  assert.ok(cfg.SUBTOPICS.includes("Central Banks"));
+  assert.equal(new Set(cfg.SUBTOPICS).size, cfg.SUBTOPICS.length);
+});
+
+function ev(overrides) {
+  return Object.assign(
+    {
+      id: "e1",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      composite: 7.0,
+      scale: 7.0,
+      permanence: 7.0,
+      domains: ["Geopolitics"],
+      regions: ["Asia"],
+      subtopics: ["Diplomacy"],
+      lineage_count: 3,
+      languages: ["en", "ja"],
+      event_date: "2026-11-30T00:00:00Z",
+      links: [{ source: "Wire", url: "https://example.org/x" }],
+    },
+    overrides || {}
+  );
+}
+
+test("subfilters: region and subtopic match on the event's tags", () => {
+  const sub = P.parseSubfilters(JSON.stringify({ regions: ["Europe"] }));
+  assert.equal(P.matchesSubfilters(ev(), sub), false);
+  assert.equal(P.matchesSubfilters(ev({ regions: ["Europe", "Asia"] }), sub), true);
+  const byTopic = P.parseSubfilters(JSON.stringify({ subtopics: ["Trade"] }));
+  assert.equal(P.matchesSubfilters(ev(), byTopic), false);
+  assert.equal(P.matchesSubfilters(ev({ subtopics: ["Trade"] }), byTopic), true);
+});
+
+test("subfilters: well sourced only is a lineage floor", () => {
+  const sub = P.parseSubfilters(JSON.stringify({ minLineages: 3 }));
+  assert.equal(P.matchesSubfilters(ev({ lineage_count: 2 }), sub), false);
+  assert.equal(P.matchesSubfilters(ev({ lineage_count: 3 }), sub), true);
+});
+
+test("subfilters: the hide list reads headline and summary", () => {
+  const sub = P.parseSubfilters(JSON.stringify({ hiddenTerms: ["celebrity"] }));
+  assert.equal(P.matchesSubfilters(ev({ headline: "A celebrity wedding" }), sub), false);
+  assert.equal(P.matchesSubfilters(ev(), sub), true);
+});
+
+test("subfilters: a missing languages field reads as English", () => {
+  const sub = P.parseSubfilters(JSON.stringify({ languages: ["en"] }));
+  const noLang = ev();
+  delete noLang.languages;
+  assert.equal(P.matchesSubfilters(noLang, sub), true);
+  const fr = P.parseSubfilters(JSON.stringify({ languages: ["fr"] }));
+  assert.equal(P.matchesSubfilters(noLang, fr), false);
+  assert.equal(P.matchesSubfilters(ev({ languages: ["fr"] }), fr), true);
+});
+
+test("subfilters: an empty set filters nothing and reads inactive", () => {
+  const sub = P.defaultSubfilters();
+  assert.equal(P.subfiltersActive(sub), false);
+  assert.equal(P.applySubfilters([ev(), ev({ id: "e2" })], sub).length, 2);
+});
+
+test("archive is not gated: no recency boundary exists", () => {
+  // Owner ruling 2026-11-30 (10:49 PM): depth based monetization
+  // rejected; archive access and archive search are free.
+  assert.equal(P.FREE_ARCHIVE_DAYS, undefined);
+  assert.equal(P.archiveDayFree, undefined);
+  assert.equal(P.GATED_FEATURES.includes("archive"), false);
+  assert.equal(P.canUse(null, "archive"), true);
+});
+
+test("account plan: supporter includes pro and wins the label", () => {
+  const pro = { active: true };
+  const sup = { active: true };
+  assert.equal(P.accountPlan(pro, sup), "supporter");
+  assert.equal(P.accountPlan(pro, null), "pro");
+  assert.equal(P.accountPlan(pro, { active: false }), "pro");
+  assert.equal(P.accountPlan(null, sup), "supporter");
+  assert.equal(P.accountPlan(null, null), "free");
+  assert.equal(P.accountPlan({ active: false }, { active: false }), "free");
+});
+
+test("prefs mapping round trips view, digest, and subfilters", () => {
+  const view = { minScore: 6.5, domains: ["Geopolitics"], timeframe: "30d", sort: "time-desc" };
+  const digest = { digest_cadence: "daily", min_stories_per_digest: 3, email_enabled: false, push_enabled: true };
+  const sub = { regions: ["Asia"], subtopics: [], hiddenTerms: ["x"], languages: ["ja"], minLineages: 2, topicFollows: [] };
+  const row = P.prefsRowFromState(view, digest, sub, "dark", "forest");
+  assert.equal(row.noise_floor, 6.5);
+  assert.equal(row.digest_cadence, "daily");
+  assert.deepEqual(row.regions, ["Asia"]);
+  assert.equal(row.min_lineages, 2);
+  assert.equal(row.color_scheme, "forest");
+  const back = P.stateFromPrefsRow(row);
+  assert.deepEqual(back.view, view);
+  assert.equal(back.digest.digest_cadence, "daily");
+  assert.deepEqual(back.subfilters.hiddenTerms, ["x"]);
+  assert.equal(back.theme, "dark");
+  assert.equal(back.scheme, "forest");
+});
+
+test("color schemes: a curated set, dusk the default, each with a name and swatches", () => {
+  const schemes = cfg.COLOR_SCHEMES;
+  assert.ok(Array.isArray(schemes) && schemes.length >= 5);
+  const ids = schemes.map((s) => s.id);
+  assert.equal(new Set(ids).size, ids.length);
+  assert.equal(cfg.DEFAULT_SCHEME, "dusk");
+  assert.equal(ids[0], cfg.DEFAULT_SCHEME);
+  for (const s of schemes) {
+    assert.ok(typeof s.name === "string" && s.name.length > 0, s.id);
+    assert.match(s.light, /^#[0-9a-f]{6}$/i, s.id);
+    assert.match(s.dark, /^#[0-9a-f]{6}$/i, s.id);
+  }
+  // No scheme stored yet maps to a null column, and a row without
+  // the column reads back as no scheme.
+  const bare = P.prefsRowFromState(null, null, null, null);
+  assert.equal(bare.color_scheme, null);
+  assert.equal(P.stateFromPrefsRow({}).scheme, null);
+});
+
+test("export carries the score, the reasoning, and the sources", () => {
+  const text = P.exportStoryText(ev({ sources_differ: "One wire says two." }));
+  assert.match(text, /Significance 7\.0 of 10/);
+  assert.match(text, /Where sources differ: One wire says two\./);
+  assert.match(text, /https:\/\/example\.org\/x/);
+});
+
+test("week events keeps only the last seven days", () => {
+  const now = Date.parse("2026-11-30T12:00:00Z");
+  const inside = ev({ event_date: "2026-11-28T00:00:00Z" });
+  const outside = ev({ id: "e2", event_date: "2026-11-01T00:00:00Z" });
+  assert.deepEqual(P.weekEvents([inside, outside], now), [inside]);
+});

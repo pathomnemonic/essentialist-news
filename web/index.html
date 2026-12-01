@@ -19,10 +19,14 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/account.css">
   <script src="js/config.js"></script>
   <script src="js/filters.js"></script>
   <script src="js/cards.js"></script>
+  <script src="js/pro.js"></script>
+  <script src="js/supabase.js"></script>
   <script src="js/chrome.js" defer></script>
+  <script src="js/account.js" defer></script>
   <script src="js/app.js" defer></script>
   <script src="js/intro.js" defer></script>
 </head>
@@ -39,7 +43,6 @@
                 aria-expanded="false" aria-controls="filter-controls">
           <span id="filter-toggle-text">Filters</span>
         </button>
-        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
       </div>
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
@@ -48,7 +51,10 @@
       <a href="about.html">Scoring</a>
       <a href="settings.html">Settings</a>
       <a href="saved.html">Saved</a>
+      <a href="digest.html">Digest</a>
+      <a href="account.html">Account</a>
       <button type="button" class="site-menu-item" data-intro-open>Introduction</button>
+      <button type="button" class="site-menu-item theme-menu-item" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg><span data-theme-label>Dark mode</span></button>
     </nav>
   </header>
 
@@ -60,8 +66,14 @@
         <span id="view-toggle-text">Cards</span>
       </button>
     </div>
-    <p id="feed-funnel" class="feed-funnel" hidden></p>
+    <p id="feed-updated" class="feed-updated" hidden></p>
+    <div id="filter-backdrop" class="filter-backdrop" hidden></div>
     <section class="filter-bar" aria-label="Feed filters" hidden>
+      <div class="filter-sheet-head">
+        <p class="filter-sheet-title">Filters</p>
+        <button type="button" id="filter-close" class="filter-close"
+                aria-label="Close filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      </div>
       <div id="filter-controls">
       <div class="filter-row">
         <label class="filter-group-label" for="min-score">Your bar:
@@ -71,20 +83,30 @@
                value="5.5" aria-describedby="min-score-value">
         <div class="slider-ends" aria-hidden="true"><span>0</span><span>10</span></div>
       </div>
-      <fieldset class="filter-row">
+      <fieldset class="filter-row" data-pro-gate="domains">
         <legend>Domains</legend>
         <div id="domain-chips" class="chips"></div>
       </fieldset>
-      <fieldset class="filter-row">
+      <fieldset class="filter-row" data-pro-gate="timeframe">
         <legend>Timeframe</legend>
         <div class="segmented" role="radiogroup" aria-label="Timeframe">
           <label><input type="radio" name="timeframe" value="24h"> Last 24 hours</label>
           <label><input type="radio" name="timeframe" value="7d" checked> Last 7 days</label>
           <label><input type="radio" name="timeframe" value="30d"> Last 30 days</label>
-          <label><input type="radio" name="timeframe" value="all"> All time</label>
+          <label><input type="radio" name="timeframe" value="all"> Everything so far</label>
           <label><input type="radio" name="timeframe" value="major"> All-time major (sets your bar to 8.0)</label>
         </div>
       </fieldset>
+      <fieldset class="filter-row">
+        <legend>Order</legend>
+        <div class="segmented" role="radiogroup" aria-label="Order">
+          <label><input type="radio" name="sort" value="significance-desc" checked> Significance, high to low</label>
+          <label><input type="radio" name="sort" value="significance-asc"> Significance, low to high</label>
+          <label><input type="radio" name="sort" value="time-desc"> Newest first</label>
+          <label><input type="radio" name="sort" value="time-asc"> Oldest first</label>
+        </div>
+      </fieldset>
+      <div id="pro-subfilters" class="filter-row"></div>
       </div>
     </section>
 

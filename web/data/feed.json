@@ -1,6 +1,6 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-01T04:00:00Z",
+ "generated_at": "2026-12-01T05:00:00Z",
  "fixture": true,
  "note": "FIXTURE DATA for local development. All events, outlets, and URLs are invented; do not publish.",
  "events": [
@@ -51,17 +51,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy",
+    "Fossil Fuels"
+   ],
    "primary_link": "https://fixture.example/articles/coal-talks-open",
    "story_arc_id": "arc-coal-treaty",
    "score_history": [
     {
-     "at": "2026-11-03T04:00:00Z",
+     "at": "2026-11-03T05:00:00Z",
      "scale": 5.5,
      "permanence": 3.5,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-11-03T04:00:00Z"
+   "event_date": "2026-11-03T05:00:00Z",
+   "item_count": 14
   },
   {
    "id": "fixture-02",
@@ -115,17 +121,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy",
+    "Fossil Fuels"
+   ],
    "primary_link": "https://fixture.example/articles/coal-draft-agreed",
    "story_arc_id": "arc-coal-treaty",
    "score_history": [
     {
-     "at": "2026-11-18T04:00:00Z",
+     "at": "2026-11-18T05:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-18T04:00:00Z"
+   "event_date": "2026-11-18T05:00:00Z",
+   "item_count": 15
   },
   {
    "id": "fixture-03",
@@ -190,17 +202,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy",
+    "Fossil Fuels"
+   ],
    "primary_link": "https://fixture.example/articles/coal-treaty-signed",
    "story_arc_id": "arc-coal-treaty",
    "score_history": [
     {
-     "at": "2026-11-29T22:00:00Z",
+     "at": "2026-11-29T23:00:00Z",
      "scale": 8.0,
      "permanence": 8.0,
      "composite": 8.0
     }
    ],
-   "event_date": "2026-11-29T22:00:00Z"
+   "event_date": "2026-11-29T23:00:00Z",
+   "item_count": 29
   },
   {
    "id": "fixture-04",
@@ -241,17 +259,22 @@
      "tier": 1
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/alz-phase2-stat",
    "story_arc_id": "arc-alzheimers-trial",
    "score_history": [
     {
-     "at": "2026-11-10T04:00:00Z",
+     "at": "2026-11-10T05:00:00Z",
      "scale": 5.0,
      "permanence": 4.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-11-10T04:00:00Z"
+   "event_date": "2026-11-10T05:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-05",
@@ -292,17 +315,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/alz-replication",
    "story_arc_id": "arc-alzheimers-trial",
    "score_history": [
     {
-     "at": "2026-11-22T04:00:00Z",
+     "at": "2026-11-22T05:00:00Z",
      "scale": 4.5,
      "permanence": 4.5,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-11-22T04:00:00Z"
+   "event_date": "2026-11-22T05:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-06",
@@ -355,23 +383,30 @@
      "tier": 1
     }
    ],
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/alz-phase3-stat",
    "story_arc_id": "arc-alzheimers-trial",
    "score_history": [
     {
-     "at": "2026-11-25T23:00:00Z",
+     "at": "2026-11-26T00:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     },
     {
-     "at": "2026-11-27T23:00:00Z",
+     "at": "2026-11-28T00:00:00Z",
      "scale": 6.5,
      "permanence": 6.5,
      "composite": 6.5
     }
    ],
-   "event_date": "2026-11-27T23:00:00Z"
+   "event_date": "2026-11-28T00:00:00Z",
+   "item_count": 18
   },
   {
    "id": "fixture-07",
@@ -413,17 +448,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/privacy-case-filed",
    "story_arc_id": "arc-privacy-case",
    "score_history": [
     {
-     "at": "2026-10-22T04:00:00Z",
+     "at": "2026-10-22T05:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-10-22T04:00:00Z"
+   "event_date": "2026-10-22T05:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-08",
@@ -465,17 +505,22 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/privacy-hearing",
    "story_arc_id": "arc-privacy-case",
    "score_history": [
     {
-     "at": "2026-11-13T04:00:00Z",
+     "at": "2026-11-13T05:00:00Z",
      "scale": 5.0,
      "permanence": 4.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-11-13T04:00:00Z"
+   "event_date": "2026-11-13T05:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-09",
@@ -536,17 +581,22 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/privacy-ruling-reuters",
    "story_arc_id": "arc-privacy-case",
    "score_history": [
     {
-     "at": "2026-11-29T01:00:00Z",
+     "at": "2026-11-29T02:00:00Z",
      "scale": 7.5,
      "permanence": 7.5,
      "composite": 7.5
     }
    ],
-   "event_date": "2026-11-29T01:00:00Z"
+   "event_date": "2026-11-29T02:00:00Z",
+   "item_count": 27
   },
   {
    "id": "fixture-10",
@@ -594,17 +644,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/river-border",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-22T02:00:00Z",
+     "at": "2026-11-22T03:00:00Z",
      "scale": 6.5,
      "permanence": 7.5,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-11-22T02:00:00Z"
+   "event_date": "2026-11-22T03:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-11",
@@ -645,17 +698,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/air-defense-pact",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-20T04:00:00Z",
+     "at": "2026-11-20T05:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-20T04:00:00Z"
+   "event_date": "2026-11-20T05:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-12",
@@ -696,17 +752,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy"
+   ],
    "primary_link": "https://fixture.example/articles/ceasefire-extended",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-15T04:00:00Z",
+     "at": "2026-11-15T05:00:00Z",
      "scale": 4.0,
      "permanence": 3.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-11-15T04:00:00Z"
+   "event_date": "2026-11-15T05:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-13",
@@ -759,17 +820,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Biology",
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/gene-therapy-hearing",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T08:00:00Z",
+     "at": "2026-11-30T09:00:00Z",
      "scale": 6.5,
      "permanence": 7.5,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-11-30T08:00:00Z"
+   "event_date": "2026-11-30T09:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-14",
@@ -810,17 +877,20 @@
      "tier": 1
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/antibiotic-class",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-26T21:00:00Z",
+     "at": "2026-11-26T22:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-26T21:00:00Z"
+   "event_date": "2026-11-26T22:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-15",
@@ -868,17 +938,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/malaria-rollout",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-23T04:00:00Z",
+     "at": "2026-11-23T05:00:00Z",
      "scale": 7.0,
      "permanence": 6.0,
      "composite": 6.5
     }
    ],
-   "event_date": "2026-11-23T04:00:00Z"
+   "event_date": "2026-11-23T05:00:00Z",
+   "item_count": 18
   },
   {
    "id": "fixture-16",
@@ -924,17 +999,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/upf-study",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-25T03:00:00Z",
+     "at": "2026-11-25T04:00:00Z",
      "scale": 5.0,
      "permanence": 3.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-11-25T03:00:00Z"
+   "event_date": "2026-11-25T04:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-17",
@@ -968,17 +1046,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/comet-brightening",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-01T01:00:00Z",
+     "at": "2026-12-01T02:00:00Z",
      "scale": 3.5,
      "permanence": 2.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-12-01T01:00:00Z"
+   "event_date": "2026-12-01T02:00:00Z",
+   "item_count": 3
   },
   {
    "id": "fixture-18",
@@ -1031,17 +1112,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence"
+   ],
    "primary_link": "https://fixture.example/articles/open-model-benchmarks",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T19:00:00Z",
+     "at": "2026-11-30T20:00:00Z",
      "scale": 7.0,
      "permanence": 6.0,
      "composite": 6.5
     }
    ],
-   "event_date": "2026-11-30T19:00:00Z"
+   "event_date": "2026-11-30T20:00:00Z",
+   "item_count": 18
   },
   {
    "id": "fixture-19",
@@ -1083,17 +1169,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Chips"
+   ],
    "primary_link": "https://fixture.example/articles/chip-rules",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-28T20:00:00Z",
+     "at": "2026-11-28T21:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-28T20:00:00Z"
+   "event_date": "2026-11-28T21:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-20",
@@ -1134,17 +1225,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/content-credentials",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-19T04:00:00Z",
+     "at": "2026-11-19T05:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-19T04:00:00Z"
+   "event_date": "2026-11-19T05:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-21",
@@ -1185,17 +1279,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/cable-fault",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T00:00:00Z",
+     "at": "2026-11-30T01:00:00Z",
      "scale": 4.0,
      "permanence": 2.0,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-11-30T00:00:00Z"
+   "event_date": "2026-11-30T01:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-22",
@@ -1248,17 +1345,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Central Banks",
+    "Inflation"
+   ],
    "primary_link": "https://fixture.example/articles/rates-hike-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T14:00:00Z",
+     "at": "2026-11-30T15:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-30T14:00:00Z"
+   "event_date": "2026-11-30T15:00:00Z",
+   "item_count": 15
   },
   {
    "id": "fixture-23",
@@ -1307,17 +1410,22 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Trade"
+   ],
    "primary_link": "https://fixture.example/articles/tariff-standstill",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-28T03:00:00Z",
+     "at": "2026-11-28T04:00:00Z",
      "scale": 6.0,
      "permanence": 4.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-28T03:00:00Z"
+   "event_date": "2026-11-28T04:00:00Z",
+   "item_count": 15
   },
   {
    "id": "fixture-24",
@@ -1359,17 +1467,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/sovereign-fund",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-16T04:00:00Z",
+     "at": "2026-11-16T05:00:00Z",
      "scale": 5.5,
      "permanence": 6.5,
      "composite": 6.0
     }
    ],
-   "event_date": "2026-11-16T04:00:00Z"
+   "event_date": "2026-11-16T05:00:00Z",
+   "item_count": 11
   },
   {
    "id": "fixture-25",
@@ -1410,17 +1521,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/currency-terms",
    "story_arc_id": "arc-currency-union",
    "score_history": [
     {
-     "at": "2026-11-05T04:00:00Z",
+     "at": "2026-11-05T05:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-05T04:00:00Z"
+   "event_date": "2026-11-05T05:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-26",
@@ -1461,17 +1575,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/currency-union",
    "story_arc_id": "arc-currency-union",
    "score_history": [
     {
-     "at": "2026-11-12T04:00:00Z",
+     "at": "2026-11-12T05:00:00Z",
      "scale": 6.0,
      "permanence": 7.0,
      "composite": 6.5
     }
    ],
-   "event_date": "2026-11-12T04:00:00Z"
+   "event_date": "2026-11-12T05:00:00Z",
+   "item_count": 12
   },
   {
    "id": "fixture-27",
@@ -1525,17 +1642,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Physics"
+   ],
    "primary_link": "https://fixture.example/articles/fusion-hour",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T22:00:00Z",
+     "at": "2026-11-30T23:00:00Z",
      "scale": 7.5,
      "permanence": 6.5,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-11-30T22:00:00Z"
+   "event_date": "2026-11-30T23:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-28",
@@ -1576,17 +1698,22 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Batteries & Storage"
+   ],
    "primary_link": "https://fixture.example/articles/grid-batteries",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-24T01:00:00Z",
+     "at": "2026-11-24T02:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-11-24T01:00:00Z"
+   "event_date": "2026-11-24T02:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-29",
@@ -1635,17 +1762,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/loss-damage",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-21T04:00:00Z",
+     "at": "2026-11-21T05:00:00Z",
      "scale": 6.0,
      "permanence": 6.0,
      "composite": 6.0
     }
    ],
-   "event_date": "2026-11-21T04:00:00Z"
+   "event_date": "2026-11-21T05:00:00Z",
+   "item_count": 17
   },
   {
    "id": "fixture-30",
@@ -1693,17 +1823,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
    "primary_link": "https://fixture.example/articles/privacy-law",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-23T02:00:00Z",
+     "at": "2026-11-23T03:00:00Z",
      "scale": 6.5,
      "permanence": 7.5,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-11-23T02:00:00Z"
+   "event_date": "2026-11-23T03:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-31",
@@ -1749,17 +1884,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/recount-ordered",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-29T19:00:00Z",
+     "at": "2026-11-29T20:00:00Z",
      "scale": 5.0,
      "permanence": 3.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-11-29T19:00:00Z"
+   "event_date": "2026-11-29T20:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-32",
@@ -1800,17 +1938,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/rental-rules",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-09T04:00:00Z",
+     "at": "2026-11-09T05:00:00Z",
      "scale": 4.0,
      "permanence": 5.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-11-09T04:00:00Z"
+   "event_date": "2026-11-09T05:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-33",
@@ -1870,17 +2011,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy"
+   ],
    "primary_link": "https://fixture.example/articles/autonomy-treaty",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-02T18:00:00Z",
+     "at": "2026-06-02T19:00:00Z",
      "scale": 8.0,
      "permanence": 8.0,
      "composite": 8.0
     }
    ],
-   "event_date": "2026-06-02T18:00:00Z"
+   "event_date": "2026-06-02T19:00:00Z",
+   "item_count": 29
   },
   {
    "id": "fixture-34",
@@ -1928,17 +2074,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Biology"
+   ],
    "primary_link": "https://fixture.example/articles/pig-kidney-nature",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-05T22:00:00Z",
+     "at": "2026-06-05T23:00:00Z",
      "scale": 7.0,
      "permanence": 8.0,
      "composite": 7.5
     }
    ],
-   "event_date": "2026-06-05T22:00:00Z"
+   "event_date": "2026-06-05T23:00:00Z",
+   "item_count": 21
   },
   {
    "id": "fixture-35",
@@ -1986,17 +2137,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/deposit-insurance-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-08T14:00:00Z",
+     "at": "2026-06-08T15:00:00Z",
      "scale": 6.5,
      "permanence": 5.5,
      "composite": 6.0
     }
    ],
-   "event_date": "2026-06-08T14:00:00Z"
+   "event_date": "2026-06-08T15:00:00Z",
+   "item_count": 17
   },
   {
    "id": "fixture-36",
@@ -2037,17 +2191,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/wind-auction",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-11T19:00:00Z",
+     "at": "2026-06-11T20:00:00Z",
      "scale": 5.5,
      "permanence": 5.5,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-06-11T19:00:00Z"
+   "event_date": "2026-06-11T20:00:00Z",
+   "item_count": 11
   },
   {
    "id": "fixture-37",
@@ -2095,17 +2252,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/repair-law-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-14T12:00:00Z",
+     "at": "2026-06-14T13:00:00Z",
      "scale": 6.0,
      "permanence": 5.0,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-06-14T12:00:00Z"
+   "event_date": "2026-06-14T13:00:00Z",
+   "item_count": 16
   },
   {
    "id": "fixture-38",
@@ -2146,17 +2308,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/embassy-reopens",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-16T20:00:00Z",
+     "at": "2026-06-16T21:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-06-16T20:00:00Z"
+   "event_date": "2026-06-16T21:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-39",
@@ -2197,17 +2362,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/cookie-phaseout",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-18T17:00:00Z",
+     "at": "2026-06-18T18:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-06-18T17:00:00Z"
+   "event_date": "2026-06-18T18:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-40",
@@ -2248,17 +2416,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/vitamin-d-trial",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-20T13:00:00Z",
+     "at": "2026-06-20T14:00:00Z",
      "scale": 4.5,
      "permanence": 5.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-06-20T13:00:00Z"
+   "event_date": "2026-06-20T14:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-41",
@@ -2299,17 +2472,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/dev-bank-ceiling",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-22T21:00:00Z",
+     "at": "2026-06-22T22:00:00Z",
      "scale": 5.0,
      "permanence": 4.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-06-22T21:00:00Z"
+   "event_date": "2026-06-22T22:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-42",
@@ -2350,17 +2526,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/last-diesel-bus",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-24T15:00:00Z",
+     "at": "2026-06-24T16:00:00Z",
      "scale": 4.5,
      "permanence": 4.5,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-06-24T15:00:00Z"
+   "event_date": "2026-06-24T16:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-43",
@@ -2401,17 +2580,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
    "primary_link": "https://fixture.example/articles/plain-language-law",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-25T18:00:00Z",
+     "at": "2026-06-25T19:00:00Z",
      "scale": 4.0,
      "permanence": 5.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-06-25T18:00:00Z"
+   "event_date": "2026-06-25T19:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-44",
@@ -2452,17 +2636,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/fishing-deal-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-27T23:00:00Z",
+     "at": "2026-06-28T00:00:00Z",
      "scale": 4.5,
      "permanence": 3.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-06-27T23:00:00Z"
+   "event_date": "2026-06-28T00:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-45",
@@ -2503,17 +2690,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/newspaper-archive",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-28T11:00:00Z",
+     "at": "2026-06-28T12:00:00Z",
      "scale": 4.0,
      "permanence": 4.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-06-28T11:00:00Z"
+   "event_date": "2026-06-28T12:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-46",
@@ -2559,17 +2749,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/microplastics-study",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-29T16:00:00Z",
+     "at": "2026-06-29T17:00:00Z",
      "scale": 3.5,
      "permanence": 4.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-06-29T16:00:00Z"
+   "event_date": "2026-06-29T17:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-47",
@@ -2610,17 +2803,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/grain-prices-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-05-31T19:00:00Z",
+     "at": "2026-05-31T20:00:00Z",
      "scale": 4.0,
      "permanence": 3.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-05-31T19:00:00Z"
+   "event_date": "2026-05-31T20:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-48",
@@ -2661,17 +2857,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/street-lighting",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-03T09:00:00Z",
+     "at": "2026-06-03T10:00:00Z",
      "scale": 3.5,
      "permanence": 3.5,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-06-03T09:00:00Z"
+   "event_date": "2026-06-03T10:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-49",
@@ -2712,17 +2911,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/lobbying-register",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-06T20:00:00Z",
+     "at": "2026-06-06T21:00:00Z",
      "scale": 3.0,
      "permanence": 4.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-06-06T20:00:00Z"
+   "event_date": "2026-06-06T21:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-50",
@@ -2763,17 +2967,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy"
+   ],
    "primary_link": "https://fixture.example/articles/water-summit-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-09T14:00:00Z",
+     "at": "2026-06-09T15:00:00Z",
      "scale": 3.5,
      "permanence": 2.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-06-09T14:00:00Z"
+   "event_date": "2026-06-09T15:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-51",
@@ -2814,17 +3023,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/disappearing-messages",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-12T08:00:00Z",
+     "at": "2026-06-12T09:00:00Z",
      "scale": 3.0,
      "permanence": 3.0,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-06-12T08:00:00Z"
+   "event_date": "2026-06-12T09:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-52",
@@ -2865,17 +3077,22 @@
      "tier": 1
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Biology"
+   ],
    "primary_link": "https://fixture.example/articles/frog-genome",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-15T22:00:00Z",
+     "at": "2026-06-15T23:00:00Z",
      "scale": 2.5,
      "permanence": 3.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-06-15T22:00:00Z"
+   "event_date": "2026-06-15T23:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-53",
@@ -2916,17 +3133,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Central Banks",
+    "Inflation"
+   ],
    "primary_link": "https://fixture.example/articles/rates-held-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-17T13:00:00Z",
+     "at": "2026-06-17T14:00:00Z",
      "scale": 3.0,
      "permanence": 2.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-06-17T13:00:00Z"
+   "event_date": "2026-06-17T14:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-54",
@@ -2967,17 +3190,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/energy-use-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-21T17:00:00Z",
+     "at": "2026-06-21T18:00:00Z",
      "scale": 2.5,
      "permanence": 2.5,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-06-21T17:00:00Z"
+   "event_date": "2026-06-21T18:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-55",
@@ -3018,17 +3244,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/square-rename-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-23T19:00:00Z",
+     "at": "2026-06-23T20:00:00Z",
      "scale": 2.0,
      "permanence": 3.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-06-23T19:00:00Z"
+   "event_date": "2026-06-23T20:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-56",
@@ -3062,17 +3291,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/meteor-shower",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-26T10:00:00Z",
+     "at": "2026-06-26T11:00:00Z",
      "scale": 2.5,
      "permanence": 1.5,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-06-26T10:00:00Z"
+   "event_date": "2026-06-26T11:00:00Z",
+   "item_count": 3
   },
   {
    "id": "fixture-57",
@@ -3125,17 +3357,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/peace-agreement-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-03T18:00:00Z",
+     "at": "2026-07-03T19:00:00Z",
      "scale": 7.5,
      "permanence": 6.5,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-07-03T18:00:00Z"
+   "event_date": "2026-07-03T19:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-58",
@@ -3184,17 +3419,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
    "primary_link": "https://fixture.example/articles/last-coal-plant",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-06T20:00:00Z",
+     "at": "2026-07-06T21:00:00Z",
      "scale": 7.0,
      "permanence": 7.0,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-07-06T20:00:00Z"
+   "event_date": "2026-07-06T21:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-59",
@@ -3242,17 +3482,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/flu-vaccine-nature",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-09T15:00:00Z",
+     "at": "2026-07-09T16:00:00Z",
      "scale": 6.5,
      "permanence": 6.5,
      "composite": 6.5
     }
    ],
-   "event_date": "2026-07-09T15:00:00Z"
+   "event_date": "2026-07-09T16:00:00Z",
+   "item_count": 18
   },
   {
    "id": "fixture-60",
@@ -3300,17 +3545,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence"
+   ],
    "primary_link": "https://fixture.example/articles/ai-audits",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-12T12:00:00Z",
+     "at": "2026-07-12T13:00:00Z",
      "scale": 6.0,
      "permanence": 6.0,
      "composite": 6.0
     }
    ],
-   "event_date": "2026-07-12T12:00:00Z"
+   "event_date": "2026-07-12T13:00:00Z",
+   "item_count": 17
   },
   {
    "id": "fixture-61",
@@ -3351,17 +3601,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/swap-line-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-14T21:00:00Z",
+     "at": "2026-07-14T22:00:00Z",
      "scale": 5.5,
      "permanence": 5.5,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-07-14T21:00:00Z"
+   "event_date": "2026-07-14T22:00:00Z",
+   "item_count": 11
   },
   {
    "id": "fixture-62",
@@ -3409,17 +3662,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/minimum-wage",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-16T16:00:00Z",
+     "at": "2026-07-16T17:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-07-16T16:00:00Z"
+   "event_date": "2026-07-16T17:00:00Z",
+   "item_count": 15
   },
   {
    "id": "fixture-63",
@@ -3460,17 +3716,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy",
+    "Elections"
+   ],
    "primary_link": "https://fixture.example/articles/observer-state-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-18T19:00:00Z",
+     "at": "2026-07-18T20:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-07-18T19:00:00Z"
+   "event_date": "2026-07-18T20:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-64",
@@ -3511,17 +3773,22 @@
      "tier": 1
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/alz-blood-test-stat",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-20T13:00:00Z",
+     "at": "2026-07-20T14:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-07-20T13:00:00Z"
+   "event_date": "2026-07-20T14:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-65",
@@ -3562,17 +3829,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/climate-disclosure-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-22T22:00:00Z",
+     "at": "2026-07-22T23:00:00Z",
      "scale": 4.5,
      "permanence": 5.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-07-22T22:00:00Z"
+   "event_date": "2026-07-22T23:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-66",
@@ -3613,17 +3883,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/speech-model",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-24T17:00:00Z",
+     "at": "2026-07-24T18:00:00Z",
      "scale": 4.5,
      "permanence": 4.5,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-07-24T17:00:00Z"
+   "event_date": "2026-07-24T18:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-67",
@@ -3664,17 +3937,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Housing"
+   ],
    "primary_link": "https://fixture.example/articles/housing-starts-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-26T14:00:00Z",
+     "at": "2026-07-26T15:00:00Z",
      "scale": 4.0,
      "permanence": 5.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-07-26T14:00:00Z"
+   "event_date": "2026-07-26T15:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-68",
@@ -3715,17 +3993,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/plastics-ban-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-27T19:00:00Z",
+     "at": "2026-07-27T20:00:00Z",
      "scale": 4.5,
      "permanence": 3.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-07-27T19:00:00Z"
+   "event_date": "2026-07-27T20:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-69",
@@ -3766,17 +4047,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/naval-code-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-28T11:00:00Z",
+     "at": "2026-07-28T12:00:00Z",
      "scale": 4.0,
      "permanence": 4.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-07-28T11:00:00Z"
+   "event_date": "2026-07-28T12:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-70",
@@ -3817,17 +4101,22 @@
      "tier": 1
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/bp-drug-stat",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-29T20:00:00Z",
+     "at": "2026-07-29T21:00:00Z",
      "scale": 3.5,
      "permanence": 4.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-07-29T20:00:00Z"
+   "event_date": "2026-07-29T21:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-71",
@@ -3868,17 +4157,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
    "primary_link": "https://fixture.example/articles/maize-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-01T15:00:00Z",
+     "at": "2026-07-01T16:00:00Z",
      "scale": 3.5,
      "permanence": 3.5,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-07-01T15:00:00Z"
+   "event_date": "2026-07-01T16:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-72",
@@ -3919,17 +4213,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/library-archive-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-04T18:00:00Z",
+     "at": "2026-07-04T19:00:00Z",
      "scale": 3.0,
      "permanence": 4.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-07-04T18:00:00Z"
+   "event_date": "2026-07-04T19:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-73",
@@ -3970,17 +4267,23 @@
      "tier": 2
     }
    ],
+   "regions": [
+    "Africa",
+    "Asia"
+   ],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/remittances-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-07T12:00:00Z",
+     "at": "2026-07-07T13:00:00Z",
      "scale": 3.5,
      "permanence": 2.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-07-07T12:00:00Z"
+   "event_date": "2026-07-07T13:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-74",
@@ -4021,17 +4324,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/blocking-ruling-ap",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-10T21:00:00Z",
+     "at": "2026-07-10T22:00:00Z",
      "scale": 3.0,
      "permanence": 3.0,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-07-10T21:00:00Z"
+   "event_date": "2026-07-10T22:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-75",
@@ -4072,17 +4380,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/flights-resume-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-13T16:00:00Z",
+     "at": "2026-07-13T17:00:00Z",
      "scale": 2.5,
      "permanence": 3.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-07-13T16:00:00Z"
+   "event_date": "2026-07-13T17:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-76",
@@ -4123,17 +4434,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/napping-study",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-15T13:00:00Z",
+     "at": "2026-07-15T14:00:00Z",
      "scale": 3.0,
      "permanence": 2.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-07-15T13:00:00Z"
+   "event_date": "2026-07-15T14:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-77",
@@ -4174,17 +4490,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/beach-cleanup",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-17T19:00:00Z",
+     "at": "2026-07-17T20:00:00Z",
      "scale": 2.5,
      "permanence": 2.5,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-07-17T19:00:00Z"
+   "event_date": "2026-07-17T20:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-78",
@@ -4225,17 +4544,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/game-catalogue",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-19T10:00:00Z",
+     "at": "2026-07-19T11:00:00Z",
      "scale": 2.0,
      "permanence": 3.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-07-19T10:00:00Z"
+   "event_date": "2026-07-19T11:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-79",
@@ -4276,17 +4598,22 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Markets"
+   ],
    "primary_link": "https://fixture.example/articles/index-record-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-23T17:00:00Z",
+     "at": "2026-07-23T18:00:00Z",
      "scale": 2.5,
      "permanence": 1.5,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-07-23T17:00:00Z"
+   "event_date": "2026-07-23T18:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-80",
@@ -4327,17 +4654,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/four-day-week-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-25T20:00:00Z",
+     "at": "2026-07-25T21:00:00Z",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-07-25T20:00:00Z"
+   "event_date": "2026-07-25T21:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-81",
@@ -4397,17 +4729,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/guinea-worm-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-02T19:00:00Z",
+     "at": "2026-08-02T20:00:00Z",
      "scale": 8.0,
      "permanence": 8.0,
      "composite": 8.0
     }
    ],
-   "event_date": "2026-08-02T19:00:00Z"
+   "event_date": "2026-08-02T20:00:00Z",
+   "item_count": 29
   },
   {
    "id": "fixture-82",
@@ -4455,17 +4792,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy"
+   ],
    "primary_link": "https://fixture.example/articles/inspections-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-05T14:00:00Z",
+     "at": "2026-08-05T15:00:00Z",
      "scale": 7.0,
      "permanence": 7.0,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-08-05T14:00:00Z"
+   "event_date": "2026-08-05T15:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-83",
@@ -4513,17 +4855,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/shipping-levy",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-08T17:00:00Z",
+     "at": "2026-08-08T18:00:00Z",
      "scale": 6.5,
      "permanence": 5.5,
      "composite": 6.0
     }
    ],
-   "event_date": "2026-08-08T17:00:00Z"
+   "event_date": "2026-08-08T18:00:00Z",
+   "item_count": 17
   },
   {
    "id": "fixture-84",
@@ -4572,17 +4917,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/ai-copyright",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-11T12:00:00Z",
+     "at": "2026-08-11T13:00:00Z",
      "scale": 6.0,
      "permanence": 5.0,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-08-11T12:00:00Z"
+   "event_date": "2026-08-11T13:00:00Z",
+   "item_count": 16
   },
   {
    "id": "fixture-85",
@@ -4623,17 +4973,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/climate-debt-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-13T20:00:00Z",
+     "at": "2026-08-13T21:00:00Z",
      "scale": 5.5,
      "permanence": 5.5,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-08-13T20:00:00Z"
+   "event_date": "2026-08-13T21:00:00Z",
+   "item_count": 11
   },
   {
    "id": "fixture-86",
@@ -4674,17 +5027,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/dengue-vaccine-nature",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-15T15:00:00Z",
+     "at": "2026-08-15T16:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-08-15T15:00:00Z"
+   "event_date": "2026-08-15T16:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-87",
@@ -4725,17 +5083,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/geothermal-fab",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-17T21:00:00Z",
+     "at": "2026-08-17T22:00:00Z",
      "scale": 4.5,
      "permanence": 5.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-08-17T21:00:00Z"
+   "event_date": "2026-08-17T22:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-88",
@@ -4783,17 +5144,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/cable-convention-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-19T13:00:00Z",
+     "at": "2026-08-19T14:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-08-19T13:00:00Z"
+   "event_date": "2026-08-19T14:00:00Z",
+   "item_count": 15
   },
   {
    "id": "fixture-89",
@@ -4834,17 +5198,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
    "primary_link": "https://fixture.example/articles/drought-rules-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-21T18:00:00Z",
+     "at": "2026-08-21T19:00:00Z",
      "scale": 4.5,
      "permanence": 4.5,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-08-21T18:00:00Z"
+   "event_date": "2026-08-21T19:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-90",
@@ -4885,17 +5254,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
    "primary_link": "https://fixture.example/articles/voting-age",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-23T16:00:00Z",
+     "at": "2026-08-23T17:00:00Z",
      "scale": 4.0,
      "permanence": 5.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-08-23T16:00:00Z"
+   "event_date": "2026-08-23T17:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-91",
@@ -4936,17 +5310,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/remittance-cost-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-25T22:00:00Z",
+     "at": "2026-08-25T23:00:00Z",
      "scale": 4.5,
      "permanence": 3.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-08-25T22:00:00Z"
+   "event_date": "2026-08-25T23:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-92",
@@ -4987,17 +5364,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/sepsis-system-stat",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-26T14:00:00Z",
+     "at": "2026-08-26T15:00:00Z",
      "scale": 4.0,
      "permanence": 4.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-08-26T14:00:00Z"
+   "event_date": "2026-08-26T15:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-93",
@@ -5038,17 +5418,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/passkey-standard",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-27T19:00:00Z",
+     "at": "2026-08-27T20:00:00Z",
      "scale": 3.5,
      "permanence": 4.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-08-27T19:00:00Z"
+   "event_date": "2026-08-27T20:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-94",
@@ -5089,17 +5472,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/border-market-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-28T11:00:00Z",
+     "at": "2026-08-28T12:00:00Z",
      "scale": 3.5,
      "permanence": 3.5,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-08-28T11:00:00Z"
+   "event_date": "2026-08-28T12:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-95",
@@ -5140,17 +5526,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/mangroves",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-07-31T17:00:00Z",
+     "at": "2026-07-31T18:00:00Z",
      "scale": 3.0,
      "permanence": 4.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-07-31T17:00:00Z"
+   "event_date": "2026-07-31T18:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-96",
@@ -5191,17 +5580,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/data-broker-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-03T20:00:00Z",
+     "at": "2026-08-03T21:00:00Z",
      "scale": 3.5,
      "permanence": 2.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-08-03T20:00:00Z"
+   "event_date": "2026-08-03T21:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-97",
@@ -5242,17 +5634,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/coffee-prices-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-06T15:00:00Z",
+     "at": "2026-08-06T16:00:00Z",
      "scale": 3.0,
      "permanence": 3.0,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-08-06T15:00:00Z"
+   "event_date": "2026-08-06T16:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-98",
@@ -5293,17 +5688,20 @@
      "tier": 1
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/tortoise-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-09T18:00:00Z",
+     "at": "2026-08-09T19:00:00Z",
      "scale": 2.5,
      "permanence": 3.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-08-09T18:00:00Z"
+   "event_date": "2026-08-09T19:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-99",
@@ -5344,17 +5742,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/chronological-feed",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-12T13:00:00Z",
+     "at": "2026-08-12T14:00:00Z",
      "scale": 3.0,
      "permanence": 2.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-08-12T13:00:00Z"
+   "event_date": "2026-08-12T14:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-100",
@@ -5395,17 +5796,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Renewables"
+   ],
    "primary_link": "https://fixture.example/articles/school-solar-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-14T21:00:00Z",
+     "at": "2026-08-14T22:00:00Z",
      "scale": 2.5,
      "permanence": 2.5,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-08-14T21:00:00Z"
+   "event_date": "2026-08-14T22:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-101",
@@ -5446,17 +5852,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/friendly-match-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-16T16:00:00Z",
+     "at": "2026-08-16T17:00:00Z",
      "scale": 2.0,
      "permanence": 3.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-08-16T16:00:00Z"
+   "event_date": "2026-08-16T17:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-102",
@@ -5497,17 +5906,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/library-fines-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-18T19:00:00Z",
+     "at": "2026-08-18T20:00:00Z",
      "scale": 2.5,
      "permanence": 1.5,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-08-18T19:00:00Z"
+   "event_date": "2026-08-18T20:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-103",
@@ -5548,17 +5960,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/banknotes-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-22T14:00:00Z",
+     "at": "2026-08-22T15:00:00Z",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-08-22T14:00:00Z"
+   "event_date": "2026-08-22T15:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-104",
@@ -5599,17 +6014,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Space"
+   ],
    "primary_link": "https://fixture.example/articles/viewing-dome",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-24T10:00:00Z",
+     "at": "2026-08-24T11:00:00Z",
      "scale": 1.5,
      "permanence": 2.5,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-08-24T10:00:00Z"
+   "event_date": "2026-08-24T11:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-105",
@@ -5658,17 +6078,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
    "primary_link": "https://fixture.example/articles/arctic-pact-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-01T18:00:00Z",
+     "at": "2026-09-01T19:00:00Z",
      "scale": 7.5,
      "permanence": 6.5,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-09-01T18:00:00Z"
+   "event_date": "2026-09-01T19:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-106",
@@ -5721,17 +6146,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/childhood-therapy-nature",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-04T20:00:00Z",
+     "at": "2026-09-04T21:00:00Z",
      "scale": 7.0,
      "permanence": 7.0,
      "composite": 7.0
     }
    ],
-   "event_date": "2026-09-04T20:00:00Z"
+   "event_date": "2026-09-04T21:00:00Z",
+   "item_count": 19
   },
   {
    "id": "fixture-107",
@@ -5779,17 +6209,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/minimum-tax-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-07T15:00:00Z",
+     "at": "2026-09-07T16:00:00Z",
      "scale": 6.0,
      "permanence": 6.0,
      "composite": 6.0
     }
    ],
-   "event_date": "2026-09-07T15:00:00Z"
+   "event_date": "2026-09-07T16:00:00Z",
+   "item_count": 17
   },
   {
    "id": "fixture-108",
@@ -5838,17 +6271,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/biometric-rules",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-10T12:00:00Z",
+     "at": "2026-09-10T13:00:00Z",
      "scale": 5.5,
      "permanence": 5.5,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-09-10T12:00:00Z"
+   "event_date": "2026-09-10T13:00:00Z",
+   "item_count": 16
   },
   {
    "id": "fixture-109",
@@ -5889,17 +6325,23 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Batteries & Storage",
+    "Fossil Fuels"
+   ],
    "primary_link": "https://fixture.example/articles/peaker-plant-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-12T21:00:00Z",
+     "at": "2026-09-12T22:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-09-12T21:00:00Z"
+   "event_date": "2026-09-12T22:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-110",
@@ -5940,17 +6382,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/retention-law-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-14T16:00:00Z",
+     "at": "2026-09-14T17:00:00Z",
      "scale": 4.5,
      "permanence": 5.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-09-14T16:00:00Z"
+   "event_date": "2026-09-14T17:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-111",
@@ -5991,17 +6438,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy"
+   ],
    "primary_link": "https://fixture.example/articles/ambassadors-ap",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-16T19:00:00Z",
+     "at": "2026-09-16T20:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-09-16T19:00:00Z"
+   "event_date": "2026-09-16T20:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-112",
@@ -6047,17 +6499,22 @@
      "tier": 1
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/dementia-link-stat",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-18T13:00:00Z",
+     "at": "2026-09-18T14:00:00Z",
      "scale": 4.5,
      "permanence": 4.5,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-09-18T13:00:00Z"
+   "event_date": "2026-09-18T14:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-113",
@@ -6098,17 +6555,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/postal-bank-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-20T18:00:00Z",
+     "at": "2026-09-20T19:00:00Z",
      "scale": 4.0,
      "permanence": 5.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-09-20T18:00:00Z"
+   "event_date": "2026-09-20T19:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-114",
@@ -6149,17 +6609,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/sign-language-model",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-21T14:00:00Z",
+     "at": "2026-09-21T15:00:00Z",
      "scale": 4.5,
      "permanence": 3.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-09-21T14:00:00Z"
+   "event_date": "2026-09-21T15:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-115",
@@ -6200,17 +6663,22 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
    "primary_link": "https://fixture.example/articles/coal-insurance-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-22T20:00:00Z",
+     "at": "2026-09-22T21:00:00Z",
      "scale": 4.0,
      "permanence": 4.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-09-22T20:00:00Z"
+   "event_date": "2026-09-22T21:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-116",
@@ -6251,17 +6719,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/paper-ballots-ap",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-23T17:00:00Z",
+     "at": "2026-09-23T18:00:00Z",
      "scale": 3.5,
      "permanence": 4.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-09-23T17:00:00Z"
+   "event_date": "2026-09-23T18:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-117",
@@ -6302,17 +6773,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/ferry-resumes-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-24T11:00:00Z",
+     "at": "2026-09-24T12:00:00Z",
      "scale": 3.5,
      "permanence": 3.5,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-09-24T11:00:00Z"
+   "event_date": "2026-09-24T12:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-118",
@@ -6353,17 +6827,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/tb-course-stat",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-25T22:00:00Z",
+     "at": "2026-09-25T23:00:00Z",
      "scale": 3.0,
      "permanence": 4.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-09-25T22:00:00Z"
+   "event_date": "2026-09-25T23:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-119",
@@ -6404,17 +6883,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Jobs"
+   ],
    "primary_link": "https://fixture.example/articles/unemployment-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-08-30T16:00:00Z",
+     "at": "2026-08-30T17:00:00Z",
      "scale": 3.5,
      "permanence": 2.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-08-30T16:00:00Z"
+   "event_date": "2026-08-30T17:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-120",
@@ -6455,17 +6939,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/declassified-archive",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-02T19:00:00Z",
+     "at": "2026-09-02T20:00:00Z",
      "scale": 3.0,
      "permanence": 3.0,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-09-02T19:00:00Z"
+   "event_date": "2026-09-02T20:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-121",
@@ -6506,17 +6993,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/wetland-restoration",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-05T14:00:00Z",
+     "at": "2026-09-05T15:00:00Z",
      "scale": 2.5,
      "permanence": 3.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-09-05T14:00:00Z"
+   "event_date": "2026-09-05T15:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-122",
@@ -6557,17 +7047,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/loot-boxes-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-08T18:00:00Z",
+     "at": "2026-09-08T19:00:00Z",
      "scale": 3.0,
      "permanence": 2.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-09-08T18:00:00Z"
+   "event_date": "2026-09-08T19:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-123",
@@ -6608,17 +7101,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/twinning-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-11T20:00:00Z",
+     "at": "2026-09-11T21:00:00Z",
      "scale": 2.5,
      "permanence": 2.5,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-09-11T20:00:00Z"
+   "event_date": "2026-09-11T21:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-124",
@@ -6659,17 +7155,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/plant-rediscovered",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-13T15:00:00Z",
+     "at": "2026-09-13T16:00:00Z",
      "scale": 2.0,
      "permanence": 3.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-09-13T15:00:00Z"
+   "event_date": "2026-09-13T16:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-125",
@@ -6710,17 +7209,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/fuel-prices-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-15T21:00:00Z",
+     "at": "2026-09-15T22:00:00Z",
      "scale": 2.5,
      "permanence": 1.5,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-09-15T21:00:00Z"
+   "event_date": "2026-09-15T22:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-126",
@@ -6761,17 +7263,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/retro-fair",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-17T12:00:00Z",
+     "at": "2026-09-17T13:00:00Z",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-09-17T12:00:00Z"
+   "event_date": "2026-09-17T13:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-127",
@@ -6812,17 +7317,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Renewables"
+   ],
    "primary_link": "https://fixture.example/articles/wind-dividend",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-19T17:00:00Z",
+     "at": "2026-09-19T18:00:00Z",
      "scale": 1.5,
      "permanence": 2.5,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-09-19T17:00:00Z"
+   "event_date": "2026-09-19T18:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-128",
@@ -6863,17 +7373,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/post-office-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-26T19:00:00Z",
+     "at": "2026-09-26T20:00:00Z",
      "scale": 2.0,
      "permanence": 1.0,
      "composite": 1.5
     }
    ],
-   "event_date": "2026-09-26T19:00:00Z"
+   "event_date": "2026-09-26T20:00:00Z",
+   "item_count": 4
   },
   {
    "id": "fixture-129",
@@ -6934,17 +7447,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Diplomacy"
+   ],
    "primary_link": "https://fixture.example/articles/plastics-treaty-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-01T18:00:00Z",
+     "at": "2026-10-01T19:00:00Z",
      "scale": 8.0,
      "permanence": 8.0,
      "composite": 8.0
     }
    ],
-   "event_date": "2026-10-01T18:00:00Z"
+   "event_date": "2026-10-01T19:00:00Z",
+   "item_count": 29
   },
   {
    "id": "fixture-130",
@@ -6992,17 +7510,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/one-dose-vaccine-nature",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-04T20:00:00Z",
+     "at": "2026-10-04T21:00:00Z",
      "scale": 7.5,
      "permanence": 7.5,
      "composite": 7.5
     }
    ],
-   "event_date": "2026-10-04T20:00:00Z"
+   "event_date": "2026-10-04T21:00:00Z",
+   "item_count": 21
   },
   {
    "id": "fixture-131",
@@ -7043,17 +7566,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/tactical-cuts-reuters",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-07T14:00:00Z",
+     "at": "2026-10-07T15:00:00Z",
      "scale": 6.5,
      "permanence": 5.5,
      "composite": 6.0
     }
    ],
-   "event_date": "2026-10-07T14:00:00Z"
+   "event_date": "2026-10-07T15:00:00Z",
+   "item_count": 11
   },
   {
    "id": "fixture-132",
@@ -7101,17 +7627,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/instant-payments-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-10T19:00:00Z",
+     "at": "2026-10-10T20:00:00Z",
      "scale": 5.5,
      "permanence": 5.5,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-10-10T19:00:00Z"
+   "event_date": "2026-10-10T20:00:00Z",
+   "item_count": 16
   },
   {
    "id": "fixture-133",
@@ -7152,17 +7681,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/outage-standard",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-12T15:00:00Z",
+     "at": "2026-10-12T16:00:00Z",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-10-12T15:00:00Z"
+   "event_date": "2026-10-12T16:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-134",
@@ -7203,17 +7735,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/ad-ban-children",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-14T21:00:00Z",
+     "at": "2026-10-14T22:00:00Z",
      "scale": 4.5,
      "permanence": 5.5,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-10-14T21:00:00Z"
+   "event_date": "2026-10-14T22:00:00Z",
+   "item_count": 10
   },
   {
    "id": "fixture-135",
@@ -7254,17 +7791,22 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Renewables"
+   ],
    "primary_link": "https://fixture.example/articles/desalination-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-16T12:00:00Z",
+     "at": "2026-10-16T13:00:00Z",
      "scale": 4.5,
      "permanence": 4.5,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-10-16T12:00:00Z"
+   "event_date": "2026-10-16T13:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-136",
@@ -7305,17 +7847,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/generic-cancer-stat",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-17T18:00:00Z",
+     "at": "2026-10-17T19:00:00Z",
      "scale": 4.0,
      "permanence": 5.0,
      "composite": 4.5
     }
    ],
-   "event_date": "2026-10-17T18:00:00Z"
+   "event_date": "2026-10-17T19:00:00Z",
+   "item_count": 9
   },
   {
    "id": "fixture-137",
@@ -7356,17 +7903,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/river-data-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-18T16:00:00Z",
+     "at": "2026-10-18T17:00:00Z",
      "scale": 4.5,
      "permanence": 3.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-10-18T16:00:00Z"
+   "event_date": "2026-10-18T17:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-138",
@@ -7407,17 +7957,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/overdraft-cap-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-19T20:00:00Z",
+     "at": "2026-10-19T21:00:00Z",
      "scale": 4.0,
      "permanence": 4.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-10-19T20:00:00Z"
+   "event_date": "2026-10-19T21:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-139",
@@ -7458,17 +8011,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/broadcaster-archive-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-29T17:00:00Z",
+     "at": "2026-09-29T18:00:00Z",
      "scale": 3.5,
      "permanence": 4.5,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-09-29T17:00:00Z"
+   "event_date": "2026-09-29T18:00:00Z",
+   "item_count": 8
   },
   {
    "id": "fixture-140",
@@ -7509,17 +8065,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/ombudsman-powers",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-09-30T13:00:00Z",
+     "at": "2026-09-30T14:00:00Z",
      "scale": 3.5,
      "permanence": 3.5,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-09-30T13:00:00Z"
+   "event_date": "2026-09-30T14:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-141",
@@ -7560,17 +8119,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/irrigation-aj",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-02T22:00:00Z",
+     "at": "2026-10-02T23:00:00Z",
      "scale": 3.0,
      "permanence": 4.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-10-02T22:00:00Z"
+   "event_date": "2026-10-02T23:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-142",
@@ -7611,17 +8173,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/student-visas-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-02T10:00:00Z",
+     "at": "2026-10-02T11:00:00Z",
      "scale": 2.5,
      "permanence": 2.5,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-10-02T10:00:00Z"
+   "event_date": "2026-10-02T11:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-143",
@@ -7662,17 +8227,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
    "primary_link": "https://fixture.example/articles/gum-disease-science",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-03T15:00:00Z",
+     "at": "2026-10-03T16:00:00Z",
      "scale": 3.5,
      "permanence": 2.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-10-03T15:00:00Z"
+   "event_date": "2026-10-03T16:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-144",
@@ -7713,17 +8283,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/exchange-pact-bbc",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-05T19:00:00Z",
+     "at": "2026-10-05T20:00:00Z",
      "scale": 3.0,
      "permanence": 3.0,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-10-05T19:00:00Z"
+   "event_date": "2026-10-05T20:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-145",
@@ -7764,17 +8337,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/night-trains",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-06T11:00:00Z",
+     "at": "2026-10-06T12:00:00Z",
      "scale": 2.5,
      "permanence": 3.5,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-10-06T11:00:00Z"
+   "event_date": "2026-10-06T12:00:00Z",
+   "item_count": 7
   },
   {
    "id": "fixture-146",
@@ -7815,17 +8391,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/ten-year-updates",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-08T17:00:00Z",
+     "at": "2026-10-08T18:00:00Z",
      "scale": 3.0,
      "permanence": 2.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-10-08T17:00:00Z"
+   "event_date": "2026-10-08T18:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-147",
@@ -7866,17 +8445,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
    "primary_link": "https://fixture.example/articles/judgment-summaries-npr",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-09T20:00:00Z",
+     "at": "2026-10-09T21:00:00Z",
      "scale": 2.5,
      "permanence": 2.5,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-10-09T20:00:00Z"
+   "event_date": "2026-10-09T21:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-148",
@@ -7917,17 +8501,22 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [
+    "Renewables"
+   ],
    "primary_link": "https://fixture.example/articles/rooftop-solar-bb",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-11T14:00:00Z",
+     "at": "2026-10-11T15:00:00Z",
      "scale": 2.0,
      "permanence": 3.0,
      "composite": 2.5
     }
    ],
-   "event_date": "2026-10-11T14:00:00Z"
+   "event_date": "2026-10-11T15:00:00Z",
+   "item_count": 6
   },
   {
    "id": "fixture-149",
@@ -7968,17 +8557,20 @@
      "tier": 3
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/galaxy-images",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-13T18:00:00Z",
+     "at": "2026-10-13T19:00:00Z",
      "scale": 2.5,
      "permanence": 1.5,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-10-13T18:00:00Z"
+   "event_date": "2026-10-13T19:00:00Z",
+   "item_count": 5
   },
   {
    "id": "fixture-150",
@@ -8019,17 +8611,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/embassy-open-day-ap",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-10-15T16:00:00Z",
+     "at": "2026-10-15T17:00:00Z",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-10-15T16:00:00Z"
+   "event_date": "2026-10-15T17:00:00Z",
+   "item_count": 5
   }
  ],
  "story_arcs": [
@@ -8050,12 +8645,12 @@
    "resolved_at": null,
    "resolution_summary": null,
    "resolution_note": null,
-   "created_at": "2026-11-03T04:00:00Z",
-   "updated_at": "2026-11-29T22:00:00Z",
+   "created_at": "2026-11-03T05:00:00Z",
+   "updated_at": "2026-11-29T23:00:00Z",
    "headline_event_id": "fixture-03",
    "score_history": [
     {
-     "at": "2026-11-29T22:00:00Z",
+     "at": "2026-11-29T23:00:00Z",
      "scale": 8.0,
      "permanence": 8.0,
      "composite": 8.0
@@ -8078,18 +8673,18 @@
    "resolved_at": null,
    "resolution_summary": null,
    "resolution_note": null,
-   "created_at": "2026-11-10T04:00:00Z",
-   "updated_at": "2026-11-27T23:00:00Z",
+   "created_at": "2026-11-10T05:00:00Z",
+   "updated_at": "2026-11-28T00:00:00Z",
    "headline_event_id": "fixture-06",
    "score_history": [
     {
-     "at": "2026-11-25T23:00:00Z",
+     "at": "2026-11-26T00:00:00Z",
      "scale": 5.5,
      "permanence": 4.5,
      "composite": 5.0
     },
     {
-     "at": "2026-11-27T23:00:00Z",
+     "at": "2026-11-28T00:00:00Z",
      "scale": 6.5,
      "permanence": 6.5,
      "composite": 6.5
@@ -8109,15 +8704,15 @@
     "Whether regulators will require existing trained models to be retrained."
    ],
    "what_would_resolve": "A final ruling from the continental court.",
-   "resolved_at": "2026-11-29T01:00:00Z",
+   "resolved_at": "2026-11-29T02:00:00Z",
    "resolution_summary": "The court ruled that training data collected without consent must be deleted and barred its use in future models, ending the case.",
    "resolution_note": "Early coverage treated the deletion duty as settled for models already trained; the judgment in fact left that question to regulators.",
-   "created_at": "2026-10-22T04:00:00Z",
-   "updated_at": "2026-11-29T01:00:00Z",
+   "created_at": "2026-10-22T05:00:00Z",
+   "updated_at": "2026-11-29T02:00:00Z",
    "headline_event_id": "fixture-09",
    "score_history": [
     {
-     "at": "2026-11-29T01:00:00Z",
+     "at": "2026-11-29T02:00:00Z",
      "scale": 7.5,
      "permanence": 7.5,
      "composite": 7.5
@@ -8140,12 +8735,12 @@
    "resolved_at": null,
    "resolution_summary": null,
    "resolution_note": null,
-   "created_at": "2026-11-05T04:00:00Z",
-   "updated_at": "2026-11-12T04:00:00Z",
+   "created_at": "2026-11-05T05:00:00Z",
+   "updated_at": "2026-11-12T05:00:00Z",
    "headline_event_id": "fixture-26",
    "score_history": [
     {
-     "at": "2026-11-12T04:00:00Z",
+     "at": "2026-11-12T05:00:00Z",
      "scale": 6.0,
      "permanence": 7.0,
      "composite": 6.5

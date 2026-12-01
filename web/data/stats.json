@@ -1,6 +1,6 @@
 {
  "product": "see PRODUCT_NAME in pipeline config",
- "generated_at": "2026-12-01T04:00:00Z",
+ "generated_at": "2026-12-01T05:00:00Z",
  "fixture": true,
  "default_bar": 5.5,
  "domains": [
@@ -1169,5 +1169,15 @@
    "domain": "Policy & Law",
    "language": "en"
   }
- ]
+ ],
+ "funnel": {
+  "feeds_read": 214,
+  "items_read": 1560,
+  "items_after_dedup": 1502,
+  "events_grouped": 1180,
+  "candidates_eligible": 236,
+  "candidates_taken": 150,
+  "events_scored": 150,
+  "events_published": 150
+ }
 }

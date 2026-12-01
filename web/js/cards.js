@@ -305,6 +305,20 @@
     return wrap;
   }
 
+  // The expansion's sources list for the stage form: the heading
+  // and the full linked list, already open. The card's own
+  // expansion is the reveal here, so there is no second toggle.
+  function sourcesList(ev) {
+    var wrap = el("div", "sources");
+    wrap.appendChild(el("h3", "sources-title", "Sources"));
+    var list = el("ul", "source-list");
+    sourceEntries(ev).forEach(function (link) {
+      list.appendChild(sourceListItem(link, ev));
+    });
+    wrap.appendChild(list);
+    return wrap;
+  }
+
   // Plain-word labels for the typed difference entries the pipeline emits.
   var DIFFER_LABELS = {
     fact: "Facts differ",
@@ -409,6 +423,34 @@
     return "Significance " + ev.composite.toFixed(1) + " of 10";
   }
 
+  // The score tile's heat (iteration 13, owner ruling): the tile
+  // keeps just the number, and its color runs green to yellow to
+  // red as significance rises, in steps honest to the bands:
+  // under 4 green, the 4s yellow green, the 5s yellow, the 6s
+  // amber, the 7s orange, 8 and above red. A pure builder, so
+  // the mapping is pinned by tests, and the stylesheet owns the
+  // colors themselves (both themes).
+  function scoreHeatClass(composite) {
+    if (composite >= 8) return "heat-red";
+    if (composite >= 7) return "heat-orange";
+    if (composite >= 6) return "heat-amber";
+    if (composite >= 5) return "heat-yellow";
+    if (composite >= 4) return "heat-lime";
+    return "heat-green";
+  }
+
+  // A domain's color family key (iteration 13, owner ruling):
+  // each subject has its own color, defined once in the design
+  // tokens; this slug is how a tag names its family, here and
+  // everywhere the subject tag appears. Pure and total: any
+  // string slugs deterministically.
+  function domainSlug(domain) {
+    return String(domain || "")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  }
+
   // The card face marker for a story arc that has reached an end:
   // resolved, or gone quiet. Developing and faded arcs carry nothing;
   // the face stays clean while a story is simply in motion. The
@@ -452,42 +494,45 @@
     return links.length ? links[0].url : null;
   }
 
+  // A recursive class search over a card's subtree: the actions
+  // and the expand control no longer sit at fixed depths (the
+  // actions ride in the meta row, the expand control in the
+  // assessment row), so the state setters find them by class,
+  // the way the tests do.
+  function findByClass(node, cls) {
+    if (!node) return null;
+    if ((" " + (node.className || "") + " ").indexOf(" " + cls + " ") !== -1)
+      return node;
+    var kids = node.children || [];
+    for (var i = 0; i < kids.length; i++) {
+      var hit = findByClass(kids[i], cls);
+      if (hit) return hit;
+    }
+    return null;
+  }
+
   // The seen treatment, applied to a card already on the page (the
   // feed calls this as a story scrolls past): the card takes the
-  // muted class and its meta gains the quiet Read marker, once.
+  // muted class, and that is all (iteration 13, owner ruling: the
+  // word Read came off the face; it read as a broken control, and
+  // the quiet treatment carries the meaning on its own).
   // Building a card with opts.seen lands in exactly this state.
   function applySeen(node) {
     if (!node) return;
     if ((" " + (node.className || "") + " ").indexOf(" card-seen ") === -1) {
       node.className = ((node.className || "") + " card-seen").trim();
     }
-    var meta = null;
-    var marked = false;
-    for (var i = 0; i < node.children.length; i++) {
-      var child = node.children[i];
-      if ((" " + (child.className || "") + " ").indexOf(" card-meta ") !== -1)
-        meta = child;
-    }
-    if (!meta) return;
-    for (var j = 0; j < meta.children.length; j++) {
-      if (
-        (" " + (meta.children[j].className || "") + " ").indexOf(
-          " seen-marker "
-        ) !== -1
-      )
-        marked = true;
-    }
-    if (!marked) meta.appendChild(el("span", "seen-marker", "Read"));
   }
 
-  // The card's gesture actions row (iteration 12): the non touch
-  // equivalents of the swipe model, present wherever the page
-  // wires them (the feed wires both; the Saved view wires the
-  // save toggle as its way back out). Save is a toggle: at rest it
-  // reads Save, saved it reads Saved and carries the pressed
-  // state. Dismiss takes the story out of the feed. Quiet text
-  // buttons in the register of the Filters control; the row adds
-  // no chrome to cards whose page wires no actions (the archive).
+  // The card's actions (iteration 12; moved in iteration 13,
+  // owner ruling): the non touch equivalents of the swipe model.
+  // They live in the expanded set now, never on the face: the
+  // face is three things only, and swiping covers the gestures
+  // there. In the expansion the words are plain text buttons.
+  // Save is a toggle: at rest it reads Save, saved it reads
+  // Saved and carries the pressed state. Dismiss takes the story
+  // out of the feed. Cards whose page wires no actions (the
+  // archive) carry none.
   function actionsRow(ev, opts) {
     var row = el("div", "card-actions");
     if (opts.onSave) {
@@ -525,42 +570,52 @@
   // so the card never has to rebuild to say it is saved.
   function setSavedState(node, saved) {
     if (!node) return;
-    for (var i = 0; i < node.children.length; i++) {
-      var row = node.children[i];
-      if (
-        (" " + (row.className || "") + " ").indexOf(" card-actions ") === -1
-      )
-        continue;
-      for (var j = 0; j < row.children.length; j++) {
-        var btn = row.children[j];
-        if (
-          (" " + (btn.className || "") + " ").indexOf(
-            " card-action-save "
-          ) !== -1
-        ) {
-          btn.textContent = saved ? "Saved" : "Save";
-          btn.setAttribute("aria-pressed", saved ? "true" : "false");
-          btn.setAttribute(
-            "aria-label",
-            saved ? "Remove from saved" : "Save for later"
-          );
-        }
-      }
-    }
+    var btn = findByClass(node, "card-action-save");
+    if (!btn) return;
+    btn.textContent = saved ? "Saved" : "Save";
+    btn.setAttribute("aria-pressed", saved ? "true" : "false");
+    btn.setAttribute(
+      "aria-label",
+      saved ? "Remove from saved" : "Save for later"
+    );
   }
 
-  // The swipe model (iteration 12), shared by every card that
-  // carries the actions: a horizontal drag moves the card with
-  // the finger; past the threshold, right saves and left
-  // dismisses. The card carries its hint at its edges while it
-  // moves (the stylesheet's swipe-save and swipe-dismiss states).
-  // A drag that starts on anything interactive (a link, a button,
-  // a disclosure) is never a swipe, and a mostly vertical drag is
+  // The swipe model (iteration 12; the motion itself reworked in
+  // iteration 13, owner ruling): a horizontal drag moves the card
+  // with the finger, the way the dating apps do it, tilting a
+  // little as it travels. No words ride the gesture. While the
+  // card moves, a small stamp fades in at the edge it travels
+  // toward, a bookmark for the save on the right, an X for the
+  // dismiss on the left, growing clearer the further the card
+  // goes. Past the threshold the stamp lands: on a save it stays
+  // a moment on the settled card while the card springs back,
+  // telling the reader the story was saved; on a dismiss the
+  // card slides the rest of the way off with the X riding it,
+  // and only then does the handler hear about it. A drag that
+  // starts on anything interactive (a link, a button, a
+  // disclosure) is never a swipe, and a mostly vertical drag is
   // the page's scroll, untouched: the card claims only clearly
-  // horizontal movement. Dismissal animates the card out before
-  // the handler hears about it; under reduced motion the handler
-  // hears at once. Returns a detach function.
+  // horizontal movement. Under reduced motion nothing slides or
+  // springs (the stylesheet stills transitions), the stamps
+  // still land, and a dismiss is handed over at once. Returns a
+  // detach function.
   var SWIPE_THRESHOLD = 72;
+
+  var STAMP_SAVE_SVG =
+    '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+    '<path d="M7 4.5h10V20l-5-3.6L7 20z"/></svg>';
+  var STAMP_DISMISS_SVG =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="2.6" stroke-linecap="round" aria-hidden="true">' +
+    '<path d="M6 6l12 12M18 6L6 18"/></svg>';
+
+  function makeStamp(kind) {
+    var s = document.createElement("span");
+    s.className = "swipe-stamp swipe-stamp-" + kind;
+    s.setAttribute("aria-hidden", "true");
+    s.innerHTML = kind === "save" ? STAMP_SAVE_SVG : STAMP_DISMISS_SVG;
+    return s;
+  }
 
   function attachSwipe(node, handlers) {
     if (!node || !handlers || !node.addEventListener) return function () {};
@@ -568,6 +623,17 @@
     var startY = null;
     var dx = 0;
     var dragging = false;
+    var stampSave = null;
+    var stampDismiss = null;
+    var flashTimer = null;
+
+    function stamps() {
+      if (stampSave) return;
+      stampSave = makeStamp("save");
+      stampDismiss = makeStamp("dismiss");
+      node.appendChild(stampSave);
+      node.appendChild(stampDismiss);
+    }
 
     function interactive(target) {
       var n = target;
@@ -588,14 +654,43 @@
       return false;
     }
 
+    function reducedMotion() {
+      return !!(
+        window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      );
+    }
+
     function clearGesture() {
-      node.classList.remove("swiping", "swipe-save", "swipe-dismiss");
+      node.classList.remove("swiping");
       node.style.transform = "";
+      if (stampSave) stampSave.style.opacity = "";
+      if (stampDismiss) stampDismiss.style.opacity = "";
+    }
+
+    // The landed stamp: it stays on the settled card a moment,
+    // long enough to be read as the gesture's answer.
+    function flashStamp(kind) {
+      stamps();
+      var stamp = kind === "save" ? stampSave : stampDismiss;
+      stamp.style.opacity = "1";
+      node.classList.add("stamp-" + kind);
+      if (flashTimer) clearTimeout(flashTimer);
+      flashTimer = setTimeout(function () {
+        node.classList.remove("stamp-save", "stamp-dismiss");
+        stamp.style.opacity = "";
+      }, 950);
     }
 
     function onDown(e) {
       if (e.button != null && e.button !== 0) return;
       if (interactive(e.target)) return;
+      if (flashTimer) {
+        clearTimeout(flashTimer);
+        node.classList.remove("stamp-save", "stamp-dismiss");
+        if (stampSave) stampSave.style.opacity = "";
+        if (stampDismiss) stampDismiss.style.opacity = "";
+      }
       startX = e.clientX;
       startY = e.clientY;
       dx = 0;
@@ -610,6 +705,7 @@
         if (Math.abs(mx) < 12 || Math.abs(mx) < Math.abs(my) * 1.4) return;
         dragging = true;
         dx = mx;
+        stamps();
         node.classList.add("swiping");
         if (node.setPointerCapture && e.pointerId != null) {
           try {
@@ -620,9 +716,13 @@
         }
       }
       dx = mx;
-      node.style.transform = "translateX(" + dx + "px)";
-      node.classList.toggle("swipe-save", dx > 24);
-      node.classList.toggle("swipe-dismiss", dx < -24);
+      var tilt = Math.max(-3, Math.min(3, dx * 0.03));
+      node.style.transform =
+        "translateX(" + dx + "px) rotate(" + tilt + "deg)";
+      var p = Math.min(1, Math.abs(dx) / SWIPE_THRESHOLD);
+      if (stampSave) stampSave.style.opacity = dx > 8 ? String(p) : "";
+      if (stampDismiss)
+        stampDismiss.style.opacity = dx < -8 ? String(p) : "";
     }
 
     function onUp() {
@@ -631,22 +731,35 @@
       var finalDx = dx;
       startX = null;
       dragging = false;
-      clearGesture();
-      if (!wasDragging) return;
+      if (!wasDragging) {
+        clearGesture();
+        return;
+      }
       if (finalDx >= SWIPE_THRESHOLD) {
+        clearGesture();
+        flashStamp("save");
         if (handlers.onSwipeSave) handlers.onSwipeSave();
       } else if (finalDx <= -SWIPE_THRESHOLD) {
-        var reduced =
-          window.matchMedia &&
-          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        if (reduced) {
+        if (reducedMotion()) {
+          clearGesture();
           if (handlers.onSwipeDismiss) handlers.onSwipeDismiss();
         } else {
+          // The card finishes the journey the finger started,
+          // the X riding it off the screen.
+          if (stampDismiss) stampDismiss.style.opacity = "1";
+          if (stampSave) stampSave.style.opacity = "";
+          node.classList.remove("swiping");
           node.classList.add("card-leaving");
+          requestAnimationFrame(function () {
+            node.style.transform = "translateX(-110%)";
+            node.style.opacity = "0";
+          });
           setTimeout(function () {
             if (handlers.onSwipeDismiss) handlers.onSwipeDismiss();
-          }, 190);
+          }, 210);
         }
+      } else {
+        clearGesture();
       }
     }
 
@@ -697,20 +810,33 @@
     var meta = el("p", "card-meta");
     (ev.domains || []).forEach(function (d) {
       if (opts.onSubjectClick) {
-        var tag = el("button", "tag tag-link", d);
+        var tag = el("button", "tag tag-link tag-domain-" + domainSlug(d), d);
         tag.type = "button";
         tag.addEventListener("click", function () {
           opts.onSubjectClick(d);
         });
         meta.appendChild(tag);
       } else {
-        meta.appendChild(el("span", "tag", d));
+        meta.appendChild(el("span", "tag tag-domain-" + domainSlug(d), d));
       }
     });
     meta.appendChild(
       el("span", "card-date", formatRelative(ev.event_date, opts.now))
     );
-    if (opts.seen) meta.appendChild(el("span", "seen-marker", "Read"));
+    // The score rides the same line as a small tile (iteration
+    // 13, owner ruling): just the number, nothing else. The full
+    // sentence form lives in the expanded set.
+    var tile = el(
+      "span",
+      "score-tile " + scoreHeatClass(ev.composite),
+      ev.composite.toFixed(1)
+    );
+    tile.setAttribute("role", "img");
+    tile.setAttribute(
+      "aria-label",
+      "Significance score " + ev.composite.toFixed(1) + " of 10"
+    );
+    meta.appendChild(tile);
     card.appendChild(meta);
 
     // The headline opens the article (owner ruling, iteration 10):
@@ -736,52 +862,52 @@
     // matters and how it was assessed, then the supporting evidence.
     card.appendChild(el("p", "summary", ev.consensus_summary));
 
-    // The assessment block: the significance line and the trust and
-    // arc line, grouped as one quieter unit under the summary, the
-    // two lines close together inside it.
-    var assess = el("div", "card-assess");
-
-    // The score on the face is quiet text beside a small dot:
-    // "Significance 6.0 of 10", no pill, no fill. Every part of it
-    // sits at the same weight and color: the number is a fact in the
-    // sentence, not a badge shouting over the word. The mark's label
-    // states the scale for assistive tech, and the full explanation
-    // lives in the why this score section.
-    var scoreLine = el("p", "score-line");
-    var mark = el("span", "score-mark");
-    mark.setAttribute("role", "img");
-    mark.setAttribute(
-      "aria-label",
-      "Significance score " + ev.composite.toFixed(1) + " of 10"
-    );
-    var dot = el("span", "score-dot");
-    dot.setAttribute("aria-hidden", "true");
-    mark.appendChild(dot);
-    mark.appendChild(el("span", "score-word", "Significance"));
-    mark.appendChild(
-      el("span", "score-num", ev.composite.toFixed(1))
-    );
-    mark.appendChild(el("span", "score-of", "of 10"));
-    scoreLine.appendChild(mark);
-    assess.appendChild(scoreLine);
+    // The assessment block: the significance line and the trust
+    // and arc line, grouped as one quieter unit. Since iteration
+    // 13 it lives in the expanded set (the full form carries it
+    // on the card): the face's score is the tile in the top line.
+    // The score line itself is quiet text beside a small dot:
+    // "Significance 6.0 of 10", no pill, no fill. Every part of
+    // it sits at the same weight and color: the number is a fact
+    // in the sentence, not a badge shouting over the word. The
+    // mark's label states the scale for assistive tech, and the
+    // full explanation lives in the why this score section.
+    var metaText = metaLineText(ev, opts.arcStatus);
+    function buildAssess() {
+      var assess = el("div", "card-assess");
+      var scoreLine = el("p", "score-line");
+      var mark = el("span", "score-mark");
+      mark.setAttribute("role", "img");
+      mark.setAttribute(
+        "aria-label",
+        "Significance score " + ev.composite.toFixed(1) + " of 10"
+      );
+      var dot = el("span", "score-dot");
+      dot.setAttribute("aria-hidden", "true");
+      mark.appendChild(dot);
+      mark.appendChild(el("span", "score-word", "Significance"));
+      mark.appendChild(el("span", "score-num", ev.composite.toFixed(1)));
+      mark.appendChild(el("span", "score-of", "of 10"));
+      scoreLine.appendChild(mark);
+      assess.appendChild(scoreLine);
+      if (metaText) assess.appendChild(el("p", "meta-line", metaText));
+      return assess;
+    }
 
     // Everything past the face, in the order the card has always
-    // carried it: the longer version of the story first (it is the
-    // story, continued), then the scoring disclosure, the differ
-    // section, the sources, and the arc button. The trust and arc
-    // line rides with this set in the list view (withMetaLine);
-    // in the full view it sits in the assessment block instead,
-    // where it has always been.
-    var metaText = metaLineText(ev, opts.arcStatus);
-    function appendRest(parent, withMetaLine) {
+    // carried it: the longer version of the story first (it is
+    // the story, continued), then the scoring disclosure, the
+    // differ section, the sources, the actions, and the arc
+    // button.
+    function appendRest(parent, stageSources) {
       var extended = extendedBlock(ev);
       if (extended) parent.appendChild(extended);
-      if (withMetaLine && metaText)
-        parent.appendChild(el("p", "meta-line", metaText));
       parent.appendChild(scoreBreakdown(ev));
       var differ = differBlock(ev);
       if (differ) parent.appendChild(differ);
-      parent.appendChild(sourcesBlock(ev));
+      parent.appendChild(stageSources ? sourcesList(ev) : sourcesBlock(ev));
+      if (opts.onSave || opts.onDismiss)
+        parent.appendChild(actionsRow(ev, opts));
       if (ev.story_arc_id && opts.onArcClick) {
         var arcBtn = el("button", "arc-button", "Previously on this story");
         arcBtn.type = "button";
@@ -793,28 +919,30 @@
     }
 
     if (full) {
-      // The card view opens on the expanded form: the assessment
-      // block carries the trust and arc line, and the rest follows
-      // on the card itself. No expand control; it is all here.
-      if (metaText) assess.appendChild(el("p", "meta-line", metaText));
-      card.appendChild(assess);
+      // The full form (the archive, the Saved view): everything
+      // on the card, in the settled order. No expand control; it
+      // is all here.
+      card.appendChild(buildAssess());
       appendRest(card, false);
-      if (opts.onSave || opts.onDismiss)
-        card.appendChild(actionsRow(ev, opts));
       return card;
     }
 
-    // The list form (iteration 11, owner ruling): the face is the
-    // subject and date line, the headline, the blurb, and the
-    // significance line, and nothing else. The rest waits in a
-    // region the card's own down arrow opens in place.
-    card.appendChild(assess);
+    // The expandable forms share one skeleton (iteration 13,
+    // owner ruling): the face is exactly three things, the one
+    // small top line (subject, how long ago, the score tile),
+    // the title, and the short description. Everything else
+    // waits in a region the card's own arrow opens in place;
+    // the arrow sits quietly at the card's foot. The list form
+    // is the feed's density form; the stage form is the full
+    // screen card view's card, the same face at that size.
+    var stage = !!opts.stage;
+    if (stage) card.className += " card-stage";
+    else card.className += " card-list";
     var region = el("div", "card-more");
     region.hidden = true;
-    appendRest(region, true);
+    region.appendChild(buildAssess());
+    appendRest(region, stage);
     card.appendChild(region);
-    if (opts.onSave || opts.onDismiss)
-      card.appendChild(actionsRow(ev, opts));
     var expandBtn = el("button", "card-expand");
     expandBtn.type = "button";
     expandBtn.setAttribute("aria-expanded", "false");
@@ -822,6 +950,9 @@
     var arrow = el("span", "expand-arrow", "▾");
     arrow.setAttribute("aria-hidden", "true");
     expandBtn.appendChild(arrow);
+    expandBtn.appendChild(
+      el("span", "visually-hidden", "Show the full story")
+    );
     expandBtn.addEventListener("click", function () {
       var nowOpen = setCardExpanded(card, region.hidden === true);
       if (opts.onToggleExpand) opts.onToggleExpand(card, nowOpen);
@@ -836,14 +967,8 @@
   // own control uses it to toggle.
   function setCardExpanded(node, open) {
     if (!node) return false;
-    var region = null;
-    var btn = null;
-    for (var i = 0; i < node.children.length; i++) {
-      var child = node.children[i];
-      var cls = " " + (child.className || "") + " ";
-      if (cls.indexOf(" card-more ") !== -1) region = child;
-      if (cls.indexOf(" card-expand ") !== -1) btn = child;
-    }
+    var region = findByClass(node, "card-more");
+    var btn = findByClass(node, "card-expand");
     if (region) region.hidden = !open;
     if (btn) {
       btn.setAttribute("aria-expanded", open ? "true" : "false");
@@ -875,9 +1000,12 @@
     headlineHref: headlineHref,
     metaLineText: metaLineText,
     scoreFaceText: scoreFaceText,
+    scoreHeatClass: scoreHeatClass,
+    domainSlug: domainSlug,
     scoreHistoryText: scoreHistoryText,
     sourceEntries: sourceEntries,
     moreSourcesLabel: moreSourcesLabel,
+    sourcesList: sourcesList,
     applySeen: applySeen,
     setCardExpanded: setCardExpanded,
     setSavedState: setSavedState,

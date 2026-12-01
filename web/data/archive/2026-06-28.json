@@ -4,6 +4,60 @@
  "fixture": true,
  "events": [
   {
+   "id": "fixture-44",
+   "headline": "Island nation signs a fishing access deal with its former colonial power",
+   "consensus_summary": "An island nation signed a five year fishing access agreement with its former colonial power, settling fees and quotas that had been disputed since independence.",
+   "summary_long": "An island nation signed a five year fishing access agreement with its former colonial power. The deal sets fees and quotas for the larger fleet in the island's waters, a question left open since independence and argued over ever since. For the island, the fees are a significant share of government revenue; for the fleet, the waters are among its richest grounds. Five year terms have replaced the annual rows that used to follow each season. Whether the quotas hold against pressure in a good year is the part to watch.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 3.5,
+   "composite": 4.0,
+   "pre_score": 3.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Al Jazeera",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/fishing-deal-aj",
+     "title": "Island nation signs a fishing access deal with its former colonial power",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/fishing-deal-bbc",
+     "title": "Island nation signs a fishing access deal with its former colonial power",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/fishing-deal-aj",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-28T00:00:00Z",
+     "scale": 4.5,
+     "permanence": 3.5,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-06-28T00:00:00Z",
+   "item_count": 8
+  },
+  {
    "id": "fixture-45",
    "headline": "University consortium releases an open archive of historical newspapers",
    "consensus_summary": "A consortium of universities released a searchable open archive of historical newspapers spanning two centuries, digitized from collections that were previously available only on microfilm.",
@@ -42,17 +96,20 @@
      "tier": 2
     }
    ],
+   "regions": [],
+   "subtopics": [],
    "primary_link": "https://fixture.example/articles/newspaper-archive",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-06-28T11:00:00Z",
+     "at": "2026-06-28T12:00:00Z",
      "scale": 4.0,
      "permanence": 4.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-06-28T11:00:00Z"
+   "event_date": "2026-06-28T12:00:00Z",
+   "item_count": 8
   }
  ]
 }

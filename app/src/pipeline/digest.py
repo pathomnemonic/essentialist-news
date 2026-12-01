@@ -21,7 +21,7 @@ class UserPreferences:
     noise_floor: float = config.DEFAULT_NOISE_FLOOR
     min_stories: int = config.DEFAULT_MIN_STORIES_PER_DIGEST
     domains: list[str] = field(default_factory=list)  # empty = all domains
-    cadence: str = "threshold"  # 'threshold' | 'weekly'
+    cadence: str = "threshold"  # 'threshold' | 'daily' | 'weekly'
     email_enabled: bool = True
 
 
@@ -65,6 +65,12 @@ def should_send_digest(
         return False
     if prefs.cadence == "weekly":
         if last_digest_at is not None and now - last_digest_at < timedelta(days=7):
+            return False
+    if prefs.cadence == "daily":
+        # Daily still obeys the threshold rule (enough stories or no
+        # send, ever); it only promises the check resolves to at most
+        # one digest a day.
+        if last_digest_at is not None and now - last_digest_at < timedelta(days=1):
             return False
     return True
 

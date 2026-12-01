@@ -1,8 +1,9 @@
 // "What the feed saw" on the How scoring works page: the latest run's
 // counts, straight from data/stats.json, which the pipeline emits next
-// to feed.json on every run: the run's three stages, the score
+// to feed.json on every run: the run's funnel stages (rendered into
+// the explanation's walk as well as counted here), the score
 // distribution histogram, and the per domain counts. If the file
-// is missing or unreadable, the section simply never appears.
+// is missing or unreadable, the sections simply never appear.
 (function () {
   "use strict";
 
@@ -17,6 +18,48 @@
 
   function stories(count) {
     return count === 1 ? "1 story" : count + " stories";
+  }
+
+  function num(n) {
+    return typeof n === "number" ? n.toLocaleString("en-US") : null;
+  }
+
+  // The funnel walk (owner ruling, 2026-11-30): the reduction from
+  // thousands of articles to the published events, stage by stage,
+  // with the latest run's own count at each stage. The labels name
+  // exactly the set each count counts, the same stages the prose
+  // above walks in words, so the text, this list, and the
+  // histogram below can never describe different sets. Renders
+  // only where the page carries the walk's home and the run's
+  // stats carry the funnel; older stats files simply leave the
+  // prose standing on its own.
+  function renderFunnelWalk(data) {
+    var host = document.getElementById("funnel-walk");
+    if (!host || !data.funnel) return;
+    var f = data.funnel;
+    var stages = [
+      ["Articles read from " + num(f.feeds_read) + " feeds",
+        f.items_read],
+      ["After duplicate copies were taken out", f.items_after_dedup],
+      ["Grouped into events, one per story", f.events_grouped],
+      ["Passed the candidate test", f.candidates_eligible],
+      ["Taken for the full scoring", f.candidates_taken],
+      ["Published to the feed and the archive", f.events_published],
+    ];
+    var list = el("ul");
+    list.className = "funnel-walk";
+    stages.forEach(function (stage) {
+      var value = num(stage[1]);
+      if (value === null) return;
+      var item = el("li");
+      var count = el("strong", value);
+      item.appendChild(count);
+      item.appendChild(
+        document.createTextNode(" — " + stage[0].toLowerCase())
+      );
+      list.appendChild(item);
+    });
+    if (list.children.length) host.appendChild(list);
   }
 
   function formatDay(iso) {
@@ -114,6 +157,8 @@
     if (!section || !host) return;
     if (!Array.isArray(data.domains) || !Array.isArray(data.feeds)) return;
 
+    renderFunnelWalk(data);
+
     var bar = data.default_bar;
     var totals = data.totals || {};
     var publishedTotal =
@@ -146,34 +191,53 @@
       barNote.className = "stats-bar-note";
       host.appendChild(barNote);
     }
-    // The run's facts get a paragraph of their own, and they state
+    // The run's facts. When the run carries its funnel, the walk
+    // above already states the read and published counts stage by
+    // stage, so this section adds only the one count the walk does
+    // not carry: how many of the published events cleared the
+    // default bar. Without a funnel (older stats), the facts state
     // all three stages of the filter in one breath (owner ruling
     // 2026-11-30): how many items the run read, how many events
     // they covered, and how many of those cleared the bar. The
     // items stage appears only where stats.json carries the count.
     var itemsTotal =
       typeof totals.raw_items === "number" ? totals.raw_items : null;
-    var facts =
-      "In the most recent run" + (runDay ? ", on " + runDay : "") + ", ";
-    if (itemsTotal !== null) {
-      facts +=
-        itemsTotal.toLocaleString("en-US") +
-        (itemsTotal === 1 ? " item was" : " items were") +
-        " read, covering " +
-        stories(publishedTotal) +
-        ".";
+    if (data.funnel) {
+      if (typeof bar === "number") {
+        host.appendChild(
+          el(
+            "p",
+            "Of the events the latest run published, " +
+              aboveTotal +
+              " cleared the default bar of " +
+              bar.toFixed(1) +
+              "."
+          )
+        );
+      }
     } else {
-      facts += "the feed published " + stories(publishedTotal) + ".";
+      var facts =
+        "In the most recent run" + (runDay ? ", on " + runDay : "") + ", ";
+      if (itemsTotal !== null) {
+        facts +=
+          itemsTotal.toLocaleString("en-US") +
+          (itemsTotal === 1 ? " item was" : " items were") +
+          " read, covering " +
+          stories(publishedTotal) +
+          ".";
+      } else {
+        facts += "the feed published " + stories(publishedTotal) + ".";
+      }
+      if (typeof bar === "number") {
+        facts +=
+          " " +
+          aboveTotal +
+          " of them cleared the default bar of " +
+          bar.toFixed(1) +
+          ".";
+      }
+      host.appendChild(el("p", facts));
     }
-    if (typeof bar === "number") {
-      facts +=
-        " " +
-        aboveTotal +
-        " of them cleared the default bar of " +
-        bar.toFixed(1) +
-        ".";
-    }
-    host.appendChild(el("p", facts));
     if (typeof bar === "number") {
       // The counting notes ride apart from the facts: which run the
       // counts describe, why the feed's own count differs, how an
@@ -186,7 +250,7 @@
             "choose there, so its count is usually smaller. An event " +
             "counts once in each domain it carries, so the domain " +
             "lines below can add up to more than the total. The method " +
-            "behind the scores is the rubric above."
+            "behind the scores is explained above, in plain words."
         )
       );
     }

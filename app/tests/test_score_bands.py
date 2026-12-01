@@ -70,3 +70,50 @@ def _now():
 def test_default_bar_is_the_config_floor():
     stats = build_stats([], [], [], now=_now())
     assert stats["default_bar"] == config.DEFAULT_NOISE_FLOOR
+
+
+def test_build_stats_omits_the_funnel_without_a_run_report():
+    # Callers with no run report (older tooling, direct calls) get
+    # stats with no funnel key at all, never a funnel of invented
+    # numbers.
+    stats = build_stats([], [], [], now=_now())
+    assert "funnel" not in stats
+
+
+def test_build_stats_carries_the_funnel_it_is_given():
+    funnel = {
+        "feeds_read": 214,
+        "items_read": 10945,
+        "items_after_dedup": 10841,
+        "events_grouped": 8229,
+        "candidates_eligible": 640,
+        "candidates_taken": 20,
+        "events_scored": 20,
+        "events_published": 20,
+    }
+    stats = build_stats([], [], _events(6.5), now=_now(), funnel=funnel)
+    assert stats["funnel"] == funnel
+    # The totals still count the events the caller passed; the run
+    # builds its funnel from the same run, so the two agree there
+    # (pinned by the demo run test below).
+    assert stats["totals"]["events_published"] == 1
+
+
+def test_demo_run_stats_carry_a_chained_funnel(tmp_path):
+    # A real run's stats walk the whole reduction, and every stage
+    # holds no more than the stage before it.
+    run_demo(tmp_path)
+    stats = json.loads((tmp_path / "stats.json").read_text(encoding="utf-8"))
+    funnel = stats["funnel"]
+    stages = [
+        funnel["items_read"],
+        funnel["items_after_dedup"],
+        funnel["events_grouped"],
+        funnel["candidates_eligible"],
+        funnel["candidates_taken"],
+        funnel["events_scored"],
+        funnel["events_published"],
+    ]
+    assert stages == sorted(stages, reverse=True)
+    assert funnel["events_published"] == stats["totals"]["events_published"]
+    assert funnel["items_read"] == stats["totals"]["raw_items"]
