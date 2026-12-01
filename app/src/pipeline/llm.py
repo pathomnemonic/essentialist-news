@@ -39,9 +39,9 @@ def validate_result(obj) -> dict:
     if not isinstance(obj, dict):
         raise ContractError("result is not a JSON object")
     required = {
-        "headline", "consensus_summary", "sources_differ", "scale",
-        "permanence", "scale_anchor", "permanence_anchor", "domains",
-        "arc_match", "arc_synthesis",
+        "headline", "consensus_summary", "summary_long", "sources_differ",
+        "scale", "permanence", "scale_anchor", "permanence_anchor",
+        "domains", "arc_match", "arc_synthesis",
     }
     missing = required - set(obj)
     if missing:
@@ -50,6 +50,8 @@ def validate_result(obj) -> dict:
         raise ContractError("headline must be a non-empty string")
     if not isinstance(obj["consensus_summary"], str) or not obj["consensus_summary"].strip():
         raise ContractError("consensus_summary must be a non-empty string")
+    if not isinstance(obj["summary_long"], str) or not obj["summary_long"].strip():
+        raise ContractError("summary_long must be a non-empty string")
     differ = obj["sources_differ"]
     if differ is not None:
         # The differ note is a list of typed entries, never a bare string:
@@ -332,7 +334,7 @@ class FakeProvider:
     name = "fake"
 
     def score_and_synthesize(self, payload: dict) -> dict:
-        from .extract import first_sentence, strip_title_prefix
+        from .extract import first_sentence, opening_sentences, strip_title_prefix
         from .score import deterministic_pre_score, snap_half
 
         cluster = payload["cluster"]
@@ -348,6 +350,7 @@ class FakeProvider:
             {
                 "headline": rep.title,
                 "consensus_summary": first_sentence(text),
+                "summary_long": opening_sentences(text),
                 "sources_differ": _fake_differences(cluster),
                 "scale": scale,
                 "permanence": permanence,

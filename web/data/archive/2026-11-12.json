@@ -4,20 +4,20 @@
  "fixture": true,
  "events": [
   {
-   "id": "fixture-08",
-   "headline": "Judges signal skepticism of platform defenses in privacy case hearing",
-   "consensus_summary": "At a two-day hearing, judges questioned platform lawyers sharply on whether consent can be retroactive, a line of questioning legal analysts read as unfavorable to the platforms ahead of the ruling.",
+   "id": "fixture-26",
+   "headline": "Regional currency union admits two new member states",
+   "consensus_summary": "A regional currency union admitted two new members, extending the shared currency to twenty million more people and completing a decade-long convergence process.",
+   "summary_long": "A regional currency union admitted two new members, extending the shared currency to twenty million more people and completing a decade-long convergence process. Admission is the point of no easy return: members gain the shared central bank's rates and lose their own, permanently in practice. Prices, wages, and savings in the two states are now denominated in the shared currency, converted at rates fixed at admission. The union's own history says the real test comes later, at the first annual review and the first downturn, when the new members must live with monetary policy set for the bloc as a whole. The admission itself, after ten years of convergence work, was the expected outcome of a process that had already done most of its changing.",
    "sources_differ": null,
    "scale": 6.0,
-   "permanence": 6.0,
-   "composite": 6.0,
-   "pre_score": 5.7,
+   "permanence": 7.0,
+   "composite": 6.5,
+   "pre_score": 6.2,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
    "domains": [
-    "Policy & Law",
-    "AI & Technology"
+    "Macroeconomics"
    ],
    "source_count": 2,
    "outlet_count": 2,
@@ -25,34 +25,34 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "The Guardian",
-    "Bloomberg"
+    "Reuters",
+    "BBC News"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://fixture.example/articles/privacy-hearing",
-     "title": "Judges signal skepticism of platform defenses in privacy case hearing",
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/currency-union",
+     "title": "Regional currency union admits two new member states",
      "tier": 2
     },
     {
-     "source": "Bloomberg",
-     "url": "https://fixture.example/articles/privacy-hearing-bb",
-     "title": "Judges signal skepticism of platform defenses in privacy case hearing",
-     "tier": 3
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/currency-union-bbc",
+     "title": "Regional currency union admits two new member states",
+     "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/privacy-hearing",
-   "story_arc_id": "arc-privacy-case",
+   "primary_link": "https://fixture.example/articles/currency-union",
+   "story_arc_id": "arc-currency-union",
    "score_history": [
     {
-     "at": "2026-11-12T23:00:00Z",
+     "at": "2026-11-12T01:00:00Z",
      "scale": 6.0,
-     "permanence": 6.0,
-     "composite": 6.0
+     "permanence": 7.0,
+     "composite": 6.5
     }
    ],
-   "event_date": "2026-11-12T23:00:00Z"
+   "event_date": "2026-11-12T01:00:00Z"
   }
  ]
 }

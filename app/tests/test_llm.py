@@ -28,7 +28,9 @@ def _payload():
 
 def _valid():
     return {
-        "headline": "h", "consensus_summary": "s", "sources_differ": None,
+        "headline": "h", "consensus_summary": "s",
+        "summary_long": "The longer telling of the same event.",
+        "sources_differ": None,
         "scale": 6.0, "permanence": 5.0,
         "scale_anchor": "between 5 and 8", "permanence_anchor": "between 2 and 5",
         "domains": ["Geopolitics"], "arc_match": {"arc_id": None, "confidence": 0.0},
@@ -40,6 +42,18 @@ def test_fake_provider_satisfies_contract():
     result = FakeProvider().score_and_synthesize(_payload())
     assert validate_result(result) is result
     assert 0 <= result["scale"] <= 10
+    assert result["summary_long"].strip()
+
+
+def test_contract_requires_summary_long():
+    bad = _valid()
+    del bad["summary_long"]
+    with pytest.raises(ContractError):
+        validate_result(bad)
+    bad = _valid()
+    bad["summary_long"] = "   "
+    with pytest.raises(ContractError):
+        validate_result(bad)
 
 
 def test_contract_rejects_out_of_range_score():

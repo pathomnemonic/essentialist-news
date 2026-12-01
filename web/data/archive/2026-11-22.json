@@ -4,19 +4,71 @@
  "fixture": true,
  "events": [
   {
-   "id": "fixture-15",
-   "headline": "Malaria vaccine rollout reaches ten million children",
-   "consensus_summary": "The malaria vaccine programme passed ten million children immunized across the rollout countries, with early data showing a measurable drop in severe cases in the first districts covered.",
+   "id": "fixture-05",
+   "headline": "Independent group replicates Alzheimer's antibody biomarker results",
+   "consensus_summary": "An independent research group replicated the trial's biomarker findings in a separate cohort, strengthening the case that the antibody's effect on amyloid markers is real, while noting the clinical benefit remains to be confirmed at scale.",
+   "summary_long": "An independent research group replicated the trial's biomarker findings in a separate cohort, confirming that the antibody lowers the amyloid markers it is designed to target. Replication by a group with no stake in the drug is the step that turns a company's claim into a finding other scientists can build on. The group is careful to note that biomarker movement is not the same as clinical benefit: whether patients decline more slowly is a question only the larger outcome trial can answer. That trial is still running.",
    "sources_differ": null,
-   "scale": 7.5,
-   "permanence": 6.5,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Science",
+    "STAT"
+   ],
+   "links": [
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/alz-replication",
+     "title": "Independent group replicates Alzheimer's antibody biomarker results",
+     "tier": 1
+    },
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-replication-stat",
+     "title": "Independent group replicates Alzheimer's antibody biomarker results",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/alz-replication",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-22T01:00:00Z",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-11-22T01:00:00Z"
+  },
+  {
+   "id": "fixture-30",
+   "headline": "Parliament enacts a comprehensive digital privacy law",
+   "consensus_summary": "Parliament passed a comprehensive digital privacy law giving residents deletion and portability rights over their data, with enforcement handed to a new regulator funded from fines.",
+   "summary_long": "Parliament passed a comprehensive digital privacy law giving residents deletion and portability rights over their data, with enforcement handed to a new regulator funded from fines. The law replaces a patchwork of sector rules with one framework, and its rights apply to every firm handling residents' data, including firms based elsewhere. Statutes like this one tend to outlast the parliaments that pass them: the regulator, once staffed, becomes a permanent feature firms must design around. The open questions are practical ones the text leaves to the regulator, including how quickly deletion requests must be honored and how the fines scale for repeat offenders. Companies have a transition period before enforcement begins.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 7.5,
    "composite": 7.0,
    "pre_score": 6.7,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
    "domains": [
-    "Science & Medicine"
+    "Policy & Law"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -25,36 +77,36 @@
    "early_developing": false,
    "sources": [
     "The Guardian",
-    "BBC News",
-    "Associated Press"
+    "Reuters",
+    "BBC News"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://fixture.example/articles/malaria-rollout",
-     "title": "Malaria vaccine rollout reaches ten million children",
+     "url": "https://fixture.example/articles/privacy-law",
+     "title": "Parliament enacts a comprehensive digital privacy law",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/privacy-law-reuters",
+     "title": "Parliament enacts a comprehensive digital privacy law",
      "tier": 2
     },
     {
      "source": "BBC News",
-     "url": "https://fixture.example/articles/malaria-bbc",
-     "title": "Malaria vaccine rollout reaches ten million children",
-     "tier": 2
-    },
-    {
-     "source": "Associated Press",
-     "url": "https://fixture.example/articles/malaria-ap",
-     "title": "Malaria vaccine rollout reaches ten million children",
+     "url": "https://fixture.example/articles/privacy-law-bbc",
+     "title": "Parliament enacts a comprehensive digital privacy law",
      "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/malaria-rollout",
+   "primary_link": "https://fixture.example/articles/privacy-law",
    "story_arc_id": null,
    "score_history": [
     {
      "at": "2026-11-22T23:00:00Z",
-     "scale": 7.5,
-     "permanence": 6.5,
+     "scale": 6.5,
+     "permanence": 7.5,
      "composite": 7.0
     }
    ],

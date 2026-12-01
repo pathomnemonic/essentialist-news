@@ -18,8 +18,20 @@
     // translates the list for the matcher, so "all" and "none" can
     // never be confused.
     domains: cfg.DOMAINS.slice(),
-    timeframe: "7d",
+    // The week is the default window (Filters.DEFAULT_TIMEFRAME,
+    // owner ruling 2026-11-30): enough stories to read, few enough
+    // to matter.
+    timeframe: F.DEFAULT_TIMEFRAME,
     now: null, // set once when the feed loads; the briefing is frozen
+    // Subject reading (iteration 11): the one subject the reader
+    // chose to read on its own, or null. A reading path over the
+    // filter state, never a second filter system.
+    subject: null,
+    // The reading mode: "list", or "cards" for one story at a
+    // time. The list is the default; the mode and the card view's
+    // place are the reader's, kept on this device.
+    viewMode: "list",
+    cardIndex: 0,
   };
 
   var follows = loadFollows();
@@ -41,6 +53,21 @@
   // this visit writes its own record: a first visit shows the
   // manifesto line under the heading.
   var firstVisit = F.isFirstVisit(seenState);
+
+  // The reader's own view, restored from the stored state (owner
+  // bug report, 2026-11-30: a refresh lost the bar, the domains,
+  // and the timeframe). The stored view was always written and
+  // never read back, and the load time save below overwrote it
+  // with the defaults; now the state starts from it, and a first
+  // visit, which has none, starts from the defaults exactly.
+  var restoredView = F.restoreView(seenState.view, {
+    minScore: cfg.DEFAULT_MIN_SCORE,
+    timeframe: F.DEFAULT_TIMEFRAME,
+    allDomains: cfg.DOMAINS,
+  });
+  state.minScore = restoredView.minScore;
+  state.domains = restoredView.domains;
+  state.timeframe = restoredView.timeframe;
 
   function loadSeenState() {
     try {
@@ -73,6 +100,44 @@
     if (sessionSeenIds.indexOf(id) !== -1) return;
     sessionSeenIds = F.mergeSeenIds(sessionSeenIds, [id]);
     saveSeenState();
+  }
+
+  // --- Reading view state -------------------------------------------------
+  //
+  // The reading mode and the card view's place, kept on this device
+  // only, as { mode, eventId } (shape owned by Filters.parseViewState).
+  // Restored at load: a reader who left in the card view returns to
+  // it, at the story they left, when that story is still in the feed.
+  var VIEW_KEY = "feed_view_state";
+  var viewState = loadViewState();
+  state.viewMode = viewState.mode;
+  var pendingCardId = viewState.eventId;
+  var lastVisible = [];
+
+  function loadViewState() {
+    try {
+      return F.parseViewState(localStorage.getItem(VIEW_KEY));
+    } catch (e) {
+      return F.parseViewState(null);
+    }
+  }
+
+  function saveViewState() {
+    try {
+      var current =
+        lastVisible.length && state.viewMode === "cards"
+          ? lastVisible[F.clampCardIndex(state.cardIndex, lastVisible.length)]
+          : null;
+      localStorage.setItem(
+        VIEW_KEY,
+        JSON.stringify({
+          mode: state.viewMode,
+          eventId: current ? current.id : pendingCardId,
+        })
+      );
+    } catch (e) {
+      /* storage unavailable; the feed still works */
+    }
   }
 
   function loadFollows() {
@@ -129,20 +194,26 @@
     var text = document.getElementById("filter-toggle-text");
     if (!toggle || !text) return;
     toggle.setAttribute("aria-expanded", filterOpen ? "true" : "false");
-    text.textContent = filterOpen
-      ? "Close"
-      : F.filtersControlText(
-          {
-            minScore: state.minScore,
-            domains: state.domains,
-            timeframe: state.timeframe,
-          },
-          {
-            minScore: cfg.DEFAULT_MIN_SCORE,
-            timeframe: "7d",
-            domainTotal: cfg.DOMAINS.length,
-          }
-        );
+    if (filterOpen) {
+      text.textContent = "Close";
+      return;
+    }
+    var label = F.filtersControlText(
+      {
+        minScore: state.minScore,
+        domains: state.domains,
+        timeframe: state.timeframe,
+      },
+      {
+        minScore: cfg.DEFAULT_MIN_SCORE,
+        timeframe: F.DEFAULT_TIMEFRAME,
+        domainTotal: cfg.DOMAINS.length,
+      }
+    );
+    // Reading one subject is also a view that differs from the
+    // defaults, and the control says so the same way.
+    if (state.subject) label = "Filters · set";
+    text.textContent = label;
   }
 
   function setFilterOpen(open) {
@@ -165,15 +236,22 @@
     cfg.DOMAINS.forEach(function (domain) {
       var chip = C.el("button", "chip");
       // Selection shows by a check mark as well as by color, so the
-      // state reads without relying on the tint. Every domain starts
-      // included, so every chip starts checked: the chips and the
-      // summary's "All" say the same thing from the first paint.
+      // state reads without relying on the tint. On a first visit
+      // every domain is included and every chip starts checked; a
+      // returning reader's chips start from their saved view, so
+      // the chips and the view agree from the first paint either way.
       var check = C.el("span", "chip-check", "✓");
       check.setAttribute("aria-hidden", "true");
       chip.appendChild(check);
       chip.appendChild(document.createTextNode(domain));
       chip.type = "button";
-      chip.setAttribute("aria-pressed", "true");
+      // The chip reflects the reader's restored view, not a fixed
+      // all on: a domain they switched off stays off across a
+      // refresh, and its chip says so from the first paint.
+      chip.setAttribute(
+        "aria-pressed",
+        state.domains.indexOf(domain) !== -1 ? "true" : "false"
+      );
       chip.addEventListener("click", function () {
         state.domains = F.toggleDomain(state.domains, domain);
         chip.setAttribute(
@@ -198,6 +276,11 @@
     document
       .querySelectorAll('input[name="timeframe"]')
       .forEach(function (radio) {
+        // The checked radio is the reader's restored window, not
+        // always the markup's default: the week is where a first
+        // visit starts, and where a returning reader left it is
+        // where they resume.
+        radio.checked = radio.value === state.timeframe;
         radio.addEventListener("change", function () {
           state.timeframe = radio.value;
           render();
@@ -217,13 +300,19 @@
 
   function currentCriteria() {
     var translated = F.criteriaDomains(state.domains, cfg.DOMAINS.length);
-    return {
+    var criteria = {
       minScore: state.minScore,
       domains: translated.domains,
       noDomains: translated.noDomains,
       timeframe: state.timeframe,
       now: state.now || Date.now(),
     };
+    // Subject reading narrows the domains to the one subject, over
+    // the reader's saved switches: reading intent wins for this
+    // view (Filters.subjectCriteria). The bar and the window stay
+    // the reader's own.
+    if (state.subject) criteria = F.subjectCriteria(criteria, state.subject);
+    return criteria;
   }
 
   function groupLabel(text) {
@@ -250,9 +339,12 @@
         "quiet-line",
         F.noMatchesCause({
           minScore: state.minScore,
-          domains: state.domains,
+          // In the subject view the cause names the subject: it,
+          // not the saved domain switches, is what narrowed the
+          // view to this.
+          domains: state.subject ? [state.subject] : state.domains,
           domainTotal: cfg.DOMAINS.length,
-          noDomains: state.domains.length === 0,
+          noDomains: state.subject ? false : state.domains.length === 0,
           timeframe: state.timeframe,
         })
       )
@@ -301,6 +393,14 @@
     return wrap;
   }
 
+  // The completion state, and under its line the run's scale: how
+  // much the latest run read to find these stories (owner ruling,
+  // 2026-11-30: the bare below bar count made the filtering look
+  // thinner than it is). The run line is built from the run
+  // statistics when they have loaded; until then, and when the
+  // file carries no such numbers, the line simply is not there.
+  var runStats = null;
+
   function completionBlock(belowCount) {
     var wrap = C.el("div", "completion-state");
     wrap.appendChild(
@@ -309,7 +409,23 @@
     wrap.appendChild(
       C.el("p", "completion-line", F.completionLine(belowCount))
     );
+    var runLine = C.el("p", "completion-line completion-run-line");
+    var runText = F.completionRunLine(runStats);
+    runLine.hidden = !runText;
+    if (runText) runLine.textContent = runText;
+    wrap.appendChild(runLine);
     return wrap;
+  }
+
+  // Fill the completion state's run line from the statistics, in
+  // place: the statistics load on their own schedule, usually
+  // after the feed has already rendered its closing block.
+  function refreshCompletionRunLine() {
+    var node = document.querySelector(".completion-run-line");
+    if (!node) return;
+    var text = F.completionRunLine(runStats);
+    node.hidden = !text;
+    if (text) node.textContent = text;
   }
 
   // Show the closing block once every visible event has been seen.
@@ -319,6 +435,8 @@
   }
 
   // A card counts as seen when a real share of it has been on screen.
+  // Seen no longer removes or moves anything (iteration 11): the
+  // card takes the muted treatment in its place, as it is passed.
   // Without IntersectionObserver, fall back to counting rendered cards
   // as seen so the completion state still works.
   function watchCards(cards, visible) {
@@ -327,6 +445,7 @@
     if (!("IntersectionObserver" in window)) {
       cards.forEach(function (node) {
         markSeen(node.getAttribute("data-event-id"));
+        C.applySeen(node);
       });
       refreshCompletion(visible);
       return;
@@ -336,6 +455,7 @@
         entries.forEach(function (entry) {
           if (!entry.isIntersecting) return;
           markSeen(entry.target.getAttribute("data-event-id"));
+          C.applySeen(entry.target);
           seenObserver.unobserve(entry.target);
         });
         refreshCompletion(visible);
@@ -347,15 +467,165 @@
     });
   }
 
+  // One card open at a time in the list: when a card's expand
+  // control opens it, the one that was open closes. Calm is one
+  // full story at a time; the rest stay one arrow away.
+  var openCard = null;
+
+  function trackOpenCard(node, open) {
+    if (open) {
+      if (openCard && openCard !== node) C.setCardExpanded(openCard, false);
+      openCard = node;
+    } else if (openCard === node) {
+      openCard = null;
+    }
+  }
+
+  function renderSubjectBar() {
+    var bar = document.getElementById("subject-bar");
+    if (!bar) return;
+    if (!state.subject) {
+      bar.hidden = true;
+      return;
+    }
+    bar.hidden = false;
+    document.getElementById("subject-name").textContent = state.subject;
+    var note = document.getElementById("subject-note");
+    var text = F.subjectExcludedNote(state.subject, state.domains);
+    note.hidden = !text;
+    if (text) note.textContent = text;
+  }
+
+  function setSubject(domain) {
+    if (cfg.DOMAINS.indexOf(domain) === -1) return;
+    state.subject = domain;
+    state.cardIndex = 0;
+    render();
+    var bar = document.getElementById("subject-bar");
+    if (bar) bar.scrollIntoView({ block: "start" });
+  }
+
+  function clearSubject() {
+    if (!state.subject) return;
+    state.subject = null;
+    state.cardIndex = 0;
+    // A subject arrived by link (the Scoring page) should not
+    // re-enter itself on the next load once the reader has left it.
+    if (/(^#|&)subject=/.test(location.hash)) {
+      history.replaceState(null, "", location.pathname + location.search);
+    }
+    render();
+  }
+
+  function updateViewControl() {
+    var text = document.getElementById("view-toggle-text");
+    if (text)
+      text.textContent = state.viewMode === "cards" ? "List" : "Cards";
+    var btn = document.getElementById("view-toggle");
+    if (btn)
+      btn.setAttribute(
+        "aria-pressed",
+        state.viewMode === "cards" ? "true" : "false"
+      );
+  }
+
+  function setViewMode(mode) {
+    if (state.viewMode === mode) return;
+    state.viewMode = mode;
+    saveViewState();
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  // The card view: one story, in its expanded form, with the way
+  // through the deck kept quiet: a Previous and a Next at the
+  // ends, the position in words between them. Swipe and the arrow
+  // keys move the same way (wired in init).
+  function renderCardView(list, visible, belowCount) {
+    if (pendingCardId != null) {
+      state.cardIndex = F.cardIndexForId(visible, pendingCardId);
+      pendingCardId = null;
+    }
+    state.cardIndex = F.clampCardIndex(state.cardIndex, visible.length);
+    var ev = visible[state.cardIndex];
+    var arc = ev.story_arc_id ? state.arcs[ev.story_arc_id] : null;
+    var node = C.eventCard(ev, {
+      full: true,
+      onArcClick: openArc,
+      arcStatus: arc ? arc.status : null,
+      now: state.now,
+      onSubjectClick: setSubject,
+    });
+    node.setAttribute("data-event-id", ev.id);
+    list.appendChild(node);
+    // The story on the screen counts as read, for the list's
+    // muted treatment and for the completion state; the deck
+    // itself never grays the story being read.
+    markSeen(ev.id);
+
+    var nav = C.el("div", "card-nav");
+    var prev = C.el("button", "arc-button", "Previous");
+    prev.type = "button";
+    prev.disabled = state.cardIndex <= 0;
+    prev.addEventListener("click", function () {
+      goCard(-1);
+    });
+    nav.appendChild(prev);
+    nav.appendChild(
+      C.el(
+        "span",
+        "card-pos",
+        F.cardPositionText(state.cardIndex, visible.length)
+      )
+    );
+    var next = C.el("button", "arc-button", "Next");
+    next.type = "button";
+    next.disabled = state.cardIndex >= visible.length - 1;
+    next.addEventListener("click", function () {
+      goCard(1);
+    });
+    nav.appendChild(next);
+    list.appendChild(nav);
+
+    closingBlock = completionBlock(belowCount);
+    closingBlock.hidden = !F.allSeen(visible, sessionSeenIds);
+    list.appendChild(closingBlock);
+    saveViewState();
+  }
+
+  function goCard(delta) {
+    var target = F.clampCardIndex(
+      state.cardIndex + delta,
+      lastVisible.length
+    );
+    if (target === state.cardIndex) return;
+    state.cardIndex = target;
+    render();
+    var list = document.getElementById("feed-list");
+    if (list) list.scrollIntoView({ block: "start" });
+  }
+
   function render() {
     var list = document.getElementById("feed-list");
     var status = document.getElementById("feed-status");
     updateFilterControl();
+    renderSubjectBar();
+    updateViewControl();
     var criteria = currentCriteria();
     var visible = F.sortForFeed(F.filterEvents(state.events, criteria));
     var belowCount = F.belowBarCount(state.events, criteria);
+    lastVisible = visible;
+    openCard = null;
+    // The view on screen is the view that gets kept: saving here,
+    // on every render, is what makes a change survive a refresh
+    // whether or not any new story was marked seen on the way.
+    // (Before iteration 11 the stored view was written only as a
+    // side effect of load and of seen marking, so a settings
+    // change could sit unsaved for a whole session.)
+    saveSeenState();
 
     list.textContent = "";
+    list.classList.toggle("card-mode", state.viewMode === "cards");
     closingBlock = null;
     if (seenObserver) seenObserver.disconnect();
 
@@ -374,9 +644,17 @@
     var minutes = F.readingMinutes(visible);
     status.textContent = F.statusLine(visible.length, minutes);
 
+    if (state.viewMode === "cards") {
+      renderCardView(list, visible, belowCount);
+      return;
+    }
+
     // Split new since last visit from earlier, but only when the
     // split says something: a first visit, or a view that is all new
-    // or all earlier, reads as one plain list.
+    // or all earlier, reads as one plain list. The split is
+    // labeling only (iteration 11): every story renders either
+    // way, and the ones already read carry the muted treatment in
+    // their place.
     var groups = F.partitionBySeen(visible, priorSeenIds);
     var split =
       priorSeenIds.length > 0 &&
@@ -392,6 +670,9 @@
         // The card's relative time is judged against the frozen
         // briefing clock, like everything else in the view.
         now: state.now,
+        seen: sessionSeenIds.indexOf(ev.id) !== -1,
+        onSubjectClick: setSubject,
+        onToggleExpand: trackOpenCard,
       });
       node.setAttribute("data-event-id", ev.id);
       list.appendChild(node);
@@ -625,8 +906,10 @@
         return r.json();
       })
       .then(function (stats) {
+        runStats = stats;
         funnelText = F.funnelLine(stats);
         renderRunLine();
+        refreshCompletionRunLine();
       })
       .catch(function () {
         /* No stats file: the funnel half simply never appears. */
@@ -636,6 +919,64 @@
   function init() {
     buildFilterBar();
     loadFunnelLine();
+    // The view control: one quiet word on the status row, naming
+    // the mode a tap brings. The list is the default; the choice
+    // is the reader's and persists like the rest of their state.
+    var viewToggle = document.getElementById("view-toggle");
+    if (viewToggle) {
+      viewToggle.addEventListener("click", function () {
+        setViewMode(state.viewMode === "cards" ? "list" : "cards");
+      });
+    }
+    updateViewControl();
+    // The subject view's way back: one clear control to all
+    // subjects again.
+    var subjectAll = document.getElementById("subject-all");
+    if (subjectAll) subjectAll.addEventListener("click", clearSubject);
+    // A subject can arrive by link: the Scoring page names each
+    // subject with a link to read just it (index.html#subject=...).
+    var hashMatch = /(?:^#|&)subject=([^&]+)/.exec(location.hash || "");
+    if (hashMatch) {
+      try {
+        var named = decodeURIComponent(hashMatch[1]);
+        if (cfg.DOMAINS.indexOf(named) !== -1) state.subject = named;
+      } catch (e) {
+        /* a malformed link names nothing; the feed opens whole */
+      }
+    }
+    // The card view's other ways through: a horizontal swipe on
+    // the deck, and the arrow keys. Both move the way the buttons
+    // do, and both stand down at the deck's ends.
+    var touchX = null;
+    document.addEventListener(
+      "touchstart",
+      function (e) {
+        touchX = e.changedTouches ? e.changedTouches[0].clientX : null;
+      },
+      { passive: true }
+    );
+    document.addEventListener("touchend", function (e) {
+      if (touchX == null) return;
+      var startX = touchX;
+      touchX = null;
+      if (state.viewMode !== "cards") return;
+      var endX = e.changedTouches ? e.changedTouches[0].clientX : null;
+      if (endX == null) return;
+      var dx = endX - startX;
+      if (dx <= -48) goCard(1);
+      else if (dx >= 48) goCard(-1);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (state.viewMode !== "cards") return;
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      var drawer = document.getElementById("arc-drawer");
+      if (drawer && !drawer.hidden) return;
+      var target = e.target;
+      var tag = target && target.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT")
+        return;
+      goCard(e.key === "ArrowRight" ? 1 : -1);
+    });
     // The manifesto line under the heading belongs to the first
     // visit; after that the heading stands alone.
     if (!firstVisit) {

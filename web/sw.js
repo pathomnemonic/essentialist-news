@@ -1,7 +1,7 @@
 /* Service worker: cache the app shell cache-first, and the feed and
  * archive data network-first with a cache fallback, so the last feed you
  * loaded stays readable offline. Bump VERSION when the shell changes. */
-var VERSION = "shell-v12";
+var VERSION = "shell-v13";
 var SHELL = [
   "./",
   "index.html",

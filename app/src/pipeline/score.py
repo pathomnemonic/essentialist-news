@@ -7,8 +7,10 @@ Three layers, in order:
 2. The LLM scores against RUBRIC_TEXT, which is sent verbatim in the prompt,
    anchors and anti-inflation rules included.
 3. ``apply_guards`` — deterministic bounds on whatever the LLM returns:
-   half-point snapping, the single-source ceiling, and a clamp so a composite
-   cannot float far above what the cheap signals support.
+   half-point snapping, the single-source ceiling, a clamp so a composite
+   cannot float far above what the cheap signals support, and the high
+   band gate, which holds any composite above 8.5 to exceptional
+   corroboration.
 """
 
 from __future__ import annotations
@@ -36,11 +38,12 @@ PERMANENCE — structural shift vs transient disruption:
 
 ANTI-INFLATION RULES (non-negotiable):
 1. Anchor-first: name the closest anchor above and below for each axis before assigning a number.
-2. Base-rate discipline: of 100 candidate events, roughly 60 land below 5.0 composite, ~30 between 5.0 and 6.9, ~9 between 7.0 and 8.4, ~1 at 8.5+. Score against that distribution, not against the day's mood.
+2. Base-rate discipline: of 100 candidate events, roughly 60 land below 5.0 composite, ~30 between 5.0 and 6.9, ~9 between 7.0 and 8.4, ~1 at 8.5+. Score against that distribution, not against the day's mood. Judge it per week, not per day: across a normal week of world news only a handful of events clear 5.5, most days clear none, and a day where nothing clears the bar is a normal day, not a failure. A 7 means the week will remember it; an 8 means the year will.
 3. An event reported by only one outlet cannot exceed 6.0 composite.
 4. No credit for outrage: emotional intensity, celebrity involvement, and social-media virality contribute zero to both axes.
 5. Permanence skepticism: announced intentions (a bill introduced, a merger proposed, a plan unveiled) score Permanence on the announcement's durability, not the hoped-for outcome's.
 6. A score of exactly 10 on either axis requires justifying why the once-a-year anchor fits.
+7. When in doubt, the lower score: a score between two anchors is a claim that the event plainly exceeds the lower anchor's examples. If you cannot say how it exceeds them, assign the lower anchor's score. The benefit of the doubt always goes down, never up.
 """
 
 # Keyword signals for the deterministic pre-score. Deliberately small and
@@ -59,15 +62,24 @@ _SCALE_SIGNALS = {
 
 
 def deterministic_pre_score(cluster: Cluster) -> float:
-    """Cheap 0-10 estimate from corroboration and rubric keyword signals."""
-    by_sources = {1: 2.0, 2: 4.0, 3: 5.0, 4: 5.8, 5: 6.4}
-    score = by_sources.get(cluster.source_count, 6.4 + 0.2 * (cluster.source_count - 5))
+    """Cheap 0-10 estimate from corroboration and rubric keyword signals.
+
+    Calibration note (iteration 11): corroboration is evidence that a
+    story is real, not evidence that it is significant, so source count
+    alone tops out at 5.0. Keyword signals and a tier 1 outlet add a
+    little. The cap of 7.0 keeps the apply_guards clamp meaningful for
+    well covered stories: before this rebalance a five outlet cluster
+    could reach a 7.5 pre score and a 10.5 clamp ceiling, which was no
+    ceiling at all.
+    """
+    by_sources = {1: 1.5, 2: 3.0, 3: 4.0, 4: 4.6, 5: 5.0}
+    score = by_sources.get(cluster.source_count, 5.0 + 0.15 * (cluster.source_count - 5))
     if cluster.best_tier == 1:
-        score += 0.4
+        score += 0.3
     words = keywords(cluster.text())
-    score += min(1.2, 0.4 * len(words & _PERMANENCE_SIGNALS))
-    score += min(0.6, 0.3 * len(words & _SCALE_SIGNALS))
-    return round(min(score, 7.5), 1)
+    score += min(0.9, 0.3 * len(words & _PERMANENCE_SIGNALS))
+    score += min(0.5, 0.25 * len(words & _SCALE_SIGNALS))
+    return round(min(score, 7.0), 1)
 
 
 def snap_half(value: float) -> float:
@@ -109,6 +121,7 @@ Return ONLY a JSON object with exactly these keys:
 {{
   "headline": "neutral headline for the event, in your own words",
   "consensus_summary": "one paragraph of established facts, in your own words, no copied sentences",
+  "summary_long": "the extended telling of the same event, several sentences, in your own words: the consensus facts first and in full, then the background a reader needs to understand why it happened and what it changes, noting briefly where sources differ when it matters. No copied sentences. This is the version for a reader who wants the story without opening the article.",
   "sources_differ": [{{"type": <one of: {', '.join(config.DIFFER_TYPES)}>, "text": "one short sentence"}}] or null if the outlets agree. Type each difference: fact = the outlets report different facts or figures; framing = same facts, different emphasis or lead; interpretation = different explanations of cause or meaning; forecast = different predictions of what happens next. At most one entry per type.
   "scale": <number, half-point steps>,
   "permanence": <number, half-point steps>,
@@ -158,6 +171,21 @@ def apply_guards(
         scale, permanence = _reduce_to_composite(scale, permanence, ceiling)
         flags.append("clamped_to_prescore")
 
+    # The high band is exceptional by definition (rubric rule 2: about 1
+    # candidate in 100 at 8.5+). A composite above the threshold must be
+    # backed by exceptional corroboration: at least
+    # HIGH_BAND_MIN_LINEAGES independent reports and a pre score that
+    # itself reached HIGH_BAND_MIN_PRESCORE. Anything else is reduced
+    # to the threshold and flagged, however dramatic the claim.
+    if composite(scale, permanence) > config.HIGH_BAND_THRESHOLD and (
+        source_count < config.HIGH_BAND_MIN_LINEAGES
+        or pre_score < config.HIGH_BAND_MIN_PRESCORE
+    ):
+        scale, permanence = _reduce_to_composite(
+            scale, permanence, config.HIGH_BAND_THRESHOLD
+        )
+        flags.append("high_band_gate")
+
     out["scale"] = scale
     out["permanence"] = permanence
     out["composite"] = composite(scale, permanence)
@@ -192,6 +220,21 @@ def record_score(
     return (list(history) + [entry])[-config.SCORE_HISTORY_LIMIT:]
 
 
+def _move_toward(old: float, new: float) -> float:
+    """One rescore step: a third of the way up, halfway down.
+
+    Asymmetric by design (iteration 11): a development that makes a
+    story look smaller is strong evidence about its staying power,
+    while a development that makes it look bigger is one more claim in
+    a scoring regime that runs hot. The old symmetric halfway rule let
+    a run of moderately scored developments ratchet a headline event
+    upward step by step.
+    """
+    if new > old:
+        return snap_half(old + (new - old) / 3)
+    return snap_half((old + new) / 2)
+
+
 def rescore_on_development(
     scale: float, permanence: float, dev_scale: float, dev_permanence: float
 ) -> tuple[float, float, float]:
@@ -199,19 +242,44 @@ def rescore_on_development(
 
     Permanence is not fixed at first sight: a story that keeps developing
     is evidence about its own staying power, and a development can also
-    shrink a story that once looked large. Each axis therefore moves
-    halfway toward the new event's score on that axis, snapped to half
-    points, so the original judgment and the fresh evidence count
-    equally. Returns (scale, permanence, composite).
+    shrink a story that once looked large. Each axis moves toward the
+    new event's score on that axis, a third of the way when the move is
+    up and halfway when it is down (see _move_toward), snapped to half
+    points. Returns (scale, permanence, composite).
     """
-    new_scale = snap_half((scale + dev_scale) / 2)
-    new_permanence = snap_half((permanence + dev_permanence) / 2)
+    new_scale = _move_toward(scale, dev_scale)
+    new_permanence = _move_toward(permanence, dev_permanence)
     return new_scale, new_permanence, composite(new_scale, new_permanence)
+
+
+def distribution_note(composites: list[float]) -> str | None:
+    """The run log flag ARCHITECTURE §3 rule 2 promises.
+
+    Returns a warning string when a run's scored distribution is wildly
+    hotter than the rubric base rate, else None. The scored set is the
+    funnel's gated candidates, so it runs hotter than raw intake by
+    design; the flag fires only past generous bounds: more than half
+    the run at or above the default bar, or more than a tenth of it in
+    the high band.
+    """
+    if not composites:
+        return None
+    n = len(composites)
+    above_bar = sum(1 for c in composites if c >= config.DEFAULT_NOISE_FLOOR)
+    high_band = sum(1 for c in composites if c > config.HIGH_BAND_THRESHOLD)
+    if above_bar / n > 0.5 or high_band / n > 0.1:
+        return (
+            f"score distribution hotter than the rubric base rate: "
+            f"{above_bar} of {n} scored events at or above "
+            f"{config.DEFAULT_NOISE_FLOOR}, {high_band} above "
+            f"{config.HIGH_BAND_THRESHOLD}"
+        )
+    return None
 
 
 def extractive_result(cluster: Cluster, extracted_text: str | None) -> dict:
     """Fallback card when every LLM provider fails. Labeled, never disguised."""
-    from .extract import first_sentence
+    from .extract import first_sentence, opening_sentences
 
     rep = cluster.representative
     source_text = extracted_text or rep.summary or rep.title
@@ -223,6 +291,7 @@ def extractive_result(cluster: Cluster, extracted_text: str | None) -> dict:
     return {
         "headline": rep.title,
         "consensus_summary": first_sentence(source_text),
+        "summary_long": opening_sentences(source_text),
         "sources_differ": None,
         "scale": snapped,
         "permanence": snapped,

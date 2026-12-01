@@ -4,20 +4,20 @@
  "fixture": true,
  "events": [
   {
-   "id": "fixture-24",
-   "headline": "Sovereign fund rules rewritten to bar fossil fuel holdings",
-   "consensus_summary": "One of the world's largest sovereign wealth funds adopted binding rules barring new fossil fuel holdings, a change its board said reflects long-run return expectations rather than politics.",
+   "id": "fixture-12",
+   "headline": "Ceasefire monitoring mission extended for another year",
+   "consensus_summary": "The international body voted to extend a ceasefire monitoring mission for twelve months, keeping observers in place while talks on a permanent settlement remain stalled.",
+   "summary_long": "The international body voted to extend a ceasefire monitoring mission for twelve months, keeping observers in place while talks on a permanent settlement remain stalled. Extensions of this kind are routine and usually pass without debate; this one was no exception. The mission's presence keeps a record of violations and a channel between the sides, but it has no power to enforce the ceasefire it watches. Nothing about the underlying dispute changed with the vote, and the same extension has been granted several times before.",
    "sources_differ": null,
-   "scale": 6.0,
-   "permanence": 7.0,
-   "composite": 6.5,
-   "pre_score": 6.2,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 3.2,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
    "domains": [
-    "Macroeconomics",
-    "Climate & Energy"
+    "Geopolitics"
    ],
    "source_count": 2,
    "outlet_count": 2,
@@ -25,34 +25,34 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Financial Times",
-    "The Guardian"
+    "Associated Press",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Financial Times",
-     "url": "https://fixture.example/articles/sovereign-fund",
-     "title": "Sovereign fund rules rewritten to bar fossil fuel holdings",
-     "tier": 3
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/ceasefire-extended",
+     "title": "Ceasefire monitoring mission extended for another year",
+     "tier": 2
     },
     {
-     "source": "The Guardian",
-     "url": "https://fixture.example/articles/sovereign-guardian",
-     "title": "Sovereign fund rules rewritten to bar fossil fuel holdings",
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/ceasefire-aj",
+     "title": "Ceasefire monitoring mission extended for another year",
      "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/sovereign-fund",
+   "primary_link": "https://fixture.example/articles/ceasefire-extended",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-15T23:00:00Z",
-     "scale": 6.0,
-     "permanence": 7.0,
-     "composite": 6.5
+     "at": "2026-11-15T01:00:00Z",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
     }
    ],
-   "event_date": "2026-11-15T23:00:00Z"
+   "event_date": "2026-11-15T01:00:00Z"
   }
  ]
 }

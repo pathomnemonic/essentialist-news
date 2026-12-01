@@ -9,6 +9,7 @@
 
   var cfg = window.AppConfig;
   var C = window.Cards;
+  var F = window.Filters;
   var STORAGE_KEY = "user_preferences";
 
   function defaults() {
@@ -16,7 +17,11 @@
       user_id: null, // set by Supabase Auth once accounts exist
       noise_floor: cfg.DEFAULT_MIN_SCORE,
       min_stories_per_digest: 5,
-      domains: [], // empty = all domains
+      // The digest's domains, as the explicit list the reader
+      // chose. The form starts from every domain (owner ruling,
+      // 2026-11-30) and never saves an empty list: a submit with
+      // none checked is an error, not a meaning.
+      domains: cfg.DOMAINS.slice(),
       email_enabled: true,
       push_enabled: false,
       digest_cadence: "threshold", // 'threshold' (daily check) | 'weekly'
@@ -62,13 +67,18 @@
     document.getElementById("channel-push").checked = prefs.push_enabled;
 
     var domainBox = document.getElementById("pref-domains");
+    // The boxes start from the reader's saved choice, or from
+    // every domain when there is none worth the name: a fresh
+    // form, and any save from before the none means all reading
+    // was retired, start with all six checked.
+    var initialDomains = F.initialDigestDomains(prefs.domains, cfg.DOMAINS);
     cfg.DOMAINS.forEach(function (domain) {
       var label = C.el("label", "check-row");
       var box = document.createElement("input");
       box.type = "checkbox";
       box.name = "pref-domain";
       box.value = domain;
-      box.checked = prefs.domains.indexOf(domain) !== -1;
+      box.checked = initialDomains.indexOf(domain) !== -1;
       label.appendChild(box);
       label.appendChild(document.createTextNode(" " + domain));
       domainBox.appendChild(label);
@@ -88,6 +98,14 @@
           return b.value;
         }
       );
+      // An empty choice is an error, not a meaning (owner ruling,
+      // 2026-11-30): the form says so in the status line and saves
+      // nothing, so the reader's last good settings stand.
+      var domainError = F.digestDomainsError(domains.length);
+      if (domainError) {
+        document.getElementById("save-status").textContent = domainError;
+        return;
+      }
       var next = {
         user_id: null,
         noise_floor: parseFloat(floor.value),

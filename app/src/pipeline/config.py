@@ -63,6 +63,13 @@ GROQ_MODEL = "openai/gpt-oss-120b"
 SINGLE_SOURCE_CEILING = 6.0       # composite cap for one-outlet events
 PRESCORE_CLAMP_MARGIN = 3.0       # composite may exceed pre-score by at most this
 DEFAULT_NOISE_FLOOR = 5.5
+# The high band gate (iteration 11): a composite above HIGH_BAND_THRESHOLD
+# needs exceptional corroboration, at least this many independent reports
+# (lineages) and a pre score that itself reached HIGH_BAND_MIN_PRESCORE,
+# or apply_guards reduces it to the threshold and flags it.
+HIGH_BAND_THRESHOLD = 8.5
+HIGH_BAND_MIN_LINEAGES = 4
+HIGH_BAND_MIN_PRESCORE = 6.0
 
 # --- Story arcs ----------------------------------------------------------------
 ARC_LINK_THRESHOLD = 0.65         # code score at/above this links on its own

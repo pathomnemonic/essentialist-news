@@ -235,11 +235,12 @@ Every clustered event is scored on two axes, 0.0–10.0 in 0.5 steps, plus a wei
 ### Anti-inflation rules (in the prompt, non-negotiable)
 
 1. **Anchor-first:** the model must name the closest anchor above and below before assigning a number. Scores without anchor citations are rejected and retried.
-2. **Base-rate discipline:** the prompt states the expected distribution: of 100 candidate events, roughly 60 should land below 5.0 composite, ~30 between 5.0–6.9, ~9 between 7.0–8.4, and ~1 at 8.5+. A run whose distribution is wildly hotter than this is flagged in the run log for human review.
+2. **Base-rate discipline:** the prompt states the expected distribution: of 100 candidate events, roughly 60 should land below 5.0 composite, ~30 between 5.0–6.9, ~9 between 7.0–8.4, and ~1 at 8.5+. Judged per week, not per day: across a normal week only a handful of events clear 5.5, and a day clearing none is normal. A run whose distribution is wildly hotter than this is flagged in the run report for human review (`distribution_note` in score.py, wired into run.py's report in iteration 11).
 3. **Single-source ceiling:** an event reported by only one outlet cannot score above 6.0 composite, however dramatic the claim. Unverified drama is exactly the noise being filtered.
 4. **No credit for outrage:** emotional intensity, celebrity involvement, and social-media virality contribute zero to both axes. The prompt says so explicitly.
 5. **Permanence skepticism:** announced intentions (a bill introduced, a merger proposed, a plan unveiled) score Permanence on the *announcement's* durability, not the outcome's — proposals that routinely die score low until enacted.
 6. **Half-points only**, and a score of exactly 10 on either axis requires the model to justify why the once-a-year anchor fits.
+7. **When in doubt, the lower score** (added iteration 11): a score between two anchors is a claim that the event plainly exceeds the lower anchor's examples; if the model cannot say how, it assigns the lower anchor's score. Deterministic backstops added the same iteration: the pre-score no longer pays for corroboration as if it were significance (source count alone tops out at 5.0, pre-score cap 7.0), a composite above 8.5 requires at least 4 independent reports and a pre-score of at least 6.0 or it is reduced to 8.5 and flagged (`high_band_gate`), and the headline-event rescore on new developments moves a third of the way up but halfway down, so weak good news cannot ratchet a story upward.
 
 Domain tags (assign 1–2, never more): `Geopolitics`, `Science & Medicine`, `AI & Technology`, `Macroeconomics`, `Climate & Energy`, `Policy & Law`.
 

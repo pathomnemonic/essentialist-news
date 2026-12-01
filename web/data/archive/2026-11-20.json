@@ -4,62 +4,55 @@
  "fixture": true,
  "events": [
   {
-   "id": "fixture-29",
-   "headline": "Island states win a binding loss-and-damage payout mechanism",
-   "consensus_summary": "Small island states secured a binding mechanism that pays out automatically after extreme weather events, converting a decade of negotiation into an operating fund with pre-agreed triggers.",
+   "id": "fixture-11",
+   "headline": "Regional bloc agrees a joint air-defense procurement pact",
+   "consensus_summary": "Six countries agreed to buy and operate air-defense systems jointly, pooling procurement in a way officials said would cut costs by a fifth and bind their militaries closer together.",
+   "summary_long": "Six countries agreed to buy and operate air-defense systems jointly, pooling procurement in a way officials said would cut costs by a fifth. Joint buying binds the members' militaries closer together: shared systems mean shared training, spare parts, and upgrade paths for decades. It is also the kind of agreement that can quietly lapse if one member's budget or government changes, since the purchases themselves are spread over years and each tranche is separately funded. The first joint order, expected next year, is the point at which the pact becomes hardware rather than paper.",
    "sources_differ": null,
-   "scale": 7.0,
-   "permanence": 7.0,
-   "composite": 7.0,
-   "pre_score": 6.7,
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
    "domains": [
-    "Climate & Energy",
     "Geopolitics"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Al Jazeera",
-    "The Guardian",
-    "Associated Press"
+    "Reuters",
+    "BBC News"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://fixture.example/articles/loss-damage",
-     "title": "Island states win a binding loss-and-damage payout mechanism",
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/air-defense-pact",
+     "title": "Regional bloc agrees a joint air-defense procurement pact",
      "tier": 2
     },
     {
-     "source": "The Guardian",
-     "url": "https://fixture.example/articles/loss-damage-guardian",
-     "title": "Island states win a binding loss-and-damage payout mechanism",
-     "tier": 2
-    },
-    {
-     "source": "Associated Press",
-     "url": "https://fixture.example/articles/loss-damage-ap",
-     "title": "Island states win a binding loss-and-damage payout mechanism",
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/air-defense-bbc",
+     "title": "Regional bloc agrees a joint air-defense procurement pact",
      "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/loss-damage",
+   "primary_link": "https://fixture.example/articles/air-defense-pact",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-20T23:00:00Z",
-     "scale": 7.0,
-     "permanence": 7.0,
-     "composite": 7.0
+     "at": "2026-11-20T01:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-11-20T23:00:00Z"
+   "event_date": "2026-11-20T01:00:00Z"
   }
  ]
 }

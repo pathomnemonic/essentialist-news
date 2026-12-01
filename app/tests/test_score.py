@@ -1,8 +1,11 @@
 from pipeline.cluster import Cluster
 from pipeline.score import (
     apply_guards,
+    build_scoring_prompt,
     composite,
     deterministic_pre_score,
+    distribution_note,
+    extractive_result,
     record_score,
     rescore_on_development,
     snap_half,
@@ -85,11 +88,87 @@ def test_record_score_computes_the_composite_when_not_given():
     ]
 
 
-def test_rescore_on_development_moves_each_axis_halfway():
-    # A headline event judged (6, 4) is re-judged against a development
-    # scored (8, 7): each axis moves halfway, to (7, 5.5).
-    assert rescore_on_development(6.0, 4.0, 8.0, 7.0) == (7.0, 5.5, 6.2)
+def test_rescore_on_development_moves_up_a_third_down_a_half():
+    # Iteration 11: the move is asymmetric. A headline event judged
+    # (6, 4) re-judged against a development scored (8, 7) moves a
+    # third of the way up on each axis: (6.5, 5.0).
+    assert rescore_on_development(6.0, 4.0, 8.0, 7.0) == (6.5, 5.0, 5.8)
 
 
 def test_rescore_on_development_can_move_down():
     assert rescore_on_development(8.0, 8.0, 4.0, 4.0) == (6.0, 6.0, 6.0)
+
+
+def test_rescore_on_development_no_move_when_equal():
+    assert rescore_on_development(5.0, 5.0, 5.0, 5.0) == (5.0, 5.0, 5.0)
+
+
+# --- High band gate (iteration 11) --------------------------------------------
+
+def test_high_band_gate_blocks_thin_corroboration():
+    # A 9.0 claim on three independent reports, however strong the
+    # pre score, is reduced to the 8.5 threshold and flagged.
+    out, flags = apply_guards(_result(9.0, 9.0), source_count=3, pre_score=6.5)
+    assert out["composite"] == 8.5
+    assert "high_band_gate" in flags
+
+
+def test_high_band_gate_blocks_a_weak_pre_score():
+    # Plenty of outlets, but the cheap signals never saw much here
+    # (pre score 5.9, under the 6.0 the high band demands): the clamp
+    # alone would allow 8.8, so the gate is what closes it to 8.5.
+    out, flags = apply_guards(_result(9.0, 9.0), source_count=6, pre_score=5.9)
+    assert out["composite"] == 8.5
+    assert "high_band_gate" in flags
+
+
+def test_high_band_gate_opens_for_exceptional_corroboration():
+    out, flags = apply_guards(_result(9.0, 9.0), source_count=5, pre_score=6.5)
+    assert out["composite"] == 9.0
+    assert flags == []
+
+
+def test_pre_score_no_longer_pays_for_corroboration_alone():
+    # Five outlets carrying a story with no rubric keyword signals and
+    # no tier 1 source: corroboration by itself reaches only 5.0, and
+    # no cluster pre score exceeds the 7.0 cap.
+    plain = [
+        make_item(f"Outlet {i}", "Council approves the annual budget",
+                  "The council voted on the budget on Tuesday.",
+                  f"https://x.example/p{i}", tier=2)
+        for i in range(5)
+    ]
+    assert deterministic_pre_score(Cluster(items=plain)) == 5.0
+    assert deterministic_pre_score(_cluster(12)) <= 7.0
+
+
+# --- Distribution note ---------------------------------------------------------
+
+def test_distribution_note_flags_a_hot_run():
+    note = distribution_note([6.0] * 10 + [9.0] * 2)
+    assert note is not None
+    assert "12 of 12" in note
+
+
+def test_distribution_note_quiet_on_a_normal_run():
+    assert distribution_note([4.0, 5.0, 6.0, 7.0]) is None
+    assert distribution_note([]) is None
+
+
+# --- summary_long (iteration 11, owner ruling 6:19 PM) -------------------------
+
+def test_scoring_prompt_asks_for_summary_long():
+    prompt = build_scoring_prompt(_cluster(2), "Some extracted text.", [])
+    assert '"summary_long"' in prompt
+
+
+def test_extractive_result_carries_summary_long():
+    cluster = _cluster(2)
+    out = extractive_result(
+        cluster,
+        "Countries signed a treaty in Geneva on Tuesday. "
+        "The text commits signatories to a phase out by 2040. "
+        "A follow up protocol will handle enforcement.",
+    )
+    assert out["summary_long"].strip()
+    assert len(out["summary_long"]) >= len(out["consensus_summary"])

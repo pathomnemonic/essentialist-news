@@ -4,19 +4,20 @@
  "fixture": true,
  "events": [
   {
-   "id": "fixture-04",
-   "headline": "Phase II results show Alzheimer's antibody slows decline by a third",
-   "consensus_summary": "A Phase II trial of a second-generation Alzheimer's antibody reported a 34 percent slowing of cognitive decline over 18 months, with a side effect profile the investigators described as manageable.",
+   "id": "fixture-32",
+   "headline": "City network agrees binding rules for short-term rentals",
+   "consensus_summary": "A network of forty cities adopted binding shared rules for short-term rentals, including registration and night caps, in the first coordinated attempt to treat the platforms as one market.",
+   "summary_long": "A network of forty cities adopted binding shared rules for short-term rentals, including registration and night caps, in the first coordinated attempt to treat the platforms as one market. Cities have regulated rentals one at a time for years, and hosts responded by shifting listings across borders; shared rules are meant to close that gap. The rules bind the cities to enforce alike, which is the part networks like this usually fail at, since enforcement budgets are local and uneven. For residents the practical effect, if enforcement holds, is fewer whole-home listings in the capped districts. For the platforms it is one rule book instead of forty.",
    "sources_differ": null,
-   "scale": 6.0,
+   "scale": 4.0,
    "permanence": 5.0,
-   "composite": 5.5,
-   "pre_score": 5.2,
+   "composite": 4.5,
+   "pre_score": 4.2,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
    "domains": [
-    "Science & Medicine"
+    "Policy & Law"
    ],
    "source_count": 2,
    "outlet_count": 2,
@@ -24,34 +25,34 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "STAT",
-    "Nature"
+    "The Guardian",
+    "NPR"
    ],
    "links": [
     {
-     "source": "STAT",
-     "url": "https://fixture.example/articles/alz-phase2-stat",
-     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/rental-rules",
+     "title": "City network agrees binding rules for short-term rentals",
      "tier": 2
     },
     {
-     "source": "Nature",
-     "url": "https://fixture.example/articles/alz-phase2-nature",
-     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
-     "tier": 1
+     "source": "NPR",
+     "url": "https://fixture.example/articles/rental-rules-npr",
+     "title": "City network agrees binding rules for short-term rentals",
+     "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/alz-phase2-stat",
-   "story_arc_id": "arc-alzheimers-trial",
+   "primary_link": "https://fixture.example/articles/rental-rules",
+   "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-09T23:00:00Z",
-     "scale": 6.0,
+     "at": "2026-11-09T01:00:00Z",
+     "scale": 4.0,
      "permanence": 5.0,
-     "composite": 5.5
+     "composite": 4.5
     }
    ],
-   "event_date": "2026-11-09T23:00:00Z"
+   "event_date": "2026-11-09T01:00:00Z"
   }
  ]
 }

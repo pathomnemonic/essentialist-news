@@ -313,7 +313,11 @@
     forecast: "Forecasts differ",
   };
 
-  function differBlock(ev) {
+  // The event's difference entries, normalized: the typed list the
+  // pipeline emits, or, for older data that carried the note as one
+  // plain string, unlabeled entries split by line. Null when the
+  // event carries nothing worth a section.
+  function differEntries(ev) {
     var differ = ev.sources_differ;
     if (!differ) return null;
     var entries;
@@ -333,9 +337,10 @@
           return { type: null, text: text };
         });
     }
-    if (!entries.length) return null;
-    var wrap = el("aside", "differ");
-    wrap.appendChild(el("h3", "differ-title", "Where sources differ"));
+    return entries.length ? entries : null;
+  }
+
+  function differList(entries) {
     var ul = el("ul");
     entries.forEach(function (entry) {
       var li = el("li");
@@ -346,7 +351,31 @@
       li.appendChild(document.createTextNode(entry.text));
       ul.appendChild(li);
     });
-    wrap.appendChild(ul);
+    return ul;
+  }
+
+  // The full view's differ section: open on the face, under its
+  // heading, the way the expanded card (iteration 11) carries it.
+  function differBlock(ev) {
+    var entries = differEntries(ev);
+    if (!entries) return null;
+    var wrap = el("aside", "differ");
+    wrap.appendChild(el("h3", "differ-title", "Where sources differ"));
+    wrap.appendChild(differList(entries));
+    return wrap;
+  }
+
+  // The longer version of the story: the pipeline's summary_long,
+  // a fuller consensus telling of several sentences, carried in
+  // the expanded state under its own quiet heading (iteration 11,
+  // owner ruling). An event without one simply has no block; the
+  // blurb on the face is the whole telling.
+  function extendedBlock(ev) {
+    var text = ev.summary_long;
+    if (typeof text !== "string" || !text.trim()) return null;
+    var wrap = el("div", "extended");
+    wrap.appendChild(el("h3", "extended-title", "More of the story"));
+    wrap.appendChild(el("p", "extended-text", text));
     return wrap;
   }
 
@@ -423,24 +452,79 @@
     return links.length ? links[0].url : null;
   }
 
+  // The seen treatment, applied to a card already on the page (the
+  // feed calls this as a story scrolls past): the card takes the
+  // muted class and its meta gains the quiet Read marker, once.
+  // Building a card with opts.seen lands in exactly this state.
+  function applySeen(node) {
+    if (!node) return;
+    if ((" " + (node.className || "") + " ").indexOf(" card-seen ") === -1) {
+      node.className = ((node.className || "") + " card-seen").trim();
+    }
+    var meta = null;
+    var marked = false;
+    for (var i = 0; i < node.children.length; i++) {
+      var child = node.children[i];
+      if ((" " + (child.className || "") + " ").indexOf(" card-meta ") !== -1)
+        meta = child;
+    }
+    if (!meta) return;
+    for (var j = 0; j < meta.children.length; j++) {
+      if (
+        (" " + (meta.children[j].className || "") + " ").indexOf(
+          " seen-marker "
+        ) !== -1
+      )
+        marked = true;
+    }
+    if (!marked) meta.appendChild(el("span", "seen-marker", "Read"));
+  }
+
   // Build one event card. opts.onArcClick(arcId), when given, is wired to
   // the "Previously on this story" button for events that belong to an arc.
   // opts.arcStatus, when given, is the arc's lifecycle status; a resolved
   // or gone quiet arc names itself on the face (see arcStatusText).
   // opts.now, when given, is the clock the card's relative time is
   // judged against (the feed's frozen briefing clock).
+  // opts.seen marks a story the reader has already read: it stays in
+  // its place in the list and turns quiet (iteration 11).
+  // opts.full builds the expanded form (the card view's one
+  // story, which opens expanded): everything on the card, the
+  // trust and arc line in the assessment block. Without it the
+  // card is the list form (iteration 11, owner ruling): the face
+  // is the subject and date line, the headline, the blurb, and
+  // the significance line, plus the card's down arrow; the arrow
+  // expands the card in place to everything it carries, the
+  // longer version of the story included.
+  // opts.onToggleExpand(node, open), when given, hears about the
+  // list form's expand control, so the feed can hold one card
+  // open at a time.
+  // opts.onSubjectClick(domain), when given, makes each subject
+  // label a button that reads just that subject (the feed passes
+  // it; the archive does not, and its labels stay labels).
   function eventCard(ev, opts) {
     opts = opts || {};
-    var card = el("article", "card");
+    var full = !!opts.full;
+    var card = el("article", opts.seen ? "card card-seen" : "card");
     card.setAttribute("aria-labelledby", "h-" + ev.id);
 
     var meta = el("p", "card-meta");
     (ev.domains || []).forEach(function (d) {
-      meta.appendChild(el("span", "tag", d));
+      if (opts.onSubjectClick) {
+        var tag = el("button", "tag tag-link", d);
+        tag.type = "button";
+        tag.addEventListener("click", function () {
+          opts.onSubjectClick(d);
+        });
+        meta.appendChild(tag);
+      } else {
+        meta.appendChild(el("span", "tag", d));
+      }
     });
     meta.appendChild(
       el("span", "card-date", formatRelative(ev.event_date, opts.now))
     );
+    if (opts.seen) meta.appendChild(el("span", "seen-marker", "Read"));
     card.appendChild(meta);
 
     // The headline opens the article (owner ruling, iteration 10):
@@ -495,27 +579,97 @@
     scoreLine.appendChild(mark);
     assess.appendChild(scoreLine);
 
-    // One metadata line under the score: trust, then the arc's end.
+    // Everything past the face, in the order the card has always
+    // carried it: the longer version of the story first (it is the
+    // story, continued), then the scoring disclosure, the differ
+    // section, the sources, and the arc button. The trust and arc
+    // line rides with this set in the list view (withMetaLine);
+    // in the full view it sits in the assessment block instead,
+    // where it has always been.
     var metaText = metaLineText(ev, opts.arcStatus);
-    if (metaText) assess.appendChild(el("p", "meta-line", metaText));
-
-    card.appendChild(assess);
-    card.appendChild(scoreBreakdown(ev));
-
-    var differ = differBlock(ev);
-    if (differ) card.appendChild(differ);
-
-    card.appendChild(sourcesBlock(ev));
-
-    if (ev.story_arc_id && opts.onArcClick) {
-      var arcBtn = el("button", "arc-button", "Previously on this story");
-      arcBtn.type = "button";
-      arcBtn.addEventListener("click", function () {
-        opts.onArcClick(ev.story_arc_id, ev.id);
-      });
-      card.appendChild(arcBtn);
+    function appendRest(parent, withMetaLine) {
+      var extended = extendedBlock(ev);
+      if (extended) parent.appendChild(extended);
+      if (withMetaLine && metaText)
+        parent.appendChild(el("p", "meta-line", metaText));
+      parent.appendChild(scoreBreakdown(ev));
+      var differ = differBlock(ev);
+      if (differ) parent.appendChild(differ);
+      parent.appendChild(sourcesBlock(ev));
+      if (ev.story_arc_id && opts.onArcClick) {
+        var arcBtn = el("button", "arc-button", "Previously on this story");
+        arcBtn.type = "button";
+        arcBtn.addEventListener("click", function () {
+          opts.onArcClick(ev.story_arc_id, ev.id);
+        });
+        parent.appendChild(arcBtn);
+      }
     }
+
+    if (full) {
+      // The card view opens on the expanded form: the assessment
+      // block carries the trust and arc line, and the rest follows
+      // on the card itself. No expand control; it is all here.
+      if (metaText) assess.appendChild(el("p", "meta-line", metaText));
+      card.appendChild(assess);
+      appendRest(card, false);
+      return card;
+    }
+
+    // The list form (iteration 11, owner ruling): the face is the
+    // subject and date line, the headline, the blurb, and the
+    // significance line, and nothing else. The rest waits in a
+    // region the card's own down arrow opens in place.
+    card.appendChild(assess);
+    var region = el("div", "card-more");
+    region.hidden = true;
+    appendRest(region, true);
+    card.appendChild(region);
+    var expandBtn = el("button", "card-expand");
+    expandBtn.type = "button";
+    expandBtn.setAttribute("aria-expanded", "false");
+    expandBtn.setAttribute("aria-label", "Show the full story");
+    var arrow = el("span", "expand-arrow", "▾");
+    arrow.setAttribute("aria-hidden", "true");
+    expandBtn.appendChild(arrow);
+    expandBtn.addEventListener("click", function () {
+      var nowOpen = setCardExpanded(card, region.hidden === true);
+      if (opts.onToggleExpand) opts.onToggleExpand(card, nowOpen);
+    });
+    card.appendChild(expandBtn);
     return card;
+  }
+
+  // Open or close a list card's expanded region, keeping the
+  // control's state and arrow in step. Returns the state it set.
+  // The feed uses this to hold one card open at a time; the card's
+  // own control uses it to toggle.
+  function setCardExpanded(node, open) {
+    if (!node) return false;
+    var region = null;
+    var btn = null;
+    for (var i = 0; i < node.children.length; i++) {
+      var child = node.children[i];
+      var cls = " " + (child.className || "") + " ";
+      if (cls.indexOf(" card-more ") !== -1) region = child;
+      if (cls.indexOf(" card-expand ") !== -1) btn = child;
+    }
+    if (region) region.hidden = !open;
+    if (btn) {
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.setAttribute(
+        "aria-label",
+        open ? "Show less of this story" : "Show the full story"
+      );
+      for (var j = 0; j < btn.children.length; j++) {
+        var part = btn.children[j];
+        if (
+          (" " + (part.className || "") + " ").indexOf(" expand-arrow ") !== -1
+        )
+          part.textContent = open ? "▴" : "▾";
+      }
+    }
+    return open;
   }
 
   var Cards = {
@@ -534,11 +688,15 @@
     scoreHistoryText: scoreHistoryText,
     sourceEntries: sourceEntries,
     moreSourcesLabel: moreSourcesLabel,
+    applySeen: applySeen,
+    setCardExpanded: setCardExpanded,
+    extendedBlock: extendedBlock,
     FACE_SOURCE_NAMES: FACE_SOURCE_NAMES,
     linkLabels: linkLabels,
     arcStatusText: arcStatusText,
     ARC_FACE_LABELS: ARC_FACE_LABELS,
     differBlock: differBlock,
+    differEntries: differEntries,
     DIFFER_LABELS: DIFFER_LABELS,
   };
 

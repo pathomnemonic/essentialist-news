@@ -46,6 +46,7 @@ from .llm import FakeProvider, GeminiProvider, GroqProvider, PendingQueue, Scori
 from .score import (
     apply_guards,
     deterministic_pre_score,
+    distribution_note,
     extractive_result,
     record_score,
     rescore_on_development,
@@ -62,6 +63,7 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
         "id": cluster.id,
         "headline": result["headline"],
         "consensus_summary": result["consensus_summary"],
+        "summary_long": result.get("summary_long") or result["consensus_summary"],
         "sources_differ": result.get("sources_differ"),
         "scale": result["scale"],
         "permanence": result["permanence"],
@@ -308,6 +310,11 @@ def run_pipeline(
     report["llm_calls"] = service.calls_used
     report["events_published"] = len(events)
     report["story_arcs"] = len(arcs)
+    # The distribution flag ARCHITECTURE §3 rule 2 promises: a run whose
+    # scores run wildly hotter than the rubric base rate is named in the
+    # report for human review instead of passing silently.
+    note = distribution_note([e["composite"] for e in events])
+    report["score_distribution_note"] = note
 
     events.sort(key=lambda e: (-e["composite"], e["event_date"]))
     out_dir = Path(out_dir)

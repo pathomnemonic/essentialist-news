@@ -4,14 +4,73 @@
  "fixture": true,
  "events": [
   {
+   "id": "fixture-15",
+   "headline": "Malaria vaccine rollout reaches ten million children",
+   "consensus_summary": "The malaria vaccine programme passed ten million children immunized across the rollout countries, with early data showing a measurable drop in severe cases in the first districts covered.",
+   "summary_long": "The malaria vaccine programme passed ten million children immunized across the rollout countries, with early data showing a measurable drop in severe cases in the first districts covered. Reaching ten million children is a logistics result as much as a medical one: the vaccine needs four doses and a cold chain, delivered through clinics that were already stretched. The vaccine is partially effective rather than sterilizing, so it works alongside bed nets and treatment rather than replacing them. The early severe-case data comes from the districts with the best reporting, and the programme's own evaluators caution that the full picture needs another season.",
+   "sources_differ": null,
+   "scale": 7.0,
+   "permanence": 6.0,
+   "composite": 6.5,
+   "pre_score": 6.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "BBC News",
+    "Associated Press"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/malaria-rollout",
+     "title": "Malaria vaccine rollout reaches ten million children",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/malaria-bbc",
+     "title": "Malaria vaccine rollout reaches ten million children",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/malaria-ap",
+     "title": "Malaria vaccine rollout reaches ten million children",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/malaria-rollout",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-23T01:00:00Z",
+     "scale": 7.0,
+     "permanence": 6.0,
+     "composite": 6.5
+    }
+   ],
+   "event_date": "2026-11-23T01:00:00Z"
+  },
+  {
    "id": "fixture-28",
    "headline": "Grid battery storage passes a tenth of evening demand in one market",
    "consensus_summary": "Battery storage supplied more than a tenth of evening peak demand in a major grid market for the first time, a threshold operators said changes how they plan for still, hot evenings.",
+   "summary_long": "Battery storage supplied more than a tenth of evening peak demand in a major grid market for the first time. The evening peak is the hardest part of the grid's day, when solar output falls and demand stays high, and it has historically been met by gas plants kept for those hours. Operators said the threshold changes how they plan for still, hot evenings, because a tenth is large enough to retire the least efficient peakers from the plan. One market's milestone is also one market's weather and build out; other grids are years behind this one. The trend it marks, batteries moving from experiment to infrastructure, has been visible in the construction figures for some time.",
    "sources_differ": null,
-   "scale": 5.5,
-   "permanence": 5.5,
-   "composite": 5.5,
-   "pre_score": 5.2,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
@@ -45,13 +104,13 @@
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-23T20:00:00Z",
-     "scale": 5.5,
-     "permanence": 5.5,
-     "composite": 5.5
+     "at": "2026-11-23T22:00:00Z",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-11-23T20:00:00Z"
+   "event_date": "2026-11-23T22:00:00Z"
   }
  ]
 }

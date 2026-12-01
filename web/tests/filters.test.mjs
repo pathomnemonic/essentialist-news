@@ -92,12 +92,22 @@ test("groupByDate groups and orders newest date first", () => {
 });
 
 function validateEventShape(e, where) {
-  for (const key of ["id", "headline", "consensus_summary", "scale",
+  for (const key of ["id", "headline", "consensus_summary", "summary_long",
+    "scale",
     "permanence", "composite", "domains", "source_count", "sources",
     "links", "primary_link", "story_arc_id", "event_date",
     "outlet_count", "lineage_count", "single_source", "early_developing"]) {
     assert.ok(key in e, `${where}: missing ${key}`);
   }
+  // The longer version of the story rides every event (iteration
+  // 11): the pipeline's synthesis contract asks for it and the
+  // fixture writes one per event, so a missing or empty one here
+  // is a data bug, not a shape the renderer should shrug at. (The
+  // renderer still tolerates its absence on a live event.)
+  assert.equal(typeof e.summary_long, "string",
+    `${where}: summary_long is not a string`);
+  assert.ok(e.summary_long.trim().length > 0,
+    `${where}: summary_long is empty`);
   assert.ok(Math.abs(e.composite - (e.scale + e.permanence) / 2) < 0.051,
     `${where}: composite is not the mean of scale and permanence`);
   assert.ok(e.domains.length >= 1, `${where}: no domains`);
@@ -153,8 +163,14 @@ test("rich fixture parses and every event matches the feed contract", () => {
     e.domains.forEach((d) => seen.delete(d));
   }
   assert.equal(seen.size, 0, "fixture must cover all six domains");
-  assert.ok(feed.events.some((e) => e.composite >= 8.5),
+  assert.ok(feed.events.some((e) => e.composite >= 8.0),
     "fixture needs genuinely major events");
+  // Major means 8.0: that is the app's own floor for the major
+  // view (Filters.MAJOR_FLOOR). The assertion used to demand 8.5;
+  // the calibration leg's recalibrated fixture (owner ruling,
+  // 2026-11-30: scores ran too high) tops out at 8.0, and a
+  // fixture whose best story cannot enter the major view would
+  // be the real failure.
   assert.ok(feed.events.some((e) => e.composite < 5),
     "fixture needs below-floor events");
   assert.ok(feed.events.some((e) => e.sources_differ),
@@ -324,6 +340,96 @@ test("parseSeenState is tolerant and round trips", () => {
     lastVisit: 123,
     view: { timeframe: "7d" },
   });
+});
+
+test("a saved view restores the reader's settings on a fresh load", () => {
+  // The settings persistence pin (owner bug report, 2026-11-30:
+  // a refresh lost the bar, the domains, and the timeframe). The
+  // round trip the app now runs: a non default view is written
+  // into the seen state, the stored string is parsed back on the
+  // next load, and restoreView hands the reader their own
+  // settings again.
+  const defaults = {
+    minScore: Config.DEFAULT_MIN_SCORE,
+    timeframe: Filters.DEFAULT_TIMEFRAME,
+    allDomains: Config.DOMAINS,
+  };
+  const stored = JSON.stringify({
+    ids: ["a"],
+    lastVisit: 1796000000000,
+    view: {
+      minScore: 7.5,
+      domains: ["Geopolitics", "Climate & Energy"],
+      timeframe: "30d",
+    },
+  });
+  const restored = Filters.restoreView(
+    Filters.parseSeenState(stored).view, defaults);
+  assert.deepEqual(restored, {
+    minScore: 7.5,
+    domains: ["Geopolitics", "Climate & Energy"],
+    timeframe: "30d",
+  });
+  // A first visit has no stored view and gets the defaults exactly.
+  assert.deepEqual(
+    Filters.restoreView(Filters.parseSeenState(null).view, defaults),
+    {
+      minScore: Config.DEFAULT_MIN_SCORE,
+      domains: Config.DOMAINS,
+      timeframe: "7d",
+    });
+  // A stored empty domain list is a real view (every domain
+  // switched off) and is honored, not widened back to all.
+  assert.deepEqual(
+    Filters.restoreView({ domains: [] }, defaults).domains, []);
+  // Garbage falls back piece by piece, never into a broken view:
+  // unknown domains drop, an out of range bar clamps, an unknown
+  // window returns to the default week.
+  assert.deepEqual(
+    Filters.restoreView(
+      { minScore: 42, domains: ["Geopolitics", "Nonsense"],
+        timeframe: "year" },
+      defaults),
+    { minScore: 10, domains: ["Geopolitics"], timeframe: "7d" });
+  assert.deepEqual(Filters.restoreView("junk", defaults), {
+    minScore: Config.DEFAULT_MIN_SCORE,
+    domains: Config.DOMAINS,
+    timeframe: "7d",
+  });
+});
+
+test("the digest form starts from all domains and refuses an empty choice", () => {
+  // Owner ruling, 2026-11-30 (6:28 PM MST): the digest domain
+  // checkboxes default to all checked, and a submit with none
+  // selected is blocked with an error. The old reading, none
+  // selected means all, is retired.
+  // A fresh form: no saved preferences at all, all six checked.
+  assert.deepEqual(
+    Filters.initialDigestDomains(null, Config.DOMAINS), Config.DOMAINS);
+  assert.deepEqual(
+    Filters.initialDigestDomains(undefined, Config.DOMAINS),
+    Config.DOMAINS);
+  // A legacy save can hold an empty list (it meant all under the
+  // old reading); it still opens with all six checked.
+  assert.deepEqual(
+    Filters.initialDigestDomains([], Config.DOMAINS), Config.DOMAINS);
+  // A saved subset opens with exactly that subset checked.
+  assert.deepEqual(
+    Filters.initialDigestDomains(["Science & Medicine", "Geopolitics"],
+      Config.DOMAINS),
+    ["Science & Medicine", "Geopolitics"]);
+  // Unknown names in a saved list drop out.
+  assert.deepEqual(
+    Filters.initialDigestDomains(["Science & Medicine", "Nonsense"],
+      Config.DOMAINS),
+    ["Science & Medicine"]);
+  // The submit guard: none checked is the error, word for word;
+  // any real choice passes.
+  assert.equal(Filters.digestDomainsError(0),
+    "Choose at least one domain. The digest is drawn only from " +
+    "the domains you choose.");
+  assert.equal(Filters.digestDomainsError(1), null);
+  assert.equal(Filters.digestDomainsError(6), null);
 });
 
 test("summarizeFilters words a filter view in one line", () => {
@@ -839,13 +945,13 @@ function fakeElement(tag) {
   };
 }
 
-test("card order: story first, then the assessment block, then evidence", () => {
+test("card order: the lean face, then the expand region with the rest", () => {
   globalThis.document = {
     createElement: fakeElement,
     createTextNode: (text) => ({ text }),
   };
   try {
-    const card = Cards.eventCard({
+    const event = {
       id: "card-1",
       headline: "A headline",
       consensus_summary: "A summary.",
@@ -864,34 +970,210 @@ test("card order: story first, then the assessment block, then evidence", () => 
       ],
       primary_link: "https://x.example/1",
       story_arc_id: null,
-    }, {});
-    // The order, top to bottom: tags and date, headline, summary,
-    // the assessment block, the scoring disclosure, the differ
-    // block, the sources. Every string is the string the card
-    // carried before the reorder.
+    };
+    // The list form (iteration 11, owner ruling): the face is the
+    // subject and date line, the headline, the blurb, and the
+    // significance line, then the expand control. Everything else
+    // waits in the region the control opens.
+    const card = Cards.eventCard(event, {});
     assert.deepEqual(
       card.children.map((n) => n.className),
       ["card-meta", "card-headline", "summary", "card-assess",
-       "why-score", "differ", "sources"]);
+       "card-more", "card-expand"]);
     // The headline's words ride in its link (iteration 10): the
     // heading holds one anchor, and the anchor holds the text.
     assert.equal(card.children[1].children.length, 1);
     assert.equal(card.children[1].children[0].textContent, "A headline");
     assert.equal(card.children[2].textContent, "A summary.");
-    // Inside the block: the significance line, then the trust and
-    // arc line, close together.
+    // The face's assessment block is the significance line alone.
     const assess = card.children[3];
     assert.deepEqual(
-      assess.children.map((n) => n.className), ["score-line", "meta-line"]);
-    assert.equal(assess.children[1].textContent, "Well sourced");
-    // Three outlets, two named on the face: the expansion control
-    // carries the singular form in the built card, not just in the
-    // builder.
-    const sources = card.children[6];
+      assess.children.map((n) => n.className), ["score-line"]);
+    // The region starts closed, and carries the rest in the card's
+    // settled order: the trust and arc line, the scoring
+    // disclosure, the differ block, the sources.
+    const region = card.children[4];
+    assert.equal(region.hidden, true);
+    assert.deepEqual(
+      region.children.map((n) => n.className),
+      ["meta-line", "why-score", "differ", "sources"]);
+    assert.equal(region.children[0].textContent, "Well sourced");
+    // Three outlets, two named on the sources face: the expansion
+    // control carries the singular form in the built card.
+    const sources = region.children[3];
     const compact = sources.children.find(
       (n) => n.className === "sources-compact");
     const button = compact.children.find((n) => n.tagName === "BUTTON");
     assert.equal(button.textContent, "Show 1 more source");
+    // The expand control starts closed, and setCardExpanded moves
+    // the region, the state, and the arrow together.
+    const expand = card.children[5];
+    assert.equal(expand.attributes["aria-expanded"], "false");
+    assert.equal(Cards.setCardExpanded(card, true), true);
+    assert.equal(region.hidden, false);
+    assert.equal(expand.attributes["aria-expanded"], "true");
+    assert.equal(expand.children[0].textContent, "▴");
+    assert.equal(Cards.setCardExpanded(card, false), false);
+    assert.equal(region.hidden, true);
+    assert.equal(expand.children[0].textContent, "▾");
+
+    // The expanded form (the card view's card) is the pre
+    // iteration 11 card whole: no region, no control, the trust
+    // and arc line back in the assessment block.
+    const full = Cards.eventCard(event, { full: true });
+    assert.deepEqual(
+      full.children.map((n) => n.className),
+      ["card-meta", "card-headline", "summary", "card-assess",
+       "why-score", "differ", "sources"]);
+    assert.deepEqual(
+      full.children[3].children.map((n) => n.className),
+      ["score-line", "meta-line"]);
+    assert.equal(full.children[3].children[1].textContent, "Well sourced");
+  } finally {
+    delete globalThis.document;
+  }
+});
+
+test("the longer version rides in the expanded set, under its heading", () => {
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const event = {
+      id: "card-long",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      summary_long: "A longer telling. It runs to several sentences.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 2, outlet_count: 2, lineage_count: 2,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [],
+      sources_differ: null,
+      links: [
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+      ],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+    };
+    // In the list form the longer version leads the expand region.
+    const card = Cards.eventCard(event, {});
+    const region = card.children.find((n) => n.className === "card-more");
+    assert.equal(region.children[0].className, "extended");
+    assert.equal(region.children[0].children[0].textContent,
+      "More of the story");
+    assert.equal(region.children[0].children[1].textContent,
+      "A longer telling. It runs to several sentences.");
+    // In the expanded form it follows the assessment block.
+    const full = Cards.eventCard(event, { full: true });
+    assert.deepEqual(
+      full.children.map((n) => n.className),
+      ["card-meta", "card-headline", "summary", "card-assess",
+       "extended", "why-score", "sources"]);
+    // An event without one has no block, in either form.
+    const bare = { ...event, summary_long: null };
+    assert.equal(Cards.extendedBlock(bare), null);
+    assert.equal(Cards.extendedBlock({ ...event, summary_long: "  " }),
+      null);
+    assert.equal(
+      Cards.eventCard(bare, { full: true }).children
+        .some((n) => n.className === "extended"),
+      false);
+  } finally {
+    delete globalThis.document;
+  }
+});
+
+test("a seen story stays in the list and turns quiet, marked Read", () => {
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const event = {
+      id: "card-seen",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 2, outlet_count: 2, lineage_count: 2,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [],
+      sources_differ: null,
+      links: [
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+      ],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+    };
+    // Built seen: the muted class, and the marker in the meta.
+    const seen = Cards.eventCard(event, { seen: true });
+    assert.equal(seen.className, "card card-seen");
+    const markers = seen.children[0].children.filter(
+      (n) => n.className === "seen-marker");
+    assert.equal(markers.length, 1);
+    assert.equal(markers[0].textContent, "Read");
+    // Built unseen: neither.
+    const fresh = Cards.eventCard(event, {});
+    assert.equal(fresh.className, "card");
+    assert.equal(
+      fresh.children[0].children.some((n) => n.className === "seen-marker"),
+      false);
+    // Applied live, as a story scrolls past: the same end state,
+    // and applying it twice marks nothing twice.
+    Cards.applySeen(fresh);
+    Cards.applySeen(fresh);
+    assert.equal(fresh.className, "card card-seen");
+    assert.equal(
+      fresh.children[0].children.filter(
+        (n) => n.className === "seen-marker").length,
+      1);
+  } finally {
+    delete globalThis.document;
+  }
+});
+
+test("the subject label is a reading path when the feed wires it", () => {
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const event = {
+      id: "card-subject",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics", "Policy & Law"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 2, outlet_count: 2, lineage_count: 2,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [],
+      sources_differ: null,
+      links: [
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+      ],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+    };
+    // With the handler (the feed): each label is a button carrying
+    // its subject's name.
+    const wired = Cards.eventCard(event, { onSubjectClick: () => {} });
+    const tags = wired.children[0].children.slice(0, 2);
+    assert.deepEqual(tags.map((n) => n.tagName), ["BUTTON", "BUTTON"]);
+    assert.deepEqual(tags.map((n) => n.textContent),
+      ["Geopolitics", "Policy & Law"]);
+    // Without it (the archive): the labels stay plain spans.
+    const plain = Cards.eventCard(event, {});
+    assert.deepEqual(
+      plain.children[0].children.slice(0, 2).map((n) => n.tagName),
+      ["SPAN", "SPAN"]);
   } finally {
     delete globalThis.document;
   }
@@ -1009,12 +1291,15 @@ test("the headline opens the event's primary article in a new tab", () => {
 });
 
 test("the funnel line states the latest run from the stats the file carries", () => {
-  // Against the shipped fixture stats, word for word.
+  // Against the shipped fixture stats, word for word. The counts
+  // are the calibration leg's recalibrated run (2026-11-30):
+  // 12 events at or above the bar, where the pre calibration
+  // fixture claimed 26.
   const stats = JSON.parse(
     readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
   assert.equal(
     Filters.funnelLine(stats),
-    "In the latest run, 1,560 items were read and 26 events " +
+    "In the latest run, 1,560 items were read and 12 events " +
       "scored at or above 5.5.");
   // Singular forms agree with their counts.
   assert.equal(
@@ -1043,4 +1328,149 @@ test("the funnel line is absent when the stats do not carry its numbers", () => 
       default_bar: "5.5", totals: { raw_items: 10, above_bar: 2 },
     }),
     null);
+});
+
+test("the default window is the week, everywhere it is read", () => {
+  // Owner ruling, 2026-11-30, 6:14 PM MST: enough stories to
+  // read is the week's count, so the week is the default. The
+  // constant is the one value the app state, the panel's checked
+  // radio, and the Filters control's defaults all read.
+  assert.equal(Filters.DEFAULT_TIMEFRAME, "7d");
+  // The quiet title for the default view is the week form.
+  assert.equal(Filters.quietDayTitle(Filters.DEFAULT_TIMEFRAME),
+    "A quiet week.");
+  assert.equal(Filters.quietDayLine(Filters.DEFAULT_TIMEFRAME),
+    "Nothing in the last 7 days cleared your bar.");
+  // At the week default the Filters control is plain; the day
+  // window is a choice away from the defaults, and marks it.
+  const defaults = {
+    minScore: Config.DEFAULT_MIN_SCORE,
+    timeframe: Filters.DEFAULT_TIMEFRAME,
+    domainTotal: Config.DOMAINS.length,
+  };
+  const view = (timeframe) => ({
+    minScore: Config.DEFAULT_MIN_SCORE,
+    domains: Config.DOMAINS,
+    timeframe,
+  });
+  assert.equal(Filters.filtersControlText(view("7d"), defaults), "Filters");
+  assert.equal(
+    Filters.filtersControlText(view("24h"), defaults), "Filters · set");
+  assert.equal(
+    Filters.filtersControlText(view("30d"), defaults), "Filters · set");
+});
+
+test("the completion run line states the run's scale from the stats", () => {
+  // Against the shipped fixture stats, word for word: what the
+  // run read, what it scored, and how much of that cleared the
+  // default bar. This is the line that rides under "You are all
+  // caught up." so the filtering is visible at the finish.
+  const stats = JSON.parse(
+    readFileSync(join(here, "..", "data", "stats.json"), "utf8"));
+  assert.equal(
+    Filters.completionRunLine(stats),
+    "In the latest run, 1,560 items were read and 32 events " +
+      "were scored; 12 of them cleared the default bar of 5.5.");
+  // Singular forms agree with their counts.
+  assert.equal(
+    Filters.completionRunLine({
+      default_bar: 5.5,
+      totals: { raw_items: 1, events_published: 1, above_bar: 1 },
+    }),
+    "In the latest run, 1 item was read and 1 event was scored; " +
+      "1 of them cleared the default bar of 5.5.");
+  // The title it rides under is untouched.
+  assert.equal(Filters.SILENCE_TITLES["caught-up"], "You are all caught up.");
+});
+
+test("the completion run line is absent when the stats lack its numbers", () => {
+  assert.equal(Filters.completionRunLine(null), null);
+  assert.equal(Filters.completionRunLine({}), null);
+  assert.equal(Filters.completionRunLine({ totals: {} }), null);
+  assert.equal(
+    Filters.completionRunLine({
+      default_bar: 5.5, totals: { raw_items: 10, above_bar: 2 },
+    }),
+    null);
+  assert.equal(
+    Filters.completionRunLine({
+      default_bar: 5.5,
+      totals: { raw_items: 10, events_published: "32", above_bar: 2 },
+    }),
+    null);
+});
+
+test("subject reading narrows the criteria to the one subject", () => {
+  const base = {
+    minScore: 5.5, domains: ["Science & Medicine"], noDomains: false,
+    timeframe: "7d", now: NOW,
+  };
+  const narrowed = Filters.subjectCriteria(base, "Geopolitics");
+  assert.deepEqual(narrowed, { ...base, domains: ["Geopolitics"] });
+  // The reader's own criteria are not mutated by the reading path.
+  assert.deepEqual(base.domains, ["Science & Medicine"]);
+  // The none state clears too: a subject read from a view with
+  // every domain off still reads.
+  assert.deepEqual(
+    Filters.subjectCriteria({ ...base, domains: [], noDomains: true },
+      "Geopolitics"),
+    { ...base, domains: ["Geopolitics"], noDomains: false });
+});
+
+test("subject reading wins over the saved domain switches", () => {
+  // The saved view excludes Geopolitics entirely.
+  const saved = {
+    minScore: 0, domains: ["Science & Medicine"], timeframe: "30d", now: NOW,
+  };
+  assert.deepEqual(
+    Filters.filterEvents(SAMPLE, saved).map((e) => e.id), ["mid"]);
+  // Reading Geopolitics on its own shows its stories anyway: the
+  // tap is the intent, and the filters do not overrule it.
+  const reading = Filters.subjectCriteria(saved, "Geopolitics");
+  assert.deepEqual(
+    Filters.filterEvents(SAMPLE, reading).map((e) => e.id).sort(),
+    ["high", "low"]);
+});
+
+test("the subject view's note names an excluded subject, else is silent", () => {
+  const all = Config.DOMAINS;
+  assert.equal(Filters.subjectExcludedNote("Geopolitics", all), null);
+  assert.equal(
+    Filters.subjectExcludedNote("Geopolitics", ["Science & Medicine"]),
+    "Geopolitics is not among the domains your filters include. " +
+      "It is shown here because you chose to read it.");
+  assert.equal(
+    Filters.subjectExcludedNote("Geopolitics", []),
+    "Geopolitics is not among the domains your filters include. " +
+      "It is shown here because you chose to read it.");
+  assert.equal(Filters.subjectExcludedNote(null, []), null);
+});
+
+test("view state parses tolerantly and the deck math holds its ends", () => {
+  assert.deepEqual(Filters.parseViewState(null),
+    { mode: "list", eventId: null });
+  assert.deepEqual(Filters.parseViewState("not json"),
+    { mode: "list", eventId: null });
+  assert.deepEqual(
+    Filters.parseViewState('{"mode": "cards", "eventId": "e1"}'),
+    { mode: "cards", eventId: "e1" });
+  assert.deepEqual(
+    Filters.parseViewState('{"mode": "weird", "eventId": 42}'),
+    { mode: "list", eventId: null });
+  // The deck reopens at the remembered story when it is still in
+  // the feed, and at the first story when it is gone.
+  assert.equal(Filters.cardIndexForId(SAMPLE, "high"), 2);
+  assert.equal(Filters.cardIndexForId(SAMPLE, "gone"), 0);
+  assert.equal(Filters.cardIndexForId(SAMPLE, null), 0);
+  assert.equal(Filters.cardIndexForId([], "high"), 0);
+  // No wrapping: the ends are the ends.
+  assert.equal(Filters.clampCardIndex(0, 5), 0);
+  assert.equal(Filters.clampCardIndex(4, 5), 4);
+  assert.equal(Filters.clampCardIndex(9, 5), 4);
+  assert.equal(Filters.clampCardIndex(-2, 5), 0);
+  assert.equal(Filters.clampCardIndex(2, 0), 0);
+  assert.equal(Filters.clampCardIndex(1.7, 5), 1);
+  // The position reads in the reader's terms.
+  assert.equal(Filters.cardPositionText(0, 13), "Story 1 of 13");
+  assert.equal(Filters.cardPositionText(12, 13), "Story 13 of 13");
 });

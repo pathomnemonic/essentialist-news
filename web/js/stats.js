@@ -125,7 +125,17 @@
       var det = document.createElement("details");
       det.className = "stats-domain";
       var sum = document.createElement("summary");
-      sum.appendChild(el("strong", d.domain));
+      // The subject's name is also a way into reading it: it opens
+      // the feed on just this subject (iteration 11, subject
+      // reading). The name keeps its strong treatment; the link
+      // only answers on hover.
+      var strong = el("strong");
+      var nameLink = document.createElement("a");
+      nameLink.className = "stats-domain-link";
+      nameLink.href = "index.html#subject=" + encodeURIComponent(d.domain);
+      nameLink.textContent = d.domain;
+      strong.appendChild(nameLink);
+      sum.appendChild(strong);
       var cleared = d.above_bar || 0;
       var counts =
         stories(d.events_published || 0) +

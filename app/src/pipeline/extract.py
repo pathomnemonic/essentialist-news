@@ -48,6 +48,28 @@ def first_sentence(text: str) -> str:
     return text[:400].strip()
 
 
+def opening_sentences(text: str, count: int = 3) -> str:
+    """The first ``count`` sentences of a text, for the extractive
+    fallback's extended summary (summary_long). Falls back to a plain
+    character cap when the text has no sentence breaks."""
+    flat = " ".join(text.split())
+    ends = []
+    start = 0
+    while len(ends) < count:
+        found = -1
+        for end in (". ", "! ", "? "):
+            idx = flat.find(end, start)
+            if idx > 0 and (found < 0 or idx < found):
+                found = idx
+        if found < 0:
+            break
+        ends.append(found + 1)
+        start = found + 2
+    if ends:
+        return flat[: ends[-1]].strip()[:1200]
+    return flat[:900].strip()
+
+
 def strip_title_prefix(text: str, title: str) -> str:
     """Extraction often leads with the article headline; drop the repeat."""
     flat = " ".join(text.split())

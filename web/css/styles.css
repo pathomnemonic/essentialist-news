@@ -260,6 +260,56 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 0.45rem;
 }
 
+/* The subject view's heading (iteration 11): the subject named
+ * plainly, and the one way back beside it, in the status row's
+ * register. It appears only while a subject is being read; it is
+ * a place marker, not chrome, and it is never on the opening by
+ * itself. The note under it appears only when the subject sits
+ * outside the reader's own filter domains. */
+.subject-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.3rem 1rem;
+  margin: 0 0 0.55rem;
+}
+/* The flex above would otherwise outrank the hidden attribute's
+ * own rule: a hidden subject bar must take no space at all. */
+.subject-bar[hidden] { display: none; }
+.subject-line { margin: 0; font-size: 0.95rem; flex: 1 1 auto; }
+.subject-line #subject-name { font-weight: 650; }
+.subject-note {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+/* The card view (iteration 11): one story at a time, in its
+ * expanded form, given room to be the whole display. The way
+ * through the deck sits under the story: a Previous and a Next
+ * in the quiet pill register, the position in words between
+ * them. An end of the deck dims its button rather than hiding
+ * it, so the shape of the control never changes. */
+.feed-list.card-mode { gap: 0; }
+.card-mode .card { min-height: 55vh; }
+.card-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.9rem;
+}
+.card-nav .arc-button { margin-top: 0; }
+.card-nav .arc-button:disabled {
+  color: var(--muted);
+  border-color: var(--border);
+  background: var(--surface);
+  opacity: 0.55;
+  cursor: default;
+}
+.card-pos { color: var(--muted); font-size: 0.9rem; }
+
 /* A return visit slims the title treatment further: smaller,
  * closer, the reader came for the stories. The first visit keeps
  * the fuller title and the manifesto line under it. */
@@ -365,6 +415,62 @@ a:hover { text-decoration-thickness: 2px; }
     border-color 0.6s var(--ease);
 }
 
+/* A story already read (iteration 11, owner ruling): it stays in
+ * the list, in its place, and turns quiet. The surface steps down
+ * to the ground, the shadow goes, and the headline and the blurb
+ * take the muted ink, so a read story is findable at a glance and
+ * unmistakably behind the reader. The muted ink keeps its AA
+ * ratios on the ground (5.2:1 light, 8.5:1 dark, from the table
+ * above); nothing here uses opacity, which would spend contrast
+ * nobody measured. Opened, the card's detail reads at full
+ * strength: the quiet is the face's, not the story's. */
+.card-seen {
+  background: var(--bg);
+  box-shadow: none;
+}
+.card-seen .card-headline,
+.card-seen .summary { color: var(--muted); }
+.card-seen .score-dot { opacity: 0.4; }
+/* The one word that says why the card is quiet, at the end of its
+ * subject and date line. */
+.seen-marker { font-weight: 600; }
+
+/* The list card's expand control (iteration 11): one small down
+ * arrow at the card's foot, the whole card's width, so the target
+ * is generous and the face stays clean. It carries no words; its
+ * label lives on the button for assistive tech. Open, the arrow
+ * turns up and the region above it holds everything the card
+ * carries. */
+.card-expand {
+  display: block;
+  width: 100%;
+  margin: 0.35rem 0 -0.35rem;
+  padding: 0.3rem 0;
+  background: none;
+  border: none;
+  font: inherit;
+  font-size: 0.85rem;
+  line-height: 1;
+  color: var(--muted);
+  cursor: pointer;
+  transition: color 0.5s var(--ease);
+}
+.card-expand:hover { color: var(--accent-strong); }
+/* The expanded region: a breath of air under the face, then the
+ * card's full set in its settled order. */
+.card-more { margin-top: 0.4rem; }
+.card-more .meta-line { margin: 0 0 0.5rem; }
+/* The longer version of the story, under its own quiet heading,
+ * in the register of the differ and sources titles. */
+.extended { margin: 0 0 0.6rem; }
+.extended-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0 0 0.3rem;
+  color: var(--ink);
+}
+.extended-text { font-size: 0.95rem; line-height: 1.55; margin: 0; }
+
 /* The split between stories new since the last visit and earlier ones:
  * a quiet label on a hairline, never a banner. */
 .feed-group-label {
@@ -465,15 +571,54 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.8rem;
   color: var(--muted);
 }
-/* Domain tags on a card are labels, not controls: plain quiet
- * text, no border, no pill shape, no padding, nothing that invites
- * a tap. The filter chips are the controls, bordered pills with a
- * check; the two treatments never look alike. */
+/* Domain tags on a card are labels in the archive, and reading
+ * paths in the feed (iteration 11): there each subject label is a
+ * button that reads just that subject. Either way the treatment
+ * is the same plain quiet text: no border, no pill shape, no
+ * padding, nothing that reads as a filter. The filter chips are
+ * the controls, bordered pills with a check; the two treatments
+ * never look alike. At rest the button carries one small cue,
+ * the forward mark below; on hover it answers with the accent
+ * and an underline, and it takes the global focus ring like
+ * everything. */
 .tag {
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   color: var(--muted);
+}
+button.tag {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-size: 0.76rem;
+  cursor: pointer;
+}
+button.tag:hover {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* The subject label's affordance cue (owner ruling, iteration
+ * 11): one small rule, easily changed. A muted forward mark
+ * belongs to the label at rest; it takes the accent on hover,
+ * and a press nudges the label a single pixel forward (the
+ * reduced motion rule at the end of this sheet stills it).
+ * Forward, not out: the label leads into the app, to reading
+ * that subject. The archive's labels are plain spans and carry
+ * no cue, because they are not controls. */
+button.tag::after {
+  content: "›";
+  margin-left: 0.3em;
+  font-weight: 400;
+  color: var(--muted);
+}
+button.tag:hover::after {
+  color: var(--accent-strong);
+}
+button.tag:active {
+  transform: translateX(1px);
 }
 .card-headline {
   font-size: 1.3rem;
@@ -484,9 +629,10 @@ a:hover { text-decoration-thickness: 2px; }
 }
 /* The headline is the way into the article (owner ruling,
  * iteration 10): it opens the event's primary article in a new
- * tab. At rest it keeps the headline's own treatment exactly: no
- * underline, no link color. Hover answers with the accent and an
- * underline; focus takes the global focus ring. */
+ * tab. At rest it keeps the headline's own treatment: no
+ * underline, no link color. Its one addition is the small out
+ * arrow below, the cue that it can be tapped. Hover answers with
+ * the accent and an underline; focus takes the global focus ring. */
 .card-headline a {
   color: inherit;
   text-decoration: none;
@@ -496,6 +642,26 @@ a:hover { text-decoration-thickness: 2px; }
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: 3px;
+}
+/* The headline's affordance cue (owner ruling, iteration 11):
+ * one small rule, easily changed. A muted out arrow belongs to
+ * the link at rest, so the face stays calm and still says the
+ * headline can be tapped; it takes the accent on hover and
+ * press, with the headline's own answer. Out, because the
+ * headline leads out to the article. The subject label's cue
+ * below points forward instead, into the app, and the two
+ * never read alike. */
+.card-headline a::after {
+  content: "↗";
+  margin-left: 0.32em;
+  font-size: 0.66em;
+  font-weight: 400;
+  color: var(--muted);
+  vertical-align: 0.45em;
+}
+.card-headline a:hover::after,
+.card-headline a:active::after {
+  color: var(--accent-strong);
 }
 .score-line { margin: 0 0 0.8rem; }
 /* The score on the card face is quiet text beside a small dot:
@@ -809,6 +975,11 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 0.5rem 0;
 }
 .stats-domain summary { cursor: pointer; color: var(--ink); }
+/* The subject's name in the header is a link into the feed's
+ * subject view (iteration 11): it keeps the header's own ink and
+ * weight, and answers only on hover. */
+.stats-domain-link { color: inherit; text-decoration: none; }
+.stats-domain-link:hover { text-decoration: underline; }
 .stats-domain-counts {
   display: block;
   color: var(--muted);
