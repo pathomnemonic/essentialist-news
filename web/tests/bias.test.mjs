@@ -1,0 +1,190 @@
+// Tests for web/js/bias.js: the panel bias ratings' pure logic.
+// The ratings data shape mirrors web/data/bias-ratings.json (the
+// pilot's ten outlets); the events mirror the feed's shape, where
+// sources are outlet name strings and links carry their own
+// source names.
+import test from "node:test";
+import assert from "node:assert/strict";
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+const B = require("../js/bias.js");
+
+const RATINGS = {
+  product: "Essentialist News",
+  ratings: {
+    reuters: { outlet: "Reuters", rating: "Center", position: 0, agreement: "Agreed" },
+    "guardian-world": { outlet: "The Guardian", rating: "Left", position: -3, agreement: "Agreed" },
+    "bbc-world": { outlet: "BBC News", rating: "Center", position: 0, agreement: "Agreed" },
+    "npr-news": { outlet: "NPR", rating: "Lean Left", position: -2, agreement: "Near" },
+    "daily-wire": { outlet: "Daily Wire", rating: "Right", position: 3, agreement: "Near" },
+  },
+};
+
+function ev(over) {
+  return Object.assign(
+    {
+      id: "e1",
+      sources: ["Reuters"],
+      links: [{ source: "Reuters", url: "https://x/1", title: "t" }],
+      primary_link: "https://x/1",
+    },
+    over || {}
+  );
+}
+
+test("normalizeOutletName folds case, punctuation, and a leading The", () => {
+  assert.equal(B.normalizeOutletName("The Guardian"), "guardian");
+  assert.equal(B.normalizeOutletName("the guardian"), "guardian");
+  assert.equal(B.normalizeOutletName("BBC News"), "bbc news");
+  assert.equal(B.normalizeOutletName("  Al   Jazeera "), "al jazeera");
+  assert.equal(B.normalizeOutletName(""), "");
+  assert.equal(B.normalizeOutletName(null), "");
+});
+
+test("buildIndex keys by normalized name and drops malformed records", () => {
+  const index = B.buildIndex(RATINGS);
+  assert.equal(B.ratingFor(index, "Reuters").position, 0);
+  assert.equal(B.ratingFor(index, "the guardian").rating, "Left");
+  assert.equal(B.ratingFor(index, "Unrated Weekly"), null);
+  const bad = B.buildIndex({
+    ratings: {
+      a: { outlet: "No Position", rating: "Left", agreement: "Agreed" },
+      b: { outlet: "No Agreement", rating: "Left", position: -1 },
+      c: { outlet: "", rating: "Left", position: -1, agreement: "Agreed" },
+      d: null,
+    },
+  });
+  assert.equal(B.ratingFor(bad, "No Position"), null);
+  assert.equal(B.ratingFor(bad, "No Agreement"), null);
+  assert.deepEqual(Object.keys(bad.byName), []);
+  assert.deepEqual(B.buildIndex(null).byName, {});
+  assert.deepEqual(B.buildIndex({}).byName, {});
+});
+
+test("primaryOutletName follows the primary link, then the sources", () => {
+  assert.equal(B.primaryOutletName(ev()), "Reuters");
+  // The primary link decides, not the sources order.
+  assert.equal(
+    B.primaryOutletName(
+      ev({
+        sources: ["BBC News", "NPR"],
+        links: [
+          { source: "BBC News", url: "https://x/2", title: "t" },
+          { source: "NPR", url: "https://x/3", title: "t" },
+        ],
+        primary_link: "https://x/3",
+      })
+    ),
+    "NPR"
+  );
+  // No primary link match: the first named source stands in.
+  assert.equal(
+    B.primaryOutletName(ev({ primary_link: "https://gone", sources: ["NPR", "Reuters"] })),
+    "NPR"
+  );
+  assert.equal(B.primaryOutletName({ id: "x" }), null);
+  assert.equal(B.primaryOutletName(null), null);
+});
+
+test("primaryRating and primaryBand resolve through the lead outlet", () => {
+  const index = B.buildIndex(RATINGS);
+  assert.equal(B.primaryRating(index, ev()).outlet, "Reuters");
+  assert.equal(B.primaryBand(index, ev()), "center");
+  assert.equal(
+    B.primaryBand(index, ev({ sources: ["The Guardian"], links: [], primary_link: "" })),
+    "left"
+  );
+  assert.equal(
+    B.primaryBand(index, ev({ sources: ["Daily Wire"], links: [], primary_link: "" })),
+    "right"
+  );
+  assert.equal(
+    B.primaryRating(index, ev({ sources: ["Unrated"], links: [], primary_link: "" })),
+    null
+  );
+  assert.equal(B.bandOf(-0.5), "left");
+  assert.equal(B.bandOf(0), "center");
+  assert.equal(B.bandOf(4), "right");
+  assert.equal(B.bandOf(NaN), null);
+  assert.equal(B.bandOf("left"), null);
+});
+
+test("faceBiasText names the outlet, the word, and the agreement", () => {
+  const index = B.buildIndex(RATINGS);
+  assert.equal(
+    B.faceBiasText(B.primaryRating(index, ev())),
+    "Lead source Reuters · Center · Agreed"
+  );
+  assert.equal(
+    B.faceBiasText(B.ratingFor(index, "NPR")),
+    "Lead source NPR · Lean Left · Near"
+  );
+  assert.equal(B.faceBiasText(null), null);
+});
+
+test("sourceBiasLabel adds the agreement only where it is not Agreed", () => {
+  const index = B.buildIndex(RATINGS);
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "Reuters")), "Center");
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "NPR")), "Lean Left · Near");
+  assert.equal(B.sourceBiasLabel(null), null);
+});
+
+test("coverage needs at least 3 rated sources and folds by sign", () => {
+  const index = B.buildIndex(RATINGS);
+  assert.equal(B.coverage(index, ["Reuters", "BBC News"]), null);
+  assert.equal(B.coverage(index, ["Reuters", "BBC News", "Unrated"]), null);
+  const cov = B.coverage(index, ["Reuters", "BBC News", "The Guardian", "NPR"]);
+  assert.deepEqual(cov.counts, { left: 2, center: 2, right: 0 });
+  assert.equal(cov.rated, 4);
+  assert.equal(cov.oneSided, null);
+  assert.equal(
+    B.coverageText(cov),
+    "Rated coverage · 2 left · 2 center · 0 right"
+  );
+  assert.equal(B.coverageNote(cov), null);
+});
+
+test("coverage counts each rated outlet once, however often named", () => {
+  const index = B.buildIndex(RATINGS);
+  const cov = B.coverage(index, ["Reuters", "reuters", "BBC News", "NPR"]);
+  assert.equal(cov.rated, 3);
+  assert.deepEqual(cov.counts, { left: 1, center: 2, right: 0 });
+});
+
+test("one sided coverage: 70 percent one side, at most 10 the other", () => {
+  const index = B.buildIndex(RATINGS);
+  // 3 left of 4 rated, 0 right: one sided left.
+  const left = B.coverage(index, ["The Guardian", "NPR", "The Guardian", "Reuters", "Unrated"]);
+  assert.equal(left.rated, 3);
+  assert.equal(left.oneSided, null); // 2 left of 3 is 67 percent: not enough
+  const hard = B.coverage(index, [
+    "The Guardian", "NPR", "Daily Wire", "Reuters", "BBC News",
+    "The Guardian", "NPR", "Daily Wire",
+  ]);
+  // rated: Guardian, NPR, Daily Wire, Reuters, BBC = 2 left, 2 center, 1 right
+  assert.equal(hard.oneSided, null);
+  const lean = B.coverage(
+    B.buildIndex({
+      ratings: Object.assign({}, RATINGS.ratings, {
+        a: { outlet: "A Wire", rating: "Left", position: -3, agreement: "Agreed" },
+        b: { outlet: "B Wire", rating: "Left", position: -2, agreement: "Agreed" },
+        c: { outlet: "C Wire", rating: "Slight Left", position: -1, agreement: "Agreed" },
+        d: { outlet: "D Wire", rating: "Slight Left", position: -1, agreement: "Near" },
+      }),
+    }),
+    ["A Wire", "B Wire", "C Wire", "D Wire", "Reuters"]
+  );
+  // 4 left of 5 rated (80 percent), 0 right: one sided.
+  assert.equal(lean.oneSided, "left");
+  assert.match(B.coverageNote(lean), /leans left/);
+});
+
+test("biasFilterName keeps the four values and falls back to any", () => {
+  assert.equal(B.biasFilterName("left"), "left");
+  assert.equal(B.biasFilterName("center"), "center");
+  assert.equal(B.biasFilterName("right"), "right");
+  assert.equal(B.biasFilterName("any"), "any");
+  assert.equal(B.biasFilterName("bogus"), "any");
+  assert.equal(B.biasFilterName(undefined), "any");
+});

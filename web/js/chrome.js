@@ -106,10 +106,54 @@
     applyScheme(saved);
   }
 
+  // Reader text size (iteration 15, gap G8): the reader's chosen
+  // preset, applied as data-text-size on <html> on every page, so
+  // the story text renders at the reader's size. styles.css maps
+  // each id to the scale the story text sizes multiply by. The
+  // default size sets no attribute, so a reader who never chooses
+  // gets the app exactly as it always rendered. An unknown stored
+  // value falls back to the default, the way an unknown scheme
+  // does.
+  function normalizeTextSize(id) {
+    var known = ((cfg && cfg.TEXT_SIZES) || []).some(function (s) {
+      return s.id === id;
+    });
+    return known ? id : (cfg && cfg.DEFAULT_TEXT_SIZE) || "standard";
+  }
+
+  function currentTextSize() {
+    return normalizeTextSize(
+      document.documentElement.getAttribute("data-text-size")
+    );
+  }
+
+  function applyTextSize(id) {
+    var size = normalizeTextSize(id);
+    if (size === ((cfg && cfg.DEFAULT_TEXT_SIZE) || "standard")) {
+      document.documentElement.removeAttribute("data-text-size");
+    } else {
+      document.documentElement.setAttribute("data-text-size", size);
+    }
+    return size;
+  }
+
+  function initTextSize() {
+    var saved = null;
+    try {
+      saved = localStorage.getItem((cfg && cfg.TEXT_SIZE_KEY) || "text_size");
+    } catch (e) {
+      /* storage unavailable */
+    }
+    applyTextSize(saved);
+  }
+
   window.EssentialistChrome = {
     applyScheme: applyScheme,
     currentScheme: currentScheme,
     normalizeScheme: normalizeScheme,
+    applyTextSize: applyTextSize,
+    currentTextSize: currentTextSize,
+    normalizeTextSize: normalizeTextSize,
   };
 
   function initMenu() {
@@ -192,6 +236,7 @@
     applyBrand();
     initTheme();
     initScheme();
+    initTextSize();
     initMenu();
     registerServiceWorker();
   });

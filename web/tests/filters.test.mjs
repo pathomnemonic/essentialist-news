@@ -370,6 +370,7 @@ test("a saved view restores the reader's settings on a fresh load", () => {
     domains: ["Geopolitics", "Climate & Energy"],
     timeframe: "30d",
     sort: "significance-desc",
+    bias: "any",
   });
   // A first visit has no stored view and gets the defaults exactly.
   assert.deepEqual(
@@ -379,6 +380,7 @@ test("a saved view restores the reader's settings on a fresh load", () => {
       domains: Config.DOMAINS,
       timeframe: "7d",
       sort: "significance-desc",
+      bias: "any",
     });
   // The sort order (iteration 13) restores like the rest of the
   // view, and an unknown one falls back to the default.
@@ -400,12 +402,13 @@ test("a saved view restores the reader's settings on a fresh load", () => {
         timeframe: "year" },
       defaults),
     { minScore: 10, domains: ["Geopolitics"], timeframe: "7d",
-      sort: "significance-desc" });
+      sort: "significance-desc", bias: "any" });
   assert.deepEqual(Filters.restoreView("junk", defaults), {
     minScore: Config.DEFAULT_MIN_SCORE,
     domains: Config.DOMAINS,
     timeframe: "7d",
     sort: "significance-desc",
+    bias: "any",
   });
 });
 
@@ -2058,4 +2061,76 @@ test("subtopic families mirror the taxonomy honestly", () => {
   assert.equal(map["Trade"], undefined);
   // Every subtopic but Trade has exactly one home.
   assert.equal(Object.keys(map).length, Config.SUBTOPICS.length - 1);
+});
+
+test("restoreView validates the bias band like the rest of the view", () => {
+  // The lead source bias control (iteration 15): the band
+  // restores with the rest of the view, an unknown band falls
+  // back to any, and the control reads as set exactly while a
+  // band is chosen.
+  const defaults = {
+    minScore: Config.DEFAULT_MIN_SCORE,
+    timeframe: Filters.DEFAULT_TIMEFRAME,
+    allDomains: Config.DOMAINS,
+  };
+  assert.equal(Filters.restoreView({}, defaults).bias, "any");
+  assert.equal(Filters.restoreView({ bias: "left" }, defaults).bias, "left");
+  assert.equal(Filters.restoreView({ bias: "center" }, defaults).bias, "center");
+  assert.equal(Filters.restoreView({ bias: "bogus" }, defaults).bias, "any");
+  assert.equal(Filters.restoreView({ bias: 3 }, defaults).bias, "any");
+  const base = {
+    minScore: Config.DEFAULT_MIN_SCORE,
+    timeframe: Filters.DEFAULT_TIMEFRAME,
+    allDomains: Config.DOMAINS,
+  };
+  assert.equal(
+    Filters.filtersDiffer(Filters.restoreView({}, defaults), base), false);
+  assert.equal(
+    Filters.filtersDiffer(Filters.restoreView({ bias: "right" }, defaults), base),
+    true);
+});
+
+test("the bias band scopes the matcher and the below bar count", () => {
+  // With a band chosen, only stories whose lead outlet's resolved
+  // band matches are in scope: an unrated lead (no resolved band)
+  // matches nothing, and the below bar count follows the same
+  // scope, so the subject reveal and the status line never count
+  // stories the band has excluded.
+  const events = [
+    ev("lead-left", 9.0, ["Geopolitics"], 2),
+    ev("lead-center", 9.0, ["Geopolitics"], 2),
+    ev("lead-unrated", 9.0, ["Geopolitics"], 2),
+    ev("lead-left-low", 3.0, ["Geopolitics"], 2),
+  ];
+  const criteria = {
+    minScore: 5.5,
+    domains: ["Geopolitics"],
+    timeframe: "7d",
+    now: NOW,
+    biasBand: "left",
+    biasByEvent: {
+      "lead-left": "left",
+      "lead-center": "center",
+      "lead-left-low": "left",
+    },
+  };
+  assert.deepEqual(
+    Filters.filterEvents(events, criteria).map((e) => e.id),
+    ["lead-left"]);
+  assert.equal(Filters.belowBarCount(events, criteria), 1);
+  // No band chosen: the bias fields are simply absent and every
+  // story is judged on the old criteria alone.
+  const open = {
+    minScore: 5.5, domains: ["Geopolitics"], timeframe: "7d", now: NOW,
+  };
+  assert.deepEqual(
+    Filters.filterEvents(events, open).map((e) => e.id).sort(),
+    ["lead-center", "lead-left", "lead-unrated"]);
+  // A subject view keeps the band: subjectCriteria carries the
+  // whole criteria through.
+  const subject = Filters.subjectCriteria(criteria, "Geopolitics");
+  assert.equal(subject.biasBand, "left");
+  assert.deepEqual(
+    Filters.filterEvents(events, subject).map((e) => e.id),
+    ["lead-left"]);
 });
