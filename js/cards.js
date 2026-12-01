@@ -148,13 +148,19 @@
         (ev.source_count === 1 ? " source" : " sources") +
         ". ";
     }
+    // The closing words name the Scoring page, so they are a
+    // link to it: naming a page the reader cannot tap to would
+    // read as a dead reference.
     facts.textContent =
       reported +
       "The significance score is the average of Scale (how many " +
       "people and systems an event touches) and Permanence (how long " +
       "its effects last). Scores " +
-      "are assigned by an AI model against a fixed rubric; see " +
-      "“How scoring works”.";
+      "are assigned by an AI model against a fixed rubric; see ";
+    var scoringLink = el("a", null, "How scoring works");
+    scoringLink.href = "about.html";
+    facts.appendChild(scoringLink);
+    facts.appendChild(document.createTextNode("."));
     body.appendChild(facts);
     if (ev.summary_kind === "extractive") {
       body.appendChild(

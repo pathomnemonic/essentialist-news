@@ -196,8 +196,10 @@
         el(
           "p",
           null,
-          "Every outlet our panel has rated, with the full " +
-            "breakdown of how each rating was decided."
+          "Every outlet our panel has rated so far, with the " +
+            "full breakdown of how each rating was decided. Most " +
+            "outlets are not rated yet; an unrated outlet shows " +
+            "nothing, here or on its stories."
         )
       );
       fetchJson(RATINGS_URL)
