@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-24",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-104",
+   "headline": "Observatory opens a new public viewing dome",
+   "consensus_summary": "A mountain observatory opened a new public viewing dome, restoring night sessions that had been suspended since its old telescope was retired.",
+   "summary_long": "A mountain observatory opened a new public viewing dome. The dome restores night sessions suspended since the old telescope was retired, and its instrument is deliberately modest: the point is the site, high and dark, rather than the glass. Public astronomy runs on such places, where a first look at Saturn's rings does more for science funding than any brochure. The observatory sits in a dark sky reserve, and its sessions book out weeks ahead, which its director cites whenever the observatory's budget is questioned.",
+   "sources_differ": null,
+   "scale": 1.5,
+   "permanence": 2.5,
+   "composite": 2.0,
+   "pre_score": 1.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Sky & Telescope",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Sky & Telescope",
+     "url": "https://fixture.example/articles/viewing-dome",
+     "title": "Observatory opens a new public viewing dome",
+     "tier": 3
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/viewing-dome-npr",
+     "title": "Observatory opens a new public viewing dome",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/viewing-dome",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-24T07:00:00Z",
+     "scale": 1.5,
+     "permanence": 2.5,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-08-24T07:00:00Z"
+  }
+ ]
+}

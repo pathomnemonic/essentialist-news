@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-25",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-91",
+   "headline": "Average cost of sending money home falls below three percent",
+   "consensus_summary": "The average cost of sending remittances fell below three percent for the first time, meeting a long standing international target as digital services undercut bank fees.",
+   "summary_long": "The average cost of sending remittances fell below three percent for the first time. The three percent figure was set as an international target years ago, when the average fee was more than double that, and it has been approached slowly as digital services undercut the bank and agent networks. Fees are not evenly spread: the cheapest corridors are a fraction of the target while the most expensive, often into small island and landlocked states, remain several times it. Averages crossing the line is a milestone for the system, not yet for every sender.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 3.5,
+   "composite": 4.0,
+   "pre_score": 3.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/remittance-cost-ft",
+     "title": "Average cost of sending money home falls below three percent",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/remittance-cost-reuters",
+     "title": "Average cost of sending money home falls below three percent",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/remittance-cost-ft",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-25T19:00:00Z",
+     "scale": 4.5,
+     "permanence": 3.5,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-08-25T19:00:00Z"
+  }
+ ]
+}

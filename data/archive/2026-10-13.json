@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-13",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-149",
+   "headline": "Citizen scientists classify a million galaxy images",
+   "consensus_summary": "Volunteers in a citizen science project classified their millionth galaxy image, completing in months a catalogue that would have taken a small team years.",
+   "summary_long": "Volunteers in a citizen science project classified their millionth galaxy image. The catalogue, built by eye because galaxy shapes resist tidy algorithms, would have taken a small professional team years; volunteers did it in months of spare minutes. Citizen science works where the task is human shaped, and morphology is exactly that. The completed catalogue feeds studies of how galaxies evolve, and the project has already moved its volunteers to a harder classification the professionals need next, which is the pattern by which these projects keep their people.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 1.5,
+   "composite": 2.0,
+   "pre_score": 1.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Science",
+    "Sky & Telescope"
+   ],
+   "links": [
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/galaxy-images",
+     "title": "Citizen scientists classify a million galaxy images",
+     "tier": 1
+    },
+    {
+     "source": "Sky & Telescope",
+     "url": "https://fixture.example/articles/galaxy-images-st",
+     "title": "Citizen scientists classify a million galaxy images",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/galaxy-images",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-13T15:00:00Z",
+     "scale": 2.5,
+     "permanence": 1.5,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-10-13T15:00:00Z"
+  }
+ ]
+}

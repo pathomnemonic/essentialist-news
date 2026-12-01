@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-09-11",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-123",
+   "headline": "Two cities on different continents sign a twinning agreement",
+   "consensus_summary": "Two port cities on different continents signed a twinning agreement, planning exchanges on flood defenses, the problem both were founded to fight.",
+   "summary_long": "Two port cities on different continents signed a twinning agreement. Twinning is often ceremonial, an exchange of plaques and school trips, but these two cities have a working subject in common: both were founded behind flood defenses and both are rebuilding them for a higher sea. Their engineers will exchange staff, and their mayors were careful to announce the technical programme before the cultural one. Agreements of this kind live or die on whether anyone's job depends on them, and here, unusually, someone's does.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 2.5,
+   "composite": 2.5,
+   "pre_score": 2.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/twinning-npr",
+     "title": "Two cities on different continents sign a twinning agreement",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/twinning-aj",
+     "title": "Two cities on different continents sign a twinning agreement",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/twinning-npr",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-09-11T17:00:00Z",
+     "scale": 2.5,
+     "permanence": 2.5,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-09-11T17:00:00Z"
+  }
+ ]
+}

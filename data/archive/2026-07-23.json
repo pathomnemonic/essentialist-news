@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-23",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-79",
+   "headline": "Stock index closes at a record for the third time this month",
+   "consensus_summary": "The main stock index closed at a record high for the third time this month, extending a run driven by bank and energy shares.",
+   "summary_long": "The main stock index closed at a record high for the third time this month. Records in a rising market are arithmetic rather than news: an index that trends upward sets them regularly, and this run has been driven by bank and energy shares on strong earnings. The broader measures of the market are less exuberant, with smaller companies lagging, which is why analysts describe the rally as narrow. For most households the index matters through pension funds, and there the honest summary is a good month in a long series, not a turning point.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 1.5,
+   "composite": 2.0,
+   "pre_score": 1.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Bloomberg",
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/index-record-bb",
+     "title": "Stock index closes at a record for the third time this month",
+     "tier": 3
+    },
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/index-record-ft",
+     "title": "Stock index closes at a record for the third time this month",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/index-record-bb",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-23T14:00:00Z",
+     "scale": 2.5,
+     "permanence": 1.5,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-07-23T14:00:00Z"
+  }
+ ]
+}

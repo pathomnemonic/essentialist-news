@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-06",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-97",
+   "headline": "Coffee prices steady after two volatile seasons",
+   "consensus_summary": "Coffee prices steadied after two volatile seasons, as a good harvest in the largest producing country eased fears of a third year of shortages.",
+   "summary_long": "Coffee prices steadied after two volatile seasons. A good harvest in the largest producing country eased fears of a third year of shortages, and the roasters who had been buying defensively at any price stood down. Steady is a relative term: prices remain high by the standards of a decade ago, and the costs growers face, for fertilizer and labor, have risen with them. The calm also has a season's length at most, since coffee's next forecast argument, about flowering and rain, begins within months.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Bloomberg",
+    "Financial Times"
+   ],
+   "links": [
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/coffee-prices-bb",
+     "title": "Coffee prices steady after two volatile seasons",
+     "tier": 3
+    },
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/coffee-prices-ft",
+     "title": "Coffee prices steady after two volatile seasons",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/coffee-prices-bb",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-06T12:00:00Z",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-08-06T12:00:00Z"
+  }
+ ]
+}
