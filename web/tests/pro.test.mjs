@@ -11,7 +11,7 @@ const FREE = { active: false, signed_in: true };
 const OUT = { active: false, signed_in: false };
 
 test("the gates: domains, everything so far, and digest topics are Pro", () => {
-  for (const feature of ["domains", "everything", "digest-domains", "bars", "export", "color-schemes"]) {
+  for (const feature of ["domains", "everything", "digest-domains", "bars", "export", "color-schemes", "personalization"]) {
     assert.equal(P.canUse(PRO, feature), true, feature);
     assert.equal(P.canUse(FREE, feature), false, feature);
     assert.equal(P.canUse(OUT, feature), false, feature);

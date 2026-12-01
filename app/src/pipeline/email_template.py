@@ -104,7 +104,18 @@ def _subject_line(event: dict) -> tuple[str, str]:
     return cls, text
 
 
-def _story_html(event: dict) -> str:
+def _below_bar_label(event: dict, bar: float) -> str:
+    """The honest label a below bar story carries, in the email and
+    in the reader's face: its score, and how far short it fell."""
+    score = float(event.get("composite") or 0)
+    gap = round(bar - score, 1)
+    return (
+        f"Below your bar · scored {score_text(score)} · "
+        f"{score_text(gap)} under your bar of {score_text(bar)}"
+    )
+
+
+def _story_html(event: dict, below_bar_of: float | None = None) -> str:
     band = heat_band(float(event.get("composite") or 0))
     bg, ink, _, _ = HEAT[band]
     cls, subject = _subject_line(event)
@@ -134,6 +145,16 @@ def _story_html(event: dict) -> str:
         f'color:{INK};font-weight:700;padding:0 0 7px 0;">'
         f"{_esc(event.get('headline'))}</div>"
     )
+    if below_bar_of is not None:
+        # A below bar story is labeled where it stands, never
+        # dressed as cleared: a bordered pill under the headline.
+        parts.append(
+            f'<div style="padding:0 0 9px 0;"><span style="display:inline-block;'
+            f"border:1px solid {MUTED};border-radius:999px;"
+            f"font-family:{SANS};font-size:11.5px;font-weight:700;"
+            f'color:{MUTED};padding:3px 10px;">'
+            f"{_esc(_below_bar_label(event, below_bar_of))}</span></div>"
+        )
     summary = event.get("consensus_summary")
     if summary:
         parts.append(
@@ -231,6 +252,11 @@ def _dark_css() -> str:
     return "".join(rules)
 
 
+def _event_domain(event: dict) -> str | None:
+    domains = event.get("domains") or []
+    return domains[0] if domains else None
+
+
 def render_digest_email(
     *,
     product: str,
@@ -239,6 +265,7 @@ def render_digest_email(
     stories: list[dict],
     updates: list[dict],
     site_base: str = SITE_BASE,
+    grouped: bool = False,
 ) -> tuple[str, str, str]:
     """(subject, html, text) for one reader's digest."""
     total = len(stories) + len(updates)
@@ -295,8 +322,22 @@ def render_digest_email(
             f"letter-spacing:1.4px;text-transform:uppercase;color:{MUTED};"
             'padding:20px 0 4px 0;">Cleared your bar</div>'
         )
+        last_domain = None
         for i, event in enumerate(stories):
-            if i:
+            domain = _event_domain(event)
+            new_group = grouped and domain and domain != last_domain
+            if new_group:
+                # Grouped format (iteration 21): a subject heading
+                # opens each subject's stretch; the stories inside
+                # keep their score order.
+                h.append(
+                    f'<div style="font-family:{SANS};font-size:12px;font-weight:700;'
+                    f"letter-spacing:1px;text-transform:uppercase;color:{INK};"
+                    f'padding:{"18px" if i else "12px"} 0 2px 0;">'
+                    f"{_esc(domain)}</div>"
+                )
+                last_domain = domain
+            elif i:
                 h.append(
                     f'<div class="divider" style="border-top:1px solid {BORDER};'
                     'margin:20px 0;font-size:0;line-height:0;">&nbsp;</div>'
@@ -351,11 +392,13 @@ def render_digest_email(
     text_out = _render_text(
         product=product, bar=bar, period_label=period_label,
         stories=stories, updates=updates, digest_url=digest_url,
+        grouped=grouped,
     )
     return subject, html_out, text_out
 
 
-def _render_text(*, product, bar, period_label, stories, updates, digest_url):
+def _render_text(*, product, bar, period_label, stories, updates, digest_url,
+                 grouped=False):
     lines = [product, "=" * len(product), ""]
     lines.append(
         f"Your bar is {score_text(bar)} · {period_label} · "
@@ -365,7 +408,13 @@ def _render_text(*, product, bar, period_label, stories, updates, digest_url):
     if stories:
         lines.append("CLEARED YOUR BAR")
         lines.append("")
+        last_domain = None
         for event in stories:
+            domain = _event_domain(event)
+            if grouped and domain and domain != last_domain:
+                lines.append(domain.upper())
+                lines.append("")
+                last_domain = domain
             _, subject = _subject_line(event)
             if subject:
                 lines.append(subject.upper())

@@ -57,7 +57,7 @@ from datetime import datetime, timezone
 
 from . import config
 from .accounts_io import PROJECT_URL, SupabaseREST, load_published_events, parse_dt, service_key
-from .digest import DigestEvent, UserPreferences, plan_daily_sends, send_digest, should_send_digest
+from .digest import DigestEvent, UserPreferences, plan_daily_sends, send_digest, should_send_digest, styled_stories, watch_word_hits
 from .email_template import primary_link, render_digest_email
 
 FUNCTION_URL = PROJECT_URL + "/functions/v1/digest-mailer"
@@ -158,6 +158,9 @@ def prefs_from_row(row: dict) -> UserPreferences:
         domains=list(row.get("domains") or []),
         cadence=row.get("digest_cadence") or "threshold",
         email_enabled=bool(row.get("email_enabled", True)),
+        digest_length=row.get("digest_length") or "essentials",
+        digest_format=row.get("digest_format") or "list",
+        watch_words=list(row.get("watch_words") or []),
     )
 
 
@@ -233,6 +236,7 @@ def render_email(
         period_label=period_label(prefs, now or datetime.now(timezone.utc)),
         stories=stories,
         updates=updates_for_hits(hits),
+        grouped=prefs.digest_format == "grouped",
     )
 
 
@@ -270,13 +274,18 @@ def plan_run(rest: SupabaseREST, events: list[dict], now: datetime) -> list[dict
         hits = followed_hits(
             follows_by_user.get(prefs.user_id, []), events, prefs.noise_floor
         )
+        # Watch words (iteration 21): a cleared story containing a
+        # word the reader named surfaces beside the followed topics.
+        hits = hits + watch_word_hits(
+            prefs.watch_words, events, prefs.noise_floor
+        )
         due = should_send_digest(prefs, digest_events, last, now) or bool(hits)
         if not due:
             continue
         from .digest import qualifying_events
 
         ready = qualifying_events(digest_events, prefs, last)
-        stories = [by_id[e.id] for e in ready]
+        stories = styled_stories([by_id[e.id] for e in ready], prefs)
         waiting.append((prefs.user_id, last))
         plans[prefs.user_id] = {
             "prefs": prefs, "stories": stories, "hits": hits, "row": row,

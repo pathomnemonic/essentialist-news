@@ -46,6 +46,7 @@
   <script src="js/filters.js" defer></script>
   <script src="js/cards.js" defer></script>
   <script src="js/pro.js" defer></script>
+  <script src="js/personalize.js" defer></script>
   <script src="js/supabase.js" defer></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/account.js" defer></script>
@@ -59,7 +60,7 @@
       <button type="button" class="menu-button" data-menu-toggle
               aria-expanded="false" aria-controls="site-menu"
               aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"></a></p>
       <div class="topbar-controls">
       </div>
     </div>
@@ -78,8 +79,11 @@
 
   <main id="main">
     <h1 class="page-title">Digest</h1>
-    <p class="lede">You are only ever contacted when enough significant
-      stories pile up. No daily fluff, ever.</p>
+    <p class="lede">Your digest arrives on the cadence you choose.
+      Stories that cleared your bar always lead it. If fewer than
+      your minimum cleared, the closest stories below your bar fill
+      the rest, each labeled with its score, never passed off as
+      cleared. No email ever arrives empty.</p>
     <p class="storage-note">These settings are saved on this device,
       and to your account when you are signed in.</p>
 
@@ -93,10 +97,14 @@
           <input type="range" id="noise-floor" min="0" max="10" step="0.5" value="5.5">
         </div>
         <div class="filter-row">
-          <label for="min-stories">Send my digest once at least this many
-            stories clear my bar:</label>
+          <label for="min-stories">Stories per digest:</label>
           <input type="number" id="min-stories" min="1" max="50" step="1" value="5">
         </div>
+        <p class="field-note">On the threshold cadence, this is how
+          many stories must clear your bar before a digest sends. On
+          daily and weekly, it is the size your digest aims for:
+          cleared stories first, then the closest below your bar,
+          labeled with their scores, until it is full.</p>
       </fieldset>
 
       <fieldset>
@@ -107,12 +115,22 @@
         </label>
         <label class="check-row">
           <input type="radio" name="cadence" value="daily">
-          Daily — at most one digest a day, and only when enough clears my bar
+          Daily — a digest every day
         </label>
         <label class="check-row">
           <input type="radio" name="cadence" value="weekly">
-          Weekly — at most one digest a week, and only when enough clears my bar
+          Weekly — a digest every week
         </label>
+        <p class="field-note">Daily means daily and weekly means
+          weekly. Your digest leads with the stories that cleared
+          your bar, counted in the open. If fewer than your minimum
+          cleared, the highest scoring stories that fell short fill
+          the rest under a “Closest to your bar” heading, each
+          labeled below your bar with its score. If nothing cleared
+          at all, the whole digest is those closest stories. The
+          only day no digest sends is a day nothing at all was
+          scored; then the period simply rolls into the next one,
+          so no empty email ever lands in your inbox.</p>
       </fieldset>
 
       <fieldset>
@@ -129,6 +147,28 @@
         <p class="field-note">Your personal RSS link is a private address
           containing a token. Signed in, it appears here with your real
           token; the feed at that address always carries your filters.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>How it reads</legend>
+        <label class="check-row">
+          <input type="radio" name="digest-length" value="essentials" checked>
+          The essentials — the five highest scoring stories
+        </label>
+        <label class="check-row">
+          <input type="radio" name="digest-length" value="everything">
+          Everything that cleared my bar
+        </label>
+        <label class="check-row">
+          <input type="radio" name="digest-format" value="list" checked>
+          One plain list, highest first
+        </label>
+        <label class="check-row">
+          <input type="radio" name="digest-format" value="grouped">
+          Grouped by subject
+        </label>
+        <p class="field-note">Styling changes only how the same
+          stories are laid out, never which stories qualify.</p>
       </fieldset>
 
       <fieldset data-pro-gate="digest-domains">

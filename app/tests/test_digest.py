@@ -64,3 +64,25 @@ def test_daily_send_cap_prioritizes_oldest_waiting():
     ]
     picked = plan_daily_sends(waiting, cap=2)
     assert picked == ["u-never", "u-old"]
+
+
+def test_digest_styling_length_and_watch_words():
+    from src.pipeline.digest import styled_stories, watch_word_hits
+
+    stories = [{"id": str(i)} for i in range(8)]
+    essentials = UserPreferences(user_id="u1", digest_length="essentials")
+    everything = UserPreferences(user_id="u1", digest_length="everything")
+    assert len(styled_stories(stories, essentials)) == 5
+    assert len(styled_stories(stories, everything)) == 8
+
+    events = [
+        {"id": "a", "composite": 7.0, "headline": "A Mars mission launches",
+         "consensus_summary": "Crewed flight"},
+        {"id": "b", "composite": 3.0, "headline": "Mars bars recalled",
+         "consensus_summary": "Chocolate"},
+        {"id": "c", "composite": 8.0, "headline": "Ocean treaty signed",
+         "consensus_summary": "A marsupial was not involved"},
+    ]
+    hits = watch_word_hits(["mars"], events, 5.5)
+    assert [h["event"]["id"] for h in hits] == ["a"]
+    assert hits[0]["follow"]["topic"] == "mars"

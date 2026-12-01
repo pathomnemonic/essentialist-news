@@ -56,10 +56,12 @@ CHECKS = [
     ("/digest.html", ["prefs-form", "rss-link", "noise-floor",
                       "site-menu", "Digest", 'value="daily"',
                       "digest-domains-error", "account.html",
-                      # The honest cadence and storage words
-                      # (iteration 19): no Sunday the sender does
-                      # not keep, no schema name in reader copy.
-                      "at most one digest a week"]),
+                      # The honest cadence and storage words:
+                      # daily means daily, weekly means weekly
+                      # (2026-12-01 cadence refinement), no schema
+                      # name in reader copy.
+                      "a digest every week",
+                      "Closest to your bar"]),
     ("/account.html", ["auth-form", "auth-google", "auth-apple",
                        "account-rss-link", "site-menu",
                        "js/account-page.js"]),
@@ -140,13 +142,15 @@ CHECKS = [
                         "No days in the archive yet."]),
     ("/js/settings.js", ["settings-account-line", "listBars",
                          "exportWeekText", "bar-form", "renderSchemes",
-                         "renderTextSizes",
+                         "renderTextSizes", "renderPersonalization", "subject-bars",
                          "color-schemes"]),
     ("/js/digest.js", ["user_preferences", "digest_cadence",
                        "initialDigestDomains", "digestDomainsError",
                        # No placeholder RSS address offered as a
                        # link while signed out (iteration 19).
-                       "Sign in to see your personal RSS address"]),
+                       "Sign in to see your personal RSS address", "digest_length", "digest_format"]),
+    ("/js/personalize.js", ["PersonalLogic", "watchWordHit",
+                            "orderEvents", "applyOutletControls"]),
     ("/js/pro.js", ["canUse", "applySubfilters", "accountPlan",
                     "stateFromPrefsRow", "prefsRowFromState",
                     "color-schemes", "color_scheme"]),
@@ -155,7 +159,7 @@ CHECKS = [
     ("/js/account-page.js", ["signInOAuth", "signInMagic", "rss_token"]),
     ("/js/supabase.js", ["essentialist-auth", "slow_news"]),
     ("/js/chrome.js", ["data-theme", "data-scheme", "data-menu-toggle", "menu-backdrop",
-                        "data-text-size", "applyTextSize",
+                        "data-text-size", "applyTextSize", "data-density", "applyReadingFont",
                         "EssentialistChrome"]),
     ("/js/bias.js", ["BiasLogic", "primaryRating", "coverage",
                      "faceBiasText", "sourceBiasLabel",
@@ -174,7 +178,7 @@ CHECKS = [
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
     ("/js/intro.js", ["Welcome", "significance score", "Swipe right",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v22", "no-cache"]),
+    ("/sw.js", ["shell-v23", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

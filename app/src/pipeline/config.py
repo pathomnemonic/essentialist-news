@@ -90,7 +90,6 @@ LLM_CALLS_PER_DAY_BUDGET = 200
 LLM_MIN_INTERVAL_SECONDS = 4.0    # pacing between calls
 LLM_MAX_RETRIES = 3               # per provider, exponential backoff
 GEMINI_MODEL = "gemini-3.5-flash-lite"
-GEMINI_TEMPERATURE = 0.0          # deterministic scoring (see llm.py)
 GROQ_MODEL = "openai/gpt-oss-120b"
 
 # --- Scoring guards -----------------------------------------------------------

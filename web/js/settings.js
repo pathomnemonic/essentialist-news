@@ -305,6 +305,271 @@
     });
   }
 
+  // --- Personalization (iteration 21, gap G9) -------------------
+  // One stored object (personalize.js owns its shape and its
+  // parsing) under the config's key. Every control writes the
+  // whole object back. The section is Pro: while locked, its
+  // controls stay disabled and the lock rides the section head
+  // through account.js's gate decoration. Density and font apply
+  // at once through chrome.js, like the text size.
+
+  var PL = window.PersonalLogic;
+
+  function loadPers() {
+    var raw = null;
+    try {
+      raw = localStorage.getItem(cfg.PERSONAL_KEY || "personalization");
+    } catch (e) { /* storage unavailable */ }
+    return PL ? PL.parsePersonalization(raw) : null;
+  }
+
+  function savePers(pers) {
+    try {
+      localStorage.setItem(
+        cfg.PERSONAL_KEY || "personalization", JSON.stringify(pers));
+    } catch (e) { /* the controls re-render from the stored copy */ }
+  }
+
+  function persLocked() {
+    return A ? !A.canUse("personalization") : true;
+  }
+
+  function chipRow(host, values, locked, onChange) {
+    host.textContent = "";
+    values.forEach(function (value) {
+      var chip = document.createElement("button");
+      chip.type = "button";
+      chip.className = "chip chip-active";
+      chip.textContent = value + " \u00D7";
+      chip.disabled = locked;
+      chip.setAttribute("aria-label", "Remove " + value);
+      chip.addEventListener("click", function () {
+        onChange(values.filter(function (v) { return v !== value; }));
+      });
+      host.appendChild(chip);
+    });
+  }
+
+  function addRow(host, label, placeholder, locked, onAdd) {
+    var row = document.createElement("div");
+    row.className = "subfilter-add-row";
+    var input = document.createElement("input");
+    input.type = "text";
+    input.className = "subfilter-input";
+    input.placeholder = placeholder;
+    input.setAttribute("aria-label", label);
+    input.disabled = locked;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filters-button";
+    btn.textContent = "Add";
+    btn.disabled = locked;
+    function submit() {
+      var value = input.value.trim();
+      if (!value) return;
+      onAdd(value);
+      input.value = "";
+    }
+    btn.addEventListener("click", submit);
+    input.addEventListener("keydown", function (e) {
+      if (e.key === "Enter") { e.preventDefault(); submit(); }
+    });
+    row.appendChild(input);
+    row.appendChild(btn);
+    host.appendChild(row);
+  }
+
+  function listEditor(hostId, key, label, placeholder) {
+    var host = el(hostId);
+    if (!host || !PL) return;
+    var pers = loadPers();
+    var locked = persLocked();
+    host.textContent = "";
+    chipRow(host, pers[key], locked, function (next) {
+      var p = loadPers();
+      p[key] = next;
+      savePers(p);
+      renderPersonalization();
+    });
+    addRow(host, label, placeholder, locked, function (value) {
+      var p = loadPers();
+      if (p[key].indexOf(value) === -1) p[key].push(value);
+      savePers(p);
+      renderPersonalization();
+    });
+  }
+
+  function renderSubjectBars() {
+    var host = el("subject-bars");
+    if (!host || !PL) return;
+    var pers = loadPers();
+    var locked = persLocked();
+    host.textContent = "";
+    cfg.DOMAINS.forEach(function (domain) {
+      var row = document.createElement("p");
+      row.className = "settings-line";
+      var has = typeof pers.subjectBars[domain] === "number";
+      var label = document.createElement("label");
+      label.textContent = domain + ": ";
+      var out = document.createElement("output");
+      out.textContent = has
+        ? Number(pers.subjectBars[domain]).toFixed(1)
+        : "your bar";
+      var range = document.createElement("input");
+      range.type = "range";
+      range.min = "0";
+      range.max = "10";
+      range.step = "0.5";
+      range.value = has ? pers.subjectBars[domain] : 5.5;
+      range.disabled = locked;
+      range.setAttribute("aria-label", "Bar for " + domain);
+      range.addEventListener("input", function () {
+        var p = loadPers();
+        p.subjectBars[domain] = parseFloat(range.value);
+        savePers(p);
+        out.textContent = Number(range.value).toFixed(1);
+      });
+      label.appendChild(out);
+      row.appendChild(label);
+      row.appendChild(range);
+      host.appendChild(row);
+    });
+    var reset = el("subject-bars-reset");
+    if (reset) {
+      reset.disabled = locked;
+      reset.onclick = function () {
+        var p = loadPers();
+        p.subjectBars = {};
+        savePers(p);
+        var note = el("subject-bars-note");
+        if (note) note.textContent = "Every subject uses your feed's bar again.";
+        renderPersonalization();
+      };
+    }
+  }
+
+  function renderPinnedSubjects() {
+    var host = el("pinned-subjects");
+    if (!host || !PL) return;
+    var pers = loadPers();
+    var locked = persLocked();
+    host.textContent = "";
+    cfg.DOMAINS.forEach(function (domain) {
+      var chip = document.createElement("button");
+      chip.type = "button";
+      var pinned = pers.pinnedSubjects.indexOf(domain) !== -1;
+      chip.className = "chip" + (pinned ? " chip-active" : "");
+      chip.textContent = pinned
+        ? domain + " \u00B7 " + (pers.pinnedSubjects.indexOf(domain) + 1)
+        : domain;
+      chip.disabled = locked;
+      chip.setAttribute("aria-pressed", pinned ? "true" : "false");
+      chip.addEventListener("click", function () {
+        var p = loadPers();
+        var i = p.pinnedSubjects.indexOf(domain);
+        if (i === -1) p.pinnedSubjects.push(domain);
+        else p.pinnedSubjects.splice(i, 1);
+        savePers(p);
+        renderPersonalization();
+      });
+      host.appendChild(chip);
+    });
+  }
+
+  function renderChoiceList(hostId, options, current, locked, onPick) {
+    var host = el(hostId);
+    if (!host) return;
+    host.textContent = "";
+    options.forEach(function (option) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "scheme-option" +
+        (option.id === current ? " is-selected" : "");
+      btn.setAttribute("role", "radio");
+      btn.setAttribute("aria-checked", option.id === current ? "true" : "false");
+      btn.disabled = locked;
+      btn.appendChild(document.createTextNode(option.name));
+      btn.addEventListener("click", function () { onPick(option.id); });
+      host.appendChild(btn);
+    });
+  }
+
+  function renderPersonalization() {
+    if (!PL) return;
+    var pers = loadPers();
+    var locked = persLocked();
+    var chrome = window.EssentialistChrome;
+    renderSubjectBars();
+    listEditor("watch-words", "watchWords", "Watch word", "A word or phrase");
+    var outlets = el("outlet-controls");
+    if (outlets) {
+      outlets.textContent = "";
+      var muteHost = document.createElement("div");
+      var boostHost = document.createElement("div");
+      outlets.appendChild(muteHost);
+      outlets.appendChild(boostHost);
+      // Two editors share one host; render each into its own div.
+      renderOutletEditor(muteHost, "mutedOutlets", "Muted outlet", "Outlet to mute");
+      renderOutletEditor(boostHost, "boostedOutlets", "Boosted outlet", "Outlet to boost");
+    }
+    renderPinnedSubjects();
+    renderChoiceList("density-list", cfg.DENSITIES || [],
+      chrome ? chrome.currentDensity() : pers.density, locked,
+      function (id) {
+        var p = loadPers();
+        p.density = id;
+        savePers(p);
+        if (chrome) chrome.applyDensity(id);
+        var note = el("density-note");
+        if (note) note.textContent = "Density: " + id + ".";
+        renderPersonalization();
+      });
+    renderChoiceList("font-list", cfg.READING_FONTS || [],
+      chrome ? chrome.currentReadingFont() : pers.readingFont, locked,
+      function (id) {
+        var p = loadPers();
+        p.readingFont = id;
+        savePers(p);
+        if (chrome) chrome.applyReadingFont(id);
+        var note = el("font-note");
+        if (note) note.textContent = "Reading font: " + id + ".";
+        renderPersonalization();
+      });
+    var toggle = el("front-page-toggle");
+    if (toggle) {
+      toggle.checked = pers.frontPage === true;
+      toggle.disabled = locked;
+      toggle.onchange = function () {
+        var p = loadPers();
+        p.frontPage = toggle.checked;
+        savePers(p);
+        var note = el("front-page-note");
+        if (note) {
+          note.textContent = toggle.checked
+            ? "Your front page is on."
+            : "Your front page is off.";
+        }
+      };
+    }
+  }
+
+  function renderOutletEditor(host, key, label, placeholder) {
+    var pers = loadPers();
+    var locked = persLocked();
+    chipRow(host, pers[key], locked, function (next) {
+      var p = loadPers();
+      p[key] = next;
+      savePers(p);
+      renderPersonalization();
+    });
+    addRow(host, label, placeholder, locked, function (value) {
+      var p = loadPers();
+      if (p[key].indexOf(value) === -1) p[key].push(value);
+      savePers(p);
+      renderPersonalization();
+    });
+  }
+
   function init() {
     renderAccountLine();
     renderSavedLine();
@@ -313,12 +578,14 @@
     initExport();
     renderSchemes();
     renderTextSizes();
+    renderPersonalization();
     document.addEventListener("essentialist-state-changed", function () {
       renderAccountLine();
       renderSavedLine();
       renderBars();
       renderSchemes();
       renderTextSizes();
+      renderPersonalization();
     });
   }
 

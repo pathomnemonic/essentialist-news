@@ -149,3 +149,27 @@ def test_escaping_keeps_data_inert():
     _, html, _ = _render([_event(headline='A <script>alert(1)</script> "title"')])
     assert "<script>alert(1)</script>" not in html
     assert "&lt;script&gt;" in html
+
+
+def test_grouped_format_headings_by_subject():
+    stories = [
+        {"headline": "World story", "composite": 8.0,
+         "domains": ["World"], "consensus_summary": "s",
+         "links": [{"source": "Reuters", "url": "https://x", "tier": 1}]},
+        {"headline": "Science story", "composite": 7.0,
+         "domains": ["Science"], "consensus_summary": "s",
+         "links": [{"source": "AP", "url": "https://y", "tier": 1}]},
+        {"headline": "Second world story", "composite": 6.0,
+         "domains": ["World"], "consensus_summary": "s",
+         "links": [{"source": "AP", "url": "https://z", "tier": 1}]},
+    ]
+    _, html, text = render_digest_email(
+        product="Essentialist News", bar=5.5, period_label="today",
+        stories=stories, updates=[], grouped=True)
+    assert html.count(">World<") >= 1
+    assert html.count(">Science<") >= 1
+    assert "WORLD" in text and "SCIENCE" in text
+    _, html2, _ = render_digest_email(
+        product="Essentialist News", bar=5.5, period_label="today",
+        stories=stories, updates=[], grouped=False)
+    assert ">Science<" not in html2

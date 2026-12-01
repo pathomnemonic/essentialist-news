@@ -143,18 +143,11 @@ Return ONLY a JSON object with exactly these keys:
 def build_batch_scoring_prompt(payloads: list[dict]) -> str:
     """The batch form of the scoring prompt: several events, one response.
 
-    V2 design (2026-12-01), rebuilt after the v1 batches of 10 and 5
-    failed their fidelity A/B (mean composite drift 0.80 and 1.11
-    against single calls). The failure mode was cross event anchoring:
-    events in one long prompt were scored against each other instead
-    of against the rubric. So each event below is a self contained
-    block carrying the FULL rubric text again, its own evidence, and
-    an explicit instruction to judge it against the rubric anchors
-    alone, never against its neighbours. Batches are small
-    (config.BATCH_SIZE) so no block sits far from its rubric. The per
-    event result contract is identical to build_scoring_prompt; the
-    model returns {"results": [...]} with one result object per
-    event, in order, and every object is validated by the same
+    Same rubric text and the same per event result contract as
+    build_scoring_prompt (owner's scale plan, 2026-11-30: batching must
+    not change what is asked, only how many events ride one call). The
+    model returns {"results": [...]} with one result object per event,
+    in the order given; every object is then validated by the same
     validate_result as a single call, so a malformed entry fails that
     event alone, never the batch.
     """
@@ -171,27 +164,17 @@ def build_batch_scoring_prompt(payloads: list[dict]) -> str:
         )
         body = (payload.get("extracted_text") or "")[:8000]
         blocks.append(
-            f"===== EVENT {idx} OF {len(payloads)} — score this event "
-            f"by the rubric printed in this block, on this block's "
-            f"evidence alone =====\n\n"
-            f"{RUBRIC_TEXT}\n"
-            f"EVENT {idx} CLUSTER — {cluster.source_count} independent "
-            f"outlet(s):\n{coverage}\n\n"
-            f"FULL TEXT OF THE BEST SOURCE FOR EVENT {idx} (may be "
-            f"empty):\n{body}\n\n"
-            f"For EVENT {idx}: name the closest rubric anchor above "
-            f"and below for each axis before assigning its numbers, "
-            f"exactly as the rubric's anchor-first rule requires. Do "
-            f"not compare EVENT {idx} with any other event in this "
-            f"request, and do not let any other event's importance "
-            f"raise or lower EVENT {idx}'s scores. The rubric's base "
-            f"rates apply to EVENT {idx} on its own."
+            f"EVENT {idx} OF {len(payloads)} — {cluster.source_count} "
+            f"independent outlet(s):\n{coverage}\n\n"
+            f"FULL TEXT OF THE BEST SOURCE FOR EVENT {idx} (may be empty):\n{body}"
         )
     events = "\n\n".join(blocks)
     return f"""You are the scoring and synthesis engine for a slow news service.
 Its promise: surface only events that will still matter in a year.
 
-You are scoring {len(payloads)} separate events in this one response. Each event is presented as its own self contained block with the full rubric repeated inside it. Score every event strictly on the evidence and rubric inside its own block, as if it were the only event in the request.
+{RUBRIC_TEXT}
+
+You are scoring {len(payloads)} separate events in this one response. Score each event on its own evidence alone; do not let one event's importance bleed into another's scores.
 
 OPEN STORY ARCS (for each event, suggest a match only if that event is a development in one):
 {arcs}

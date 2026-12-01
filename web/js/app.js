@@ -130,6 +130,53 @@
     if (sessionSeenIds.indexOf(id) !== -1) return;
     sessionSeenIds = F.mergeSeenIds(sessionSeenIds, [id]);
     saveSeenState();
+    noteRead(id);
+  }
+
+  // Personalization (iteration 21, gap G9): the reader's settings
+  // object, parsed by personalize.js from its device store. The
+  // feed applies it only for Pro readers (the roadmap's basis);
+  // free readers' stored settings simply wait, the way a locked
+  // color scheme's choice waits.
+  function personalization() {
+    if (!window.PersonalLogic) return null;
+    if (!window.EssentialistAccount ||
+        !window.EssentialistAccount.canUse("personalization")) {
+      return null;
+    }
+    var raw = null;
+    try {
+      raw = localStorage.getItem(cfg.PERSONAL_KEY || "personalization");
+    } catch (e) { /* storage unavailable */ }
+    return window.PersonalLogic.parsePersonalization(raw);
+  }
+
+  function readCounts() {
+    try {
+      return JSON.parse(
+        localStorage.getItem(cfg.READ_COUNTS_KEY || "subject_read_counts") ||
+        "{}") || {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  // One more story read in its subject, counted on this device:
+  // the personal front page's only input.
+  function noteRead(id) {
+    var ev = null;
+    (state.events || []).forEach(function (e) {
+      if (e.id === id) ev = e;
+    });
+    var domain = ev && ev.domains ? ev.domains[0] : null;
+    if (!domain) return;
+    var counts = readCounts();
+    counts[domain] = (counts[domain] || 0) + 1;
+    try {
+      localStorage.setItem(
+        cfg.READ_COUNTS_KEY || "subject_read_counts",
+        JSON.stringify(counts));
+    } catch (e) { /* storage unavailable: the front page just weighs less */ }
   }
 
   // --- Reading view state -------------------------------------------------
@@ -460,6 +507,51 @@
       render();
     });
 
+    // Layout (iteration 21, owner addition): the density choice
+    // sits in the Filters sheet itself, where a reader looks for
+    // it, visible to everyone and locked for Free under the
+    // personalization gate, the sheet's own decoration carrying
+    // the lock. Choosing writes the reader's personalization
+    // object and applies at once through chrome.js; the same
+    // choice lives in Settings under Personalization.
+    var densityRadios = document.querySelectorAll('input[name="density"]');
+    function syncDensityControl() {
+      var pers = window.PersonalLogic
+        ? window.PersonalLogic.parsePersonalization((function () {
+            try {
+              return localStorage.getItem(cfg.PERSONAL_KEY || "personalization");
+            } catch (e) { return null; }
+          })())
+        : null;
+      var locked = !window.EssentialistAccount ||
+        !window.EssentialistAccount.canUse("personalization");
+      densityRadios.forEach(function (radio) {
+        radio.checked = pers ? radio.value === pers.density : radio.value === "standard";
+        radio.disabled = locked;
+      });
+    }
+    densityRadios.forEach(function (radio) {
+      radio.addEventListener("change", function () {
+        if (!window.PersonalLogic) return;
+        var raw = null;
+        try {
+          raw = localStorage.getItem(cfg.PERSONAL_KEY || "personalization");
+        } catch (e) { /* storage unavailable */ }
+        var pers = window.PersonalLogic.parsePersonalization(raw);
+        pers.density = radio.value;
+        try {
+          localStorage.setItem(
+            cfg.PERSONAL_KEY || "personalization", JSON.stringify(pers));
+        } catch (e) { /* the attribute below still applies it here */ }
+        if (window.EssentialistChrome) {
+          window.EssentialistChrome.applyDensity(radio.value);
+        }
+        syncDensityControl();
+      });
+    });
+    syncDensityControl();
+    document.addEventListener("essentialist-state-changed", syncDensityControl);
+
     document
       .querySelectorAll('input[name="timeframe"]')
       .forEach(function (radio) {
@@ -579,6 +671,14 @@
     // view (Filters.subjectCriteria). The bar and the window stay
     // the reader's own.
     if (state.subject) criteria = F.subjectCriteria(criteria, state.subject);
+    // Per subject bars (iteration 21): the reader's own bar per
+    // subject rides the criteria, and filters.js judges each
+    // event against its subject's bar. Pro only, through the
+    // personalization gate, like the subfilters below.
+    var pers = personalization();
+    if (pers && Object.keys(pers.subjectBars).length) {
+      criteria.subjectBars = pers.subjectBars;
+    }
     return criteria;
   }
 
@@ -1051,6 +1151,20 @@
     if (window.EssentialistAccount) {
       visible = window.EssentialistAccount.applyFeedFilters(visible);
     }
+    // Outlet controls and subject ordering (iteration 21): a
+    // muted outlet's led stories leave the view, and the visible
+    // list is grouped by the reader's pinned subjects and, when
+    // the personal front page is on, by their own read weights.
+    // Inside a subject view there is one subject, so the ordering
+    // has nothing to group and is skipped.
+    var persNow = personalization();
+    if (persNow && window.PersonalLogic) {
+      visible = window.PersonalLogic.applyOutletControls(visible, persNow);
+      if (!state.subject) {
+        visible = window.PersonalLogic.orderEvents(
+          visible, persNow, readCounts());
+      }
+    }
     // The below your bar count (iteration 13, owner ruling):
     // only stories inside this view's own criteria, the saved
     // bar (never the reveal's lowered floor), and not stories
@@ -1081,7 +1195,8 @@
           pool,
           Object.assign({}, criteria, { floorOverride: 0 })
         ).filter(function (ev) {
-          return ev.composite < barFloorNow && !visibleIds[ev.id];
+          return ev.composite < F.floorForEvent(criteria, ev) &&
+            !visibleIds[ev.id];
         }),
         state.sort
       );
@@ -1166,7 +1281,7 @@
     // the completion block's volume line, never here.
     var barFloor = F.effectiveFloor(criteria);
     var atBar = visible.filter(function (ev) {
-      return ev.composite >= barFloor;
+      return ev.composite >= F.floorForEvent(criteria, ev);
     });
     var minutes = F.readingMinutes(atBar);
     status.textContent = F.statusLine(

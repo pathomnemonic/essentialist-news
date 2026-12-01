@@ -47,6 +47,7 @@
   <script src="js/cards.js" defer></script>
   <script src="js/bias.js" defer></script>
   <script src="js/pro.js" defer></script>
+  <script src="js/personalize.js" defer></script>
   <script src="js/supabase.js" defer></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/account.js" defer></script>
@@ -60,7 +61,7 @@
       <button type="button" class="menu-button" data-menu-toggle
               aria-expanded="false" aria-controls="site-menu"
               aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"></a></p>
       <div class="topbar-controls">
         <button type="button" id="filter-toggle" class="filters-button"
                 aria-expanded="false" aria-controls="filter-controls"
@@ -138,6 +139,15 @@
           <label><input type="radio" name="bias" value="right"> Right</label>
         </div>
         <p class="filter-note">Stories are matched by the outlet that leads their coverage, rated by our own panel. Stories whose lead outlet is not rated yet are left out while a band is chosen.</p>
+      </fieldset>
+      <fieldset class="filter-row" data-pro-gate="personalization">
+        <legend>Layout</legend>
+        <div class="segmented" role="radiogroup" aria-label="Layout density" id="density-control">
+          <label><input type="radio" name="density" value="compact"> Compact</label>
+          <label><input type="radio" name="density" value="standard" checked> Standard</label>
+          <label><input type="radio" name="density" value="roomy"> Roomy</label>
+        </div>
+        <p class="filter-note">How much room each story gets in the list. The same choice lives in Settings, under Personalization.</p>
       </fieldset>
       <div id="pro-subfilters" class="filter-row"></div>
       <p class="filter-legend">Items marked Pro are part of the paid tier. Everything else is free.</p>

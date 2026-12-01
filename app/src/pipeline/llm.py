@@ -187,15 +187,7 @@ class GeminiProvider:
             url,
             {
                 "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {
-                    "responseMimeType": "application/json",
-                    # Temperature 0 (2026-12-01): scoring is a judgment
-                    # the reader's filter depends on; sampling variance
-                    # between identical calls is pure noise in that
-                    # judgment, and the batch fidelity A/B is only
-                    # meaningful against a deterministic single call.
-                    "temperature": config.GEMINI_TEMPERATURE,
-                },
+                "generationConfig": {"responseMimeType": "application/json"},
             },
             {},
         )

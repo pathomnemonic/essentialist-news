@@ -79,10 +79,29 @@
     return true;
   }
 
-  function filterEvents(events, criteria) {
+  // Per subject bars (iteration 21, gap G9): criteria.subjectBars
+  // maps a domain to the reader's own bar for that subject, and an
+  // event is judged against its first domain's bar when one is
+  // set, the view's floor otherwise. The end of feed reveal
+  // (floorOverride) still wins outright: it is a deliberate, view
+  // only lowering of every floor at once, the reader's bars
+  // included, and it never rewrites any stored bar.
+  function floorForEvent(criteria, ev) {
     var floor = effectiveFloor(criteria);
+    if (criteria && typeof criteria.floorOverride === "number") return floor;
+    var bars = criteria ? criteria.subjectBars : null;
+    var domain = ev && ev.domains ? ev.domains[0] : null;
+    if (bars && domain && typeof bars[domain] === "number") {
+      return criteria.timeframe === "major"
+        ? Math.max(bars[domain], MAJOR_FLOOR)
+        : bars[domain];
+    }
+    return floor;
+  }
+
+  function filterEvents(events, criteria) {
     return events.filter(function (ev) {
-      if (ev.composite < floor) return false;
+      if (ev.composite < floorForEvent(criteria, ev)) return false;
       return inScope(ev, criteria);
     });
   }
@@ -91,9 +110,8 @@
   // timeframe) but under its score floor. The completion block quotes
   // this number: the stories that happened and did not need the reader.
   function belowBarCount(events, criteria) {
-    var floor = effectiveFloor(criteria);
     return events.filter(function (ev) {
-      return ev.composite < floor && inScope(ev, criteria);
+      return ev.composite < floorForEvent(criteria, ev) && inScope(ev, criteria);
     }).length;
   }
 
@@ -845,10 +863,10 @@
   // the status row. The control's closed label is plain at the
   // defaults and marked when the reader's view differs from them,
   // so a non default view is never invisible: "Filters" at the
-  // defaults, "Filters · set" otherwise. Words, not a dot: the app
-  // already carries one unexplained dot in the masthead, and a
-  // second could read as a live or unread signal; a suffix says
-  // what it means. view is the app state (minScore, the explicit
+  // defaults, "Filters · set" otherwise. Words, not a dot: a dot
+  // could read as a live or unread signal (the masthead's own
+  // unexplained dot was removed for exactly that reason,
+  // iteration 21); a suffix says what it means. view is the app state (minScore, the explicit
   // included domain list, timeframe); defaults is
   // { minScore, timeframe, domainTotal }.
   function filtersDiffer(view, defaults) {
@@ -1168,6 +1186,7 @@
   var Filters = {
     filterEvents: filterEvents,
     effectiveFloor: effectiveFloor,
+    floorForEvent: floorForEvent,
     belowBarCount: belowBarCount,
     scopeCount: scopeCount,
     bandBelow: bandBelow,
