@@ -19,10 +19,14 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/account.css">
   <script src="js/config.js"></script>
   <script src="js/filters.js"></script>
   <script src="js/cards.js"></script>
+  <script src="js/pro.js"></script>
+  <script src="js/supabase.js"></script>
   <script src="js/chrome.js" defer></script>
+  <script src="js/account.js" defer></script>
   <script src="js/archive.js" defer></script>
   <script src="js/intro.js" defer></script>
 </head>
@@ -35,7 +39,6 @@
               aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
       <div class="topbar-controls">
-        <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
       </div>
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
@@ -44,7 +47,10 @@
       <a href="about.html">Scoring</a>
       <a href="settings.html">Settings</a>
       <a href="saved.html">Saved</a>
+      <a href="digest.html">Digest</a>
+      <a href="account.html">Account</a>
       <button type="button" class="site-menu-item" data-intro-open>Introduction</button>
+      <button type="button" class="site-menu-item theme-menu-item" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg><span data-theme-label>Dark mode</span></button>
     </nav>
   </header>
 
@@ -52,6 +58,13 @@
     <h1 class="page-title">Archive</h1>
     <p class="lede">Every past digest, by date. Public: read without
       signing up.</p>
+    <p class="settings-note">The whole archive is open to everyone,
+      for as far back as it goes.</p>
+    <div class="archive-search">
+      <label class="field-label" for="archive-search-input">Search the archive</label>
+      <input type="search" id="archive-search-input" class="account-input"
+             placeholder="Search headlines and summaries">
+    </div>
     <ul id="archive-list" class="archive-list"></ul>
     <section id="archive-day" aria-live="polite"></section>
   </main>

@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-09",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-98",
+   "headline": "Zoo breeds an endangered tortoise for the first time",
+   "consensus_summary": "A zoo bred one of the world's rarest tortoises for the first time in captivity, hatching three young from a pair assembled a decade ago.",
+   "summary_long": "A zoo bred one of the world's rarest tortoises for the first time in captivity. Three young hatched from a pair assembled a decade ago, which is the timescale tortoise breeding works on: the animals mature slowly, court reluctantly, and incubate for months. The species survives in the wild in one valley, threatened by collection and habitat loss, so a captive population that actually breeds is an insurance policy rather than a display. The young will not breed for twenty years, which is the other timescale everyone involved has accepted.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 3.5,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC News",
+    "Science"
+   ],
+   "links": [
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/tortoise-bbc",
+     "title": "Zoo breeds an endangered tortoise for the first time",
+     "tier": 2
+    },
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/tortoise-science",
+     "title": "Zoo breeds an endangered tortoise for the first time",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/tortoise-bbc",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-09T18:00:00Z",
+     "scale": 2.5,
+     "permanence": 3.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-08-09T18:00:00Z"
+  }
+ ]
+}

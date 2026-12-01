@@ -1,0 +1,76 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-27",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-06",
+   "headline": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+   "consensus_summary": "The Phase III trial met its primary endpoint, confirming a clinically meaningful slowing of decline, and the sponsor said it will file for approval in the US and Europe this year.",
+   "summary_long": "The Phase III trial met its primary endpoint, confirming a clinically meaningful slowing of decline, and the sponsor said it will file for approval in the US and Europe this year. The result matters because earlier drugs in this class won approval on biomarker changes with disputed clinical effect; this trial measured the clinical outcome directly, in a large group, over eighteen months. Medical press reports a 31 percent slowing while the company's release says 35 percent, using a different analysis population; both come from the same data. Approval is not assured, and regulators will weigh the benefit against the class's known risks, including brain swelling in a minority of patients.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Medical press reports a 31 percent slowing; the company's release says 35 percent, using a different analysis population."
+    }
+   ],
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5,
+   "pre_score": 6.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Reuters",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-phase3-stat",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/alz-phase3-reuters",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 2
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/alz-phase3-nature",
+     "title": "Phase III readout confirms Alzheimer's drug benefit; approval filing next",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/alz-phase3-stat",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-25T23:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
+    },
+    {
+     "at": "2026-11-27T23:00:00Z",
+     "scale": 6.5,
+     "permanence": 6.5,
+     "composite": 6.5
+    }
+   ],
+   "event_date": "2026-11-27T23:00:00Z"
+  }
+ ]
+}

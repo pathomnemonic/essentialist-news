@@ -21,8 +21,15 @@
   //             timeframe:'24h'|'7d'|'30d'|'major'|'all', now:number (ms epoch) }
 
   // The effective score floor for a view: the major view never drops
-  // below MAJOR_FLOOR, whatever the slider says.
+  // below MAJOR_FLOOR, whatever the slider says. A floorOverride
+  // (iteration 13) replaces the result outright: it is how the end
+  // of feed reveal lowers the floor for this one view without
+  // touching the reader's bar, which lives in criteria.minScore and
+  // in the stored view and is never rewritten by the reveal.
   function effectiveFloor(criteria) {
+    if (criteria && typeof criteria.floorOverride === "number") {
+      return Math.max(0, criteria.floorOverride);
+    }
     return criteria.timeframe === "major"
       ? Math.max(criteria.minScore, MAJOR_FLOOR)
       : criteria.minScore;
@@ -81,6 +88,56 @@
     return events.filter(function (ev) {
       return inScope(ev, criteria);
     }).length;
+  }
+
+  // --- One level below (iteration 13) --------------------------------
+  //
+  // The end of feed reveal (owner ruling, 2026-11-30): a button at
+  // the end of the articles offers the next band of stories below
+  // the reader's bar. One level is one score point: the band runs
+  // from one point under the view's current floor up to that floor,
+  // so a bar of 7.0 offers the stories scored 6.0 to 6.9. Each press
+  // lowers the view's floor by one more point (the app passes the
+  // lowered floor back as criteria.floorOverride); the reader's
+  // saved bar is never touched. The button exists only when the
+  // band actually holds stories inside the view's other criteria
+  // (timeframe, domains, subject: all of inScope).
+
+  // The band the next press would reveal: { lo, hi, count } over
+  // the events in scope, or null when there is nothing below (the
+  // floor already stands at the bottom of the scale, or the band
+  // is empty in this view).
+  function bandBelow(events, criteria) {
+    var floor = effectiveFloor(criteria);
+    if (!(floor > 0)) return null;
+    var lo = Math.max(0, floor - 1);
+    var count = 0;
+    (events || []).forEach(function (ev) {
+      if (ev.composite >= lo && ev.composite < floor && inScope(ev, criteria))
+        count += 1;
+    });
+    if (count === 0) return null;
+    return { lo: lo, hi: floor, count: count };
+  }
+
+  // The floor after one more level down: one point lower than the
+  // view's current floor, never below zero.
+  function loweredFloor(criteria) {
+    return Math.max(0, effectiveFloor(criteria) - 1);
+  }
+
+  // The reveal button's words: what pressing it will show, named
+  // plainly. Scores carry one decimal, so a band from 6.0 up to
+  // (but not including) 7.0 reads "6.0 to 6.9"; a band down to the
+  // bottom of the scale reads the same way ("0.0 to 0.4").
+  function revealLabel(band) {
+    if (!band) return null;
+    return (
+      "Show stories scored " +
+      band.lo.toFixed(1) +
+      " to " +
+      (band.hi - 0.1).toFixed(1)
+    );
   }
 
   // Which silence an empty view is. Two different things can leave a
@@ -188,16 +245,36 @@
   // own the wording so the tests can pin it word for word.
 
   // The feed's status line: how many stories cleared the reader's
-  // bar, and the reading time they add up to. Since iteration 12
-  // this line is the feed's only line under the header, and it is
-  // worded on the owner's pattern (2026-11-30): "5 stories cleared
-  // your bar this week · about 10 minutes of reading." Past tense:
-  // the run has happened; the stories are what it left standing.
-  function statusLine(count, minutes, windowWord) {
-    var line =
-      count +
-      (count === 1 ? " story cleared" : " stories cleared") +
-      " your bar";
+  // bar, out of all the stories the run read inside this window,
+  // and the reading time the cleared ones add up to. Since
+  // iteration 12 this line is the feed's only line under the
+  // header, worded on the owner's pattern: "6 stories cleared your
+  // bar this week · about a minute of reading." Iteration 13 puts
+  // the filtered volume in the line (owner ruling, 2026-11-30):
+  // "6 out of 1,560 stories cleared your bar this week · about a
+  // minute of reading." The denominator is the individual stories
+  // read that clustered into the events inside the window
+  // (windowStoryTotal), never the event count: a small cleared
+  // count against a large denominator reads as the strong
+  // filtering it is. When the total is not a number the events can
+  // honestly produce, the line falls back to the plain form rather
+  // than inventing a denominator. Past tense: the run has
+  // happened; the stories are what it left standing.
+  function statusLine(count, minutes, windowWord, total) {
+    var line;
+    if (typeof total === "number" && isFinite(total)) {
+      line =
+        count +
+        " out of " +
+        formatCount(total) +
+        (total === 1 ? " story" : " stories") +
+        " cleared your bar";
+    } else {
+      line =
+        count +
+        (count === 1 ? " story cleared" : " stories cleared") +
+        " your bar";
+    }
     if (windowWord) line += " " + windowWord;
     if (minutes > 0) {
       line +=
@@ -208,6 +285,32 @@
       line += ".";
     }
     return line;
+  }
+
+  // The denominator of the status line: the individual stories
+  // read that clustered into the events inside this view's scope
+  // (its timeframe, domains, and subject; never its bar, never the
+  // reader's dismissals: the volume the filter worked on, not what
+  // survived it). Each event carries its count as item_count, the
+  // articles behind its one card. The total is honest or absent:
+  // if any event in scope does not carry a count, the window's
+  // true total is not knowable from the data, and this returns
+  // null so the status line falls back to its plain form instead
+  // of printing a padded or partial number.
+  function windowStoryTotal(events, criteria) {
+    var total = 0;
+    var any = false;
+    var complete = true;
+    (events || []).forEach(function (ev) {
+      if (!inScope(ev, criteria)) return;
+      if (typeof ev.item_count === "number" && isFinite(ev.item_count)) {
+        total += ev.item_count;
+        any = true;
+      } else {
+        complete = false;
+      }
+    });
+    return any && complete ? total : null;
   }
 
   // The status line's window word, on the owner's pattern: the
@@ -305,6 +408,47 @@
       if (b.composite !== a.composite) return b.composite - a.composite;
       return Date.parse(b.event_date) - Date.parse(a.event_date);
     });
+  }
+
+  // The reader's chosen order (iteration 13, owner ruling): by
+  // significance or by time, each way up or down, applied across
+  // the whole selected window. The default is significance, high
+  // to low. Unknown values fall back to the default, so a stored
+  // view from any shape sorts sanely. Ties break by time, newest
+  // first, except in the time orders themselves.
+  var SORT_NAMES = {
+    "significance-desc": true,
+    "significance-asc": true,
+    "time-desc": true,
+    "time-asc": true,
+  };
+  var DEFAULT_SORT = "significance-desc";
+
+  function sortEvents(events, sort) {
+    var byTimeDesc = function (a, b) {
+      return Date.parse(b.event_date) - Date.parse(a.event_date);
+    };
+    var list = events.slice();
+    switch (SORT_NAMES[sort] ? sort : DEFAULT_SORT) {
+      case "significance-asc":
+        list.sort(function (a, b) {
+          return a.composite - b.composite || byTimeDesc(a, b);
+        });
+        break;
+      case "time-desc":
+        list.sort(byTimeDesc);
+        break;
+      case "time-asc":
+        list.sort(function (a, b) {
+          return -byTimeDesc(a, b);
+        });
+        break;
+      default:
+        list.sort(function (a, b) {
+          return b.composite - a.composite || byTimeDesc(a, b);
+        });
+    }
+    return list;
   }
 
   // Oldest first (timeline order for "Previously on this story").
@@ -485,6 +629,7 @@
       minScore: defaults.minScore,
       domains: all,
       timeframe: defaults.timeframe,
+      sort: DEFAULT_SORT,
     };
     if (!view || typeof view !== "object") return out;
     if (typeof view.minScore === "number" && isFinite(view.minScore)) {
@@ -501,6 +646,8 @@
     }
     if (typeof view.timeframe === "string" && TIMEFRAME_NAMES[view.timeframe])
       out.timeframe = view.timeframe;
+    if (typeof view.sort === "string" && SORT_NAMES[view.sort])
+      out.sort = view.sort;
     return out;
   }
 
@@ -544,7 +691,7 @@
     "7d": "Last 7 days",
     "30d": "Last 30 days",
     major: "All-time major (sets your bar to 8.0)",
-    all: "All time",
+    all: "Everything so far",
   };
 
   // Shorter words for the one line summary of a view, so the line
@@ -555,7 +702,7 @@
     "7d": "7 days",
     "30d": "30 days",
     major: "Major events",
-    all: "All time",
+    all: "Everything so far",
   };
 
   // Domain chip state. The chips are checkboxes over the full domain
@@ -943,6 +1090,9 @@
     effectiveFloor: effectiveFloor,
     belowBarCount: belowBarCount,
     scopeCount: scopeCount,
+    bandBelow: bandBelow,
+    loweredFloor: loweredFloor,
+    revealLabel: revealLabel,
     silenceKind: silenceKind,
     SILENCE_TITLES: SILENCE_TITLES,
     quietDayTitle: quietDayTitle,
@@ -950,6 +1100,7 @@
     noMatchesCause: noMatchesCause,
     statusLine: statusLine,
     statusWindowWord: statusWindowWord,
+    windowStoryTotal: windowStoryTotal,
     completionLine: completionLine,
     completionRunLine: completionRunLine,
     noMatchesBelowLine: noMatchesBelowLine,
@@ -962,6 +1113,8 @@
     toggleDomain: toggleDomain,
     criteriaDomains: criteriaDomains,
     sortForFeed: sortForFeed,
+    sortEvents: sortEvents,
+    DEFAULT_SORT: DEFAULT_SORT,
     sortForTimeline: sortForTimeline,
     arcEvents: arcEvents,
     groupByDate: groupByDate,

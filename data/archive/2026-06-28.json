@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-06-28",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-45",
+   "headline": "University consortium releases an open archive of historical newspapers",
+   "consensus_summary": "A consortium of universities released a searchable open archive of historical newspapers spanning two centuries, digitized from collections that were previously available only on microfilm.",
+   "summary_long": "A consortium of universities released a searchable open archive of historical newspapers spanning two centuries. The pages were digitized from microfilm collections held by dozens of libraries, then indexed so names, places, and advertisements can be searched rather than only read. Historians get a source that used to require travel; everyone else gets the small print of ordinary life, which is often the part formal records leave out. The consortium says local titles from smaller towns are the next tranche, since metropolitan papers dominate what has been digitized so far.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 3.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/newspaper-archive",
+     "title": "University consortium releases an open archive of historical newspapers",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/newspaper-npr",
+     "title": "University consortium releases an open archive of historical newspapers",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/newspaper-archive",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-28T11:00:00Z",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-06-28T11:00:00Z"
+  }
+ ]
+}

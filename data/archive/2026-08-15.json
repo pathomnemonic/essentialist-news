@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-15",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-86",
+   "headline": "New dengue vaccine shows strong results in adolescents",
+   "consensus_summary": "A new dengue vaccine showed strong protection in a trial of adolescents in endemic countries, where the mosquito borne disease hospitalizes hundreds of thousands each year.",
+   "summary_long": "A new dengue vaccine showed strong protection in a trial of adolescents in endemic countries. Dengue has resisted vaccine makers for decades because its four strains interact dangerously: a vaccine that protects unevenly can make a later infection worse, which ended earlier candidates. This one was tested where the disease circulates, in the age group that fills hospitals, and protection held across the strains present. Regulators in endemic countries are expected to move first, and supply, priced for public programmes rather than travelers, is the constraint everyone names.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "STAT"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/dengue-vaccine-nature",
+     "title": "New dengue vaccine shows strong results in adolescents",
+     "tier": 1
+    },
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/dengue-vaccine-stat",
+     "title": "New dengue vaccine shows strong results in adolescents",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/dengue-vaccine-nature",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-15T15:00:00Z",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-08-15T15:00:00Z"
+  }
+ ]
+}

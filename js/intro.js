@@ -1,17 +1,24 @@
-// The introduction (iteration 12, owner direction 2026-11-30): a
-// first run opens here, on a zen screen, before the feed. The word
-// Welcome arrives slowly; a short spiel says what the app is; then
-// a hands on tutorial on one real story: the significance score,
-// expanding the card to its sources and where they differ, and the
-// gestures, swipe right to save, swipe left to dismiss. After the
-// first run it stays reachable from the menu and from Settings.
-// The seen state lives in the same on device store as the rest of
-// the reader's state.
+// The introduction (iteration 12; reworked in iteration 13,
+// owner rulings): a first run opens here, on a zen screen,
+// before the feed. The word Welcome arrives slowly; a short
+// spiel says what the app is, in the developer's own voice, few
+// words; then an orientation step points at the real controls
+// in the real header, the menu and the Filters button, before
+// any reading starts. Then the overlay steps aside and the
+// lessons run in the real feed, on a practice story the feed
+// lends the tutorial: a playful meta news story about the
+// app's own promise, a real card in every way that shows, which
+// never enters the feed's data or any count and is gone when
+// the lessons end. The highlights land on its real elements in
+// place: the score tile, the subject tile, the title, the
+// expand arrow, and a practice swipe. After the first run the
+// introduction stays reachable from the menu and from Settings.
+// The seen state lives in the same on device store as the rest
+// of the reader's state.
 (function () {
   "use strict";
 
   var cfg = window.AppConfig;
-  var F = window.Filters;
   var C = window.Cards;
   var INTRO_KEY = "intro_seen";
 
@@ -31,173 +38,82 @@
     }
   }
 
-  // The tutorial's save is a real save: it writes the same store
-  // the feed writes, so a story saved in the tutorial is waiting
-  // in the Saved view afterward, as the caption promises.
-  function toggleSavedStory(ev) {
-    var stories = [];
-    try {
-      stories = F.parseSavedStories(localStorage.getItem(cfg.SAVED_KEY));
-    } catch (e) {
-      stories = [];
-    }
-    var isSaved = F.savedIds(stories).indexOf(ev.id) !== -1;
-    stories = isSaved
-      ? F.removeSavedStory(stories, ev.id)
-      : F.upsertSavedStory(stories, ev);
-    try {
-      localStorage.setItem(cfg.SAVED_KEY, JSON.stringify(stories));
-    } catch (e) {
-      /* ignore */
-    }
-    return !isSaved;
+  function el(tag, className, text) {
+    return C.el(tag, className, text);
   }
+
+  // --- The overlay steps: welcome, spiel, orientation -----------
 
   var overlay = null;
   var lastFocus = null;
   var step = "welcome";
-  var substep = 0; // tutorial: 0 score, 1 expand, 2 gestures
-  var demoEvent = null;
-  var demoCard = null;
+  var orientNext = null;
 
-  var SUBSTEPS = [
-    {
-      caption:
-        "Every story carries a significance score, judged against a " +
-        "fixed rubric: how much of the world it touches, and how long " +
-        "its effects last. Your bar decides what reaches you; this " +
-        "story cleared it.",
-      spot: ".score-line",
-    },
-    {
-      caption:
-        "Tap the arrow at the foot of the card. The story opens: a " +
-        "longer telling, every source behind it, and, where the " +
-        "sources disagree, a plain note of where they differ.",
-      spot: ".card-expand",
-    },
-    {
-      caption:
-        "Swipe right on a story to save it for later; it waits under " +
-        "Saved in the menu. Swipe left to dismiss it from your feed. " +
-        "The Save and Dismiss buttons do the same, and on this card " +
-        "both are live: try them.",
-      spot: ".card-actions",
-    },
-  ];
-
-  function el(tag, className, text) {
-    return C.el(tag, className, text);
-  }
+  // The orientation captions (iteration 13): the chrome lesson
+  // comes before the reading lessons, pointing at the real
+  // controls in the real header. Only the feed carries the
+  // Filters button, so the caption comes in two honest forms.
+  var ORIENT_WITH_FILTERS =
+    "First, the two controls that run everything. Top left, the " +
+    "menu: the sections of the app. Top right, Filters: your bar " +
+    "and your subjects. Tap it any time to change what reaches you.";
+  var ORIENT_MENU_ONLY =
+    "First, the control that runs everything here: the menu, top " +
+    "left, holds the sections of the app. On the feed, Filters " +
+    "sits top right: your bar and your subjects, one tap away.";
 
   function showStep() {
     overlay.querySelectorAll(".intro-step").forEach(function (s) {
       s.hidden = s.getAttribute("data-step") !== step;
     });
-    if (step === "tutorial") showSubstep();
+    if (step === "orient") enterOrient();
+    else leaveOrient();
   }
 
-  function clearSpots() {
-    if (!demoCard) return;
-    demoCard.querySelectorAll(".intro-spot").forEach(function (n) {
+  // The orientation step: the overlay turns clear and the real
+  // header shows through, its menu and Filters button ringed,
+  // while the caption rides in a panel at the foot of the
+  // screen. Leaving the step, by any path, puts the chrome back
+  // exactly as it was.
+  var orientSpots = [];
+
+  function enterOrient() {
+    overlay.classList.add("intro-clear");
+    leaveOrientSpots();
+    var menuBtn = document.querySelector("[data-menu-toggle]");
+    if (menuBtn) {
+      menuBtn.classList.add("intro-spot");
+      orientSpots.push(menuBtn);
+    }
+    var filtersBtn = document.getElementById("filter-toggle");
+    if (filtersBtn) {
+      filtersBtn.classList.add("intro-spot");
+      orientSpots.push(filtersBtn);
+    }
+    var caption = overlay.querySelector(".intro-orient-caption");
+    if (caption)
+      caption.textContent = filtersBtn
+        ? ORIENT_WITH_FILTERS
+        : ORIENT_MENU_ONLY;
+    // The way forward runs the lessons where the feed lives;
+    // anywhere else, this is the whole tour and the button says
+    // so.
+    if (orientNext)
+      orientNext.textContent = document.getElementById("feed-list")
+        ? "Now a story"
+        : "Done";
+  }
+
+  function leaveOrientSpots() {
+    orientSpots.forEach(function (n) {
       n.classList.remove("intro-spot");
     });
+    orientSpots = [];
   }
 
-  function showSubstep() {
-    var info = SUBSTEPS[substep];
-    var caption = overlay.querySelector(".intro-caption");
-    if (caption) caption.textContent = info.caption;
-    clearSpots();
-    if (demoCard) {
-      var target = demoCard.querySelector(info.spot);
-      if (target) target.classList.add("intro-spot");
-    }
-    overlay.querySelectorAll(".intro-dot").forEach(function (d, i) {
-      d.classList.toggle("intro-dot-on", i === substep);
-    });
-    var next = overlay.querySelector("[data-intro-next]");
-    if (next)
-      next.textContent =
-        substep === SUBSTEPS.length - 1 ? "Start reading" : "Next";
-    var back = overlay.querySelector("[data-intro-back]");
-    if (back) back.textContent = substep === 0 ? "Back" : "Back";
-  }
-
-  function buildDemo() {
-    var host = overlay.querySelector(".intro-demo");
-    if (!host || demoCard) return;
-    fetch(cfg.FEED_URL)
-      .then(function (r) {
-        if (!r.ok) throw new Error("feed fetch failed");
-        return r.json();
-      })
-      .then(function (feed) {
-        var events = feed.events || [];
-        if (!events.length) throw new Error("empty feed");
-        // The score caption says this story cleared the bar, so
-        // the stage holds one that did: the first event at or
-        // above the default bar, else the feed's first event.
-        demoEvent =
-          events.filter(function (e) {
-            return e.composite >= cfg.DEFAULT_MIN_SCORE;
-          })[0] || events[0];
-        demoCard = C.eventCard(demoEvent, {
-          now: Date.now(),
-          onSave: function (ev) {
-            var saved = toggleSavedStory(ev);
-            C.setSavedState(demoCard, saved);
-            var caption = overlay.querySelector(".intro-caption");
-            if (caption && substep === 2) {
-              caption.textContent = saved
-                ? "Saved. It waits for you under Saved in the menu. " +
-                  "Swipe left, or tap Dismiss, and the story leaves " +
-                  "the feed instead."
-                : SUBSTEPS[2].caption;
-            }
-          },
-          onDismiss: function () {
-            // A dismissal in the tutorial is rehearsed, not real:
-            // the story steps off the stage and comes back, so the
-            // gesture can be practiced without losing the feed's
-            // lead story to a first run experiment.
-            var caption = overlay.querySelector(".intro-caption");
-            if (caption)
-              caption.textContent =
-                "In the feed, that story is gone. Here it comes " +
-                "back, so you can keep practicing.";
-            demoCard.classList.add("intro-gone");
-            setTimeout(function () {
-              demoCard.classList.remove("intro-gone");
-            }, 1100);
-          },
-        });
-        host.appendChild(demoCard);
-        C.attachSwipe(demoCard, {
-          onSwipeSave: function () {
-            var saved = toggleSavedStory(demoEvent);
-            C.setSavedState(demoCard, saved);
-          },
-          onSwipeDismiss: function () {
-            var caption = overlay.querySelector(".intro-caption");
-            if (caption)
-              caption.textContent =
-                "In the feed, that story is gone. Here it stays " +
-                "on the stage, so you can keep practicing.";
-          },
-        });
-        showSubstep();
-      })
-      .catch(function () {
-        host.appendChild(
-          el(
-            "p",
-            "intro-nofeed",
-            "The tutorial practices on a real story from the feed; " +
-              "it will be here when the feed can load."
-          )
-        );
-      });
+  function leaveOrient() {
+    if (overlay) overlay.classList.remove("intro-clear");
+    leaveOrientSpots();
   }
 
   function build() {
@@ -217,9 +133,7 @@
     var welcome = el("section", "intro-step intro-welcome");
     welcome.setAttribute("data-step", "welcome");
     welcome.appendChild(el("p", "intro-word", "Welcome"));
-    welcome.appendChild(
-      el("p", "intro-sub", "to " + cfg.PRODUCT_NAME)
-    );
+    welcome.appendChild(el("p", "intro-sub", "to " + cfg.PRODUCT_NAME));
     var begin = el("button", "intro-primary", "Begin");
     begin.type = "button";
     begin.addEventListener("click", function () {
@@ -237,25 +151,25 @@
       el(
         "p",
         "intro-line",
-        "Most news is noise: thousands of items a day, and almost " +
-          "none of it will matter in a month."
+        "Most news is noise. Thousands of stories a day, and " +
+          "almost none of it matters a month from now."
       )
     );
     spiel.appendChild(
       el(
         "p",
         "intro-line",
-        "This app reads them so you do not have to. It groups the " +
-          "reports of each event, scores the event for significance, " +
-          "and shows you only what clears your bar."
+        "I built this to read it for you: every event's reports " +
+          "gathered, scored for what matters, and only what clears " +
+          "your bar ever reaches you."
       )
     );
     spiel.appendChild(
       el(
         "p",
         "intro-line",
-        "A quiet day here is a true one: when nothing significant " +
-          "happened, the feed says so, and gives you the time back."
+        "And when nothing clears it, that's the news too. A quiet " +
+          "day here is an honest one. Take the time back."
       )
     );
     var spielNav = el("div", "intro-nav");
@@ -266,59 +180,43 @@
       showStep();
     });
     spielNav.appendChild(spielBack);
-    var toTutorial = el("button", "intro-primary", "See how it works");
-    toTutorial.type = "button";
-    toTutorial.addEventListener("click", function () {
-      step = "tutorial";
-      substep = 0;
+    var toOrient = el("button", "intro-primary", "See how it works");
+    toOrient.type = "button";
+    toOrient.addEventListener("click", function () {
+      step = "orient";
       showStep();
-      buildDemo();
     });
-    spielNav.appendChild(toTutorial);
+    spielNav.appendChild(toOrient);
     spiel.appendChild(spielNav);
     stage.appendChild(spiel);
 
-    // The tutorial: one real story on a stage, three captions.
-    var tutorial = el("section", "intro-step intro-tutorial");
-    tutorial.setAttribute("data-step", "tutorial");
-    tutorial.hidden = true;
-    tutorial.appendChild(el("p", "intro-caption"));
-    tutorial.appendChild(el("div", "intro-demo"));
-    var dots = el("div", "intro-dots");
-    SUBSTEPS.forEach(function () {
-      var d = el("span", "intro-dot");
-      d.setAttribute("aria-hidden", "true");
-      dots.appendChild(d);
+    // The orientation: before the reading lessons, the chrome
+    // itself. The overlay turns clear for this step, the real
+    // header shows through with its controls ringed, and this
+    // panel rides at the foot.
+    var orient = el("section", "intro-step intro-orient");
+    orient.setAttribute("data-step", "orient");
+    orient.hidden = true;
+    var orientPanel = el("div", "intro-orient-panel");
+    orientPanel.appendChild(el("p", "intro-orient-caption"));
+    var orientNav = el("div", "intro-nav");
+    var orientBack = el("button", "intro-quiet", "Back");
+    orientBack.type = "button";
+    orientBack.addEventListener("click", function () {
+      step = "spiel";
+      showStep();
     });
-    tutorial.appendChild(dots);
-    var tutNav = el("div", "intro-nav");
-    var tutBack = el("button", "intro-quiet", "Back");
-    tutBack.type = "button";
-    tutBack.setAttribute("data-intro-back", "");
-    tutBack.addEventListener("click", function () {
-      if (substep === 0) {
-        step = "spiel";
-        showStep();
-      } else {
-        substep -= 1;
-        showSubstep();
-      }
+    orientNav.appendChild(orientBack);
+    orientNext = el("button", "intro-primary", "Now a story");
+    orientNext.type = "button";
+    orientNext.addEventListener("click", function () {
+      if (document.getElementById("feed-list")) startFeedLessons();
+      else close();
     });
-    tutNav.appendChild(tutBack);
-    var tutNext = el("button", "intro-primary", "Next");
-    tutNext.type = "button";
-    tutNext.setAttribute("data-intro-next", "");
-    tutNext.addEventListener("click", function () {
-      if (substep === SUBSTEPS.length - 1) {
-        close();
-      } else {
-        substep += 1;
-        showSubstep();
-      }
-    });
-    tutNav.appendChild(tutNext);
-    tutorial.appendChild(tutNav);
-    stage.appendChild(tutorial);
+    orientNav.appendChild(orientNext);
+    orientPanel.appendChild(orientNav);
+    orient.appendChild(orientPanel);
+    stage.appendChild(orient);
 
     overlay.appendChild(stage);
     overlay.addEventListener("keydown", function (e) {
@@ -332,7 +230,6 @@
     if (!overlay.isConnected) document.body.appendChild(overlay);
     lastFocus = document.activeElement;
     step = "welcome";
-    substep = 0;
     overlay.hidden = false;
     document.body.classList.add("intro-open");
     showStep();
@@ -340,12 +237,301 @@
     if (begin) begin.focus();
   }
 
-  function close() {
+  function hideOverlay() {
     if (!overlay) return;
+    leaveOrient();
     overlay.hidden = true;
     document.body.classList.remove("intro-open");
+  }
+
+  function close() {
+    hideOverlay();
     markIntroSeen();
     if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  // --- The feed lessons ------------------------------------------
+  //
+  // The overlay steps aside and a caption bar rides at the foot
+  // of the real feed while the highlights land on the practice
+  // card's real elements, one lesson at a time.
+
+  // The practice story (iteration 13, owner ruling): a playful
+  // fake news article about the app's own promise, built here,
+  // on the client, only for the lessons. It reads like a real
+  // story and carries a real card's full treatment; its links
+  // point at the app's own pages, so nothing it offers is dead.
+  function practiceEvent() {
+    var now = Date.now();
+    var base =
+      location.origin + location.pathname.replace(/[^/]*$/, "");
+    var headline =
+      "Local reader gets her mornings back after reading only " +
+      "the essential headlines";
+    return {
+      id: "practice-story",
+      headline: headline,
+      consensus_summary:
+        "A local reader who cut her news diet to a handful of " +
+        "essential headlines says she now finishes the news with " +
+        "her coffee, and the rest of the morning is hers again. " +
+        "Researchers who study attention call the effect small, " +
+        "obvious, and strangely rare.",
+      summary_long:
+        "The change took a week. Where the morning once went to " +
+        "an endless scroll, it now goes to a short list of " +
+        "stories that cleared a significance bar she set herself, " +
+        "each one gathered from every outlet reporting it, so " +
+        "nothing needs reading twice. By the time the coffee is " +
+        "done, so is the news. What she does with the reclaimed " +
+        "hour is the subject of some dispute among those who know " +
+        "her: one account has a novel in progress, another a very " +
+        "competitive garden. She declines to settle it, saying " +
+        "only that the time is hers again, and that the quiet " +
+        "days, when nothing clears the bar, are the best ones " +
+        "of all.",
+      domains: ["AI & Technology"],
+      event_date: new Date(now).toISOString(),
+      composite: 9.1,
+      scale: 9.0,
+      permanence: 9.2,
+      source_count: 3,
+      outlet_count: 3,
+      lineage_count: 3,
+      single_source: false,
+      early_developing: false,
+      summary_kind: "ai",
+      score_history: [
+        { at: new Date(now - 86400e3).toISOString(), composite: 8.7 },
+        { at: new Date(now).toISOString(), composite: 9.1 },
+      ],
+      sources_differ: [
+        {
+          type: "fact",
+          text:
+            "Reports differ on what fills the hour: a novel in " +
+            "progress, or a very competitive garden.",
+        },
+        {
+          type: "framing",
+          text:
+            "Some coverage frames the change as discipline. Hers " +
+            "frames it as subtraction: the noise went, so the " +
+            "morning stayed.",
+        },
+      ],
+      links: [
+        {
+          source: "The Morning Gazette",
+          url: base + "index.html",
+          title: headline,
+          tier: 1,
+        },
+        {
+          source: "Attention Weekly",
+          url: base + "about.html",
+          title: headline,
+          tier: 2,
+        },
+        {
+          source: "The Time Back Review",
+          url: base + "saved.html",
+          title: headline,
+          tier: 2,
+        },
+      ],
+      primary_link: base + "about.html",
+      story_arc_id: null,
+    };
+  }
+
+  var LESSONS = [
+    {
+      caption:
+        "See the small tile in the top line? That number is this " +
+        "story's significance score: how much of the world it " +
+        "touches, and how long it lasts. Its color runs with the " +
+        "score, green for small, red for the biggest. Your bar " +
+        "decides what reaches you, and this story cleared it.",
+      spot: ".score-tile",
+    },
+    {
+      caption:
+        "The colored tile beside it is the story's subject. Tap " +
+        "a subject tile, any time, and the feed reads only that " +
+        "subject.",
+      spot: ".tag",
+    },
+    {
+      caption:
+        "The title is the way in: tap it, and the article itself " +
+        "opens in a new tab.",
+      spot: ".headline-link",
+    },
+    {
+      caption:
+        "The small arrow opens the story up: a longer telling, " +
+        "where the sources disagree, and every source behind " +
+        "it. The Save and Dismiss buttons live in there too.",
+      spot: ".card-expand",
+    },
+    {
+      caption:
+        "Last thing, and it is the whole habit. Swipe right to " +
+        "save a story for later, swipe left to let it go. Try " +
+        "it on this one. It counts as read, like any story you " +
+        "practice on.",
+      spot: null,
+    },
+  ];
+
+  var bar = null;
+  var lesson = 0;
+  var practiceCard = null;
+  var watchTimer = null;
+
+  function buildBar() {
+    bar = el("div", "intro-bar");
+    bar.setAttribute("role", "dialog");
+    bar.setAttribute("aria-label", "Tutorial");
+    bar.appendChild(el("p", "intro-bar-caption"));
+    var dots = el("div", "intro-dots");
+    LESSONS.forEach(function () {
+      var d = el("span", "intro-dot");
+      d.setAttribute("aria-hidden", "true");
+      dots.appendChild(d);
+    });
+    bar.appendChild(dots);
+    var nav = el("div", "intro-nav");
+    var back = el("button", "intro-quiet", "Back");
+    back.type = "button";
+    back.addEventListener("click", function () {
+      if (lesson === 0) backToOrient();
+      else {
+        lesson -= 1;
+        showLesson();
+      }
+    });
+    nav.appendChild(back);
+    var skip = el("button", "intro-quiet", "Skip");
+    skip.type = "button";
+    skip.addEventListener("click", finishLessons);
+    nav.appendChild(skip);
+    var next = el("button", "intro-primary", "Next");
+    next.type = "button";
+    next.setAttribute("data-lesson-next", "");
+    next.addEventListener("click", function () {
+      if (lesson === LESSONS.length - 1) finishLessons();
+      else {
+        lesson += 1;
+        showLesson();
+      }
+    });
+    nav.appendChild(next);
+    bar.appendChild(nav);
+  }
+
+  function clearFeedSpots() {
+    if (!practiceCard) return;
+    practiceCard.classList.remove("intro-spot");
+    practiceCard.querySelectorAll(".intro-spot").forEach(function (n) {
+      n.classList.remove("intro-spot");
+    });
+  }
+
+  function startWatch() {
+    stopWatch();
+    watchTimer = setInterval(function () {
+      if (practiceCard && !practiceCard.isConnected) finishLessons();
+    }, 350);
+  }
+
+  function stopWatch() {
+    if (watchTimer) clearInterval(watchTimer);
+    watchTimer = null;
+  }
+
+  function showLesson() {
+    if (!practiceCard || !practiceCard.isConnected) {
+      finishLessons();
+      return;
+    }
+    var info = LESSONS[lesson];
+    bar.querySelector(".intro-bar-caption").textContent = info.caption;
+    clearFeedSpots();
+    var target = info.spot
+      ? practiceCard.querySelector(info.spot)
+      : practiceCard;
+    if (target) target.classList.add("intro-spot");
+    bar.querySelectorAll(".intro-dot").forEach(function (d, i) {
+      d.classList.toggle("intro-dot-on", i === lesson);
+    });
+    bar.querySelector("[data-lesson-next]").textContent =
+      lesson === LESSONS.length - 1 ? "Start reading" : "Next";
+    practiceCard.scrollIntoView({ block: "center" });
+    // On the practice lesson the swipe itself is the teacher:
+    // when the card leaves, by swipe, button, or subject tap,
+    // the lessons are done.
+    if (lesson === LESSONS.length - 1) startWatch();
+    else stopWatch();
+  }
+
+  function startFeedLessons() {
+    var feed = window.EssentialistFeed;
+    if (!feed || !document.getElementById("feed-list")) {
+      close();
+      return;
+    }
+    hideOverlay();
+    var tries = 0;
+    var attempt = function () {
+      // Wait for the feed's own first render, so the practice
+      // card is not wiped by it; a genuinely empty feed settles
+      // after a few tries and the card goes in anyway.
+      var settled =
+        document.querySelector("#feed-list .card") || tries >= 8;
+      if (!settled) {
+        tries += 1;
+        setTimeout(attempt, 300);
+        return;
+      }
+      practiceCard = feed.insertPracticeCard(practiceEvent());
+      if (!practiceCard) {
+        markIntroSeen(); // nowhere to teach; never nag
+        return;
+      }
+      if (!bar) buildBar();
+      if (!bar.isConnected) document.body.appendChild(bar);
+      bar.hidden = false;
+      lesson = 0;
+      showLesson();
+    };
+    attempt();
+  }
+
+  function backToOrient() {
+    stopWatch();
+    clearFeedSpots();
+    if (bar) bar.hidden = true;
+    if (window.EssentialistFeed)
+      window.EssentialistFeed.removePracticeCard();
+    practiceCard = null;
+    if (!overlay) build();
+    if (!overlay.isConnected) document.body.appendChild(overlay);
+    overlay.hidden = false;
+    document.body.classList.add("intro-open");
+    step = "orient";
+    showStep();
+  }
+
+  function finishLessons() {
+    stopWatch();
+    clearFeedSpots();
+    if (bar) bar.hidden = true;
+    if (window.EssentialistFeed)
+      window.EssentialistFeed.removePracticeCard();
+    practiceCard = null;
+    markIntroSeen();
   }
 
   document.addEventListener("DOMContentLoaded", function () {

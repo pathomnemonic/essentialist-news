@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-06-24",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-42",
+   "headline": "Transit agency takes delivery of its last diesel bus",
+   "consensus_summary": "A metropolitan transit agency took delivery of its final diesel bus, completing a fleet plan under which every replacement from now on will be electric or hydrogen powered.",
+   "summary_long": "A metropolitan transit agency took delivery of its final diesel bus. The milestone is the end of a procurement era rather than the end of diesel on the road: the buses already in the fleet will run for a decade or more, retiring one by one. From now on every replacement is electric or hydrogen, which shifts the agency's problem from buying buses to powering them, since depots need charging capacity sized for a whole fleet returning at once. The agency says its first depot conversion finishes next year.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/last-diesel-bus",
+     "title": "Transit agency takes delivery of its last diesel bus",
+     "tier": 2
+    },
+    {
+     "source": "NPR",
+     "url": "https://fixture.example/articles/diesel-bus-npr",
+     "title": "Transit agency takes delivery of its last diesel bus",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/last-diesel-bus",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-06-24T15:00:00Z",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-06-24T15:00:00Z"
+  }
+ ]
+}

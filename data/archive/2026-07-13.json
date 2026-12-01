@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-13",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-75",
+   "headline": "Direct flights resume between two capitals after a long suspension",
+   "consensus_summary": "Direct flights resumed between two capitals for the first time in nine years, after the states restored the air services agreement suspended during their dispute.",
+   "summary_long": "Direct flights resumed between two capitals for the first time in nine years. The air services agreement behind them was suspended during the states' dispute and restored as part of the same thaw that reopened their embassies. A direct route is a small thing with outsized effects: it cuts a day of connections into hours, which is what makes family visits, funerals, and small trade practical again. The first flights were full, and the airlines say a second weekly rotation depends on whether that demand holds past the novelty.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 3.5,
+   "composite": 3.0,
+   "pre_score": 2.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC News",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/flights-resume-bbc",
+     "title": "Direct flights resume between two capitals after a long suspension",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/flights-resume-aj",
+     "title": "Direct flights resume between two capitals after a long suspension",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/flights-resume-bbc",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-13T16:00:00Z",
+     "scale": 2.5,
+     "permanence": 3.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-07-13T16:00:00Z"
+  }
+ ]
+}

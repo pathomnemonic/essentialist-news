@@ -1,0 +1,58 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-17",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-136",
+   "headline": "Generic version of a costly cancer drug reaches pharmacies",
+   "consensus_summary": "A generic version of a costly cancer drug reached pharmacies at a fifth of the branded price, after the patent expired and three makers entered the market.",
+   "summary_long": "A generic version of a costly cancer drug reached pharmacies at a fifth of the branded price. Three makers entered the market as the patent expired, which is the condition under which generics actually cut prices rather than shadowing them. The drug's branded price had become a public argument about access, with patients rationing doses in some health systems; at the generic price, the same systems can treat everyone the guidelines cover. Oncologists note the molecule is identical and the trials are not rerun, which is the quiet machinery by which most medicine becomes affordable.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 5.0,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/generic-cancer-stat",
+     "title": "Generic version of a costly cancer drug reaches pharmacies",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/generic-cancer-reuters",
+     "title": "Generic version of a costly cancer drug reaches pharmacies",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/generic-cancer-stat",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-17T18:00:00Z",
+     "scale": 4.0,
+     "permanence": 5.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-10-17T18:00:00Z"
+  }
+ ]
+}

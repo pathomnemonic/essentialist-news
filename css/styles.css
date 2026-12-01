@@ -45,6 +45,22 @@
     0 10px 30px rgba(28, 50, 84, 0.07);
   --ease: cubic-bezier(0.22, 0.8, 0.28, 1); /* the Calm layer easing */
   color-scheme: light;
+  /* The score tile's heat scale (iteration 13): green low,
+   * yellow middle, red at the top, pale tints with deep inks. */
+  --heat-green-bg: #d9ecd2; --heat-green-ink: #2e6b1e;
+  --heat-lime-bg: #e6efc3; --heat-lime-ink: #4d6b12;
+  --heat-yellow-bg: #f7e8b0; --heat-yellow-ink: #6e5410;
+  --heat-amber-bg: #f8ddae; --heat-amber-ink: #7a4d0e;
+  --heat-orange-bg: #f8cfae; --heat-orange-ink: #83420c;
+  --heat-red-bg: #f6c8c0; --heat-red-ink: #8c2b1d;
+  /* The six subjects' colors (iteration 13): one family per
+   * domain, an ink for text and a soft tint behind it. */
+  --dom-geopolitics: #5b4bc0; --dom-geopolitics-soft: #e4e0f7;
+  --dom-science-medicine: #177a4c; --dom-science-medicine-soft: #d8efe2;
+  --dom-ai-technology: #1d4fa3; --dom-ai-technology-soft: #dce8f7;
+  --dom-macroeconomics: #8a5d0d; --dom-macroeconomics-soft: #f3e6c8;
+  --dom-climate-energy: #0e7490; --dom-climate-energy-soft: #d2edf5;
+  --dom-policy-law: #9d2c6b; --dom-policy-law-soft: #f6dce9;
 }
 
 [data-theme="dark"] {
@@ -68,6 +84,177 @@
   --aurora-wash: #12294d;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
   color-scheme: dark;
+  /* The heat scale in the dark room: deep tints, bright inks. */
+  --heat-green-bg: #1e4020; --heat-green-ink: #9ed48a;
+  --heat-lime-bg: #33420f; --heat-lime-ink: #c4dd7e;
+  --heat-yellow-bg: #4a3d0d; --heat-yellow-ink: #ecd06a;
+  --heat-amber-bg: #4f3608; --heat-amber-ink: #f0b95e;
+  --heat-orange-bg: #552a08; --heat-orange-ink: #f59e5c;
+  --heat-red-bg: #571f16; --heat-red-ink: #f08a76;
+  /* The subjects' colors in the dark room. */
+  --dom-geopolitics: #b3a5f5; --dom-geopolitics-soft: #2a2350;
+  --dom-science-medicine: #6fd3a2; --dom-science-medicine-soft: #123527;
+  --dom-ai-technology: #8ab4ff; --dom-ai-technology-soft: #1c3560;
+  --dom-macroeconomics: #e8c56a; --dom-macroeconomics-soft: #3d2f0c;
+  --dom-climate-energy: #4fd2e8; --dom-climate-energy-soft: #0d3542;
+  --dom-policy-law: #eda0c8; --dom-policy-law-soft: #3d1a2e;
+}
+
+/* Color schemes (Pro personalization, 2026-11-30). The default
+ * scheme, Dusk, is the :root and [data-theme="dark"] values above
+ * and needs no block. Each scheme below overrides only the room's
+ * colors: ground, surface, ink, accent, and the aurora wash. The
+ * heat scale (--heat-*) and the subject colors (--dom-*) are
+ * functional and deliberately never appear here, so a score reads
+ * the same in every scheme. chrome.js owns the data-scheme
+ * attribute; the ids match COLOR_SCHEMES in config.js. */
+[data-scheme="forest"] {
+  --bg: #edf5ee;
+  --surface: #ffffff;
+  --ink: #1d2b21;
+  --muted: #50655a;
+  --border: #d2e3d6;
+  --accent: #2e7d46;
+  --accent-strong: #226236;
+  --accent-soft: #dcefe0;
+  --accent-ink: #ffffff;
+  --focus: #226236;
+  --meter-track: #dcefe0;
+  --footer-ink: #546e5f;
+  --aurora-1: rgba(46, 125, 70, 0.13);
+  --aurora-2: rgba(120, 200, 150, 0.16);
+  --aurora-wash: #d9efe0;
+  --shadow: 0 1px 2px rgba(24, 60, 36, 0.05),
+    0 10px 30px rgba(24, 60, 36, 0.07);
+}
+[data-theme="dark"][data-scheme="forest"] {
+  --bg: #0c2417;
+  --surface: #14301f;
+  --ink: #ecf7ee;
+  --muted: #a7c4ae;
+  --border: #265238;
+  --accent: #7fd79b;
+  --accent-strong: #a9e8bf;
+  --accent-soft: #1b4029;
+  --accent-ink: #0c2417;
+  --focus: #7fd79b;
+  --meter-track: #1b4029;
+  --footer-ink: #8fb59a;
+  --aurora-1: rgba(46, 125, 70, 0.24);
+  --aurora-2: rgba(127, 215, 155, 0.13);
+  --aurora-wash: #102b1a;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+[data-scheme="ember"] {
+  --bg: #faf1ea;
+  --surface: #ffffff;
+  --ink: #33231c;
+  --muted: #75604f;
+  --border: #eed9cb;
+  --accent: #bc5633;
+  --accent-strong: #9c4526;
+  --accent-soft: #f9e3d3;
+  --accent-ink: #ffffff;
+  --focus: #9c4526;
+  --meter-track: #f9e3d3;
+  --footer-ink: #7d6653;
+  --aurora-1: rgba(188, 86, 51, 0.12);
+  --aurora-2: rgba(240, 170, 120, 0.16);
+  --aurora-wash: #f8e4d2;
+  --shadow: 0 1px 2px rgba(70, 36, 20, 0.05),
+    0 10px 30px rgba(70, 36, 20, 0.07);
+}
+[data-theme="dark"][data-scheme="ember"] {
+  --bg: #2a130c;
+  --surface: #3a1d12;
+  --ink: #fbeee6;
+  --muted: #d3ab97;
+  --border: #5f3421;
+  --accent: #f2a173;
+  --accent-strong: #ffc09c;
+  --accent-soft: #4a2615;
+  --accent-ink: #2a130c;
+  --focus: #f2a173;
+  --meter-track: #4a2615;
+  --footer-ink: #bd927b;
+  --aurora-1: rgba(188, 86, 51, 0.26);
+  --aurora-2: rgba(242, 161, 115, 0.13);
+  --aurora-wash: #331708;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+[data-scheme="plum"] {
+  --bg: #f3eef9;
+  --surface: #ffffff;
+  --ink: #2a2138;
+  --muted: #655a7a;
+  --border: #e0d6f0;
+  --accent: #6d4bc0;
+  --accent-strong: #5739a3;
+  --accent-soft: #e6def8;
+  --accent-ink: #ffffff;
+  --focus: #5739a3;
+  --meter-track: #e6def8;
+  --footer-ink: #6d6084;
+  --aurora-1: rgba(109, 75, 192, 0.12);
+  --aurora-2: rgba(170, 140, 240, 0.16);
+  --aurora-wash: #e7ddf8;
+  --shadow: 0 1px 2px rgba(40, 26, 80, 0.05),
+    0 10px 30px rgba(40, 26, 80, 0.07);
+}
+[data-theme="dark"][data-scheme="plum"] {
+  --bg: #1a1030;
+  --surface: #251845;
+  --ink: #f2edfc;
+  --muted: #bcaede;
+  --border: #3f2c6e;
+  --accent: #bda5f5;
+  --accent-strong: #d5c6ff;
+  --accent-soft: #2e2060;
+  --accent-ink: #1a1030;
+  --focus: #bda5f5;
+  --meter-track: #2e2060;
+  --footer-ink: #a593cc;
+  --aurora-1: rgba(109, 75, 192, 0.26);
+  --aurora-2: rgba(189, 165, 245, 0.13);
+  --aurora-wash: #20123e;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+[data-scheme="rose"] {
+  --bg: #faeef1;
+  --surface: #ffffff;
+  --ink: #33222a;
+  --muted: #755a64;
+  --border: #f0d5dd;
+  --accent: #b83a5e;
+  --accent-strong: #9c2c4d;
+  --accent-soft: #f9dde5;
+  --accent-ink: #ffffff;
+  --focus: #9c2c4d;
+  --meter-track: #f9dde5;
+  --footer-ink: #7d5f6a;
+  --aurora-1: rgba(184, 58, 94, 0.12);
+  --aurora-2: rgba(240, 150, 175, 0.16);
+  --aurora-wash: #f8dfe6;
+  --shadow: 0 1px 2px rgba(70, 20, 36, 0.05),
+    0 10px 30px rgba(70, 20, 36, 0.07);
+}
+[data-theme="dark"][data-scheme="rose"] {
+  --bg: #2a0f1a;
+  --surface: #3a1624;
+  --ink: #fceef2;
+  --muted: #d3a3b4;
+  --border: #5f2438;
+  --accent: #f28bab;
+  --accent-strong: #ffb9cd;
+  --accent-soft: #4a1c2c;
+  --accent-ink: #2a0f1a;
+  --focus: #f28bab;
+  --meter-track: #4a1c2c;
+  --footer-ink: #bd879c;
+  --aurora-1: rgba(184, 58, 94, 0.26);
+  --aurora-2: rgba(242, 139, 171, 0.13);
+  --aurora-wash: #330f1e;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 
 * { box-sizing: border-box; }
@@ -181,22 +368,16 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 600;
 }
 
-/* The theme toggle is a quiet icon control in the masthead: a moon
- * in light mode, a sun in dark, each naming the theme a tap brings.
- * chrome.js keeps the accessible label in words. */
-.theme-toggle {
-  background: none;
-  border: none;
-  border-radius: 999px;
-  color: var(--muted);
-  cursor: pointer;
-  font: inherit;
-  display: inline-flex;
+/* The theme control lives in the menu (iteration 13): a menu
+ * item carrying the sun and moon marks and the mode's name in
+ * words, each naming the theme a tap brings. chrome.js keeps
+ * the label and the accessible name in step. */
+.theme-menu-item {
+  display: flex;
   align-items: center;
-  padding: 0.15rem;
-  transition: color 0.5s var(--ease);
+  gap: 0.6rem;
+  width: 100%;
 }
-.theme-toggle:hover { color: var(--ink); }
 .theme-icon { display: block; width: 17px; height: 17px; }
 .theme-icon-sun { display: none; }
 [data-theme="dark"] .theme-icon-sun { display: block; }
@@ -228,36 +409,35 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.92rem;
   line-height: 1.42;
 }
-/* The Filters control is a quiet text control, in the register of
- * the old bar's Adjust word: no border, no fill, the accent at
- * rest, an underline on hover. Closed it reads Filters, or
- * Filters · set when the view differs from the defaults; open it
- * reads Close. */
+/* The Filters control is a real button (iteration 13, owner
+ * ruling): a pill with a border and a surface fill, so it reads
+ * as something to tap. Its words keep the iteration 8 logic:
+ * closed it reads Filters, or Filters · set when the view
+ * differs from the defaults; open it reads Close. The set state
+ * also tints the pill, so the state reads at a glance. The view
+ * control on the same row shares the register. */
 .filters-button {
-  background: none;
-  border: none;
-  padding: 0.15rem 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.38rem 0.95rem;
   font: inherit;
   font-size: 0.92rem;
   line-height: 1.42;
-  color: var(--accent);
+  color: var(--accent-strong);
   cursor: pointer;
   flex: none;
   white-space: nowrap;
+  transition: background-color 0.5s var(--ease),
+    border-color 0.5s var(--ease);
 }
-.filters-button:hover { text-decoration: underline; }
-/* One quiet line under the status row carries the opening's two
- * facts about the run: the funnel (the latest run's scale, from
- * the run statistics) and the updated stamp, in the date's short
- * form. Iteration 9 gave each its own line; iteration 10 merged
- * them at the owner's density ruling, so the numbers and the stamp
- * survive in one line of editorial furniture. It is not a filter
- * and carries no control. Whichever fact is missing simply does
- * not appear; when both are missing the line never renders. */
-.feed-funnel {
-  color: var(--muted);
-  font-size: 0.8rem;
-  margin: 0 0 0.45rem;
+.filters-button:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.filters-button.is-set {
+  background: var(--accent-soft);
+  border-color: var(--accent);
 }
 
 /* The subject view's heading (iteration 11): the subject named
@@ -285,30 +465,61 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.88rem;
 }
 
-/* The card view (iteration 11): one story at a time, in its
- * expanded form, given room to be the whole display. The way
- * through the deck sits under the story: a Previous and a Next
- * in the quiet pill register, the position in words between
- * them. An end of the deck dims its button rather than hiding
- * it, so the shape of the control never changes. */
+/* The card view (iteration 13, owner ruling): one story as one
+ * full screen card. The stage is fitted to the screen by the
+ * feed (its height is set in JS against the viewport), the card
+ * fills it, and its face holds the whole story at that size:
+ * nothing scrolls until the reader expands the card, and then
+ * only inside it. The way through the deck overlays the card's
+ * foot: a Previous and a Next at the ends, the position in
+ * words between them, each on its own chip so the story stays
+ * readable beneath. An end of the deck dims its button rather
+ * than hiding it, so the shape of the control never changes.
+ * The one level below offer rides the same foot, centered above
+ * the way through, on the last story only. */
 .feed-list.card-mode { gap: 0; }
-.card-mode .card { min-height: 55vh; }
-.card-nav {
+.card-stage-wrap { position: relative; }
+.card-stage {
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+.feed-list .card.card-stage { padding: 1.15rem 1.2rem 3.4rem; }
+.card-stage .card-headline { font-size: 1.5rem; line-height: 1.25; }
+.card-stage .summary { font-size: 1.02rem; line-height: 1.6; }
+.card-stage-nav {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.55rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  margin-top: 0.9rem;
+  padding: 0 0.8rem;
+  pointer-events: none;
 }
-.card-nav .arc-button { margin-top: 0; }
-.card-nav .arc-button:disabled {
+.card-stage-nav .arc-button {
+  margin-top: 0;
+  pointer-events: auto;
+  background: var(--surface);
+}
+.card-stage-nav .arc-button:disabled {
   color: var(--muted);
   border-color: var(--border);
   background: var(--surface);
   opacity: 0.55;
   cursor: default;
 }
-.card-pos { color: var(--muted); font-size: 0.9rem; }
+.card-pos {
+  color: var(--muted);
+  font-size: 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.2rem 0.7rem;
+}
 
 /* A return visit slims the title treatment further: smaller,
  * closer, the reader came for the stories. The first visit keeps
@@ -318,19 +529,73 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0.4rem 0 0.2rem;
 }
 
-/* The filter panel. It is not part of the opening stack: the
- * section stays hidden until the Filters control opens it, and
- * then it is the one padded card, holding the grouped controls
- * exactly as iteration 7 left them. */
+/* The filter pop up (iteration 13, owner ruling): the Filters
+ * control opens a modal sheet over a dimmed backdrop, with its
+ * own close X at its head. Inside, the groups are exactly the
+ * ones the old inline panel carried: the bar, the domains, the
+ * timeframe, and the order. It is a bottom sheet on a phone and
+ * a centered card on anything wider, and it scrolls inside
+ * itself when the screen is short. */
+.filter-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  background: rgba(10, 18, 30, 0.45);
+}
+.filter-backdrop[hidden] { display: none; }
 .filter-bar {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  z-index: 60;
+  width: min(46rem, 100%);
+  max-height: 88dvh;
+  overflow-y: auto;
   border: 1px solid var(--border);
-  border-radius: 20px;
-  padding: 1rem 1.25rem;
-  margin: 0 0 0.9rem;
+  border-bottom: none;
+  border-radius: 20px 20px 0 0;
+  padding: 1rem 1.25rem 1.4rem;
   background: var(--surface);
   box-shadow: var(--shadow);
-  transition: background-color 0.6s var(--ease),
-    border-color 0.6s var(--ease);
+  animation: sheet-in 220ms var(--ease);
+}
+.filter-bar[hidden] { display: none; }
+@keyframes sheet-in {
+  from { transform: translate(-50%, 4%); opacity: 0; }
+}
+.filter-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.4rem;
+}
+.filter-sheet-title {
+  font-family: var(--serif);
+  font-size: 1.25rem;
+  margin: 0;
+}
+.filter-close {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+}
+.filter-close svg { width: 16px; height: 16px; display: block; }
+.filter-close:hover { color: var(--ink); border-color: var(--accent); }
+/* The updated line (iteration 13): one small quiet relative
+ * line under the status row, how long ago the feed was made.
+ * No counts, no stamp, nothing else. */
+.feed-updated {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin: 0 0 0.45rem;
 }
 /* Iteration 7: the open panel separates its three groups (Your bar,
  * Domains, Timeframe) with real air between them, and each group
@@ -378,9 +643,9 @@ a:hover { text-decoration-thickness: 2px; }
     border-color 0.5s var(--ease);
 }
 .chip[aria-pressed="true"] {
-  background: var(--accent-soft);
-  color: var(--accent-strong);
-  border-color: var(--accent);
+  background: var(--tag-bg, var(--accent-soft));
+  color: var(--tag-c, var(--accent-strong));
+  border-color: var(--tag-c, var(--accent));
 }
 /* Selection is also a check mark, not color alone. */
 .chip-check { display: none; margin-right: 0.35rem; }
@@ -392,12 +657,34 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Iteration 6 breathing room grew the feed gap, the card padding,
  * and the spacing inside the card by one measured step. Iteration
- * 10, at the owner's density ruling, takes that step back: the gap,
- * the padding, and the card's internal spacing each tighten by one
- * step so more than one story lives on a phone screen. The owner's
- * ruling supersedes the panel's breathing room direction where the
- * two conflict; the rhythm is tighter, the structure unchanged. */
-.feed-list { display: grid; gap: 1.15rem; }
+ * 10, at the owner's density ruling, takes that step back.
+ * Iteration 13 takes the next step, at the same ruling renewed:
+ * the feed gap tightens again and the list card's padding with
+ * it, the actions leave their row for the meta row, the blurb
+ * clamps to three lines on the face (its full text waits in the
+ * expansion), and the expand arrow rides the significance row.
+ * The measure: at least two full stories and the start of a
+ * third on a phone screen. Text sizes do not move. */
+.feed-list { display: grid; gap: 0.8rem; }
+.feed-list .card { padding: 0.85rem 0.95rem 1.55rem; }
+.card-list .summary {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.88rem;
+}
+/* The list face's title runs a step smaller than the full
+ * form's (iteration 13): two lines at most on the face, so the
+ * three thing face stays three things even for a long title. */
+.card-list .card-headline {
+  font-size: 1.08rem;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 
 @keyframes card-arrive {
   from { opacity: 0; transform: translateY(8px); }
@@ -410,7 +697,15 @@ a:hover { text-decoration-thickness: 2px; }
   border-radius: 20px;
   padding: 1.15rem 1.2rem;
   box-shadow: var(--shadow);
-  animation: card-arrive 0.8s var(--ease) both;
+  /* A card never outgrows its column: without this, a wide meta
+   * line's content pushes the grid item past the screen edge
+   * instead of shrinking inside it (iteration 13). */
+  min-width: 0;
+  /* Fill backwards only: a forwards fill would hold the last
+   * keyframe's transform: none on the card forever and silently
+   * override the swipe's inline transform (iteration 13: the
+   * drag moved nothing until this was caught). */
+  animation: card-arrive 0.8s var(--ease) backwards;
   transition: background-color 0.6s var(--ease),
     border-color 0.6s var(--ease);
 }
@@ -431,25 +726,23 @@ a:hover { text-decoration-thickness: 2px; }
 .card-seen .card-headline,
 .card-seen .summary { color: var(--muted); }
 .card-seen .score-dot { opacity: 0.4; }
-/* The one word that says why the card is quiet, at the end of its
- * subject and date line. */
-.seen-marker { font-weight: 600; }
 
-/* The list card's expand control (iteration 11): one small down
- * arrow at the card's foot, the whole card's width, so the target
- * is generous and the face stays clean. It carries no words; its
- * label lives on the button for assistive tech. Open, the arrow
- * turns up and the region above it holds everything the card
- * carries. */
+/* The expand control (iteration 13): one small arrow at the
+ * card's foot, at its right end, over the card's own bottom
+ * padding so it never sits on text. It carries no words; its
+ * label lives on the button for assistive tech. Open, the
+ * arrow turns up and the region above it holds everything the
+ * card carries. */
 .card-expand {
-  display: block;
-  width: 100%;
-  margin: 0.35rem 0 -0.35rem;
-  padding: 0.3rem 0;
+  position: absolute;
+  right: 0.5rem;
+  bottom: 0.3rem;
+  padding: 0.35rem 0.55rem;
   background: none;
   border: none;
+  border-radius: 999px;
   font: inherit;
-  font-size: 0.85rem;
+  font-size: 0.9rem;
   line-height: 1;
   color: var(--muted);
   cursor: pointer;
@@ -564,62 +857,97 @@ a:hover { text-decoration-thickness: 2px; }
 .quiet-day-line { margin: 0.3rem 0; }
 .card-meta {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.35rem 0.6rem;
-  align-items: baseline;
+  align-items: center;
   margin: 0 0 0.4rem;
   font-size: 0.8rem;
   color: var(--muted);
 }
-/* Domain tags on a card are labels in the archive, and reading
- * paths in the feed (iteration 11): there each subject label is a
- * button that reads just that subject. Either way the treatment
- * is the same plain quiet text: no border, no pill shape, no
- * padding, nothing that reads as a filter. The filter chips are
- * the controls, bordered pills with a check; the two treatments
- * never look alike. At rest the button carries one small cue,
- * the forward mark below; on hover it answers with the accent
- * and an underline, and it takes the global focus ring like
- * everything. */
+/* The top line is one line, always (iteration 13): the date
+ * never wraps inside itself, and a subject tile gives up its
+ * tail to an ellipsis before anything wraps. */
+.card-meta .card-date {
+  white-space: nowrap;
+  flex: none;
+}
+.card-meta .tag {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* Domain tags (iteration 13, owner rulings): the subject is a
+ * subtle small tile in the card's top line, carrying its own
+ * color family from the design tokens, an ink and a soft tint,
+ * in both themes. In the feed each tile is also a button, a
+ * reading path to just that subject; in the archive the same
+ * tile is a plain label. The tile's family comes from its
+ * tag-domain class, which sets the two variables every subject
+ * surface reads (the card tag, the subject view's header, the
+ * Filters chips). Subtopics, when they arrive, will take
+ * shades of the same variables. */
+.tag-domain-geopolitics { --tag-c: var(--dom-geopolitics); --tag-bg: var(--dom-geopolitics-soft); }
+.tag-domain-science-medicine { --tag-c: var(--dom-science-medicine); --tag-bg: var(--dom-science-medicine-soft); }
+.tag-domain-ai-technology { --tag-c: var(--dom-ai-technology); --tag-bg: var(--dom-ai-technology-soft); }
+.tag-domain-macroeconomics { --tag-c: var(--dom-macroeconomics); --tag-bg: var(--dom-macroeconomics-soft); }
+.tag-domain-climate-energy { --tag-c: var(--dom-climate-energy); --tag-bg: var(--dom-climate-energy-soft); }
+.tag-domain-policy-law { --tag-c: var(--dom-policy-law); --tag-bg: var(--dom-policy-law-soft); }
 .tag {
   font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: var(--muted);
+  color: var(--tag-c, var(--muted));
+  background: var(--tag-bg, transparent);
+  border: 1px solid var(--tag-c, var(--border));
+  border-radius: 999px;
+  padding: 0.14rem 0.55rem;
+  white-space: nowrap;
 }
 button.tag {
-  background: none;
-  border: none;
-  padding: 0;
   font: inherit;
   font-size: 0.76rem;
   cursor: pointer;
 }
 button.tag:hover {
-  color: var(--accent-strong);
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  filter: brightness(1.05);
+  text-decoration: none;
 }
-/* The subject label's affordance cue (owner ruling, iteration
- * 11): one small rule, easily changed. A muted forward mark
- * belongs to the label at rest; it takes the accent on hover,
- * and a press nudges the label a single pixel forward (the
- * reduced motion rule at the end of this sheet stills it).
- * Forward, not out: the label leads into the app, to reading
- * that subject. The archive's labels are plain spans and carry
- * no cue, because they are not controls. */
+/* The subject tile's affordance cue (owner ruling, iteration
+ * 11): a muted forward mark belongs to the label at rest, and
+ * a press nudges it a single pixel forward (the reduced motion
+ * rule at the end of this sheet stills it). Forward, not out:
+ * the tile leads into the app, to reading that subject. The
+ * archive's labels are plain spans and carry no cue, because
+ * they are not controls. */
 button.tag::after {
   content: "›";
   margin-left: 0.3em;
   font-weight: 400;
-  color: var(--muted);
-}
-button.tag:hover::after {
-  color: var(--accent-strong);
+  color: var(--tag-c, var(--muted));
 }
 button.tag:active {
   transform: translateX(1px);
 }
+/* The score tile (iteration 13): just the number, at the top
+ * line's right end, colored by its heat class. The classes name
+ * the band; the tokens above carry the colors, both themes. */
+.score-tile {
+  margin-left: auto;
+  flex: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1;
+  padding: 0.3rem 0.52rem;
+  border-radius: 999px;
+  background: var(--heat-bg, var(--accent-soft));
+  color: var(--heat-ink, var(--accent-strong));
+}
+.heat-green { --heat-bg: var(--heat-green-bg); --heat-ink: var(--heat-green-ink); }
+.heat-lime { --heat-bg: var(--heat-lime-bg); --heat-ink: var(--heat-lime-ink); }
+.heat-yellow { --heat-bg: var(--heat-yellow-bg); --heat-ink: var(--heat-yellow-ink); }
+.heat-amber { --heat-bg: var(--heat-amber-bg); --heat-ink: var(--heat-amber-ink); }
+.heat-orange { --heat-bg: var(--heat-orange-bg); --heat-ink: var(--heat-orange-ink); }
+.heat-red { --heat-bg: var(--heat-red-bg); --heat-ink: var(--heat-red-ink); }
 .card-headline {
   font-size: 1.3rem;
   font-weight: 650;
@@ -1073,27 +1401,46 @@ button.tag:active {
   display: block;
 }
 
+/* The menu is a side drawer (iteration 13, owner ruling): it
+ * pulls out from the left over a dimmed backdrop, on every
+ * page. Choosing an item closes it; so do the backdrop and
+ * Escape (wired in chrome.js). */
 .site-menu {
-  margin-top: 0.6rem;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 60;
+  width: min(19rem, 85vw);
   display: flex;
   flex-direction: column;
   background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-right: 1px solid var(--border);
   box-shadow: var(--shadow);
-  padding: 0.4rem;
-  animation: menu-in 180ms var(--ease);
+  padding: 0.9rem 0.5rem;
+  overflow-y: auto;
+  animation: drawer-in 220ms var(--ease);
 }
 
 .site-menu[hidden] {
   display: none;
 }
 
-@keyframes menu-in {
+@keyframes drawer-in {
   from {
-    opacity: 0;
-    transform: translateY(-4px);
+    transform: translateX(-102%);
   }
+}
+
+.menu-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+  background: rgba(10, 18, 30, 0.45);
+}
+
+.menu-backdrop[hidden] {
+  display: none;
 }
 
 .site-menu a,
@@ -1130,7 +1477,11 @@ button.tag:active {
   padding: 0.6rem 0.9rem;
   background: var(--accent-soft);
   border-radius: var(--radius);
-  animation: menu-in 180ms var(--ease);
+  animation: fade-in 180ms var(--ease);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
 }
 
 .dismiss-bar[hidden],
@@ -1149,50 +1500,69 @@ button.tag:active {
   touch-action: pan-y;
 }
 
-.card::before,
-.card::after {
+/* The swipe's stamps (iteration 13): no words ride the gesture
+ * anymore. A small round stamp fades in at the edge the card
+ * travels toward while it is dragged, a bookmark on the right
+ * for the save, an X on the left for the dismiss, and lands
+ * with a small pop when the swipe completes: on a save it stays
+ * a moment on the settled card; on a dismiss it rides the card
+ * off. The drag itself sets the stamp's opacity as it travels;
+ * the landed moment is the animation. */
+.swipe-stamp {
   position: absolute;
-  top: 1rem;
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  top: 0.9rem;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
   opacity: 0;
-  transition: opacity 120ms linear;
   pointer-events: none;
+  z-index: 3;
 }
-
-.card::before {
-  content: "Save";
-  left: 1rem;
-  color: var(--accent-strong);
+.swipe-stamp svg { width: 1.05rem; height: 1.05rem; display: block; }
+.swipe-stamp-save {
+  left: 0.9rem;
+  background: var(--accent);
+  color: var(--accent-ink);
+  --tilt: -10deg;
 }
-
-.card::after {
-  content: "Dismiss";
-  right: 1rem;
+.swipe-stamp-dismiss {
+  right: 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
   color: var(--muted);
+  --tilt: 10deg;
+}
+.card.stamp-save .swipe-stamp-save,
+.card.stamp-dismiss .swipe-stamp-dismiss {
+  animation: stamp-pop 950ms var(--ease) both;
+}
+@keyframes stamp-pop {
+  0% { opacity: 0; transform: scale(1.5) rotate(var(--tilt, 0deg)); }
+  18% { opacity: 1; transform: scale(1) rotate(var(--tilt, 0deg)); }
+  80% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1) rotate(var(--tilt, 0deg)); }
 }
 
-.card.swipe-save::before,
-.card.swipe-dismiss::after {
-  opacity: 1;
-}
-
+/* A dismissed card leaves under its own slide (the motion is
+ * set inline by the gesture); this class carries only the
+ * timing, so the exit and the spring back share one curve. */
 .card-leaving {
   transition:
-    transform 190ms var(--ease),
-    opacity 190ms var(--ease);
-  transform: translateX(-24px);
-  opacity: 0;
+    transform 210ms var(--ease),
+    opacity 210ms var(--ease);
 }
 
+/* The card's actions (iteration 13): the Save and Dismiss
+ * buttons live in the expanded set, never on the face. Quiet
+ * text buttons in a row at the expansion's end; saved, the
+ * Save button tints and carries the pressed state. */
 .card-actions {
   display: flex;
   gap: 0.5rem;
   margin-top: 1rem;
 }
-
 .card-action {
   font: inherit;
   font-size: 0.85rem;
@@ -1203,18 +1573,47 @@ button.tag:active {
   color: var(--muted);
   cursor: pointer;
 }
-
 .card-action:hover {
   color: var(--accent-strong);
   border-color: var(--accent);
 }
-
 .card-action[aria-pressed="true"] {
   color: var(--accent-strong);
   border-color: var(--accent);
   background: var(--accent-soft);
   font-weight: 600;
 }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* One level below (iteration 13): at the end of the articles in
+ * the view, one quiet pill offering the next band down, named
+ * by the scores it will show. It never touches the saved bar. */
+.reveal-block {
+  display: flex;
+  justify-content: center;
+  margin: 0.6rem 0 0;
+}
+.reveal-button {
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  padding: 0.6rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  background: var(--surface);
+  color: var(--accent-strong);
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.reveal-button:hover { background: var(--accent-soft); }
 
 /* --- The Saved view's quiet state --- */
 
@@ -1458,15 +1857,135 @@ body.intro-open {
   border-radius: 6px;
 }
 
-.intro-gone {
-  transform: translateX(-30%);
-  opacity: 0;
-  transition:
-    transform 500ms var(--ease),
-    opacity 500ms var(--ease);
+/* The orientation step (iteration 13): the overlay turns clear
+ * and the page's own header shows through, its controls ringed
+ * by the same spot treatment, while the caption rides in a
+ * panel at the foot of the screen. */
+.intro-clear {
+  background: transparent;
 }
+
+.intro-orient-panel {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: 34rem;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.05rem 1.15rem 0.35rem;
+  animation: intro-fade 600ms var(--ease) both;
+}
+
+.intro-orient-caption {
+  font-size: 1rem;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.intro-orient-panel .intro-nav {
+  margin-top: 1rem;
+}
+
+/* The feed lessons' caption bar (iteration 13): the tutorial
+ * leaves the overlay and rides at the foot of the real feed,
+ * in the orientation panel's register, while the highlights
+ * land on the practice card's real elements. */
+.intro-bar {
+  position: fixed;
+  left: 1rem;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 45;
+  max-width: 34rem;
+  margin: 0 auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 1.05rem 1.15rem 0.35rem;
+  animation: intro-fade 600ms var(--ease) both;
+}
+.intro-bar[hidden] { display: none; }
+.intro-bar-caption {
+  font-size: 1rem;
+  line-height: 1.55;
+  margin: 0;
+}
+.intro-bar .intro-dots { margin-top: 0.9rem; }
+.intro-bar .intro-nav { margin-top: 0.9rem; }
 
 .intro-nofeed {
   color: var(--muted);
 }
+
+/* The Settings page's sections (iteration 13): quiet headings,
+ * open space, nothing dressed as a control that is not one. */
+.settings-section { margin: 1.6rem 0; }
+.settings-section h2 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  margin: 0 0 0.4rem;
+}
+.settings-section p { margin: 0.3rem 0; line-height: 1.55; }
+.settings-subhead {
+  font-size: 0.98rem;
+  font-weight: 650;
+  margin: 0.9rem 0 0.2rem;
+}
+
+/* The color scheme picker (Settings, Pro): one quiet button per
+ * scheme, a split dot showing its accent in light and dark, the
+ * name beside it. The chosen one carries the accent ring. */
+.scheme-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 0.2rem;
+}
+.scheme-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.8rem 0.45rem 0.55rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: border-color 0.4s var(--ease), background-color 0.4s var(--ease);
+}
+.scheme-option:hover { border-color: var(--accent); }
+.scheme-option[disabled] { cursor: default; opacity: 0.65; }
+.scheme-option[disabled]:hover { border-color: var(--border); }
+.scheme-option.is-selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 650;
+}
+.scheme-swatch {
+  width: 1.05rem;
+  height: 1.05rem;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  flex: none;
+}
+
+/* The funnel walk on the Scoring page (iteration 13): the latest
+ * run's count at each stage of the filter, a plain list with the
+ * count leading each line. */
+.funnel-walk {
+  list-style: none;
+  margin: 0.6rem 0 1rem;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+}
+.funnel-walk li { line-height: 1.5; }
+.funnel-walk strong { font-weight: 700; }
 
