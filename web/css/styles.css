@@ -22,7 +22,19 @@
  *     7.2:1 on surface; accent 7.9:1 on bg, 6.6:1 on surface, bg color
  *     on accent 7.9:1; accent-strong 8.0:1 on accent-soft; footer 6.9:1
  *     on bg; accent fill 5.8:1 against the meter track.
- * Body text stays at or above 7:1, secondary text at or above 4.5:1. */
+ * Body text stays at or above 7:1, secondary text at or above 4.5:1.
+ *
+ * Iteration 18 (accessibility audit): the table above is the Dusk
+ * room. The same pairs were computed for every scheme and theme,
+ * and three light room pairs that fell under 4.5:1 were deepened:
+ * Ember's accent on its ground (4.17 -> #b04f2c, 4.71), the
+ * Science & Medicine tag ink on its tint (4.42 -> #157347, 4.86),
+ * and the Climate & Energy tag ink on its tint (4.38 -> #0d6e8a,
+ * 4.75). Two opacity treatments that washed text under the floor
+ * were reworked the same day: the below bar card (its summary
+ * measured 3.83:1 in light) and the locked option label (3.48:1);
+ * both now step the surface or the ink instead of blending the
+ * text toward the ground. */
 
 :root {
   --bg: #edf3fa;
@@ -56,10 +68,10 @@
   /* The six subjects' colors (iteration 13): one family per
    * domain, an ink for text and a soft tint behind it. */
   --dom-geopolitics: #5b4bc0; --dom-geopolitics-soft: #e4e0f7;
-  --dom-science-medicine: #177a4c; --dom-science-medicine-soft: #d8efe2;
+  --dom-science-medicine: #157347; --dom-science-medicine-soft: #d8efe2;
   --dom-ai-technology: #1d4fa3; --dom-ai-technology-soft: #dce8f7;
   --dom-macroeconomics: #8a5d0d; --dom-macroeconomics-soft: #f3e6c8;
-  --dom-climate-energy: #0e7490; --dom-climate-energy-soft: #d2edf5;
+  --dom-climate-energy: #0d6e8a; --dom-climate-energy-soft: #d2edf5;
   --dom-policy-law: #9d2c6b; --dom-policy-law-soft: #f6dce9;
 }
 
@@ -151,7 +163,10 @@
   --ink: #33231c;
   --muted: #75604f;
   --border: #eed9cb;
-  --accent: #bc5633;
+  /* Deepened one step in iteration 18: #bc5633 measured 4.17:1
+   * as link text on this ground, under the 4.5:1 floor; #b04f2c
+   * measures 4.71:1 on the ground and 5.25:1 on the surface. */
+  --accent: #b04f2c;
   --accent-strong: #9c4526;
   --accent-soft: #f9e3d3;
   --accent-ink: #ffffff;
@@ -696,7 +711,12 @@ a:hover { text-decoration-thickness: 2px; }
  * grayed where it sits, its lock and Pro word riding with it.
  * It stays tappable; the tap is answered by the sheet's quiet
  * path, never by a banner. */
-.segmented label.is-locked { opacity: 0.55; }
+/* The dimming stops at 0.7 (iteration 18): at 0.55 the label's
+ * ink blended to 3.48:1 on the surface in light mode, under the
+ * text floor, and the option stays tappable, so it is not an
+ * inactive control. At 0.7 it measures 5.47:1 (6.87:1 dark) and
+ * still reads as unavailable beside the full strength options. */
+.segmented label.is-locked { opacity: 0.7; }
 
 /* Iteration 6 breathing room grew the feed gap, the card padding,
  * and the spacing inside the card by one measured step. Iteration
@@ -1231,8 +1251,17 @@ button.tag:active {
  * reveal let in under the reader's bar reads quieter than the
  * stories that cleared it: the whole card steps back a little,
  * and its headline and summary soften. Its score tile keeps its
- * heat color and its size: the score is still the score. */
-.card-below-bar { opacity: 0.82; }
+ * heat color and its size: the score is still the score.
+ * Iteration 18: the step back is the surface, not an opacity.
+ * At opacity 0.82 the summary's muted ink blended to 3.83:1 in
+ * light mode (under the 4.5:1 text floor) and the score tile's
+ * heat inks washed out with it, the opposite of the tile keeping
+ * its color. Stepping the card's ground down to the page ground
+ * and dropping its shadow, the read story treatment, keeps the
+ * quiet read with every measured pair intact: the summary sits
+ * at muted on the ground (5.2:1 light, 8.5:1 dark) and the tile
+ * keeps its true heat colors. */
+.card-below-bar { background: var(--bg); box-shadow: none; }
 .card-below-bar .card-headline a { color: var(--ink); }
 .card-below-bar .summary { color: var(--muted); }
 

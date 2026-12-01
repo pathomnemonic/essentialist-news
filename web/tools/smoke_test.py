@@ -34,7 +34,10 @@ CHECKS = [
            "part of the paid tier",
            # The lead source bias control (iteration 15): its
            # radios and the ratings module the page loads.
-           'name="bias"', "js/bias.js"]),
+           'name="bias"', "js/bias.js",
+           # The first paint theme bootstrap and the deferred
+           # library scripts (iteration 18).
+           "First paint theme", 'js/config.js" defer']),
     ("/index.html", ["arc-drawer", "min-score"]),
     ("/archive.html", ["archive-list", "site-menu",
                        "archive-search-input", "account.html",
@@ -78,9 +81,17 @@ CHECKS = [
                          ".card-below-bar", '[data-text-size="large"]',
                          "--reader-scale",
                          ".breakdown-verdict", ".bias-outlets",
-                         ".bias-line-link"]),
+                         ".bias-line-link",
+                         # The accessibility fixes (iteration 18):
+                         # the deepened Ember accent and tag inks,
+                         # and the below bar surface step down.
+                         "#b04f2c", "#157347", "#0d6e8a",
+                         "card-below-bar { background: var(--bg)"]),
     ("/js/config.js", ["PRODUCT_NAME", "COLOR_SCHEMES", "SCHEME_KEY",
-                       "BIAS_RATINGS_URL", "TEXT_SIZES", "TEXT_SIZE_KEY"]),
+                       "BIAS_RATINGS_URL", "TEXT_SIZES", "TEXT_SIZE_KEY",
+                       # The Ember swatch matches its deepened
+                       # accent token (iteration 18).
+                       "#b04f2c"]),
     ("/js/filters.js", ["filterEvents", "filtersControlText", "funnelLine",
                         "biasBand", "biasByEvent",
                         "completionRunLine", "subjectCriteria",
@@ -135,7 +146,7 @@ CHECKS = [
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
     ("/js/intro.js", ["Welcome", "significance score", "Swipe right",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v20", "no-cache"]),
+    ("/sw.js", ["shell-v21", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),
