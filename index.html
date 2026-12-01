@@ -41,24 +41,24 @@
   <main id="main">
     <h1 class="page-title">What actually happened</h1>
     <p class="lede">A short feed of the world's most significant events,
-      scored against a fixed rubric. Most days, most news is not here.
-      That is the point.</p>
-    <section class="filter-bar" aria-label="Feed filters">
-      <div class="filter-toolbar">
-      <button type="button" id="filter-toggle" class="filter-summary"
-              aria-expanded="true" aria-controls="filter-controls">
-        <span id="filter-summary-text"></span>
-        <span id="filter-toggle-label" class="filter-toggle-label">Close</span>
+      scored against a fixed rubric. Most days, most news is not here.</p>
+    <div class="status-row">
+      <p id="feed-status" class="feed-status" role="status"></p>
+      <button type="button" id="filter-toggle" class="filters-button"
+              aria-expanded="false" aria-controls="filter-controls">
+        <span id="filter-toggle-text">Filters</span>
       </button>
-      <p id="feed-generated" class="feed-generated"></p>
-      </div>
+    </div>
+    <p id="feed-generated" class="feed-generated"></p>
+    <section class="filter-bar" aria-label="Feed filters" hidden>
       <div id="filter-controls">
       <div class="filter-row">
-        <label for="min-score">Your bar:
+        <label class="filter-group-label" for="min-score">Your bar:
           <output id="min-score-value" for="min-score">5.5</output>
         </label>
         <input type="range" id="min-score" min="0" max="10" step="0.5"
                value="5.5" aria-describedby="min-score-value">
+        <div class="slider-ends" aria-hidden="true"><span>0</span><span>10</span></div>
       </div>
       <fieldset class="filter-row">
         <legend>Domains</legend>
@@ -76,7 +76,6 @@
       </div>
     </section>
 
-    <p id="feed-status" class="feed-status" role="status"></p>
     <div id="feed-list" class="feed-list"></div>
   </main>
 

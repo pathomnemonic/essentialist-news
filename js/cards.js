@@ -79,18 +79,12 @@
   // here. Honest about machine scoring.
   function scoreBreakdown(ev) {
     var details = el("details", "why-score");
-    // Each name and value pair stays unbroken: the pairs are nowrap
-    // spans, so at phone width the label wraps between pairs, never
-    // inside "Permanence 5.5".
-    var summary = el("summary");
-    summary.appendChild(document.createTextNode("Why this score? "));
-    summary.appendChild(
-      el("span", "score-pair", "Scale " + ev.scale.toFixed(1))
-    );
-    summary.appendChild(document.createTextNode(" · "));
-    summary.appendChild(
-      el("span", "score-pair", "Permanence " + ev.permanence.toFixed(1))
-    );
+    // The closed control is the question alone. The Scale and
+    // Permanence values live inside, on the meters, where a reader
+    // who opens the section can weigh them; repeating them in the
+    // label made the card read as a scoring interface before it read
+    // as a story.
+    var summary = el("summary", null, "Why this score?");
     details.appendChild(summary);
     var body = el("div", "why-body");
     body.appendChild(scoreMeter("Scale", ev.scale));
@@ -223,8 +217,16 @@
   }
 
   // How many outlet names the card face names before the rest fold
-  // behind the "and N more" control.
+  // behind the "Show N more sources" control.
   var FACE_SOURCE_NAMES = 2;
+
+  // The expansion control's words, with the count in them. The noun
+  // agrees with the count: one hidden source is "1 more source",
+  // never "1 more sources". A pure builder, so the tests can pin
+  // both forms without a DOM.
+  function moreSourcesLabel(rest) {
+    return "Show " + rest + (rest === 1 ? " more source" : " more sources");
+  }
 
   function sourcesBlock(ev) {
     var wrap = el("div", "sources");
@@ -239,10 +241,13 @@
       wrap.appendChild(list);
       return wrap;
     }
-    // The face stays compact: the count, the first names as links,
-    // and one quiet control that opens the full list in place. The
-    // sources stay on the face, as the product promises; the wall of
-    // names is one tap away, not stacked under every card.
+    // The face stays compact: the first names as links, and one
+    // quiet button that opens the full list in place. The button
+    // says what it does, with the count in it ("Show 2 more
+    // sources"), and it is styled as a button rather than a link
+    // because it expands in place instead of navigating. The
+    // sources stay on the face, as the product promises; the wall
+    // of names is one tap away, not stacked under every card.
     var compact = el("p", "sources-compact");
     entries.slice(0, FACE_SOURCE_NAMES).forEach(function (link, i) {
       if (i > 0) compact.appendChild(document.createTextNode(", "));
@@ -253,14 +258,10 @@
       compact.appendChild(a);
     });
     var rest = entries.length - FACE_SOURCE_NAMES;
-    var more = el(
-      "button",
-      "sources-more",
-      "and " + rest + " more"
-    );
+    var moreLabel = moreSourcesLabel(rest);
+    var more = el("button", "sources-more", moreLabel);
     more.type = "button";
     more.setAttribute("aria-expanded", "false");
-    compact.appendChild(document.createTextNode(" · "));
     compact.appendChild(more);
     wrap.appendChild(compact);
     list.hidden = true;
@@ -268,7 +269,7 @@
       var open = list.hidden;
       list.hidden = !open;
       more.setAttribute("aria-expanded", open ? "true" : "false");
-      more.textContent = open ? "Show fewer" : "and " + rest + " more";
+      more.textContent = open ? "Show fewer" : moreLabel;
     });
     wrap.appendChild(list);
     return wrap;
@@ -398,6 +399,16 @@
     headline.id = "h-" + ev.id;
     card.appendChild(headline);
 
+    // The story reads first: the summary sits directly under the
+    // headline, before any assessment. What happened, then why it
+    // matters and how it was assessed, then the supporting evidence.
+    card.appendChild(el("p", "summary", ev.consensus_summary));
+
+    // The assessment block: the significance line and the trust and
+    // arc line, grouped as one quieter unit under the summary, the
+    // two lines close together inside it.
+    var assess = el("div", "card-assess");
+
     // The score on the face is quiet text beside a small dot:
     // "Significance 6.0 of 10", no pill, no fill. Every part of it
     // sits at the same weight and color: the number is a fact in the
@@ -420,13 +431,13 @@
     );
     mark.appendChild(el("span", "score-of", "of 10"));
     scoreLine.appendChild(mark);
-    card.appendChild(scoreLine);
+    assess.appendChild(scoreLine);
 
     // One metadata line under the score: trust, then the arc's end.
     var metaText = metaLineText(ev, opts.arcStatus);
-    if (metaText) card.appendChild(el("p", "meta-line", metaText));
+    if (metaText) assess.appendChild(el("p", "meta-line", metaText));
 
-    card.appendChild(el("p", "summary", ev.consensus_summary));
+    card.appendChild(assess);
     card.appendChild(scoreBreakdown(ev));
 
     var differ = differBlock(ev);
@@ -458,6 +469,7 @@
     scoreFaceText: scoreFaceText,
     scoreHistoryText: scoreHistoryText,
     sourceEntries: sourceEntries,
+    moreSourcesLabel: moreSourcesLabel,
     FACE_SOURCE_NAMES: FACE_SOURCE_NAMES,
     linkLabels: linkLabels,
     arcStatusText: arcStatusText,
