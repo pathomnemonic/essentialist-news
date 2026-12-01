@@ -22,8 +22,10 @@
   <script src="js/config.js"></script>
   <script src="js/filters.js"></script>
   <script src="js/cards.js"></script>
+  <script src="js/bias.js"></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/stats.js" defer></script>
+  <script src="js/bias-breakdown.js" defer></script>
   <script src="js/intro.js" defer></script>
 </head>
 <body data-title-suffix="How scoring works">
@@ -149,6 +151,28 @@
       <h2>What the feed saw</h2>
       <div id="stats-content"></div>
     </section>
+
+    <h2>Outlet bias ratings</h2>
+    <p>Stories name the outlets that reported them, and rated
+      outlets carry our own panel's bias rating beside their name:
+      where the outlet's news coverage sits, on a nine point scale
+      from Strong Left to Strong Right. The ratings are our own
+      work. For each outlet, a panel of AI models rates it
+      independently from the same evidence pack: its ownership and
+      funding, its endorsement history, its story selection and
+      language patterns, and its corrections practice. The
+      published rating is the panel median, and it carries how
+      much the panel agreed: Agreed when every rater landed on the
+      same step, Near when they sat within one step, and Split
+      when a real spread remains, which is published as a spread
+      rather than averaged away. Ratings are re-run on a regular
+      cycle. An outlet the panel has not rated yet shows nothing:
+      no placeholder and no guess.</p>
+    <p>Every rating can be checked. Tapping a rating, on a story
+      or in the list below, opens that outlet's full breakdown:
+      each rater's own call and its cited reasons, how the median
+      was reached, and the evidence behind it.</p>
+    <div id="bias-outlets"></div>
 
     <h2>Privacy</h2>
     <p>There are no ads and no trackers. Reading the feed sends nothing
