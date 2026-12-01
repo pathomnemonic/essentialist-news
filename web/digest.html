@@ -86,6 +86,24 @@
       cleared. No email ever arrives empty.</p>
     <p class="storage-note">These settings are saved on this device,
       and to your account when you are signed in.</p>
+    <p class="field-note" id="digest-signin-gate" hidden>
+      <strong>Sign in so your digest has somewhere to go.</strong>
+      You are signed out, so no email digest is set: there is no
+      account to send it to, and the cadence and email choices below
+      stay off until you do. Choices you save here are kept on this
+      device as feed preferences only. <a href="account.html">Sign
+      in</a>, and this page will offer to apply them to your
+      account; the email digest starts from there.</p>
+    <div class="field-note" id="digest-apply-offer" hidden>
+      <p>You have digest choices saved on this device from before
+        you signed in. Your account has its own settings, and the
+        mailer follows the account.</p>
+      <button type="button" id="digest-apply-local">Apply the
+        choices from this device to my account</button>
+      <button type="button" id="digest-keep-account">Keep my
+        account settings</button>
+    </div>
+    <p class="save-status" id="digest-apply-status" role="status"></p>
 
     <form id="prefs-form">
       <fieldset>
@@ -169,6 +187,17 @@
         </label>
         <p class="field-note">Styling changes only how the same
           stories are laid out, never which stories qualify.</p>
+      </fieldset>
+
+      <fieldset data-pro-gate="personalization">
+        <legend>Digest background</legend>
+        <p class="field-note">The ground your digest email sits on.
+          Each sample is a story block in the digest's own type and
+          colors, on the background it names, so you can judge the
+          reading before you choose. The score and subject colors
+          never change; they carry meaning.</p>
+        <div id="digest-backgrounds"></div>
+        <p class="settings-note" id="digest-background-note" role="status"></p>
       </fieldset>
 
       <fieldset data-pro-gate="digest-domains">

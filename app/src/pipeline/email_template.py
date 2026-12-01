@@ -257,6 +257,80 @@ def _event_domain(event: dict) -> str | None:
     return domains[0] if domains else None
 
 
+# Digest backgrounds (iteration 21, owner addition): the reader
+# picks the ground their digest email sits on, a Pro choice made
+# on the Digest page against a real sample block. Each candidate
+# is a full light token set, not a bare color: the background
+# alone would strand the ink on the wrong ground, so every
+# candidate pairs its background with surface, ink, muted,
+# border, and accent values whose contrast against it stays
+# readable (ink at least 7:1 on the background and the surface,
+# muted at least 4.5:1; computed when the set was chosen). The
+# score heat colors and the subject colors are functional and
+# never change with the background, on the web's own rule. The
+# dark mode overrides in _dark_css are the app's dark design and
+# apply over any chosen background, as they do over Dusk.
+# "dusk" is the settled default and renders exactly as before.
+BACKGROUNDS = {
+    "dusk": {
+        "BG": BG, "SURFACE": SURFACE, "INK": INK, "MUTED": MUTED,
+        "BORDER": BORDER, "ACCENT": ACCENT,
+        "ACCENT_STRONG": ACCENT_STRONG, "ACCENT_SOFT": ACCENT_SOFT,
+        "FOOTER_INK": FOOTER_INK, "DIFF_BG": DIFF_BG,
+    },
+    "porcelain": {
+        "BG": "#ffffff", "SURFACE": "#f7f9fc", "INK": "#1c2b3a",
+        "MUTED": "#4d6076", "BORDER": "#d9e2ee", "ACCENT": "#2565c7",
+        "ACCENT_STRONG": "#1d4fa3", "ACCENT_SOFT": "#e3edfa",
+        "FOOTER_INK": "#4d6076", "DIFF_BG": "#eef4fb",
+    },
+    "paper": {
+        "BG": "#f7f1e3", "SURFACE": "#fffdf6", "INK": "#33302a",
+        "MUTED": "#6b6353", "BORDER": "#e3d9c2", "ACCENT": "#9a5b13",
+        "ACCENT_STRONG": "#7d480c", "ACCENT_SOFT": "#f0e5cb",
+        "FOOTER_INK": "#6b6353", "DIFF_BG": "#f3ecd9",
+    },
+    "sage": {
+        "BG": "#e9f1e7", "SURFACE": "#fbfdfb", "INK": "#22301f",
+        "MUTED": "#50624c", "BORDER": "#cfddc9", "ACCENT": "#2e7d46",
+        "ACCENT_STRONG": "#226335", "ACCENT_SOFT": "#dcecdc",
+        "FOOTER_INK": "#50624c", "DIFF_BG": "#eef5ec",
+    },
+    "midnight": {
+        "BG": "#0b1e3f", "SURFACE": "#12294f", "INK": "#e8eef7",
+        "MUTED": "#a9bcd6", "BORDER": "#27436e", "ACCENT": "#8ab4ff",
+        "ACCENT_STRONG": "#a9c6ff", "ACCENT_SOFT": "#1c3560",
+        "FOOTER_INK": "#8fa8c4", "DIFF_BG": "#1c3560",
+    },
+}
+
+# The light tokens a background choice replaces, in replacement
+# order (longest values first is unnecessary: every value in the
+# default set is a distinct hex, and each theme swaps the whole
+# set in one pass over the built HTML).
+_TOKEN_KEYS = [
+    "BG", "SURFACE", "INK", "MUTED", "BORDER", "ACCENT",
+    "ACCENT_STRONG", "ACCENT_SOFT", "FOOTER_INK", "DIFF_BG",
+]
+
+
+def apply_background(html_out: str, background: str) -> str:
+    """Swap the digest's light token set for the reader's chosen
+    background. Unknown names fall back to the settled Dusk."""
+    theme = BACKGROUNDS.get(background or "dusk")
+    if not theme or background in (None, "", "dusk"):
+        return html_out
+    default = BACKGROUNDS["dusk"]
+    # Two passes through placeholders: a theme value can equal
+    # another token's default (Porcelain's background is Dusk's
+    # surface white), and a single pass would then swap it twice.
+    for i, key in enumerate(_TOKEN_KEYS):
+        html_out = html_out.replace(default[key], f"\x00tok{i}\x00")
+    for i, key in enumerate(_TOKEN_KEYS):
+        html_out = html_out.replace(f"\x00tok{i}\x00", theme[key])
+    return html_out
+
+
 def render_digest_email(
     *,
     product: str,
@@ -266,14 +340,28 @@ def render_digest_email(
     updates: list[dict],
     site_base: str = SITE_BASE,
     grouped: bool = False,
+    closest: list[dict] | None = None,
+    background: str = "dusk",
 ) -> tuple[str, str, str]:
-    """(subject, html, text) for one reader's digest."""
+    """(subject, html, text) for one reader's digest.
+
+    ``closest`` carries the below bar fill (2026-12-01 cadence
+    refinement): the period's highest scoring stories that fell
+    short, rendered under their own heading and labeled below the
+    bar, never as cleared. The sender guarantees a digest always
+    carries real stories: cleared, closest, or followed updates.
+    The no stories at all state below survives only as a defensive
+    fallback the sender no longer produces.
+    """
+    closest = list(closest or [])
     total = len(stories) + len(updates)
     if stories:
         noun = "story" if total == 1 else "stories"
         subject = f"{product}: {total} {noun} cleared your bar"
     elif updates:
         subject = f"{product}: stories you follow moved"
+    elif closest:
+        subject = f"{product}: nothing cleared your bar"
     else:
         subject = f"{product}: a quiet day at your bar"
 
@@ -345,8 +433,38 @@ def render_digest_email(
             else:
                 h.append('<div style="padding-top:12px;"></div>')
             h.append(_story_html(event))
-    elif not updates:
-        # The quiet day: honest, warm, never padded.
+    if closest:
+        if not stories and not updates:
+            # Nothing cleared: the email says so in one plain line,
+            # then the body is the period's best, labeled below bar.
+            h.append(
+                f'<div class="ink" style="font-family:{SERIF};font-size:19px;'
+                f'color:{INK};padding:22px 0 2px 0;">'
+                "Nothing cleared your bar.</div>"
+            )
+        h.append(
+            f'<div style="font-family:{SANS};font-size:11px;font-weight:700;'
+            f"letter-spacing:1.4px;text-transform:uppercase;color:{MUTED};"
+            'padding:26px 0 6px 0;">Closest to your bar</div>'
+            f'<div class="muted" style="font-family:{SANS};font-size:13.5px;'
+            f"line-height:1.6;color:{MUTED};padding:0 0 4px 0;\">"
+            "These scored highest this period but fell short of your "
+            "bar. Each carries its score, so you can judge whether "
+            "to lower your bar.</div>"
+        )
+        for i, event in enumerate(closest):
+            if i:
+                h.append(
+                    f'<div class="divider" style="border-top:1px solid {BORDER};'
+                    'margin:20px 0;font-size:0;line-height:0;">&nbsp;</div>'
+                )
+            else:
+                h.append('<div style="padding-top:12px;"></div>')
+            h.append(_story_html(event, below_bar_of=bar))
+    elif not stories and not updates:
+        # The quiet day: honest, warm, never padded. The sender no
+        # longer produces this state (a digest always carries real
+        # stories, or is not sent); it remains as a safe fallback.
         h.append(
             '<div style="text-align:center;padding:30px 6px 14px 6px;">'
             f'<div class="ink" style="font-family:{SERIF};font-size:21px;'
@@ -388,17 +506,40 @@ def render_digest_email(
         "</div>"
         "</td></tr></table></body></html>"
     )
-    html_out = "".join(h)
+    html_out = apply_background("".join(h), background)
     text_out = _render_text(
         product=product, bar=bar, period_label=period_label,
         stories=stories, updates=updates, digest_url=digest_url,
-        grouped=grouped,
+        grouped=grouped, closest=closest,
     )
     return subject, html_out, text_out
 
 
+def _story_text(lines, event, bar=None):
+    _, subject = _subject_line(event)
+    if subject:
+        lines.append(subject.upper())
+    lines.append(
+        f"[{score_text(event.get('composite') or 0)}] "
+        f"{event.get('headline') or ''}"
+    )
+    if bar is not None:
+        lines.append(_below_bar_label(event, bar))
+    if event.get("consensus_summary"):
+        lines.append(event["consensus_summary"])
+    differ = (event.get("sources_differ") or [None])[0]
+    if differ and differ.get("text"):
+        lines.append(f"Where sources differ. {differ['text']}")
+    link = primary_link(event)
+    if link:
+        lines.append(
+            f"Read at {link.get('source') or 'the source'}: {link['url']}"
+        )
+    lines.append("")
+
+
 def _render_text(*, product, bar, period_label, stories, updates, digest_url,
-                 grouped=False):
+                 grouped=False, closest=None):
     lines = [product, "=" * len(product), ""]
     lines.append(
         f"Your bar is {score_text(bar)} · {period_label} · "
@@ -415,25 +556,22 @@ def _render_text(*, product, bar, period_label, stories, updates, digest_url,
                 lines.append(domain.upper())
                 lines.append("")
                 last_domain = domain
-            _, subject = _subject_line(event)
-            if subject:
-                lines.append(subject.upper())
-            lines.append(
-                f"[{score_text(event.get('composite') or 0)}] "
-                f"{event.get('headline') or ''}"
-            )
-            if event.get("consensus_summary"):
-                lines.append(event["consensus_summary"])
-            differ = (event.get("sources_differ") or [None])[0]
-            if differ and differ.get("text"):
-                lines.append(f"Where sources differ. {differ['text']}")
-            link = primary_link(event)
-            if link:
-                lines.append(
-                    f"Read at {link.get('source') or 'the source'}: {link['url']}"
-                )
+            _story_text(lines, event)
+    closest = list(closest or [])
+    if closest:
+        if not stories and not updates:
+            lines.append("Nothing cleared your bar.")
             lines.append("")
-    elif not updates:
+        lines.append("CLOSEST TO YOUR BAR")
+        lines.append(
+            "These scored highest this period but fell short of your "
+            "bar. Each carries its score, so you can judge whether to "
+            "lower your bar."
+        )
+        lines.append("")
+        for event in closest:
+            _story_text(lines, event, bar=bar)
+    elif not stories and not updates:
         lines.append("Nothing cleared your bar.")
         lines.append(
             "That is the digest working as promised: silence over noise. "

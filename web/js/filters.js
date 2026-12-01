@@ -37,11 +37,11 @@
 
   // Domain and timeframe match only, with no score floor. The score
   // floor is what separates "in this view" from "below the bar".
-  // criteria.noDomains is the explicit none state: the reader has
-  // switched every domain off, so nothing is in scope. It exists
-  // because an empty domains list already means all domains, and the
-  // two must never be confused (the panel caught the chip set and the
-  // summary disagreeing about exactly this).
+  // criteria.noDomains was the explicit none state until the
+  // owner's 2026-12-01 ruling retired it: an empty domains list
+  // means all domains everywhere, and nothing produces the flag
+  // anymore. The check stays so a criteria object carrying it
+  // from an older stored shape still reads as it did.
   function inScope(ev, criteria) {
     if (criteria.noDomains) return false;
     // The lead source bias control (iteration 15): when the reader
@@ -735,12 +735,22 @@
       all.forEach(function (d) {
         known[d] = true;
       });
-      out.domains = view.domains.filter(function (d) {
+      var kept = view.domains.filter(function (d) {
         return known[d];
       });
+      // An empty stored list means all domains (owner ruling,
+      // 2026-12-01): the defaults above already hold all, so a
+      // stored list that names nothing known leaves them in
+      // place instead of restoring a view with no domains.
+      if (kept.length) out.domains = kept;
     }
     if (typeof view.timeframe === "string" && TIMEFRAME_NAMES[view.timeframe])
       out.timeframe = view.timeframe;
+    // The All-time major preset was removed (iteration 21, owner
+    // ruling): it duplicated Everything so far. A stored major
+    // view restores as Everything so far, the same window without
+    // the preset's forced floor.
+    if (out.timeframe === "major") out.timeframe = "all";
     if (typeof view.sort === "string" && SORT_NAMES[view.sort])
       out.sort = view.sort;
     if (typeof view.bias === "string" && BIAS_NAMES[view.bias])
@@ -816,13 +826,23 @@
   }
 
   // Translate the explicit included list into filter criteria. All
-  // included becomes the empty list the matcher reads as all; none
-  // included becomes the noDomains flag, so an empty view can never
-  // be misread as an all domains view.
+  // included becomes the empty list the matcher reads as all, and
+  // an empty list means all too (owner ruling, 2026-12-01, after a
+  // live dead end): there is no "no domains" state anymore. An
+  // earlier design kept an explicit none state here so an empty
+  // view could never be misread as all; in practice the empty
+  // list arrived from stored and synced state the reader never
+  // chose (a preferences row whose domains column was empty, a
+  // stored view from an older build), and the feed opened on
+  // "this view includes no domains" with stories above the bar
+  // sitting in the data. Empty means all, everywhere it is read,
+  // and no surface may save a zero domain selection (the feed's
+  // chips refuse to uncheck the last domain; the digest form
+  // errors on an empty submit).
   function criteriaDomains(selected, total) {
     var list = selected || [];
     if (total && list.length >= total) return { domains: [], noDomains: false };
-    if (list.length === 0) return { domains: [], noDomains: true };
+    if (list.length === 0) return { domains: [], noDomains: false };
     return { domains: list.slice(), noDomains: false };
   }
 

@@ -4,13 +4,21 @@ Run:  python3 -m src.pipeline.digest_send [--dry-run]
 
 Readers and their preferences come from slow_news.user_preferences
 (service role, through accounts_io). Events come from the published
-static data. A reader is due under the rules in digest.py: their
-cadence (threshold, daily, or weekly), their bar, their domains, and
-enough qualifying stories since their last digest. A followed topic
-also surfaces on its own: a story on a followed subject or subtopic
-that clears the reader's bar and has not been surfaced yet rides in
-the same digest under its own heading, and can trigger a digest by
-itself (that is what following means).
+static data. A reader is due under the cadence rules in digest.py
+(owner refinement, 2026-12-01): the threshold cadence sends when
+enough stories clear the bar; daily and weekly send when their
+interval has elapsed and at least one story was scored in the
+period. A digest always carries real stories: cleared stories lead,
+counted plainly, and any shortfall against the reader's
+min_stories is filled by the period's highest scoring below bar
+stories under a "Closest to your bar" heading, each labeled below
+the bar with its score, never presented as cleared. When nothing
+was scored in the period there is no send at all: the reader stays
+due and the period carries forward. A followed topic also surfaces
+on its own: a story on a followed subject or subtopic that clears
+the reader's bar and has not been surfaced yet rides in the same
+digest under its own heading, and can trigger a digest by itself
+(that is what following means).
 
 Sending (owner ruling, 2026-12-01, final form) is Brevo, called
 from the Supabase side. The mail transport is one small interface,
@@ -57,7 +65,7 @@ from datetime import datetime, timezone
 
 from . import config
 from .accounts_io import PROJECT_URL, SupabaseREST, load_published_events, parse_dt, service_key
-from .digest import DigestEvent, UserPreferences, plan_daily_sends, send_digest, should_send_digest, styled_stories, watch_word_hits
+from .digest import DigestEvent, UserPreferences, cadence_due, closest_events, closest_limit, plan_daily_sends, qualifying_events, send_digest, should_send_digest, styled_stories, watch_word_hits
 from .email_template import primary_link, render_digest_email
 
 FUNCTION_URL = PROJECT_URL + "/functions/v1/digest-mailer"
@@ -227,7 +235,7 @@ def period_label(prefs: UserPreferences, now: datetime) -> str:
 
 def render_email(
     prefs: UserPreferences, stories: list[dict], hits: list[dict],
-    now: datetime | None = None,
+    now: datetime | None = None, closest: list[dict] | None = None,
 ) -> tuple[str, str, str]:
     """(subject, html, text) from the one newsletter renderer."""
     return render_digest_email(
@@ -237,6 +245,7 @@ def render_email(
         stories=stories,
         updates=updates_for_hits(hits),
         grouped=prefs.digest_format == "grouped",
+        closest=closest or [],
     )
 
 
@@ -279,16 +288,28 @@ def plan_run(rest: SupabaseREST, events: list[dict], now: datetime) -> list[dict
         hits = hits + watch_word_hits(
             prefs.watch_words, events, prefs.noise_floor
         )
-        due = should_send_digest(prefs, digest_events, last, now) or bool(hits)
+        if prefs.cadence in ("daily", "weekly"):
+            due = cadence_due(prefs, digest_events, last, now) or bool(hits)
+        else:
+            due = should_send_digest(prefs, digest_events, last, now) or bool(hits)
         if not due:
             continue
-        from .digest import qualifying_events
-
         ready = qualifying_events(digest_events, prefs, last)
         stories = styled_stories([by_id[e.id] for e in ready], prefs)
+        # The closest fill (2026-12-01): daily and weekly digests
+        # top up any shortfall against the reader's min_stories
+        # with the period's best below bar stories, labeled as
+        # such. Threshold digests send only at or past min_stories
+        # cleared, so their limit computes to zero.
+        fill = closest_events(
+            digest_events, prefs, last,
+            closest_limit(prefs, len(ready)),
+        )
+        closest = [by_id[e.id] for e in fill]
         waiting.append((prefs.user_id, last))
         plans[prefs.user_id] = {
-            "prefs": prefs, "stories": stories, "hits": hits, "row": row,
+            "prefs": prefs, "stories": stories, "hits": hits,
+            "closest": closest, "row": row,
         }
     chosen = plan_daily_sends(waiting, cap=config.DIGEST_DAILY_SEND_CAP)
     return [plans[uid] for uid in chosen if uid in plans]
@@ -334,7 +355,8 @@ def main(argv: list[str]) -> int:
         prefs = plan["prefs"]
         address = emails.get(prefs.user_id)
         subject, html_body, text_body = render_email(
-            prefs, plan["stories"], plan["hits"], now
+            prefs, plan["stories"], plan["hits"], now,
+            closest=plan.get("closest") or [],
         )
         if dry_run:
             print(f"[dry run] {prefs.user_id}: {subject}")
@@ -356,8 +378,13 @@ def main(argv: list[str]) -> int:
 
         sent_ids = [i for i in (
             _uuid_or_none(ev["id"])
-            for ev in plan["stories"] + [h["event"] for h in plan["hits"]]
+            for ev in plan["stories"] + (plan.get("closest") or [])
+            + [h["event"] for h in plan["hits"]]
         ) if i]
+        carried = (
+            len(plan["stories"]) + len(plan.get("closest") or [])
+            + len(plan["hits"])
+        )
         try:
             result = send_digest(prefs, digest_events_for(plan["stories"]), sender=_send)
         except Exception as err:  # loud, logged, reader stays due
@@ -365,7 +392,7 @@ def main(argv: list[str]) -> int:
                 "user_id": prefs.user_id,
                 "channel": "email",
                 "event_ids": sent_ids,
-                "story_count": len(plan["stories"]) + len(plan["hits"]),
+                "story_count": carried,
                 "provider_message_id": None,
                 "status": "failed",
             }])
@@ -377,7 +404,7 @@ def main(argv: list[str]) -> int:
             "user_id": prefs.user_id,
             "channel": "email",
             "event_ids": sent_ids,
-            "story_count": len(plan["stories"]) + len(plan["hits"]),
+            "story_count": carried,
             "provider_message_id": result.get("message_id"),
             "status": "sent",
         }])

@@ -29,13 +29,14 @@ def _event(**over):
     return ev
 
 
-def _render(stories, updates=None, bar=5.5):
+def _render(stories, updates=None, bar=5.5, closest=None):
     return render_digest_email(
         product="Essentialist News",
         bar=bar,
         period_label="Monday, December 1, 2026",
         stories=stories,
         updates=updates or [],
+        closest=closest or [],
     )
 
 
@@ -151,6 +152,38 @@ def test_escaping_keeps_data_inert():
     assert "&lt;script&gt;" in html
 
 
+def test_closest_section_is_labeled_and_never_called_cleared():
+    below = _event(id="c1", headline="Almost made it", composite=5.0)
+    subject, html, text = _render([_event()], closest=[below])
+    assert "Closest to your bar" in html
+    assert "CLOSEST TO YOUR BAR" in text
+    # The below bar story carries its score and its shortfall.
+    assert "Below your bar" in html
+    assert "scored 5" in html
+    assert "0.5 under your bar of 5.5" in html
+    assert "Below your bar" in text
+    # The cleared count stays the cleared count: one story, and the
+    # closest story is nowhere described as cleared.
+    assert "1 story" in subject
+    assert html.index("Cleared your bar") < html.index("Closest to your bar")
+
+
+def test_nothing_cleared_opens_plainly_and_the_body_is_the_closest():
+    below = [
+        _event(id="c1", headline="Top of the shortfall", composite=5.2),
+        _event(id="c2", headline="Second closest", composite=4.8),
+    ]
+    subject, html, text = _render([], closest=below)
+    assert subject == "Essentialist News: nothing cleared your bar"
+    assert "Nothing cleared your bar." in html
+    assert "Top of the shortfall" in html
+    assert "Second closest" in text
+    # No cleared section exists to mistake the closest for.
+    assert "Cleared your bar</div>" not in html
+    # The old quiet day body is not what a nothing cleared digest is.
+    assert "silence over noise" not in html
+
+
 def test_grouped_format_headings_by_subject():
     stories = [
         {"headline": "World story", "composite": 8.0,
@@ -173,3 +206,34 @@ def test_grouped_format_headings_by_subject():
         product="Essentialist News", bar=5.5, period_label="today",
         stories=stories, updates=[], grouped=False)
     assert ">Science<" not in html2
+
+
+def test_background_choice_recolors_the_digest():
+    from src.pipeline.email_template import BACKGROUNDS
+
+    stories = [
+        {"headline": "A story", "composite": 8.0,
+         "domains": ["World"], "consensus_summary": "s",
+         "links": [{"source": "Reuters", "url": "https://x", "tier": 1}]},
+    ]
+    _, plain, _ = render_digest_email(
+        product="Essentialist News", bar=5.5, period_label="today",
+        stories=stories, updates=[])
+    assert BACKGROUNDS["dusk"]["BG"] in plain
+    _, paper, _ = render_digest_email(
+        product="Essentialist News", bar=5.5, period_label="today",
+        stories=stories, updates=[], background="paper")
+    assert BACKGROUNDS["paper"]["BG"] in paper
+    assert BACKGROUNDS["paper"]["INK"] in paper
+    assert BACKGROUNDS["dusk"]["BG"] not in paper
+    # Porcelain's background is Dusk's surface white: the swap must
+    # not then recolor the page ground with the surface value.
+    _, porc, _ = render_digest_email(
+        product="Essentialist News", bar=5.5, period_label="today",
+        stories=stories, updates=[], background="porcelain")
+    assert 'background:#ffffff' in porc.replace(" ", "")
+    # Unknown names fall back to Dusk, byte for byte.
+    _, bogus, _ = render_digest_email(
+        product="Essentialist News", bar=5.5, period_label="today",
+        stories=stories, updates=[], background="neon")
+    assert bogus == plain

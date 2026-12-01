@@ -38,7 +38,11 @@ CHECKS = [
            # The first paint theme bootstrap and the deferred
            # library scripts (iteration 18).
            "First paint theme", 'js/config.js" defer']),
-    ("/index.html", ["arc-drawer", "min-score"]),
+    ("/index.html", ["arc-drawer", "min-score",
+                     # The Layout control in the Filters sheet and
+                     # no breathing dot anywhere (iteration 21).
+                     "density-control",
+                     'data-pro-gate="personalization"']),
     ("/archive.html", ["archive-list", "site-menu",
                        "archive-search-input", "account.html",
                        # The bias module rides the archive's cards too.
@@ -52,10 +56,15 @@ CHECKS = [
                         "export-week", "account.html", "scheme-list",
                         'data-pro-gate="color-schemes"',
                         # The reader text size picker (iteration 15).
-                        "text-size-list"]),
+                        "text-size-list",
+                        # The personalization section (iteration 21).
+                        "subject-bars", "watch-words",
+                        "outlet-controls", "front-page-toggle"]),
     ("/digest.html", ["prefs-form", "rss-link", "noise-floor",
                       "site-menu", "Digest", 'value="daily"',
                       "digest-domains-error", "account.html",
+                      # The digest background picker (iteration 21).
+                      "digest-backgrounds",
                       # The honest cadence and storage words:
                       # daily means daily, weekly means weekly
                       # (2026-12-01 cadence refinement), no schema
@@ -92,11 +101,11 @@ CHECKS = [
                          ".site-menu", ".card-actions", ".histogram",
                          ".intro-word", ".swipe-stamp", ".score-tile",
                          ".heat-red", ".reveal-button", ".filter-bar",
-                         ".bias-line", ".source-bias", ".coverage-bar",
+                         ".bias-pill", ".source-bias", ".coverage-bar",
                          ".card-below-bar", '[data-text-size="large"]',
                          "--reader-scale",
                          ".breakdown-verdict", ".bias-outlets",
-                         ".bias-line-link",
+                         ".bias-pop",
                          # The accessibility fixes (iteration 18):
                          # the deepened Ember accent and tag inks,
                          # and the below bar surface step down.
@@ -119,8 +128,7 @@ CHECKS = [
                         "timeframeGate", "windowVolumeLine",
                         "sortEvents"]),
     ("/js/cards.js", ["eventCard", "formatRelative", "card-seen",
-                      "bias-line", "source-bias", "coverage",
-                      "breakdownUrlFor", "bias-line-link",
+                                            "breakdownUrlFor", "openBiasPop", "pillColors",
                       "setCardExpanded", "summary_long",
                       "attachSwipe", "card-actions", "setSavedState",
                       "swipe-stamp", "score-tile", "scoreHeatClass",
@@ -148,7 +156,7 @@ CHECKS = [
                        "initialDigestDomains", "digestDomainsError",
                        # No placeholder RSS address offered as a
                        # link while signed out (iteration 19).
-                       "Sign in to see your personal RSS address", "digest_length", "digest_format"]),
+                       "Sign in to see your personal RSS address", "digest_length", "digest_format", "digest_background", "DIGEST_BACKGROUNDS"]),
     ("/js/personalize.js", ["PersonalLogic", "watchWordHit",
                             "orderEvents", "applyOutletControls"]),
     ("/js/pro.js", ["canUse", "applySubfilters", "accountPlan",
@@ -178,7 +186,7 @@ CHECKS = [
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
     ("/js/intro.js", ["Welcome", "significance score", "Swipe right",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v23", "no-cache"]),
+    ("/sw.js", ["shell-v25", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

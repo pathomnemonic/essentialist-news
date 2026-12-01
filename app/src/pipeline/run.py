@@ -558,6 +558,58 @@ def run_demo(out_dir: Path) -> dict:
     )
 
 
+BUDGET_STATE_FILE = APP_DIR / "llm-budget.json"
+RUNS_PER_DAY = 4  # the workflow cron fires every 6 hours
+
+
+def _daily_allowance(now: datetime) -> tuple[int, dict]:
+    """This run's request allowance under the daily cap.
+
+    The free tier day resets at midnight Pacific, so the ledger is
+    keyed by the Pacific date. The allowance divides what is left of
+    the day's budget by the runs still to come (this one included),
+    so an early run can never starve the later ones and a manual
+    extra run shrinks the rest of the day instead of breaking the
+    cap. The ledger lives in app/llm-budget.json, committed by the
+    workflow's commit step alongside the site data; a missing or
+    unreadable ledger starts the day fresh rather than failing the
+    run. Returns (allowance, ledger).
+    """
+    from zoneinfo import ZoneInfo
+
+    today = now.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    ledger = {"date": today, "calls": 0, "runs": 0}
+    try:
+        saved = json.loads(BUDGET_STATE_FILE.read_text(encoding="utf-8"))
+        if saved.get("date") == today:
+            ledger = {
+                "date": today,
+                "calls": int(saved.get("calls", 0)),
+                "runs": int(saved.get("runs", 0)),
+            }
+    except (OSError, ValueError):
+        pass
+    remaining_budget = max(0, config.LLM_CALLS_PER_DAY_BUDGET - ledger["calls"])
+    runs_left = max(1, RUNS_PER_DAY - ledger["runs"])
+    allowance = min(
+        config.LLM_CALLS_PER_RUN_BUDGET,
+        remaining_budget,
+        -(-remaining_budget // runs_left),  # ceil
+    )
+    return allowance, ledger
+
+
+def _record_spend(ledger: dict, calls_used: int) -> None:
+    ledger = {**ledger, "calls": ledger["calls"] + calls_used,
+              "runs": ledger["runs"] + 1}
+    try:
+        BUDGET_STATE_FILE.write_text(
+            json.dumps(ledger, indent=1), encoding="utf-8"
+        )
+    except OSError:
+        pass  # the ledger is a budgeting aid, never a reason to fail
+
+
 def run_live(out_dir: Path) -> dict:
     providers = []
     if os.environ.get("GEMINI_API_KEY"):
@@ -569,18 +621,20 @@ def run_live(out_dir: Path) -> dict:
             "no LLM provider keys found: set GEMINI_API_KEY and/or GROQ_API_KEY"
         )
     queue = PendingQueue(Path(out_dir) / "pending")
-    service = ScoringService(providers, queue=queue)
+    allowance, ledger = _daily_allowance(datetime.now(timezone.utc))
+    service = ScoringService(providers, budget=allowance, queue=queue)
     # The GDELT firehose rides alongside the curated feeds (owner's
     # scale plan, 2026-11-30): six domain queries, no key, soft failure.
     from .gdelt import fetch_gdelt_items
 
     gdelt_errors: list[str] = []
     gdelt_items, gdelt_domains, gdelt_failed = fetch_gdelt_items(errors=gdelt_errors)
-    return run_pipeline(
+    wrapper = _ExtractiveFallbackService(service)
+    report = run_pipeline(
         feeds=FEEDS,
         fetcher=default_fetcher,
         html_fetcher=default_fetcher,
-        service=_ExtractiveFallbackService(service),
+        service=wrapper,
         out_dir=Path(out_dir),
         extra_items=gdelt_items,
         extra_feed_domains=gdelt_domains,
@@ -588,8 +642,12 @@ def run_live(out_dir: Path) -> dict:
             "gdelt_items": len(gdelt_items),
             "gdelt_queries_failed": gdelt_failed,
             "gdelt_errors": gdelt_errors[:3],
+            "llm_budget_allowance": allowance,
+            "llm_budget_day_before": ledger,
         },
     )
+    _record_spend(ledger, wrapper.calls_used)
+    return report
 
 
 def main(argv: list[str] | None = None) -> int:

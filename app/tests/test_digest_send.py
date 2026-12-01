@@ -136,6 +136,88 @@ def test_updates_for_hits_shape():
     assert updates[0]["url"] == "https://bbc.example/x"
 
 
+class _Rest:
+    def __init__(self, prefs_rows, follows=None):
+        self._tables = {
+            "user_preferences": prefs_rows,
+            "topic_follows": follows or [],
+        }
+
+    def get(self, table, query="select=*"):
+        return self._tables[table]
+
+
+def _ev(eid, composite, days_ago, domain="Geopolitics"):
+    when = NOW.timestamp() - days_ago * 86400
+    return {
+        "id": eid, "composite": composite, "domains": [domain],
+        "event_date": datetime.fromtimestamp(when, timezone.utc).isoformat(),
+        "headline": f"Story {eid}", "consensus_summary": "Telling.",
+        "links": [],
+    }
+
+
+def _prefs_row(cadence, last_days_ago, **over):
+    row = {
+        "user_id": "u1", "noise_floor": 5.5, "min_stories_per_digest": 5,
+        "domains": [], "digest_cadence": cadence, "email_enabled": True,
+        "digest_length": "everything", "digest_format": "list",
+        "watch_words": [],
+        "last_digest_at": (
+            datetime.fromtimestamp(
+                NOW.timestamp() - last_days_ago * 86400, timezone.utc
+            ).isoformat() if last_days_ago is not None else None
+        ),
+    }
+    row.update(over)
+    return row
+
+
+def test_plan_run_daily_reader_gets_cleared_plus_closest_fill():
+    # Daily, last digest 2 days ago, only 2 cleared: due anyway,
+    # and the closest fill tops the digest up to min_stories (5).
+    events = [
+        _ev("a", 7.0, 1), _ev("b", 6.5, 1),
+        _ev("c", 5.0, 1), _ev("d", 4.5, 1), _ev("e", 4.0, 1),
+        _ev("f", 3.0, 1),
+    ]
+    plans = digest_send.plan_run(_Rest([_prefs_row("daily", 2)]), events, NOW)
+    assert len(plans) == 1
+    plan = plans[0]
+    assert [s["id"] for s in plan["stories"]] == ["a", "b"]
+    assert [s["id"] for s in plan["closest"]] == ["c", "d", "e"]
+
+
+def test_plan_run_nothing_cleared_body_is_the_top_five_below():
+    events = [_ev(f"s{i}", 5.4 - i * 0.2, 1) for i in range(7)]
+    plans = digest_send.plan_run(_Rest([_prefs_row("weekly", 8)]), events, NOW)
+    assert len(plans) == 1
+    assert plans[0]["stories"] == []
+    assert len(plans[0]["closest"]) == 5
+    assert plans[0]["closest"][0]["id"] == "s0"
+
+
+def test_plan_run_no_send_when_nothing_scored_in_period():
+    # Everything predates the last digest: no plan, no empty email,
+    # and the reader's last_digest_at is untouched by plan_run.
+    events = [_ev("old", 7.0, 5)]
+    plans = digest_send.plan_run(_Rest([_prefs_row("daily", 2)]), events, NOW)
+    assert plans == []
+
+
+def test_plan_run_daily_reader_inside_the_day_is_not_due():
+    events = [_ev("a", 7.0, 0)]
+    plans = digest_send.plan_run(_Rest([_prefs_row("daily", 0)]), events, NOW)
+    assert plans == []
+
+
+def test_plan_run_threshold_reader_still_waits_for_the_threshold():
+    events = [_ev("a", 7.0, 1), _ev("b", 6.5, 1), _ev("c", 5.0, 1)]
+    plans = digest_send.plan_run(
+        _Rest([_prefs_row("threshold", 2)]), events, NOW)
+    assert plans == []
+
+
 def test_render_email_subject_and_parts():
     prefs = UserPreferences(user_id="u1", noise_floor=5.5)
     stories = [{

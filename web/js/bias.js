@@ -106,6 +106,42 @@
     return entry ? bandOf(entry.position) : null;
   }
 
+  // The pill's colors (iteration 21, owner ruling): the lead
+  // outlet's name on a ground colored by its lean, blue for the
+  // left and red for the right on the United States convention
+  // the coverage bar already uses, at an intensity that grows
+  // with the distance from center. Center is a neutral gray.
+  // Lightness runs from pale at one step out to deep at four, and
+  // the ink flips to white once the ground is deep enough that
+  // white reads better (contrast at least 4.5:1 at every step).
+  function pillColors(position) {
+    if (typeof position !== "number" || !isFinite(position) || position === 0) {
+      return { background: "#e8edf3", color: "#43536a" };
+    }
+    var t = Math.min(1, Math.abs(position) / 4);
+    var light = 88 - 43 * t;
+    var hue = position < 0 ? 217 : 4;
+    var background = "hsl(" + hue + " 65% " + light + "%)";
+    var color = light <= 62 ? "#ffffff" : "#1c2b3a";
+    return { background: background, color: color };
+  }
+
+  // How the panel's agreement reads in the pill's pop up, in
+  // plain words. The pop up's method text itself lives in
+  // cards.js, beside the pop up that shows it.
+  function agreementText(agreement) {
+    if (agreement === "Agreed") {
+      return "All three reviewers landed on the same step.";
+    }
+    if (agreement === "Near") {
+      return "The reviewers landed within one step of each other.";
+    }
+    if (agreement === "Split") {
+      return "The reviewers disagreed by two steps or more, even after a second round with shared evidence, so the spread is published rather than hidden.";
+    }
+    return "";
+  }
+
   // The card face's line for the lead outlet, quiet and factual:
   // the outlet, its rating word, and how much the panel agreed.
   // "Lead source Reuters · Center · Agreed". Null when the lead
@@ -352,6 +388,8 @@
     bandOf: bandOf,
     primaryBand: primaryBand,
     faceBiasText: faceBiasText,
+    pillColors: pillColors,
+    agreementText: agreementText,
     sourceBiasLabel: sourceBiasLabel,
     ratedSources: ratedSources,
     coverage: coverage,

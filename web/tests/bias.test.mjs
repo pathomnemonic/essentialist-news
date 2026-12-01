@@ -266,3 +266,19 @@ test("ratedOutlets lists the rated outlets with breakdown addresses", () => {
   assert.deepEqual(B.ratedOutlets(null), []);
   assert.deepEqual(B.ratedOutlets({ ratings: { x: { outlet: "Bad" } } }), []);
 });
+
+test("pillColors: blue to red at the rating's intensity, gray at center", () => {
+  assert.deepEqual(B.pillColors(0), { background: "#e8edf3", color: "#43536a" });
+  assert.deepEqual(B.pillColors(null), { background: "#e8edf3", color: "#43536a" });
+  const left = B.pillColors(-4);
+  assert.ok(left.background.includes("217"), left.background);
+  assert.equal(left.color, "#ffffff");
+  const right = B.pillColors(4);
+  assert.ok(right.background.includes("4 65%"), right.background);
+  const slight = B.pillColors(-1);
+  assert.ok(slight.background.includes("217"), slight.background);
+  assert.equal(slight.color, "#1c2b3a");
+  assert.equal(B.agreementText("Agreed").includes("same step"), true);
+  assert.equal(B.agreementText("Split").includes("second round"), true);
+  assert.equal(B.agreementText("bogus"), "");
+});

@@ -2220,3 +2220,51 @@ body.intro-open {
 .funnel-walk li { line-height: 1.5; }
 .funnel-walk strong { font-weight: 700; }
 
+
+/* Digest background samples (iteration 21): one tappable sample
+ * story block per candidate background on the Digest page. The
+ * block's colors arrive inline from the candidate's own token
+ * set (digest.js mirrors the email template's BACKGROUNDS); the
+ * layout lives here. The score tile keeps its heat colors. */
+.digest-bg-option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.7rem;
+  margin: 0 0 0.7rem;
+  cursor: pointer;
+}
+.digest-bg-option.is-selected { outline: 2px solid var(--accent); }
+.digest-bg-option:disabled { cursor: default; opacity: 0.85; }
+.digest-bg-card {
+  display: block;
+  border-radius: 10px;
+  padding: 0.8rem 0.9rem;
+}
+.digest-bg-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.8rem;
+  margin-bottom: 0.4rem;
+}
+.digest-bg-tile {
+  font-weight: 700;
+  border-radius: 6px;
+  padding: 0.05rem 0.4rem;
+  font-size: 0.85rem;
+  background: var(--heat-bg);
+  color: var(--heat-ink);
+}
+.digest-bg-headline {
+  display: block;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.35;
+  margin-bottom: 0.3rem;
+}
+.digest-bg-summary { display: block; font-size: 0.88rem; line-height: 1.5; }
+.digest-bg-name { display: block; margin-top: 0.55rem; font-size: 0.85rem; }

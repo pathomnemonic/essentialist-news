@@ -3,6 +3,10 @@ from datetime import timedelta
 from pipeline.digest import (
     DigestEvent,
     UserPreferences,
+    cadence_due,
+    closest_events,
+    closest_limit,
+    period_events,
     plan_daily_sends,
     qualifying_events,
     should_send_digest,
@@ -64,6 +68,70 @@ def test_daily_send_cap_prioritizes_oldest_waiting():
     ]
     picked = plan_daily_sends(waiting, cap=2)
     assert picked == ["u-never", "u-old"]
+
+
+def test_daily_cadence_due_on_interval_not_on_threshold():
+    # 2026-12-01 refinement: daily means daily. Two cleared stories
+    # (below the old min 5 threshold) still make a daily reader due
+    # once a day has passed; the shortfall is filled, not waited out.
+    prefs = UserPreferences(user_id="u1", cadence="daily")
+    events = _events(2)
+    assert should_send_digest(prefs, events, None, NOW) is False
+    assert cadence_due(prefs, events, NOW - timedelta(days=2), NOW) is True
+    assert cadence_due(prefs, events, None, NOW) is True
+
+
+def test_daily_cadence_waits_the_day():
+    prefs = UserPreferences(user_id="u1", cadence="daily")
+    events = _events(3)
+    assert cadence_due(prefs, events, NOW - timedelta(hours=12), NOW) is False
+
+
+def test_weekly_cadence_waits_the_week_even_with_stories():
+    prefs = UserPreferences(user_id="u1", cadence="weekly")
+    events = _events(3)
+    assert cadence_due(prefs, events, NOW - timedelta(days=3), NOW) is False
+    assert cadence_due(prefs, events, NOW - timedelta(days=7), NOW) is True
+
+
+def test_no_send_at_all_when_nothing_scored_in_period():
+    # The one silent case: nothing scored since the last digest.
+    # The reader stays due and the period carries forward.
+    prefs = UserPreferences(user_id="u1", cadence="daily")
+    last = NOW - timedelta(days=2)
+    old = _events(6, days_ago=3)
+    assert period_events(old, prefs, last) == []
+    assert cadence_due(prefs, old, last, NOW) is False
+
+
+def test_threshold_cadence_never_uses_cadence_due():
+    prefs = UserPreferences(user_id="u1", cadence="threshold")
+    assert cadence_due(prefs, _events(9), None, NOW) is False
+
+
+def test_closest_events_are_below_bar_best_first_and_in_period():
+    prefs = UserPreferences(user_id="u1")  # floor 5.5
+    last = NOW - timedelta(days=2)
+    events = (
+        _events(1, composite=7.0, days_ago=1)
+        + [DigestEvent(id="b1", composite=5.0, domains=["Geopolitics"],
+                       event_date=NOW - timedelta(days=1)),
+           DigestEvent(id="b2", composite=4.0, domains=["Geopolitics"],
+                       event_date=NOW - timedelta(days=1)),
+           DigestEvent(id="b3", composite=5.2, domains=["Geopolitics"],
+                       event_date=NOW - timedelta(days=1)),
+           DigestEvent(id="old", composite=5.4, domains=["Geopolitics"],
+                       event_date=NOW - timedelta(days=3))]
+    )
+    closest = closest_events(events, prefs, last, 2)
+    assert [e.id for e in closest] == ["b3", "b1"]
+
+
+def test_closest_limit_tops_up_to_min_stories_and_fills_an_empty_bar():
+    prefs = UserPreferences(user_id="u1")  # min_stories 5
+    assert closest_limit(prefs, 5) == 0
+    assert closest_limit(prefs, 2) == 3
+    assert closest_limit(prefs, 0) == 5  # FALLBACK_STORY_COUNT
 
 
 def test_digest_styling_length_and_watch_words():

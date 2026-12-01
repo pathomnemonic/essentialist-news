@@ -389,10 +389,12 @@ test("a saved view restores the reader's settings on a fresh load", () => {
   assert.equal(
     Filters.restoreView({ sort: "sideways" }, defaults).sort,
     "significance-desc");
-  // A stored empty domain list is a real view (every domain
-  // switched off) and is honored, not widened back to all.
+  // A stored empty domain list means all domains (owner ruling,
+  // 2026-12-01): it restores as the full set, never as a view
+  // with no domains.
   assert.deepEqual(
-    Filters.restoreView({ domains: [] }, defaults).domains, []);
+    Filters.restoreView({ domains: [] }, defaults).domains,
+    Config.DOMAINS);
   // Garbage falls back piece by piece, never into a broken view:
   // unknown domains drop, an out of range bar clamps, an unknown
   // window returns to the default week.
@@ -816,12 +818,14 @@ test("each silence carries the copy its selection logic earns", () => {
       domainTotal: all.length, noDomains: false, timeframe: "7d",
     }),
     "Your bar is 6.0, and this view covers only the 3 domains you chose.");
+  // An empty domain list reads as every domain (owner ruling,
+  // 2026-12-01): the "includes no domains" state no longer exists.
   assert.equal(
     Filters.noMatchesCause({
       minScore: 6, domains: [], domainTotal: all.length,
-      noDomains: true, timeframe: "7d",
+      noDomains: false, timeframe: "7d",
     }),
-    "Your bar is 6.0, and this view includes no domains.");
+    "Your bar is 6.0, and this view covers every domain.");
   // The major view's cause names its effective bar, not the slider's.
   assert.equal(
     Filters.noMatchesCause({
@@ -861,29 +865,41 @@ test("domain chips: toggle, criteria, and summary agree in every state", () => {
   assert.deepEqual(
     Filters.toggleDomain([], "Geopolitics"), ["Geopolitics"]);
 
-  // Criteria translation: all reads as the empty list, none as the
-  // explicit noDomains flag, some as the list itself.
+  // Criteria translation: all reads as the empty list, and empty
+  // reads as all (owner ruling, 2026-12-01); some as the list.
   assert.deepEqual(Filters.criteriaDomains(all, all.length),
     { domains: [], noDomains: false });
   assert.deepEqual(Filters.criteriaDomains([], all.length),
-    { domains: [], noDomains: true });
+    { domains: [], noDomains: false });
   assert.deepEqual(Filters.criteriaDomains(["Geopolitics"], all.length),
     { domains: ["Geopolitics"], noDomains: false });
 
-  // The matcher honors the none state: nothing is in scope, so the
-  // view is empty and the counts are zero, never "all".
-  const noneCriteria = {
-    minScore: 0, timeframe: "30d", now: NOW,
+  // The matcher reads an empty selection as every domain: the
+  // owner's live scenario (bar 5.5, an empty stored domain list,
+  // stories at 7.0 and 6.5 in the data) shows the stories.
+  const emptyCriteria = {
+    minScore: 5.5, timeframe: "30d", now: NOW,
     ...Filters.criteriaDomains([], all.length),
   };
-  assert.deepEqual(Filters.filterEvents(SAMPLE, noneCriteria), []);
-  assert.equal(Filters.scopeCount(SAMPLE, noneCriteria), 0);
-  assert.equal(Filters.belowBarCount(SAMPLE, noneCriteria), 0);
+  const ownerEvents = [
+    ev("top", 7.0, ["Geopolitics"], 2),
+    ev("mid1", 6.5, ["Science & Medicine"], 3),
+    ev("mid2", 6.5, ["Climate & Energy"], 2),
+    ev("low", 4.0, ["Geopolitics"], 2),
+  ];
+  assert.deepEqual(
+    Filters.filterEvents(ownerEvents, emptyCriteria).map((e) => e.id),
+    ["top", "mid1", "mid2"]);
+  // A stored view whose domains list is empty restores as all.
+  const restored = Filters.restoreView(
+    { minScore: 5.5, domains: [], timeframe: "7d" },
+    { minScore: 5.5, timeframe: "7d", allDomains: all });
+  assert.deepEqual(restored.domains, all);
 
-  // The summary words match the chip state: all, some, one, none.
+  // The summary words match the chip state: all, some, one.
   const view = (domains) => ({
     minScore: 5.5, domains, domainTotal: all.length,
-    noDomains: domains.length === 0, timeframe: "7d",
+    noDomains: false, timeframe: "7d",
   });
   assert.equal(Filters.summarizeFilters(view(all)), "Bar 5.5 · All · 7 days");
   assert.equal(
@@ -897,7 +913,7 @@ test("domain chips: toggle, criteria, and summary agree in every state", () => {
     Filters.summarizeFilters(view(["Geopolitics"])),
     "Bar 5.5 · Geopolitics · 7 days");
   assert.equal(
-    Filters.summarizeFilters(view([])), "Bar 5.5 · No domains · 7 days");
+    Filters.summarizeFilters(view([])), "Bar 5.5 · All · 7 days");
 });
 
 test("threshold wording matches the rule: at the bar clears it", () => {
