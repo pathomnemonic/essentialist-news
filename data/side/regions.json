@@ -1,0 +1,1256 @@
+{
+ "regions": [
+  {
+   "id": "new-york-ny",
+   "name": "New York City",
+   "state": "New York",
+   "kind": "metro"
+  },
+  {
+   "id": "los-angeles-ca",
+   "name": "Los Angeles",
+   "state": "California",
+   "kind": "metro"
+  },
+  {
+   "id": "chicago-il",
+   "name": "Chicago",
+   "state": "Illinois",
+   "kind": "metro"
+  },
+  {
+   "id": "houston-tx",
+   "name": "Houston",
+   "state": "Texas",
+   "kind": "metro"
+  },
+  {
+   "id": "dallas-tx",
+   "name": "Dallas Fort Worth",
+   "state": "Texas",
+   "kind": "metro"
+  },
+  {
+   "id": "san-francisco-ca",
+   "name": "San Francisco Bay Area",
+   "state": "California",
+   "kind": "metro"
+  },
+  {
+   "id": "san-diego-ca",
+   "name": "San Diego",
+   "state": "California",
+   "kind": "metro"
+  },
+  {
+   "id": "phoenix-az",
+   "name": "Phoenix",
+   "state": "Arizona",
+   "kind": "metro"
+  },
+  {
+   "id": "tucson-az",
+   "name": "Tucson",
+   "state": "Arizona",
+   "kind": "metro"
+  },
+  {
+   "id": "atlanta-ga",
+   "name": "Atlanta",
+   "state": "Georgia",
+   "kind": "metro"
+  },
+  {
+   "id": "boston-ma",
+   "name": "Boston",
+   "state": "Massachusetts",
+   "kind": "metro"
+  },
+  {
+   "id": "seattle-wa",
+   "name": "Seattle",
+   "state": "Washington",
+   "kind": "metro"
+  },
+  {
+   "id": "denver-co",
+   "name": "Denver",
+   "state": "Colorado",
+   "kind": "metro"
+  },
+  {
+   "id": "miami-fl",
+   "name": "Miami",
+   "state": "Florida",
+   "kind": "metro"
+  },
+  {
+   "id": "philadelphia-pa",
+   "name": "Philadelphia",
+   "state": "Pennsylvania",
+   "kind": "metro"
+  },
+  {
+   "id": "washington-dc",
+   "name": "Washington DC",
+   "state": "District of Columbia",
+   "kind": "metro"
+  },
+  {
+   "id": "minneapolis-mn",
+   "name": "Minneapolis St. Paul",
+   "state": "Minnesota",
+   "kind": "metro"
+  },
+  {
+   "id": "portland-or",
+   "name": "Portland",
+   "state": "Oregon",
+   "kind": "metro"
+  },
+  {
+   "id": "las-vegas-nv",
+   "name": "Las Vegas",
+   "state": "Nevada",
+   "kind": "metro"
+  },
+  {
+   "id": "austin-tx",
+   "name": "Austin",
+   "state": "Texas",
+   "kind": "metro"
+  },
+  {
+   "id": "san-antonio-tx",
+   "name": "San Antonio",
+   "state": "Texas",
+   "kind": "metro"
+  },
+  {
+   "id": "nashville-tn",
+   "name": "Nashville",
+   "state": "Tennessee",
+   "kind": "metro"
+  },
+  {
+   "id": "charlotte-nc",
+   "name": "Charlotte",
+   "state": "North Carolina",
+   "kind": "metro"
+  },
+  {
+   "id": "columbus-oh",
+   "name": "Columbus",
+   "state": "Ohio",
+   "kind": "metro"
+  },
+  {
+   "id": "indianapolis-in",
+   "name": "Indianapolis",
+   "state": "Indiana",
+   "kind": "metro"
+  },
+  {
+   "id": "milwaukee-wi",
+   "name": "Milwaukee",
+   "state": "Wisconsin",
+   "kind": "metro"
+  },
+  {
+   "id": "salt-lake-city-ut",
+   "name": "Salt Lake City",
+   "state": "Utah",
+   "kind": "metro"
+  },
+  {
+   "id": "albuquerque-nm",
+   "name": "Albuquerque",
+   "state": "New Mexico",
+   "kind": "metro"
+  },
+  {
+   "id": "oklahoma-city-ok",
+   "name": "Oklahoma City",
+   "state": "Oklahoma",
+   "kind": "metro"
+  },
+  {
+   "id": "new-orleans-la",
+   "name": "New Orleans",
+   "state": "Louisiana",
+   "kind": "metro"
+  },
+  {
+   "id": "memphis-tn",
+   "name": "Memphis",
+   "state": "Tennessee",
+   "kind": "metro"
+  },
+  {
+   "id": "st-louis-mo",
+   "name": "St. Louis",
+   "state": "Missouri",
+   "kind": "metro"
+  },
+  {
+   "id": "kansas-city-mo",
+   "name": "Kansas City",
+   "state": "Missouri",
+   "kind": "metro"
+  },
+  {
+   "id": "pittsburgh-pa",
+   "name": "Pittsburgh",
+   "state": "Pennsylvania",
+   "kind": "metro"
+  },
+  {
+   "id": "cleveland-oh",
+   "name": "Cleveland",
+   "state": "Ohio",
+   "kind": "metro"
+  },
+  {
+   "id": "cincinnati-oh",
+   "name": "Cincinnati",
+   "state": "Ohio",
+   "kind": "metro"
+  },
+  {
+   "id": "sacramento-ca",
+   "name": "Sacramento",
+   "state": "California",
+   "kind": "metro"
+  },
+  {
+   "id": "orlando-fl",
+   "name": "Orlando",
+   "state": "Florida",
+   "kind": "metro"
+  },
+  {
+   "id": "tampa-fl",
+   "name": "Tampa",
+   "state": "Florida",
+   "kind": "metro"
+  },
+  {
+   "id": "jacksonville-fl",
+   "name": "Jacksonville",
+   "state": "Florida",
+   "kind": "metro"
+  },
+  {
+   "id": "detroit-mi",
+   "name": "Detroit",
+   "state": "Michigan",
+   "kind": "metro"
+  },
+  {
+   "id": "baltimore-md",
+   "name": "Baltimore",
+   "state": "Maryland",
+   "kind": "metro"
+  },
+  {
+   "id": "richmond-va",
+   "name": "Richmond",
+   "state": "Virginia",
+   "kind": "metro"
+  },
+  {
+   "id": "boise-id",
+   "name": "Boise",
+   "state": "Idaho",
+   "kind": "metro"
+  },
+  {
+   "id": "des-moines-ia",
+   "name": "Des Moines",
+   "state": "Iowa",
+   "kind": "metro"
+  },
+  {
+   "id": "little-rock-ar",
+   "name": "Little Rock",
+   "state": "Arkansas",
+   "kind": "metro"
+  },
+  {
+   "id": "jackson-ms",
+   "name": "Jackson",
+   "state": "Mississippi",
+   "kind": "metro"
+  },
+  {
+   "id": "birmingham-al",
+   "name": "Birmingham",
+   "state": "Alabama",
+   "kind": "metro"
+  },
+  {
+   "id": "louisville-ky",
+   "name": "Louisville",
+   "state": "Kentucky",
+   "kind": "metro"
+  },
+  {
+   "id": "charleston-sc",
+   "name": "Charleston",
+   "state": "South Carolina",
+   "kind": "metro"
+  },
+  {
+   "id": "columbia-sc",
+   "name": "Columbia",
+   "state": "South Carolina",
+   "kind": "metro"
+  },
+  {
+   "id": "knoxville-tn",
+   "name": "Knoxville",
+   "state": "Tennessee",
+   "kind": "metro"
+  },
+  {
+   "id": "el-paso-tx",
+   "name": "El Paso",
+   "state": "Texas",
+   "kind": "metro"
+  },
+  {
+   "id": "wichita-ks",
+   "name": "Wichita",
+   "state": "Kansas",
+   "kind": "metro"
+  },
+  {
+   "id": "omaha-ne",
+   "name": "Omaha",
+   "state": "Nebraska",
+   "kind": "metro"
+  },
+  {
+   "id": "tulsa-ok",
+   "name": "Tulsa",
+   "state": "Oklahoma",
+   "kind": "metro"
+  },
+  {
+   "id": "fresno-ca",
+   "name": "Fresno",
+   "state": "California",
+   "kind": "metro"
+  },
+  {
+   "id": "inland-empire-ca",
+   "name": "Inland Empire",
+   "state": "California",
+   "kind": "metro"
+  },
+  {
+   "id": "honolulu-hi",
+   "name": "Honolulu",
+   "state": "Hawaii",
+   "kind": "metro"
+  },
+  {
+   "id": "anchorage-ak",
+   "name": "Anchorage",
+   "state": "Alaska",
+   "kind": "metro"
+  },
+  {
+   "id": "reno-nv",
+   "name": "Reno",
+   "state": "Nevada",
+   "kind": "metro"
+  },
+  {
+   "id": "spokane-wa",
+   "name": "Spokane",
+   "state": "Washington",
+   "kind": "metro"
+  },
+  {
+   "id": "madison-wi",
+   "name": "Madison",
+   "state": "Wisconsin",
+   "kind": "metro"
+  },
+  {
+   "id": "fargo-nd",
+   "name": "Fargo",
+   "state": "North Dakota",
+   "kind": "metro"
+  },
+  {
+   "id": "sioux-falls-sd",
+   "name": "Sioux Falls",
+   "state": "South Dakota",
+   "kind": "metro"
+  },
+  {
+   "id": "raleigh-nc",
+   "name": "Raleigh Durham",
+   "state": "North Carolina",
+   "kind": "metro"
+  },
+  {
+   "id": "grand-rapids-mi",
+   "name": "Grand Rapids",
+   "state": "Michigan",
+   "kind": "metro"
+  },
+  {
+   "id": "al",
+   "name": "Alabama",
+   "state": "Alabama",
+   "kind": "state"
+  },
+  {
+   "id": "ak",
+   "name": "Alaska",
+   "state": "Alaska",
+   "kind": "state"
+  },
+  {
+   "id": "az",
+   "name": "Arizona",
+   "state": "Arizona",
+   "kind": "state"
+  },
+  {
+   "id": "ar",
+   "name": "Arkansas",
+   "state": "Arkansas",
+   "kind": "state"
+  },
+  {
+   "id": "ca",
+   "name": "California",
+   "state": "California",
+   "kind": "state"
+  },
+  {
+   "id": "co",
+   "name": "Colorado",
+   "state": "Colorado",
+   "kind": "state"
+  },
+  {
+   "id": "ct",
+   "name": "Connecticut",
+   "state": "Connecticut",
+   "kind": "state"
+  },
+  {
+   "id": "de",
+   "name": "Delaware",
+   "state": "Delaware",
+   "kind": "state"
+  },
+  {
+   "id": "dc",
+   "name": "District of Columbia",
+   "state": "District of Columbia",
+   "kind": "state"
+  },
+  {
+   "id": "fl",
+   "name": "Florida",
+   "state": "Florida",
+   "kind": "state"
+  },
+  {
+   "id": "ga",
+   "name": "Georgia",
+   "state": "Georgia",
+   "kind": "state"
+  },
+  {
+   "id": "hi",
+   "name": "Hawaii",
+   "state": "Hawaii",
+   "kind": "state"
+  },
+  {
+   "id": "id",
+   "name": "Idaho",
+   "state": "Idaho",
+   "kind": "state"
+  },
+  {
+   "id": "il",
+   "name": "Illinois",
+   "state": "Illinois",
+   "kind": "state"
+  },
+  {
+   "id": "in",
+   "name": "Indiana",
+   "state": "Indiana",
+   "kind": "state"
+  },
+  {
+   "id": "ia",
+   "name": "Iowa",
+   "state": "Iowa",
+   "kind": "state"
+  },
+  {
+   "id": "ks",
+   "name": "Kansas",
+   "state": "Kansas",
+   "kind": "state"
+  },
+  {
+   "id": "ky",
+   "name": "Kentucky",
+   "state": "Kentucky",
+   "kind": "state"
+  },
+  {
+   "id": "la",
+   "name": "Louisiana",
+   "state": "Louisiana",
+   "kind": "state"
+  },
+  {
+   "id": "me",
+   "name": "Maine",
+   "state": "Maine",
+   "kind": "state"
+  },
+  {
+   "id": "md",
+   "name": "Maryland",
+   "state": "Maryland",
+   "kind": "state"
+  },
+  {
+   "id": "ma",
+   "name": "Massachusetts",
+   "state": "Massachusetts",
+   "kind": "state"
+  },
+  {
+   "id": "mi",
+   "name": "Michigan",
+   "state": "Michigan",
+   "kind": "state"
+  },
+  {
+   "id": "mn",
+   "name": "Minnesota",
+   "state": "Minnesota",
+   "kind": "state"
+  },
+  {
+   "id": "ms",
+   "name": "Mississippi",
+   "state": "Mississippi",
+   "kind": "state"
+  },
+  {
+   "id": "mo",
+   "name": "Missouri",
+   "state": "Missouri",
+   "kind": "state"
+  },
+  {
+   "id": "mt",
+   "name": "Montana",
+   "state": "Montana",
+   "kind": "state"
+  },
+  {
+   "id": "ne",
+   "name": "Nebraska",
+   "state": "Nebraska",
+   "kind": "state"
+  },
+  {
+   "id": "nv",
+   "name": "Nevada",
+   "state": "Nevada",
+   "kind": "state"
+  },
+  {
+   "id": "nh",
+   "name": "New Hampshire",
+   "state": "New Hampshire",
+   "kind": "state"
+  },
+  {
+   "id": "nj",
+   "name": "New Jersey",
+   "state": "New Jersey",
+   "kind": "state"
+  },
+  {
+   "id": "nm",
+   "name": "New Mexico",
+   "state": "New Mexico",
+   "kind": "state"
+  },
+  {
+   "id": "ny",
+   "name": "New York",
+   "state": "New York",
+   "kind": "state"
+  },
+  {
+   "id": "nc",
+   "name": "North Carolina",
+   "state": "North Carolina",
+   "kind": "state"
+  },
+  {
+   "id": "nd",
+   "name": "North Dakota",
+   "state": "North Dakota",
+   "kind": "state"
+  },
+  {
+   "id": "oh",
+   "name": "Ohio",
+   "state": "Ohio",
+   "kind": "state"
+  },
+  {
+   "id": "ok",
+   "name": "Oklahoma",
+   "state": "Oklahoma",
+   "kind": "state"
+  },
+  {
+   "id": "or",
+   "name": "Oregon",
+   "state": "Oregon",
+   "kind": "state"
+  },
+  {
+   "id": "pa",
+   "name": "Pennsylvania",
+   "state": "Pennsylvania",
+   "kind": "state"
+  },
+  {
+   "id": "ri",
+   "name": "Rhode Island",
+   "state": "Rhode Island",
+   "kind": "state"
+  },
+  {
+   "id": "sc",
+   "name": "South Carolina",
+   "state": "South Carolina",
+   "kind": "state"
+  },
+  {
+   "id": "sd",
+   "name": "South Dakota",
+   "state": "South Dakota",
+   "kind": "state"
+  },
+  {
+   "id": "tn",
+   "name": "Tennessee",
+   "state": "Tennessee",
+   "kind": "state"
+  },
+  {
+   "id": "tx",
+   "name": "Texas",
+   "state": "Texas",
+   "kind": "state"
+  },
+  {
+   "id": "ut",
+   "name": "Utah",
+   "state": "Utah",
+   "kind": "state"
+  },
+  {
+   "id": "vt",
+   "name": "Vermont",
+   "state": "Vermont",
+   "kind": "state"
+  },
+  {
+   "id": "va",
+   "name": "Virginia",
+   "state": "Virginia",
+   "kind": "state"
+  },
+  {
+   "id": "wa",
+   "name": "Washington",
+   "state": "Washington",
+   "kind": "state"
+  },
+  {
+   "id": "wv",
+   "name": "West Virginia",
+   "state": "West Virginia",
+   "kind": "state"
+  },
+  {
+   "id": "wi",
+   "name": "Wisconsin",
+   "state": "Wisconsin",
+   "kind": "state"
+  },
+  {
+   "id": "wy",
+   "name": "Wyoming",
+   "state": "Wyoming",
+   "kind": "state"
+  },
+  {
+   "id": "pr",
+   "name": "Puerto Rico",
+   "state": "Puerto Rico",
+   "kind": "state"
+  },
+  {
+   "id": "gu",
+   "name": "Guam",
+   "state": "Guam",
+   "kind": "state"
+  }
+ ],
+ "metro_prefixes": {
+  "18": "boston-ma",
+  "19": "boston-ma",
+  "20": "boston-ma",
+  "21": "boston-ma",
+  "22": "boston-ma",
+  "24": "boston-ma",
+  "100": "new-york-ny",
+  "101": "new-york-ny",
+  "102": "new-york-ny",
+  "103": "new-york-ny",
+  "104": "new-york-ny",
+  "105": "new-york-ny",
+  "106": "new-york-ny",
+  "107": "new-york-ny",
+  "108": "new-york-ny",
+  "109": "new-york-ny",
+  "110": "new-york-ny",
+  "111": "new-york-ny",
+  "112": "new-york-ny",
+  "113": "new-york-ny",
+  "114": "new-york-ny",
+  "115": "new-york-ny",
+  "116": "new-york-ny",
+  "117": "new-york-ny",
+  "118": "new-york-ny",
+  "119": "new-york-ny",
+  "152": "pittsburgh-pa",
+  "190": "philadelphia-pa",
+  "191": "philadelphia-pa",
+  "200": "washington-dc",
+  "201": "washington-dc",
+  "202": "washington-dc",
+  "203": "washington-dc",
+  "204": "washington-dc",
+  "205": "washington-dc",
+  "212": "baltimore-md",
+  "232": "richmond-va",
+  "276": "raleigh-nc",
+  "277": "raleigh-nc",
+  "282": "charlotte-nc",
+  "292": "columbia-sc",
+  "294": "charleston-sc",
+  "300": "atlanta-ga",
+  "301": "atlanta-ga",
+  "302": "atlanta-ga",
+  "303": "atlanta-ga",
+  "322": "jacksonville-fl",
+  "328": "orlando-fl",
+  "330": "miami-fl",
+  "331": "miami-fl",
+  "332": "miami-fl",
+  "336": "tampa-fl",
+  "352": "birmingham-al",
+  "372": "nashville-tn",
+  "379": "knoxville-tn",
+  "381": "memphis-tn",
+  "392": "jackson-ms",
+  "402": "louisville-ky",
+  "432": "columbus-oh",
+  "441": "cleveland-oh",
+  "452": "cincinnati-oh",
+  "462": "indianapolis-in",
+  "482": "detroit-mi",
+  "495": "grand-rapids-mi",
+  "503": "des-moines-ia",
+  "532": "milwaukee-wi",
+  "537": "madison-wi",
+  "551": "minneapolis-mn",
+  "553": "minneapolis-mn",
+  "554": "minneapolis-mn",
+  "571": "sioux-falls-sd",
+  "581": "fargo-nd",
+  "600": "chicago-il",
+  "601": "chicago-il",
+  "602": "chicago-il",
+  "603": "chicago-il",
+  "604": "chicago-il",
+  "605": "chicago-il",
+  "606": "chicago-il",
+  "607": "chicago-il",
+  "608": "chicago-il",
+  "631": "st-louis-mo",
+  "641": "kansas-city-mo",
+  "672": "wichita-ks",
+  "681": "omaha-ne",
+  "701": "new-orleans-la",
+  "722": "little-rock-ar",
+  "731": "oklahoma-city-ok",
+  "741": "tulsa-ok",
+  "750": "dallas-tx",
+  "751": "dallas-tx",
+  "752": "dallas-tx",
+  "753": "dallas-tx",
+  "760": "dallas-tx",
+  "761": "dallas-tx",
+  "770": "houston-tx",
+  "771": "houston-tx",
+  "772": "houston-tx",
+  "773": "houston-tx",
+  "774": "houston-tx",
+  "775": "houston-tx",
+  "782": "san-antonio-tx",
+  "787": "austin-tx",
+  "799": "el-paso-tx",
+  "800": "denver-co",
+  "801": "denver-co",
+  "802": "denver-co",
+  "837": "boise-id",
+  "841": "salt-lake-city-ut",
+  "850": "phoenix-az",
+  "851": "phoenix-az",
+  "852": "phoenix-az",
+  "853": "phoenix-az",
+  "856": "tucson-az",
+  "857": "tucson-az",
+  "871": "albuquerque-nm",
+  "891": "las-vegas-nv",
+  "895": "reno-nv",
+  "900": "los-angeles-ca",
+  "901": "los-angeles-ca",
+  "902": "los-angeles-ca",
+  "903": "los-angeles-ca",
+  "904": "los-angeles-ca",
+  "905": "los-angeles-ca",
+  "906": "los-angeles-ca",
+  "907": "los-angeles-ca",
+  "908": "los-angeles-ca",
+  "910": "los-angeles-ca",
+  "911": "los-angeles-ca",
+  "912": "los-angeles-ca",
+  "913": "los-angeles-ca",
+  "914": "los-angeles-ca",
+  "915": "los-angeles-ca",
+  "916": "los-angeles-ca",
+  "917": "los-angeles-ca",
+  "918": "los-angeles-ca",
+  "919": "san-diego-ca",
+  "920": "san-diego-ca",
+  "921": "san-diego-ca",
+  "923": "inland-empire-ca",
+  "925": "inland-empire-ca",
+  "937": "fresno-ca",
+  "940": "san-francisco-ca",
+  "941": "san-francisco-ca",
+  "942": "san-francisco-ca",
+  "943": "san-francisco-ca",
+  "944": "san-francisco-ca",
+  "945": "san-francisco-ca",
+  "946": "san-francisco-ca",
+  "947": "san-francisco-ca",
+  "948": "san-francisco-ca",
+  "949": "san-francisco-ca",
+  "950": "san-francisco-ca",
+  "951": "san-francisco-ca",
+  "958": "sacramento-ca",
+  "968": "honolulu-hi",
+  "970": "portland-or",
+  "971": "portland-or",
+  "972": "portland-or",
+  "980": "seattle-wa",
+  "981": "seattle-wa",
+  "992": "spokane-wa",
+  "995": "anchorage-ak"
+ },
+ "state_ranges": [
+  {
+   "lo": 0,
+   "hi": 4,
+   "code": "ny"
+  },
+  {
+   "lo": 5,
+   "hi": 5,
+   "code": "ny"
+  },
+  {
+   "lo": 6,
+   "hi": 9,
+   "code": "pr"
+  },
+  {
+   "lo": 10,
+   "hi": 27,
+   "code": "ma"
+  },
+  {
+   "lo": 28,
+   "hi": 29,
+   "code": "ri"
+  },
+  {
+   "lo": 30,
+   "hi": 38,
+   "code": "nh"
+  },
+  {
+   "lo": 39,
+   "hi": 49,
+   "code": "me"
+  },
+  {
+   "lo": 50,
+   "hi": 59,
+   "code": "vt"
+  },
+  {
+   "lo": 60,
+   "hi": 69,
+   "code": "ct"
+  },
+  {
+   "lo": 70,
+   "hi": 89,
+   "code": "nj"
+  },
+  {
+   "lo": 90,
+   "hi": 99,
+   "code": "nj"
+  },
+  {
+   "lo": 100,
+   "hi": 149,
+   "code": "ny"
+  },
+  {
+   "lo": 150,
+   "hi": 196,
+   "code": "pa"
+  },
+  {
+   "lo": 197,
+   "hi": 199,
+   "code": "de"
+  },
+  {
+   "lo": 200,
+   "hi": 205,
+   "code": "dc"
+  },
+  {
+   "lo": 206,
+   "hi": 219,
+   "code": "md"
+  },
+  {
+   "lo": 220,
+   "hi": 246,
+   "code": "va"
+  },
+  {
+   "lo": 247,
+   "hi": 268,
+   "code": "wv"
+  },
+  {
+   "lo": 269,
+   "hi": 269,
+   "code": "va"
+  },
+  {
+   "lo": 270,
+   "hi": 289,
+   "code": "nc"
+  },
+  {
+   "lo": 290,
+   "hi": 299,
+   "code": "sc"
+  },
+  {
+   "lo": 300,
+   "hi": 319,
+   "code": "ga"
+  },
+  {
+   "lo": 320,
+   "hi": 349,
+   "code": "fl"
+  },
+  {
+   "lo": 350,
+   "hi": 369,
+   "code": "al"
+  },
+  {
+   "lo": 370,
+   "hi": 385,
+   "code": "tn"
+  },
+  {
+   "lo": 386,
+   "hi": 399,
+   "code": "ms"
+  },
+  {
+   "lo": 400,
+   "hi": 427,
+   "code": "ky"
+  },
+  {
+   "lo": 428,
+   "hi": 429,
+   "code": "ky"
+  },
+  {
+   "lo": 430,
+   "hi": 459,
+   "code": "oh"
+  },
+  {
+   "lo": 460,
+   "hi": 479,
+   "code": "in"
+  },
+  {
+   "lo": 480,
+   "hi": 499,
+   "code": "mi"
+  },
+  {
+   "lo": 500,
+   "hi": 528,
+   "code": "ia"
+  },
+  {
+   "lo": 529,
+   "hi": 529,
+   "code": "ia"
+  },
+  {
+   "lo": 530,
+   "hi": 549,
+   "code": "wi"
+  },
+  {
+   "lo": 550,
+   "hi": 567,
+   "code": "mn"
+  },
+  {
+   "lo": 568,
+   "hi": 569,
+   "code": "mn"
+  },
+  {
+   "lo": 570,
+   "hi": 577,
+   "code": "sd"
+  },
+  {
+   "lo": 578,
+   "hi": 579,
+   "code": "sd"
+  },
+  {
+   "lo": 580,
+   "hi": 588,
+   "code": "nd"
+  },
+  {
+   "lo": 589,
+   "hi": 589,
+   "code": "nd"
+  },
+  {
+   "lo": 590,
+   "hi": 599,
+   "code": "mt"
+  },
+  {
+   "lo": 600,
+   "hi": 629,
+   "code": "il"
+  },
+  {
+   "lo": 630,
+   "hi": 658,
+   "code": "mo"
+  },
+  {
+   "lo": 659,
+   "hi": 659,
+   "code": "mo"
+  },
+  {
+   "lo": 660,
+   "hi": 679,
+   "code": "ks"
+  },
+  {
+   "lo": 680,
+   "hi": 693,
+   "code": "ne"
+  },
+  {
+   "lo": 694,
+   "hi": 699,
+   "code": "ne"
+  },
+  {
+   "lo": 700,
+   "hi": 714,
+   "code": "la"
+  },
+  {
+   "lo": 715,
+   "hi": 715,
+   "code": "la"
+  },
+  {
+   "lo": 716,
+   "hi": 729,
+   "code": "ar"
+  },
+  {
+   "lo": 730,
+   "hi": 749,
+   "code": "ok"
+  },
+  {
+   "lo": 750,
+   "hi": 799,
+   "code": "tx"
+  },
+  {
+   "lo": 800,
+   "hi": 816,
+   "code": "co"
+  },
+  {
+   "lo": 817,
+   "hi": 819,
+   "code": "tx"
+  },
+  {
+   "lo": 820,
+   "hi": 831,
+   "code": "wy"
+  },
+  {
+   "lo": 832,
+   "hi": 838,
+   "code": "id"
+  },
+  {
+   "lo": 839,
+   "hi": 839,
+   "code": "id"
+  },
+  {
+   "lo": 840,
+   "hi": 847,
+   "code": "ut"
+  },
+  {
+   "lo": 848,
+   "hi": 849,
+   "code": "ut"
+  },
+  {
+   "lo": 850,
+   "hi": 865,
+   "code": "az"
+  },
+  {
+   "lo": 866,
+   "hi": 869,
+   "code": "az"
+  },
+  {
+   "lo": 870,
+   "hi": 884,
+   "code": "nm"
+  },
+  {
+   "lo": 885,
+   "hi": 885,
+   "code": "tx"
+  },
+  {
+   "lo": 886,
+   "hi": 888,
+   "code": "nm"
+  },
+  {
+   "lo": 889,
+   "hi": 898,
+   "code": "nv"
+  },
+  {
+   "lo": 899,
+   "hi": 899,
+   "code": "nv"
+  },
+  {
+   "lo": 900,
+   "hi": 961,
+   "code": "ca"
+  },
+  {
+   "lo": 962,
+   "hi": 966,
+   "code": "ca"
+  },
+  {
+   "lo": 967,
+   "hi": 968,
+   "code": "hi"
+  },
+  {
+   "lo": 969,
+   "hi": 969,
+   "code": "gu"
+  },
+  {
+   "lo": 970,
+   "hi": 979,
+   "code": "or"
+  },
+  {
+   "lo": 980,
+   "hi": 994,
+   "code": "wa"
+  },
+  {
+   "lo": 995,
+   "hi": 999,
+   "code": "ak"
+  }
+ ]
+}
