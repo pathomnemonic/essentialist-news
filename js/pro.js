@@ -227,6 +227,21 @@
     });
   }
 
+  // The address every sign in flow returns to: this app's own
+  // account page, built from the origin AND the directory the
+  // reader is actually in. The fleet's shape (Dx Dash and Language
+  // Dash return to origin + pathname). Building from the origin
+  // alone drops the /essentialist-news subpath: the return then
+  // lands on a GitHub 404 at the domain root, and because that
+  // address is not on the shared project's uri_allow_list,
+  // Supabase falls back to the project Site URL, which is another
+  // app's home. Every app on the shared project names its own
+  // return address; none may rely on the shared default.
+  function authReturnUrl(origin, pathname) {
+    var dir = String(pathname || "/").replace(/[^/]*$/, "");
+    return String(origin || "") + dir + "account.html";
+  }
+
   var ProLogic = {
     GATED_FEATURES: GATED_FEATURES,
     canUse: canUse,
@@ -241,6 +256,7 @@
     exportStoryText: exportStoryText,
     exportWeekText: exportWeekText,
     weekEvents: weekEvents,
+    authReturnUrl: authReturnUrl,
   };
 
   global.ProLogic = ProLogic;

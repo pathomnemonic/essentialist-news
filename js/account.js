@@ -662,9 +662,19 @@
 
   // --- Auth methods (the fleet's set) ----------------------------------------
 
+  // Every redirect bearing flow returns to this app's own account
+  // page (see ProLogic.authReturnUrl for why the subpath matters).
+  function authReturnUrl() {
+    return P.authReturnUrl(window.location.origin, window.location.pathname);
+  }
+
   function signUp(email, password) {
     return client().then(function (sb) {
-      return sb.auth.signUp({ email: email, password: password });
+      return sb.auth.signUp({
+        email: email,
+        password: password,
+        options: { emailRedirectTo: authReturnUrl() },
+      });
     });
   }
   function signInPassword(email, password) {
@@ -676,7 +686,7 @@
     return client().then(function (sb) {
       return sb.auth.signInWithOtp({
         email: email,
-        options: { emailRedirectTo: window.location.origin + "/account.html" },
+        options: { emailRedirectTo: authReturnUrl() },
       });
     });
   }
@@ -684,7 +694,7 @@
     return client().then(function (sb) {
       return sb.auth.signInWithOAuth({
         provider: provider,
-        options: { redirectTo: window.location.origin + "/account.html" },
+        options: { redirectTo: authReturnUrl() },
       });
     });
   }
