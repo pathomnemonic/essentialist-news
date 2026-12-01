@@ -259,6 +259,18 @@
 
 * { box-sizing: border-box; }
 
+/* Reader text size (iteration 15, gap G8): one scale the story
+ * text sizes multiply by (headlines, summaries, the expansion's
+ * body, in every card form). Standard, the default, is 1: the
+ * sizes the app has always used, and no attribute is set. Only
+ * the story text scales: the chrome, the controls, and the score
+ * tiles stay put, so the largest size cannot break the layout,
+ * and headlines are never truncated at any size (the standing
+ * rule), so a larger headline simply takes the lines it needs. */
+html { --reader-scale: 1; }
+html[data-text-size="compact"] { --reader-scale: 0.92; }
+html[data-text-size="large"] { --reader-scale: 1.15; }
+
 body {
   margin: 0 auto;
   max-width: 46rem;
@@ -511,8 +523,8 @@ a:hover { text-decoration-thickness: 2px; }
   flex-direction: column;
 }
 .feed-list .card.card-stage { padding: 1.15rem 1.2rem 3.4rem; }
-.card-stage .card-headline { font-size: 1.5rem; line-height: 1.25; }
-.card-stage .summary { font-size: 1.02rem; line-height: 1.6; }
+.card-stage .card-headline { font-size: calc(1.5rem * var(--reader-scale, 1)); line-height: 1.25; }
+.card-stage .summary { font-size: calc(1.02rem * var(--reader-scale, 1)); line-height: 1.6; }
 .card-stage-nav {
   position: absolute;
   left: 0;
@@ -706,7 +718,7 @@ a:hover { text-decoration-thickness: 2px; }
   -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
-  font-size: 0.88rem;
+  font-size: calc(0.88rem * var(--reader-scale, 1));
 }
 /* The list face's title runs a step smaller than the full
  * form's (iteration 13). Iteration 14 removes the two line cap
@@ -716,7 +728,7 @@ a:hover { text-decoration-thickness: 2px; }
  * clamp above stays; the iteration 13 density target yields
  * to this ruling where the two conflict. */
 .card-list .card-headline {
-  font-size: 1.08rem;
+  font-size: calc(1.08rem * var(--reader-scale, 1));
   line-height: 1.3;
 }
 
@@ -814,7 +826,7 @@ a:hover { text-decoration-thickness: 2px; }
   margin: 0 0 0.3rem;
   color: var(--ink);
 }
-.extended-text { font-size: 0.95rem; line-height: 1.55; margin: 0; }
+.extended-text { font-size: calc(0.95rem * var(--reader-scale, 1)); line-height: 1.55; margin: 0; }
 
 /* The split between stories new since the last visit and earlier ones:
  * a quiet label on a hairline, never a banner. */
@@ -1005,7 +1017,7 @@ button.tag:active {
 .heat-orange { --heat-bg: var(--heat-orange-bg); --heat-ink: var(--heat-orange-ink); }
 .heat-red { --heat-bg: var(--heat-red-bg); --heat-ink: var(--heat-red-ink); }
 .card-headline {
-  font-size: 1.3rem;
+  font-size: calc(1.3rem * var(--reader-scale, 1));
   font-weight: 650;
   letter-spacing: -0.01em;
   line-height: 1.27;
@@ -1070,7 +1082,7 @@ button.tag:active {
   background: var(--accent);
   opacity: 0.75;
 }
-.summary { font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.6rem; }
+.summary { font-size: calc(0.95rem * var(--reader-scale, 1)); line-height: 1.55; margin: 0 0 0.6rem; }
 /* The assessment block (iteration 7): the significance line and
  * the trust and arc line grouped under the summary as one quieter
  * unit, the two lines close together inside it. Iteration 10
@@ -1125,7 +1137,7 @@ button.tag:active {
   border-left: 3px solid var(--border);
   padding: 0.25rem 0 0.25rem 0.9rem;
   margin: 0 0 0.5rem;
-  font-size: 0.95rem;
+  font-size: calc(0.95rem * var(--reader-scale, 1));
   line-height: 1.55;
 }
 .differ-title, .sources-title {
@@ -1139,6 +1151,67 @@ button.tag:active {
 
 .source-list { list-style: none; margin: 0; padding: 0; }
 .source-list li { margin: 0.3rem 0; }
+
+/* Panel bias ratings (iteration 15). The card face's line: one
+ * quiet factual line under the top line, in the muted register,
+ * naming the lead outlet, its rating word, and the panel's
+ * agreement. Nothing about it competes with the headline. */
+.bias-line {
+  margin: 0 0 0.45rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+/* The per outlet label in the Sources list: the rating word in
+ * small muted text beside the outlet's name, never a badge, never
+ * a color: the rating is a fact about the outlet, not a verdict
+ * on the story. */
+.source-bias {
+  margin-left: 0.5rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+/* The coverage bar: the rated sources' Left, Center, and Right
+ * shares as one slim segmented bar at the top of the Sources
+ * section, the shares stated in words under it, and the one
+ * sided note in the same quiet voice. The segment colors are
+ * muted and fixed: they name positions, not parties, and they
+ * never change with the color scheme. */
+.coverage { margin: 0 0 0.6rem; }
+.coverage-bar {
+  display: flex;
+  height: 0.4rem;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--border);
+}
+.coverage-seg { display: block; height: 100%; }
+.coverage-left { background: #7d9fc4; }
+.coverage-center { background: #b9c2cc; }
+.coverage-right { background: #c49a7d; }
+.coverage-text { margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--muted); }
+.coverage-note { margin: 0.2rem 0 0; font-size: 0.8rem; color: var(--muted); }
+
+/* Below the bar (iteration 15): a story the subject view's
+ * reveal let in under the reader's bar reads quieter than the
+ * stories that cleared it: the whole card steps back a little,
+ * and its headline and summary soften. Its score tile keeps its
+ * heat color and its size: the score is still the score. */
+.card-below-bar { opacity: 0.82; }
+.card-below-bar .card-headline a { color: var(--ink); }
+.card-below-bar .summary { color: var(--muted); }
+
+/* The subject view's reveal control sits at the foot of the
+ * view, in the reveal button's own register. */
+.subject-reveal-block { text-align: center; margin: 0.4rem 0 1rem; }
+
+/* A note inside the Filters sheet, under a control that needs a
+ * sentence of explanation (the bias control's unrated rule). */
+.filter-note {
+  margin: 0.5rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
 /* The compact face form: the first names as links, then one quiet
  * button that opens the full list in place. It is a button, not a
  * link: a soft border and a pill shape, in the register of the
@@ -1404,7 +1477,7 @@ button.tag:active {
 
 @media (max-width: 34rem) {
   .page-title { font-size: 1.45rem; }
-  .card-headline { font-size: 1.13rem; }
+  .card-headline { font-size: calc(1.13rem * var(--reader-scale, 1)); }
   .meter-row { grid-template-columns: 5.5rem 1fr 2.2rem; }
 }
 

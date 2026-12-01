@@ -44,6 +44,21 @@
   // summary disagreeing about exactly this).
   function inScope(ev, criteria) {
     if (criteria.noDomains) return false;
+    // The lead source bias control (iteration 15): when the reader
+    // has chosen a band, only stories whose lead outlet's panel
+    // rating falls in that band are in scope. The app resolves
+    // each event's band ahead of time (criteria.biasByEvent, event
+    // id to band, from bias.js); an event with no resolved band
+    // has an unrated lead outlet, and an unrated lead cannot be
+    // shown to match a band the reader chose, so it stays out.
+    // With no band chosen the check never runs and nothing here
+    // changes.
+    if (criteria.biasBand) {
+      var band = criteria.biasByEvent
+        ? criteria.biasByEvent[ev.id]
+        : null;
+      if (band !== criteria.biasBand) return false;
+    }
     var domains = criteria.domains || [];
     var now = criteria.now;
     // The major view and the plain All time view (iteration 12)
@@ -677,6 +692,13 @@
     "24h": true, "7d": true, "30d": true, major: true, all: true,
   };
 
+  // The lead source bias control's values (iteration 15): any
+  // lead outlet, or one whose panel rating falls in the named
+  // band. The words are bias.js's BIAS_FILTERS; they are spelled
+  // here too so this file stays free of a load order dependency,
+  // the way TIMEFRAME_NAMES spells the timeframe words.
+  var BIAS_NAMES = { any: true, left: true, center: true, right: true };
+
   function restoreView(view, defaults) {
     var all = (defaults.allDomains || []).slice();
     var out = {
@@ -684,6 +706,7 @@
       domains: all,
       timeframe: defaults.timeframe,
       sort: DEFAULT_SORT,
+      bias: "any",
     };
     if (!view || typeof view !== "object") return out;
     if (typeof view.minScore === "number" && isFinite(view.minScore)) {
@@ -702,6 +725,8 @@
       out.timeframe = view.timeframe;
     if (typeof view.sort === "string" && SORT_NAMES[view.sort])
       out.sort = view.sort;
+    if (typeof view.bias === "string" && BIAS_NAMES[view.bias])
+      out.bias = view.bias;
     return out;
   }
 
@@ -829,6 +854,7 @@
   function filtersDiffer(view, defaults) {
     if (view.minScore !== defaults.minScore) return true;
     if (view.timeframe !== defaults.timeframe) return true;
+    if (view.bias && view.bias !== "any") return true;
     var domains = view.domains || [];
     if (defaults.domainTotal && domains.length !== defaults.domainTotal)
       return true;

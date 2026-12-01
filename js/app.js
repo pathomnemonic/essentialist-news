@@ -42,6 +42,20 @@
     // The reader's order (iteration 13): one of the Filters
     // sort values, restored and stored with the rest of the view.
     sort: "significance-desc",
+    // The lead source bias control (iteration 15): "any", or the
+    // band the lead outlet's panel rating must fall in. Restored
+    // and stored with the rest of the view, like the order.
+    bias: "any",
+    // The built ratings index (bias.js), once the ratings file
+    // arrives; null until then, and every bias surface stays
+    // absent without it.
+    biasIndex: null,
+    // The subject view's below bar reveal (iteration 15): whether
+    // this subject view is showing the stories under the reader's
+    // bar. Per view session state, like revealLevels: changing
+    // the subject or any filter closes it, and it never touches
+    // the saved bar.
+    subjectReveal: false,
   };
 
   var follows = loadFollows();
@@ -75,6 +89,7 @@
   state.domains = restoredView.domains;
   state.timeframe = restoredView.timeframe;
   state.sort = restoredView.sort;
+  state.bias = restoredView.bias;
 
   function loadSeenState() {
     try {
@@ -96,6 +111,7 @@
             domains: state.domains.slice(),
             timeframe: state.timeframe,
             sort: state.sort,
+            bias: state.bias,
           },
         })
       );
@@ -334,6 +350,7 @@
         minScore: state.minScore,
         domains: state.domains,
         timeframe: state.timeframe,
+        bias: state.bias,
       },
       {
         minScore: cfg.DEFAULT_MIN_SCORE,
@@ -421,6 +438,7 @@
         }
         state.domains = F.toggleDomain(state.domains, domain);
         state.revealLevels = 0;
+        state.subjectReveal = false;
         chip.setAttribute(
           "aria-pressed",
           state.domains.indexOf(domain) !== -1 ? "true" : "false"
@@ -437,6 +455,7 @@
     slider.addEventListener("input", function () {
       state.minScore = parseFloat(slider.value);
       state.revealLevels = 0;
+        state.subjectReveal = false;
       out.textContent = state.minScore.toFixed(1);
       render();
     });
@@ -473,6 +492,7 @@
           var was = state.timeframe;
           state.timeframe = radio.value;
           state.revealLevels = 0;
+        state.subjectReveal = false;
           // All time (iteration 12, owner ruling 2026-11-30):
           // choosing it moves the bar to 8.0 as a starting
           // position, and leaves the bar fully the reader's from
@@ -496,6 +516,26 @@
       radio.addEventListener("change", function () {
         state.sort = radio.value;
         state.revealLevels = 0;
+        state.subjectReveal = false;
+        state.cardIndex = 0;
+        render();
+      });
+    });
+
+    // The lead source bias control (iteration 15): any lead
+    // outlet, or only stories whose lead outlet's panel rating
+    // falls in one band. It rides the same segmented pattern as
+    // the order option and persists with the rest of the view.
+    // Free for every reader: it filters the same centrally
+    // scored stories by a published rating, like the bar itself.
+    document.querySelectorAll('input[name="bias"]').forEach(function (radio) {
+      radio.checked = radio.value === state.bias;
+      radio.addEventListener("change", function () {
+        state.bias = window.BiasLogic
+          ? window.BiasLogic.biasFilterName(radio.value)
+          : "any";
+        state.revealLevels = 0;
+        state.subjectReveal = false;
         state.cardIndex = 0;
         render();
       });
@@ -521,6 +561,19 @@
       timeframe: state.timeframe,
       now: state.now || Date.now(),
     };
+    // The lead source bias control (iteration 15): with a band
+    // chosen and the ratings loaded, each event's lead band is
+    // resolved here, once per render, and the matcher in
+    // filters.js compares plain values. An event whose lead
+    // outlet is unrated resolves to null and matches no band.
+    if (state.bias !== "any" && state.biasIndex && window.BiasLogic) {
+      var byEvent = {};
+      state.events.forEach(function (ev) {
+        byEvent[ev.id] = window.BiasLogic.primaryBand(state.biasIndex, ev);
+      });
+      criteria.biasBand = state.bias;
+      criteria.biasByEvent = byEvent;
+    }
     // Subject reading narrows the domains to the one subject, over
     // the reader's saved switches: reading intent wins for this
     // view (Filters.subjectCriteria). The bar and the window stay
@@ -680,6 +733,12 @@
   // full story at a time; the rest stay one More line away.
   var openCard = null;
 
+  // The current render's below bar set (iteration 15): event id
+  // to true for the stories the subject reveal let in under the
+  // bar, so the card builders can give them the quieter
+  // treatment. Rebuilt by every render.
+  var belowIdSet = {};
+
   // The swipe model, wired the same in both views (iteration 12):
   // right saves the story, left dismisses it. Save toggles
   // (iteration 14): a right swipe on a saved story unsaves it,
@@ -746,6 +805,42 @@
     return wrap;
   }
 
+  // The subject view's below bar reveal (iteration 15, gap G3):
+  // at the foot of a subject view, one control offering every
+  // story in this subject under the reader's bar, counted in its
+  // words ("Show 6 stories below your bar"). A subject whose
+  // scored stories all sit under the bar otherwise reads as an
+  // empty subject; this is the way down to them. Pressing it
+  // shows them in place, under the stories that cleared the bar,
+  // in the quieter below bar treatment; pressing it again hides
+  // them. The reveal is this view's alone: it never changes the
+  // saved bar, and changing the subject or any filter closes it.
+  // Null outside a subject view, and null when nothing sits
+  // below and nothing is being shown.
+  function subjectRevealBlock(belowTotal) {
+    if (!state.subject) return null;
+    if (!state.subjectReveal && belowTotal === 0) return null;
+    var wrap = C.el("div", "subject-reveal-block");
+    var label = state.subjectReveal
+      ? "Hide the stories below your bar"
+      : "Show " +
+        belowTotal +
+        (belowTotal === 1 ? " story" : " stories") +
+        " below your bar";
+    var btn = C.el("button", "reveal-button", label);
+    btn.type = "button";
+    btn.setAttribute(
+      "aria-expanded",
+      state.subjectReveal ? "true" : "false"
+    );
+    btn.addEventListener("click", function () {
+      state.subjectReveal = !state.subjectReveal;
+      render();
+    });
+    wrap.appendChild(btn);
+    return wrap;
+  }
+
   function trackOpenCard(node, open) {
     if (open) {
       if (openCard && openCard !== node) C.setCardExpanded(openCard, false);
@@ -779,6 +874,7 @@
     if (cfg.DOMAINS.indexOf(domain) === -1) return;
     state.subject = domain;
     state.revealLevels = 0;
+    state.subjectReveal = false;
     state.cardIndex = 0;
     render();
     var bar = document.getElementById("subject-bar");
@@ -789,6 +885,7 @@
     if (!state.subject) return;
     state.subject = null;
     state.revealLevels = 0;
+    state.subjectReveal = false;
     state.cardIndex = 0;
     // A subject arrived by link (the Scoring page) should not
     // re-enter itself on the next load once the reader has left it.
@@ -853,6 +950,8 @@
       onArcClick: openArc,
       arcStatus: arc ? arc.status : null,
       now: state.now,
+      biasIndex: state.biasIndex,
+      belowBar: !!belowIdSet[ev.id],
       onSubjectClick: setSubject,
       saved: isSaved(ev.id),
       onSave: function (e) {
@@ -962,6 +1061,46 @@
       return dismissedIds.indexOf(ev.id) === -1;
     });
     var belowCount = F.belowBarCount(pool, criteria);
+    // The subject view's below bar set (iteration 15): the
+    // stories inside this subject view's own criteria (subject,
+    // timeframe, the bias control) under the reader's bar, in the
+    // reader's order, with the same account subfilters the
+    // visible set carries. Stories the band reveal already let
+    // into the visible set are not repeated here. Outside a
+    // subject view the set stays empty and nothing below changes.
+    var belowList = [];
+    belowIdSet = {};
+    if (state.subject) {
+      var barFloorNow = F.effectiveFloor(criteria);
+      var visibleIds = {};
+      visible.forEach(function (ev) {
+        visibleIds[ev.id] = true;
+      });
+      belowList = F.sortEvents(
+        F.filterEvents(
+          pool,
+          Object.assign({}, criteria, { floorOverride: 0 })
+        ).filter(function (ev) {
+          return ev.composite < barFloorNow && !visibleIds[ev.id];
+        }),
+        state.sort
+      );
+      if (window.EssentialistAccount) {
+        belowList = window.EssentialistAccount.applyFeedFilters(belowList);
+      }
+      belowList.forEach(function (ev) {
+        belowIdSet[ev.id] = true;
+      });
+    }
+    // What the reader actually gets: the visible set, with the
+    // below bar stories appended at its foot while the subject
+    // reveal is open. Every count above (the status line, the
+    // below bar count) is computed on the visible set and the
+    // reader's bar, never on this combined list.
+    var displayVisible =
+      state.subject && state.subjectReveal && belowList.length
+        ? visible.concat(belowList)
+        : visible;
     // The completion block's volume line (iteration 14): the
     // articles read inside this window and how many stories were
     // scored, the read population the status line no longer
@@ -972,7 +1111,7 @@
       F.windowStoryTotal(pool, viewCriteria),
       F.scoredInScope(pool, viewCriteria)
     );
-    lastVisible = visible;
+    lastVisible = displayVisible;
     openCard = null;
     // The view on screen is the view that gets kept: saving here,
     // on every render, is what makes a change survive a refresh
@@ -987,7 +1126,7 @@
     closingBlock = null;
     if (seenObserver) seenObserver.disconnect();
 
-    if (visible.length === 0) {
+    if (displayVisible.length === 0) {
       status.textContent = "";
       if (inView.length > 0) {
         // The view held stories and the reader dismissed every
@@ -1010,6 +1149,11 @@
         var emptyReveal = revealBlock(viewCriteria);
         if (emptyReveal) list.appendChild(emptyReveal);
       }
+      // In a subject view the below bar reveal rides at the foot
+      // of even an empty view: it is exactly the case it exists
+      // for, a subject whose stories all sit under the bar.
+      var emptySubjectReveal = subjectRevealBlock(belowList.length);
+      if (emptySubjectReveal) list.appendChild(emptySubjectReveal);
       return;
     }
 
@@ -1033,7 +1177,9 @@
     );
 
     if (state.viewMode === "cards") {
-      renderCardView(list, visible, belowCount, viewCriteria, volumeLine);
+      renderCardView(list, displayVisible, belowCount, viewCriteria, volumeLine);
+      var cardSubjectReveal = subjectRevealBlock(belowList.length);
+      if (cardSubjectReveal) list.appendChild(cardSubjectReveal);
       return;
     }
 
@@ -1059,6 +1205,8 @@
         // briefing clock, like everything else in the view.
         now: state.now,
         seen: sessionSeenIds.indexOf(ev.id) !== -1,
+        biasIndex: state.biasIndex,
+        belowBar: !!belowIdSet[ev.id],
         onSubjectClick: setSubject,
         onToggleExpand: trackOpenCard,
         saved: isSaved(ev.id),
@@ -1080,13 +1228,23 @@
     } else {
       visible.forEach(addCard);
     }
+    // The subject reveal's stories (iteration 15): under the
+    // stories that cleared the bar, under their own plain label,
+    // in the quieter below bar treatment.
+    if (state.subject && state.subjectReveal && belowList.length) {
+      list.appendChild(groupLabel("Below your bar"));
+      belowList.forEach(addCard);
+    }
 
     closingBlock = completionBlock(belowCount, viewCriteria, volumeLine);
     closingBlock.hidden = true;
     list.appendChild(closingBlock);
 
-    watchCards(cards, visible);
-    refreshCompletion(visible);
+    var listSubjectReveal = subjectRevealBlock(belowList.length);
+    if (listSubjectReveal) list.appendChild(listSubjectReveal);
+
+    watchCards(cards, displayVisible);
+    refreshCompletion(displayVisible);
   }
 
   // --- Story arc drawer -----------------------------------------------------
@@ -1331,6 +1489,26 @@
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") closeArc();
     });
+
+    // The panel bias ratings (iteration 15): a static file beside
+    // the feed, loaded on its own path so a missing or slow file
+    // never holds the feed up. When it lands, the feed re renders
+    // once and the bias surfaces appear; until then, and if it
+    // never lands, the feed is exactly what it was.
+    if (window.BiasLogic && cfg.BIAS_RATINGS_URL) {
+      fetch(cfg.BIAS_RATINGS_URL)
+        .then(function (r) {
+          return r.ok ? r.json() : null;
+        })
+        .then(function (data) {
+          if (!data) return;
+          state.biasIndex = window.BiasLogic.buildIndex(data);
+          if (state.events.length) render();
+        })
+        .catch(function () {
+          /* no ratings file, no bias surfaces; the feed stands */
+        });
+    }
 
     fetch(cfg.FEED_URL)
       .then(function (r) {

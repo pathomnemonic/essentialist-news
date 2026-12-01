@@ -269,6 +269,42 @@
     });
   }
 
+  // Reader text size (iteration 15, gap G8): the same picker
+  // shape as the color schemes, but free for every reader:
+  // reading comfort is not a paid extra, and the choice is a
+  // plain local preference like the theme. Choosing applies at
+  // once (chrome.js owns the attribute the stylesheet reads) and
+  // persists under the config's key, so every page renders at
+  // the reader's size from then on.
+  function renderTextSizes() {
+    var host = el("text-size-list");
+    if (!host) return;
+    var chrome = window.EssentialistChrome;
+    var current = chrome
+      ? chrome.currentTextSize()
+      : cfg.DEFAULT_TEXT_SIZE;
+    host.textContent = "";
+    (cfg.TEXT_SIZES || []).forEach(function (size) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "scheme-option" +
+        (size.id === current ? " is-selected" : "");
+      btn.setAttribute("role", "radio");
+      btn.setAttribute("aria-checked", size.id === current ? "true" : "false");
+      btn.appendChild(document.createTextNode(size.name));
+      btn.addEventListener("click", function () {
+        try {
+          localStorage.setItem(cfg.TEXT_SIZE_KEY, size.id);
+        } catch (e) { /* the attribute below still resizes this page */ }
+        if (chrome) chrome.applyTextSize(size.id);
+        var note = el("text-size-note");
+        if (note) note.textContent = "Text size: " + size.name + ".";
+        renderTextSizes();
+      });
+      host.appendChild(btn);
+    });
+  }
+
   function init() {
     renderAccountLine();
     renderSavedLine();
@@ -276,11 +312,13 @@
     initBars();
     initExport();
     renderSchemes();
+    renderTextSizes();
     document.addEventListener("essentialist-state-changed", function () {
       renderAccountLine();
       renderSavedLine();
       renderBars();
       renderSchemes();
+      renderTextSizes();
     });
   }
 

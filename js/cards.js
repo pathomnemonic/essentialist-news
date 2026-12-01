@@ -3,6 +3,14 @@
 (function (global) {
   "use strict";
 
+  // The panel bias ratings module (bias.js): resolved lazily,
+  // because this file can load before it. Every bias surface
+  // below is built only from an index the caller passes in, and
+  // stays absent without one.
+  function BL() {
+    return global.BiasLogic || null;
+  }
+
   function el(tag, className, text) {
     var node = document.createElement(tag);
     if (className) node.className = className;
@@ -223,7 +231,7 @@
     return entries;
   }
 
-  function sourceListItem(link, ev) {
+  function sourceListItem(link, ev, biasIndex) {
     var li = el("li");
     var a = el("a", null, link.source);
     a.href = link.url;
@@ -233,6 +241,16 @@
     linkLabels(link).forEach(function (label) {
       li.appendChild(el("span", "source-badge", label));
     });
+    // The outlet's panel bias rating (iteration 15): its word in
+    // small muted text beside its name, with the agreement state
+    // where it is not Agreed (the settled design). An outlet the
+    // panel has not rated shows nothing: no placeholder, no guess.
+    var bl = BL();
+    var biasLabel =
+      biasIndex && bl
+        ? bl.sourceBiasLabel(bl.ratingFor(biasIndex, link.source))
+        : null;
+    if (biasLabel) li.appendChild(el("span", "source-bias", biasLabel));
     // The outlet's own headline shows only when it says something
     // the consensus headline does not; when every outlet ran the
     // same headline, repeating it under each name is just stacking.
@@ -258,13 +276,47 @@
     return "Show " + rest + (rest === 1 ? " more source" : " more sources");
   }
 
-  function sourcesBlock(ev) {
+  // The slim coverage bar at the top of the Sources section
+  // (iteration 15, the settled design): the Left, Center, and
+  // Right shares of the story's rated sources drawn as one quiet
+  // bar, the shares stated in words under it, and the one sided
+  // note when the rated coverage leans hard one way. Shown only
+  // when at least 3 rated sources cover the story (bias.js owns
+  // the thresholds); null otherwise, and the section then starts
+  // with its list as it always has.
+  function coverageBlock(ev, biasIndex) {
+    var bl = BL();
+    if (!biasIndex || !bl) return null;
+    var names = sourceEntries(ev).map(function (link) {
+      return link.source;
+    });
+    var cov = bl.coverage(biasIndex, names);
+    if (!cov) return null;
+    var wrap = el("div", "coverage");
+    var bar = el("div", "coverage-bar");
+    bar.setAttribute("aria-hidden", "true");
+    ["left", "center", "right"].forEach(function (band) {
+      if (!cov.counts[band]) return;
+      var seg = el("span", "coverage-seg coverage-" + band);
+      seg.style.width = cov.shares[band] * 100 + "%";
+      bar.appendChild(seg);
+    });
+    wrap.appendChild(bar);
+    wrap.appendChild(el("p", "coverage-text", bl.coverageText(cov)));
+    var note = bl.coverageNote(cov);
+    if (note) wrap.appendChild(el("p", "coverage-note", note));
+    return wrap;
+  }
+
+  function sourcesBlock(ev, biasIndex) {
     var wrap = el("div", "sources");
     wrap.appendChild(el("h3", "sources-title", "Sources"));
+    var coverage = coverageBlock(ev, biasIndex);
+    if (coverage) wrap.appendChild(coverage);
     var entries = sourceEntries(ev);
     var list = el("ul", "source-list");
     entries.forEach(function (link) {
-      list.appendChild(sourceListItem(link, ev));
+      list.appendChild(sourceListItem(link, ev, biasIndex));
     });
     if (entries.length <= FACE_SOURCE_NAMES) {
       // Few enough to read at a glance: the list itself is the face.
@@ -308,12 +360,14 @@
   // The expansion's sources list for the stage form: the heading
   // and the full linked list, already open. The card's own
   // expansion is the reveal here, so there is no second toggle.
-  function sourcesList(ev) {
+  function sourcesList(ev, biasIndex) {
     var wrap = el("div", "sources");
     wrap.appendChild(el("h3", "sources-title", "Sources"));
+    var coverage = coverageBlock(ev, biasIndex);
+    if (coverage) wrap.appendChild(coverage);
     var list = el("ul", "source-list");
     sourceEntries(ev).forEach(function (link) {
-      list.appendChild(sourceListItem(link, ev));
+      list.appendChild(sourceListItem(link, ev, biasIndex));
     });
     wrap.appendChild(list);
     return wrap;
@@ -855,6 +909,11 @@
     opts = opts || {};
     var full = !!opts.full;
     var card = el("article", opts.seen ? "card card-seen" : "card");
+    // Below the bar (iteration 15): a story the subject view's
+    // reveal let in under the reader's bar carries the quieter
+    // treatment, so it never reads as the equal of the stories
+    // that cleared the bar. Its score tile still shows its score.
+    if (opts.belowBar) card.className += " card-below-bar";
     card.setAttribute("aria-labelledby", "h-" + ev.id);
 
     var meta = el("p", "card-meta");
@@ -888,6 +947,22 @@
     );
     meta.appendChild(tile);
     card.appendChild(meta);
+
+    // The lead outlet's panel bias rating (iteration 15): one
+    // quiet line under the top line, factual and nothing more:
+    // the outlet, its rating word, and how much the panel agreed
+    // ("Lead source Reuters · Center · Agreed"). Built only when
+    // the caller passes a ratings index and the lead outlet is
+    // rated; an unrated lead outlet leaves the face exactly as it
+    // was. The full per outlet labels live in the expansion's
+    // Sources list.
+    var blFace = BL();
+    if (blFace && opts.biasIndex) {
+      var faceBias = blFace.faceBiasText(
+        blFace.primaryRating(opts.biasIndex, ev)
+      );
+      if (faceBias) card.appendChild(el("p", "bias-line", faceBias));
+    }
 
     // The headline opens the article (owner ruling, iteration 10):
     // the event's primary link, in a new tab, with the source
@@ -955,7 +1030,11 @@
       parent.appendChild(scoreBreakdown(ev));
       var differ = differBlock(ev);
       if (differ) parent.appendChild(differ);
-      parent.appendChild(stageSources ? sourcesList(ev) : sourcesBlock(ev));
+      parent.appendChild(
+        stageSources
+          ? sourcesList(ev, opts.biasIndex)
+          : sourcesBlock(ev, opts.biasIndex)
+      );
       if (opts.onSave || opts.onDismiss)
         parent.appendChild(actionsRow(ev, opts));
       if (ev.story_arc_id && opts.onArcClick) {

@@ -23,6 +23,7 @@
   <script src="js/config.js"></script>
   <script src="js/filters.js"></script>
   <script src="js/cards.js"></script>
+  <script src="js/bias.js"></script>
   <script src="js/pro.js"></script>
   <script src="js/supabase.js"></script>
   <script src="js/chrome.js" defer></script>
@@ -105,6 +106,16 @@
           <label><input type="radio" name="sort" value="time-desc"> Newest first</label>
           <label><input type="radio" name="sort" value="time-asc"> Oldest first</label>
         </div>
+      </fieldset>
+      <fieldset class="filter-row">
+        <legend>Lead source bias</legend>
+        <div class="segmented" role="radiogroup" aria-label="Lead source bias">
+          <label><input type="radio" name="bias" value="any" checked> Any</label>
+          <label><input type="radio" name="bias" value="left"> Left</label>
+          <label><input type="radio" name="bias" value="center"> Center</label>
+          <label><input type="radio" name="bias" value="right"> Right</label>
+        </div>
+        <p class="filter-note">Stories are matched by the outlet that leads their coverage, rated by our own panel. Stories whose lead outlet is not rated yet are left out while a band is chosen.</p>
       </fieldset>
       <div id="pro-subfilters" class="filter-row"></div>
       <p class="filter-legend">Items marked Pro are part of the paid tier. Everything else is free.</p>
