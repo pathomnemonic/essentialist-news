@@ -139,3 +139,155 @@ Digest sender ruling, 2026-12-01 (final form; supersedes the earlier same night 
 Timeframe ruling, 2026-12-01 (addendum; supersedes the time range part of the 2026-11-30 gate list): Day, Week, and Month are free for every reader, signed out included. Only "Everything so far" is Pro, gated as its own feature ("everything"), carrying the lock and the word Pro, grayed, still tappable to the same quiet path as other gated controls. The whole timeframe control is no longer locked as a unit; the earlier "time range selection is Pro" formulation is retired. Built and verified in iteration 14 (~/workspace/slow-news/iteration-14-2026-12-01.md). One point the ruling did not name, flagged there for his word: the separate "All-time major" preset (an all time window with an 8.0 floor) was left free, following the ruling's letter that Everything so far is the only locked option.
 
 Status line ruling, 2026-12-01 (addendum; supersedes iteration 13 ruling 6's denominator): the status line compares like with like. It now reads "N out of M scored stories cleared your bar", where M is the scored stories inside the reader's current view criteria and N is those at or above the bar, so at a bar of 0.0 the line truthfully shows every scored story (his screenshot: bar 0.0 reading "47 out of 1,507 stories", where the 1,507 counted every article read in the window, most never scored). The read count moves to the completion block as one quiet funnel line, "1,507 articles read in this window · 48 scored", computed from the same window stats; the completion block keeps its view only below bar count and the one level below button. Units stay honest end to end: events are the stories; articles are reported as read, never as stories. Built and verified in iteration 14.
+
+## Addendum, Dec 1, 2026, 11:47 AM MST: fade out, fullscreen button in
+
+- The zen focus fade (iteration 22) is REMOVED. Owner, on using
+  it live: it does not look as good as expected. No replacement
+  dimming behavior.
+- In its place: a small fullscreen button at the bottom (in the
+  bottom bar) that puts the reader into a genuine fullscreen
+  view (the browser Fullscreen API), and out again.
+- Swipe down to dismiss is still not working reliably on the
+  owner's phone and is to be fixed in the same pass.
+- The stage fit defect stands independently of the fade: the
+  card must never run under the fixed bottom bar, and the
+  sticky spectrum footer must sit at the card's visible bottom
+  edge. See iteration-22-defect-2026-12-01.md.
+
+## Addendum, Dec 1, 2026, 11:48 AM MST: one bottom bar, no top bar
+
+- The hamburger menu and the Filters button move DOWN into the
+  bottom bar. There is now a single bottom bar and nothing at
+  the top: the top bar is removed, and it no longer says
+  Essentialist News at the top.
+- The Essentialist News logo becomes a splash: it flashes on
+  screen as the page loads, and as a brief animation between
+  page loads. It is a loading and transition moment, not a
+  persistent header.
+- The bottom bar therefore carries: hamburger, Filters, Reset,
+  the deck counter, the view toggle, and the fullscreen button
+  (see the 11:47 AM addendum). All targets stay at least 44px.
+
+## Addendum, Dec 1, 2026, 11:49 AM MST: layout is a Pro setting
+
+- The bar layout becomes a Settings option with three choices:
+  top bar only; the current setup (top bar plus bottom bar);
+  bottom bar only. Do not delete any of them.
+- Only the current setup carries Essentialist News at the top:
+  the wordmark in the header exists in that layout alone.
+- Choosing a layout is a Pro feature. Free readers keep the
+  current setup. The setting shows locked for Free in the
+  established greyed pattern.
+
+## Addendum, Dec 1, 2026, 11:50 AM MST: save feedback front and center
+
+- Double tap to save feedback changes: the save icon no longer
+  appears small in a corner. On double tap, a large save icon
+  shows front and center over the card for a moment, the way
+  dating apps and social apps confirm a like, so it is
+  unmistakable what happened to the article. Unsaving by double
+  tap gets the same centered treatment in its unsaved state.
+
+Side feeds design and build, 2026-12-01 (owner design 9:59 AM MST, following the morning's feasibility analysis): two new shelves join the menu. LOCAL: the reader's ZIP maps to a rough region (a metro where one covers it, else the state) through a static prefix table; the lane ingests the region's coverage through free Google News RSS queries and scores by significance inside the locality times proximity, never the global composite; region pools are built once per region and shared. IDEAS: a curated blog and Substack shelf plus Hacker News as breakout signal; discovery ranks by resonance relative to the source (a post far beyond its own blog's norm, or picked up independently across the shelf), never raw attention; clustering removes near duplicates; Gemini applies only the final bar to a shortlist, Permanence heavy. Both are Pro: Local refreshes every 6 hours with the normal cycle, Ideas daily. The free taste is a baked snapshot of the top 10 of the past year per feed (per region for Local), regenerated only once a year, shipped as data, never a live query; no filter, endpoint, or region switch can widen a free reader past the snapshot's 10, and the cadence is stated plainly in the UI. The introduction covers both feeds through the snapshot path only (Ideas shows the fixed yearly ten; Local offers the optional ZIP). Pro readers get per feed toggles folding side items into the main feed with lane badges, joining their chosen order by lane score with the bar never removing them, and a digest option adding Local and Ideas sections to the email under the same badges. Built and live the same day; full record, including the region table's coverage limits (68 metros named, every other ZIP gets its state; Google News' year window is relevance ranked, so the snapshot is the year's most covered stories by a six angle harvest, not a complete archive; GDELT rejected for metro noise and its 5 second rate limit), in ~/workspace/slow-news/side-feeds-2026-12-01.md. One piece waits on the owner's word like the personalization migration before it: app/migrations/2026-12-01-side-feeds.sql (digest inclusion columns plus the reader's region) is written, not applied, so digest inclusion is device stored until then.
+
+## Addendum, Dec 1, 2026, 11:51 AM MST: the bottom information goes
+
+- All the information under the deck in card view is removed:
+  the status line, the funnel line, the Updated line, and the
+  Show stories below your bar button. Two scrolling behaviors
+  (page and card) are a bug farm; the deck is the only scroll
+  surface in card view.
+- Progress moves onto the card itself, Kindle style, in a
+  corner of the card: where you are in the deck and how much
+  reading time is left.
+- The information itself is not deleted. A small i button in
+  the bottom bar opens it in a half screen sheet that rises
+  from the bottom and does not dominate the screen.
+- The end of deck card still carries its completion
+  information, as before.
+
+## Addendum, Dec 1, 2026, 11:53 AM MST: first card stays, subject gets an X
+
+- Bug: swiping back past the first card lands on a blank
+  screen and the deck misbehaves from there. The first card
+  must not be swipeable away. It may move a little in that
+  direction for the feel of the gesture, then settle back.
+  Repeated attempts flash a brief message on screen, "You've
+  reached the first card", in the spirit of the centered save
+  flash.
+- The subject tab in Reading mode gets a small X on it, so a
+  reader can leave the single subject and return to all
+  subjects in one tap.
+
+## Addendum, Dec 1, 2026, 11:58 AM MST: expansion gets a Zen motion
+
+- Getting to the full story must be intuitive: the read
+  further gesture on a card expands it in place, the card
+  grows longer under the finger, and the same motion flows
+  into scrolling the story. No separate mode to discover.
+- The motion gets a Zen register, owner delegated the exact
+  animation to Orion: growing is a slow breath in (the card
+  lengthens on a calm ease, the continuation fading in as it
+  arrives); leaving is a breath out (the card sinks, softens,
+  and dissolves as the next card rises into its place).
+
+## Addendum, Dec 1, 2026, 12:00 PM MST: Zen touches, creative freedom
+
+- Owner delegates creative freedom on Zen touches across the
+  app: animation and vibe details of Orion's choosing, tested
+  in the build, owner's veto on anything that feels like too
+  much. His example: the Catholic app's raindrop feel, a soft
+  ripple where a tap lands. His caution, standing: never
+  overwhelming.
+- First set Orion will test in iteration 23: a single soft
+  ripple from the tap point on cards and bar controls, one
+  per tap, gone in under a second; the breath in and breath
+  out card motions already ruled; the info sheet and filter
+  sheet rising and settling on the same calm ease; the splash
+  fading like a breath rather than cutting. All of it off
+  under reduced motion.
+
+## Addendum, Dec 1, 2026, 12:04 PM MST: Local page declutter and honest labels
+
+Owner, after visiting the Local page live:
+- Too much text at the top; it breaks the Zen feel. The page
+  should open on stories, not paragraphs.
+- The Pro nature is buried in that text: a reader who does
+  not stop and read will not know why their stories are not
+  updating. The cadence must read as a state, not a paragraph.
+- The free set says "top stories of the past year" but the
+  headlines are recent, because the bank of data is young.
+  The label must match what the bank actually holds.
+
+Orion's fixes, to build:
+- Both side pages open on the stories. The explainer shrinks
+  to one short line; the rest moves behind a quiet "How this
+  works" disclosure.
+- Cadence becomes a chip attached to the content: free reads
+  "Yearly snapshot" on the set itself, with one plain line,
+  "Pro refreshes every 6 hours" (Ideas: daily), and the menu
+  entries carry a small Pro tag. No paragraph required.
+- Honest window: the free set is labeled by the span the bank
+  truly covers, generated from the data ("Top stories of the
+  year so far, since October"), until the bank holds a full
+  year, when "past year" becomes true on its own. No backfill
+  theater.
+
+## Addendum, Dec 1, 2026, 12:05 PM MST: one design language everywhere
+
+- The design language is consistent across the whole app.
+  Local and Ideas read as the main feed reads: card view by
+  default, the same card, the same gestures, the same calm
+  register. Their lane differences stay (cadence chip, lane
+  why line, no sourcing flag on Ideas), the language does
+  not change.
+- Form pages (Settings, Account, Digest) keep their function
+  and inherit the shell and the surfaces: the bar layouts,
+  the splash, the Zen touches, the same spacing and type.
+
+## Addendum Dec 1, 2026, 1:31 PM MST: language of stories (owner ruling, from live use)
+
+Owner evidence: a card whose headline and summary are entirely in Spanish (the Eisenkot story, from DW's Spanish edition and other Spanish outlets), shown with no indication. Verified against the live feed: the same story also exists in the feed as a separate English event; the Spanish cluster never merged with it (clustering is token based and the pipeline's own comment notes the same event in different languages shares few tokens), and the Spanish event's summary is the primary source's own lead, untranslated and unmarked.
+
+Ruling: when a story has an English source, the English source is the one we present. When it has none, the story is read and translated by us, and the card says so plainly (a "Translated from Spanish" style indication). Foreign language text is never shown to the reader as if it were our English summary.

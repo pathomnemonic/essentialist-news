@@ -297,6 +297,11 @@
          "its own blog's usual reach. This year's ten best, free " +
          "for everyone, refreshed once a year. Pro refreshes daily.")
     );
+    shelves.appendChild(
+      el("p", "intro-line",
+         "On an Ideas card, the numbers along the top can be " +
+         "tapped to learn what they mean.")
+    );
     shelvesIdeasList = el("ul", "intro-shelf-list");
     shelves.appendChild(shelvesIdeasList);
     shelves.appendChild(el("h3", "intro-shelf-head", "Local"));

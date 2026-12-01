@@ -968,6 +968,21 @@
     var text = F.subjectExcludedNote(state.subject, state.domains);
     note.hidden = !text;
     if (text) note.textContent = text;
+    // The pill's own way out (iteration 23, owner ruling): a
+    // close control with a full 44px of touch area, doing
+    // exactly what All subjects in the filter sheet does.
+    var close = bar.querySelector("[data-subject-close]");
+    if (!close) {
+      close = C.el("button", "subject-close", "\u00d7");
+      close.type = "button";
+      close.setAttribute("data-subject-close", "");
+      close.setAttribute("aria-label", "Show all subjects");
+      close.title = "Show all subjects";
+      close.addEventListener("click", function () {
+        clearSubject(false);
+      });
+      bar.appendChild(close);
+    }
   }
 
   // Subject views and the browser's Back button (iteration 21,
@@ -1036,26 +1051,8 @@
     var iconCards = btn.querySelector(".icon-to-cards");
     if (iconList) iconList.hidden = !toList;
     if (iconCards) iconCards.hidden = toList;
-    updateDeckCounter();
   }
 
-  // The bottom bar's counter (iteration 22, owner ruling): the
-  // bare fraction, "11 / 14", present only in card view, where
-  // position in the deck is a fact the reader is living. The
-  // deck's length counts stories, not the end of deck card.
-  function updateDeckCounter() {
-    var counter = document.getElementById("deck-counter");
-    if (!counter) return;
-    if (state.viewMode !== "cards" || !lastVisible.length) {
-      counter.hidden = true;
-      return;
-    }
-    counter.hidden = false;
-    counter.textContent = F.deckCounterText(
-      state.cardIndex,
-      lastVisible.length
-    );
-  }
 
   function setViewMode(mode) {
     if (state.viewMode === mode) return;
@@ -1096,7 +1093,7 @@
     {
       title: "One story at a time",
       text: "Card view fills the screen with a single story. " +
-        "This button, in the bar at the bottom, switches views.",
+        "This button switches between the two views.",
       target: "#view-toggle-btn",
     },
     {
@@ -1200,26 +1197,31 @@
   // changes from the browser's own bar no longer refit the
   // deck, so nothing resizes or jumps as the chrome comes and
   // goes. A real width change (a turn, a new window) remeasures.
-  var deckBoundH = null;
-  var deckBoundW = null;
 
-  function stableDeckViewportH() {
-    if (deckBoundH == null || window.innerWidth !== deckBoundW) {
-      deckBoundH = window.innerHeight;
-      deckBoundW = window.innerWidth;
-    }
-    return deckBoundH;
-  }
 
   function fitStage(wrap) {
     stageWrap = wrap;
+    // The stage takes the room between its own top and the top
+    // of the fixed bottom bar, measured where both actually are
+    // (iteration 23): no stored viewport height and no minimum
+    // that could push the card under the bar on a short screen.
+    // Refit on resize, on visual viewport changes, and when the
+    // layout attribute changes (the init hooks below).
     wrap._fit = function () {
       if (!wrap.isConnected) return;
-      var top = wrap.getBoundingClientRect().top + window.scrollY;
+      var viewport = window.visualViewport;
+      var viewportHeight = viewport
+        ? viewport.height
+        : document.documentElement.clientHeight;
       var bar = document.getElementById("bottom-bar");
-      var barH = bar ? bar.offsetHeight : 60;
-      wrap.style.height =
-        Math.max(320, stableDeckViewportH() - top - barH - 14) + "px";
+      var bottom = viewportHeight;
+      if (bar && !bar.hidden) {
+        bottom = Math.min(bottom, bar.getBoundingClientRect().top);
+      }
+      var top = wrap.getBoundingClientRect().top;
+      var available = Math.max(0, bottom - top);
+      wrap.style.height = available + "px";
+      wrap.style.setProperty("--stage-available-height", available + "px");
     };
     requestAnimationFrame(wrap._fit);
   }
@@ -1235,7 +1237,6 @@
   // transition. With reduced motion there is no fade at all:
   // the furniture simply stays, which is the calmer reading of
   // the same rule.
-  var focusState = "full";
 
   function focusReducedMotion() {
     return !!(
@@ -1244,13 +1245,6 @@
     );
   }
 
-  function applyFocus(event) {
-    if (focusReducedMotion()) return;
-    var nextState = F.nextFocusState(focusState, event);
-    if (nextState === focusState) return;
-    focusState = nextState;
-    document.body.classList.toggle("focus-mode", focusState === "faded");
-  }
 
   // Whether the deck's current story is expanded (iteration
   // 21): reset on every page of the deck, set by the card's own
@@ -1259,6 +1253,15 @@
   var deckExpanded = false;
 
   function renderCardView(list, visible, belowCount, viewCriteria, volumeLine) {
+    // Card view carries no small print of its own (iteration
+    // 23): the status row and the Updated line hide here; the
+    // information sheet holds their text. List view restores
+    // them in restoreTopMeta.
+    var statusRow = document.querySelector(".status-row");
+    if (statusRow) statusRow.hidden = true;
+    var updatedLine = document.getElementById("feed-updated");
+    if (updatedLine) updatedLine.hidden = true;
+    syncFeedInfo();
     if (pendingCardId != null) {
       state.cardIndex = F.cardIndexForId(visible, pendingCardId);
       pendingCardId = null;
@@ -1283,7 +1286,6 @@
       list.appendChild(wrap);
       fitStage(wrap);
       closingBlock = null;
-      appendCardBottomMeta(list);
       updateDeckCounter();
       saveViewState();
       return;
@@ -1309,6 +1311,17 @@
       onDismiss: dismissStory,
     });
     node.setAttribute("data-event-id", ev.id);
+    C.attachStageRipple(node);
+    var remainingMinutes = F.readingMinutes(visible.slice(state.cardIndex));
+    C.setStageProgress(
+      node,
+      state.cardIndex + 1,
+      visible.length,
+      remainingMinutes > 0
+        ? "about " + remainingMinutes +
+          (remainingMinutes === 1 ? " minute" : " minutes")
+        : ""
+    );
     markDeckEntry(node);
     wrap.appendChild(node);
     list.appendChild(wrap);
@@ -1327,16 +1340,26 @@
       onNav: function (dir) {
         goCard(dir);
       },
+      atBoundary: function (dir) {
+        return dir < 0
+          ? state.cardIndex <= 0
+          : state.cardIndex >= lastVisible.length;
+      },
+      onBoundary: function (dir) {
+        showDeckBoundary(
+          dir < 0
+            ? "You've reached the first card"
+            : "You've reached the end of the deck"
+        );
+      },
       onDoubleTap: function () {
-        applyFocus("card");
-        flashSaveOutcome(node, toggleSave(ev, node));
+            flashSaveOutcome(node, toggleSave(ev, node));
       },
       onDismiss: function () {
         dismissStory(ev);
       },
       onToggleExpand: function () {
-        applyFocus("card");
-        if (node._toggleExpand) node._toggleExpand();
+            if (node._toggleExpand) node._toggleExpand();
       },
     });
     // The story on the screen counts as read, for the list's
@@ -1345,10 +1368,8 @@
     markSeen(ev.id);
 
     fitStage(wrap);
-    updateDeckCounter();
 
     closingBlock = null;
-    appendCardBottomMeta(list);
     saveViewState();
   }
 
@@ -1371,24 +1392,11 @@
     );
   }
 
-  // The status text at the bottom of card view (iteration 21,
-  // owner ruling): the status line, the funnel line, and the
-  // Updated line move below the card, as small text at the very
-  // bottom, so the card is the first thing on screen. They sit
-  // above the bottom bar, which is fixed, and the body's bottom
-  // padding keeps them clear of it. The elements themselves
-  // move; the list view's placement restores them to the
-  // status row.
-  function appendCardBottomMeta(list) {
-    var meta = C.el("div", "card-bottom-meta");
-    ["feed-status", "feed-funnel", "feed-updated"].forEach(function (id) {
-      var node = document.getElementById(id);
-      if (node) meta.appendChild(node);
-    });
-    list.appendChild(meta);
-  }
 
   function restoreTopMeta() {
+    var statusRowEl = document.querySelector(".status-row");
+    if (statusRowEl) statusRowEl.hidden = false;
+    syncFeedInfo();
     var row = document.querySelector(".status-row");
     var status = document.getElementById("feed-status");
     var funnel = document.getElementById("feed-funnel");
@@ -1400,23 +1408,52 @@
     if (main && updated) main.insertBefore(updated, backdrop || null);
   }
 
+  // The information sheet's feed (iteration 23): the status,
+  // funnel, and Updated lines and the scoring link live in the
+  // shell's sheet now, not under the deck. The elements keep
+  // their text either way; this mirrors it into the sheet
+  // whenever it changes.
+  function syncFeedInfo() {
+    var chrome = window.EssentialistChrome;
+    if (!chrome || !chrome.setInfo) return;
+    var status = document.getElementById("feed-status");
+    var funnel = document.getElementById("feed-funnel");
+    var updated = document.getElementById("feed-updated");
+    chrome.setInfo({
+      status: status ? status.textContent : "",
+      funnel: funnel ? funnel.textContent : "",
+      updated: updated ? updated.textContent : "",
+      scoringUrl: "about.html",
+      scoringLabel: "How scoring works"
+    });
+  }
+
+  // The deck's edges answer back (iteration 23): the message
+  // itself lives in cards.js, shared by every deck in the app.
+  function showDeckBoundary(message) {
+    C.showDeckBoundary(message);
+  }
+
   function goCard(delta) {
     // One past the last story is the end of deck card.
-    var target = F.clampCardIndex(
-      state.cardIndex + delta,
-      lastVisible.length + 1
-    );
-    if (target === state.cardIndex) return;
+    var deckLength = lastVisible.length + 1;
+    var current = F.clampCardIndex(state.cardIndex, deckLength);
+    var target = F.clampCardIndex(current + delta, deckLength);
+    if (target === current) {
+      showDeckBoundary(
+        delta < 0
+          ? "You've reached the first card"
+          : "You've reached the end of the deck"
+      );
+      return;
+    }
     state.cardIndex = target;
     lastNavDir = delta;
-    applyFocus("card");
     render();
     lastNavDir = 0;
     // Paging never scrolls the page (iteration 22, owner
-    // ruling): the old scrollIntoView jumped the whole page so
-    // the header scrolled away and the card snapped to the top.
-    // The deck is fitted where it sits; the card changes, the
-    // page does not move.
+    // ruling): the deck is fitted where it sits; the card
+    // changes, the page does not move.
   }
 
   function render() {
@@ -1640,8 +1677,6 @@
 
     if (state.viewMode === "cards") {
       renderCardView(list, displayVisible, belowCount, viewCriteria, volumeLine);
-      var cardSubjectReveal = subjectRevealBlock(belowList.length);
-      if (cardSubjectReveal) list.appendChild(cardSubjectReveal);
       return;
     }
     restoreTopMeta();
@@ -1890,6 +1925,19 @@
     buildFilterBar();
     // The full screen card refits when the screen changes size
     // or turns (iteration 13).
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener("resize", function () {
+        if (stageWrap && stageWrap._fit) stageWrap._fit();
+      });
+    }
+    if (window.MutationObserver) {
+      new MutationObserver(function () {
+        if (stageWrap && stageWrap._fit) stageWrap._fit();
+      }).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-layout"]
+      });
+    }
     window.addEventListener("resize", function () {
       if (stageWrap && stageWrap._fit) stageWrap._fit();
     });
@@ -1902,22 +1950,6 @@
         setViewMode(state.viewMode === "cards" ? "list" : "cards");
       });
     updateViewControl();
-    // The focus fade's way back (iteration 22): a press
-    // anywhere outside the card, a control included, restores
-    // the furniture. Presses inside the deck are the card's own
-    // business; pop ups and the drawer keep their own ground.
-    document.addEventListener("pointerdown", function (e) {
-      if (focusState !== "faded") return;
-      var t = e.target;
-      if (
-        t.closest &&
-        (t.closest(".card-stage-wrap") ||
-          t.closest(".bias-pop-overlay") ||
-          t.closest(".drawer"))
-      )
-        return;
-      applyFocus("outside");
-    });
     // Reset (iteration 21, owner ruling; iteration 22 moves it
     // to the bottom bar as an icon, a circular arrow):
     // It returns the current view to the defaults: the default

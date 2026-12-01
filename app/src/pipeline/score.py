@@ -106,6 +106,11 @@ def build_scoring_prompt(
     return f"""You are the scoring and synthesis engine for a slow news service.
 Its promise: surface only events that will still matter in a year.
 
+Write the headline and both summaries in English. When the source
+material is in another language, translate it into English in your own
+words: the reader must never be shown foreign-language text as if it
+were an English summary.
+
 {RUBRIC_TEXT}
 
 EVENT CLUSTER — {cluster.source_count} independent outlet(s):
@@ -190,6 +195,11 @@ def build_batch_scoring_prompt(payloads: list[dict]) -> str:
     events = "\n\n".join(blocks)
     return f"""You are the scoring and synthesis engine for a slow news service.
 Its promise: surface only events that will still matter in a year.
+
+Write every headline and summary in English. When an event's source
+material is in another language, translate it into English in your own
+words: the reader must never be shown foreign-language text as if it
+were an English summary.
 
 You are scoring {len(payloads)} separate events in this one response. Each event is presented as its own self contained block with the full rubric repeated inside it. Score every event strictly on the evidence and rubric inside its own block, as if it were the only event in the request.
 
@@ -358,8 +368,37 @@ def distribution_note(composites: list[float]) -> str | None:
     return None
 
 
+def translation_source_language(cluster: Cluster) -> str | None:
+    """The language a no-English event must be translated from, or None.
+
+    None is the ordinary case: at least one of the event's items arrived
+    in English (or no language is recorded), so the model writes its
+    summary from English reporting and nothing is marked. When no item
+    is English, the event may only be published with a model written
+    English summary (the scoring prompt demands one), and the published
+    record names the language it was translated from: the cluster's
+    dominant recorded language, the most common item language, with
+    ties broken by language code so the answer is deterministic.
+    """
+    langs = [item.language for item in cluster.items if item.language]
+    if not langs or "en" in langs:
+        return None
+    counts: dict[str, int] = {}
+    for lang in langs:
+        counts[lang] = counts.get(lang, 0) + 1
+    return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[0][0]
+
+
 def extractive_result(cluster: Cluster, extracted_text: str | None) -> dict:
-    """Fallback card when every LLM provider fails. Labeled, never disguised."""
+    """Fallback card when every LLM provider fails. Labeled, never disguised.
+
+    The fallback copies the representative source's own words, so it is
+    only ever valid for a cluster with English reporting. Callers (the
+    fallback service and the run loop in run.py) hold a cluster whose
+    translation_source_language is not None instead of falling back:
+    its sources' words are not an English summary, and publishing them
+    as one is the defect the owner's 2026-12-01 language ruling bans.
+    """
     from .extract import first_sentence, opening_sentences
 
     rep = cluster.representative

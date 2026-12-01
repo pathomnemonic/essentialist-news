@@ -105,3 +105,29 @@ test("cadence copy states the free and pro rhythm plainly", () => {
   assert.match(S.cadenceLine("ideas", "snapshot"), /once a year/);
   assert.match(S.cadenceLine("ideas", "live"), /daily/);
 });
+
+test("the free set's span is stated honestly from its own stories", () => {
+  const young = [
+    { published_at: "2026-10-03T00:00:00Z" },
+    { published_at: "2026-11-20T00:00:00Z" },
+  ];
+  const now = Date.parse("2026-12-01T00:00:00Z");
+  assert.match(S.snapshotHeadline("ideas", young, now), /year so far, since October/);
+  assert.match(S.snapshotHeadline("local", young, now), /Your region's top stories/);
+  const old = [{ published_at: "2025-06-01T00:00:00Z" }];
+  assert.match(S.snapshotHeadline("ideas", old, now), /past year/);
+  assert.equal(S.proRefreshLine("local"), "Pro refreshes every six hours.");
+  assert.equal(S.proRefreshLine("ideas"), "Pro refreshes daily.");
+});
+
+test("feed events carry the Ideas numbers the cards read", () => {
+  const ev = S.toFeedEvent({
+    id: "ideas-x", lane: "ideas", headline: "H", summary: "S",
+    score: 6.5, url: "https://example.com/a", source: "Example Blog",
+    hn_points: 120, reach_multiplier: 5.7,
+    sources: [{ source: "Example Blog", url: "https://example.com/a", title: "H" }],
+  });
+  assert.equal(ev.hn_points, 120);
+  assert.equal(ev.reach_multiplier, 5.7);
+  assert.equal(ev.lane_source, "Example Blog");
+});

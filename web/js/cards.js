@@ -958,7 +958,146 @@
   // a save; the Unsaved pill lands on an unsave, in the same
   // place, with the same brief stay. Finds the gesture layer's
   // stamps when they exist, builds its own when they do not.
+  // The centered save confirmation (iteration 23, owner
+  // ruling): a double tap save, or the Save button, answers
+  // with one large mark in the middle of the visible screen,
+  // never in a corner of a card the reader may have scrolled
+  // away from. It is fixed to the viewport, takes no input,
+  // stays about a second, and replaces itself rather than
+  // stacking. The unsaved state gets the same treatment, its
+  // mark struck through.
+  var saveConfirmation = null;
+  var saveConfirmationTimer = null;
+
+  function showSaveConfirmation(saved) {
+    if (saveConfirmationTimer) {
+      clearTimeout(saveConfirmationTimer);
+      saveConfirmationTimer = null;
+    }
+    if (saveConfirmation) {
+      saveConfirmation.remove();
+      saveConfirmation = null;
+    }
+    var overlay = el("div", "save-confirmation");
+    overlay.setAttribute("aria-hidden", "true");
+    var mark = el("span", "save-confirmation-mark");
+    mark.innerHTML =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ' +
+      'aria-hidden="true">' +
+      '<path d="M6 4.5h12V21l-6-4.2L6 21z"/>' +
+      (saved ? "" : '<path d="M4 4l16 16"/>') +
+      "</svg>";
+    overlay.appendChild(mark);
+    overlay.appendChild(
+      el("span", "save-confirmation-label", saved ? "Saved" : "Unsaved")
+    );
+    document.body.appendChild(overlay);
+    saveConfirmation = overlay;
+    saveConfirmationTimer = setTimeout(function () {
+      if (saveConfirmation === overlay) {
+        overlay.remove();
+        saveConfirmation = null;
+      }
+      saveConfirmationTimer = null;
+    }, 950);
+  }
+
+  // The deck's progress, Kindle style (iteration 23): small
+  // text in the stage card's foot, the position in the deck
+  // and the reading time the rest of the deck still holds,
+  // estimated the same way the status line estimates it. The
+  // feed computes both and hands them over; this only writes.
+  function setStageProgress(node, position, total, readingTime) {
+    if (!node) return;
+    var progress = findByClass(node, "card-progress");
+    if (!progress) return;
+    var text = position + " of " + total;
+    if (readingTime) text += " \u00b7 " + readingTime + " left";
+    progress.textContent = text;
+    progress.setAttribute("aria-label", text);
+  }
+
+  // The Zen ripple (iteration 23): one soft ripple from the
+  // exact tap point on a stage card, expanding and fading in
+  // under a second. A second tap replaces it; it never stacks,
+  // never delays the tap it rides on, and reduced motion
+  // removes it whole.
+  function attachStageRipple(node) {
+    if (!node || !node.addEventListener) return function () {};
+    var activeRipple = null;
+
+    function removeRipple() {
+      if (activeRipple) {
+        activeRipple.remove();
+        activeRipple = null;
+      }
+    }
+    function onDown(e) {
+      if (e.button != null && e.button !== 0) return;
+      if (isInteractiveWithin(node, e.target)) return;
+      node._rippleStartX = e.clientX;
+      node._rippleStartY = e.clientY;
+    }
+    function onUp(e) {
+      if (node._rippleStartX == null) return;
+      var dx = e.clientX - node._rippleStartX;
+      var dy = e.clientY - node._rippleStartY;
+      var x = e.clientX;
+      var y = e.clientY;
+      node._rippleStartX = null;
+      node._rippleStartY = null;
+      if (Math.abs(dx) > 10 || Math.abs(dy) > 10) return;
+      if (
+        window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      )
+        return;
+      var rect = node.getBoundingClientRect();
+      removeRipple();
+      var ripple = el("span", "card-ripple");
+      ripple.setAttribute("aria-hidden", "true");
+      ripple.style.left = x - rect.left + node.scrollLeft + "px";
+      ripple.style.top = y - rect.top + node.scrollTop + "px";
+      node.appendChild(ripple);
+      activeRipple = ripple;
+      ripple.addEventListener("animationend", function () {
+        if (activeRipple === ripple) {
+          ripple.remove();
+          activeRipple = null;
+        }
+      });
+      window.setTimeout(function () {
+        if (activeRipple === ripple) {
+          ripple.remove();
+          activeRipple = null;
+        }
+      }, 850);
+    }
+    function onCancel() {
+      node._rippleStartX = null;
+      node._rippleStartY = null;
+    }
+    node.addEventListener("pointerdown", onDown);
+    node.addEventListener("pointerup", onUp);
+    node.addEventListener("pointercancel", onCancel);
+    return function () {
+      node.removeEventListener("pointerdown", onDown);
+      node.removeEventListener("pointerup", onUp);
+      node.removeEventListener("pointercancel", onCancel);
+      removeRipple();
+    };
+  }
+
+  // Flash a stamp on a card from outside the gesture layer: the
+  // Save button's answer (iteration 14). Save and unsave now
+  // answer with the centered confirmation above (iteration
+  // 23); any other kind keeps the card stamp it always had.
   function flashStamp(node, kind) {
+    if (kind === "save" || kind === "unsave") {
+      showSaveConfirmation(kind === "save");
+      return;
+    }
     if (!node) return;
     var stamp = findByClass(node, "swipe-stamp-" + kind);
     if (!stamp) {
@@ -1210,6 +1349,7 @@
     var axis = null; // "x" or "y", once the drag declares itself
     var samples = []; // recent [time, x, y] for the throw's momentum
     var thrown = false;
+    var expandFired = false;
 
     function interactive(target) {
       var n = target;
@@ -1234,6 +1374,7 @@
     }
 
     function expanded() {
+      if (node._noExpand) return true;
       return !!(handlers.isExpanded && handlers.isExpanded());
     }
 
@@ -1265,6 +1406,25 @@
       }, 215);
     }
 
+    // The dismissal's breath out (iteration 23): the card
+    // sinks and dissolves on the house ease, slower than a
+    // paging throw, while the next card rises into its place.
+    function throwOutSlow(transform, done) {
+      if (reducedMotion()) {
+        if (done) done();
+        return;
+      }
+      thrown = true;
+      node.classList.add("deck-dismissing");
+      requestAnimationFrame(function () {
+        node.style.transform = transform;
+        node.style.opacity = "0";
+      });
+      setTimeout(function () {
+        if (done) done();
+      }, 430);
+    }
+
     function velocity() {
       if (samples.length < 2) return { x: 0, y: 0 };
       var first = samples[0];
@@ -1290,6 +1450,7 @@
       lastY = e.clientY;
       axis = null;
       thrown = false;
+      expandFired = false;
       samples = [[Date.now(), e.clientX, e.clientY]];
       node.classList.remove("deck-settling", "deck-throwing");
       node.style.transform = "";
@@ -1317,14 +1478,57 @@
       // must not turn it into a page scroll or a pull to
       // refresh midway (iteration 22, owner found defect).
       if (e.cancelable) e.preventDefault();
+      // A young sideways lock can still be a downward swipe
+      // arriving by the thumb's arc: while the drag is young,
+      // a strongly dominant vertical travel reclaims it. This
+      // misread is what made swipe down unreliable (iteration
+      // 23 diagnosis): the release then read as a failed
+      // sideways swipe and the dismissal never registered.
+      if (
+        axis === "x" &&
+        Math.abs(dy) > Math.abs(dx) * 1.3 &&
+        Math.abs(dy) > 24
+      ) {
+        axis = "y";
+        node.style.transform = "";
+      }
       if (axis === "y" && expanded()) {
         node.scrollTop -= e.clientY - lastY;
+        lastY = e.clientY;
+        return;
+      }
+      // The read further drag opens the story under the finger
+      // (iteration 23): once the upward travel passes the
+      // throw's own threshold, the expansion fires mid
+      // gesture, and the rest of the same drag scrolls the
+      // opened story through the branch above.
+      if (
+        axis === "y" &&
+        !node._noExpand &&
+        !expanded() &&
+        !expandFired &&
+        dy <= -56 &&
+        handlers.onToggleExpand
+      ) {
+        expandFired = true;
+        node.style.transform = "";
+        handlers.onToggleExpand();
         lastY = e.clientY;
         return;
       }
       lastY = e.clientY;
       if (reducedMotion()) return;
       if (axis === "x") {
+        var navDir = dx < 0 ? 1 : -1;
+        if (handlers.atBoundary && handlers.atBoundary(navDir)) {
+          // The deck's edge pushes back (iteration 23): the
+          // card moves a short damped distance and will
+          // settle home on release; it never leaves.
+          var damp = Math.round(dx * 0.3);
+          node.style.transform =
+            "translateX(" + damp + "px) rotate(" + damp * 0.01 + "deg)";
+          return;
+        }
         var tilt = Math.max(-3, Math.min(3, dx * 0.025));
         node.style.transform =
           "translateX(" + dx + "px) rotate(" + tilt + "deg)";
@@ -1358,10 +1562,16 @@
         }
         return;
       }
-      if (axis === "x" || (adx >= 56 && adx > ady * 1.3)) {
+      var verticalRelease = ady > adx * 1.3;
+      if (!verticalRelease && (axis === "x" || (adx >= 56 && adx > ady * 1.3))) {
         var flick = Math.abs(v.x) > 0.45 && adx >= 24;
         if (adx >= 56 || flick) {
           var dir = dx < 0 ? 1 : -1;
+          if (handlers.atBoundary && handlers.atBoundary(dir)) {
+            settle();
+            if (handlers.onBoundary) handlers.onBoundary(dir);
+            return;
+          }
           var out =
             "translateX(" +
             (dir === 1 ? -1 : 1) * (node.offsetWidth + 90) +
@@ -1375,7 +1585,14 @@
         return;
       }
       if (ady >= 56 || (Math.abs(v.y) > 0.45 && ady >= 24)) {
-        if (expanded()) {
+        if (expandFired) {
+          // The drag already opened the story mid gesture;
+          // its release is a scroll coming to rest, never a
+          // second toggle that would shut what it opened.
+          settle();
+          return;
+        }
+        if (expanded() && !node._noExpand) {
           settle();
           return;
         }
@@ -1383,7 +1600,7 @@
           settle();
           if (handlers.onToggleExpand) handlers.onToggleExpand();
         } else {
-          throwOut("translateY(105%)", function () {
+          throwOutSlow("translateY(105%)", function () {
             if (handlers.onDismiss) handlers.onDismiss();
           });
         }
@@ -1424,6 +1641,69 @@
       node.removeEventListener("wheel", onWheel);
     };
   }
+
+  // The Ideas numbers (iteration 23, owner rulings): along the
+  // top of an Ideas card sit up to three numbers, each tappable.
+  // The score opens the why this score words for the lane (the
+  // Ideas score is Permanence and breakout, never the main
+  // lane's Scale average); the multiplier and the Hacker News
+  // points each open one plain sentence with the card's real
+  // figure. A number the item does not carry is never rendered.
+  function formatReach(x) {
+    var r = Math.round(Number(x) * 10) / 10;
+    return r % 1 === 0 ? String(r) : r.toFixed(1);
+  }
+
+  function ideasScoreNote(ev) {
+    var text =
+      "The Ideas score mixes two things: how long the essay " +
+      "will still matter counts for 60 percent, and how far it " +
+      "broke out beyond its own blog's usual reach counts for " +
+      "40 percent.";
+    if (ev.permanence != null) {
+      text +=
+        " This essay's Permanence is " +
+        Number(ev.permanence).toFixed(1) +
+        " of 10.";
+    }
+    return text;
+  }
+
+  // The deck's edges answer back (iteration 23): a brief
+  // centered message naming the edge, fixed to the viewport,
+  // one at a time, shared by every deck in the app.
+  var boundaryMessage = null;
+  var boundaryMessageTimer = null;
+
+  function showDeckBoundary(message) {
+    if (boundaryMessage) {
+      boundaryMessage.textContent = message;
+      return;
+    }
+    boundaryMessage = el("div", "deck-boundary-message", message);
+    boundaryMessage.setAttribute("role", "status");
+    boundaryMessage.setAttribute("aria-live", "polite");
+    document.body.appendChild(boundaryMessage);
+    boundaryMessageTimer = window.setTimeout(function () {
+      if (boundaryMessage) boundaryMessage.remove();
+      boundaryMessage = null;
+      boundaryMessageTimer = null;
+    }, 1100);
+  }
+
+  // Language names for the translated tag: the codes the feed
+  // actually carries, in the reader's words.
+  var LANGUAGE_NAMES = {
+    es: "Spanish", de: "German", fr: "French", pt: "Portuguese",
+    it: "Italian", nl: "Dutch", ar: "Arabic", he: "Hebrew",
+    hi: "Hindi", zh: "Chinese", ja: "Japanese", ko: "Korean",
+    ru: "Russian", uk: "Ukrainian", pl: "Polish", tr: "Turkish",
+    fa: "Persian", ur: "Urdu", bn: "Bengali", ta: "Tamil",
+    te: "Telugu", ml: "Malayalam", id: "Indonesian",
+    vi: "Vietnamese", th: "Thai", sv: "Swedish", no: "Norwegian",
+    da: "Danish", fi: "Finnish", el: "Greek", cs: "Czech",
+    ro: "Romanian", hu: "Hungarian", ca: "Catalan"
+  };
 
   // Build one event card. opts.onArcClick(arcId), when given, is wired to
   // the "Previously on this story" button for events that belong to an arc.
@@ -1473,6 +1753,19 @@
         ev.lane === "local" ? "Local" : "Ideas"
       ));
     }
+    // The translated tag (iteration 23, owner ruling): a story
+    // whose reporting arrived in no English at all was read and
+    // translated by us, and the card says so in its top row.
+    if (
+      ev.languages &&
+      ev.languages.length &&
+      ev.languages.indexOf("en") === -1
+    ) {
+      var langName = LANGUAGE_NAMES[ev.languages[0]] || ev.languages[0];
+      meta.appendChild(
+        el("span", "tag tag-translated", "Translated from " + langName)
+      );
+    }
     (ev.domains || []).forEach(function (d) {
       if (opts.onSubjectClick) {
         var tag = el("button", "tag tag-link tag-domain-" + domainSlug(d), d);
@@ -1491,22 +1784,88 @@
     // The score rides the same line as a small tile (iteration
     // 13, owner ruling): just the number, nothing else. The full
     // sentence form lives in the expanded set.
-    var tile = el(
-      "span",
-      "score-tile " + scoreHeatClass(ev.composite),
-      ev.composite.toFixed(1)
-    );
-    tile.setAttribute("role", "img");
-    tile.setAttribute(
-      "aria-label",
-      "Significance score " + ev.composite.toFixed(1) + " of 10"
-    );
+    var tile;
+    if (ev.lane === "ideas") {
+      tile = el(
+        "button",
+        "score-tile ideas-num " + scoreHeatClass(ev.composite),
+        ev.composite.toFixed(1)
+      );
+      tile.type = "button";
+      tile.setAttribute(
+        "aria-label",
+        "Score " + ev.composite.toFixed(1) + " of 10. Why this score"
+      );
+      tile.addEventListener("click", function (e) {
+        e.stopPropagation();
+        openInfoPop("Why this score", ideasScoreNote(ev));
+      });
+    } else {
+      tile = el(
+        "span",
+        "score-tile " + scoreHeatClass(ev.composite),
+        ev.composite.toFixed(1)
+      );
+      tile.setAttribute("role", "img");
+      tile.setAttribute(
+        "aria-label",
+        "Significance score " + ev.composite.toFixed(1) + " of 10"
+      );
+    }
     meta.appendChild(tile);
+    if (ev.lane === "ideas" && ev.reach_multiplier != null) {
+      var reachChip = el(
+        "button",
+        "score-tile ideas-num ideas-chip",
+        formatReach(ev.reach_multiplier) + "x"
+      );
+      reachChip.type = "button";
+      reachChip.setAttribute(
+        "aria-label",
+        "Reach multiplier. What this means"
+      );
+      (function (event_) {
+        reachChip.addEventListener("click", function (e) {
+          e.stopPropagation();
+          openInfoPop(
+            "Reach",
+            "This reached " +
+              formatReach(event_.reach_multiplier) +
+              " times the impact this blog normally gets."
+          );
+        });
+      })(ev);
+      meta.appendChild(reachChip);
+    }
+    if (ev.lane === "ideas" && ev.hn_points) {
+      var ptsChip = el(
+        "button",
+        "score-tile ideas-num ideas-chip",
+        ev.hn_points + " PTS"
+      );
+      ptsChip.type = "button";
+      ptsChip.setAttribute(
+        "aria-label",
+        "Hacker News points. What this means"
+      );
+      (function (event_) {
+        ptsChip.addEventListener("click", function (e) {
+          e.stopPropagation();
+          openInfoPop(
+            "Hacker News points",
+            "This reached " +
+              event_.hn_points +
+              " points on Hacker News."
+          );
+        });
+      })(ev);
+      meta.appendChild(ptsChip);
+    }
     // The not well sourced flag (iteration 21, owner ruling):
     // only the exception is marked, an exclamation in the top
     // row; tapping it explains plainly. Well sourced stories
     // show nothing here.
-    if (notWellSourced(ev)) {
+    if (ev.lane !== "ideas" && notWellSourced(ev)) {
       var flag = el("button", "sourcing-flag", "!");
       flag.type = "button";
       flag.setAttribute(
@@ -1591,7 +1950,7 @@
       if (extended) parent.appendChild(extended);
       var note = personalNote(ev);
       if (note) parent.appendChild(note);
-      parent.appendChild(scoreBreakdown(ev));
+      if (ev.lane !== "ideas") parent.appendChild(scoreBreakdown(ev));
       var differ = differBlock(ev);
       if (differ) parent.appendChild(differ);
       // The inline sources list is gone (iteration 21, owner
@@ -1624,6 +1983,33 @@
     // as breakage.
     function buildCardFoot() {
       var foot = el("div", "card-foot");
+      if (opts.stage) {
+        var progress = el("span", "card-progress");
+        progress.setAttribute("aria-live", "off");
+        foot.appendChild(progress);
+      }
+      if (ev.lane === "ideas") {
+        // The Ideas foot (iteration 23, owner ruling): no
+        // spectrum slot and no Sources button; in their place,
+        // at the same weight, a direct link to the essay itself
+        // on its blog.
+        var blogName =
+          (ev.links && ev.links[0] && ev.links[0].source) ||
+          ev.lane_source ||
+          "the blog";
+        var blogLink = el(
+          "a",
+          "sources-button ideas-blog-link",
+          "Read at " + blogName
+        );
+        if (ev.primary_link) {
+          blogLink.href = ev.primary_link;
+          blogLink.target = "_blank";
+          blogLink.rel = "noopener noreferrer";
+        }
+        foot.appendChild(blogLink);
+        return foot;
+      }
       var bl = BL();
       if (bl && opts.biasIndex) {
         var names = sourceEntries(ev).map(function (link) {
@@ -1702,6 +2088,17 @@
     var stage = !!opts.stage;
     if (stage) card.className += " card-stage";
     else card.className += " card-list";
+    if (ev.lane === "ideas") {
+      // No More and no expansion (iteration 23, owner ruling):
+      // the full preview is already the card. The assessment,
+      // with the lane's why line, sits on the face, and the
+      // gesture layer reads _noExpand: vertical drags scroll
+      // the card's content, and nothing opens.
+      card._noExpand = true;
+      card.appendChild(buildAssess());
+      card.appendChild(buildCardFoot());
+      return card;
+    }
     var region = el("div", "card-more");
     region.hidden = true;
     region.appendChild(buildAssess());
@@ -1852,6 +2249,10 @@
     applySeen: applySeen,
     setCardExpanded: setCardExpanded,
     flashStamp: flashStamp,
+    showSaveConfirmation: showSaveConfirmation,
+    setStageProgress: setStageProgress,
+    attachStageRipple: attachStageRipple,
+    showDeckBoundary: showDeckBoundary,
     setSavedState: setSavedState,
     attachSwipe: attachSwipe,
     attachDeckGestures: attachDeckGestures,

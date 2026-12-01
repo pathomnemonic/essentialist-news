@@ -1557,31 +1557,6 @@ test("view state parses tolerantly and the deck math holds its ends", () => {
   assert.equal(Filters.cardPositionText(12, 13), "Story 13 of 13");
 });
 
-test("deck counter: the bare fraction, clamped to the deck (iteration 22)", () => {
-  // The bottom bar's counter carries no words at all.
-  assert.equal(Filters.deckCounterText(0, 14), "1 / 14");
-  assert.equal(Filters.deckCounterText(10, 14), "11 / 14");
-  assert.equal(Filters.deckCounterText(13, 14), "14 / 14");
-  // The end of deck card (index one past the last story) reads
-  // as the last story's number, never one past it.
-  assert.equal(Filters.deckCounterText(14, 14), "14 / 14");
-  assert.equal(Filters.deckCounterText(-1, 14), "1 / 14");
-  // An empty deck has no counter.
-  assert.equal(Filters.deckCounterText(0, 0), "");
-});
-
-test("focus fade state: card work fades, an outside tap restores (iteration 22)", () => {
-  // The zen focus fade's whole rule, as a state machine.
-  assert.equal(Filters.nextFocusState("full", "card"), "faded");
-  assert.equal(Filters.nextFocusState("faded", "card"), "faded");
-  assert.equal(Filters.nextFocusState("faded", "outside"), "full");
-  assert.equal(Filters.nextFocusState("full", "outside"), "full");
-  // Nothing else moves it: the fade can never land on its own,
-  // mid scroll or mid tap on a control.
-  assert.equal(Filters.nextFocusState("full", "scroll"), "full");
-  assert.equal(Filters.nextFocusState("faded", "timer"), "faded");
-});
-
 test("all time: every age is in scope, and the bar stays the reader's", () => {
   // Iteration 12 (owner ruling 2026-11-30): a plain All time
   // timeframe exists alongside the windows. It scopes by age not

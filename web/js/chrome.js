@@ -5,7 +5,10 @@
 // in Settings), the hamburger menu as a side drawer carrying
 // the navigation and the theme control (iteration 12: navigation
 // leaves the top row; iteration 13: the drawer and the theme move),
-// and service worker registration. Loaded on all pages.
+// the reader's bar layout (iteration 23, Pro: top bar only, top and
+// bottom, or bottom bar only; the bars' contents follow the layout),
+// the fullscreen button, the shared information sheet, the brand
+// splash, and service worker registration. Loaded on all pages.
 (function () {
   "use strict";
 
@@ -19,6 +22,55 @@
     document.title = suffix
       ? cfg.PRODUCT_NAME + " — " + suffix
       : cfg.PRODUCT_NAME;
+  }
+
+  // --- Bar layout (iteration 23) ----------------------------------------
+  // A Pro choice in Settings, stored on device like the theme. The
+  // stored value becomes a data-layout attribute on <html> (the
+  // first paint script in each page's head sets it before the
+  // stylesheet, so the bars never flash in the wrong shape), and
+  // styles.css keys the shell's shape on it: the wordmark shows
+  // only in top-bottom, the header is gone in bottom, and the
+  // body's bottom padding reserves exactly the fixed bar that
+  // exists. chrome.js owns moving the controls between the bars;
+  // the elements keep their IDs and listeners wherever they land.
+  var LAYOUT_KEY = "essentialist_layout";
+  var DEFAULT_LAYOUT = "top-bottom";
+  var LAYOUTS = ["top", "top-bottom", "bottom"];
+
+  function normalizeLayout(value) {
+    return LAYOUTS.indexOf(value) !== -1 ? value : DEFAULT_LAYOUT;
+  }
+
+  function currentLayout() {
+    return normalizeLayout(
+      document.documentElement.getAttribute("data-layout"));
+  }
+
+  function applyLayout(value) {
+    var layout = normalizeLayout(value);
+    document.documentElement.setAttribute("data-layout", layout);
+    return layout;
+  }
+
+  function storedLayout() {
+    try {
+      return localStorage.getItem(LAYOUT_KEY);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function saveLayout(layout) {
+    try {
+      localStorage.setItem(LAYOUT_KEY, layout);
+    } catch (e) {
+      /* storage unavailable: the attribute still applies this page */
+    }
+  }
+
+  function initLayout() {
+    return applyLayout(storedLayout());
   }
 
   function applyTheme(theme) {
@@ -214,6 +266,270 @@
     applyReadingFont(pers ? pers.readingFont : null);
   }
 
+  // --- The bars (iteration 23) -------------------------------------------
+  // The shell moves the page's own controls into the bars the
+  // layout calls for. Nothing is cloned: an element lives in
+  // exactly one bar, with its listeners intact. The fullscreen
+  // button is the shell's own, created here; the information
+  // button exists only on the feed page, the one page that has
+  // information to put in the sheet.
+  function makeIconButton(label, attribute, markup) {
+    var button = document.createElement("button");
+    button.type = "button";
+    button.className = "view-icon-button";
+    button.setAttribute(attribute, "");
+    button.setAttribute("aria-label", label);
+    button.title = label;
+    button.innerHTML = markup;
+    return button;
+  }
+
+  function initBars() {
+    var header = document.querySelector(".site-header");
+    var topbar = document.querySelector(".topbar");
+    if (!header || !topbar) return;
+    var layout = currentLayout();
+
+    var topControls = topbar.querySelector(".topbar-controls");
+    if (!topControls) {
+      topControls = document.createElement("div");
+      topControls.className = "topbar-controls";
+      topbar.appendChild(topControls);
+    }
+    var menuToggle = topbar.querySelector("[data-menu-toggle]") ||
+      document.querySelector("[data-menu-toggle]");
+    var menu = document.getElementById("site-menu");
+    var filter = document.getElementById("filter-toggle");
+    var themeToggle = menu ? menu.querySelector("[data-theme-toggle]") : null;
+
+    var bottom = document.getElementById("bottom-bar");
+    if (!bottom) {
+      bottom = document.createElement("div");
+      bottom.id = "bottom-bar";
+      bottom.className = "bottom-bar";
+      document.body.appendChild(bottom);
+    }
+
+    // The feed's own controls, in their standing order.
+    var feedControls = [];
+    ["view-reset", "deck-counter", "view-toggle-btn"].forEach(function (id) {
+      var node = document.getElementById(id);
+      if (node) feedControls.push(node);
+    });
+
+    var fullscreen = makeIconButton(
+      "Fullscreen", "data-fullscreen",
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+      'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ' +
+      'aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/>' +
+      "</svg>");
+    var info = null;
+    if (document.getElementById("feed-list")) {
+      info = makeIconButton(
+        "About your feed", "data-info-open",
+        '<span aria-hidden="true" class="info-glyph">i</span>');
+    }
+
+    if (layout === "top") {
+      // The full set in the top bar, no wordmark (the stylesheet
+      // hides the brand outside top-bottom), no bottom bar. The
+      // theme toggle leaves the menu for the bar here; it is the
+      // same element, so its binding from initTheme still holds.
+      if (menuToggle) topbar.insertBefore(menuToggle, topbar.firstChild);
+      if (filter) topControls.appendChild(filter);
+      if (themeToggle) topControls.appendChild(themeToggle);
+      feedControls.forEach(function (node) {
+        topControls.appendChild(node);
+      });
+      topControls.appendChild(fullscreen);
+      if (info) topControls.appendChild(info);
+      bottom.hidden = true;
+    } else if (layout === "bottom") {
+      // The full set in the bottom bar, no top bar at all. The
+      // drawer leaves the header before the stylesheet hides the
+      // header, or it would be hidden with it; the theme toggle
+      // stays inside it, as the ruling puts it.
+      if (menu && menu.parentNode !== document.body) {
+        document.body.appendChild(menu);
+      }
+      if (menuToggle) bottom.appendChild(menuToggle);
+      if (filter) bottom.appendChild(filter);
+      feedControls.forEach(function (node) {
+        bottom.appendChild(node);
+      });
+      bottom.appendChild(fullscreen);
+      if (info) bottom.appendChild(info);
+      bottom.hidden = false;
+    } else {
+      // Top and bottom, the default: the iteration 22 split,
+      // plus fullscreen and the information button in the
+      // bottom bar.
+      if (menuToggle && menuToggle.parentNode !== topbar) {
+        topbar.insertBefore(menuToggle, topbar.firstChild);
+      }
+      if (filter && filter.parentNode !== topControls) {
+        topControls.appendChild(filter);
+      }
+      feedControls.forEach(function (node) {
+        bottom.appendChild(node);
+      });
+      bottom.appendChild(fullscreen);
+      if (info) bottom.appendChild(info);
+      bottom.hidden = false;
+    }
+    initFullscreen();
+  }
+
+  // Fullscreen is always the reader's explicit tap, never
+  // automatic; the button's state follows the document's.
+  function initFullscreen() {
+    var buttons = document.querySelectorAll("[data-fullscreen]");
+    if (!buttons.length) return;
+    function sync() {
+      var active = !!document.fullscreenElement;
+      buttons.forEach(function (button) {
+        button.setAttribute("aria-pressed", active ? "true" : "false");
+        button.setAttribute(
+          "aria-label", active ? "Exit fullscreen" : "Fullscreen");
+        button.title = active ? "Exit fullscreen" : "Fullscreen";
+      });
+    }
+    buttons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        if (document.fullscreenElement) {
+          if (document.exitFullscreen) document.exitFullscreen();
+        } else if (document.documentElement.requestFullscreen) {
+          document.documentElement.requestFullscreen();
+        }
+      });
+    });
+    document.addEventListener("fullscreenchange", sync);
+    sync();
+  }
+
+  // --- The information sheet (iteration 23) ------------------------------
+  // A half screen sheet that rises from the bottom, shell owned.
+  // The feed fills it through EssentialistChrome.setInfo with the
+  // status, funnel, and Updated lines and the scoring link that
+  // used to sit under the deck; the shell invents none of it.
+  var infoApi = null;
+
+  function initInfoSheet() {
+    var sheet = document.createElement("section");
+    sheet.id = "info-sheet";
+    sheet.className = "info-sheet";
+    sheet.hidden = true;
+    sheet.setAttribute("role", "dialog");
+    sheet.setAttribute("aria-modal", "true");
+    sheet.setAttribute("aria-labelledby", "info-sheet-title");
+    sheet.innerHTML =
+      '<div class="info-sheet-head">' +
+      '<h2 id="info-sheet-title">About your feed</h2>' +
+      '<button type="button" class="info-sheet-close" data-info-close ' +
+      'aria-label="Close">Close</button></div>' +
+      '<p id="info-status" hidden></p>' +
+      '<p id="info-funnel" hidden></p>' +
+      '<p id="info-updated" hidden></p>' +
+      '<p id="info-scoring" hidden></p>';
+    var backdrop = document.createElement("div");
+    backdrop.className = "info-backdrop";
+    backdrop.hidden = true;
+    document.body.appendChild(backdrop);
+    document.body.appendChild(sheet);
+
+    function close() {
+      sheet.hidden = true;
+      backdrop.hidden = true;
+    }
+    function open() {
+      sheet.hidden = false;
+      backdrop.hidden = false;
+      var closer = sheet.querySelector("[data-info-close]");
+      if (closer) closer.focus();
+    }
+    document.querySelectorAll("[data-info-open]").forEach(function (b) {
+      b.addEventListener("click", open);
+    });
+    sheet.querySelector("[data-info-close]")
+      .addEventListener("click", close);
+    backdrop.addEventListener("click", close);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !sheet.hidden) close();
+    });
+
+    function setText(id, value) {
+      var node = document.getElementById(id);
+      if (!node) return;
+      node.textContent = value || "";
+      node.hidden = !value;
+    }
+    function setInfo(data) {
+      data = data || {};
+      setText("info-status", data.status);
+      setText("info-funnel", data.funnel);
+      setText("info-updated", data.updated);
+      var scoring = document.getElementById("info-scoring");
+      if (!scoring) return;
+      scoring.textContent = "";
+      if (data.scoringUrl) {
+        var link = document.createElement("a");
+        link.href = data.scoringUrl;
+        link.textContent = data.scoringLabel || "How scoring works";
+        scoring.appendChild(link);
+        scoring.hidden = false;
+      } else {
+        scoring.hidden = !data.scoringText;
+        scoring.textContent = data.scoringText || "";
+      }
+    }
+    infoApi = { open: open, close: close, setInfo: setInfo };
+    return infoApi;
+  }
+
+  // The layout is Pro: when the account state resolves and the
+  // reader may not use it, a stored non default layout falls back
+  // to the default, here and in the stored value, so no surface
+  // keeps a shape the reader's tier does not carry.
+  function initLayoutGate() {
+    document.addEventListener("essentialist-state-changed", function () {
+      var account = window.EssentialistAccount;
+      if (!account || !account.canUse) return;
+      if (account.canUse("layout")) return;
+      if (currentLayout() === DEFAULT_LAYOUT) return;
+      saveLayout(DEFAULT_LAYOUT);
+      applyLayout(DEFAULT_LAYOUT);
+      window.location.reload();
+    });
+  }
+
+  // --- The splash (iteration 23) ------------------------------------------
+  // The brand mark, briefly, as a page loads: a calm fade over
+  // the room, never blocking a tap (pointer events pass through),
+  // gone on its own, and skipped whole under reduced motion.
+  function initSplash() {
+    if (window.matchMedia &&
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+    var splash = document.createElement("div");
+    splash.className = "brand-splash";
+    splash.setAttribute("aria-hidden", "true");
+    var image = document.createElement("img");
+    image.src =
+      document.documentElement.getAttribute("data-theme") === "dark"
+        ? "assets/logo-light.svg"
+        : "assets/logo.svg";
+    image.alt = "";
+    splash.appendChild(image);
+    document.body.appendChild(splash);
+    window.setTimeout(function () {
+      splash.classList.add("is-gone");
+      window.setTimeout(function () {
+        if (splash.parentNode) splash.parentNode.removeChild(splash);
+      }, 550);
+    }, 650);
+  }
+
   window.EssentialistChrome = {
     applyScheme: applyScheme,
     currentScheme: currentScheme,
@@ -227,6 +543,18 @@
     applyReadingFont: applyReadingFont,
     currentReadingFont: currentReadingFont,
     normalizeReadingFont: normalizeReadingFont,
+    applyLayout: applyLayout,
+    currentLayout: currentLayout,
+    normalizeLayout: normalizeLayout,
+    setInfo: function (data) {
+      if (infoApi) infoApi.setInfo(data);
+    },
+    openInfo: function () {
+      if (infoApi) infoApi.open();
+    },
+    closeInfo: function () {
+      if (infoApi) infoApi.close();
+    },
   };
 
   function initMenu() {
@@ -306,12 +634,50 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    initLayout();
     applyBrand();
     initTheme();
     initScheme();
     initTextSize();
     initPersonalAppearance();
+    initBars();
+    initInfoSheet();
     initMenu();
+    initLayoutGate();
+    initSplash();
     registerServiceWorker();
+  });
+
+  // The Zen ripple reaches the bars and sheets (iteration 23):
+  // one soft ripple from the tap point on a bar or sheet
+  // control, felt rather than watched. It never delays the
+  // control, never stacks, and reduced motion removes it.
+  document.addEventListener("pointerup", function (e) {
+    if (
+      window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
+      return;
+    var host = e.target && e.target.closest
+      ? e.target.closest(
+          ".topbar-controls button, .bottom-bar button, " +
+          ".site-menu button, .site-menu a, .sheet button, " +
+          ".info-sheet button, .bias-pop button"
+        )
+      : null;
+    if (!host) return;
+    host.classList.add("ripple-host");
+    var old = host.querySelector(".control-ripple");
+    if (old) old.remove();
+    var rect = host.getBoundingClientRect();
+    var ripple = document.createElement("span");
+    ripple.className = "control-ripple";
+    ripple.setAttribute("aria-hidden", "true");
+    ripple.style.left = e.clientX - rect.left + "px";
+    ripple.style.top = e.clientY - rect.top + "px";
+    host.appendChild(ripple);
+    window.setTimeout(function () {
+      ripple.remove();
+    }, 700);
   });
 })();

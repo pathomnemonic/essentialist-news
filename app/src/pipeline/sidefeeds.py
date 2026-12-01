@@ -502,6 +502,7 @@ def _ideas_story(rep, *, points, baseline, pickups, permanence, scored_by):
         "permanence": permanence,
         "resonance": resonance_score(points, baseline, pickups),
         "hn_points": points,
+        "reach_multiplier": round(ratio, 1) if points and ratio >= 1 else None,
         "scored_by": scored_by,
         "why": why,
         "sources": [{"source": rep.source_name, "url": rep.url,
@@ -649,6 +650,8 @@ def build_ideas_snapshot(*, json_get, now: datetime) -> list[dict]:
             "permanence": permanence,
             "resonance": cand["resonance"],
             "hn_points": cand["points"],
+            "reach_multiplier": (
+                round(ratio, 1) if cand["points"] and ratio >= 1 else None),
             "scored_by": "deterministic",
             "why": (
                 f"The year's breakout on {cand['source']}: "

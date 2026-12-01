@@ -37,6 +37,11 @@
         var size = localStorage.getItem("text_size");
         if (size === "compact" || size === "large")
           document.documentElement.setAttribute("data-text-size", size);
+        var layout = localStorage.getItem("essentialist_layout");
+        document.documentElement.setAttribute(
+          "data-layout",
+          ["top", "top-bottom", "bottom"].indexOf(layout) !== -1
+            ? layout : "top-bottom");
       } catch (e) { /* storage unavailable: the defaults apply */ }
     })();
   </script>
@@ -72,8 +77,8 @@
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
       <a href="index.html" aria-current="page">Feed</a>
-      <a href="local.html">Local</a>
-      <a href="ideas.html">Ideas</a>
+      <a href="local.html">Local <span class="menu-pro-tag">Pro</span></a>
+      <a href="ideas.html">Ideas <span class="menu-pro-tag">Pro</span></a>
       <a href="archive.html">Archive</a>
       <a href="about.html">Scoring</a>
       <a href="settings.html">Settings</a>
@@ -182,10 +187,5 @@
     <div id="arc-body" class="drawer-body"></div>
   </aside>
 
-  <footer class="site-footer">
-    <p><span data-product-name></span> — no ads, no tracking.
-      Summaries are AI-generated from the linked sources;
-      <a href="about.html">how scoring works</a>.</p>
-  </footer>
 </body>
 </html>

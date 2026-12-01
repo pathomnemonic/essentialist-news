@@ -51,6 +51,7 @@ from .score import (
     extractive_result,
     record_score,
     rescore_on_development,
+    translation_source_language,
 )
 
 APP_DIR = Path(__file__).resolve().parents[2]
@@ -84,6 +85,14 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
         # the filter worked on, never the event count (iteration 13).
         "item_count": len(cluster.items),
         "languages": cluster.languages,
+        # The language this event was translated from (owner ruling,
+        # 2026-12-01), or None for an ordinary English event. It is
+        # only ever set on a model scored event: a cluster with no
+        # English reporting is held rather than extractive-published
+        # (see the scoring loop below), so a non-null value always
+        # means the summaries are the model's English rendering of
+        # foreign-language reporting, and the card can say so.
+        "translated_from": translation_source_language(cluster),
         # Region and subtopic tags (app/src/pipeline/tags.py,
         # deterministic rules): the Pro subfilters filter on these.
         "regions": regions_for(
@@ -379,7 +388,7 @@ def run_pipeline(
     arcs_by_id = {a.id: a for a in arcs}
     events = []
     records_by_id: dict[str, dict] = {}
-    n_llm = n_extractive = n_pending = 0
+    n_llm = n_extractive = n_pending = n_held_language = 0
     payloads = []
     for cluster in candidates:
         rep = cluster.representative
@@ -414,6 +423,19 @@ def run_pipeline(
             n_pending += 1
             continue
         result, provider_name = scored
+        if provider_name == "extractive" and translation_source_language(cluster):
+            # A story whose reporting carries no English must never
+            # publish the extractive fallback (owner ruling,
+            # 2026-12-01): the fallback is the primary source's own
+            # foreign-language words, and showing them as an English
+            # summary is the defect this guards. The event is held
+            # instead; the fallback service normally returns None for
+            # it first (leaving it in the pending queue), and this is
+            # the assembly level backstop for any service that does
+            # hand one back.
+            n_pending += 1
+            n_held_language += 1
+            continue
         if provider_name == "extractive":
             n_extractive += 1
         else:
@@ -448,6 +470,18 @@ def run_pipeline(
     report["scored_llm"] = n_llm
     report["scored_extractive"] = n_extractive
     report["queued_pending"] = n_pending
+    # Held under the language ruling: the loop's own backstop count
+    # plus whatever the fallback services held before the loop could
+    # see it (their None is indistinguishable from a budget hold).
+    report["held_no_english"] = (
+        n_held_language
+        + getattr(service, "held_language", 0)
+        + (
+            getattr(overflow_service, "held_language", 0)
+            if overflow_service is not None
+            else 0
+        )
+    )
     report["llm_calls"] = service.calls_used
     if overflow_service is not None:
         report["llm_calls_overflow"] = overflow_service.calls_used
@@ -496,11 +530,24 @@ def run_pipeline(
 class _ExtractiveFallbackService:
     """Wraps a ScoringService: on None (all providers down / budget gone but
     the cluster was attempted), produce the labeled extractive fallback
-    instead of dropping the event. Budget-exhausted clusters still queue."""
+    instead of dropping the event. Budget-exhausted clusters still queue.
+
+    One exception (owner ruling, 2026-12-01): a cluster whose reporting
+    carries no English never gets the extractive fallback, because the
+    fallback is the source's own foreign-language words and the feed
+    must not show them as an English summary. It returns None instead,
+    which leaves the event held: the inner service has already queued
+    the payload, so a later run with model capacity can still score it
+    and publish it marked as translated."""
 
     def __init__(self, inner: ScoringService):
         self.inner = inner
         self.calls_used = 0
+        # Events this wrapper held under the language ruling, counted
+        # here because returning None is indistinguishable from a
+        # budget hold by the time the run loop sees it; run_pipeline
+        # adds this to its report.
+        self.held_language = 0
 
     def score(self, payload):
         before = self.inner.calls_used
@@ -510,6 +557,9 @@ class _ExtractiveFallbackService:
             return scored
         if self.inner.calls_used == before:
             return None  # budget exhausted before any attempt: stays queued
+        if translation_source_language(payload["cluster"]):
+            self.held_language += 1
+            return None  # no English source: held, never extractive
         return extractive_result(payload["cluster"], payload.get("extracted_text")), "extractive"
 
     def score_batch(self, payloads):
@@ -525,7 +575,9 @@ class _ExtractiveFallbackService:
         for idx, (payload, scored) in enumerate(zip(payloads, results)):
             if scored is not None:
                 out.append(scored)
-            elif idx in attempted:
+            elif idx in attempted and not translation_source_language(
+                payload["cluster"]
+            ):
                 out.append(
                     (
                         extractive_result(
@@ -535,6 +587,13 @@ class _ExtractiveFallbackService:
                     )
                 )
             else:
+                # Never attempted (stays queued), or attempted with no
+                # English source to fall back on (held, per the
+                # language ruling): either way, no extractive card.
+                if idx in attempted and translation_source_language(
+                    payload["cluster"]
+                ):
+                    self.held_language += 1
                 out.append(None)
         return out
 
