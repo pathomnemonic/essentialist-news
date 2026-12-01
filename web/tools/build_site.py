@@ -30,16 +30,111 @@ Outputs:
     web/data/archive/index.json   [{date, story_count, file}]
     web/data/archive/<date>.json  one file per day, same event shape
     web/manifest.webmanifest      generated; never hand-edit
+
+Live archive accumulation (--archive-base DIR, owner ruling
+2026-11-30): the live archive is the full judged record, built from
+real runs only. When the flag is given and the feed is not fixture
+stamped, the day files already published at DIR are loaded (fixture
+stamped ones are dropped), this run's events are merged into the day
+the run happened (America/Phoenix date of the feed's generated_at),
+and every accumulated day is written out. A day therefore carries
+every event scored that day across all of that day's runs, plus its
+funnel counts: items read that day, events scored, and how many
+cleared the default bar. Re-running the same generated_at is a
+no-op. Without the flag (or with --fixture), the archive is derived
+from this feed alone, grouped by event date, exactly as before.
 """
 import argparse
 import json
 import re
 import shutil
 import sys
+from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 WEB = Path(__file__).resolve().parent.parent
 APP = WEB.parent / "app"
+PHOENIX = ZoneInfo("America/Phoenix")
+
+
+def default_bar() -> float:
+    """The neutral reference bar for archive funnel counts, read from
+    the pipeline config like the product name (DEFAULT_NOISE_FLOOR)."""
+    config = (APP / "src" / "pipeline" / "config.py").read_text()
+    m = re.search(r"^DEFAULT_NOISE_FLOOR\s*=\s*([0-9.]+)", config, re.M)
+    return float(m.group(1)) if m else 5.5
+
+
+def phoenix_date(iso_ts: str) -> str:
+    """The America/Phoenix calendar date of an ISO timestamp."""
+    return datetime.fromisoformat(iso_ts).astimezone(PHOENIX).date().isoformat()
+
+
+def load_base_days(base: Path) -> dict:
+    """Previously published archive days, keyed by date.
+
+    Fixture stamped days are skipped: the live archive contains only
+    real runs (owner ruling, 2026-11-30), so the day the accumulation
+    first runs, the fixture backfill falls away instead of mixing
+    invented events into real days.
+    """
+    days: dict[str, dict] = {}
+    if not base.is_dir():
+        return days
+    for path in sorted(base.glob("*.json")):
+        if path.name == "index.json":
+            continue
+        try:
+            day = json.loads(path.read_text())
+        except (OSError, json.JSONDecodeError):
+            continue
+        if day.get("fixture"):
+            continue
+        if day.get("date"):
+            days[day["date"]] = day
+    return days
+
+
+def merge_run_into_days(days: dict, feed: dict, run_items_read: int, bar: float) -> dict:
+    """Fold one live run into the accumulated days (see module docstring).
+
+    Events merge by primary_link (falling back to the event id): a
+    cluster that grows between runs gets a new id, while its
+    representative link usually stays stable, so the day keeps one
+    copy, the newest. The run's generated_at is recorded so the same
+    run never counts twice.
+    """
+    generated_at = feed["generated_at"]
+    date = phoenix_date(generated_at)
+    day = days.get(date) or {
+        "product": feed.get("product"),
+        "date": date,
+        "fixture": False,
+        "events": [],
+        "runs": [],
+        "funnel": {"items_read": 0, "events_scored": 0, "above_bar": 0, "bar": bar},
+    }
+    if generated_at in day.get("runs", []):
+        days[date] = day
+        return days
+    by_key = {}
+    for ev in day["events"]:
+        by_key[ev.get("primary_link") or ev["id"]] = ev
+    for ev in feed["events"]:
+        by_key[ev.get("primary_link") or ev["id"]] = ev
+    merged = sorted(by_key.values(), key=lambda e: (e["event_date"], e["id"]))
+    funnel = day.get("funnel") or {"items_read": 0, "bar": bar}
+    funnel["items_read"] = int(funnel.get("items_read", 0)) + int(run_items_read)
+    funnel["events_scored"] = len(merged)
+    funnel["above_bar"] = sum(1 for e in merged if e["composite"] >= bar)
+    funnel["bar"] = bar
+    day["events"] = merged
+    day["funnel"] = funnel
+    day["runs"] = sorted(day.get("runs", []) + [generated_at])
+    day["fixture"] = False
+    days[date] = day
+    return days
 
 
 def product_name() -> str:
@@ -65,6 +160,11 @@ def main():
     group.add_argument("--feed", type=Path, help="copy this feed.json")
     ap.add_argument("--fixture", action="store_true",
                     help="stamp the feed as fixture (demonstration) data")
+    ap.add_argument("--archive-base", type=Path,
+                    help="directory holding the currently published "
+                         "archive; live (non-fixture) builds accumulate "
+                         "into it instead of deriving the archive from "
+                         "this feed alone")
     args = ap.parse_args()
 
     if args.demo:
@@ -81,6 +181,11 @@ def main():
     feed["product"] = name
     if args.fixture:
         feed["fixture"] = True
+
+    # Load the published archive before the wipe below: in the
+    # workflow the base is a separate checkout, but loading first
+    # keeps even a same directory base from being erased unread.
+    base_days = load_base_days(args.archive_base) if args.archive_base else {}
 
     data_dir = WEB / "data"
     archive_dir = data_dir / "archive"
@@ -120,19 +225,45 @@ def main():
         print("events: no events folder beside the feed source; "
               "data/events removed")
 
-    index = []
-    for date, day_events in sorted(group_by_date(feed["events"]).items(),
-                                   reverse=True):
-        day = {
-            "product": name,
-            "date": date,
-            "fixture": bool(feed.get("fixture")),
-            "events": day_events,
-        }
-        (archive_dir / f"{date}.json").write_text(
-            json.dumps(day, indent=1, ensure_ascii=False) + "\n")
-        index.append({"date": date, "story_count": len(day_events),
-                      "file": f"data/archive/{date}.json"})
+    accumulate = bool(args.archive_base) and not feed.get("fixture")
+    if accumulate:
+        # This run's items read come from the stats written beside the
+        # feed source (the pipeline's own count for this run).
+        run_items = None
+        if stats_source.exists():
+            try:
+                run_items = json.loads(stats_source.read_text())["totals"]["raw_items"]
+            except (json.JSONDecodeError, KeyError):
+                run_items = None
+        if run_items is None:
+            run_items = sum(ev.get("item_count", 1) for ev in feed["events"])
+        days = merge_run_into_days(base_days, feed, run_items, default_bar())
+        index = []
+        for date in sorted(days, reverse=True):
+            day = days[date]
+            (archive_dir / f"{date}.json").write_text(
+                json.dumps(day, indent=1, ensure_ascii=False) + "\n")
+            entry = {"date": date, "story_count": len(day["events"]),
+                     "file": f"data/archive/{date}.json"}
+            funnel = day.get("funnel") or {}
+            for key in ("items_read", "events_scored", "above_bar"):
+                if key in funnel:
+                    entry[key] = funnel[key]
+            index.append(entry)
+    else:
+        index = []
+        for date, day_events in sorted(group_by_date(feed["events"]).items(),
+                                       reverse=True):
+            day = {
+                "product": name,
+                "date": date,
+                "fixture": bool(feed.get("fixture")),
+                "events": day_events,
+            }
+            (archive_dir / f"{date}.json").write_text(
+                json.dumps(day, indent=1, ensure_ascii=False) + "\n")
+            index.append({"date": date, "story_count": len(day_events),
+                          "file": f"data/archive/{date}.json"})
     (archive_dir / "index.json").write_text(
         json.dumps(index, indent=1) + "\n")
 

@@ -19,6 +19,10 @@ name: pipeline
 # (the same shape the manual push script uses). So a run assembles the
 # fresh data into web/data/ with web/tools/build_site.py, commits that
 # to main, then syncs web/ into a gh-pages checkout and pushes it.
+# Live assembly passes the published archive as --archive-base, so the
+# archive accumulates every real run day by day instead of being
+# re-derived from the latest feed alone (owner ruling, 2026-11-30);
+# the gh-pages checkout therefore happens before assembly.
 
 on:
   schedule:
@@ -86,13 +90,20 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python -m pipeline.run --${{ inputs.mode || 'live' }} --out output/site
 
+      - name: Check out the published site branch
+        if: steps.keys.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: published
+
       - name: Assemble site data
         if: steps.keys.outputs.ready == 'true'
         run: |
           if [ "${{ inputs.mode || 'live' }}" = "demo" ]; then
             python3 web/tools/build_site.py --feed app/output/site/feed.json --fixture
           else
-            python3 web/tools/build_site.py --feed app/output/site/feed.json
+            python3 web/tools/build_site.py --feed app/output/site/feed.json --archive-base published/data/archive
           fi
 
       - name: Commit site data to main
@@ -107,13 +118,6 @@ jobs:
             git commit -m "pipeline: scheduled run site data"
             git push
           fi
-
-      - name: Check out the published site branch
-        if: steps.keys.outputs.ready == 'true'
-        uses: actions/checkout@v4
-        with:
-          ref: gh-pages
-          path: published
 
       - name: Publish to gh-pages
         if: steps.keys.outputs.ready == 'true'
