@@ -251,14 +251,30 @@
     return F.savedIds(savedStories).indexOf(id) !== -1;
   }
 
+  // Save is a toggle (iteration 14): saving an already saved
+  // story lets it go, through the same store path in both
+  // directions, so the Saved view and any synced copy follow at
+  // once. Returns what the toggle did, "saved" or "unsaved", so
+  // the caller can answer with the matching stamp.
   function toggleSave(ev, node) {
+    var outcome;
     if (isSaved(ev.id)) {
       savedStories = F.removeSavedStory(savedStories, ev.id);
+      outcome = "unsaved";
     } else {
       savedStories = F.upsertSavedStory(savedStories, ev);
+      outcome = "saved";
     }
     storeSavedStories();
     if (node) C.setSavedState(node, isSaved(ev.id));
+    return outcome;
+  }
+
+  // The stamp answer for a save made by button or key rather
+  // than by swipe (the gesture layer flashes its own): the save
+  // stamp on a save, the Unsaved pill on an unsave.
+  function flashSaveOutcome(node, outcome) {
+    if (node) C.flashStamp(node, outcome === "unsaved" ? "unsave" : "save");
   }
 
   function showDismissBar() {
@@ -297,10 +313,12 @@
   // The feed opens onto the stories: no filter chrome is visible
   // until the reader asks for it, on any visit. One open state is
   // shared by every path that opens the panel: this control, and
-  // the no matches state's own Adjust control. While the panel is
-  // open the control reads Close, the idiom the old bar's toggle
-  // used; closed, it names the filters and marks a non default
-  // view, so the reader's settings are never invisible.
+  // the no matches state's own Adjust control. The control is the
+  // filter symbol alone (iteration 14, owner ruling): readers
+  // learn the symbol at startup, from the tutorial's orientation,
+  // and the button's accessible name and tooltip still say
+  // Filters. Its set state rides in its fill, as it has since
+  // iteration 13, and in the hidden text for assistive readers.
   var filterOpen = false;
 
   function updateFilterControl() {
@@ -308,10 +326,9 @@
     var text = document.getElementById("filter-toggle-text");
     if (!toggle || !text) return;
     toggle.setAttribute("aria-expanded", filterOpen ? "true" : "false");
-    // The button's words no longer toggle (iteration 13): the
-    // pop up carries its own close X, so the button always names
-    // the filters, and marks a non default view the same way it
-    // always has.
+    // The button shows the symbol, never a word (iteration 14);
+    // the hidden text carries the name and the set state for
+    // assistive readers, worded as the button was before.
     var label = F.filtersControlText(
       {
         minScore: state.minScore,
@@ -328,9 +345,9 @@
     // defaults, and the control says so the same way.
     if (state.subject) label = "Filters · set";
     text.textContent = label;
-    // The button carries its set state in its fill as well as its
-    // words (iteration 13): a view that differs from the defaults
-    // tints the button, so the state reads at a glance.
+    // The button carries its set state in its fill (iteration
+    // 13): a view that differs from the defaults tints the
+    // symbol's button, so the state reads at a glance.
     toggle.classList.toggle("is-set", label !== "Filters");
   }
 
@@ -433,13 +450,18 @@
         // where they resume.
         radio.checked = radio.value === state.timeframe;
         radio.addEventListener("change", function () {
-          // Time range selection is Pro (owner ruling, 2026-11-30):
-          // free readers keep the default week. The radios carry
-          // the small lock; choosing one without Pro changes
-          // nothing and the checked radio stays the reader's own.
+          // Time is mostly free (iteration 14, owner ruling,
+          // 2026-12-01): Day, Week, and Month are every reader's.
+          // Only Everything so far is Pro, gated as its own
+          // feature; choosing it without Pro changes nothing and
+          // the checked radio stays the reader's own, the same
+          // quiet path as every gated control. Its option carries
+          // the lock and the word Pro, grayed, in the sheet.
+          var gate = F.timeframeGate(radio.value);
           if (
+            gate &&
             window.EssentialistAccount &&
-            !window.EssentialistAccount.canUse("timeframe")
+            !window.EssentialistAccount.canUse(gate)
           ) {
             document
               .querySelectorAll('input[name="timeframe"]')
@@ -592,7 +614,11 @@
   // computed over the view's own criteria (see render), and the
   // run totals sentence that used to ride here is gone; the
   // funnel's three stages live on the Scoring page only.
-  function completionBlock(belowCount, viewCriteria) {
+  // Iteration 14 adds one quiet line under the below bar line:
+  // the window's volume, articles read and stories scored, the
+  // read count the status line no longer mixes into its own
+  // comparison. It arrives built (or null) from render.
+  function completionBlock(belowCount, viewCriteria, volumeLine) {
     var wrap = C.el("div", "completion-state");
     wrap.appendChild(
       C.el("p", "completion-title", F.SILENCE_TITLES["caught-up"])
@@ -600,6 +626,11 @@
     wrap.appendChild(
       C.el("p", "completion-line", F.completionLine(belowCount))
     );
+    if (volumeLine) {
+      wrap.appendChild(
+        C.el("p", "completion-line completion-volume", volumeLine)
+      );
+    }
     var reveal = revealBlock(viewCriteria);
     if (reveal) wrap.appendChild(reveal);
     return wrap;
@@ -646,17 +677,24 @@
 
   // One card open at a time in the list: when a card's expand
   // control opens it, the one that was open closes. Calm is one
-  // full story at a time; the rest stay one arrow away.
+  // full story at a time; the rest stay one More line away.
   var openCard = null;
 
   // The swipe model, wired the same in both views (iteration 12):
-  // right saves the story, left dismisses it. The card's own Save
-  // and Dismiss buttons, wired where the card is built, are the
-  // non touch equivalents.
+  // right saves the story, left dismisses it. Save toggles
+  // (iteration 14): a right swipe on a saved story unsaves it,
+  // and the gesture layer answers with the Unsaved pill, which
+  // is why the handler reports what it did and the layer can ask
+  // whether the story under the finger is saved. The card's own
+  // Save and Dismiss buttons, wired where the card is built, are
+  // the non touch equivalents.
   function attachCardGestures(node, ev) {
     C.attachSwipe(node, {
+      isSaved: function () {
+        return isSaved(ev.id);
+      },
       onSwipeSave: function () {
-        saveFromGesture(ev, node);
+        return saveFromGesture(ev, node);
       },
       onSwipeDismiss: function () {
         dismissStory(ev);
@@ -665,19 +703,23 @@
   }
 
   // A save, from a swipe, the button, or the keyboard. In the
-  // list it lands where the reader is. In the card view it moves
-  // the reader on (iteration 13): the saved stamp lands, the
-  // story is kept, and the deck steps to the next story, the way
-  // a swipe carries you forward in the apps this view is modeled
-  // on. On the last story there is nowhere to step to, and the
-  // save simply lands.
+  // list it lands where the reader is. In the card view a save
+  // moves the reader on (iteration 13): the saved stamp lands,
+  // the story is kept, and the deck steps to the next story, the
+  // way a swipe carries you forward in the apps this view is
+  // modeled on. An unsave never steps the deck: letting a story
+  // go is not a way forward. On the last story there is nowhere
+  // to step to, and the save simply lands. Returns the toggle's
+  // outcome, "saved" or "unsaved".
   function saveFromGesture(ev, node) {
-    toggleSave(ev, node);
-    if (state.viewMode !== "cards") return;
-    if (state.cardIndex >= lastVisible.length - 1) return;
+    var outcome = toggleSave(ev, node);
+    if (outcome !== "saved") return outcome;
+    if (state.viewMode !== "cards") return outcome;
+    if (state.cardIndex >= lastVisible.length - 1) return outcome;
     setTimeout(function () {
       if (state.viewMode === "cards") goCard(1);
     }, 550);
+    return outcome;
   }
 
   // One level below (iteration 13, owner ruling): at the end of
@@ -798,7 +840,7 @@
     requestAnimationFrame(wrap._fit);
   }
 
-  function renderCardView(list, visible, belowCount, viewCriteria) {
+  function renderCardView(list, visible, belowCount, viewCriteria, volumeLine) {
     if (pendingCardId != null) {
       state.cardIndex = F.cardIndexForId(visible, pendingCardId);
       pendingCardId = null;
@@ -814,7 +856,7 @@
       onSubjectClick: setSubject,
       saved: isSaved(ev.id),
       onSave: function (e) {
-        saveFromGesture(e, node);
+        flashSaveOutcome(node, saveFromGesture(e, node));
       },
       onDismiss: dismissStory,
     });
@@ -853,7 +895,7 @@
     wrap.appendChild(nav);
     fitStage(wrap);
 
-    closingBlock = completionBlock(belowCount, viewCriteria);
+    closingBlock = completionBlock(belowCount, viewCriteria, volumeLine);
     closingBlock.hidden = !F.allSeen(visible, sessionSeenIds);
     list.appendChild(closingBlock);
     saveViewState();
@@ -920,6 +962,16 @@
       return dismissedIds.indexOf(ev.id) === -1;
     });
     var belowCount = F.belowBarCount(pool, criteria);
+    // The completion block's volume line (iteration 14): the
+    // articles read inside this window and how many stories were
+    // scored, the read population the status line no longer
+    // mixes into its own comparison. Null when the window's
+    // read total is not honestly knowable, and the block then
+    // leaves the line out.
+    var volumeLine = F.windowVolumeLine(
+      F.windowStoryTotal(pool, viewCriteria),
+      F.scoredInScope(pool, viewCriteria)
+    );
     lastVisible = visible;
     openCard = null;
     // The view on screen is the view that gets kept: saving here,
@@ -941,7 +993,7 @@
         // The view held stories and the reader dismissed every
         // one of them: that is a finish, not an empty result, and
         // it reads as the completion state.
-        closingBlock = completionBlock(belowCount, viewCriteria);
+        closingBlock = completionBlock(belowCount, viewCriteria, volumeLine);
         closingBlock.hidden = false;
         list.appendChild(closingBlock);
       } else if (
@@ -963,9 +1015,11 @@
 
     // The status line counts what cleared the reader's own bar,
     // never what the reveal let in under it, and its denominator
-    // is the window's true story volume (iteration 13): the
-    // individual stories read and clustered into the events
-    // inside the window, summed from what the events carry.
+    // is the scored stories inside the view (iteration 14, owner
+    // ruling): like compared with like, so a bar of 0.0 shows
+    // every scored story in the window. The articles read to
+    // build them are a different population and are stated in
+    // the completion block's volume line, never here.
     var barFloor = F.effectiveFloor(criteria);
     var atBar = visible.filter(function (ev) {
       return ev.composite >= barFloor;
@@ -975,11 +1029,11 @@
       atBar.length,
       minutes,
       F.statusWindowWord(state.timeframe),
-      F.windowStoryTotal(state.events, viewCriteria)
+      F.scoredInScope(pool, criteria)
     );
 
     if (state.viewMode === "cards") {
-      renderCardView(list, visible, belowCount, viewCriteria);
+      renderCardView(list, visible, belowCount, viewCriteria, volumeLine);
       return;
     }
 
@@ -1009,7 +1063,7 @@
         onToggleExpand: trackOpenCard,
         saved: isSaved(ev.id),
         onSave: function (e) {
-          toggleSave(e, node);
+          flashSaveOutcome(node, toggleSave(e, node));
         },
         onDismiss: dismissStory,
       });
@@ -1027,7 +1081,7 @@
       visible.forEach(addCard);
     }
 
-    closingBlock = completionBlock(belowCount, viewCriteria);
+    closingBlock = completionBlock(belowCount, viewCriteria, volumeLine);
     closingBlock.hidden = true;
     list.appendChild(closingBlock);
 
@@ -1267,7 +1321,7 @@
         var ev = lastVisible[state.cardIndex];
         if (ev) {
           var node = document.querySelector("#feed-list .card");
-          saveFromGesture(ev, node);
+          flashSaveOutcome(node, saveFromGesture(ev, node));
         }
       }
     });
@@ -1337,6 +1391,7 @@
       onSave: function () {
         practiceSaved = !practiceSaved;
         C.setSavedState(node, practiceSaved);
+        flashSaveOutcome(node, practiceSaved ? "saved" : "unsaved");
       },
       onDismiss: function () {
         removePracticeCard();
@@ -1345,9 +1400,13 @@
     node.setAttribute("data-event-id", ev.id);
     node.classList.add("practice-card");
     C.attachSwipe(node, {
+      isSaved: function () {
+        return practiceSaved;
+      },
       onSwipeSave: function () {
         practiceSaved = !practiceSaved;
         C.setSavedState(node, practiceSaved);
+        return practiceSaved ? "saved" : "unsaved";
       },
       onSwipeDismiss: function () {
         removePracticeCard();

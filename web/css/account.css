@@ -2,10 +2,16 @@
    Deliberately small: the lock mark, the subfilter panel, the
    account and settings forms. Everything else rides styles.css. */
 
+/* The Pro mark (iteration 14): the lock and the word Pro in one
+   small muted treatment, riding beside the gated control's own
+   name. A lock alone left readers guessing; the word settles it. */
 .pro-lock {
   font-size: 0.72em;
+  font-weight: 600;
+  color: var(--muted);
   margin-left: 0.35em;
   vertical-align: baseline;
+  white-space: nowrap;
 }
 
 .is-locked legend,

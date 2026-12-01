@@ -1038,16 +1038,22 @@ test("card order: the lean face, then the expand region with the rest", () => {
     const button = compact.children.find((n) => n.tagName === "BUTTON");
     assert.equal(button.textContent, "Show 1 more source");
     // The expand control starts closed, and setCardExpanded moves
-    // the region, the state, and the arrow together.
+    // the region, the state, and the More line's word together
+    // (iteration 14: the control is a chevron and a word, More
+    // closed and Less open, centered at the card's foot).
     const expand = card.children[4];
     assert.equal(expand.attributes["aria-expanded"], "false");
+    assert.deepEqual(
+      expand.children.map((n) => n.className),
+      ["expand-chevron", "expand-word"]);
+    assert.equal(expand.children[1].textContent, "More");
     assert.equal(Cards.setCardExpanded(card, true), true);
     assert.equal(region.hidden, false);
     assert.equal(expand.attributes["aria-expanded"], "true");
-    assert.equal(expand.children[0].textContent, "▴");
+    assert.equal(expand.children[1].textContent, "Less");
     assert.equal(Cards.setCardExpanded(card, false), false);
     assert.equal(region.hidden, true);
-    assert.equal(expand.children[0].textContent, "▾");
+    assert.equal(expand.children[1].textContent, "More");
 
     // The full form is the whole card at once: no region, no
     // control, the assessment block back under the summary.
@@ -1616,6 +1622,26 @@ test("saved stories: snapshots, most recent first, one per story", () => {
     ["x"]);
 });
 
+test("save toggles both ways, and both directions survive a reload", () => {
+  // Iteration 14 (owner ruling): save is a toggle. The store
+  // path is the same in both directions, and what a reload reads
+  // back (the serialized store, parsed) is what the toggle left.
+  const a = { id: "a", headline: "A" };
+  let stories = Filters.upsertSavedStory([], a);
+  const afterSave = Filters.parseSavedStories(JSON.stringify(stories));
+  assert.deepEqual(Filters.savedIds(afterSave), ["a"],
+    "saved once, present after a reload");
+  stories = Filters.removeSavedStory(afterSave, "a");
+  const afterUnsave = Filters.parseSavedStories(JSON.stringify(stories));
+  assert.deepEqual(Filters.savedIds(afterUnsave), [],
+    "unsaved, gone after a reload");
+  // And back on again: the toggle never wedges.
+  stories = Filters.upsertSavedStory(afterUnsave, a);
+  assert.deepEqual(
+    Filters.savedIds(Filters.parseSavedStories(JSON.stringify(stories))),
+    ["a"]);
+});
+
 test("the score histogram: real bands, real heights, the bar placed", () => {
   // Iteration 12: the Scoring page's histogram geometry is a pure
   // builder over the run's band counts. Heights are relative to
@@ -1703,30 +1729,90 @@ test("card actions: Save and Dismiss ride only when handlers are given", () => {
   }
 });
 
-test("status line: the out of form states the window's true story volume", () => {
-  // Iteration 13 (owner ruling): the denominator is the number
-  // of individual stories read and clustered into the events
-  // inside the window, so a small cleared count reads as strong
-  // filtering. Without a total the plain form stands.
+test("status line: the out of form counts scored stories against scored stories", () => {
+  // Iteration 14 (owner ruling, superseding iteration 13's
+  // denominator): the line compares like with like, the cleared
+  // scored stories against all the scored stories in the view,
+  // so at a bar of 0.0 it shows every scored story. The articles
+  // read are a different population and live in the completion
+  // block's volume line. Without a total the plain form stands.
   assert.equal(
-    Filters.statusLine(6, 1, "this week", 1560),
-    "6 out of 1,560 stories cleared your bar this week · about a minute of reading.");
+    Filters.statusLine(47, 3, "this week", 48),
+    "47 out of 48 scored stories cleared your bar this week · about 3 minutes of reading.");
   assert.equal(
     Filters.statusLine(1, 1, "today", 1),
-    "1 out of 1 story cleared your bar today · about a minute of reading.");
+    "1 out of 1 scored stories cleared your bar today · about a minute of reading.");
   assert.equal(
     Filters.statusLine(6, 1, "this week", null),
     "6 stories cleared your bar this week · about a minute of reading.");
   assert.equal(
     Filters.statusLine(6, 1, null, 1560),
-    "6 out of 1,560 stories cleared your bar · about a minute of reading.");
+    "6 out of 1,560 scored stories cleared your bar · about a minute of reading.");
+});
+
+test("scored in scope: only stories carrying a score enter the count", () => {
+  // The status line's denominator (iteration 14): in scope
+  // stories with a numeric composite. A story in scope without
+  // one was never scored and stays out, as does a scored story
+  // outside the view's domains or window.
+  const events = [
+    ev("a", 7, ["Geopolitics"], 2),
+    ev("b", 6, ["Geopolitics"], 3),
+    { ...ev("c", 6, ["Geopolitics"], 3), composite: undefined },
+    ev("e", 6, ["Climate & Energy"], 3),
+    ev("f", 6, ["Geopolitics"], 40 * 24),
+  ];
+  const crit = { minScore: 5.5, domains: ["Geopolitics"], timeframe: "7d", now: NOW };
+  assert.equal(Filters.scoredInScope(events, crit), 2);
+  // A null score is no score either.
+  assert.equal(
+    Filters.scoredInScope(
+      [{ ...ev("d", 6, ["Geopolitics"], 3), composite: null }], crit),
+    0);
+  // At a bar of 0.0 the cleared set is the whole scored set:
+  // the numerator the feed computes (the view's stories at or
+  // above the floor) equals the denominator, word for word the
+  // truth the owner asked the line to tell.
+  const crit0 = { ...crit, minScore: 0 };
+  const cleared = Filters.filterEvents(events, crit0)
+    .filter((e) => e.composite >= 0).length;
+  assert.equal(cleared, Filters.scoredInScope(events, crit0));
+  assert.equal(Filters.scoredInScope(events, crit0), 2);
+});
+
+test("timeframe gate: only Everything so far is gated (iteration 14)", () => {
+  // Day, Week, and Month are free for every reader, signed out
+  // included; "all" alone maps to its Pro feature.
+  assert.equal(Filters.timeframeGate("all"), "everything");
+  assert.equal(Filters.timeframeGate("24h"), null);
+  assert.equal(Filters.timeframeGate("7d"), null);
+  assert.equal(Filters.timeframeGate("30d"), null);
+  assert.equal(Filters.timeframeGate("major"), null);
+});
+
+test("window volume line: articles read and stories scored, honestly absent", () => {
+  // The completion block's line (iteration 14): the read count
+  // the status line no longer carries, in the funnel's plain
+  // voice, with the units kept straight (articles are read;
+  // stories are scored).
+  assert.equal(
+    Filters.windowVolumeLine(1507, 48),
+    "1,507 articles read in this window · 48 scored");
+  assert.equal(
+    Filters.windowVolumeLine(1, 1),
+    "1 article read in this window · 1 scored");
+  assert.equal(Filters.windowVolumeLine(null, 48), null);
+  assert.equal(Filters.windowVolumeLine(1507, null), null);
+  assert.equal(Filters.windowVolumeLine(undefined, undefined), null);
 });
 
 test("window story total: sums what the events carry, never a partial sum", () => {
   // The honesty rule: the total is the sum of item_count over
   // the in scope events only, and if any in scope event carries
-  // no count the total is null (the status line then prints no
-  // denominator at all) rather than a padded or partial number.
+  // no count the total is null (the completion volume line then
+  // leaves itself out) rather than a padded or partial number.
+  // Iteration 14 moved this total from the status line to the
+  // completion block; the counting rule did not change.
   const counted = [
     { ...ev("a", 7, ["Geopolitics"], 2), item_count: 12 },
     { ...ev("b", 6, ["Geopolitics"], 3), item_count: 30 },

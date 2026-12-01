@@ -61,15 +61,16 @@
       node.setAttribute("data-event-id", ev.id);
       // Export of a single story (Pro feature list, 2026-11-30):
       // the story as plain text, score and sources included. The
-      // button carries the small lock and stays disabled for free
-      // readers, like every gated control.
+      // button carries the lock and the word Pro (iteration 14)
+      // and stays disabled for free readers, like every gated
+      // control.
       var A = window.EssentialistAccount;
       var canExport = A ? A.canUse("export") : false;
       var exportBtn = C.el("button", "filters-button", "Export this story");
       exportBtn.type = "button";
       exportBtn.disabled = !canExport;
       if (!canExport) {
-        var lock = C.el("span", "pro-lock", " 🔒");
+        var lock = C.el("span", "pro-lock", " 🔒 Pro");
         lock.setAttribute("role", "img");
         lock.setAttribute("aria-label", "Pro");
         exportBtn.appendChild(lock);

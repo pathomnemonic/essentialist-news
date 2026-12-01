@@ -245,19 +245,20 @@
   // own the wording so the tests can pin it word for word.
 
   // The feed's status line: how many stories cleared the reader's
-  // bar, out of all the stories the run read inside this window,
-  // and the reading time the cleared ones add up to. Since
-  // iteration 12 this line is the feed's only line under the
-  // header, worded on the owner's pattern: "6 stories cleared your
-  // bar this week · about a minute of reading." Iteration 13 puts
-  // the filtered volume in the line (owner ruling, 2026-11-30):
-  // "6 out of 1,560 stories cleared your bar this week · about a
-  // minute of reading." The denominator is the individual stories
-  // read that clustered into the events inside the window
-  // (windowStoryTotal), never the event count: a small cleared
-  // count against a large denominator reads as the strong
-  // filtering it is. When the total is not a number the events can
-  // honestly produce, the line falls back to the plain form rather
+  // bar, out of the scored stories inside this window, and the
+  // reading time the cleared ones add up to. Since iteration 12
+  // this line is the feed's only line under the header, worded on
+  // the owner's pattern: "6 stories cleared your bar this week ·
+  // about a minute of reading." Iteration 14 (owner ruling,
+  // 2026-12-01) replaces iteration 13's denominator: the line now
+  // compares like with like, scored stories against scored
+  // stories, "47 out of 48 scored stories cleared your bar this
+  // week". The articles read to build those stories are a
+  // different population (most were never scored at all) and ride
+  // in the completion block's volume line instead
+  // (windowVolumeLine), so at a bar of 0.0 the line truthfully
+  // shows every scored story in the view. When the scored total
+  // is not a number, the line falls back to the plain form rather
   // than inventing a denominator. Past tense: the run has
   // happened; the stories are what it left standing.
   function statusLine(count, minutes, windowWord, total) {
@@ -267,8 +268,7 @@
         count +
         " out of " +
         formatCount(total) +
-        (total === 1 ? " story" : " stories") +
-        " cleared your bar";
+        " scored stories cleared your bar";
     } else {
       line =
         count +
@@ -287,7 +287,8 @@
     return line;
   }
 
-  // The denominator of the status line: the individual stories
+  // The denominator of the iteration 13 status line, kept as the
+  // completion volume line's read count: the individual articles
   // read that clustered into the events inside this view's scope
   // (its timeframe, domains, and subject; never its bar, never the
   // reader's dismissals: the volume the filter worked on, not what
@@ -295,8 +296,8 @@
   // articles behind its one card. The total is honest or absent:
   // if any event in scope does not carry a count, the window's
   // true total is not knowable from the data, and this returns
-  // null so the status line falls back to its plain form instead
-  // of printing a padded or partial number.
+  // null so the line that uses it leaves itself out instead of
+  // printing a padded or partial number.
   function windowStoryTotal(events, criteria) {
     var total = 0;
     var any = false;
@@ -311,6 +312,35 @@
       }
     });
     return any && complete ? total : null;
+  }
+
+  // The status line's denominator (iteration 14): the scored
+  // stories inside this view's scope. A story is scored when it
+  // carries a numeric significance score; a story in scope
+  // without one was never scored and does not enter the count, so
+  // the line compares the clearing set against exactly the
+  // population it was drawn from. Scope is inScope's: timeframe,
+  // domains, and subject, never the bar.
+  function scoredInScope(events, criteria) {
+    var count = 0;
+    (events || []).forEach(function (ev) {
+      if (!inScope(ev, criteria)) return;
+      if (typeof ev.composite === "number" && isFinite(ev.composite)) {
+        count += 1;
+      }
+    });
+    return count;
+  }
+
+  // Which timeframe values sit behind a gate (iteration 14, owner
+  // ruling, 2026-12-01): Day, Week, and Month are free for every
+  // reader; only "Everything so far" (value "all") is Pro, gated
+  // as its own feature. Returns the feature key a value needs, or
+  // null when the value is free. The change handler in app.js
+  // reverts a gated pick for a reader who cannot use it, the same
+  // quiet path as every gated control.
+  function timeframeGate(value) {
+    return value === "all" ? "everything" : null;
   }
 
   // The status line's window word, on the owner's pattern: the
@@ -386,6 +416,30 @@
       " of them cleared the default bar of " +
       bar.toFixed(1) +
       "."
+    );
+  }
+
+  // The completion block's volume line (iteration 14, owner
+  // ruling): the read count the status line no longer carries,
+  // stated once where the reader finishes: "1,507 articles read
+  // in this window · 48 scored". The two halves are the two
+  // populations, named as what they are: articles read (the
+  // window's item total, windowStoryTotal) and scored stories
+  // (scoredInScope). Returns null when either number is not
+  // honestly known, so the block leaves the line out.
+  function windowVolumeLine(articlesRead, scoredCount) {
+    if (typeof articlesRead !== "number" || !isFinite(articlesRead)) {
+      return null;
+    }
+    if (typeof scoredCount !== "number" || !isFinite(scoredCount)) {
+      return null;
+    }
+    return (
+      formatCount(articlesRead) +
+      (articlesRead === 1 ? " article read" : " articles read") +
+      " in this window · " +
+      scoredCount +
+      " scored"
     );
   }
 
@@ -1099,6 +1153,9 @@
     quietDayLine: quietDayLine,
     noMatchesCause: noMatchesCause,
     statusLine: statusLine,
+    scoredInScope: scoredInScope,
+    timeframeGate: timeframeGate,
+    windowVolumeLine: windowVolumeLine,
     statusWindowWord: statusWindowWord,
     windowStoryTotal: windowStoryTotal,
     completionLine: completionLine,

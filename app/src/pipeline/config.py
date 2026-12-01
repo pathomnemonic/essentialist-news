@@ -118,6 +118,21 @@ ARC_FADED_AFTER_DAYS = 21         # three quiet weeks, never resolved: faded
 SCORE_HISTORY_LIMIT = 12          # score entries kept per headline event
 
 # --- Digests --------------------------------------------------------------------
-BREVO_DAILY_LIMIT = 300
+# Owner ruling, 2026-12-01 (final form): Brevo is the sending
+# service, confirmed after a comparison (Resend free caps at 100
+# sends a day and wants a verified domain; SES starts sandboxed;
+# SendGrid has no real free plan). Brevo is called from the
+# digest-mailer Edge Function on the shared Supabase project; its
+# API key is that function's BREVO_API_KEY secret, set when the
+# owner's Brevo signup completes. This supersedes the earlier
+# same-night note that ruled Brevo out in favor of Supabase's
+# built in mailer.
+#
+# Fallback note, documented only: Supabase's built in mailer sends
+# Auth mail only, at a documented 2 emails per hour across the
+# whole project, to organization team addresses (Supabase docs,
+# checked 2026-12-01). It cannot carry digest mail; it is recorded
+# here so nobody mistakes it for a sending path.
+BREVO_DAILY_LIMIT = 300           # Brevo free tier
 DIGEST_DAILY_SEND_CAP = 280       # headroom under the Brevo cap
 DEFAULT_MIN_STORIES_PER_DIGEST = 5

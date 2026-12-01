@@ -3,7 +3,7 @@
 // before the feed. The word Welcome arrives slowly; a short
 // spiel says what the app is, in the developer's own voice, few
 // words; then an orientation step points at the real controls
-// in the real header, the menu and the Filters button, before
+// in the real header, the menu and the filter symbol, before
 // any reading starts. Then the overlay steps aside and the
 // lessons run in the real feed, on a practice story the feed
 // lends the tutorial: a playful meta news story about the
@@ -11,7 +11,7 @@
 // never enters the feed's data or any count and is gone when
 // the lessons end. The highlights land on its real elements in
 // place: the score tile, the subject tile, the title, the
-// expand arrow, and a practice swipe. After the first run the
+// More line, and a practice swipe. After the first run the
 // introduction stays reachable from the menu and from Settings.
 // The seen state lives in the same on device store as the rest
 // of the reader's state.
@@ -49,18 +49,21 @@
   var step = "welcome";
   var orientNext = null;
 
-  // The orientation captions (iteration 13): the chrome lesson
-  // comes before the reading lessons, pointing at the real
-  // controls in the real header. Only the feed carries the
-  // Filters button, so the caption comes in two honest forms.
+  // The orientation captions (iteration 13; the filter symbol,
+  // iteration 14): the chrome lesson comes before the reading
+  // lessons, pointing at the real controls in the real header.
+  // Only the feed carries the filter symbol, so the caption
+  // comes in two honest forms.
   var ORIENT_WITH_FILTERS =
     "First, the two controls that run everything. Top left, the " +
-    "menu: the sections of the app. Top right, Filters: your bar " +
-    "and your subjects. Tap it any time to change what reaches you.";
+    "menu: the sections of the app. Top right, the filter " +
+    "symbol: your bar and your subjects. Tap it any time to " +
+    "change what reaches you.";
   var ORIENT_MENU_ONLY =
     "First, the control that runs everything here: the menu, top " +
-    "left, holds the sections of the app. On the feed, Filters " +
-    "sits top right: your bar and your subjects, one tap away.";
+    "left, holds the sections of the app. On the feed, the " +
+    "filter symbol sits top right: your bar and your subjects, " +
+    "one tap away.";
 
   function showStep() {
     overlay.querySelectorAll(".intro-step").forEach(function (s) {
@@ -71,7 +74,7 @@
   }
 
   // The orientation step: the overlay turns clear and the real
-  // header shows through, its menu and Filters button ringed,
+  // header shows through, its menu and filter symbol ringed,
   // while the caption rides in a panel at the foot of the
   // screen. Leaving the step, by any path, puts the chrome back
   // exactly as it was.
@@ -370,17 +373,18 @@
     },
     {
       caption:
-        "The small arrow opens the story up: a longer telling, " +
-        "where the sources disagree, and every source behind " +
-        "it. The Save and Dismiss buttons live in there too.",
+        "Tap a story, or its More line, to open it up: a longer " +
+        "telling, where the sources disagree, and every source " +
+        "behind it. The Save and Dismiss buttons live in there " +
+        "too.",
       spot: ".card-expand",
     },
     {
       caption:
         "Last thing, and it is the whole habit. Swipe right to " +
-        "save a story for later, swipe left to let it go. Try " +
-        "it on this one. It counts as read, like any story you " +
-        "practice on.",
+        "save a story for later, and right again on a saved one " +
+        "to let it go; swipe left to dismiss. Try it on this " +
+        "one. It counts as read, like any story you practice on.",
       spot: null,
     },
   ];

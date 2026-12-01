@@ -137,3 +137,19 @@ jobs:
             git commit -m "pipeline: publish site"
             git push origin gh-pages
           fi
+
+      # Digest sending (owner ruling, 2026-12-01): Brevo, called
+      # from the digest-mailer Edge Function on the shared Supabase
+      # project. This runner computes who is due against the just
+      # published feed and invokes the function per reader. It self
+      # gates: no service key secret, no due readers, or a function
+      # probe reporting no BREVO_API_KEY yet each end the step as a
+      # plainly printed no op. The coded ceiling is 280 sends a day
+      # under Brevo free's 300, enforced by the runner from
+      # digest_logs, refusing loudly rather than dropping anyone.
+      - name: Send due digests
+        if: steps.keys.outputs.ready == 'true'
+        working-directory: app
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python -m src.pipeline.digest_send

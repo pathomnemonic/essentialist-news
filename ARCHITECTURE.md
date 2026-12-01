@@ -14,7 +14,7 @@
 |---|----------|----------|-------------------|
 | 1 | Database | **Shared Supabase project, new `slow_news` schema** | Local draft. The panel's Turso (Claude) and Cloudflare D1 (GPT) are rejected: one stack, one credential surface, the shared project is already kept alive by daily traffic so the 7-day pause rule never binds, and Supabase Auth + RLS are already integrated. Their generosity is unneeded at ~70 event rows/day. |
 | 2 | Frontend hosting | **Cloudflare Pages** | Panel (both) + research. This overrides the local draft's GitHub Pages: the research quotes GitHub Pages terms barring use as a hosting service for an online business or SaaS, and Vercel Hobby bars commercial use outright. The pipeline emits plain static files either way, so switching hosts costs nothing. Cloudflare Pages free: unlimited static requests and bandwidth, 500 builds/month. |
-| 3 | Email | **Brevo free, 300 sends/day** | Local draft + research. The panel picked Resend, but research verifies Resend free is 100/day and 3,000/month with hard failure past quota; Brevo is 300/day at the same $0. Global send cap in code: 280/day. |
+| 3 | Email | **Brevo free, 300 sends/day** | Local draft + research. The panel picked Resend, but research verifies Resend free is 100/day and 3,000/month with hard failure past quota; Brevo is 300/day at the same $0. Global send cap in code: 280/day. Mechanism (owner ruling, 2026-12-01): Brevo is called from the digest-mailer Edge Function on the shared Supabase project; the pipeline's digest runner computes who is due and invokes the function per reader, and the function holds the API key as its BREVO_API_KEY secret. |
 | 4 | LLM sizing | **Gemini Flash-Lite primary, funnel sized to a reported ~500 requests/day per project, treated as not guaranteed** | Research: Google no longer publishes free-tier numbers and states they are not guaranteed; Flash-Lite is reported at ~500 RPD, Gemini 3.8 Flash at only ~20 RPD (rejected as primary). Hard budgets in code: ≤40 scoring calls/run, ≤200/day, pacing between calls, and a resumable pending queue so a quota-exhausted day defers scoring instead of losing news. |
 | 5 | Fallback LLMs | **Groq `openai/gpt-oss-120b`, then OpenRouter `:free` models** | Research: Groq free allows 1,000 requests/day but binds at 200,000 tokens/day (roughly 50+ scoring calls). OpenRouter free is 50 requests/day at $0 spend; its 1,000/day tier requires a ~$10 credit purchase, which breaks the $0 rule, so OpenRouter is a spare tire only. |
 | 6 | Deterministic pre-scoring before the LLM | **Adopted** | Claude's strongest point, GPT concurs. Code scores and ranks every cluster before any LLM call; only clusters clearing the gate (≥2 independent sources, or a high pre-score) are extracted and sent. Deterministic guards then bound the LLM's output (see §3): single-source ceiling, and a composite that may not exceed the pre-score by more than 3.0 without being clamped and flagged. |
@@ -82,7 +82,7 @@ Rules of the layer:
 
 ### 1e. Delivery: Brevo email, rationed by design; RSS and push uncapped
 
-- **Brevo free tier: 300 emails/day.** That cap is the binding constraint on email scale, so the product design treats email as the scarce channel:
+- **Brevo free tier: 300 emails/day**, called from the digest-mailer Edge Function on the shared Supabase project (the pipeline runner invokes the function; the function's BREVO_API_KEY secret is the credential). That cap is the binding constraint on email scale, so the product design treats email as the scarce channel:
   - Digests are **threshold-driven**: an email is sent only when at least N stories (user-configured, default 5) have cleared the user's personal noise floor since their last digest. Most days, most users get nothing — which is the product's promise.
   - A hard daily send queue in `digest_logs` with a global cap of 280 sends/day (headroom under 300), prioritized by oldest-waiting digest. If the queue ever exceeds the cap, overflow users are nudged in their next successful digest to switch to RSS/push.
   - Realistic ceiling: ~280 threshold-crossed digests/day. At the expected crossing rate (a digest every few days per active user), that supports on the order of a thousand email users. Beyond that, email becomes a paid decision for the owner — flagged, not silently breached. No card is on file, so Brevo cannot charge; worst case is sends stop at the cap.
@@ -293,7 +293,7 @@ Each phase ends at a verification gate. No phase starts until the prior gate pas
 
 ### Phase 4 — Digests & deployment
 
-- Digest job: threshold check per user, Brevo email send with the 280/day global cap and queue, Web Push fan-out, personal RSS regeneration, arc-resolution notifications; `digest_logs` written for every send.
+- Digest job: threshold check per user, email send through the digest-mailer Edge Function calling Brevo with the 280/day global cap enforced by the runner, Web Push fan-out, personal RSS regeneration, arc-resolution notifications; `digest_logs` written for every send.
 - GitHub Actions workflows finalized (pipeline every 6h, digest check hourly), secrets documented, README deployment checklist.
 - **Gate:** end-to-end test with seed users: a digest arrives exactly when the threshold is crossed and not before; the cap logic holds under a simulated 400-user backlog; an arc resolution triggers follow notifications once and only once; a full week of unattended runs with zero manual intervention.
 
@@ -311,7 +311,7 @@ Everything else is buildable without him. These require his accounts or his appr
 1. **Google AI Studio API key** — create a project and API key at aistudio.google.com (free tier, no billing enabled) and hand the key over for storage in GitHub Actions secrets.
 2. **Groq account + API key** (fallback 1) — free developer account at groq.com; key to secrets.
 3. **OpenRouter account + API key** (fallback 2) — free account at openrouter.ai; key to secrets. (Optional at launch; can be added later.)
-4. **Brevo account** — sign up for the free plan (no card), create an API key, and verify the sending domain/sender address he wants digests to come from. He picks the sender identity (e.g. a PathoMnemonic address).
+4. **Brevo account** — signup under the PathoMnemonic identity is in progress (owner confirmed Brevo on 2026-12-01 after a comparison). Remaining step once it completes: set the API key as the digest-mailer function's BREVO_API_KEY secret, with BREVO_SENDER_EMAIL as the verified sender address he picks.
 5. **New GitHub repo** — approve the name (working title `slow-news`, subject to his app-name clarity rule: the name must make the product obvious) and create or approve creation of `github.com/pathomnemonic/<name>`; he also approves making it public after the history scan, per house rule.
 6. **Product decisions reserved to him:** final app name; sender domain for email; whether GDELT enrichment is ever switched on; the point (if any) at which email outgrows Brevo free and becomes a paid decision.
 

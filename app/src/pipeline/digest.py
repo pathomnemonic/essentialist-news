@@ -79,10 +79,12 @@ def plan_daily_sends(
     waiting: list[tuple[str, datetime | None]],
     cap: int = config.DIGEST_DAILY_SEND_CAP,
 ) -> list[str]:
-    """Pick who gets email today under the Brevo cap.
+    """Pick who gets email today under the global send cap.
 
     `waiting` is (user_id, last_digest_at) for users whose threshold has
     crossed. Oldest-waiting first; never-sent users count as oldest.
+    The cap is config.DIGEST_DAILY_SEND_CAP: 280, the headroom under
+    Brevo free's 300 sends a day.
     """
     epoch = datetime.min.replace(tzinfo=None)
     ordered = sorted(
@@ -96,6 +98,7 @@ def send_digest(prefs: UserPreferences, events: list[DigestEvent], sender=None) 
     """Send boundary. Without an injected sender this refuses, loudly."""
     if sender is None:
         raise RuntimeError(
-            "no digest sender configured; inject a sender (Brevo) at the call site"
+            "no digest sender configured; inject a sender (the Supabase "
+            "digest mailer) at the call site"
         )
     return sender(prefs, events)

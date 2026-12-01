@@ -40,8 +40,8 @@
       <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
       <div class="topbar-controls">
         <button type="button" id="filter-toggle" class="filters-button"
-                aria-expanded="false" aria-controls="filter-controls">
-          <span id="filter-toggle-text">Filters</span>
+                aria-expanded="false" aria-controls="filter-controls"
+                aria-label="Filters" title="Filters"><svg class="filter-glyph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16l-6.4 7.4V19l-3.2-1.8v-4.8L4 5z"/></svg><span id="filter-toggle-text" class="visually-hidden">Filters</span>
         </button>
       </div>
     </div>
@@ -87,13 +87,13 @@
         <legend>Domains</legend>
         <div id="domain-chips" class="chips"></div>
       </fieldset>
-      <fieldset class="filter-row" data-pro-gate="timeframe">
+      <fieldset class="filter-row">
         <legend>Timeframe</legend>
         <div class="segmented" role="radiogroup" aria-label="Timeframe">
           <label><input type="radio" name="timeframe" value="24h"> Last 24 hours</label>
           <label><input type="radio" name="timeframe" value="7d" checked> Last 7 days</label>
           <label><input type="radio" name="timeframe" value="30d"> Last 30 days</label>
-          <label><input type="radio" name="timeframe" value="all"> Everything so far</label>
+          <label data-pro-gate="everything"><input type="radio" name="timeframe" value="all"> Everything so far</label>
           <label><input type="radio" name="timeframe" value="major"> All-time major (sets your bar to 8.0)</label>
         </div>
       </fieldset>
@@ -107,6 +107,7 @@
         </div>
       </fieldset>
       <div id="pro-subfilters" class="filter-row"></div>
+      <p class="filter-legend">Items marked Pro are part of the paid tier. Everything else is free.</p>
       </div>
     </section>
 

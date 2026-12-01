@@ -10,13 +10,23 @@ const PRO = { active: true, signed_in: true };
 const FREE = { active: false, signed_in: true };
 const OUT = { active: false, signed_in: false };
 
-test("the gates: domains, timeframe, and digest topics are Pro", () => {
-  for (const feature of ["domains", "timeframe", "digest-domains", "bars", "export", "color-schemes"]) {
+test("the gates: domains, everything so far, and digest topics are Pro", () => {
+  for (const feature of ["domains", "everything", "digest-domains", "bars", "export", "color-schemes"]) {
     assert.equal(P.canUse(PRO, feature), true, feature);
     assert.equal(P.canUse(FREE, feature), false, feature);
     assert.equal(P.canUse(OUT, feature), false, feature);
     assert.equal(P.canUse(null, feature), false, feature);
   }
+});
+
+test("time is free: the timeframe as a whole is not a gate (iteration 14)", () => {
+  // Owner ruling, 2026-12-01: Day, Week, and Month are every
+  // reader's; only Everything so far is Pro, under "everything".
+  // The old whole range key gates nothing anymore.
+  assert.equal(P.GATED_FEATURES.includes("timeframe"), false);
+  assert.equal(P.GATED_FEATURES.includes("everything"), true);
+  assert.equal(P.canUse(FREE, "timeframe"), true);
+  assert.equal(P.canUse(OUT, "timeframe"), true);
 });
 
 test("the bar itself is never gated", () => {

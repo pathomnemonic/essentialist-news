@@ -12,13 +12,36 @@ that clears the reader's bar and has not been surfaced yet rides in
 the same digest under its own heading, and can trigger a digest by
 itself (that is what following means).
 
-Sending is Brevo, behind digest.send_digest's injected-sender
-boundary, under the coded daily cap (config.DIGEST_DAILY_SEND_CAP,
-280, the headroom under Brevo's free tier). Without BREVO_API_KEY in
-the environment this runner says so plainly and writes nothing:
-actual email sending waits on the owner's Brevo account, which does
-not exist yet. Without SUPABASE_SERVICE_ROLE_KEY it likewise stops:
-the runners only ever run where the owner has placed the keys.
+Sending (owner ruling, 2026-12-01, final form) is Brevo, called
+from the Supabase side. The mail transport is one small interface,
+``MailTransport``; the implementation configured here invokes the
+digest-mailer Edge Function on the shared project, and the function
+sends through Brevo. Its API key is the function's BREVO_API_KEY
+secret, set when the owner's Brevo signup completes. (Brevo was
+confirmed after a comparison: Resend free caps at 100 sends a day
+and wants a verified domain, SES starts sandboxed, SendGrid has no
+real free plan.) A different provider later is a new implementation
+behind the same interface, on the function side, not a rebuild.
+
+The coded ceiling stands at config.DIGEST_DAILY_SEND_CAP, 280 a
+day, the headroom under Brevo free's 300. The runner counts the
+day's sends from digest_logs and refuses loudly at the ceiling,
+leaving the remaining readers due; it never silently drops anyone.
+A provider failure is logged as a failed digest_logs row and
+printed; the reader stays due for the next run.
+
+Fallback note, documented only: Supabase's built in mailer sends
+Auth mail only, at a documented 2 emails per hour project wide, to
+organization team addresses. It cannot carry digest mail and is
+not a sending path here.
+
+Configuration: SUPABASE_SERVICE_ROLE_KEY in this runner's
+environment (reads readers, invokes the function), and the
+function's own secrets for sending. Before a run the runner probes
+the function; while sending is not configured there (no Brevo key
+yet), the run is a plain spoken no op: due readers stay due, and
+nothing is sent or written. The workflow supplies the service key
+from repository secrets.
 """
 
 from __future__ import annotations
@@ -26,16 +49,105 @@ from __future__ import annotations
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
 from datetime import datetime, timezone
 
 from . import config
-from .accounts_io import SupabaseREST, load_published_events, parse_dt, service_key
+from .accounts_io import PROJECT_URL, SupabaseREST, load_published_events, parse_dt, service_key
 from .digest import DigestEvent, UserPreferences, plan_daily_sends, send_digest, should_send_digest
+from .email_template import primary_link, render_digest_email
 
-BREVO_URL = "https://api.brevo.com/v3/smtp/email"
+FUNCTION_URL = PROJECT_URL + "/functions/v1/digest-mailer"
+
+
+class NotConfiguredError(RuntimeError):
+    """The digest-mailer function reports sending is not set up."""
+
+
+class MailTransport:
+    """The one small interface every digest mail sender implements.
+
+    send(address, subject, html, text) -> the provider's message id.
+    Implementations raise on failure; the runner logs and reports.
+    """
+
+    def send(self, address: str, subject: str, html: str, text: str) -> str:
+        raise NotImplementedError
+
+
+class SupabaseMailerTransport(MailTransport):
+    """Invokes the digest-mailer Edge Function on the shared project.
+
+    The function sends through Brevo (owner ruling, 2026-12-01) and
+    refuses loudly itself when sending is not configured there, so a
+    project without its BREVO_API_KEY secret can never look like a
+    quiet success here.
+    """
+
+    def __init__(self, service_role_key: str, function_url: str = FUNCTION_URL):
+        self.key = service_role_key
+        self.url = function_url
+
+    def _post(self, body: dict) -> tuple[int, dict]:
+        req = urllib.request.Request(
+            self.url, data=json.dumps(body).encode(), method="POST"
+        )
+        req.add_header("apikey", self.key)
+        req.add_header("Authorization", "Bearer " + self.key)
+        req.add_header("Content-Type", "application/json")
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return resp.status, json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as err:
+            detail = err.read().decode("utf-8", "replace")
+            try:
+                payload = json.loads(detail or "{}")
+            except json.JSONDecodeError:
+                payload = {"error": detail[:300]}
+            return err.code, payload
+
+    def probe(self) -> str:
+        """The name of the transport the function has configured.
+
+        Raises NotConfiguredError with the function's own reason when
+        sending is not set up there yet.
+        """
+        status, payload = self._post({"probe": True})
+        if status == 200 and payload.get("configured"):
+            return str(payload.get("transport") or "")
+        if status == 503:
+            raise NotConfiguredError(
+                str(payload.get("error") or "sending is not configured"))
+        raise RuntimeError(
+            f"digest-mailer probe failed (HTTP {status}): {payload}")
+
+    def send(self, address: str, subject: str, html: str, text: str) -> str:
+        status, payload = self._post(
+            {"to": address, "subject": subject, "html": html, "text": text})
+        if status == 200:
+            return str(payload.get("id") or "")
+        if status == 503:
+            raise NotConfiguredError(
+                str(payload.get("error") or "sending is not configured"))
+        raise RuntimeError(
+            f"digest-mailer refused the send (HTTP {status}): "
+            f"{payload.get('error', payload)}")
+
+
+def build_transport() -> MailTransport | None:
+    """The runner's transport, or None without a service role key.
+
+    Sending configuration itself (the Brevo API key) lives in the
+    digest-mailer function's secrets; main() probes the function
+    before a run to learn whether it is configured there.
+    """
+    key = service_key()
+    if not key:
+        return None
+    return SupabaseMailerTransport(key)
 
 
 def prefs_from_row(row: dict) -> UserPreferences:
@@ -84,59 +196,59 @@ def digest_events_for(events: list[dict]) -> list[DigestEvent]:
     ]
 
 
-def render_email(prefs: UserPreferences, stories: list[dict], hits: list[dict]) -> tuple[str, str]:
-    name = config.PRODUCT_NAME
-    subject = f"{name}: {len(stories) + len(hits)} stories cleared your bar"
-    lines = [f"{name} — your digest", ""]
-    if hits:
-        lines.append("On topics you follow:")
-        for hit in hits:
-            ev = hit["event"]
-            lines.append(f"  {ev['headline']} ({ev['composite']:.1f})")
-            lines.append(f"  {ev['consensus_summary']}")
-            lines.append("")
-    if stories:
-        lines.append("The stories that cleared your bar:")
-        for ev in stories:
-            lines.append(f"  {ev['headline']} ({ev['composite']:.1f})")
-            lines.append(f"  {ev['consensus_summary']}")
-            lines.append("")
-    lines.append("Scores are significance, 0 to 10. Silence is a valid output;")
-    lines.append("this digest exists because enough cleared your bar.")
-    return subject, "\n".join(lines)
+def updates_for_hits(hits: list[dict]) -> list[dict]:
+    """Followed topic hits in the email template's update shape: the
+    same block arc movements ride in, when arcs reach the digest."""
+    updates = []
+    for hit in hits:
+        ev = hit["event"]
+        link = primary_link(ev)
+        updates.append({
+            "title": hit["follow"]["topic"],
+            "status": "New story",
+            "headline": ev.get("headline"),
+            "summary": ev.get("consensus_summary"),
+            "url": (link or {}).get("url"),
+        })
+    return updates
 
 
-class BrevoSender:
-    """The Brevo transactional email API, one digest per call."""
-
-    def __init__(self, api_key: str, sender_email: str, sender_name: str):
-        self.api_key = api_key
-        self.sender_email = sender_email
-        self.sender_name = sender_name
-
-    def __call__(self, address: str, subject: str, text: str) -> str:
-        body = {
-            "sender": {"email": self.sender_email, "name": self.sender_name},
-            "to": [{"email": address}],
-            "subject": subject,
-            "textContent": text,
-        }
-        req = urllib.request.Request(
-            BREVO_URL, data=json.dumps(body).encode(), method="POST"
-        )
-        req.add_header("api-key", self.api_key)
-        req.add_header("Content-Type", "application/json")
-        req.add_header("Accept", "application/json")
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            payload = json.loads(resp.read().decode("utf-8"))
-        return str(payload.get("messageId") or "")
+def period_label(prefs: UserPreferences, now: datetime) -> str:
+    day = f"{now.strftime('%A, %B')} {now.day}, {now.year}"
+    if prefs.cadence == "daily":
+        return day
+    if prefs.cadence == "weekly":
+        return f"the week of {day}"
+    return f"since your last digest · {day}"
 
 
-def _uuid_or_none(value: str):
-    try:
-        return str(uuid.UUID(value))
-    except (ValueError, AttributeError, TypeError):
-        return None
+def render_email(
+    prefs: UserPreferences, stories: list[dict], hits: list[dict],
+    now: datetime | None = None,
+) -> tuple[str, str, str]:
+    """(subject, html, text) from the one newsletter renderer."""
+    return render_digest_email(
+        product=config.PRODUCT_NAME,
+        bar=prefs.noise_floor,
+        period_label=period_label(prefs, now or datetime.now(timezone.utc)),
+        stories=stories,
+        updates=updates_for_hits(hits),
+    )
+
+
+def sent_today(rest: SupabaseREST, now: datetime) -> int:
+    """Digest emails already sent today (UTC), all readers.
+
+    The number the daily ceiling below is enforced against, so the
+    coded cap holds across every run of the day, not just one.
+    """
+    start = now.replace(hour=0, minute=0, second=0, microsecond=0)
+    rows = rest.get(
+        "digest_logs",
+        "select=id,created_at&channel=eq.email&status=eq.sent"
+        f"&created_at=gte.{urllib.parse.quote(start.isoformat(), safe='')}",
+    )
+    return len(rows)
 
 
 def plan_run(rest: SupabaseREST, events: list[dict], now: datetime) -> list[dict]:
@@ -173,6 +285,13 @@ def plan_run(rest: SupabaseREST, events: list[dict], now: datetime) -> list[dict
     return [plans[uid] for uid in chosen if uid in plans]
 
 
+def _uuid_or_none(value: str):
+    try:
+        return str(uuid.UUID(value))
+    except (ValueError, AttributeError, TypeError):
+        return None
+
+
 def main(argv: list[str]) -> int:
     dry_run = "--dry-run" in argv
     key = service_key()
@@ -180,43 +299,71 @@ def main(argv: list[str]) -> int:
         print("SUPABASE_SERVICE_ROLE_KEY is not set; the digest sender "
               "cannot read reader preferences. Nothing was sent.")
         return 0
-    brevo_key = os.environ.get("BREVO_API_KEY")
-    if not brevo_key and not dry_run:
-        print("BREVO_API_KEY is not set: no Brevo account exists yet, so "
-              "actual email sending waits on the owner's Brevo account. "
-              "Nothing was sent and nothing was written.")
-        return 0
     rest = SupabaseREST(key)
     events = load_published_events()
     now = datetime.now(timezone.utc)
     plans = plan_run(rest, events, now)
+    if not plans:
+        print("No reader is due a digest. Silence is a valid output.")
+        return 0
+    transport = build_transport()
+    if transport is not None and not dry_run:
+        try:
+            transport.probe()
+        except NotConfiguredError as err:
+            print("Digest sending is not configured yet: the "
+                  f"digest-mailer function reports: {err} "
+                  f"{len(plans)} reader(s) are due and remain due. "
+                  "Nothing was sent and nothing was written.")
+            return 0
     emails = {u["id"]: u.get("email") for u in rest.auth_users()}
-    sender = None
-    if brevo_key:
-        sender = BrevoSender(
-            brevo_key,
-            os.environ.get("BREVO_SENDER_EMAIL", ""),
-            config.PRODUCT_NAME,
-        )
+    # The coded ceiling: 280 sends a day under Brevo free's 300,
+    # counted across the whole day, not just this run.
+    allowance = config.DIGEST_DAILY_SEND_CAP - sent_today(rest, now)
+    sent_now = 0
     for plan in plans:
         prefs = plan["prefs"]
         address = emails.get(prefs.user_id)
-        subject, text = render_email(prefs, plan["stories"], plan["hits"])
-        if dry_run or sender is None:
+        subject, html_body, text_body = render_email(
+            prefs, plan["stories"], plan["hits"], now
+        )
+        if dry_run:
             print(f"[dry run] {prefs.user_id}: {subject}")
             continue
+        if sent_now >= allowance:
+            print(f"REFUSED: the daily send ceiling is reached "
+                  f"({config.DIGEST_DAILY_SEND_CAP} sends today "
+                  "under Brevo free's 300). "
+                  f"{prefs.user_id} and any readers after them stay "
+                  "due for the next run; nobody was silently dropped.")
+            break
         if not address:
             print(f"{prefs.user_id}: no email on the auth account; skipped.")
             continue
 
-        def _send(_prefs, _events, _address=address, _subject=subject, _text=text):
-            return {"message_id": sender(_address, _subject, _text)}
+        def _send(_prefs, _events, _address=address, _subject=subject,
+                  _html=html_body, _text=text_body):
+            return {"message_id": transport.send(_address, _subject, _html, _text)}
 
-        result = send_digest(prefs, digest_events_for(plan["stories"]), sender=_send)
         sent_ids = [i for i in (
             _uuid_or_none(ev["id"])
             for ev in plan["stories"] + [h["event"] for h in plan["hits"]]
         ) if i]
+        try:
+            result = send_digest(prefs, digest_events_for(plan["stories"]), sender=_send)
+        except Exception as err:  # loud, logged, reader stays due
+            rest.insert("digest_logs", [{
+                "user_id": prefs.user_id,
+                "channel": "email",
+                "event_ids": sent_ids,
+                "story_count": len(plan["stories"]) + len(plan["hits"]),
+                "provider_message_id": None,
+                "status": "failed",
+            }])
+            print(f"{prefs.user_id}: SEND FAILED: {err}. "
+                  "Logged as failed; the reader stays due.")
+            continue
+        sent_now += 1
         rest.insert("digest_logs", [{
             "user_id": prefs.user_id,
             "channel": "email",
@@ -242,8 +389,6 @@ def main(argv: list[str]) -> int:
                 {"notified_event_id": hit["event"]["id"]},
             )
         print(f"{prefs.user_id}: sent ({result.get('message_id')}).")
-    if not plans:
-        print("No reader is due a digest. Silence is a valid output.")
     return 0
 
 
