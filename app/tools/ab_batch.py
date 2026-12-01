@@ -61,9 +61,17 @@ def main() -> int:
     if not key:
         print("GEMINI_API_KEY is not set", file=sys.stderr)
         return 2
+    # The batch size under test can be overridden (AB_BATCH_SIZE) so a
+    # smaller batch can be A/B'd without touching the shipped config.
+    if os.environ.get("AB_BATCH_SIZE"):
+        config.BATCH_SIZE = int(os.environ["AB_BATCH_SIZE"])
+    print(f"batch size under test: {config.BATCH_SIZE}", flush=True)
     now = datetime.now(timezone.utc)
     raw = _fetch_all(FEEDS)
-    gdelt_items, gdelt_domains, gdelt_failed = fetch_gdelt_items()
+    gdelt_errors: list[str] = []
+    gdelt_items, gdelt_domains, gdelt_failed = fetch_gdelt_items(errors=gdelt_errors)
+    for err in gdelt_errors:
+        print(f"gdelt error: {err}", flush=True)
     raw.extend(gdelt_items)
     feed_domain = {f.id: f.domain for f in FEEDS}
     feed_domain.update(gdelt_domains)

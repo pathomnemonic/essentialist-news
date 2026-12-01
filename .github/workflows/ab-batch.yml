@@ -7,6 +7,11 @@ name: ab-batch
 
 on:
   workflow_dispatch:
+    inputs:
+      batch_size:
+        description: "events per batched call under test"
+        type: string
+        default: "10"
 
 permissions:
   contents: read
@@ -28,6 +33,7 @@ jobs:
         working-directory: app
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          AB_BATCH_SIZE: ${{ inputs.batch_size }}
         run: python tools/ab_batch.py
 
       - name: Keep the result

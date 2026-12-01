@@ -124,13 +124,15 @@ def articles_to_items(articles: list[dict], domain: str, fetched_at: str) -> lis
 
 
 def fetch_gdelt_items(
-    fetcher=None, sleeper=time.sleep
+    fetcher=None, sleeper=time.sleep, errors: list | None = None
 ) -> tuple[list[RawItem], dict[str, str], int]:
     """Fetch all six domain queries.
 
     Returns (items, feed_domains, failed_queries): feed_domains maps
     each gdelt-* pseudo feed id to its domain so the run's per domain
-    raw counts can include the firehose.
+    raw counts can include the firehose. When `errors` is a list, the
+    failure text of each failed query is appended to it: a soft
+    failure should still say why it failed, somewhere a human reads.
     """
     fetcher = fetcher or _default_fetcher
     fetched_at = datetime.now(timezone.utc).isoformat()
@@ -148,8 +150,10 @@ def fetch_gdelt_items(
         try:
             data = json.loads(fetcher(url))
             articles = data.get("articles") or []
-        except Exception:
+        except Exception as exc:
             failed += 1
+            if errors is not None:
+                errors.append(f"{domain}: {type(exc).__name__}: {exc}")
             continue
         items.extend(articles_to_items(articles, domain, fetched_at))
     return items, feed_domains, failed

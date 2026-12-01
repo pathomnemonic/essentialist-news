@@ -574,7 +574,8 @@ def run_live(out_dir: Path) -> dict:
     # scale plan, 2026-11-30): six domain queries, no key, soft failure.
     from .gdelt import fetch_gdelt_items
 
-    gdelt_items, gdelt_domains, gdelt_failed = fetch_gdelt_items()
+    gdelt_errors: list[str] = []
+    gdelt_items, gdelt_domains, gdelt_failed = fetch_gdelt_items(errors=gdelt_errors)
     return run_pipeline(
         feeds=FEEDS,
         fetcher=default_fetcher,
@@ -586,6 +587,7 @@ def run_live(out_dir: Path) -> dict:
         extra_report={
             "gdelt_items": len(gdelt_items),
             "gdelt_queries_failed": gdelt_failed,
+            "gdelt_errors": gdelt_errors[:3],
         },
     )
 
