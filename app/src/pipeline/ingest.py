@@ -100,9 +100,18 @@ def parse_feed(xml_text: str, feed: Feed, fetched_at: str | None = None) -> list
         summary = _clean_text(
             getattr(entry, "summary", "") or getattr(entry, "description", "")
         )
+        source_name = feed.name
+        if feed.google_news and " - " in title:
+            # Google News headlines arrive as "Headline - Outlet": the
+            # outlet is the real source, so the item carries its name
+            # and the bare headline.
+            headline, _, outlet = title.rpartition(" - ")
+            if headline.strip() and outlet.strip():
+                title = headline.strip()
+                source_name = outlet.strip()
         items.append(
             RawItem(
-                source_name=feed.name,
+                source_name=source_name,
                 source_feed=feed.id,
                 source_tier=feed.tier,
                 url=canonicalize_url(link),

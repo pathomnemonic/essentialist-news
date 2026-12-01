@@ -39,6 +39,7 @@ from .arcs import (
     update_arc_status,
 )
 from .cluster import cluster_items, coverage_flags, rank_clusters
+from .tags import regions_for, subtopics_for
 from .extract import fetch_and_extract
 from .feeds import FEEDS, Feed
 from .ingest import dedup_items, default_fetcher, fetch_feed, prefilter
@@ -76,7 +77,23 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
         "source_count": cluster.source_count,
         "outlet_count": cluster.outlet_count,
         "lineage_count": cluster.lineage_count,
+        # The individual stories read that clustered into this
+        # event: the raw articles behind the one card. The feed's
+        # status line counts these per window ("N out of X stories
+        # cleared your bar"), so the denominator is the real volume
+        # the filter worked on, never the event count (iteration 13).
+        "item_count": len(cluster.items),
         "languages": cluster.languages,
+        # Region and subtopic tags (app/src/pipeline/tags.py,
+        # deterministic rules): the Pro subfilters filter on these.
+        "regions": regions_for(
+            result["headline"],
+            result["consensus_summary"],
+            [i.source_feed for i in cluster.items],
+        ),
+        "subtopics": subtopics_for(
+            domains, result["headline"], result["consensus_summary"]
+        ),
         "single_source": flags["single_source"],
         "early_developing": flags["early_developing"],
         "sources": cluster.sources,
@@ -173,7 +190,7 @@ def score_bands(events) -> list:
     ]
 
 
-def build_stats(feeds, raw_items, events, now) -> dict:
+def build_stats(feeds, raw_items, events, now, funnel=None) -> dict:
     """The run's transparency counts, for the How scoring works page.
 
     Everything here comes from data the run already holds: the feeds it
@@ -182,7 +199,11 @@ def build_stats(feeds, raw_items, events, now) -> dict:
     itself files it, so the per domain published counts can add up to
     more than the number of events. The totals count each event once.
     Above the bar means a composite at or above the default noise floor
-    in config, the bar a new reader starts with.
+    in config, the bar a new reader starts with. The funnel, when the
+    run supplies it, carries the run's stage counts (read, deduped,
+    grouped, candidates, scored, published) so the Scoring page can
+    walk the reduction with the run's own numbers; it is omitted
+    entirely when a caller has no run report to draw from.
     """
     feed_domain = {f.id: f.domain for f in feeds}
     bar = config.DEFAULT_NOISE_FLOOR
@@ -203,7 +224,7 @@ def build_stats(feeds, raw_items, events, now) -> dict:
                 ),
             }
         )
-    return {
+    stats_doc = {
         "product": config.PRODUCT_NAME,
         "generated_at": now.isoformat(),
         "default_bar": bar,
@@ -223,6 +244,37 @@ def build_stats(feeds, raw_items, events, now) -> dict:
             for feed in feeds
         ],
     }
+    if funnel is not None:
+        stats_doc["funnel"] = funnel
+    return stats_doc
+
+
+def select_candidates(eligible, feed_domain, limit, floor):
+    """Pick the run's scoring slots: per domain floors, then global rank.
+
+    eligible is in ranked order. Each domain first claims up to `floor`
+    of its own best candidates (owner's subject depth requirement,
+    2026-11-30: no domain starves because another had a louder day),
+    then the remaining slots fill in ranked order. The result keeps
+    ranked order, so selection stays deterministic.
+    """
+    if floor <= 0 or limit <= 0:
+        return eligible[:limit]
+    chosen: set[str] = set()
+    per_domain: dict[str, int] = {}
+    for cluster in eligible:
+        if len(chosen) >= limit:
+            break
+        domain = feed_domain.get(cluster.representative.source_feed)
+        if domain is None or per_domain.get(domain, 0) >= floor:
+            continue
+        chosen.add(cluster.id)
+        per_domain[domain] = per_domain.get(domain, 0) + 1
+    for cluster in eligible:
+        if len(chosen) >= limit:
+            break
+        chosen.add(cluster.id)
+    return [c for c in eligible if c.id in chosen]
 
 
 def run_pipeline(
@@ -234,11 +286,18 @@ def run_pipeline(
     out_dir: Path,
     arcs: list[Arc] | None = None,
     now: datetime | None = None,
+    extra_items: list | None = None,
+    extra_feed_domains: dict | None = None,
+    extra_report: dict | None = None,
 ) -> dict:
     now = now or datetime.now(timezone.utc)
     arcs = arcs or []
     feed_domain = {f.id: f.domain for f in feeds}
+    if extra_feed_domains:
+        feed_domain.update(extra_feed_domains)
     report: dict = {"started_at": now.isoformat()}
+    if extra_report:
+        report.update(extra_report)
 
     raw_items = []
     failed_feeds = 0
@@ -247,6 +306,12 @@ def run_pipeline(
             raw_items.extend(fetch_feed(feed, fetcher))
         except Exception:
             failed_feeds += 1
+    # Extra intake that does not ride the feed list (the GDELT
+    # firehose in live runs) joins here, before dedup, so it meets the
+    # RSS items at dedup and clustering like any other source.
+    if extra_items:
+        raw_items.extend(extra_items)
+    report["extra_items"] = len(extra_items or [])
     report["feeds"] = len(feeds)
     report["feeds_failed"] = failed_feeds
     report["raw_items"] = len(raw_items)
@@ -258,6 +323,17 @@ def run_pipeline(
     items, dropped = prefilter(items)
     report["after_prefilter"] = len(items)
     report["dropped_prefilter"] = dropped
+    # Net new intake from the watched extra sources (GDELT pseudo
+    # feeds, Google News feeds): how many of their items survived
+    # dedup and the pre filter, i.e. were not already carried by
+    # another source. This is the expansion's honest yield number.
+    watched = {fid for fid in feed_domain if fid.startswith("gdelt-")}
+    watched |= {f.id for f in feeds if f.google_news}
+    if watched:
+        report["intake_by_source"] = {
+            fid: sum(1 for i in items if i.source_feed == fid)
+            for fid in sorted(watched)
+        }
 
     clusters = cluster_items(items, reference=now)
     report["clusters"] = len(clusters)
@@ -267,13 +343,32 @@ def run_pipeline(
 
     prescores = {c.id: deterministic_pre_score(c) for c in clusters}
     ranked = rank_clusters(clusters, prescores)
-    candidates = [
+    eligible = [
         c
         for c in ranked
         if c.source_count >= config.MIN_SOURCES_TO_SCORE
         or prescores[c.id] >= config.MIN_PRESCORE_TO_SCORE
-    ][: config.EXTRACTION_LIMIT]
+    ]
+    # The gate's honest width (owner ruling, 2026-11-30): how many
+    # events passed the candidate test is recorded separately from
+    # how many the per run limit actually took, so the Scoring
+    # page can show both numbers and the gap between them.
+    report["candidates_eligible"] = len(eligible)
+    candidates = select_candidates(
+        eligible,
+        feed_domain,
+        config.EXTRACTION_LIMIT,
+        config.DOMAIN_SCORING_FLOOR,
+    )
     report["candidates"] = len(candidates)
+    report["candidates_by_domain"] = {
+        domain: sum(
+            1
+            for c in candidates
+            if feed_domain.get(c.representative.source_feed) == domain
+        )
+        for domain in config.DOMAINS
+    }
 
     open_arc_payload = [
         {"id": a.id, "title": a.title}
@@ -284,16 +379,27 @@ def run_pipeline(
     events = []
     records_by_id: dict[str, dict] = {}
     n_llm = n_extractive = n_pending = 0
+    payloads = []
     for cluster in candidates:
         rep = cluster.representative
         extracted = fetch_and_extract(rep.url, html_fetcher)
-        payload = {
-            "cluster": cluster,
-            "extracted_text": extracted,
-            "open_arcs": open_arc_payload,
-            "feed_domain": feed_domain.get(rep.source_feed),
-        }
-        scored = service.score(payload)
+        payloads.append(
+            {
+                "cluster": cluster,
+                "extracted_text": extracted,
+                "open_arcs": open_arc_payload,
+                "feed_domain": feed_domain.get(rep.source_feed),
+            }
+        )
+    # Batch scoring (owner's scale plan, 2026-11-30): one provider
+    # request scores BATCH_SIZE events, so the run's 200 scoring slots
+    # cost ~20 requests. Services without a batch path score singly,
+    # exactly as before.
+    if config.BATCH_SCORING and hasattr(service, "score_batch"):
+        scored_list = service.score_batch(payloads)
+    else:
+        scored_list = [service.score(p) for p in payloads]
+    for cluster, scored in zip(candidates, scored_list):
         if scored is None:
             n_pending += 1
             continue
@@ -355,7 +461,17 @@ def run_pipeline(
         (out_dir / "events" / f"{event['id']}.json").write_text(
             json.dumps(event, indent=1), encoding="utf-8"
         )
-    stats = build_stats(feeds, raw_items, events, now)
+    funnel = {
+        "feeds_read": report["feeds"],
+        "items_read": report["raw_items"],
+        "items_after_dedup": report["after_dedup"],
+        "events_grouped": report["clusters"],
+        "candidates_eligible": report["candidates_eligible"],
+        "candidates_taken": report["candidates"],
+        "events_scored": report["scored_llm"] + report["scored_extractive"],
+        "events_published": report["events_published"],
+    }
+    stats = build_stats(feeds, raw_items, events, now, funnel=funnel)
     (out_dir / "stats.json").write_text(
         json.dumps(stats, indent=1), encoding="utf-8"
     )
@@ -383,6 +499,32 @@ class _ExtractiveFallbackService:
         if self.inner.calls_used == before:
             return None  # budget exhausted before any attempt: stays queued
         return extractive_result(payload["cluster"], payload.get("extracted_text")), "extractive"
+
+    def score_batch(self, payloads):
+        """The batch form of the same rule: an event that was attempted
+        and failed gets the extractive fallback; an event the budget
+        never reached stays queued (None)."""
+        if not hasattr(self.inner, "score_batch"):
+            return [self.score(p) for p in payloads]
+        results = self.inner.score_batch(payloads)
+        self.calls_used = self.inner.calls_used
+        attempted = self.inner.last_batch_attempted
+        out = []
+        for idx, (payload, scored) in enumerate(zip(payloads, results)):
+            if scored is not None:
+                out.append(scored)
+            elif idx in attempted:
+                out.append(
+                    (
+                        extractive_result(
+                            payload["cluster"], payload.get("extracted_text")
+                        ),
+                        "extractive",
+                    )
+                )
+            else:
+                out.append(None)
+        return out
 
 
 def _demo_setup():
@@ -428,12 +570,23 @@ def run_live(out_dir: Path) -> dict:
         )
     queue = PendingQueue(Path(out_dir) / "pending")
     service = ScoringService(providers, queue=queue)
+    # The GDELT firehose rides alongside the curated feeds (owner's
+    # scale plan, 2026-11-30): six domain queries, no key, soft failure.
+    from .gdelt import fetch_gdelt_items
+
+    gdelt_items, gdelt_domains, gdelt_failed = fetch_gdelt_items()
     return run_pipeline(
         feeds=FEEDS,
         fetcher=default_fetcher,
         html_fetcher=default_fetcher,
         service=_ExtractiveFallbackService(service),
         out_dir=Path(out_dir),
+        extra_items=gdelt_items,
+        extra_feed_domains=gdelt_domains,
+        extra_report={
+            "gdelt_items": len(gdelt_items),
+            "gdelt_queries_failed": gdelt_failed,
+        },
     )
 
 

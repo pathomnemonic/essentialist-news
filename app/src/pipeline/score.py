@@ -140,6 +140,70 @@ Return ONLY a JSON object with exactly these keys:
 """
 
 
+def build_batch_scoring_prompt(payloads: list[dict]) -> str:
+    """The batch form of the scoring prompt: several events, one response.
+
+    Same rubric text and the same per event result contract as
+    build_scoring_prompt (owner's scale plan, 2026-11-30: batching must
+    not change what is asked, only how many events ride one call). The
+    model returns {"results": [...]} with one result object per event,
+    in the order given; every object is then validated by the same
+    validate_result as a single call, so a malformed entry fails that
+    event alone, never the batch.
+    """
+    open_arcs = payloads[0].get("open_arcs", []) if payloads else []
+    arcs = "\n".join(
+        f"- arc_id={a['id']}: {a['title']}" for a in open_arcs
+    ) or "(none)"
+    blocks = []
+    for idx, payload in enumerate(payloads, start=1):
+        cluster = payload["cluster"]
+        coverage = "\n".join(
+            f"- [{item.source_name}] {item.title} :: {item.summary[:300]}"
+            for item in sorted(cluster.items, key=lambda i: i.source_tier)
+        )
+        body = (payload.get("extracted_text") or "")[:8000]
+        blocks.append(
+            f"EVENT {idx} OF {len(payloads)} — {cluster.source_count} "
+            f"independent outlet(s):\n{coverage}\n\n"
+            f"FULL TEXT OF THE BEST SOURCE FOR EVENT {idx} (may be empty):\n{body}"
+        )
+    events = "\n\n".join(blocks)
+    return f"""You are the scoring and synthesis engine for a slow news service.
+Its promise: surface only events that will still matter in a year.
+
+{RUBRIC_TEXT}
+
+You are scoring {len(payloads)} separate events in this one response. Score each event on its own evidence alone; do not let one event's importance bleed into another's scores.
+
+OPEN STORY ARCS (for each event, suggest a match only if that event is a development in one):
+{arcs}
+
+{events}
+
+Return ONLY a JSON object {{"results": [...]}} whose results array holds exactly {len(payloads)} result objects, one per event, in the same order as the events above. Each result object has exactly these keys:
+{{
+  "headline": "neutral headline for the event, in your own words",
+  "consensus_summary": "one paragraph of established facts, in your own words, no copied sentences",
+  "summary_long": "the extended telling of the same event, several sentences, in your own words: the consensus facts first and in full, then the background a reader needs to understand why it happened and what it changes, noting briefly where sources differ when it matters. No copied sentences. This is the version for a reader who wants the story without opening the article.",
+  "sources_differ": [{{"type": <one of: {', '.join(config.DIFFER_TYPES)}>, "text": "one short sentence"}}] or null if the outlets agree. Type each difference: fact = the outlets report different facts or figures; framing = same facts, different emphasis or lead; interpretation = different explanations of cause or meaning; forecast = different predictions of what happens next. At most one entry per type.
+  "scale": <number, half-point steps>,
+  "permanence": <number, half-point steps>,
+  "scale_anchor": "the rubric anchors you compared against for Scale",
+  "permanence_anchor": "the rubric anchors you compared against for Permanence",
+  "domains": ["1 or 2 of: {', '.join(config.DOMAINS)}"],
+  "arc_match": {{"arc_id": <arc id string or null>, "confidence": <0.0 to 1.0>}},
+  "arc_synthesis": <null when arc_match.arc_id is null. When this event develops an open arc, an object judging that arc's state:
+    {{
+      "still_unknown": ["the open questions in this story, short plain sentences, at most 6"],
+      "what_would_resolve": "one or two sentences naming the observable outcome that would close this story",
+      "resolved": <true only when this event plainly closes the story, otherwise false>,
+      "resolution_note": <when resolved is true, one line on what early coverage of this story got wrong or right; otherwise null>
+    }}>
+}}
+"""
+
+
 def _reduce_to_composite(scale: float, permanence: float, cap: float) -> tuple[float, float]:
     """Lower the larger axis in half steps until the composite fits the cap."""
     scale, permanence = snap_half(scale), snap_half(permanence)

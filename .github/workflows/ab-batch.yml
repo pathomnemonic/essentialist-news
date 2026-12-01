@@ -1,0 +1,38 @@
+name: ab-batch
+
+# One-off A/B for the batch scoring change (owner's scale plan,
+# 2026-11-30): scores the same 30 live candidates singly and batched
+# with the real Gemini key and reports the drift. Manual dispatch
+# only; never scheduled. See app/tools/ab_batch.py.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ab:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -e ./app
+
+      - name: Run the A/B
+        working-directory: app
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/ab_batch.py
+
+      - name: Keep the result
+        uses: actions/upload-artifact@v4
+        with:
+          name: ab-batch-result
+          path: app/ab-result.json
+          if-no-files-found: warn

@@ -178,12 +178,7 @@ class GeminiProvider:
         self.api_key = api_key
         self.model = model
 
-    def score_and_synthesize(self, payload: dict) -> dict:
-        from .score import build_scoring_prompt
-
-        prompt = build_scoring_prompt(
-            payload["cluster"], payload.get("extracted_text"), payload.get("open_arcs", [])
-        )
+    def _generate_json(self, prompt: str):
         url = (
             "https://generativelanguage.googleapis.com/v1beta/models/"
             f"{self.model}:generateContent?key={self.api_key}"
@@ -198,9 +193,43 @@ class GeminiProvider:
         )
         try:
             text = data["candidates"][0]["content"]["parts"][0]["text"]
-            return validate_result(json.loads(text))
+            return json.loads(text)
         except (KeyError, IndexError, json.JSONDecodeError) as exc:
             raise ContractError(f"gemini response unusable: {exc}") from exc
+
+    def score_and_synthesize(self, payload: dict) -> dict:
+        from .score import build_scoring_prompt
+
+        prompt = build_scoring_prompt(
+            payload["cluster"], payload.get("extracted_text"), payload.get("open_arcs", [])
+        )
+        return validate_result(self._generate_json(prompt))
+
+    def score_batch(self, payloads: list[dict]) -> list[dict | None]:
+        """Score several payloads in one request (owner's scale plan).
+
+        The batch prompt carries the identical rubric and per event
+        contract as the single call; each returned object is validated
+        on its own, and an entry that is missing or malformed comes
+        back None so the service can retry that one event singly
+        instead of losing the whole batch to one bad object.
+        """
+        from .score import build_batch_scoring_prompt
+
+        parsed = self._generate_json(build_batch_scoring_prompt(payloads))
+        if not isinstance(parsed, dict) or not isinstance(parsed.get("results"), list):
+            raise ContractError("gemini batch response has no results array")
+        out: list[dict | None] = []
+        for idx in range(len(payloads)):
+            entry = parsed["results"][idx] if idx < len(parsed["results"]) else None
+            if entry is None:
+                out.append(None)
+                continue
+            try:
+                out.append(validate_result(entry))
+            except ContractError:
+                out.append(None)
+        return out
 
 
 class GroqProvider:
@@ -362,6 +391,12 @@ class FakeProvider:
             }
         )
 
+    def score_batch(self, payloads: list[dict]) -> list[dict | None]:
+        """The fake scores deterministically, so batching changes
+        nothing about its answers: the demo exercises the batch path
+        end to end with zero drift by construction."""
+        return [self.score_and_synthesize(p) for p in payloads]
+
 
 class PendingQueue:
     """File-backed queue of cluster payloads waiting for LLM capacity."""
@@ -413,6 +448,11 @@ class ScoringService:
         self.max_retries = max_retries
         self.calls_used = 0
         self._last_call_at: float | None = None
+        # Indices of the most recent score_batch call for which at
+        # least one provider request was actually made. The extractive
+        # fallback wrapper reads it to tell attempted-and-failed (fall
+        # back) from never-attempted (stays queued).
+        self.last_batch_attempted: set[int] = set()
 
     def _pace(self) -> None:
         if self._last_call_at is not None and self.min_interval > 0:
@@ -447,3 +487,53 @@ class ScoringService:
         if self.queue is not None:
             self.queue.enqueue(cluster_id, payload)
         return None
+
+    def score_batch(self, payloads: list[dict]) -> list[tuple[dict, str] | None]:
+        """Score many payloads, batching where a provider supports it.
+
+        The budget counts provider requests, and one batch request
+        scores config.BATCH_SIZE events: that is how a run scores 200
+        events inside the request budget that used to score 20
+        (owner's scale plan, 2026-11-30). Events a batch response
+        drops or garbles fall back to the single call path below, and
+        events no provider could score are queued by that path,
+        exactly as score() queues them.
+        """
+        results: list[tuple[dict, str] | None] = [None] * len(payloads)
+        attempted: set[int] = set()
+        remaining = list(range(len(payloads)))
+        for provider in self.providers:
+            if not remaining:
+                break
+            batch_fn = getattr(provider, "score_batch", None)
+            if batch_fn is None:
+                continue
+            still: list[int] = []
+            for start in range(0, len(remaining), config.BATCH_SIZE):
+                idxs = remaining[start : start + config.BATCH_SIZE]
+                if self.calls_used >= self.budget:
+                    still.extend(idxs)
+                    continue
+                self._pace()
+                self.calls_used += 1
+                attempted.update(idxs)
+                try:
+                    outs = batch_fn([payloads[i] for i in idxs])
+                except (RateLimitError, ProviderError, ContractError):
+                    still.extend(idxs)
+                    continue
+                for i, out in zip(idxs, outs):
+                    if out is not None:
+                        results[i] = (out, provider.name)
+                    else:
+                        still.append(i)
+            remaining = still
+        for i in remaining:
+            before = self.calls_used
+            scored = self.score(payloads[i])
+            if self.calls_used > before:
+                attempted.add(i)
+            if scored is not None:
+                results[i] = scored
+        self.last_batch_attempted = attempted
+        return results
