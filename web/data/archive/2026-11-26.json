@@ -1,0 +1,61 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-26",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-14",
+   "headline": "New antibiotic class kills drug-resistant bacteria in early trials",
+   "consensus_summary": "A new class of antibiotic killed several drug-resistant pathogens in early human trials without the toxicity that ended earlier attempts, addressing one of the most urgent gaps in medicine.",
+   "summary_long": "A new class of antibiotic killed several drug-resistant pathogens in early human trials without the toxicity that ended earlier attempts. New classes matter because resistance to existing drugs grows every year while the pipeline of replacements has been nearly empty for decades. These are early trials: small groups, short courses, and safety as the main question. Most candidates that look this promising still fail later, on efficacy in sicker patients or on side effects that only appear at scale. The result earns the drug its larger trials, nothing more, but larger trials for a genuinely new class are rare enough to be worth noting.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Science",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/antibiotic-class",
+     "title": "New antibiotic class kills drug-resistant bacteria in early trials",
+     "tier": 1
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/antibiotic-nature",
+     "title": "New antibiotic class kills drug-resistant bacteria in early trials",
+     "tier": 1
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/antibiotic-class",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-26T22:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-26T22:00:00Z",
+   "item_count": 10
+  }
+ ]
+}

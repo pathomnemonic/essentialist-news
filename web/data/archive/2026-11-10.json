@@ -1,0 +1,63 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-10",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-04",
+   "headline": "Phase II results show Alzheimer's antibody slows decline by a third",
+   "consensus_summary": "A Phase II trial of a second-generation Alzheimer's antibody reported a 34 percent slowing of cognitive decline over 18 months, with a side effect profile the investigators described as manageable.",
+   "summary_long": "A Phase II trial of a second-generation Alzheimer's antibody reported a 34 percent slowing of cognitive decline over 18 months. The drug is designed to clear amyloid earlier in the disease course than the first generation of antibodies, and the investigators described the side effect profile, including the brain swelling seen with this drug class, as manageable. Phase II trials are small and their results regularly shrink or vanish in larger studies, so this is a promising signal rather than evidence a treatment works. The larger Phase III trial, already recruiting, is the test that matters.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-phase2-stat",
+     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
+     "tier": 2
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/alz-phase2-nature",
+     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
+     "tier": 1
+    }
+   ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
+   "primary_link": "https://fixture.example/articles/alz-phase2-stat",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-10T05:00:00Z",
+     "scale": 5.0,
+     "permanence": 4.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-11-10T05:00:00Z",
+   "item_count": 9
+  }
+ ]
+}

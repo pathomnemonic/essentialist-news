@@ -1,0 +1,54 @@
+{
+ "outlet": "Financial Times",
+ "feed_id": "ft",
+ "rating": "Center",
+ "position": 0,
+ "agreement": "Near",
+ "country_frame": "United Kingdom",
+ "date_rated": "2026-11-30",
+ "cycle": 1,
+ "raters": [
+  {
+   "model": "Claude Opus 4.6",
+   "rating": "Slight Left",
+   "position": -1,
+   "confidence": "Low",
+   "reasons": [
+    "Independent public ratings cluster near center with a slight leftward tilt (one at Center with a slight left lean, one “least biased”, one left of center on a wide scale).",
+    "Its editorial stance is centred on economic liberalism, free trade, and pro European positions, while its opinion pages have historically been more supportive of free market conservatism.",
+    "The story selection and language section is thin: no corpus study of its news vocabulary or headline framing was provided."
+   ]
+  },
+  {
+   "model": "GPT 6.1 Sol",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "Low",
+   "reasons": [
+    "Its news remit centres on companies, markets, and economic analysis; that specialisation does not itself establish a political lean.",
+    "Recorded external assessments broadly place it in the centre or least biased categories.",
+    "No systematic study of news vocabulary or headline framing was located, leaving direct evidence about reporting bias explicitly thin."
+   ]
+  },
+  {
+   "model": "Gemini",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "Low",
+   "reasons": [
+    "Its remit is financial journalism and economic analysis rather than generalist political reporting.",
+    "Editorial endorsements have crossed party lines over three decades, most recently Labour in 2024.",
+    "It runs its own complaints system with an independent commissioner whose adjudications are public."
+   ],
+   "condensed": true
+  }
+ ],
+ "aggregation": "The panel's positions were Claude Opus 4.6 -1, GPT 6.1 Sol +0, Gemini +0. The median is Center (+0); the spread is one step, which the method treats as normal measurement noise, so the agreement state is Near.",
+ "evidence": {
+  "ownership_and_funding": "The Financial Times is owned by Nikkei Inc. of Japan, which bought the FT Group from Pearson in 2015 for £844 million. Revenue comes mainly from subscriptions behind a paywall (1.3 million paying subscriptions reported in 2023), plus advertising. No ownership driven editorial episode under Nikkei was found.",
+  "endorsement_history": "The FT endorses in UK general elections through its editorial board. It backed Labour from 1992 until 2010, then the Conservatives in 2010, the coalition in 2015, and reluctantly the Conservatives in 2017; in 2019 it made no endorsement, and in 2024 it endorsed Labour again while cautioning against Labour's “interventionist instincts”. In US elections it endorsed Obama in 2008 and 2012, Clinton in 2016, Biden in 2020, and Harris in 2024.",
+  "story_selection_and_language": "The paper's stated focus is financial journalism and economic analysis; its editorial stance is recorded as centred on economic liberalism, free trade, and free markets, with pro European editorials. No systematic study of loaded vocabulary in its news copy or of headline framing compared with peers was found; documented examples are individual corrections and complaints rather than pattern studies.",
+  "corrections_and_standards": "The FT is not a member of IPSO; in 2014 it set up its own system while adopting the Editors' Code in its own Editorial Code of Practice. Errors go to a corrections address, and dissatisfied complainants have access to an independent Complaints Commissioner whose adjudications are made public. Documented corrections include amending a France protest figure from 800,000 police to 80,000 in September 2025."
+ },
+ "opinion_note": "Editorial endorsements have crossed party lines (Labour 1992 to 2005, Conservative 2010 to 2019, Labour 2024), so the opinion side is more variable than the news reporting."
+}

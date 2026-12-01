@@ -1,0 +1,75 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-09-04",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-106",
+   "headline": "First treatment for a fatal childhood disease wins approval",
+   "consensus_summary": "Regulators approved the first treatment for a fatal childhood genetic disease, a one time therapy that in trials let most treated children reach milestones the disease had made impossible.",
+   "summary_long": "Regulators approved the first treatment for a fatal childhood genetic disease. The one time therapy delivers a working copy of the faulty gene, and in trials most treated children reached milestones, sitting, standing, first words, that the disease had made impossible. Trial coverage reports the share meeting the main milestone as between 60 and 75 percent, depending on the age group counted, with the youngest treated children doing best. Approval raises the questions that follow every one time therapy: a price in the millions, and durability that only years of follow up can prove.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Trial coverage reports the share of children meeting the main milestone as between 60 and 75 percent, depending on the age group counted."
+    }
+   ],
+   "scale": 7.0,
+   "permanence": 7.0,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "STAT",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/childhood-therapy-nature",
+     "title": "First treatment for a fatal childhood disease wins approval",
+     "tier": 1
+    },
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/childhood-therapy-stat",
+     "title": "First treatment for a fatal childhood disease wins approval",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/childhood-therapy-reuters",
+     "title": "First treatment for a fatal childhood disease wins approval",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
+   "primary_link": "https://fixture.example/articles/childhood-therapy-nature",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-09-04T21:00:00Z",
+     "scale": 7.0,
+     "permanence": 7.0,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-09-04T21:00:00Z",
+   "item_count": 19
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-06",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-58",
+   "headline": "Last coal plant in a major economy closes ahead of schedule",
+   "consensus_summary": "A major economy closed its last coal fired power station two years ahead of its own deadline, ending a century and a half of coal power in the country that built the first such plant.",
+   "summary_long": "A major economy closed its last coal fired power station two years ahead of its own deadline. The country built the world's first coal plant a century and a half ago, so the closure closes a longer story than the energy transition alone. The site will be cleared for a battery plant and a grid connection hub, keeping some of its workforce. What replaces coal on the stillest winter evenings remains the open engineering question for the grid, answered so far with imports, gas, and storage in roughly that order.",
+   "sources_differ": null,
+   "scale": 7.0,
+   "permanence": 7.0,
+   "composite": 7.0,
+   "pre_score": 6.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "Reuters",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/last-coal-plant",
+     "title": "Last coal plant in a major economy closes ahead of schedule",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/last-coal-reuters",
+     "title": "Last coal plant in a major economy closes ahead of schedule",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/last-coal-bbc",
+     "title": "Last coal plant in a major economy closes ahead of schedule",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
+   "primary_link": "https://fixture.example/articles/last-coal-plant",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-06T21:00:00Z",
+     "scale": 7.0,
+     "permanence": 7.0,
+     "composite": 7.0
+    }
+   ],
+   "event_date": "2026-07-06T21:00:00Z",
+   "item_count": 19
+  }
+ ]
+}

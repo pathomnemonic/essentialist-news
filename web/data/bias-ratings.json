@@ -1,0 +1,294 @@
+{
+ "product": "Essentialist News",
+ "method": "Rated by our panel: three AI models rated each outlet independently from the same evidence pack; the published rating is the panel median on a nine point scale.",
+ "scale": {
+  "-4": "Strong Left",
+  "-3": "Left",
+  "-2": "Lean Left",
+  "-1": "Slight Left",
+  "0": "Center",
+  "1": "Slight Right",
+  "2": "Lean Right",
+  "3": "Right",
+  "4": "Strong Right"
+ },
+ "date_rated": "2026-11-30",
+ "cycle": 1,
+ "ratings": {
+  "reuters": {
+   "outlet": "Reuters",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "Gemini": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    }
+   },
+   "country_frame": "International wire service (Canadian owned, rated as a wire)",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/reuters.json"
+  },
+  "guardian-world": {
+   "outlet": "The Guardian",
+   "rating": "Left",
+   "position": -3,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "Medium"
+    },
+    "Gemini": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "High"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/guardian-world.json",
+   "opinion_note": "The editorial side endorses Labour and tactical voting against the Conservatives; opinion is, if anything, more overtly left than the news reporting."
+  },
+  "bbc-world": {
+   "outlet": "BBC News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "Gemini": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/bbc-world.json"
+  },
+  "bloomberg": {
+   "outlet": "Bloomberg",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "Gemini": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/bloomberg.json",
+   "opinion_note": "The owner's own opinion writing and endorsements favour Democratic presidential candidates (Clinton 2016, Biden 2020, Harris 2024), making the opinion side more overtly partisan than the news reporting."
+  },
+  "npr-news": {
+   "outlet": "NPR",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "Gemini": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/npr-news.json"
+  },
+  "aljazeera": {
+   "outlet": "Al Jazeera",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Low"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Low"
+    },
+    "Gemini": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Low"
+    }
+   },
+   "country_frame": "Qatar",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/aljazeera.json",
+   "note": "Round one spread two steps (Claude Slight Left, GPT Center, Gemini Lean Left) and went to a second round under the disagreement protocol. Both re rating models returned Slight Left, converging on the round one median position, so the published rating is Slight Left with agreement Near, not a split. Gemini did not take part in round two; its panel entry is its round one rating."
+  },
+  "ars-technica": {
+   "outlet": "Ars Technica",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Low"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Low"
+    },
+    "Gemini": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Low"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/ars-technica.json"
+  },
+  "associated-press": {
+   "outlet": "Associated Press",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "Gemini": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/associated-press.json"
+  },
+  "stat-news": {
+   "outlet": "STAT",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Low"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Low"
+    },
+    "Gemini": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Low"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/stat-news.json",
+   "opinion_note": "STAT itself makes no endorsements. Its parent company's newspaper, the Boston Globe, consistently endorses Democratic presidential candidates; that is the parent's opinion record, not STAT's newsroom."
+  },
+  "ft": {
+   "outlet": "Financial Times",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Low"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Low"
+    },
+    "Gemini": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Low"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-11-30",
+   "cycle": 1,
+   "breakdown": "data/bias-breakdowns/ft.json",
+   "opinion_note": "Editorial endorsements have crossed party lines (Labour 1992 to 2005, Conservative 2010 to 2019, Labour 2024), so the opinion side is more variable than the news reporting."
+  }
+ }
+}

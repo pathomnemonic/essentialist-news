@@ -1,0 +1,54 @@
+{
+ "outlet": "Reuters",
+ "feed_id": "reuters",
+ "rating": "Center",
+ "position": 0,
+ "agreement": "Agreed",
+ "country_frame": "International wire service (Canadian owned, rated as a wire)",
+ "date_rated": "2026-11-30",
+ "cycle": 1,
+ "raters": [
+  {
+   "model": "Claude Opus 4.6",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "High",
+   "reasons": [
+    "Reuters publishes no candidate endorsements; its stated editorial aim is to help customers make decisions, not to try to sway them.",
+    "Its style policy avoids the word “terrorist” without attribution, a neutrality driven language choice rather than a partisan one.",
+    "Independent public ratings place it near center (positions roughly −0.5 to −1.4 on their scales).",
+    "A reported reduction in climate coverage in 2012 to 2013 could suggest a slight rightward selection tilt if it was editorially directed, but Reuters disputes any policy change and the evidence is indirect."
+   ]
+  },
+  {
+   "model": "GPT 6.1 Sol",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "Medium",
+   "reasons": [
+    "Its stated editorial aim is to inform decisions rather than influence votes, and no candidate endorsements were documented.",
+    "Its attribution rule for “terrorist” limits adoption of contested labels in news copy.",
+    "The documented climate coverage reduction raises selection concerns, but the evidence does not establish a clear partisan direction."
+   ]
+  },
+  {
+   "model": "Gemini",
+   "rating": "Center",
+   "position": 0,
+   "confidence": "High",
+   "reasons": [
+    "No candidate endorsements, and long standing trust principles are in place as safeguards for editorial independence.",
+    "Neutral style rules, including avoiding “terrorist” without attribution, apply across its reporting.",
+    "A published corrections practice commits to rectifying errors promptly and comprehensively."
+   ],
+   "condensed": true
+  }
+ ],
+ "aggregation": "All three raters placed Reuters at Center (+0), so the median is Center and the agreement state is Agreed.",
+ "evidence": {
+  "ownership_and_funding": "Reuters is the news division of Thomson Reuters Corporation, a publicly traded Canadian company whose controlling shareholder is the Thomson family holding company. Funding is commercial: agency licensing, subscriptions, and a long term news supply agreement. Trust Principles dating to 1941 and a Founders Share Company are described by Reuters as safeguards for editorial independence. No ownership directed story episode was documented.",
+  "endorsement_history": "Reuters publishes no candidate endorsements. A former editor in chief stated the aim is to help customers make decisions, not to try to sway them to vote one way or another. No pattern of endorsing candidates of any party was found.",
+  "story_selection_and_language": "Reuters supplies business, financial markets, and global breaking news. A former climate correspondent wrote in 2013 that climate stories were deprioritised from early 2012 and one count found a 48 percent fall in climate articles; Reuters responded that there had been no change in editorial policy. Its stylebook does not use “terrorist” without attribution.",
+  "corrections_and_standards": "Reuters standards state that errors are rectified promptly, clearly, and comprehensively, and that accuracy takes precedence over speed. It has had a global editor for ethics and standards since 2011. In September 2022 it withdrew a story on US ethanol plants, stating a flawed interpretation of data had produced inaccurate emissions estimates."
+ }
+}

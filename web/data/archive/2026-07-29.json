@@ -1,0 +1,63 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-29",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-70",
+   "headline": "Trial finds a cheap blood pressure drug works as well as a newer one",
+   "consensus_summary": "A head to head trial found that a decades old blood pressure drug costing pennies works as well as a newer patented alternative for most patients.",
+   "summary_long": "A head to head trial found that a decades old blood pressure drug costing pennies works as well as a newer patented alternative for most patients. Trials like this are rarer than they should be, because no company profits from proving an old drug equal, so this one was funded publicly. The result could move prescribing at scale: blood pressure treatment is one of the largest drug categories in the world, and even a small shift saves health systems real money. The newer drug kept an edge for a subgroup with kidney disease, which the authors are careful to keep in the headline findings.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 4.5,
+   "composite": 4.0,
+   "pre_score": 3.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Science"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/bp-drug-stat",
+     "title": "Trial finds a cheap blood pressure drug works as well as a newer one",
+     "tier": 2
+    },
+    {
+     "source": "Science",
+     "url": "https://fixture.example/articles/bp-drug-science",
+     "title": "Trial finds a cheap blood pressure drug works as well as a newer one",
+     "tier": 1
+    }
+   ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
+   "primary_link": "https://fixture.example/articles/bp-drug-stat",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-29T21:00:00Z",
+     "scale": 3.5,
+     "permanence": 4.5,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-07-29T21:00:00Z",
+   "item_count": 8
+  }
+ ]
+}

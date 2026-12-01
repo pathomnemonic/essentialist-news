@@ -1,0 +1,61 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-08-16",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-101",
+   "headline": "Former rival teams play a friendly football match",
+   "consensus_summary": "National football teams from two former rival states played a friendly match, the first meeting between the sides in twenty years, arranged as part of their thaw.",
+   "summary_long": "National football teams from two former rival states played a friendly match. It was the first meeting between the sides in twenty years, arranged as part of the thaw between their governments, and it carried the weight such fixtures do: anthems, a minute of handshakes, and a crowd determined to be on its best behavior. The match itself was unremarkable, which everyone agreed was the best possible outcome. Sporting contacts of this kind are usually the second step in a thaw, after trade and before summits, and their success is measured in boredom.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 3.0,
+   "composite": 2.5,
+   "pre_score": 2.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC News",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/friendly-match-bbc",
+     "title": "Former rival teams play a friendly football match",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/friendly-match-aj",
+     "title": "Former rival teams play a friendly football match",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/friendly-match-bbc",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-08-16T17:00:00Z",
+     "scale": 2.0,
+     "permanence": 3.0,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-08-16T17:00:00Z",
+   "item_count": 6
+  }
+ ]
+}

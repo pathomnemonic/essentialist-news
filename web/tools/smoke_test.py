@@ -49,7 +49,7 @@ CHECKS = [
                      "js/saved.js"]),
     ("/about.html", ["How scoring works", "Scale", "Permanence",
                      "What the feed saw", "feed-stats", "funnel-walk",
-                     "top 20 candidates",
+                     "top 48 candidates",
                      "A story clears the bar when its significance "
                      "score is at or above it"]),
     ("/css/styles.css", ["--bg", ":focus-visible", '[data-theme="dark"]',

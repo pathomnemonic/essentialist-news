@@ -1,0 +1,54 @@
+{
+ "outlet": "The Guardian",
+ "feed_id": "guardian-world",
+ "rating": "Left",
+ "position": -3,
+ "agreement": "Agreed",
+ "country_frame": "United Kingdom",
+ "date_rated": "2026-11-30",
+ "cycle": 1,
+ "raters": [
+  {
+   "model": "Claude Opus 4.6",
+   "rating": "Left",
+   "position": -3,
+   "confidence": "High",
+   "reasons": [
+    "A university audit of 2024 election coverage coded the paper's party evaluation scores at −97 for the Conservatives and −2 for Labour, with 41 percent of items coded negative for the Conservatives against 4 percent for Labour.",
+    "Style guide changes in 2019 mandated “climate emergency” over “climate change” and “climate science denial” over “climate skeptic”, language choices aligned with a left leaning environmental stance.",
+    "Independent public ratings all place it on the left (one at Left, others left of center)."
+   ]
+  },
+  {
+   "model": "GPT 6.1 Sol",
+   "rating": "Left",
+   "position": -3,
+   "confidence": "Medium",
+   "reasons": [
+    "The 2024 election study recorded substantially more negative evaluation of the Conservatives (−97) than of Labour (−2), though this reflects evaluated coverage rather than a direct measure of intent.",
+    "Its news language policy explicitly prefers “climate emergency, crisis or breakdown” and “global heating” to less strongly framed alternatives.",
+    "Its extensive climate coverage supports a sustained editorial priority, though these findings do not by themselves establish a political lean."
+   ]
+  },
+  {
+   "model": "Gemini",
+   "rating": "Left",
+   "position": -3,
+   "confidence": "High",
+   "reasons": [
+    "Election coverage audits show a large asymmetry: far more negative evaluation of the Conservatives than of Labour in 2024.",
+    "Editorial endorsements have backed Labour since 2015, with tactical voting advice against the Conservatives.",
+    "Newsroom language policy adopts stronger climate terms (“climate emergency”, “global heating”) as the house style."
+   ],
+   "condensed": true
+  }
+ ],
+ "aggregation": "All three raters placed The Guardian at Left (-3), so the median is Left and the agreement state is Agreed.",
+ "evidence": {
+  "ownership_and_funding": "The Guardian is held by Scott Trust Limited through Guardian Media Group; there is no individual proprietor or shareholder taking dividends, and the Trust's stated purpose is securing the paper's independence in perpetuity. The site has no paywall; reader contributions and subscriptions are a major revenue source alongside advertising and an endowment. The Trust appoints the editor in chief but states it does not approve stories.",
+  "endorsement_history": "The paper endorsed the Liberal Democrats in 2010, Labour in 2015, 2017, and 2019 (also advising votes for other opposition parties where Labour could not win), Remain in the 2016 EU referendum, and Labour in 2024 with tactical voting against the government.",
+  "story_selection_and_language": "The Guardian publishes more climate articles than any other UK title counted in one study, and its climate coverage rose markedly after 2018. In May 2019 its style guide changed news language to prefer “climate emergency, crisis or breakdown”, “global heating”, and “climate science denier”. A 2024 election audit coded its party evaluation at −97 for the Conservatives and −2 for Labour.",
+  "corrections_and_standards": "The Guardian is not a member of the UK press regulator IPSO and runs an in house process. It appointed a readers' editor, an internal ombudsman, in 1997, the first UK newspaper to do so. Significant corrections are collated in a daily column; in 2009 it published a lengthy apology over an article containing more than a dozen errors."
+ },
+ "opinion_note": "The editorial side endorses Labour and tactical voting against the Conservatives; opinion is, if anything, more overtly left than the news reporting."
+}

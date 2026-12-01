@@ -1,0 +1,53 @@
+{
+ "outlet": "NPR",
+ "feed_id": "npr-news",
+ "rating": "Lean Left",
+ "position": -2,
+ "agreement": "Near",
+ "country_frame": "United States",
+ "date_rated": "2026-11-30",
+ "cycle": 1,
+ "raters": [
+  {
+   "model": "Claude Opus 4.6",
+   "rating": "Lean Left",
+   "position": -2,
+   "confidence": "Medium",
+   "reasons": [
+    "Terminology decisions (avoiding “pro-life” and “illegal alien”, guidance against “Obamacare”) align with progressive usage norms.",
+    "A senior business editor's 2024 essay alleged NPR had coalesced around a progressive worldview, citing internal staffing figures and coverage decisions; the allegations are a documented internal critique.",
+    "Independent public ratings all place it left of center."
+   ]
+  },
+  {
+   "model": "GPT 6.1 Sol",
+   "rating": "Lean Left",
+   "position": -2,
+   "confidence": "Medium",
+   "reasons": [
+    "A senior editor alleged a progressive worldview and identified several coverage decisions, including not prominently pursuing the Hunter Biden laptop story and treating the COVID lab leak hypothesis cautiously.",
+    "Recorded external assessments place NPR between the middle and left center.",
+    "Its non endorsement policy and terminology rules provide counterweights, while the thin endorsement record limits stronger conclusions."
+   ]
+  },
+  {
+   "model": "Gemini",
+   "rating": "Slight Left",
+   "position": -1,
+   "confidence": "Medium",
+   "reasons": [
+    "Terminology decisions in news copy follow progressive usage norms on abortion, immigration, and health law labels.",
+    "A documented internal critique from a senior editor in 2024 alleged a progressive worldview in coverage decisions.",
+    "Counterweights: NPR publishes no endorsements, and maintains a public editor and a published corrections process."
+   ],
+   "condensed": true
+  }
+ ],
+ "aggregation": "The panel's positions were Claude Opus 4.6 -2, GPT 6.1 Sol -2, Gemini -1. The median is Lean Left (-2); the spread is one step, which the method treats as normal measurement noise, so the agreement state is Near.",
+ "evidence": {
+  "ownership_and_funding": "NPR is a nonprofit membership organisation and national syndicator to more than 1,000 public radio stations, most owned by nonprofits, schools, and universities. Funding comes from member station dues and fees, corporate sponsorship, contributions and grants, and, until 2025, grants from the Corporation for Public Broadcasting; direct federal funding was typically 1 to 2 percent of NPR's operating budget. An executive order in May 2025 instructed agencies to cease federal funding for NPR and PBS. NPR has no corporate owner.",
+  "endorsement_history": "NPR as an organisation does not publish candidate endorsements. Its ethics policy states NPR journalists may not run for office, endorse candidates, contribute to political campaigns, or participate in marches and rallies involving causes NPR covers. No NPR endorsement in the 2016, 2020, or 2024 US cycles was found.",
+  "story_selection_and_language": "Documented terminology decisions include not using “pro-life” or “pro-choice” as NPR's own labels, describing a person as “in the country illegally” rather than “illegal alien”, and guidance to avoid or use sparingly “undocumented” and “Obamacare”. In April 2024 senior business editor Uri Berliner published an essay stating NPR had coalesced around a progressive worldview, citing its handling of the Hunter Biden laptop, the Mueller investigation, Covid 19 origins, and the Gaza war; he was suspended and then resigned.",
+  "corrections_and_standards": "NPR corrects significant errors in broadcast and online reports, in audio archives, transcripts, and on its website, listing corrections by story and date, with a form for reporting errors. It has a standards and practices function and a Public Editor's office. In June 2026 it removed an erroneously published prewritten story within six minutes, replaced it with an editor's note, and broadcast an on air correction."
+ }
+}
