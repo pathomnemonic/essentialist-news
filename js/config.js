@@ -143,7 +143,7 @@
     COLOR_SCHEMES: [
       { id: "dusk", name: "Dusk", light: "#2565c7", dark: "#8ab4ff" },
       { id: "forest", name: "Forest", light: "#2e7d46", dark: "#7fd79b" },
-      { id: "ember", name: "Ember", light: "#bc5633", dark: "#f2a173" },
+      { id: "ember", name: "Ember", light: "#b04f2c", dark: "#f2a173" },
       { id: "plum", name: "Plum", light: "#6d4bc0", dark: "#bda5f5" },
       { id: "rose", name: "Rose", light: "#b83a5e", dark: "#f28bab" },
     ],

@@ -18,13 +18,35 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <!-- First paint theme (iteration 18): the reader's theme, scheme,
+       and text size are set on <html> before the stylesheet paints,
+       so the dark default never flashes light and a stored scheme
+       is there from the first frame. chrome.js re-applies the same
+       choices on DOMContentLoaded and owns changing them; the keys
+       and defaults here match config.js and chrome.js exactly
+       (theme dark by default, scheme under color_scheme, text size
+       under text_size, where standard sets no attribute). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.setAttribute(
+          "data-theme", localStorage.getItem("theme") || "dark");
+        var scheme = localStorage.getItem("color_scheme");
+        if (scheme)
+          document.documentElement.setAttribute("data-scheme", scheme);
+        var size = localStorage.getItem("text_size");
+        if (size === "compact" || size === "large")
+          document.documentElement.setAttribute("data-text-size", size);
+      } catch (e) { /* storage unavailable: the defaults apply */ }
+    })();
+  </script>
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/account.css">
-  <script src="js/config.js"></script>
-  <script src="js/filters.js"></script>
-  <script src="js/cards.js"></script>
-  <script src="js/pro.js"></script>
-  <script src="js/supabase.js"></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/filters.js" defer></script>
+  <script src="js/cards.js" defer></script>
+  <script src="js/pro.js" defer></script>
+  <script src="js/supabase.js" defer></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/account.js" defer></script>
   <script src="js/account-page.js" defer></script>
