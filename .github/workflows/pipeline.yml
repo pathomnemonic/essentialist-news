@@ -47,10 +47,6 @@ concurrency:
   group: pipeline
   cancel-in-progress: false
 
-concurrency:
-  group: pipeline
-  cancel-in-progress: false
-
 jobs:
   run:
     runs-on: ubuntu-latest
