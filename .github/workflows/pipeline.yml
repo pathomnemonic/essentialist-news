@@ -1,0 +1,135 @@
+name: pipeline
+
+# Scheduled pipeline for Essentialist News. This file lives at the
+# repository root because GitHub only reads workflows from
+# .github/workflows/ at the root; the earlier copy nested under app/
+# could never run.
+#
+# The repo is public on purpose: public repos get free, unlimited
+# standard runner minutes, while a private repo would need a payment
+# method on file past the included allowance, which breaks the $0 rule.
+#
+# Cron uses an off hour minute on purpose: GitHub documents that
+# scheduled runs can be delayed or dropped under load at the top of the
+# hour. The workflow's own output commits count as repository activity,
+# which keeps the schedule from being auto disabled after 60 idle days.
+#
+# Publishing shape: the site is served by GitHub Pages from the
+# gh-pages branch root, which mirrors web/ minus its dev only files
+# (the same shape the manual push script uses). So a run assembles the
+# fresh data into web/data/ with web/tools/build_site.py, commits that
+# to main, then syncs web/ into a gh-pages checkout and pushes it.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "live reads the real feeds and needs the owner's keys; demo runs the bundled fixtures offline"
+        type: choice
+        options:
+          - live
+          - demo
+        default: live
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install -e ./app
+
+      - name: Tests (gate)
+        working-directory: app
+        run: |
+          pip install pytest
+          python -m pytest
+
+      - name: Check live keys
+        id: keys
+        env:
+          MODE: ${{ inputs.mode || 'live' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          if [ "$MODE" = "live" ] && [ -z "$GEMINI_API_KEY" ] && [ -z "$GROQ_API_KEY" ]; then
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice title=Waiting on owner keys::Live mode needs GEMINI_API_KEY and/or GROQ_API_KEY in the repository secrets. Nothing was published."
+            {
+              echo "### Waiting on owner keys"
+              echo "Live mode is gated off until GEMINI_API_KEY and/or GROQ_API_KEY exist in the repository secrets (Settings, Secrets and variables, Actions). The test gate above passed; the run, assemble, and publish steps were skipped, and nothing was published."
+            } >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run pipeline
+        if: steps.keys.outputs.ready == 'true'
+        working-directory: app
+        env:
+          # Free tier keys, created by the owner; see BUILD-LOG.md.
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python -m pipeline.run --${{ inputs.mode || 'live' }} --out output/site
+
+      - name: Assemble site data
+        if: steps.keys.outputs.ready == 'true'
+        run: |
+          if [ "${{ inputs.mode || 'live' }}" = "demo" ]; then
+            python3 web/tools/build_site.py --feed app/output/site/feed.json --fixture
+          else
+            python3 web/tools/build_site.py --feed app/output/site/feed.json
+          fi
+
+      - name: Commit site data to main
+        if: steps.keys.outputs.ready == 'true'
+        run: |
+          git config user.name "pipeline-bot"
+          git config user.email "pipeline-bot@users.noreply.github.com"
+          git add web/data web/manifest.webmanifest
+          if git diff --cached --quiet; then
+            echo "Site data unchanged; nothing to commit."
+          else
+            git commit -m "pipeline: scheduled run site data"
+            git push
+          fi
+
+      - name: Check out the published site branch
+        if: steps.keys.outputs.ready == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: published
+
+      - name: Publish to gh-pages
+        if: steps.keys.outputs.ready == 'true'
+        run: |
+          rsync -a --delete \
+            --exclude '.git/' \
+            --exclude 'tools/' --exclude 'tests/' \
+            --exclude 'README.md' --exclude 'data/fixture-feed.json' \
+            web/ published/
+          cd published
+          git config user.name "pipeline-bot"
+          git config user.email "pipeline-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Published site unchanged; nothing to push."
+          else
+            git commit -m "pipeline: publish site"
+            git push origin gh-pages
+          fi
