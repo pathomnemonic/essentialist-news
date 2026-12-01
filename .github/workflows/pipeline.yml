@@ -40,6 +40,13 @@ on:
 permissions:
   contents: write
 
+# One pipeline run at a time: a second run queues instead of
+# racing the first one's end of run push (the commit step also
+# rebases onto fresh main before pushing, for outside writers).
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
 concurrency:
   group: pipeline
   cancel-in-progress: false
@@ -135,7 +142,25 @@ jobs:
             echo "Site data unchanged; nothing to commit."
           else
             git commit -m "pipeline: scheduled run site data"
-            git push
+            # The checkout is up to ~40 minutes old by now and other
+            # workstreams push to main; a bare push loses that race
+            # (hit 2026-12-01, run 46683406682: the finished output
+            # died with the runner). Fetch and rebase, then retry.
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              if git push; then pushed=1; break; fi
+              echo "Push raced another writer; rebasing (attempt $attempt)."
+              git fetch origin main
+              if ! git rebase origin/main; then
+                git rebase --abort
+                echo "Rebase conflict; failing loudly."
+                exit 1
+              fi
+            done
+            if [ "$pushed" != "1" ]; then
+              echo "Could not push after retries."
+              exit 1
+            fi
           fi
 
       - name: Publish to gh-pages
