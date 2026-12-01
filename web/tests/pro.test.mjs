@@ -159,3 +159,29 @@ test("week events keeps only the last seven days", () => {
   const outside = ev({ id: "e2", event_date: "2026-11-01T00:00:00Z" });
   assert.deepEqual(P.weekEvents([inside, outside], now), [inside]);
 });
+
+test("auth return url keeps the app subpath (the Google sign in fix)", () => {
+  // Live shape: the app lives under /essentialist-news/ on the
+  // shared GitHub Pages host. Origin alone dropped the subpath and
+  // the return landed on a GitHub 404, or on the shared project's
+  // Site URL (another app) once Supabase rejected the address.
+  assert.equal(
+    P.authReturnUrl("https://pathomnemonic.github.io", "/essentialist-news/account.html"),
+    "https://pathomnemonic.github.io/essentialist-news/account.html"
+  );
+  // From any page inside the app, the return is the account page
+  // in the same directory.
+  assert.equal(
+    P.authReturnUrl("https://pathomnemonic.github.io", "/essentialist-news/index.html"),
+    "https://pathomnemonic.github.io/essentialist-news/account.html"
+  );
+  assert.equal(
+    P.authReturnUrl("https://pathomnemonic.github.io", "/essentialist-news/"),
+    "https://pathomnemonic.github.io/essentialist-news/account.html"
+  );
+  // Local development keeps working the same way.
+  assert.equal(
+    P.authReturnUrl("http://localhost:5173", "/account.html"),
+    "http://localhost:5173/account.html"
+  );
+});

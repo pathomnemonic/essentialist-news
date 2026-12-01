@@ -97,7 +97,7 @@ CHECKS = [
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
     ("/js/intro.js", ["Welcome", "significance score", "Swipe right",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v17", "no-cache"]),
+    ("/sw.js", ["shell-v18", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),
