@@ -7,11 +7,12 @@
    "id": "fixture-14",
    "headline": "New antibiotic class kills drug-resistant bacteria in early trials",
    "consensus_summary": "A new class of antibiotic killed several drug-resistant pathogens in early human trials without the toxicity that ended earlier attempts, addressing one of the most urgent gaps in medicine.",
+   "summary_long": "A new class of antibiotic killed several drug-resistant pathogens in early human trials without the toxicity that ended earlier attempts. New classes matter because resistance to existing drugs grows every year while the pipeline of replacements has been nearly empty for decades. These are early trials: small groups, short courses, and safety as the main question. Most candidates that look this promising still fail later, on efficacy in sicker patients or on side effects that only appear at scale. The result earns the drug its larger trials, nothing more, but larger trials for a genuinely new class are rare enough to be worth noting.",
    "sources_differ": null,
-   "scale": 7.0,
-   "permanence": 7.0,
-   "composite": 7.0,
-   "pre_score": 6.7,
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
@@ -45,70 +46,13 @@
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-26T16:00:00Z",
-     "scale": 7.0,
-     "permanence": 7.0,
-     "composite": 7.0
+     "at": "2026-11-26T18:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-11-26T16:00:00Z"
-  },
-  {
-   "id": "fixture-30",
-   "headline": "Parliament enacts a comprehensive digital privacy law",
-   "consensus_summary": "Parliament passed a comprehensive digital privacy law giving residents deletion and portability rights over their data, with enforcement handed to a new regulator funded from fines.",
-   "sources_differ": null,
-   "scale": 7.0,
-   "permanence": 8.0,
-   "composite": 7.5,
-   "pre_score": 7.2,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "fixture",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "The Guardian",
-    "Reuters",
-    "BBC News"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://fixture.example/articles/privacy-law",
-     "title": "Parliament enacts a comprehensive digital privacy law",
-     "tier": 2
-    },
-    {
-     "source": "Reuters",
-     "url": "https://fixture.example/articles/privacy-law-reuters",
-     "title": "Parliament enacts a comprehensive digital privacy law",
-     "tier": 2
-    },
-    {
-     "source": "BBC News",
-     "url": "https://fixture.example/articles/privacy-law-bbc",
-     "title": "Parliament enacts a comprehensive digital privacy law",
-     "tier": 2
-    }
-   ],
-   "primary_link": "https://fixture.example/articles/privacy-law",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-26T21:00:00Z",
-     "scale": 7.0,
-     "permanence": 8.0,
-     "composite": 7.5
-    }
-   ],
-   "event_date": "2026-11-26T21:00:00Z"
+   "event_date": "2026-11-26T18:00:00Z"
   }
  ]
 }

@@ -7,16 +7,17 @@
    "id": "fixture-09",
    "headline": "Court rules platforms must delete non-consented training data",
    "consensus_summary": "The continental court ruled that AI platforms must delete personal data collected without consent and may not use it in future models, a binding precedent across the bloc that takes effect immediately.",
+   "summary_long": "The continental court ruled that AI platforms must delete personal data collected without consent and may not use it in future models, a binding precedent across the bloc that takes effect immediately. The judgment ends a case that began with privacy groups' complaints and became the bloc's defining test of whether training data is subject to the same consent rules as any other processing. Legal coverage agrees on the deletion duty; outlets differ on whether existing trained models must be retrained, which the judgment leaves to regulators. That follow-up fight will decide how much of the ruling bites on models already deployed, but the principle is settled: data taken without consent cannot be kept.",
    "sources_differ": [
     {
      "type": "interpretation",
      "text": "Legal coverage agrees on the deletion duty; outlets differ on whether existing trained models must be retrained, which the judgment leaves to regulators."
     }
    ],
-   "scale": 8.5,
-   "permanence": 8.5,
-   "composite": 8.5,
-   "pre_score": 8.2,
+   "scale": 7.5,
+   "permanence": 7.5,
+   "composite": 7.5,
+   "pre_score": 7.2,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
@@ -65,23 +66,24 @@
    "story_arc_id": "arc-privacy-case",
    "score_history": [
     {
-     "at": "2026-11-28T20:00:00Z",
-     "scale": 8.5,
-     "permanence": 8.5,
-     "composite": 8.5
+     "at": "2026-11-28T22:00:00Z",
+     "scale": 7.5,
+     "permanence": 7.5,
+     "composite": 7.5
     }
    ],
-   "event_date": "2026-11-28T20:00:00Z"
+   "event_date": "2026-11-28T22:00:00Z"
   },
   {
    "id": "fixture-19",
    "headline": "Chip export rules tightened to cover a new class of accelerators",
    "consensus_summary": "Export authorities extended chip controls to a newer class of AI accelerators, closing a gap that had let restricted buyers acquire near-frontier compute through intermediaries.",
+   "summary_long": "Export authorities extended chip controls to a newer class of AI accelerators, closing a gap that had let restricted buyers acquire near-frontier compute through intermediaries. Each round of controls so far has been answered by a new workaround within a year or so, and this round is written against the last workaround specifically. The rules raise the cost and delay of acquiring the chips rather than making it impossible, which officials describe privately as the actual goal. Rules of this kind are also regularly revised, widened, or loosened as administrations and negotiations change, so the durable fact is the direction of travel, not this particular list.",
    "sources_differ": null,
-   "scale": 6.5,
-   "permanence": 6.5,
-   "composite": 6.5,
-   "pre_score": 6.2,
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
@@ -116,13 +118,72 @@
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-28T15:00:00Z",
-     "scale": 6.5,
-     "permanence": 6.5,
-     "composite": 6.5
+     "at": "2026-11-28T17:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-11-28T15:00:00Z"
+   "event_date": "2026-11-28T17:00:00Z"
+  },
+  {
+   "id": "fixture-23",
+   "headline": "Two largest economies sign a tariff standstill agreement",
+   "consensus_summary": "The world's two largest economies agreed to freeze tariffs at current levels for two years and reopen a trade dialogue, pausing an escalation that had begun to rewire supply chains.",
+   "summary_long": "The world's two largest economies agreed to freeze tariffs at current levels for two years and reopen a trade dialogue, pausing an escalation that had begun to rewire supply chains. A standstill is not a rollback: every tariff imposed during the escalation stays in place, and the agreement's value is that firms can plan two years ahead without pricing in the next round. Supply chains that already moved will not move back for a pause, which is why trade economists quoted in coverage describe the deal as stopping the damage rather than repairing it. The dialogue reopening matters if it produces the sector agreements the standstill itself does not contain.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 4.0,
+   "composite": 5.0,
+   "pre_score": 4.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Macroeconomics",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Financial Times",
+    "Reuters",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/tariff-standstill",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/tariff-reuters",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/tariff-bloomberg",
+     "title": "Two largest economies sign a tariff standstill agreement",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/tariff-standstill",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-28T00:00:00Z",
+     "scale": 6.0,
+     "permanence": 4.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-28T00:00:00Z"
   }
  ]
 }

@@ -48,6 +48,10 @@
               aria-expanded="false" aria-controls="filter-controls">
         <span id="filter-toggle-text">Filters</span>
       </button>
+      <button type="button" id="view-toggle" class="filters-button"
+              aria-pressed="false" aria-label="Reading view">
+        <span id="view-toggle-text">Cards</span>
+      </button>
     </div>
     <p id="feed-funnel" class="feed-funnel" hidden></p>
     <section class="filter-bar" aria-label="Feed filters" hidden>
@@ -75,6 +79,12 @@
       </fieldset>
       </div>
     </section>
+
+    <div id="subject-bar" class="subject-bar" hidden>
+      <p class="subject-line">Reading <span id="subject-name"></span></p>
+      <button type="button" id="subject-all" class="filters-button">All subjects</button>
+      <p id="subject-note" class="subject-note" hidden></p>
+    </div>
 
     <div id="feed-list" class="feed-list"></div>
   </main>

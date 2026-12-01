@@ -4,54 +4,68 @@
  "fixture": true,
  "events": [
   {
-   "id": "fixture-20",
-   "headline": "Industry adopts a shared standard for AI content credentials",
-   "consensus_summary": "Major platforms and camera makers adopted a shared cryptographic standard for labeling AI-generated content, the first provenance system with commitments from both producers and distributors.",
-   "sources_differ": null,
+   "id": "fixture-02",
+   "headline": "Draft coal treaty text agreed after two weeks of negotiation",
+   "consensus_summary": "Negotiators agreed a draft treaty text that keeps the 2040 phase-out date, adds a compensation fund for coal-dependent regions, and leaves the enforcement mechanism to a follow-up protocol.",
+   "summary_long": "Negotiators agreed a draft treaty text that keeps the 2040 phase-out date and adds a compensation fund for coal-dependent regions. The enforcement mechanism, the part that would give the treaty consequences, is left to a follow-up protocol that has not been drafted. Wire reports describe the compensation fund as agreed, but two outlets note its size is still bracketed in the text, which in treaty language means the number is not final. A draft text is a real step: most negotiations never produce one. It is not yet a commitment any country has signed.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Wire reports describe the compensation fund as agreed; two outlets note its size is still bracketed in the text and not final."
+    }
+   ],
    "scale": 5.5,
-   "permanence": 6.5,
-   "composite": 6.0,
-   "pre_score": 5.7,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
    "domains": [
-    "AI & Technology"
+    "Climate & Energy",
+    "Geopolitics"
    ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 2,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Ars Technica",
-    "BBC News"
+    "Reuters",
+    "The Guardian",
+    "Associated Press"
    ],
    "links": [
     {
-     "source": "Ars Technica",
-     "url": "https://fixture.example/articles/content-credentials",
-     "title": "Industry adopts a shared standard for AI content credentials",
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/coal-draft-agreed",
+     "title": "Draft coal treaty text agreed after two weeks of negotiation",
      "tier": 2
     },
     {
-     "source": "BBC News",
-     "url": "https://fixture.example/articles/credentials-bbc",
-     "title": "Industry adopts a shared standard for AI content credentials",
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/coal-draft-text",
+     "title": "Draft coal treaty text agreed after two weeks of negotiation",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/coal-draft-ap",
+     "title": "Draft coal treaty text agreed after two weeks of negotiation",
      "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/content-credentials",
-   "story_arc_id": null,
+   "primary_link": "https://fixture.example/articles/coal-draft-agreed",
+   "story_arc_id": "arc-coal-treaty",
    "score_history": [
     {
-     "at": "2026-11-18T23:00:00Z",
+     "at": "2026-11-18T01:00:00Z",
      "scale": 5.5,
-     "permanence": 6.5,
-     "composite": 6.0
+     "permanence": 4.5,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-11-18T23:00:00Z"
+   "event_date": "2026-11-18T01:00:00Z"
   }
  ]
 }

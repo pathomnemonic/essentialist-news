@@ -8,6 +8,15 @@
   var TIMEFRAME_HOURS = { "24h": 24, "7d": 24 * 7, "30d": 24 * 30 };
   var MAJOR_FLOOR = 8.0; // "All-Time Major Events" means composite >= 8.0.
 
+  // The default window is the week (owner ruling, 2026-11-30,
+  // 6:14 PM MST): a significance filter is quiet by design, and a
+  // day window leaves the default view too thin to read. The day
+  // and the month stay in the Filters panel as choices; the week
+  // is where the app starts, on a first visit and at the defaults
+  // the Filters control compares against. The app state, the
+  // panel's checked radio, and the tests all read this one value.
+  var DEFAULT_TIMEFRAME = "7d";
+
   // criteria: { minScore:number, domains:string[] (empty = all),
   //             timeframe:'24h'|'7d'|'30d'|'major', now:number (ms epoch) }
 
@@ -213,6 +222,44 @@
     );
   }
 
+  // The completion state's second line: the run's scale, stated at
+  // the moment the reader finishes, so the filtering is visible
+  // there and not only in the funnel line at the top. Built only
+  // from numbers stats.json actually carries: the raw items the
+  // latest run read, the events it scored and published, how many
+  // of them cleared the default bar, and that bar. Returns null
+  // when the stats do not carry those numbers, so the completion
+  // state simply leaves the line out, the way the funnel line
+  // leaves itself out.
+  function completionRunLine(stats) {
+    if (!stats || typeof stats !== "object") return null;
+    var totals = stats.totals || {};
+    var raw = totals.raw_items;
+    var scored = totals.events_published;
+    var above = totals.above_bar;
+    var bar = stats.default_bar;
+    if (
+      typeof raw !== "number" ||
+      typeof scored !== "number" ||
+      typeof above !== "number" ||
+      typeof bar !== "number"
+    )
+      return null;
+    return (
+      "In the latest run, " +
+      formatCount(raw) +
+      (raw === 1 ? " item was" : " items were") +
+      " read and " +
+      scored +
+      (scored === 1 ? " event was" : " events were") +
+      " scored; " +
+      above +
+      " of them cleared the default bar of " +
+      bar.toFixed(1) +
+      "."
+    );
+  }
+
   // Feed order: newest day first; within a day, highest composite
   // first, then newest first. A significance filter leads with what
   // matters most that day, not with whatever happened latest: the
@@ -274,7 +321,10 @@
   // Seen state is the reader's own record, kept on the device: which
   // event ids have been in front of them, and when they last visited.
   // It drives the split between new and earlier stories and the
-  // completion state at the end of the feed. Nothing here touches the
+  // completion state at the end of the feed. Since iteration 11 it
+  // also drives the muted treatment on stories already read: a seen
+  // story stays in the list, in its place, and turns quiet (owner
+  // ruling, 2026-11-30, 6:06 PM MST). Nothing here touches the
   // network or the DOM; storage lives in app.js.
 
   var WORDS_PER_MINUTE = 200; // plain reading pace, stated in the UI copy
@@ -352,7 +402,11 @@
   // (or null) and always returns a clean shape:
   // { ids: string[], lastVisit: number|null, view: object|null }.
   // The view field records the filter settings in force when the
-  // state was last written; it is context, not a key.
+  // state was last written; since iteration 11 it is also the
+  // restore source (restoreView), so a reader's bar, domains, and
+  // timeframe survive a refresh. Before that it was written but
+  // never read back, and the feed reset to the defaults on every
+  // load: the settings loss the owner reported on 2026-11-30.
   function parseSeenState(raw) {
     var empty = { ids: [], lastVisit: null, view: null };
     if (!raw) return empty;
@@ -382,6 +436,79 @@
   // leads the page, and the panel starts closed on every visit.)
   function isFirstVisit(seenState) {
     return !seenState || seenState.lastVisit == null;
+  }
+
+  // Restore the reader's filter view from the stored seen state's
+  // view field: their bar, their explicit included domain list,
+  // their timeframe. Anything missing or malformed falls back to
+  // the defaults piece by piece, so a genuine first visit (no
+  // stored view at all) gets exactly the defaults, and a stored
+  // view from an older shape can never produce a broken one. A
+  // stored domain list is honored exactly, including an empty one
+  // (the reader switched every domain off; that is a real view,
+  // and the matcher reads it through criteriaDomains as none).
+  // Unknown domain names are dropped. defaults is
+  // { minScore, timeframe, allDomains }.
+  var TIMEFRAME_NAMES = { "24h": true, "7d": true, "30d": true, major: true };
+
+  function restoreView(view, defaults) {
+    var all = (defaults.allDomains || []).slice();
+    var out = {
+      minScore: defaults.minScore,
+      domains: all,
+      timeframe: defaults.timeframe,
+    };
+    if (!view || typeof view !== "object") return out;
+    if (typeof view.minScore === "number" && isFinite(view.minScore)) {
+      out.minScore = Math.min(10, Math.max(0, view.minScore));
+    }
+    if (Array.isArray(view.domains)) {
+      var known = {};
+      all.forEach(function (d) {
+        known[d] = true;
+      });
+      out.domains = view.domains.filter(function (d) {
+        return known[d];
+      });
+    }
+    if (typeof view.timeframe === "string" && TIMEFRAME_NAMES[view.timeframe])
+      out.timeframe = view.timeframe;
+    return out;
+  }
+
+  // --- Digest domain choice ----------------------------------------------
+  //
+  // The digest settings form's domain checkboxes (owner ruling,
+  // 2026-11-30, 6:28 PM MST): every domain starts checked, and a
+  // submit with none checked is an error, not a meaning. The old
+  // "none selected means all" reading is gone. A stored list from
+  // before the ruling can still be empty (it meant all then), so
+  // the load path reads an empty or missing stored list as all;
+  // the form itself never saves an empty list again.
+
+  // The domains the form starts with: the reader's saved list when
+  // it names any, otherwise every domain.
+  function initialDigestDomains(saved, allDomains) {
+    var all = (allDomains || []).slice();
+    if (!Array.isArray(saved)) return all;
+    var known = {};
+    all.forEach(function (d) {
+      known[d] = true;
+    });
+    var picked = saved.filter(function (d) {
+      return known[d];
+    });
+    return picked.length ? picked : all;
+  }
+
+  var DIGEST_DOMAINS_ERROR =
+    "Choose at least one domain. The digest is drawn only from " +
+    "the domains you choose.";
+
+  // The submit guard: the error's words when the choice is empty,
+  // null when it is not.
+  function digestDomainsError(checkedCount) {
+    return checkedCount > 0 ? null : DIGEST_DOMAINS_ERROR;
   }
 
   var TIMEFRAME_LABELS = {
@@ -481,6 +608,93 @@
     return filtersDiffer(view, defaults) ? "Filters · set" : "Filters";
   }
 
+  // --- Subject reading ---------------------------------------------------
+  //
+  // Reading one subject (owner ruling, 2026-11-30, 6:07 PM MST) is
+  // a path through the content, not a second filter system: the
+  // reader taps a story's subject label and reads just that
+  // subject. It rides on the same criteria the filters produce,
+  // with the domains narrowed to the one subject. Reading intent
+  // wins over the saved domain switches for this view: a subject
+  // the reader switched off in the panel still reads here, and the
+  // view says so in one quiet line (subjectExcludedNote) rather
+  // than hiding the conflict. The bar and the timeframe are the
+  // reader's own, unchanged.
+
+  function subjectCriteria(criteria, subject) {
+    var out = {};
+    Object.keys(criteria).forEach(function (key) {
+      out[key] = criteria[key];
+    });
+    out.domains = [subject];
+    out.noDomains = false;
+    return out;
+  }
+
+  // The one line the subject view carries when the tapped subject
+  // sits outside the domains the reader's filters include. Null
+  // when the subject is included, or when there is no subject.
+  function subjectExcludedNote(subject, includedDomains) {
+    if (!subject) return null;
+    if ((includedDomains || []).indexOf(subject) !== -1) return null;
+    return (
+      subject +
+      " is not among the domains your filters include. " +
+      "It is shown here because you chose to read it."
+    );
+  }
+
+  // --- Reading view state ------------------------------------------------
+  //
+  // The reading mode (the list, or one story at a time in the card
+  // view) and where the reader stopped in the card view, kept on
+  // this device only. The shape is { mode, eventId }: the mode
+  // word, and the id of the story the card view last showed, so
+  // the deck reopens where it was left when that story is still
+  // in the feed. Storage lives in app.js; this is only the parse.
+
+  function parseViewState(raw) {
+    var empty = { mode: "list", eventId: null };
+    if (!raw) return empty;
+    var data;
+    try {
+      data = JSON.parse(raw);
+    } catch (e) {
+      return empty;
+    }
+    if (!data || typeof data !== "object") return empty;
+    return {
+      mode: data.mode === "cards" ? "cards" : "list",
+      eventId: typeof data.eventId === "string" ? data.eventId : null,
+    };
+  }
+
+  // Where the card view opens in a list of events: the position of
+  // the remembered story, or the first story when it is gone (or
+  // was never remembered).
+  function cardIndexForId(events, id) {
+    if (!id) return 0;
+    for (var i = 0; i < events.length; i++) {
+      if (events[i].id === id) return i;
+    }
+    return 0;
+  }
+
+  // A card index held inside its deck: no wrapping, the ends are
+  // the ends.
+  function clampCardIndex(index, count) {
+    if (!count || count < 1) return 0;
+    var n = typeof index === "number" && isFinite(index) ? Math.floor(index) : 0;
+    if (n < 0) return 0;
+    if (n > count - 1) return count - 1;
+    return n;
+  }
+
+  // The card view's position, in the reader's terms.
+  function cardPositionText(index, count) {
+    return "Story " + (index + 1) + " of " + count;
+  }
+
   function formatCount(n) {
     return n.toLocaleString("en-US");
   }
@@ -533,7 +747,14 @@
     noMatchesCause: noMatchesCause,
     statusLine: statusLine,
     completionLine: completionLine,
+    completionRunLine: completionRunLine,
     noMatchesBelowLine: noMatchesBelowLine,
+    subjectCriteria: subjectCriteria,
+    subjectExcludedNote: subjectExcludedNote,
+    parseViewState: parseViewState,
+    cardIndexForId: cardIndexForId,
+    clampCardIndex: clampCardIndex,
+    cardPositionText: cardPositionText,
     toggleDomain: toggleDomain,
     criteriaDomains: criteriaDomains,
     sortForFeed: sortForFeed,
@@ -547,10 +768,15 @@
     mergeSeenIds: mergeSeenIds,
     parseSeenState: parseSeenState,
     isFirstVisit: isFirstVisit,
+    restoreView: restoreView,
+    initialDigestDomains: initialDigestDomains,
+    digestDomainsError: digestDomainsError,
+    DIGEST_DOMAINS_ERROR: DIGEST_DOMAINS_ERROR,
     summarizeFilters: summarizeFilters,
     filtersDiffer: filtersDiffer,
     filtersControlText: filtersControlText,
     funnelLine: funnelLine,
+    DEFAULT_TIMEFRAME: DEFAULT_TIMEFRAME,
     TIMEFRAME_LABELS: TIMEFRAME_LABELS,
     MAJOR_FLOOR: MAJOR_FLOOR,
     TIMEFRAME_HOURS: TIMEFRAME_HOURS,

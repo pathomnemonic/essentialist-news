@@ -1,17 +1,18 @@
 {
  "product": "Essentialist News",
- "date": "2026-10-21",
+ "date": "2026-10-22",
  "fixture": true,
  "events": [
   {
    "id": "fixture-07",
    "headline": "Continental court accepts landmark privacy case against AI platforms",
    "consensus_summary": "The continental court agreed to hear a case on whether AI platforms must delete personal data collected without consent for model training, setting up a ruling with consequences for every large model trained on scraped data.",
+   "summary_long": "The continental court agreed to hear a case on whether AI platforms must delete personal data collected without consent for model training. The case was brought by a coalition of privacy groups after regulators declined to act on their complaints. Accepting a case decides nothing about its merits, but this court takes only a fraction of the cases filed with it, and its rulings bind every platform operating in the bloc. The consequences reach beyond the named defendants: every large model trained on scraped data rests on the practice the case challenges. A ruling is likely a year or more away.",
    "sources_differ": null,
-   "scale": 6.5,
-   "permanence": 6.5,
-   "composite": 6.5,
-   "pre_score": 6.2,
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0,
+   "pre_score": 4.7,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "fixture",
@@ -46,13 +47,13 @@
    "story_arc_id": "arc-privacy-case",
    "score_history": [
     {
-     "at": "2026-10-21T23:00:00Z",
-     "scale": 6.5,
-     "permanence": 6.5,
-     "composite": 6.5
+     "at": "2026-10-22T01:00:00Z",
+     "scale": 5.5,
+     "permanence": 4.5,
+     "composite": 5.0
     }
    ],
-   "event_date": "2026-10-21T23:00:00Z"
+   "event_date": "2026-10-22T01:00:00Z"
   }
  ]
 }
