@@ -271,6 +271,66 @@
   --aurora-wash: #330f1e;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 10px 30px rgba(0, 0, 0, 0.35);
 }
+/* White and Black (iteration 21, owner ruling): the two
+ * achromatic schemes. Each carries its full room token set in
+ * both theme slots, because the scheme is the choice: White
+ * stays white in dark mode and Black stays black in light
+ * mode. The functional colors (the heat scale, the subject
+ * colors, the bias pill grounds) are scheme invariant by the
+ * standing design rule, and each was checked against both new
+ * grounds: the pill grounds are mid lightness hsl with their
+ * own ink, and the heat tiles carry their own ground and ink
+ * pairs, so both read on white and on black unchanged.
+ * Contrast: White's ink #111111 on #ffffff is 18.9:1 and its
+ * muted #595959 is 7.0:1; Black's ink #f5f5f5 on #000000 is
+ * 19.6:1 and its muted #a3a3a3 is 9.4:1. */
+[data-scheme="white"],
+[data-theme="dark"][data-scheme="white"] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --ink: #111111;
+  --muted: #595959;
+  --border: #d9d9d9;
+  --accent: #111111;
+  --accent-strong: #000000;
+  --accent-soft: #f0f0f0;
+  --accent-ink: #ffffff;
+  --focus: #111111;
+  --meter-track: #eeeeee;
+  --footer-ink: #595959;
+  --aurora-1: rgba(0, 0, 0, 0.03);
+  --aurora-2: rgba(0, 0, 0, 0.02);
+  --aurora-wash: #ffffff;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.06),
+    0 10px 30px rgba(0, 0, 0, 0.08);
+}
+[data-scheme="black"],
+[data-theme="dark"][data-scheme="black"] {
+  --bg: #000000;
+  --surface: #0a0a0a;
+  --ink: #f5f5f5;
+  --muted: #a3a3a3;
+  --border: #2b2b2b;
+  --accent: #ffffff;
+  --accent-strong: #ffffff;
+  --accent-soft: #1a1a1a;
+  --accent-ink: #000000;
+  --focus: #ffffff;
+  --meter-track: #1a1a1a;
+  --footer-ink: #a3a3a3;
+  --aurora-1: rgba(255, 255, 255, 0.05);
+  --aurora-2: rgba(255, 255, 255, 0.03);
+  --aurora-wash: #000000;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+/* The brand logo swap keys off the theme; the achromatic
+ * schemes override the ground, so they override the swap too:
+ * the reversed mark on Black, the ink mark on White, whatever
+ * the theme says. */
+[data-scheme="black"] .brand-logo-light { display: none; }
+[data-scheme="black"] .brand-logo-dark { display: block; }
+[data-theme="dark"][data-scheme="white"] .brand-logo-dark { display: none; }
+[data-theme="dark"][data-scheme="white"] .brand-logo-light { display: block; }
 
 * { box-sizing: border-box; }
 
@@ -437,9 +497,61 @@ a:hover { text-decoration-thickness: 2px; }
  * filters is visible in the opening stack beyond that word. */
 .status-row {
   display: flex;
-  align-items: baseline;
-  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
   margin: 0.1rem 0 0.2rem;
+}
+/* The funnel line (iteration 21): the scale of what was
+ * filtered, under the status line in list view, and carried
+ * with the status text to the bottom in card view. */
+.feed-funnel {
+  flex: 1 1 100%;
+  order: 4;
+  color: var(--muted);
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.42;
+}
+/* The view toggle (iteration 21): two icon buttons, the
+ * platform shapes for card and list, at the 44px touch floor,
+ * the active one filled with the accent soft ground. */
+.view-toggle {
+  display: flex;
+  gap: 0.3rem;
+  margin-left: auto;
+}
+.view-icon-button {
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+}
+.view-icon-button svg { width: 1.3rem; height: 1.3rem; display: block; }
+.view-icon-button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  border-color: var(--accent);
+}
+/* Card view's bottom meta (iteration 21): the status, funnel,
+ * and Updated lines as small text at the very bottom of the
+ * view, below the card and its pager. */
+.card-bottom-meta {
+  margin-top: 0.9rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.card-bottom-meta .feed-status,
+.card-bottom-meta .feed-funnel,
+.card-bottom-meta .feed-updated {
+  font-size: 0.85rem;
+  margin: 0.15rem 0;
 }
 .feed-status {
   color: var(--muted);
@@ -539,31 +651,41 @@ a:hover { text-decoration-thickness: 2px; }
  * The one level below offer rides the same foot, centered above
  * the way through, on the last story only. */
 .feed-list.card-mode { gap: 0; }
-.card-stage-wrap { position: relative; }
-.card-stage {
-  height: 100%;
-  overflow-y: auto;
+/* The stage is a column (iteration 21 fix): the card takes the
+ * space the fitted wrap gives it and scrolls its own content
+ * inside its borders; the pager sits in the flow beneath it, in
+ * space of its own. Before, the pager was absolutely positioned
+ * over the card's foot (covering lines of expanded stories) and
+ * an expanded story's text could run past the card's bottom
+ * border onto the page. */
+.card-stage-wrap {
   display: flex;
   flex-direction: column;
 }
-.feed-list .card.card-stage { padding: 1.15rem 1.2rem 3.4rem; }
+.card-stage {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  /* The deck's gestures own the card's surface: sideways,
+   * up, down, and the double tap are all read by the gesture
+   * layer, and an expanded card scrolls through it manually. */
+  touch-action: none;
+}
+.feed-list .card.card-stage { padding: 1.15rem 1.2rem 1.2rem; }
 .card-stage .card-headline { font-size: calc(1.5rem * var(--reader-scale, 1)); line-height: 1.25; }
 .card-stage .summary { font-size: calc(1.02rem * var(--reader-scale, 1)); line-height: 1.6; }
 .card-stage-nav {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0.55rem;
+  flex: none;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0 0.8rem;
-  pointer-events: none;
+  padding: 0.55rem 0.2rem 0;
 }
 .card-stage-nav .arc-button {
   margin-top: 0;
-  pointer-events: auto;
   background: var(--surface);
 }
 .card-stage-nav .arc-button:disabled {
@@ -1219,6 +1341,75 @@ button.tag:active {
 .bias-pop-text { margin: 0 0 0.7rem; line-height: 1.6; color: var(--ink); }
 .bias-pop-link { display: inline-block; margin: 0.2rem 0 0.9rem; }
 .bias-pop-close { display: block; }
+/* The card's foot (iteration 21): the lean spectrum and the
+ * Sources button, the last row on every card. The spectrum is
+ * a button: its bar and its counts in words, opening the
+ * Sources pop up. */
+.card-foot {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-top: auto;
+  padding-top: 0.7rem;
+}
+.lean-bar {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  background: none;
+  border: none;
+  padding: 0.3rem 0;
+  cursor: pointer;
+  text-align: left;
+}
+.lean-track { width: 100%; }
+.lean-text { font-size: 0.78rem; color: var(--muted); }
+.sources-button {
+  flex: none;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.38rem 0.95rem;
+  font: inherit;
+  font-size: 0.92rem;
+  color: var(--accent-strong);
+  cursor: pointer;
+  min-height: 44px;
+}
+/* The not well sourced flag: a small round mark in the card's
+ * top row, only ever on the exception. */
+.sourcing-flag {
+  flex: none;
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 999px;
+  border: 1px solid var(--heat-amber-ink, #b97f16);
+  background: var(--heat-amber-bg, #fdf3d7);
+  color: var(--heat-amber-ink, #8a5f00);
+  font-weight: 700;
+  font-size: 0.85rem;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+}
+/* The Sources pop up scrolls its own list; the pop itself
+ * never grows past the screen. */
+.sources-pop { max-height: 85vh; display: flex; flex-direction: column; }
+.sources-pop-list { overflow-y: auto; margin: 0 0 0.8rem; padding: 0; }
+.sources-pop-list li { margin: 0.55rem 0; }
+.source-pill {
+  margin-left: 0.5rem;
+  text-decoration: none;
+  font-size: 0.72rem;
+  padding: 0.14rem 0.55rem;
+}
+/* The continuation (iteration 21): the expansion's text is the
+ * story's primary text, in the full ink (white in the dark
+ * room), against the preview's quieter register. */
+.extended-text { color: var(--ink); }
 /* The per outlet label in the Sources list: the rating word in
  * small muted text beside the outlet's name, never a badge, never
  * a color: the rating is a fact about the outlet, not a verdict
@@ -1597,26 +1788,34 @@ a.source-bias:hover {
 /* --- The top bar and the menu --- */
 
 .topbar {
-  display: flex;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 0.6rem;
-  /* The bar spans the masthead's full width (iteration 21, owner
-   * ruling): as a flex child of the header it otherwise sizes to
-   * its content, and the controls' auto margin only pushed the
-   * Filters button to the end of that narrower box, right of
-   * center on a phone. Full width puts the menu at the left
-   * edge, the brand after it, and the Filters button hard
-   * against the right edge. */
+  /* The masthead (iteration 21, owner ruling): the logo and the
+   * wordmark form one brand block, centered in the bar, with the
+   * menu at the left edge and the Filters button hard against
+   * the right edge. Three columns, the outer two equal, so the
+   * brand sits at the true center and the bar spans the full
+   * width and finishes cleanly at both edges. Before this the
+   * brand rode at the left and the bar read as if it ended
+   * wherever the content happened to stop. */
   flex: 1 1 100%;
   width: 100%;
 }
 
 .topbar .brand {
   margin: 0;
+  justify-self: center;
+  text-align: center;
+}
+
+.topbar .menu-button {
+  justify-self: start;
 }
 
 .topbar-controls {
-  margin-left: auto;
+  justify-self: end;
   display: flex;
   align-items: center;
   gap: 0.45rem;

@@ -148,6 +148,8 @@
       { id: "ember", name: "Ember", light: "#b04f2c", dark: "#f2a173" },
       { id: "plum", name: "Plum", light: "#6d4bc0", dark: "#bda5f5" },
       { id: "rose", name: "Rose", light: "#b83a5e", dark: "#f28bab" },
+      { id: "white", name: "White", light: "#ffffff", dark: "#f5f5f5" },
+      { id: "black", name: "Black", light: "#000000", dark: "#000000" },
     ],
     DEFAULT_SCHEME: "dusk",
     SCHEME_KEY: "color_scheme",

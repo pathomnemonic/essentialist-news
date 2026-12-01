@@ -570,8 +570,64 @@
     });
   }
 
+  // Dismissed stories (iteration 21, owner ruling): the way
+  // back for everything the reader has dismissed, with the
+  // count beside it. The dismissed list is the feed's own
+  // device store (feed_dismissed); restoring clears it whole.
+  // The feed's undo still covers the most recent dismissal.
+  function dismissedIds() {
+    try {
+      var parsed = JSON.parse(
+        localStorage.getItem(cfg.DISMISSED_KEY || "feed_dismissed") || "[]"
+      );
+      return Array.isArray(parsed) ? parsed : [];
+    } catch (e) {
+      return [];
+    }
+  }
+
+  function renderDismissed() {
+    var count = el("dismissed-count");
+    var btn = el("restore-dismissed");
+    if (!count || !btn) return;
+    var n = dismissedIds().length;
+    count.textContent =
+      n === 0
+        ? "No stories are dismissed."
+        : n === 1
+          ? "1 story is currently dismissed."
+          : n + " stories are currently dismissed.";
+    btn.disabled = n === 0;
+  }
+
+  function initDismissed() {
+    renderDismissed();
+    var btn = el("restore-dismissed");
+    if (btn) {
+      btn.addEventListener("click", function () {
+        try {
+          localStorage.setItem(
+            cfg.DISMISSED_KEY || "feed_dismissed",
+            "[]"
+          );
+        } catch (e) { /* storage unavailable */ }
+        renderDismissed();
+      });
+    }
+    var tour = el("view-tour-open");
+    if (tour) {
+      tour.addEventListener("click", function () {
+        try {
+          localStorage.setItem("view_tour_request", "1");
+        } catch (e) { /* storage unavailable */ }
+        window.location.href = "index.html";
+      });
+    }
+  }
+
   function init() {
     renderAccountLine();
+    initDismissed();
     renderSavedLine();
     renderBars();
     initBars();

@@ -416,7 +416,15 @@
   }
 
   function setFilterOpen(open) {
+    var wasOpen = filterOpen;
     filterOpen = open;
+    // Opening the sheet pushes a history state (iteration 21),
+    // so Back closes the sheet instead of leaving the feed.
+    if (open && !wasOpen && !suppressHistory) {
+      try {
+        history.pushState({ essentialist: "filters" }, "");
+      } catch (e) { /* history unavailable; the sheet still works */ }
+    }
     var bar = document.querySelector(".filter-bar");
     if (bar) bar.hidden = !open;
     var backdrop = document.getElementById("filter-backdrop");
@@ -857,14 +865,11 @@
   // to step to, and the save simply lands. Returns the toggle's
   // outcome, "saved" or "unsaved".
   function saveFromGesture(ev, node) {
-    var outcome = toggleSave(ev, node);
-    if (outcome !== "saved") return outcome;
-    if (state.viewMode !== "cards") return outcome;
-    if (state.cardIndex >= lastVisible.length - 1) return outcome;
-    setTimeout(function () {
-      if (state.viewMode === "cards") goCard(1);
-    }, 550);
-    return outcome;
+    // A save never moves the reader (iteration 21): the deck's
+    // sideways motion is navigation only, and saving, by button,
+    // key, or double tap, lands where the reader is. (Before,
+    // a card view save stepped the deck forward after a beat.)
+    return toggleSave(ev, node);
   }
 
   // One level below (iteration 13, owner ruling): at the end of
@@ -956,18 +961,39 @@
     if (text) note.textContent = text;
   }
 
-  function setSubject(domain) {
+  // Subject views and the browser's Back button (iteration 21,
+  // owner found defect): entering a subject view used to change
+  // state with no history entry, so Back left the feed entirely
+  // for whatever page came before. Entering now pushes a
+  // history state, and Back returns to the main feed with its
+  // scroll and filter state intact (the filters never changed;
+  // the scroll is remembered here). The filter sheet gets the
+  // same treatment: Back closes it. View switches and in place
+  // expansions were audited and left alone: the view mode is a
+  // standing preference, not a place, and an expanded story
+  // closes with its own control in place.
+  var feedScrollY = 0;
+  var suppressHistory = false;
+
+  function setSubject(domain, opts) {
     if (cfg.DOMAINS.indexOf(domain) === -1) return;
+    var entering = state.subject !== domain;
     state.subject = domain;
     state.revealLevels = 0;
     state.subjectReveal = false;
     state.cardIndex = 0;
+    if (entering && !(opts && opts.viaLink) && !suppressHistory) {
+      feedScrollY = window.scrollY || 0;
+      try {
+        history.pushState({ essentialist: "subject" }, "");
+      } catch (e) { /* history unavailable; the view still works */ }
+    }
     render();
     var bar = document.getElementById("subject-bar");
     if (bar) bar.scrollIntoView({ block: "start" });
   }
 
-  function clearSubject() {
+  function clearSubject(fromPop) {
     if (!state.subject) return;
     state.subject = null;
     state.revealLevels = 0;
@@ -979,17 +1005,28 @@
       history.replaceState(null, "", location.pathname + location.search);
     }
     render();
+    if (fromPop) window.scrollTo(0, feedScrollY || 0);
   }
 
+  // The view control (iteration 21, owner ruling): two icon
+  // buttons on the status row, overlapping rectangles for the
+  // card view and a bulleted list for the list view, the way
+  // other platforms mark it. No words; each button names its
+  // view for screen readers and in its tooltip, the pressed one
+  // carries the active state, and both meet the 44px touch
+  // floor (the stylesheet sizes them).
   function updateViewControl() {
-    var text = document.getElementById("view-toggle-text");
-    if (text)
-      text.textContent = state.viewMode === "cards" ? "List" : "Cards";
-    var btn = document.getElementById("view-toggle");
-    if (btn)
-      btn.setAttribute(
+    var cards = document.getElementById("view-cards");
+    var list = document.getElementById("view-list");
+    if (cards)
+      cards.setAttribute(
         "aria-pressed",
         state.viewMode === "cards" ? "true" : "false"
+      );
+    if (list)
+      list.setAttribute(
+        "aria-pressed",
+        state.viewMode === "list" ? "true" : "false"
       );
   }
 
@@ -999,6 +1036,62 @@
     saveViewState();
     render();
     window.scrollTo(0, 0);
+    // The mini tour (iteration 21, owner ruling): card view is
+    // the default now, so the tour arrives the first time a
+    // reader switches to list view, once only, and explains
+    // both views at that moment. It never nags again; the
+    // tutorial and Settings can call it back.
+    if (mode === "list") maybeShowViewTour();
+  }
+
+  var VIEW_TOUR_KEY = "view_tour_seen";
+
+  function maybeShowViewTour() {
+    try {
+      if (localStorage.getItem(VIEW_TOUR_KEY) === "1") return;
+    } catch (e) { return; }
+    showViewTour();
+  }
+
+  function showViewTour() {
+    if (document.querySelector(".view-tour")) return;
+    var overlay = C.el("div", "bias-pop-overlay view-tour-overlay");
+    var pop = C.el("div", "bias-pop view-tour");
+    pop.setAttribute("role", "dialog");
+    pop.setAttribute("aria-modal", "true");
+    pop.setAttribute("aria-label", "Card view and list view");
+    pop.appendChild(C.el("h3", "bias-pop-title", "Two ways to read"));
+    pop.appendChild(C.el(
+      "p", "bias-pop-text",
+      "In card view, one story fills the screen. Swipe sideways " +
+        "to move between stories, and only to move: sideways never " +
+        "saves or dismisses. Double tap a story to save it, and " +
+        "double tap again to let it go. Swipe up to read the whole " +
+        "story, and swipe down to dismiss it. The last card in the " +
+        "deck tells you that you are caught up and offers stories " +
+        "below your bar."
+    ));
+    pop.appendChild(C.el(
+      "p", "bias-pop-text",
+      "List view, where you are now, shows the stories as a " +
+        "scrolling list. There a swipe right saves and a swipe " +
+        "left dismisses, and the More line opens a story in place. " +
+        "In both views, reading a story never removes it: a story " +
+        "leaves only when you dismiss it, and Settings can restore " +
+        "everything you have dismissed."
+    ));
+    var close = C.el("button", "bias-pop-close", "Got it");
+    close.type = "button";
+    close.addEventListener("click", function () {
+      overlay.remove();
+      try {
+        localStorage.setItem(VIEW_TOUR_KEY, "1");
+      } catch (e) { /* storage unavailable */ }
+    });
+    pop.appendChild(close);
+    overlay.appendChild(pop);
+    document.body.appendChild(overlay);
+    close.focus();
   }
 
   // The card view (iteration 13, owner ruling): one story as one
@@ -1023,12 +1116,42 @@
     requestAnimationFrame(wrap._fit);
   }
 
+  // Whether the deck's current story is expanded (iteration
+  // 21): reset on every page of the deck, set by the card's own
+  // toggle, read by the deck gestures so a vertical drag on an
+  // open story scrolls it instead of dismissing it.
+  var deckExpanded = false;
+
   function renderCardView(list, visible, belowCount, viewCriteria, volumeLine) {
     if (pendingCardId != null) {
       state.cardIndex = F.cardIndexForId(visible, pendingCardId);
       pendingCardId = null;
     }
-    state.cardIndex = F.clampCardIndex(state.cardIndex, visible.length);
+    // The deck holds one more card than it holds stories
+    // (iteration 21, owner ruling): the end of deck card, in the
+    // deck itself, carrying what the completion block says and
+    // the below bar offer as a working action. In card view it
+    // replaces the separate completion block under the deck.
+    var deckLength = visible.length + 1;
+    state.cardIndex = F.clampCardIndex(state.cardIndex, deckLength);
+    deckExpanded = false;
+    var wrap = C.el("div", "card-stage-wrap");
+
+    if (state.cardIndex >= visible.length) {
+      var endCard = C.el("article", "card card-stage completion-card");
+      var done = completionBlock(belowCount, viewCriteria, volumeLine);
+      done.hidden = false;
+      endCard.appendChild(done);
+      wrap.appendChild(endCard);
+      wrap.appendChild(deckNav(visible.length, deckLength, true));
+      list.appendChild(wrap);
+      fitStage(wrap);
+      closingBlock = null;
+      appendCardBottomMeta(list);
+      saveViewState();
+      return;
+    }
+
     var ev = visible[state.cardIndex];
     var arc = ev.story_arc_id ? state.arcs[ev.story_arc_id] : null;
     var node = C.eventCard(ev, {
@@ -1039,6 +1162,9 @@
       biasIndex: state.biasIndex,
       belowBar: !!belowIdSet[ev.id],
       onSubjectClick: setSubject,
+      onToggleExpand: function (cardNode, open) {
+        deckExpanded = open;
+      },
       saved: isSaved(ev.id),
       onSave: function (e) {
         flashSaveOutcome(node, saveFromGesture(e, node));
@@ -1046,19 +1172,55 @@
       onDismiss: dismissStory,
     });
     node.setAttribute("data-event-id", ev.id);
-    var wrap = C.el("div", "card-stage-wrap");
     wrap.appendChild(node);
     list.appendChild(wrap);
-    attachCardGestures(node, ev);
+    // The deck's gestures (iteration 21): sideways navigates and
+    // only navigates; double tap saves or unsaves, with the
+    // card's bookmark state changing through the same path the
+    // Save button uses; swipe down dismisses; swipe up expands
+    // or collapses.
+    C.attachDeckGestures(node, {
+      isExpanded: function () {
+        return deckExpanded;
+      },
+      onNav: function (dir) {
+        goCard(dir);
+      },
+      onDoubleTap: function () {
+        flashSaveOutcome(node, toggleSave(ev, node));
+      },
+      onDismiss: function () {
+        dismissStory(ev);
+      },
+      onToggleExpand: function () {
+        if (node._toggleExpand) node._toggleExpand();
+      },
+    });
     // The story on the screen counts as read, for the list's
     // muted treatment and for the completion state; the deck
     // itself never grays the story being read.
     markSeen(ev.id);
 
+    wrap.appendChild(deckNav(state.cardIndex, deckLength, false));
+    fitStage(wrap);
+
+    closingBlock = null;
+    appendCardBottomMeta(list);
+    saveViewState();
+  }
+
+  // The pager's bar (iteration 21 fix): it lives in the layout
+  // flow under the card, in space the wrap reserves for it,
+  // never over the story's text. Before, it was absolutely
+  // positioned over the card's foot and covered lines of an
+  // expanded story, whose text could also run past the card's
+  // bottom border; the wrap is now a column (card, then pager)
+  // and the card clips and scrolls its own content inside.
+  function deckNav(index, deckLength, atEnd) {
     var nav = C.el("div", "card-stage-nav");
     var prev = C.el("button", "arc-button", "Previous");
     prev.type = "button";
-    prev.disabled = state.cardIndex <= 0;
+    prev.disabled = index <= 0;
     prev.addEventListener("click", function () {
       goCard(-1);
     });
@@ -1067,29 +1229,54 @@
       C.el(
         "span",
         "card-pos",
-        F.cardPositionText(state.cardIndex, visible.length)
+        atEnd
+          ? "End of the deck"
+          : F.cardPositionText(index, deckLength - 1)
       )
     );
     var next = C.el("button", "arc-button", "Next");
     next.type = "button";
-    next.disabled = state.cardIndex >= visible.length - 1;
+    next.disabled = index >= deckLength - 1;
     next.addEventListener("click", function () {
       goCard(1);
     });
     nav.appendChild(next);
-    wrap.appendChild(nav);
-    fitStage(wrap);
+    return nav;
+  }
 
-    closingBlock = completionBlock(belowCount, viewCriteria, volumeLine);
-    closingBlock.hidden = !F.allSeen(visible, sessionSeenIds);
-    list.appendChild(closingBlock);
-    saveViewState();
+  // The status text at the bottom of card view (iteration 21,
+  // owner ruling): the status line, the funnel line, and the
+  // Updated line move below the card and its pager, as small
+  // text at the very bottom, so the card is the first thing on
+  // screen. The elements themselves move; the list view's
+  // placement restores them to the controls row.
+  function appendCardBottomMeta(list) {
+    var meta = C.el("div", "card-bottom-meta");
+    ["feed-status", "feed-funnel", "feed-updated"].forEach(function (id) {
+      var node = document.getElementById(id);
+      if (node) meta.appendChild(node);
+    });
+    list.appendChild(meta);
+  }
+
+  function restoreTopMeta() {
+    var row = document.querySelector(".status-row");
+    var status = document.getElementById("feed-status");
+    var funnel = document.getElementById("feed-funnel");
+    var updated = document.getElementById("feed-updated");
+    var toggle = document.querySelector(".view-toggle");
+    if (row && status) row.insertBefore(status, toggle || null);
+    if (row && funnel) row.insertBefore(funnel, toggle || null);
+    var main = document.getElementById("main");
+    var backdrop = document.getElementById("filter-backdrop");
+    if (main && updated) main.insertBefore(updated, backdrop || null);
   }
 
   function goCard(delta) {
+    // One past the last story is the end of deck card.
     var target = F.clampCardIndex(
       state.cardIndex + delta,
-      lastVisible.length
+      lastVisible.length + 1
     );
     if (target === state.cardIndex) return;
     state.cardIndex = target;
@@ -1099,6 +1286,11 @@
   }
 
   function render() {
+    // The status elements live in the controls row in list view
+    // and at the deck's bottom in card view; bring them home
+    // before the list is rebuilt, so clearing the list can never
+    // strand them inside it.
+    restoreTopMeta();
     var list = document.getElementById("feed-list");
     var status = document.getElementById("feed-status");
     updateFilterControl();
@@ -1276,6 +1468,20 @@
       F.statusWindowWord(state.timeframe),
       F.scoredInScope(pool, criteria)
     );
+    // The funnel (iteration 21, owner ruling): the scale of
+    // what was filtered, in this window, beside the status line
+    // in list view and with it at the bottom in card view. The
+    // cleared count is the status line's own number.
+    var funnelEl = document.getElementById("feed-funnel");
+    if (funnelEl) {
+      var funnelText = F.windowFunnelLine(
+        F.windowStoryTotal(pool, viewCriteria),
+        F.scoredInScope(pool, criteria),
+        atBar.length
+      );
+      funnelEl.textContent = funnelText || "";
+      funnelEl.hidden = !funnelText;
+    }
 
     if (state.viewMode === "cards") {
       renderCardView(list, displayVisible, belowCount, viewCriteria, volumeLine);
@@ -1283,6 +1489,7 @@
       if (cardSubjectReveal) list.appendChild(cardSubjectReveal);
       return;
     }
+    restoreTopMeta();
 
     // Split new since last visit from earlier, but only when the
     // split says something: a first visit, or a view that is all new
@@ -1531,20 +1738,101 @@
     window.addEventListener("resize", function () {
       if (stageWrap && stageWrap._fit) stageWrap._fit();
     });
-    // The view control: one quiet word on the status row, naming
-    // the mode a tap brings. The list is the default; the choice
-    // is the reader's and persists like the rest of their state.
-    var viewToggle = document.getElementById("view-toggle");
-    if (viewToggle) {
-      viewToggle.addEventListener("click", function () {
-        setViewMode(state.viewMode === "cards" ? "list" : "cards");
+    // The view control: the two icon buttons on the status row.
+    // The list is the default; the choice is the reader's and
+    // persists like the rest of their state.
+    var viewCards = document.getElementById("view-cards");
+    if (viewCards)
+      viewCards.addEventListener("click", function () {
+        setViewMode("cards");
+      });
+    var viewList = document.getElementById("view-list");
+    if (viewList)
+      viewList.addEventListener("click", function () {
+        setViewMode("list");
+      });
+    updateViewControl();
+    // Reset (iteration 21, owner ruling): at the top left of the
+    // feed controls row, balancing the view toggle at the right.
+    // It returns the current view to the defaults: the default
+    // bar, every domain included, the default timeframe and
+    // sort, and no temporary state (no reveal steps, no subject
+    // narrowing, the deck back at the first story). It touches
+    // nothing else: saved stories stay saved, dismissed stories
+    // stay dismissed (Settings holds their restore), and the
+    // account's stored preferences are not the view and are not
+    // rewritten; only the view state this page keeps is reset,
+    // through the same save path every view change uses.
+    var viewReset = document.getElementById("view-reset");
+    if (viewReset) {
+      viewReset.addEventListener("click", function () {
+        var defaults = F.restoreView(null, {
+          minScore: cfg.DEFAULT_MIN_SCORE,
+          timeframe: F.DEFAULT_TIMEFRAME,
+          allDomains: cfg.DOMAINS,
+        });
+        state.minScore = defaults.minScore;
+        state.domains = defaults.domains;
+        state.timeframe = defaults.timeframe;
+        state.sort = defaults.sort;
+        state.bias = "any";
+        state.revealLevels = 0;
+        state.subjectReveal = false;
+        state.cardIndex = 0;
+        if (state.subject) state.subject = null;
+        // The controls follow the state they now describe: the
+        // slider, the domain chips, and the timeframe and sort
+        // radios are set from the defaults just restored.
+        var slider = document.getElementById("min-score");
+        var out = document.getElementById("min-score-value");
+        if (slider) slider.value = String(state.minScore);
+        if (out) out.textContent = state.minScore.toFixed(1);
+        document
+          .querySelectorAll("#domain-chips .chip, #domain-chips button")
+          .forEach(function (chip) {
+            var domain = chip.textContent.replace("✓", "").trim();
+            chip.setAttribute(
+              "aria-pressed",
+              state.domains.indexOf(domain) !== -1 ? "true" : "false"
+            );
+          });
+        document
+          .querySelectorAll('input[name="timeframe"]')
+          .forEach(function (radio) {
+            radio.checked = radio.value === state.timeframe;
+          });
+        document
+          .querySelectorAll('input[name="sort"]')
+          .forEach(function (radio) {
+            radio.checked = radio.value === state.sort;
+          });
+        render();
       });
     }
-    updateViewControl();
     // The subject view's way back: one clear control to all
     // subjects again.
     var subjectAll = document.getElementById("subject-all");
-    if (subjectAll) subjectAll.addEventListener("click", clearSubject);
+    if (subjectAll)
+      subjectAll.addEventListener("click", function () {
+        clearSubject(false);
+      });
+    // Back, given its in app meanings back (iteration 21): the
+    // filter sheet closes first, then a subject view returns to
+    // the main feed; with neither open, Back leaves as normal.
+    window.addEventListener("popstate", function () {
+      suppressHistory = true;
+      if (filterOpen) setFilterOpen(false);
+      else if (state.subject) clearSubject(true);
+      suppressHistory = false;
+    });
+    // The view tour can be asked for from Settings (iteration
+    // 21): the ask rides localStorage across the navigation.
+    try {
+      if (localStorage.getItem("view_tour_request") === "1") {
+        localStorage.removeItem("view_tour_request");
+        showViewTour();
+      }
+    } catch (e) { /* storage unavailable */ }
     // A subject can arrive by link: the Scoring page names each
     // subject with a link to read just it (index.html#subject=...).
     var hashMatch = /(?:^#|&)subject=([^&]+)/.exec(location.hash || "");
@@ -1678,19 +1966,46 @@
     });
     node.setAttribute("data-event-id", ev.id);
     node.classList.add("practice-card");
-    C.attachSwipe(node, {
-      isSaved: function () {
-        return practiceSaved;
-      },
-      onSwipeSave: function () {
-        practiceSaved = !practiceSaved;
-        C.setSavedState(node, practiceSaved);
-        return practiceSaved ? "saved" : "unsaved";
-      },
-      onSwipeDismiss: function () {
-        removePracticeCard();
-      },
-    });
+    if (state.viewMode === "cards") {
+      // The practice card teaches the deck's own gestures
+      // (iteration 21): sideways ends the practice (the deck
+      // has nowhere to go), double tap saves, down dismisses,
+      // up opens the story.
+      C.attachDeckGestures(node, {
+        isExpanded: function () {
+          var region = node.querySelector(".card-more");
+          return !!(region && !region.hidden);
+        },
+        onNav: function () {
+          removePracticeCard();
+        },
+        onDoubleTap: function () {
+          practiceSaved = !practiceSaved;
+          C.setSavedState(node, practiceSaved);
+          flashSaveOutcome(node, practiceSaved ? "saved" : "unsaved");
+        },
+        onDismiss: function () {
+          removePracticeCard();
+        },
+        onToggleExpand: function () {
+          if (node._toggleExpand) node._toggleExpand();
+        },
+      });
+    } else {
+      C.attachSwipe(node, {
+        isSaved: function () {
+          return practiceSaved;
+        },
+        onSwipeSave: function () {
+          practiceSaved = !practiceSaved;
+          C.setSavedState(node, practiceSaved);
+          return practiceSaved ? "saved" : "unsaved";
+        },
+        onSwipeDismiss: function () {
+          removePracticeCard();
+        },
+      });
+    }
     if (state.viewMode === "cards") {
       var wrap = C.el("div", "card-stage-wrap");
       wrap.appendChild(node);

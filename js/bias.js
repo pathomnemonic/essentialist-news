@@ -126,18 +126,50 @@
     return { background: background, color: color };
   }
 
-  // How the panel's agreement reads in the pill's pop up, in
-  // plain words. The pop up's method text itself lives in
-  // cards.js, beside the pop up that shows it.
-  function agreementText(agreement) {
+  // How the panel's agreement reads, in plain words (iteration
+  // 21, owner ruling): the bare states (Agreed, Near, Split) are
+  // internal jargon and appear on no public surface as words.
+  // Plain language for them lives here, and by the owner's
+  // ruling it is used ONLY on the Why this rating page: article
+  // surfaces show a source's lean and nothing about agreement.
+  // For Split the note says by how much, from the raters' own
+  // calls: the ends of the range they covered on the scale.
+  var SCALE_WORDS = [
+    "Strong Left", "Left", "Lean Left", "Slight Left", "Center",
+    "Slight Right", "Lean Right", "Right", "Strong Right",
+  ];
+
+  function agreementPhrase(agreement) {
+    if (agreement === "Agreed") return "The raters agreed";
+    if (agreement === "Near") return "The raters nearly agreed";
+    if (agreement === "Split") return "The raters disagreed";
+    return "";
+  }
+
+  function agreementNote(agreement, raterWords) {
     if (agreement === "Agreed") {
-      return "All three reviewers landed on the same step.";
+      return "All three raters landed on the same step of the scale.";
     }
     if (agreement === "Near") {
-      return "The reviewers landed within one step of each other.";
+      return "The raters' calls landed within one step of each other on the scale, and the published rating is the middle call.";
     }
     if (agreement === "Split") {
-      return "The reviewers disagreed by two steps or more, even after a second round with shared evidence, so the spread is published rather than hidden.";
+      var words = (raterWords || []).filter(function (w, i, all) {
+        return typeof w === "string" && all.indexOf(w) === i;
+      });
+      words.sort(function (a, b) {
+        return SCALE_WORDS.indexOf(a) - SCALE_WORDS.indexOf(b);
+      });
+      var range =
+        words.length > 1
+          ? " Their calls ran from " + words[0] + " to " +
+            words[words.length - 1] + " on the scale."
+          : "";
+      return (
+        "The raters disagreed by two steps or more, even after a " +
+        "second round with shared evidence, so the spread is " +
+        "published rather than hidden." + range
+      );
     }
     return "";
   }
@@ -158,9 +190,11 @@
   // not Agreed (the settled design: agreement rides along only
   // when it says something beyond the plain case).
   function sourceBiasLabel(entry) {
+    // The rating word alone (iteration 21, owner ruling): the
+    // panel's agreement state appears only on the Why this
+    // rating page, never on an article surface.
     if (!entry) return null;
-    if (entry.agreement === "Agreed") return entry.rating;
-    return entry.rating + " · " + entry.agreement;
+    return entry.rating;
   }
 
   // The story's rated outlets, one per outlet, in the order the
@@ -389,7 +423,8 @@
     primaryBand: primaryBand,
     faceBiasText: faceBiasText,
     pillColors: pillColors,
-    agreementText: agreementText,
+    agreementPhrase: agreementPhrase,
+    agreementNote: agreementNote,
     sourceBiasLabel: sourceBiasLabel,
     ratedSources: ratedSources,
     coverage: coverage,
