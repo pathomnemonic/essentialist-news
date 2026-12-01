@@ -28,28 +28,29 @@ MIN_SOURCES_TO_SCORE = 2          # independent outlets required at the gate
 # Max clusters scored per run. The owner's scale ruling (2026-11-30)
 # named scoring throughput, not reading, as the bottleneck (a run read
 # ~11,000 items and scored 20), and approved batch scoring to lift
-# this toward 200. The A/B killed that lever: the same 30 live
-# candidates scored singly and in batches drifted by a mean of 0.80
-# composite points at batch size 10 (9 of 28 events over 1.0, worst
-# 4.5) and 1.11 at batch size 5 (13 of 30 over 1.0, worst 6.0), far
-# past the ship rule set before the runs (mean at or below 0.5, at
-# most 3 events over 1.0). So scoring stays one event per call, and
-# the binding limit is the request budget: 50 calls per run, 200 per
-# day. 48 scored events per run (about 190 per day) is what fits;
-# the 600 scored per day goal cannot be met inside the free tier
-# without batching, and batching costs rubric fidelity the rubric
-# cannot spare. Full record:
-# database-expansion-and-archive-2026-11-30.md.
-EXTRACTION_LIMIT = 48             # max clusters scored per run
+# this toward 200. Batching failed its fidelity A/B three times: the
+# same live candidates scored singly and in batches drifted by a mean
+# of 0.80 composite points at batch size 10 and 1.11 at size 5
+# (2026-11-30), and the rebuilt v2 design at size 3 (full rubric
+# repeated per event, temperature 0) still drifted 0.887 with 8 of 24
+# compared events over 1.0 (2026-12-01), against a ship rule of mean
+# at or below 0.5 and at most 3 events over 1.0. So scoring stays one
+# event per call, and volume comes from spending the whole free tier
+# across two phases (owner's 600 a day order, 2026-12-01): the first
+# PHASE_A_EVENTS candidates ride the primary model's daily request
+# budget, the rest ride an overflow chain (a second Gemini model
+# bucket when the project can reach one, then Groq's separate free
+# quota). 150 candidates a run, four runs a day, is the 600 goal.
+# Full record: scoring-volume-600-2026-12-01.md.
+EXTRACTION_LIMIT = 150            # max clusters scored per run
+PHASE_A_EVENTS = 105              # of those, scored on the primary model
 # Per domain scoring floor (owner's subject depth requirement, 2026-11-30):
 # this many of each run's scoring slots are reserved for each domain's best
 # candidates before the remaining slots fill by global rank, so no subject
-# a reader can tap starves because another domain had a louder day. Sized
-# against EXTRACTION_LIMIT: six domains at 8 each is the full run, so
-# every domain with candidates is guaranteed a real share.
-DOMAIN_SCORING_FLOOR = 8
+# a reader can tap starves because another domain had a louder day.
+DOMAIN_SCORING_FLOOR = 20
 # Events per batched scoring call. Batching is OFF (BATCH_SCORING
-# below): both A/B sizes drifted too much (see EXTRACTION_LIMIT's
+# below): every A/B so far drifted too much (see EXTRACTION_LIMIT's
 # note). The code path stays for a future retest if the model or the
 # prompt changes; the A/B workflow (ab-batch.yml) is the retest route.
 BATCH_SIZE = 10
@@ -80,13 +81,21 @@ DIFFER_TYPES = ["fact", "framing", "interpretation", "forecast"]
 # Research (2026-11-30): Gemini Flash-Lite free tier is reported at roughly
 # 500 requests/day per project and is NOT guaranteed. Budgets sit well under
 # that, and the pending queue absorbs any shortfall.
-# Per run budget raised 40 -> 50 on 2026-11-30 with the story database
-# expansion: scoring is one event per call (batching failed its A/B),
-# so the budget is what bounds the run's 48 scoring slots plus retry
-# headroom. Four runs a day at the full 50 still equals the standing
-# 200/day cap exactly, so the daily cap holds.
-LLM_CALLS_PER_RUN_BUDGET = 50
-LLM_CALLS_PER_DAY_BUDGET = 200
+# Phase A budgets (2026-12-01): scoring is one event per call, so the
+# per run budget bounds PHASE_A_EVENTS scoring slots plus retry
+# headroom, and the daily cap is enforced across runs by the ledger
+# in run.py (allowance = what is left of the day divided by the runs
+# still to come). The daily cap sits under the reported ~500/day free
+# tier allowance with margin, because the reported figure is not
+# guaranteed and retries count against it too.
+LLM_CALLS_PER_RUN_BUDGET = 115
+LLM_CALLS_PER_DAY_BUDGET = 440
+# Overflow phase budgets: a separate, smaller request budget for the
+# overflow chain (second Gemini model bucket, then Groq). Groq's own
+# binding limit is tokens (200k/day), not requests, so this budget is
+# a pacing guard, not the quota itself.
+OVERFLOW_CALLS_PER_RUN_BUDGET = 50
+OVERFLOW_GEMINI_MODELS = ["gemini-2.5-flash-lite", "gemini-3.5-flash"]
 LLM_MIN_INTERVAL_SECONDS = 4.0    # pacing between calls
 LLM_MAX_RETRIES = 3               # per provider, exponential backoff
 GEMINI_MODEL = "gemini-3.5-flash-lite"

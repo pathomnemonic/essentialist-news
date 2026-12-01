@@ -205,6 +205,22 @@ class GeminiProvider:
         except (KeyError, IndexError, json.JSONDecodeError) as exc:
             raise ContractError(f"gemini response unusable: {exc}") from exc
 
+    def probe(self) -> bool:
+        """One tiny request: can this project reach this model at all?
+
+        Rate limits are per model, so a second model is a second
+        budget — but only if the project may call it (older models are
+        restricted to pre-existing users). run_live probes each
+        overflow candidate once per run and keeps the ones that
+        answer, instead of burning the overflow budget rediscovering
+        a dead model on every event.
+        """
+        try:
+            self._generate_json("Return only this exact JSON object: {}")
+            return True
+        except Exception:
+            return False
+
     def score_and_synthesize(self, payload: dict) -> dict:
         from .score import build_scoring_prompt
 

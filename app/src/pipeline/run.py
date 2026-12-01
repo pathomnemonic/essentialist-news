@@ -283,6 +283,7 @@ def run_pipeline(
     fetcher,
     html_fetcher,
     service: ScoringService,
+    overflow_service=None,
     out_dir: Path,
     arcs: list[Arc] | None = None,
     now: datetime | None = None,
@@ -391,12 +392,21 @@ def run_pipeline(
                 "feed_domain": feed_domain.get(rep.source_feed),
             }
         )
-    # Batch scoring (owner's scale plan, 2026-11-30): one provider
-    # request scores BATCH_SIZE events, so the run's 200 scoring slots
-    # cost ~20 requests. Services without a batch path score singly,
-    # exactly as before.
+    # Scoring is one event per call (batching failed its fidelity
+    # A/B at sizes 10, 5, and 3; see config.EXTRACTION_LIMIT). Volume
+    # comes from the two phases: the first PHASE_A_EVENTS payloads go
+    # to the primary service, the rest to the overflow service when
+    # the caller supplies one (a second model bucket plus Groq's
+    # separate quota, built in run_live). Without an overflow service
+    # every payload takes the primary path, exactly as before.
     if config.BATCH_SCORING and hasattr(service, "score_batch"):
         scored_list = service.score_batch(payloads)
+    elif overflow_service is not None:
+        head = payloads[: config.PHASE_A_EVENTS]
+        tail = payloads[config.PHASE_A_EVENTS:]
+        scored_list = [service.score(p) for p in head] + [
+            overflow_service.score(p) for p in tail
+        ]
     else:
         scored_list = [service.score(p) for p in payloads]
     for cluster, scored in zip(candidates, scored_list):
@@ -439,6 +449,8 @@ def run_pipeline(
     report["scored_extractive"] = n_extractive
     report["queued_pending"] = n_pending
     report["llm_calls"] = service.calls_used
+    if overflow_service is not None:
+        report["llm_calls_overflow"] = overflow_service.calls_used
     report["events_published"] = len(events)
     report["story_arcs"] = len(arcs)
     # The distribution flag ARCHITECTURE §3 rule 2 promises: a run whose
@@ -623,6 +635,32 @@ def run_live(out_dir: Path) -> dict:
     queue = PendingQueue(Path(out_dir) / "pending")
     allowance, ledger = _daily_allowance(datetime.now(timezone.utc))
     service = ScoringService(providers, budget=allowance, queue=queue)
+    # Overflow chain (2026-12-01): rate limits are per model, so a
+    # second Gemini model is a second daily budget — when the project
+    # may call it. Each candidate model is probed once; the ones that
+    # answer join the chain ahead of Groq, whose free quota is
+    # separate again (tokens, not requests). If nothing answers and
+    # no Groq key exists, there is no overflow service and the run
+    # simply scores its phase A share.
+    overflow_providers: list = []
+    probed: dict[str, bool] = {}
+    if os.environ.get("GEMINI_API_KEY"):
+        for model in config.OVERFLOW_GEMINI_MODELS:
+            candidate = GeminiProvider(os.environ["GEMINI_API_KEY"], model=model)
+            probed[model] = candidate.probe()
+            if probed[model]:
+                overflow_providers.append(candidate)
+    if os.environ.get("GROQ_API_KEY"):
+        overflow_providers.append(GroqProvider(os.environ["GROQ_API_KEY"]))
+    overflow_service = (
+        ScoringService(
+            overflow_providers,
+            budget=config.OVERFLOW_CALLS_PER_RUN_BUDGET,
+            queue=queue,
+        )
+        if overflow_providers
+        else None
+    )
     # The GDELT firehose rides alongside the curated feeds (owner's
     # scale plan, 2026-11-30): six domain queries, no key, soft failure.
     from .gdelt import fetch_gdelt_items
@@ -630,11 +668,17 @@ def run_live(out_dir: Path) -> dict:
     gdelt_errors: list[str] = []
     gdelt_items, gdelt_domains, gdelt_failed = fetch_gdelt_items(errors=gdelt_errors)
     wrapper = _ExtractiveFallbackService(service)
+    overflow_wrapper = (
+        _ExtractiveFallbackService(overflow_service)
+        if overflow_service is not None
+        else None
+    )
     report = run_pipeline(
         feeds=FEEDS,
         fetcher=default_fetcher,
         html_fetcher=default_fetcher,
         service=wrapper,
+        overflow_service=overflow_wrapper,
         out_dir=Path(out_dir),
         extra_items=gdelt_items,
         extra_feed_domains=gdelt_domains,
@@ -644,6 +688,7 @@ def run_live(out_dir: Path) -> dict:
             "gdelt_errors": gdelt_errors[:3],
             "llm_budget_allowance": allowance,
             "llm_budget_day_before": ledger,
+            "overflow_models_probed": probed,
         },
     )
     _record_spend(ledger, wrapper.calls_used)
