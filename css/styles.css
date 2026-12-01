@@ -237,6 +237,16 @@ a:hover { text-decoration-thickness: 2px; }
   white-space: nowrap;
 }
 .filters-button:hover { text-decoration: underline; }
+/* The funnel line sits under the status row, in the same small
+ * muted register as the updated line below it: the latest run's
+ * scale, stated once, as editorial furniture. It is not a filter
+ * and carries no control. When the run's stats are missing the
+ * line never renders and the stack is exactly as it was. */
+.feed-funnel {
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin: 0 0 0.15rem;
+}
 /* The updated line sits under the status row, in the date's short
  * form: a small muted line of its own, as it was before it rode in
  * the filter toolbar. */

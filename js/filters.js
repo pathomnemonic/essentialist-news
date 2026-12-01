@@ -481,6 +481,46 @@
     return filtersDiffer(view, defaults) ? "Filters · set" : "Filters";
   }
 
+  function formatCount(n) {
+    return n.toLocaleString("en-US");
+  }
+
+  // The funnel, stated where the reader lands: how much the latest
+  // run read, and how little of it scored at or above the default
+  // bar. One quiet line of editorial furniture under the status
+  // row, in the same register as the updated line. It is built only
+  // from numbers stats.json actually carries: the run's raw item
+  // total, its count of events at or above the default bar, and
+  // that bar. Returns null when the stats do not carry those
+  // numbers, so the feed leaves the line out entirely, the way the
+  // Scoring page leaves its run section out when the file is
+  // missing. The reader's own window counts never appear here; the
+  // status line already speaks for the view.
+  function funnelLine(stats) {
+    if (!stats || typeof stats !== "object") return null;
+    var totals = stats.totals || {};
+    var raw = totals.raw_items;
+    var above = totals.above_bar;
+    var bar = stats.default_bar;
+    if (
+      typeof raw !== "number" ||
+      typeof above !== "number" ||
+      typeof bar !== "number"
+    )
+      return null;
+    return (
+      "In the latest run, " +
+      formatCount(raw) +
+      (raw === 1 ? " item was" : " items were") +
+      " read and " +
+      above +
+      (above === 1 ? " event" : " events") +
+      " scored at or above " +
+      bar.toFixed(1) +
+      "."
+    );
+  }
+
   var Filters = {
     filterEvents: filterEvents,
     effectiveFloor: effectiveFloor,
@@ -510,6 +550,7 @@
     summarizeFilters: summarizeFilters,
     filtersDiffer: filtersDiffer,
     filtersControlText: filtersControlText,
+    funnelLine: funnelLine,
     TIMEFRAME_LABELS: TIMEFRAME_LABELS,
     MAJOR_FLOOR: MAJOR_FLOOR,
     TIMEFRAME_HOURS: TIMEFRAME_HOURS,

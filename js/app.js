@@ -389,6 +389,9 @@
       var node = C.eventCard(ev, {
         onArcClick: openArc,
         arcStatus: arc ? arc.status : null,
+        // The card's relative time is judged against the frozen
+        // briefing clock, like everything else in the view.
+        now: state.now,
       });
       node.setAttribute("data-event-id", ev.id);
       list.appendChild(node);
@@ -587,8 +590,34 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
+  // The funnel line: the latest run's scale, in one quiet line
+  // under the status row. It reads data/stats.json, the same file
+  // the Scoring page's run section reads, and it is built by a
+  // pure builder from the numbers that file carries. When the
+  // file is missing or the numbers are absent, the line stays
+  // hidden and the opening stack is unchanged.
+  function loadFunnelLine() {
+    fetch(cfg.STATS_URL)
+      .then(function (r) {
+        if (!r.ok) throw new Error("stats fetch failed");
+        return r.json();
+      })
+      .then(function (stats) {
+        var line = F.funnelLine(stats);
+        var node = document.getElementById("feed-funnel");
+        if (line && node) {
+          node.textContent = line;
+          node.hidden = false;
+        }
+      })
+      .catch(function () {
+        /* No stats file: the line simply never appears. */
+      });
+  }
+
   function init() {
     buildFilterBar();
+    loadFunnelLine();
     // The manifesto line under the heading belongs to the first
     // visit; after that the heading stands alone.
     if (!firstVisit) {

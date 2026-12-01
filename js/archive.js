@@ -15,7 +15,10 @@
         C.el("p", "fixture-note", "Demonstration data (fixture).")
       );
     window.Filters.sortForFeed(day.events || []).forEach(function (ev) {
-      main.appendChild(C.eventCard(ev, {}));
+      // The same relative time as the feed: inside a day it reads
+      // naturally (the day heading already carries the date), and
+      // older days fall back to the date on their own.
+      main.appendChild(C.eventCard(ev, { now: Date.now() }));
     });
     main.scrollIntoView();
   }
