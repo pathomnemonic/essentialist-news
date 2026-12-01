@@ -175,7 +175,22 @@ jobs:
             echo "Published site unchanged; nothing to push."
           else
             git commit -m "pipeline: publish site"
-            git push origin gh-pages
+            # Same race as the main commit: retry with a rebase.
+            pushed=0
+            for attempt in 1 2 3 4 5; do
+              if git push origin gh-pages; then pushed=1; break; fi
+              echo "Publish push raced another writer; rebasing (attempt $attempt)."
+              git fetch origin gh-pages
+              if ! git rebase origin/gh-pages; then
+                git rebase --abort
+                echo "Rebase conflict; failing loudly."
+                exit 1
+              fi
+            done
+            if [ "$pushed" != "1" ]; then
+              echo "Could not push gh-pages after retries."
+              exit 1
+            fi
           fi
 
       # Digest sending (owner ruling, 2026-12-01): Brevo, called
