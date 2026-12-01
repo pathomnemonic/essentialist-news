@@ -171,6 +171,172 @@ def test_coverage_flags_well_corroborated_fresh_event_is_not_early():
     assert flags == {"single_source": False, "early_developing": False}
 
 
+def _screenshot_items():
+    """Items shaped after the 2026-12-01 live over-merge: one published
+    story whose Sources list mixed three unrelated events — Nvidia /
+    Jensen Huang coverage, the Duterte war crimes trial, and a West
+    Virginia drug plea. Headlines follow the owner's screenshot;
+    summaries are typical one-sentence RSS summaries for such items."""
+    return [
+        make_item(
+            "Anadolu Agency",
+            "US lawmakers seek answers from Nvidia chief over alleged China chip smuggling",
+            "US lawmakers have asked Nvidia chief executive Jensen Huang to explain "
+            "how the company's advanced chips allegedly reached China despite "
+            "export controls, in a letter raising smuggling concerns.",
+            "https://x.example/anadolu-nvidia-smuggling",
+            when="2026-11-29T09:00:00+00:00",
+        ),
+        make_item(
+            "RTÉ News",
+            "Duterte pleads not guilty to alleged war crimes at trial",
+            "Former Philippine president Rodrigo Duterte has pleaded not guilty "
+            "to alleged war crimes at his trial, where prosecutors outlined the "
+            "drug war killings carried out under his government.",
+            "https://x.example/rte-duterte-trial",
+            when="2026-11-29T10:00:00+00:00",
+        ),
+        make_item(
+            "US Department of Justice",
+            "Huntington Man Pleads Guilty to Federal Drug Crime",
+            "A Huntington man pleaded guilty in federal court to a drug crime, "
+            "admitting he distributed narcotics in West Virginia, the US "
+            "Department of Justice announced.",
+            "https://x.example/doj-huntington-plea",
+            when="2026-11-29T11:00:00+00:00",
+        ),
+        make_item(
+            "Nikkei Asia",
+            "Jensen Huang is back. What now for Nvidia?",
+            "Nvidia chief Jensen Huang returns to Washington as the chipmaker "
+            "navigates export controls on China and questions over its future.",
+            "https://x.example/nikkei-huang",
+            when="2026-11-29T12:00:00+00:00",
+        ),
+        make_item(
+            "BBC Asia",
+            "'They just kept killing': Ex-president Duterte's murder trial re-opens memories of his violent drug war",
+            "The murder trial of ex-president Rodrigo Duterte has re-opened "
+            "memories of his violent drug war in the Philippines, where thousands "
+            "were killed in police operations.",
+            "https://x.example/bbc-duterte-drugwar",
+            when="2026-11-29T13:00:00+00:00",
+        ),
+        make_item(
+            "Axios",
+            "Jensen Huang and the \"cult of the founder\"",
+            "Nvidia chief executive Jensen Huang has built a cult of the founder "
+            "around himself as the chipmaker's influence in Washington grows.",
+            "https://x.example/axios-huang",
+            when="2026-11-29T14:00:00+00:00",
+        ),
+        make_item(
+            "Washington Post Politics",
+            "GOP House member criticizes Trump intervention for Huang's Nvidia reinstatement",
+            "A GOP House member criticized the Trump administration's intervention "
+            "on behalf of Nvidia chief Jensen Huang, in a dispute over chip "
+            "exports and the company's reinstatement.",
+            "https://x.example/wapo-huang",
+            when="2026-11-29T15:00:00+00:00",
+        ),
+        make_item(
+            "FT Global Economy",
+            "Nvidia's Jensen Huang heads to Washington as chip fight intensifies",
+            "Nvidia chief executive Jensen Huang heads to Washington as the fight "
+            "over chip exports to China intensifies and lawmakers press the "
+            "company on smuggling concerns.",
+            "https://x.example/ft-huang-washington",
+            when="2026-11-29T16:00:00+00:00",
+        ),
+    ]
+
+
+def _bridge_items():
+    """The ordinary court coverage any 48-hour window contains. A
+    chip-smuggling guilty plea shares vocabulary with both the Nvidia
+    smuggling story and the drug plea; a drug-trial plea shares
+    vocabulary with both the plea and the Duterte trial. Under the old
+    single-linkage rule these welded all three events into one story."""
+    return [
+        make_item(
+            "US Department of Justice",
+            "Man Pleads Guilty to Smuggling Nvidia Chips to China",
+            "A man pleaded guilty in federal court to smuggling advanced Nvidia "
+            "chips to China in violation of export controls, the US Department "
+            "of Justice announced, in a case prosecutors said involved shell "
+            "companies and falsified shipping records.",
+            "https://x.example/doj-chip-plea",
+            when="2026-11-29T12:30:00+00:00",
+        ),
+        make_item(
+            "Fixture Wire",
+            "Accused drug trafficker pleads not guilty as trial opens",
+            "An accused drug trafficker pleaded not guilty as his trial opened "
+            "in federal court, where prosecutors said the guilty plea of a "
+            "co-defendant in the drug case would be central evidence.",
+            "https://x.example/wire-drug-trial",
+            when="2026-11-29T11:30:00+00:00",
+        ),
+    ]
+
+
+def _cluster_of(clusters, url):
+    for c in clusters:
+        if any(i.url == url for i in c.items):
+            return c
+    raise AssertionError(f"no cluster contains {url}")
+
+
+def test_screenshot_events_stay_separate():
+    items = _screenshot_items()
+    clusters = cluster_items(items, reference=REF)
+    nvidia = _cluster_of(clusters, "https://x.example/anadolu-nvidia-smuggling")
+    nvidia_urls = {i.url for i in nvidia.items}
+    # The Nvidia coverage clusters together...
+    assert "https://x.example/nikkei-huang" in nvidia_urls
+    assert "https://x.example/axios-huang" in nvidia_urls
+    assert "https://x.example/ft-huang-washington" in nvidia_urls
+    # ...and neither other event is inside it.
+    assert "https://x.example/rte-duterte-trial" not in nvidia_urls
+    assert "https://x.example/bbc-duterte-drugwar" not in nvidia_urls
+    assert "https://x.example/doj-huntington-plea" not in nvidia_urls
+    duterte = _cluster_of(clusters, "https://x.example/rte-duterte-trial")
+    assert {i.url for i in duterte.items} == {
+        "https://x.example/rte-duterte-trial",
+        "https://x.example/bbc-duterte-drugwar",
+    }
+    plea = _cluster_of(clusters, "https://x.example/doj-huntington-plea")
+    assert {i.url for i in plea.items} == {"https://x.example/doj-huntington-plea"}
+
+
+def test_bridge_items_cannot_weld_unrelated_events():
+    items = _screenshot_items() + _bridge_items()
+    clusters = cluster_items(items, reference=REF)
+    nvidia_core = {
+        "https://x.example/anadolu-nvidia-smuggling",
+        "https://x.example/nikkei-huang",
+        "https://x.example/axios-huang",
+        "https://x.example/ft-huang-washington",
+    }
+    duterte = {
+        "https://x.example/rte-duterte-trial",
+        "https://x.example/bbc-duterte-drugwar",
+    }
+    for c in clusters:
+        urls = {i.url for i in c.items}
+        # No cluster mixes the events, however the bridges land.
+        assert not (urls & nvidia_core and urls & duterte)
+        assert not (
+            "https://x.example/doj-huntington-plea" in urls
+            and urls & (nvidia_core | duterte)
+        )
+    # The genuine groups survive the bridges.
+    nvidia = _cluster_of(clusters, "https://x.example/anadolu-nvidia-smuggling")
+    assert nvidia_core <= {i.url for i in nvidia.items}
+    trial = _cluster_of(clusters, "https://x.example/rte-duterte-trial")
+    assert duterte <= {i.url for i in trial.items}
+
+
 def test_cluster_records_the_languages_of_its_items():
     a, b = _rates_pair()
     b.language = "es"

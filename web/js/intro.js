@@ -373,18 +373,52 @@
     },
     {
       caption:
-        "Tap a story, or its More line, to open it up: a longer " +
-        "telling, where the sources disagree, and every source " +
-        "behind it. The Save and Dismiss buttons live in there " +
-        "too.",
-      spot: ".card-expand",
+        "Open a story up (the More line in list view, a swipe up " +
+        "in card view) and the telling continues from where the " +
+        "preview stopped: no sentence appears twice, and the " +
+        "continuation reads in the brighter text. Where the " +
+        "sources disagree is in there too, and the Save and " +
+        "Dismiss buttons. Every source sits behind the Sources " +
+        "button, in one pop up, never a long list inside the card.",
+      spot: ".sources-button",
     },
     {
       caption:
-        "Last thing, and it is the whole habit. Swipe right to " +
-        "save a story for later, and right again on a saved one " +
-        "to let it go; swipe left to dismiss. Try it on this " +
-        "one. It counts as read, like any story you practice on.",
+        "At the bottom of every story, a thin spectrum bar sums " +
+        "up its rated sources: how many lean left, center, and " +
+        "right. In the Sources pop up, each rated source wears a " +
+        "pill colored by its lean, blue to the left and red to " +
+        "the right, deeper the stronger the lean; tap a pill to " +
+        "see how that rating was reached. An exclamation mark in " +
+        "a story's top line means its reporting is still thin; " +
+        "well sourced stories carry no mark.",
+      spot: ".lean-bar",
+    },
+    {
+      caption:
+        "Good to know. Reading a story never removes it: a story " +
+        "leaves only when you dismiss it, and Settings holds " +
+        "Restore dismissed stories, with the count, when you " +
+        "want them back. Reset, at the top left of the feed, " +
+        "returns the view to its defaults and touches nothing " +
+        "saved. Anything marked Pro shows greyed and locked " +
+        "until your plan includes it; nothing Pro is hidden. " +
+        "Your digest arrives on the cadence you chose; when too " +
+        "few stories clear your bar it fills from just below it, " +
+        "and signed out readers receive no digest, because there " +
+        "is no address to send it to.",
+      spot: null,
+    },
+    {
+      caption:
+        "Last thing, and it is the whole habit. In list view, " +
+        "swipe right to save a story, right again to let it go, " +
+        "and left to dismiss. In card view, sideways only moves " +
+        "between stories: double tap saves, swipe down " +
+        "dismisses, swipe up opens the story, and the deck's " +
+        "last card offers stories below your bar. Try a gesture " +
+        "on this one. It counts as read, like any story you " +
+        "practice on.",
       spot: null,
     },
   ];
@@ -541,9 +575,33 @@
   document.addEventListener("DOMContentLoaded", function () {
     document.querySelectorAll("[data-intro-open]").forEach(function (b) {
       b.addEventListener("click", function () {
+        // The introduction runs where its steps live (iteration
+        // 21, owner found defect): its lessons point at the
+        // feed's own controls, so launching it from any other
+        // page goes to the feed first and starts it there. The
+        // overlay never describes a control that is not on the
+        // screen in front of the reader.
+        if (!document.getElementById("feed-list")) {
+          try {
+            sessionStorage.setItem("intro_autostart", "1");
+          } catch (e) { /* storage unavailable */ }
+          window.location.href = "index.html";
+          return;
+        }
         open();
       });
     });
+    // Arriving from another page's launch: start the tour here,
+    // on the feed it describes.
+    var autostart = false;
+    try {
+      autostart = sessionStorage.getItem("intro_autostart") === "1";
+      if (autostart) sessionStorage.removeItem("intro_autostart");
+    } catch (e) { /* storage unavailable */ }
+    if (autostart && document.getElementById("feed-list")) {
+      open();
+      return;
+    }
     // A first run opens on the introduction, on the feed, before
     // anything else asks for the reader's attention.
     if (!introSeen() && document.getElementById("feed-list")) open();

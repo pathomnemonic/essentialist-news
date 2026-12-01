@@ -476,6 +476,32 @@
     );
   }
 
+  // The funnel line (iteration 21, owner ruling): the scale of
+  // what was filtered, in the reader's current window, in the
+  // owner's shape: "10,500 stories analyzed · 39 earned a
+  // score · 14 above your bar". Every stage comes from the data
+  // the feed already carries: the window's article total
+  // (windowStoryTotal), the scored stories inside the view
+  // (scoredInScope), and the stories at or above the reader's
+  // own bar for the view (the status line's cleared count, the
+  // same number). Returns null when any stage is not honestly
+  // known, so the line is left out rather than estimated.
+  function windowFunnelLine(analyzed, scored, aboveBar) {
+    var nums = [analyzed, scored, aboveBar];
+    for (var i = 0; i < nums.length; i++) {
+      if (typeof nums[i] !== "number" || !isFinite(nums[i])) return null;
+    }
+    return (
+      formatCount(analyzed) +
+      (analyzed === 1 ? " story" : " stories") +
+      " analyzed · " +
+      scored +
+      " earned a score · " +
+      aboveBar +
+      " above your bar"
+    );
+  }
+
   // Feed order: newest day first; within a day, highest composite
   // first, then newest first. A significance filter leads with what
   // matters most that day, not with whatever happened latest: the
@@ -949,7 +975,10 @@
   // in the feed. Storage lives in app.js; this is only the parse.
 
   function parseViewState(raw) {
-    var empty = { mode: "list", eventId: null };
+    // Card view is the default (iteration 21, owner ruling): a
+    // reader with nothing stored starts in the deck. A stored
+    // choice, either way, is the reader's and stands.
+    var empty = { mode: "cards", eventId: null };
     if (!raw) return empty;
     var data;
     try {
@@ -1221,6 +1250,7 @@
     scoredInScope: scoredInScope,
     timeframeGate: timeframeGate,
     windowVolumeLine: windowVolumeLine,
+    windowFunnelLine: windowFunnelLine,
     statusWindowWord: statusWindowWord,
     windowStoryTotal: windowStoryTotal,
     completionLine: completionLine,

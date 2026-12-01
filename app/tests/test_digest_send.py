@@ -218,6 +218,26 @@ def test_plan_run_threshold_reader_still_waits_for_the_threshold():
     assert plans == []
 
 
+def test_background_wiring_reaches_the_template():
+    # Iteration 21's Pro digest background: the stored preference
+    # (user_preferences.digest_background, migration
+    # 2026-12-01-personalization.sql) is read by prefs_from_row and
+    # passed by render_email to the template's background input.
+    prefs = digest_send.prefs_from_row({
+        "user_id": "u1", "digest_background": "paper",
+    })
+    assert prefs.digest_background == "paper"
+    stories = [{
+        "id": "e1", "headline": "Big story", "consensus_summary": "Telling.",
+        "sources_differ": None, "domains": ["Geopolitics"], "composite": 7.0,
+        "source_count": 3, "links": [],
+    }]
+    _, html, _ = digest_send.render_email(prefs, stories, [], NOW)
+    assert "#f7f1e3" in html  # paper's background token
+    default = digest_send.prefs_from_row({"user_id": "u2"})
+    assert default.digest_background == "dusk"
+
+
 def test_render_email_subject_and_parts():
     prefs = UserPreferences(user_id="u1", noise_floor=5.5)
     stories = [{

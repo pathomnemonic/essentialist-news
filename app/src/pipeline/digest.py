@@ -52,6 +52,11 @@ class UserPreferences:
     # notice; a cleared story containing one surfaces in the
     # digest's updates, the way a followed topic does.
     watch_words: list[str] = field(default_factory=list)
+    # Digest background (iteration 21, Pro): the name of the email
+    # template's token set the reader chose ('dusk' default). The
+    # sender only carries it to render_digest_email, which falls
+    # back to Dusk for unknown names.
+    digest_background: str = "dusk"
 
 
 # The essentials length of a digest: the top stories only. The

@@ -26,15 +26,16 @@ CHECKS = [
            "filter-toggle", "Filters", "feed-updated",
            "filter-close", "filter-backdrop", 'name="sort"',
            "Everything so far",
-           "view-toggle", "subject-bar",
+           "view-reset", "view-cards", "view-list", "feed-funnel", "subject-bar",
            "data-menu-toggle", "site-menu", "dismiss-bar",
            'value="all"', "saved.html", "digest.html", "js/intro.js",
            "pro-subfilters", "account.html", 'data-pro-gate="domains"',
            'data-pro-gate="everything"', "filter-glyph",
            "part of the paid tier",
-           # The lead source bias control (iteration 15): its
-           # radios and the ratings module the page loads.
-           'name="bias"', "js/bias.js",
+           # The bias ratings module the page loads (the picker
+           # itself was removed in iteration 21; the pill rides
+           # the cards the module feeds).
+           "js/bias.js",
            # The first paint theme bootstrap and the deferred
            # library scripts (iteration 18).
            "First paint theme", 'js/config.js" defer']),
@@ -54,6 +55,7 @@ CHECKS = [
                         "data-intro-open", "digest.html",
                         "settings-account-line", "bars-list",
                         "export-week", "account.html", "scheme-list",
+                        "restore-dismissed", "dismissed-count", "view-tour-open",
                         'data-pro-gate="color-schemes"',
                         # The reader text size picker (iteration 15).
                         "text-size-list",
@@ -105,7 +107,9 @@ CHECKS = [
                          ".card-below-bar", '[data-text-size="large"]',
                          "--reader-scale",
                          ".breakdown-verdict", ".bias-outlets",
-                         ".bias-pop",
+                         ".bias-pop", ".lean-bar", ".view-icon-button",
+                         ".card-bottom-meta", "[data-scheme=\"white\"]",
+                         "[data-scheme=\"black\"]", ".sourcing-flag",
                          # The accessibility fixes (iteration 18):
                          # the deepened Ember accent and tag inks,
                          # and the below bar surface step down.
@@ -117,7 +121,7 @@ CHECKS = [
                        # accent token (iteration 18).
                        "#b04f2c"]),
     ("/js/filters.js", ["filterEvents", "filtersControlText", "funnelLine",
-                        "biasBand", "biasByEvent",
+                        "biasBand", "biasByEvent", "windowFunnelLine",
                         "completionRunLine", "subjectCriteria",
                         "parseViewState", "restoreView",
                         "initialDigestDomains", "digestDomainsError",
@@ -129,6 +133,8 @@ CHECKS = [
                         "sortEvents"]),
     ("/js/cards.js", ["eventCard", "formatRelative", "card-seen",
                                             "breakdownUrlFor", "openBiasPop", "pillColors",
+                      "attachDeckGestures", "continuationText", "openSourcesPop",
+                      "lean-bar", "notWellSourced",
                       "setCardExpanded", "summary_long",
                       "attachSwipe", "card-actions", "setSavedState",
                       "swipe-stamp", "score-tile", "scoreHeatClass",
@@ -184,9 +190,10 @@ CHECKS = [
     ("/js/stats.js", ["STATS_URL", "feed-stats", "scoreHistogram",
                       "candidates_eligible", "renderFunnelWalk"]),
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
-    ("/js/intro.js", ["Welcome", "significance score", "Swipe right",
+    ("/js/intro.js", ["Welcome", "significance score", "double tap saves",
+                      "Restore dismissed stories", "intro_autostart",
                       "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v25", "no-cache"]),
+    ("/sw.js", ["shell-v26", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

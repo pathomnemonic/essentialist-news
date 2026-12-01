@@ -62,11 +62,7 @@
       a.href = o.url;
       a.appendChild(el("span", "bias-outlet-name", o.outlet));
       a.appendChild(
-        el(
-          "span",
-          "bias-outlet-rating",
-          o.rating + (o.agreement === "Agreed" ? "" : " · " + o.agreement)
-        )
+        el("span", "bias-outlet-rating", o.rating)
       );
       li.appendChild(a);
       list.appendChild(li);
@@ -84,12 +80,22 @@
     verdict.appendChild(
       el("span", "breakdown-outlet", view.outlet)
     );
-    verdict.appendChild(
-      document.createTextNode(
-        " · " + view.rating + " · " + view.agreement
-      )
-    );
+    verdict.appendChild(document.createTextNode(" · " + view.rating));
     host.appendChild(verdict);
+    // The agreement, in plain words with its one line
+    // explanation (iteration 21, owner ruling): this page is
+    // the one public surface where agreement appears at all,
+    // and it never appears as the bare internal word.
+    var BL2 = window.BiasLogic;
+    if (BL2) {
+      var phrase = BL2.agreementPhrase(view.agreement);
+      if (phrase) host.appendChild(el("p", "breakdown-agreement", phrase + "."));
+      var note = BL2.agreementNote(
+        view.agreement,
+        view.raters.map(function (r) { return r.rating; })
+      );
+      if (note) host.appendChild(el("p", "breakdown-agreement-note", note));
+    }
     var meta = [];
     if (view.countryFrame) meta.push("Rated in the frame of " + view.countryFrame + ".");
     if (view.dateRated) {

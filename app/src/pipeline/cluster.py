@@ -3,8 +3,12 @@
 Two deterministic stages, no LLM, no embeddings:
 1. SimHash near-duplicate collapse — the same wire copy republished by
    several outlets becomes one item (its extra outlets are remembered).
-2. TF-IDF cosine single-linkage clustering over title + summary, restricted
-   to a time window, so a burst of coverage becomes one candidate event.
+2. TF-IDF cosine clustering over title + summary, restricted to a time
+   window, so a burst of coverage becomes one candidate event. Merging is
+   agglomerative with a coherence guard (see cluster_items): a pair at
+   the similarity threshold proposes a merge, but two groups merge only
+   when their mean cross similarity clears a floor, so one bridge item
+   cannot chain two unrelated events into a single story.
 
 On top of clustering sits reporting lineage: items in a cluster whose text
 is near-identical are the same wire copy lightly edited by each outlet, so
@@ -173,8 +177,25 @@ def cluster_items(
     threshold: float = config.CLUSTER_SIM_THRESHOLD,
     window_hours: float = config.CLUSTER_WINDOW_HOURS,
     reference: datetime | None = None,
+    coherence: float = config.CLUSTER_GROUP_COHERENCE,
 ) -> list[Cluster]:
-    """Single-linkage TF-IDF cosine clustering inside a time window."""
+    """Agglomerative TF-IDF cosine clustering inside a time window.
+
+    Candidate pairs are those at or above ``threshold`` inside the
+    window, visited strongest first. A pair proposes merging its two
+    groups; the merge happens only when the groups are coherent: the
+    mean similarity over every cross pair (pairs outside the window
+    count as 0) reaches ``coherence``. For two singletons the mean is
+    the pair's own similarity, so the pair rule is unchanged. What the
+    guard removes is transitivity: under single linkage, one bridge
+    item similar to two unrelated events merged all three into one
+    story (2026-12-01: Nvidia coverage, a Duterte trial, and a West
+    Virginia drug plea published as one event). A bridge is similar
+    to one member of each group and to almost nothing else in them,
+    so the cross mean stays under the floor and the weld is refused;
+    the bridge may still join whichever single group it is broadly
+    similar to, or stand alone.
+    """
     if not items:
         return []
     reference = reference or datetime.now(timezone.utc)
@@ -195,26 +216,46 @@ def cluster_items(
     sims = cosine_similarity(matrix)
 
     window = timedelta(hours=window_hours)
-    uf = _UnionFind(len(kept))
+    dts = [i.effective_dt(reference) for i in kept]
+
+    def within(a: int, b: int) -> bool:
+        return abs(dts[a] - dts[b]) <= window
+
+    pairs: list[tuple[float, int, int]] = []
     for a in range(len(kept)):
         for b in range(a + 1, len(kept)):
-            if sims[a][b] < threshold:
-                continue
-            ta = kept[a].effective_dt(reference)
-            tb = kept[b].effective_dt(reference)
-            if abs(ta - tb) <= window:
-                uf.union(a, b)
+            if sims[a][b] >= threshold and within(a, b):
+                pairs.append((float(sims[a][b]), a, b))
+    # Strongest links first, index order breaking ties: deterministic.
+    pairs.sort(key=lambda p: (-p[0], p[1], p[2]))
 
-    groups: dict[int, list[RawItem]] = {}
-    for idx, item in enumerate(kept):
-        groups.setdefault(uf.find(idx), []).append(item)
+    groups: list[list[int]] = [[idx] for idx in range(len(kept))]
+    group_of = list(range(len(kept)))
+    for _, a, b in pairs:
+        ga, gb = group_of[a], group_of[b]
+        if ga == gb:
+            continue
+        cross = [
+            float(sims[x][y]) if within(x, y) else 0.0
+            for x in groups[ga]
+            for y in groups[gb]
+        ]
+        if sum(cross) / len(cross) < coherence:
+            continue
+        for idx in groups[gb]:
+            group_of[idx] = ga
+        groups[ga].extend(groups[gb])
+        groups[gb] = []
 
     clusters: list[Cluster] = []
-    for group in groups.values():
+    for group in groups:
+        if not group:
+            continue
+        members = [kept[idx] for idx in group]
         collapsed: list[str] = []
-        for item in group:
+        for item in members:
             collapsed.extend(extra_sources.get(item.url, []))
-        clusters.append(Cluster(items=group, collapsed_sources=collapsed))
+        clusters.append(Cluster(items=members, collapsed_sources=collapsed))
     return clusters
 
 

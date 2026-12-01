@@ -22,6 +22,16 @@ DOMAINS = [
 
 # --- Funnel -----------------------------------------------------------------
 CLUSTER_SIM_THRESHOLD = 0.30      # TF-IDF cosine, title + summary
+# Group coherence floor: two groups merge only when the MEAN pairwise
+# similarity across the groups reaches this floor (pairs outside the
+# time window count as 0). Single linkage needed just one link at the
+# pair threshold, so a bridge item sharing vocabulary with two
+# unrelated events (a chip-smuggling guilty plea reads like both the
+# Nvidia story and a drug-case plea) welded them into one story —
+# the 2026-12-01 over-merge. The floor sits below the pair threshold
+# because a genuine member is rarely similar to every other member;
+# what it must not be is similar to only one.
+CLUSTER_GROUP_COHERENCE = 0.20
 CLUSTER_WINDOW_HOURS = 48         # only items within this window can cluster
 SIMHASH_NEAR_DUP_DISTANCE = 3     # Hamming distance <= this = same wire copy
 MIN_SOURCES_TO_SCORE = 2          # independent outlets required at the gate

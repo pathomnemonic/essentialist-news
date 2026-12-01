@@ -486,7 +486,7 @@
     pop.appendChild(el("h3", "bias-pop-title", entry.outlet));
     pop.appendChild(el(
       "p", "bias-pop-rating",
-      "Rated " + entry.rating + " · " + entry.agreement
+      "Rated " + entry.rating
     ));
     pop.appendChild(el(
       "p", "bias-pop-text",
@@ -494,18 +494,115 @@
         "this outlet independently, each working from an evidence pack " +
         "covering its ownership, funding and sponsorships, endorsement " +
         "history, and corrections practice. The published rating is " +
-        "the panel's middle rating; where reviewers disagreed by two " +
-        "steps or more, the outlet went back for a second round with " +
-        "shared evidence before anything was published."
+        "the panel's middle rating."
     ));
-    var agreement = bl.agreementText(entry.agreement);
-    if (agreement) pop.appendChild(el("p", "bias-pop-text", agreement));
     var url = bl.breakdownUrlFor(entry);
     if (url) {
       var link = el("a", "bias-pop-link", "The full breakdown");
       link.href = url;
       pop.appendChild(link);
     }
+    var close = el("button", "bias-pop-close", "Close");
+    close.type = "button";
+    close.addEventListener("click", closeBiasPop);
+    pop.appendChild(close);
+    overlay.appendChild(pop);
+    overlay.addEventListener("click", function (e) {
+      if (e.target === overlay) closeBiasPop();
+    });
+    document.body.appendChild(overlay);
+    biasPop = overlay;
+    document.addEventListener("keydown", biasPopKey);
+    close.focus();
+  }
+
+  // A small shared pop up for one plain explanation (the not
+  // well sourced flag uses it): a title, one paragraph, a close
+  // button, the bias pop up's shell and manners.
+  function openInfoPop(title, text) {
+    closeBiasPop();
+    var overlay = el("div", "bias-pop-overlay");
+    var pop = el("div", "bias-pop");
+    pop.setAttribute("role", "dialog");
+    pop.setAttribute("aria-modal", "true");
+    pop.setAttribute("aria-label", title);
+    pop.appendChild(el("h3", "bias-pop-title", title));
+    pop.appendChild(el("p", "bias-pop-text", text));
+    var close = el("button", "bias-pop-close", "Close");
+    close.type = "button";
+    close.addEventListener("click", closeBiasPop);
+    pop.appendChild(close);
+    overlay.appendChild(pop);
+    overlay.addEventListener("click", function (e) {
+      if (e.target === overlay) closeBiasPop();
+    });
+    document.body.appendChild(overlay);
+    biasPop = overlay;
+    document.addEventListener("keydown", biasPopKey);
+    close.focus();
+  }
+
+  // The Sources pop up (iteration 21, owner ruling): every
+  // source of the story in one place, in a modal that scrolls
+  // internally and closes cleanly, from either view. Each source
+  // shows its name (the link), its own headline where it adds
+  // something, its earned labels, and, where the panel rated it,
+  // its lean colored pill, tappable through to its Why this
+  // rating page. No agreement wording anywhere (owner ruling:
+  // agreement lives only on the Why page).
+  function openSourcesPop(ev, biasIndex) {
+    closeBiasPop();
+    var bl = BL();
+    var overlay = el("div", "bias-pop-overlay");
+    var pop = el("div", "bias-pop sources-pop");
+    pop.setAttribute("role", "dialog");
+    pop.setAttribute("aria-modal", "true");
+    pop.setAttribute("aria-label", "Sources for this story");
+    pop.appendChild(el("h3", "bias-pop-title", "Sources"));
+    var coverage = coverageBlock(ev, biasIndex);
+    if (coverage) pop.appendChild(coverage);
+    var list = el("ul", "source-list sources-pop-list");
+    sourceEntries(ev).forEach(function (link) {
+      var li = el("li");
+      var a = el("a", null, link.source);
+      a.href = link.url;
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      li.appendChild(a);
+      linkLabels(link).forEach(function (label) {
+        li.appendChild(el("span", "source-badge", label));
+      });
+      if (
+        link.title &&
+        link.title !== link.source &&
+        link.title !== ev.headline
+      ) {
+        li.appendChild(el("span", "source-headline", link.title));
+      }
+      var entry =
+        biasIndex && bl ? bl.ratingFor(biasIndex, link.source) : null;
+      if (entry) {
+        var colors = bl.pillColors(entry.position);
+        var url = bl.breakdownUrlFor(entry);
+        var pill = el(
+          url ? "a" : "span",
+          "bias-pill source-pill",
+          entry.outlet
+        );
+        pill.style.background = colors.background;
+        pill.style.color = colors.color;
+        if (url) {
+          pill.href = url;
+          pill.setAttribute(
+            "aria-label",
+            "Why this rating? " + entry.outlet + ": " + entry.rating
+          );
+        }
+        li.appendChild(pill);
+      }
+      list.appendChild(li);
+    });
+    pop.appendChild(list);
     var close = el("button", "bias-pop-close", "Close");
     close.type = "button";
     close.addEventListener("click", closeBiasPop);
@@ -547,18 +644,81 @@
     }
   }
 
-  // The longer version of the story: the pipeline's summary_long,
-  // a fuller consensus telling of several sentences, carried in
-  // the expanded state under its own quiet heading (iteration 11,
-  // owner ruling). An event without one simply has no block; the
-  // blurb on the face is the whole telling.
+  // The longer version of the story, continued (iteration 21,
+  // owner ruling): the preview on the face is the opening of the
+  // pipeline's summary_long, and the expansion used to start the
+  // story over from the beginning, so the reader had to hunt for
+  // where the new text started. The expansion now carries only
+  // the continuation: the part of summary_long past the preview,
+  // with no sentence appearing twice. The split is a pure
+  // builder: an exact prefix match wins first; failing that,
+  // leading sentences that already appear in the preview are
+  // dropped one by one. When nothing is left, there is no block.
+  function continuationText(preview, full) {
+    if (typeof full !== "string" || !full.trim()) return "";
+    if (typeof preview !== "string" || !preview.trim()) return full.trim();
+    var norm = function (s) {
+      return s.replace(/\s+/g, " ").trim();
+    };
+    var p = norm(preview);
+    var f = norm(full);
+    if (f.indexOf(p) === 0) return f.slice(p.length).trim();
+    var sentences = f.match(/[^.!?]+[.!?]+["']?|\S[^.!?]*$/g) || [f];
+    var i = 0;
+    while (
+      i < sentences.length &&
+      p.indexOf(norm(sentences[i])) !== -1
+    ) {
+      i++;
+    }
+    return sentences
+      .slice(i)
+      .map(function (s) {
+        return s.trim();
+      })
+      .join(" ")
+      .trim();
+  }
+
   function extendedBlock(ev) {
-    var text = ev.summary_long;
-    if (typeof text !== "string" || !text.trim()) return null;
+    var text = continuationText(ev.consensus_summary, ev.summary_long);
+    if (!text) return null;
     var wrap = el("div", "extended");
     wrap.appendChild(el("h3", "extended-title", "More of the story"));
     wrap.appendChild(el("p", "extended-text", text));
     return wrap;
+  }
+
+  // Whether the story is NOT well sourced, from the signals the
+  // scoring already records (iteration 21, owner ruling): a
+  // single source story, or one backed by fewer than three
+  // independent reports (lineage_count, the same count the old
+  // Well sourced line was built from). Well sourced stories
+  // carry no mark at all; an unknown count claims nothing.
+  function notWellSourced(ev) {
+    if (ev.single_source) return true;
+    return ev.lineage_count != null && ev.lineage_count < 3;
+  }
+
+  function sourcingNote(ev) {
+    var parts = [];
+    if (ev.single_source) {
+      parts.push("This story rests on a single source so far.");
+    }
+    if (ev.lineage_count != null && ev.lineage_count < 3) {
+      parts.push(
+        "It is backed by " + ev.lineage_count +
+          (ev.lineage_count === 1
+            ? " independent report"
+            : " independent reports") +
+          "; a story counts as well sourced here at three or more."
+      );
+    }
+    parts.push(
+      "Everything in the feed cleared the same bar; this mark " +
+        "only says the reporting behind this one is still thin."
+    );
+    return parts.join(" ");
   }
 
   // The quiet trust line under the score, in two tiers. The card face
@@ -573,8 +733,10 @@
     if (ev.single_source) parts.push("Single source");
     if (ev.early_developing) parts.push("Still developing");
     if (parts.length) return parts.join(" · ");
-    if (ev.lineage_count != null && ev.lineage_count >= 3)
-      return "Well sourced";
+    // No "Well sourced" line (iteration 21, owner ruling):
+    // everything that clears the filter is expected to be well
+    // sourced, so saying so is noise. The exception is flagged
+    // instead, by the mark in the card's top row (notWellSourced).
     return null;
   }
 
@@ -981,15 +1143,131 @@
       }
     }
 
+    // A pointercancel is the browser taking the gesture back,
+    // most often to scroll the page (iteration 21, owner found
+    // defect): it must cancel the swipe, never complete it. It
+    // was wired to onUp, so a diagonal scroll that the browser
+    // claimed mid drag could land past the dismiss threshold and
+    // dismiss a story the reader had only viewed; the dismissal
+    // persisted, so the story was simply gone on the next visit.
+    // Cancel clears the gesture and fires nothing.
+    function onCancel() {
+      startX = null;
+      dragging = false;
+      dx = 0;
+      clearGesture();
+    }
+
     node.addEventListener("pointerdown", onDown);
     node.addEventListener("pointermove", onMove);
     node.addEventListener("pointerup", onUp);
-    node.addEventListener("pointercancel", onUp);
+    node.addEventListener("pointercancel", onCancel);
     return function () {
       node.removeEventListener("pointerdown", onDown);
       node.removeEventListener("pointermove", onMove);
       node.removeEventListener("pointerup", onUp);
-      node.removeEventListener("pointercancel", onUp);
+      node.removeEventListener("pointercancel", onCancel);
+    };
+  }
+
+  // The card view's gesture model (iteration 21, owner ruling,
+  // replacing the shared swipe model there): sideways moves
+  // between stories and nothing else; a double tap saves or
+  // unsaves; swipe down dismisses; swipe up expands or
+  // collapses. The four never overlap: direction is decided by
+  // the dominant axis past a threshold, a tap is a press with
+  // almost no travel, and a cancelled gesture fires nothing.
+  // While the card is expanded, vertical drags scroll the
+  // card's own content instead (the feed reports the state
+  // through isExpanded), so reading a long story never
+  // dismisses it. The card carries touch-action: none (the
+  // stylesheet), so these handlers see the whole gesture.
+  function attachDeckGestures(node, handlers) {
+    if (!node || !handlers || !node.addEventListener) return function () {};
+    var startX = null;
+    var startY = null;
+    var lastY = null;
+    var lastTapAt = 0;
+
+    function interactive(target) {
+      var n = target;
+      while (n && n !== node) {
+        var tag = n.tagName;
+        if (
+          tag === "A" || tag === "BUTTON" || tag === "INPUT" ||
+          tag === "SELECT" || tag === "TEXTAREA" || tag === "SUMMARY" ||
+          tag === "LABEL"
+        )
+          return true;
+        n = n.parentNode;
+      }
+      return false;
+    }
+
+    function onDown(e) {
+      if (e.button != null && e.button !== 0) return;
+      if (interactive(e.target)) return;
+      startX = e.clientX;
+      startY = e.clientY;
+      lastY = e.clientY;
+    }
+
+    function onMove(e) {
+      if (startX == null) return;
+      if (
+        handlers.isExpanded &&
+        handlers.isExpanded() &&
+        Math.abs(e.clientY - startY) > Math.abs(e.clientX - startX)
+      ) {
+        node.scrollTop -= e.clientY - lastY;
+      }
+      lastY = e.clientY;
+    }
+
+    function onUp(e) {
+      if (startX == null) return;
+      var dx = e.clientX - startX;
+      var dy = e.clientY - startY;
+      startX = null;
+      var adx = Math.abs(dx);
+      var ady = Math.abs(dy);
+      if (adx < 12 && ady < 12) {
+        var now = Date.now();
+        if (now - lastTapAt < 320) {
+          lastTapAt = 0;
+          if (handlers.onDoubleTap) handlers.onDoubleTap();
+        } else {
+          lastTapAt = now;
+        }
+        return;
+      }
+      if (adx >= 60 && adx > ady * 1.3) {
+        if (handlers.onNav) handlers.onNav(dx < 0 ? 1 : -1);
+        return;
+      }
+      if (ady >= 60 && ady > adx * 1.3) {
+        if (handlers.isExpanded && handlers.isExpanded()) return;
+        if (dy < 0) {
+          if (handlers.onToggleExpand) handlers.onToggleExpand();
+        } else if (handlers.onDismiss) {
+          handlers.onDismiss();
+        }
+      }
+    }
+
+    function onCancel() {
+      startX = null;
+    }
+
+    node.addEventListener("pointerdown", onDown);
+    node.addEventListener("pointermove", onMove);
+    node.addEventListener("pointerup", onUp);
+    node.addEventListener("pointercancel", onCancel);
+    return function () {
+      node.removeEventListener("pointerdown", onDown);
+      node.removeEventListener("pointermove", onMove);
+      node.removeEventListener("pointerup", onUp);
+      node.removeEventListener("pointercancel", onCancel);
     };
   }
 
@@ -1060,6 +1338,26 @@
       "Significance score " + ev.composite.toFixed(1) + " of 10"
     );
     meta.appendChild(tile);
+    // The not well sourced flag (iteration 21, owner ruling):
+    // only the exception is marked, an exclamation in the top
+    // row; tapping it explains plainly. Well sourced stories
+    // show nothing here.
+    if (notWellSourced(ev)) {
+      var flag = el("button", "sourcing-flag", "!");
+      flag.type = "button";
+      flag.setAttribute(
+        "aria-label",
+        "Not well sourced. What this means"
+      );
+      flag.title = "Not well sourced";
+      (function (event_) {
+        flag.addEventListener("click", function (e) {
+          e.stopPropagation();
+          openInfoPop("Not well sourced", sourcingNote(event_));
+        });
+      })(ev);
+      meta.appendChild(flag);
+    }
     card.appendChild(meta);
 
     // The lead outlet's pill is built after the summary, below.
@@ -1087,38 +1385,9 @@
     // matters and how it was assessed, then the supporting evidence.
     card.appendChild(el("p", "summary", ev.consensus_summary));
 
-    // The lead outlet's pill (iteration 21, owner ruling, replacing
-    // the iteration 15 face line and the Filters bias picker):
-    // under the story, a small pill naming the outlet whose
-    // reporting leads this story, colored by that outlet's panel
-    // rating, blue to red at the rating's intensity, so the lean
-    // reads at a glance. Tapping it opens the rating pop up.
-    // Built only when the caller passes a ratings index and the
-    // lead outlet is rated; an unrated lead outlet gets no pill
-    // and no placeholder.
-    var blFace = BL();
-    if (blFace && opts.biasIndex) {
-      var pillEntry = blFace.primaryRating(opts.biasIndex, ev);
-      if (pillEntry) {
-        var pillColors = blFace.pillColors(pillEntry.position);
-        var pill = el("button", "bias-pill", pillEntry.outlet);
-        pill.type = "button";
-        pill.style.background = pillColors.background;
-        pill.style.color = pillColors.color;
-        pill.setAttribute(
-          "aria-label",
-          pillEntry.outlet + ", rated " + pillEntry.rating +
-            ". How this rating was reached"
-        );
-        (function (entry) {
-          pill.addEventListener("click", function (event) {
-            event.stopPropagation();
-            openBiasPop(entry);
-          });
-        })(pillEntry);
-        card.appendChild(pill);
-      }
-    }
+    // The story's lean spectrum rides at the bottom of the card
+    // (built at the end of this function, after the expansion
+    // region, so it is the last thing on the card in every form).
 
     // The assessment block: the significance line and the trust
     // and arc line, grouped as one quieter unit. Since iteration
@@ -1132,22 +1401,12 @@
     // full explanation lives in the why this score section.
     var metaText = metaLineText(ev, opts.arcStatus);
     function buildAssess() {
+      // The repeated score line is gone (iteration 21, owner
+      // ruling): the score tile in the card's top row already
+      // carries the number, and the expansion no longer restates
+      // it as "Significance 7.0 of 10". The assessment block
+      // keeps the caution and arc line only.
       var assess = el("div", "card-assess");
-      var scoreLine = el("p", "score-line");
-      var mark = el("span", "score-mark");
-      mark.setAttribute("role", "img");
-      mark.setAttribute(
-        "aria-label",
-        "Significance score " + ev.composite.toFixed(1) + " of 10"
-      );
-      var dot = el("span", "score-dot");
-      dot.setAttribute("aria-hidden", "true");
-      mark.appendChild(dot);
-      mark.appendChild(el("span", "score-word", "Significance"));
-      mark.appendChild(el("span", "score-num", ev.composite.toFixed(1)));
-      mark.appendChild(el("span", "score-of", "of 10"));
-      scoreLine.appendChild(mark);
-      assess.appendChild(scoreLine);
       if (metaText) assess.appendChild(el("p", "meta-line", metaText));
       return assess;
     }
@@ -1165,11 +1424,10 @@
       parent.appendChild(scoreBreakdown(ev));
       var differ = differBlock(ev);
       if (differ) parent.appendChild(differ);
-      parent.appendChild(
-        stageSources
-          ? sourcesList(ev, opts.biasIndex)
-          : sourcesBlock(ev, opts.biasIndex)
-      );
+      // The inline sources list is gone (iteration 21, owner
+      // ruling): sources live behind the card's Sources button,
+      // in a pop up that lists them all in one place. Nothing
+      // scrolls a long list inside a card any more.
       if (opts.onSave || opts.onDismiss)
         parent.appendChild(actionsRow(ev, opts));
       if (ev.story_arc_id && opts.onArcClick) {
@@ -1182,12 +1440,66 @@
       }
     }
 
+    // The card's foot (iteration 21, owner ruling): the lean
+    // spectrum of the story's rated sources, always visible at
+    // the bottom of the card, and the Sources button beside it.
+    // The spectrum is the at a glance bias read: the rated
+    // sources' Left, Center, and Right shares as one bar, the
+    // counts stated in words. Tapping either opens the Sources
+    // pop up with every source and its pill. No rated sources,
+    // no spectrum; the button still stands.
+    function buildCardFoot() {
+      var foot = el("div", "card-foot");
+      var bl = BL();
+      if (bl && opts.biasIndex) {
+        var names = sourceEntries(ev).map(function (link) {
+          return link.source;
+        });
+        var cov = bl.coverage(opts.biasIndex, names);
+        if (cov) {
+          var lean = el("button", "lean-bar");
+          lean.type = "button";
+          lean.setAttribute(
+            "aria-label",
+            "Story sources by lean: " + bl.coverageText(cov) +
+              ". Open the sources"
+          );
+          var track = el("span", "coverage-bar lean-track");
+          track.setAttribute("aria-hidden", "true");
+          ["left", "center", "right"].forEach(function (band) {
+            if (!cov.counts[band]) return;
+            var seg = el("span", "coverage-seg coverage-" + band);
+            seg.style.width = cov.shares[band] * 100 + "%";
+            track.appendChild(seg);
+          });
+          lean.appendChild(track);
+          lean.appendChild(
+            el("span", "lean-text", bl.coverageText(cov))
+          );
+          lean.addEventListener("click", function (e) {
+            e.stopPropagation();
+            openSourcesPop(ev, opts.biasIndex);
+          });
+          foot.appendChild(lean);
+        }
+      }
+      var sourcesBtn = el("button", "sources-button", "Sources");
+      sourcesBtn.type = "button";
+      sourcesBtn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        openSourcesPop(ev, opts.biasIndex);
+      });
+      foot.appendChild(sourcesBtn);
+      return foot;
+    }
+
     if (full) {
       // The full form (the archive, the Saved view): everything
       // on the card, in the settled order. No expand control; it
       // is all here.
       card.appendChild(buildAssess());
       appendRest(card, false);
+      card.appendChild(buildCardFoot());
       return card;
     }
 
@@ -1214,22 +1526,31 @@
     region.appendChild(buildAssess());
     appendRest(region, stage);
     card.appendChild(region);
-    var expandBtn = el("button", "card-expand");
-    expandBtn.type = "button";
-    expandBtn.setAttribute("aria-expanded", "false");
-    expandBtn.setAttribute("aria-label", "Show the full story");
-    var chevron = el("span", "expand-chevron");
-    chevron.setAttribute("aria-hidden", "true");
-    chevron.innerHTML = EXPAND_CHEVRON_SVG;
-    expandBtn.appendChild(chevron);
-    expandBtn.appendChild(el("span", "expand-word", "More"));
     function toggleExpand() {
       var nowOpen = setCardExpanded(card, region.hidden === true);
       if (opts.onToggleExpand) opts.onToggleExpand(card, nowOpen);
     }
-    expandBtn.addEventListener("click", toggleExpand);
-    card.appendChild(expandBtn);
-    attachFaceTap(card, toggleExpand);
+    if (stage) {
+      // Card view has no More button (iteration 21, owner
+      // ruling): expansion is the swipe up gesture, wired by the
+      // feed's deck gestures through setCardExpanded. The toggle
+      // still rides the card for that wiring.
+      card._toggleExpand = toggleExpand;
+    } else {
+      var expandBtn = el("button", "card-expand");
+      expandBtn.type = "button";
+      expandBtn.setAttribute("aria-expanded", "false");
+      expandBtn.setAttribute("aria-label", "Show the full story");
+      var chevron = el("span", "expand-chevron");
+      chevron.setAttribute("aria-hidden", "true");
+      chevron.innerHTML = EXPAND_CHEVRON_SVG;
+      expandBtn.appendChild(chevron);
+      expandBtn.appendChild(el("span", "expand-word", "More"));
+      expandBtn.addEventListener("click", toggleExpand);
+      card.appendChild(expandBtn);
+      attachFaceTap(card, toggleExpand);
+    }
+    card.appendChild(buildCardFoot());
     return card;
   }
 
@@ -1352,8 +1673,14 @@
     flashStamp: flashStamp,
     setSavedState: setSavedState,
     attachSwipe: attachSwipe,
+    attachDeckGestures: attachDeckGestures,
     SWIPE_THRESHOLD: SWIPE_THRESHOLD,
     extendedBlock: extendedBlock,
+    continuationText: continuationText,
+    notWellSourced: notWellSourced,
+    sourcingNote: sourcingNote,
+    openSourcesPop: openSourcesPop,
+    openInfoPop: openInfoPop,
     FACE_SOURCE_NAMES: FACE_SOURCE_NAMES,
     linkLabels: linkLabels,
     arcStatusText: arcStatusText,

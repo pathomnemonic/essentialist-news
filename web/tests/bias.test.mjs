@@ -123,10 +123,10 @@ test("faceBiasText names the outlet, the word, and the agreement", () => {
   assert.equal(B.faceBiasText(null), null);
 });
 
-test("sourceBiasLabel adds the agreement only where it is not Agreed", () => {
+test("sourceBiasLabel is the rating word alone, never the agreement", () => {
   const index = B.buildIndex(RATINGS);
   assert.equal(B.sourceBiasLabel(B.ratingFor(index, "Reuters")), "Center");
-  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "NPR")), "Lean Left · Near");
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "NPR")), "Lean Left");
   assert.equal(B.sourceBiasLabel(null), null);
 });
 
@@ -278,7 +278,14 @@ test("pillColors: blue to red at the rating's intensity, gray at center", () => 
   const slight = B.pillColors(-1);
   assert.ok(slight.background.includes("217"), slight.background);
   assert.equal(slight.color, "#1c2b3a");
-  assert.equal(B.agreementText("Agreed").includes("same step"), true);
-  assert.equal(B.agreementText("Split").includes("second round"), true);
-  assert.equal(B.agreementText("bogus"), "");
+  // Agreement reads in plain words, for the Why page only.
+  assert.equal(B.agreementPhrase("Agreed"), "The raters agreed");
+  assert.equal(B.agreementPhrase("Near"), "The raters nearly agreed");
+  assert.equal(B.agreementPhrase("Split"), "The raters disagreed");
+  assert.equal(B.agreementPhrase("bogus"), "");
+  assert.ok(B.agreementNote("Near", []).includes("within one step"));
+  assert.ok(
+    B.agreementNote("Split", ["Slight Right", "Slight Left", "Center"])
+      .includes("from Slight Left to Slight Right"));
+  assert.equal(B.agreementNote("bogus", []), "");
 });

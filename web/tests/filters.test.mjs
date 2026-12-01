@@ -535,7 +535,7 @@ test("isFirstVisit reads the stored seen state", () => {
   assert.equal(Filters.isFirstVisit(null), true);
 });
 
-test("trust line shows flags, else a conclusion, else nothing", () => {
+test("trust line shows flags, else nothing (no Well sourced line)", () => {
   const base = {
     single_source: false, early_developing: false,
     lineage_count: 2, outlet_count: 2, source_count: 2,
@@ -556,11 +556,17 @@ test("trust line shows flags, else a conclusion, else nothing", () => {
   assert.equal(
     Cards.trustLineText({ ...base, early_developing: true, lineage_count: 5 }),
     "Still developing");
-  // No flags: the conclusion appears at three or more lineages.
+  // No flags: no conclusion at any lineage (iteration 21: the
+  // Well sourced line is gone; the exception is flagged by the
+  // top row mark instead, pinned below).
+  assert.equal(Cards.trustLineText({ ...base, lineage_count: 3 }), null);
+  assert.equal(Cards.trustLineText({ ...base, lineage_count: 7 }), null);
+  assert.equal(Cards.notWellSourced({ ...base, lineage_count: 2 }), true);
+  assert.equal(Cards.notWellSourced({ ...base, lineage_count: 3 }), false);
+  assert.equal(Cards.notWellSourced({ ...base, lineage_count: null }), false);
   assert.equal(
-    Cards.trustLineText({ ...base, lineage_count: 3 }), "Well sourced");
-  assert.equal(
-    Cards.trustLineText({ ...base, lineage_count: 7 }), "Well sourced");
+    Cards.notWellSourced({ ...base, single_source: true, lineage_count: 9 }),
+    true);
   // No flags and unremarkable sourcing: the face carries nothing.
   assert.equal(Cards.trustLineText({ ...base, lineage_count: 2 }), null);
   assert.equal(Cards.trustLineText({ ...base, lineage_count: 1 }), null);
@@ -692,13 +698,14 @@ test("meta line merges trust and arc status on one row, trust first", () => {
     single_source: false, early_developing: false,
     lineage_count: 2, outlet_count: 2, source_count: 2,
   };
-  // Both present: one line, trust then arc.
+  // Both present: one line, trust then arc. With no caution the
+  // arc stands alone (no Well sourced conclusion, iteration 21).
   assert.equal(
     Cards.metaLineText({ ...base, lineage_count: 4 }, "resolved"),
-    "Well sourced · Arc resolved");
+    "Arc resolved");
   assert.equal(
     Cards.metaLineText({ ...base, lineage_count: 4 }, "stalled"),
-    "Well sourced · Story gone quiet");
+    "Story gone quiet");
   // A caution leads the line when an arc status follows it.
   assert.equal(
     Cards.metaLineText(
@@ -711,7 +718,7 @@ test("meta line merges trust and arc status on one row, trust first", () => {
     "Single source · Still developing · Story gone quiet");
   // Only one present: it renders alone.
   assert.equal(
-    Cards.metaLineText({ ...base, lineage_count: 4 }, null), "Well sourced");
+    Cards.metaLineText({ ...base, lineage_count: 4 }, null), null);
   assert.equal(
     Cards.metaLineText({ ...base, lineage_count: 2 }, "resolved"),
     "Arc resolved");
@@ -1021,7 +1028,7 @@ test("card order: the lean face, then the expand region with the rest", () => {
     assert.deepEqual(
       card.children.map((n) => n.className),
       ["card-meta", "card-headline", "summary", "card-more",
-       "card-expand"]);
+       "card-expand", "card-foot"]);
     // The top line: the subject tile (carrying its color
     // family), the age, and the score tile carrying just the
     // number, colored by its heat.
@@ -1036,26 +1043,23 @@ test("card order: the lean face, then the expand region with the rest", () => {
     assert.equal(card.children[1].children[0].textContent, "A headline");
     assert.equal(card.children[2].textContent, "A summary.");
     // The region starts closed, and carries the rest in the
-    // card's settled order: the assessment block (the score
-    // sentence and the trust and arc line), the scoring
-    // disclosure, the differ block, the sources.
+    // card's settled order: the assessment block (cautions and
+    // arc only; the repeated score sentence is gone, iteration
+    // 21), the scoring disclosure, the differ block. Sources
+    // are not inline any more: they live behind the foot's
+    // Sources button, in the pop up.
     const region = card.children[3];
     assert.equal(region.hidden, true);
     assert.deepEqual(
       region.children.map((n) => n.className),
-      ["card-assess", "why-score", "differ", "sources"]);
+      ["card-assess", "why-score", "differ"]);
     const assess = region.children[0];
-    assert.deepEqual(
-      assess.children.map((n) => n.className),
-      ["score-line", "meta-line"]);
-    assert.equal(assess.children[1].textContent, "Well sourced");
-    // Three outlets, two named on the sources face: the expansion
-    // control carries the singular form in the built card.
-    const sources = region.children[3];
-    const compact = sources.children.find(
-      (n) => n.className === "sources-compact");
-    const button = compact.children.find((n) => n.tagName === "BUTTON");
-    assert.equal(button.textContent, "Show 1 more source");
+    assert.deepEqual(assess.children.map((n) => n.className), []);
+    const foot = card.children[5];
+    assert.equal(foot.className, "card-foot");
+    assert.ok(
+      foot.children.some((n) => n.className === "sources-button"),
+      "the foot carries the Sources button");
     // The expand control starts closed, and setCardExpanded moves
     // the region, the state, and the More line's word together
     // (iteration 14: the control is a chevron and a word, More
@@ -1080,11 +1084,9 @@ test("card order: the lean face, then the expand region with the rest", () => {
     assert.deepEqual(
       full.children.map((n) => n.className),
       ["card-meta", "card-headline", "summary", "card-assess",
-       "why-score", "differ", "sources"]);
+       "why-score", "differ", "card-foot"]);
     assert.deepEqual(
-      full.children[3].children.map((n) => n.className),
-      ["score-line", "meta-line"]);
-    assert.equal(full.children[3].children[1].textContent, "Well sourced");
+      full.children[3].children.map((n) => n.className), []);
   } finally {
     delete globalThis.document;
   }
@@ -1129,7 +1131,7 @@ test("the longer version rides in the expanded set, under its heading", () => {
     assert.deepEqual(
       full.children.map((n) => n.className),
       ["card-meta", "card-headline", "summary", "card-assess",
-       "extended", "why-score", "sources"]);
+       "extended", "why-score", "card-foot"]);
     // An event without one has no block, in either form.
     const bare = { ...event, summary_long: null };
     assert.equal(Cards.extendedBlock(bare), null);
@@ -1522,10 +1524,15 @@ test("the subject view's note names an excluded subject, else is silent", () => 
 });
 
 test("view state parses tolerantly and the deck math holds its ends", () => {
+  // Nothing stored: card view is the default (iteration 21,
+  // owner ruling). A stored choice stands either way.
   assert.deepEqual(Filters.parseViewState(null),
-    { mode: "list", eventId: null });
+    { mode: "cards", eventId: null });
   assert.deepEqual(Filters.parseViewState("not json"),
-    { mode: "list", eventId: null });
+    { mode: "cards", eventId: null });
+  assert.deepEqual(
+    Filters.parseViewState('{"mode": "list", "eventId": "e1"}'),
+    { mode: "list", eventId: "e1" });
   assert.deepEqual(
     Filters.parseViewState('{"mode": "cards", "eventId": "e1"}'),
     { mode: "cards", eventId: "e1" });
@@ -1985,18 +1992,20 @@ test("the stage card: the same three thing face, the full list in its expansion"
     };
     const card = Cards.eventCard(event, { stage: true, now: NOW });
     assert.ok(card.className.includes("card-stage"));
+    // No More button in card view (iteration 21): expansion is
+    // the swipe up gesture. Sources are not inline either; the
+    // foot's Sources button opens the pop up.
     assert.deepEqual(
       card.children.map((n) => n.className),
-      ["card-meta", "card-headline", "summary", "card-more", "card-expand"]);
+      ["card-meta", "card-headline", "summary", "card-more", "card-foot"]);
     const region = card.children[3];
     assert.equal(region.children[0].className, "card-assess");
-    const sources = findByClass(region, "sources");
-    assert.ok(sources, "the expansion carries the sources");
-    assert.equal(findByClass(sources, "sources-compact"), null,
-      "no compact line in the stage expansion");
-    const list = findByClass(sources, "source-list");
-    assert.ok(list && !list.hidden, "the full list stands open");
-    assert.equal(list.children.length, 3);
+    assert.equal(findByClass(region, "sources"), null,
+      "no inline sources in the stage expansion");
+    assert.equal(findByClass(card, "card-expand"), null,
+      "no More button on the stage card");
+    assert.ok(findByClass(card, "sources-button"),
+      "the foot carries the Sources button");
     // The face's tile carries its heat class.
     const tile = findByClass(card, "score-tile");
     assert.ok(tile.className.includes("heat-orange"));
@@ -2149,4 +2158,65 @@ test("the bias band scopes the matcher and the below bar count", () => {
   assert.deepEqual(
     Filters.filterEvents(events, subject).map((e) => e.id),
     ["lead-left"]);
+});
+
+test("continuation: the expansion never repeats the preview (iteration 21)", () => {
+  // Exact prefix: only what follows the preview remains.
+  assert.equal(
+    Cards.continuationText(
+      "First sentence. Second one.",
+      "First sentence. Second one. Third arrives. And a fourth."),
+    "Third arrives. And a fourth.");
+  // Sentence overlap without an exact prefix: the shared
+  // leading sentences drop, the rest stands.
+  assert.equal(
+    Cards.continuationText(
+      "First sentence.",
+      "First sentence. Then the new part."),
+    "Then the new part.");
+  // Nothing new: no block at all.
+  assert.equal(
+    Cards.continuationText("Only this.", "Only this."), "");
+  assert.equal(Cards.continuationText("P.", ""), "");
+  assert.equal(Cards.continuationText("", "Full text."), "Full text.");
+});
+
+test("viewing never dismisses: seen round trip keeps the story (iteration 21)", () => {
+  // The owner's scenario, at the logic layer the feed runs on:
+  // a story is viewed (marked seen), the reader navigates away
+  // (both stores persist), and returns (both stores reparse).
+  // The story must still be in the feed: seen is not dismissed,
+  // and the split only moves it to the Earlier group.
+  const evs = SAMPLE;
+  const target = evs[0];
+  let seen = Filters.parseSeenState(null);
+  seen = { ...seen, ids: Filters.mergeSeenIds(seen.ids, [target.id]) };
+  const seenRaw = JSON.stringify(seen);
+  const dismissedRaw = JSON.stringify(
+    Filters.parseDismissed(localStorageLike(null)));
+  function localStorageLike(v) { return v; }
+  const seenBack = Filters.parseSeenState(seenRaw);
+  const dismissedBack = Filters.parseDismissed(dismissedRaw);
+  assert.ok(seenBack.ids.includes(target.id), "the view was recorded");
+  assert.ok(!dismissedBack.includes(target.id), "viewing is not dismissing");
+  const groups = Filters.partitionBySeen(evs, seenBack.ids);
+  const everywhere = [...groups.fresh, ...groups.earlier];
+  assert.ok(
+    everywhere.some((e) => e.id === target.id),
+    "the story is still in the feed after the return");
+  assert.ok(groups.earlier.some((e) => e.id === target.id));
+  // And restoring dismissed stories is a plain clearing of the
+  // dismissed store: parse of the cleared store is empty.
+  assert.deepEqual(Filters.parseDismissed("[]"), []);
+});
+
+test("window funnel line: real stages or nothing (iteration 21)", () => {
+  assert.equal(
+    Filters.windowFunnelLine(10500, 39, 14),
+    "10,500 stories analyzed · 39 earned a score · 14 above your bar");
+  assert.equal(
+    Filters.windowFunnelLine(1, 1, 1),
+    "1 story analyzed · 1 earned a score · 1 above your bar");
+  assert.equal(Filters.windowFunnelLine(null, 39, 14), null);
+  assert.equal(Filters.windowFunnelLine(10500, undefined, 14), null);
 });

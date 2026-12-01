@@ -169,6 +169,7 @@ def prefs_from_row(row: dict) -> UserPreferences:
         digest_length=row.get("digest_length") or "essentials",
         digest_format=row.get("digest_format") or "list",
         watch_words=list(row.get("watch_words") or []),
+        digest_background=row.get("digest_background") or "dusk",
     )
 
 
@@ -246,6 +247,7 @@ def render_email(
         updates=updates_for_hits(hits),
         grouped=prefs.digest_format == "grouped",
         closest=closest or [],
+        background=prefs.digest_background,
     )
 
 
