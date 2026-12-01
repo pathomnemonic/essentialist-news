@@ -1,0 +1,57 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-09",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-04",
+   "headline": "Phase II results show Alzheimer's antibody slows decline by a third",
+   "consensus_summary": "A Phase II trial of a second-generation Alzheimer's antibody reported a 34 percent slowing of cognitive decline over 18 months, with a side effect profile the investigators described as manageable.",
+   "sources_differ": null,
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5,
+   "pre_score": 5.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "STAT",
+    "Nature"
+   ],
+   "links": [
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/alz-phase2-stat",
+     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
+     "tier": 2
+    },
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/alz-phase2-nature",
+     "title": "Phase II results show Alzheimer's antibody slows decline by a third",
+     "tier": 1
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/alz-phase2-stat",
+   "story_arc_id": "arc-alzheimers-trial",
+   "score_history": [
+    {
+     "at": "2026-11-09T23:00:00Z",
+     "scale": 6.0,
+     "permanence": 5.0,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-11-09T23:00:00Z"
+  }
+ ]
+}

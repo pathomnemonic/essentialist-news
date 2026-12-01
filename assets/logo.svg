@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 168" role="img" aria-label="Essentialist News">
+  <title>Essentialist News</title>
+  <!-- Mark: three rules of decreasing length on a dusk navy tile.
+       Headlines, filtered down to the few that matter. The shortest
+       rule carries the soft sky accent. Same motif as favicon.svg and
+       the PWA icons. Colors are the iteration 3 blue system: tile
+       #0b1e3f (the dark ground), rules #f2f7fd, accent rule #8ab4ff
+       (the dark theme accent, legible on the navy tile), wordmark in
+       the light theme ink #1c2b3a. -->
+  <rect x="4" y="4" width="160" height="160" rx="38" fill="#0b1e3f"/>
+  <rect x="27" y="37" width="99" height="21" fill="#f2f7fd"/>
+  <rect x="27" y="74" width="72" height="21" fill="#f2f7fd"/>
+  <rect x="27" y="111" width="43" height="21" fill="#8ab4ff"/>
+  <!-- Wordmark: system serif stack only, no downloaded fonts. -->
+  <text x="198" y="109" font-family="Georgia, 'Noto Serif', 'Times New Roman', serif" font-size="69" fill="#1c2b3a"><tspan font-weight="700">Essentialist</tspan><tspan font-weight="400"> News</tspan></text>
+</svg>

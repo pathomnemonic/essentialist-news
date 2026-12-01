@@ -1,0 +1,57 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-14",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-12",
+   "headline": "Ceasefire monitoring mission extended for another year",
+   "consensus_summary": "The international body voted to extend a ceasefire monitoring mission for twelve months, keeping observers in place while talks on a permanent settlement remain stalled.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Associated Press",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/ceasefire-extended",
+     "title": "Ceasefire monitoring mission extended for another year",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/ceasefire-aj",
+     "title": "Ceasefire monitoring mission extended for another year",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/ceasefire-extended",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-14T23:00:00Z",
+     "scale": 5.0,
+     "permanence": 4.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-11-14T23:00:00Z"
+  }
+ ]
+}

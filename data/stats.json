@@ -1,0 +1,291 @@
+{
+ "product": "see PRODUCT_NAME in pipeline config",
+ "generated_at": "2026-11-30T23:00:00Z",
+ "fixture": true,
+ "default_bar": 5.5,
+ "domains": [
+  {
+   "domain": "Geopolitics",
+   "raw_items": 412,
+   "events_published": 9,
+   "above_bar": 7
+  },
+  {
+   "domain": "Science & Medicine",
+   "raw_items": 286,
+   "events_published": 9,
+   "above_bar": 8
+  },
+  {
+   "domain": "AI & Technology",
+   "raw_items": 354,
+   "events_published": 7,
+   "above_bar": 6
+  },
+  {
+   "domain": "Macroeconomics",
+   "raw_items": 198,
+   "events_published": 5,
+   "above_bar": 5
+  },
+  {
+   "domain": "Climate & Energy",
+   "raw_items": 167,
+   "events_published": 7,
+   "above_bar": 6
+  },
+  {
+   "domain": "Policy & Law",
+   "raw_items": 143,
+   "events_published": 6,
+   "above_bar": 4
+  }
+ ],
+ "totals": {
+  "raw_items": 1560,
+  "events_published": 32,
+  "above_bar": 26
+ },
+ "feeds": [
+  {
+   "name": "BBC World",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "The Guardian World",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "Al Jazeera",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "Deutsche Welle",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "France 24",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "NPR News",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "UN News",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "NHK World",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "CBC Top Stories",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "Euronews",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "The Hindu",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "South China Morning Post",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "ABC News Australia",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "PBS NewsHour",
+   "domain": "Geopolitics"
+  },
+  {
+   "name": "Nature News",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "ScienceDaily",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "BBC Science",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "The Guardian Science",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "Scientific American",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "STAT News",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "BBC Health",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "WHO News",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "Phys.org",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "New Scientist",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "MIT News",
+   "domain": "Science & Medicine"
+  },
+  {
+   "name": "Ars Technica",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "The Verge",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "MIT Technology Review",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "Wired",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "TechCrunch",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "Hacker News",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "BBC Technology",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "The Guardian Technology",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "arXiv cs.AI",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "OpenAI News",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "Google Research Blog",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "VentureBeat",
+   "domain": "AI & Technology"
+  },
+  {
+   "name": "Federal Reserve Press Releases",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "BBC Business",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "The Guardian Business",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "The Economist Finance",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "The Economist Business",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "CNBC Top News",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "Bank of England News",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "Bureau of Labor Statistics",
+   "domain": "Macroeconomics"
+  },
+  {
+   "name": "Carbon Brief",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "The Guardian Environment",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "Inside Climate News",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "Grist",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "Mongabay",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "NASA Breaking News",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "CleanTechnica",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "Yale Climate Connections",
+   "domain": "Climate & Energy"
+  },
+  {
+   "name": "Politico",
+   "domain": "Policy & Law"
+  },
+  {
+   "name": "SCOTUSblog",
+   "domain": "Policy & Law"
+  },
+  {
+   "name": "ProPublica",
+   "domain": "Policy & Law"
+  },
+  {
+   "name": "Brookings",
+   "domain": "Policy & Law"
+  },
+  {
+   "name": "GOV.UK Announcements",
+   "domain": "Policy & Law"
+  },
+  {
+   "name": "The Guardian Politics",
+   "domain": "Policy & Law"
+  },
+  {
+   "name": "The Hill",
+   "domain": "Policy & Law"
+  }
+ ]
+}

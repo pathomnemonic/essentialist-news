@@ -1,0 +1,128 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-28",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-09",
+   "headline": "Court rules platforms must delete non-consented training data",
+   "consensus_summary": "The continental court ruled that AI platforms must delete personal data collected without consent and may not use it in future models, a binding precedent across the bloc that takes effect immediately.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Legal coverage agrees on the deletion duty; outlets differ on whether existing trained models must be retrained, which the judgment leaves to regulators."
+    }
+   ],
+   "scale": 8.5,
+   "permanence": 8.5,
+   "composite": 8.5,
+   "pre_score": 8.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law",
+    "AI & Technology"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "Associated Press",
+    "The Guardian",
+    "Bloomberg"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/privacy-ruling-reuters",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 2
+    },
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/privacy-ruling-ap",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/privacy-ruling-guardian",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 2
+    },
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/privacy-ruling-bloomberg",
+     "title": "Court rules platforms must delete non-consented training data",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/privacy-ruling-reuters",
+   "story_arc_id": "arc-privacy-case",
+   "score_history": [
+    {
+     "at": "2026-11-28T20:00:00Z",
+     "scale": 8.5,
+     "permanence": 8.5,
+     "composite": 8.5
+    }
+   ],
+   "event_date": "2026-11-28T20:00:00Z"
+  },
+  {
+   "id": "fixture-19",
+   "headline": "Chip export rules tightened to cover a new class of accelerators",
+   "consensus_summary": "Export authorities extended chip controls to a newer class of AI accelerators, closing a gap that had let restricted buyers acquire near-frontier compute through intermediaries.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5,
+   "pre_score": 6.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology",
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Bloomberg",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/chip-rules",
+     "title": "Chip export rules tightened to cover a new class of accelerators",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/chip-rules-reuters",
+     "title": "Chip export rules tightened to cover a new class of accelerators",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/chip-rules",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-28T15:00:00Z",
+     "scale": 6.5,
+     "permanence": 6.5,
+     "composite": 6.5
+    }
+   ],
+   "event_date": "2026-11-28T15:00:00Z"
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Digest preferences: your bar, cadence, and channels.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#edf3fa">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1e3f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Essentialist News">
+  <meta property="og:title" content="Essentialist News — Settings">
+  <meta property="og:description" content="Digest preferences: your bar, cadence, and channels.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>Settings</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/cards.js"></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/settings.js" defer></script>
+</head>
+<body data-title-suffix="Settings">
+  <a class="skip-link" href="#main">Skip to settings</a>
+  <header class="site-header">
+    <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"><span class="breath-dot" aria-hidden="true"></span></a></p>
+    <nav aria-label="Main">
+      <a href="index.html">Feed</a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">Scoring</a>
+      <a href="settings.html" aria-current="page">Settings</a>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1 class="page-title">Digest settings</h1>
+    <p class="lede">You are only ever contacted when enough significant
+      stories pile up. No daily fluff, ever.</p>
+    <p class="storage-note">Accounts are not live yet. These settings are
+      saved in this browser only, in exactly the shape your account will
+      use later, so they carry over unchanged when sign-in launches.</p>
+
+    <form id="prefs-form">
+      <fieldset>
+        <legend>Your bar</legend>
+        <div class="filter-row">
+          <label for="noise-floor">Only count stories scoring at least:
+            <output id="noise-floor-value" for="noise-floor">5.5</output>
+          </label>
+          <input type="range" id="noise-floor" min="0" max="10" step="0.5" value="5.5">
+        </div>
+        <div class="filter-row">
+          <label for="min-stories">Send my digest once at least this many
+            stories clear my bar:</label>
+          <input type="number" id="min-stories" min="1" max="50" step="1" value="5">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>How often</legend>
+        <label class="check-row">
+          <input type="radio" name="cadence" value="threshold" checked>
+          Check daily — send only when enough clears my bar
+        </label>
+        <label class="check-row">
+          <input type="radio" name="cadence" value="weekly">
+          Weekly — one digest on Sunday with the week's top stories
+        </label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Where to send it</legend>
+        <label class="check-row">
+          <input type="checkbox" id="channel-email" checked> Email
+        </label>
+        <label class="check-row">
+          <input type="checkbox" id="channel-push"> Web push notification
+        </label>
+        <p class="rss-row">Personal RSS (no cap, no account needed to read):
+          <a id="rss-link" href="#rss">…</a></p>
+        <p class="field-note">Your personal RSS link is a private address
+          containing a token. It appears here once accounts launch; the
+          feed at that address always carries your filters.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend>Domains in my digest (none selected means all)</legend>
+        <div id="pref-domains"></div>
+      </fieldset>
+
+      <button type="submit" class="save-button">Save settings</button>
+      <p id="save-status" class="save-status" role="status"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-product-name></span> — no ads, no tracking.
+      Summaries are AI-generated from the linked sources;
+      <a href="about.html">how scoring works</a>.</p>
+  </footer>
+</body>
+</html>
