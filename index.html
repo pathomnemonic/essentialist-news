@@ -84,19 +84,8 @@
 
   <main id="main">
     <div class="status-row">
-      <button type="button" id="view-reset" class="filters-button"
-              aria-label="Reset the view to the defaults"
-              title="Reset the view to the defaults">Reset</button>
       <p id="feed-status" class="feed-status" role="status"></p>
       <p id="feed-funnel" class="feed-funnel" hidden></p>
-      <div class="view-toggle" role="group" aria-label="Reading view">
-        <button type="button" id="view-cards" class="view-icon-button"
-                aria-pressed="true" aria-label="Card view"
-                title="Card view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="13" rx="2"/><path d="M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-1"/></svg></button>
-        <button type="button" id="view-list" class="view-icon-button"
-                aria-pressed="false" aria-label="List view"
-                title="List view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor" stroke="none"/></svg></button>
-      </div>
     </div>
     <p id="feed-updated" class="feed-updated" hidden></p>
     <div id="filter-backdrop" class="filter-backdrop" hidden></div>
@@ -164,6 +153,21 @@
 
     <div id="feed-list" class="feed-list"></div>
   </main>
+
+  <!-- The bottom bar (iteration 22, owner ruling): the feed's
+       three controls where thumbs reach them. Reset is a
+       circular arrow icon, the position in the deck is the bare
+       fraction between, and one toggle button switches views,
+       showing the icon of the view it switches to. -->
+  <div class="bottom-bar" id="bottom-bar">
+    <button type="button" id="view-reset" class="view-icon-button"
+            aria-label="Reset the view to the defaults"
+            title="Reset the view to the defaults"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 3.5V8h-4.5"/></svg></button>
+    <span id="deck-counter" class="deck-counter" hidden></span>
+    <button type="button" id="view-toggle-btn" class="view-icon-button"
+            aria-label="Switch to list view"
+            title="List view"><svg class="icon-to-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1.3" fill="currentColor" stroke="none"/><circle cx="4.5" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="4.5" cy="18" r="1.3" fill="currentColor" stroke="none"/></svg><svg class="icon-to-cards" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true" hidden><rect x="3" y="6" width="13" height="13" rx="2"/><path d="M8 6V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-1"/></svg></button>
+  </div>
 
   <aside id="arc-drawer" class="drawer" hidden role="dialog"
          aria-modal="false" aria-labelledby="arc-title">

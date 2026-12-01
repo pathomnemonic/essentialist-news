@@ -362,10 +362,21 @@ html[data-font="serif"] .card-more {
   font-family: Georgia, "Times New Roman", serif;
 }
 
+/* Pull to refresh belongs to the browser, not the reader's
+ * gestures (iteration 22): the root never overscrolls, so a
+ * downward drag that starts on the card can only be the card's
+ * dismiss, and a downward drag at the page's top does not
+ * reload the feed out from under a reading session. */
+html {
+  overscroll-behavior-y: none;
+}
+
 body {
   margin: 0 auto;
   max-width: 46rem;
-  padding: 0 0.85rem 3.5rem;
+  /* The bottom padding clears the fixed bottom bar
+   * (iteration 22), with room to spare. */
+  padding: 0 0.85rem 5.5rem;
   background: var(--bg);
   color: var(--ink);
   font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -404,7 +415,16 @@ a:hover { text-decoration-thickness: 2px; }
   align-items: center;
   justify-content: space-between;
   gap: 0.3rem 1.25rem;
-  padding: 0.4rem 0 0.5rem;
+  /* Full bleed (iteration 22, owner found defect): the body's
+   * side padding inset the header, so its ground stopped short
+   * of the screen's edges with a visible gap beside the Filters
+   * button. The negative margins carry the header's ground edge
+   * to edge; the padding restores the content's inset inside
+   * it, so the buttons keep their places and the bar spans the
+   * whole width. */
+  margin-left: -0.85rem;
+  margin-right: -0.85rem;
+  padding: 0.4rem 0.85rem 0.5rem;
   border-bottom: 1px solid var(--border);
   background:
     radial-gradient(34rem 12rem at 12% -30%, var(--aurora-1), transparent 62%),
@@ -513,14 +533,10 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.92rem;
   line-height: 1.42;
 }
-/* The view toggle (iteration 21): two icon buttons, the
- * platform shapes for card and list, at the 44px touch floor,
- * the active one filled with the accent soft ground. */
-.view-toggle {
-  display: flex;
-  gap: 0.3rem;
-  margin-left: auto;
-}
+/* The icon buttons (iteration 21; iteration 22 moves them to
+ * the bottom bar): the platform shapes at the 44px touch
+ * floor. The view toggle is one button now, showing the icon
+ * of the view it switches to; Reset is the circular arrow. */
 .view-icon-button {
   width: 44px;
   height: 44px;
@@ -534,11 +550,41 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 0;
 }
 .view-icon-button svg { width: 1.3rem; height: 1.3rem; display: block; }
-.view-icon-button[aria-pressed="true"] {
-  background: var(--accent-soft);
-  color: var(--accent-strong);
+.view-icon-button:hover {
   border-color: var(--accent);
+  color: var(--accent-strong);
 }
+/* The bottom bar (iteration 22, owner ruling): the feed's
+ * controls at the bottom of the screen, where thumbs are.
+ * Reset at the left, the deck counter centered as a bare
+ * fraction, the view toggle at the right. It spans the body's
+ * measure and stays compact, so the card keeps the dominant
+ * space above it. In card view the status and funnel small
+ * text sits in the flow just above it (the card bottom meta),
+ * clear of it by the body's bottom padding. */
+.bottom-bar {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: min(46rem, 100%);
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0.85rem calc(0.45rem + env(safe-area-inset-bottom));
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  z-index: 30;
+}
+.deck-counter {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.04em;
+}
+.deck-counter[hidden] { display: none; }
 /* Card view's bottom meta (iteration 21): the status, funnel,
  * and Updated lines as small text at the very bottom of the
  * view, below the card and its pager. */
@@ -639,31 +685,29 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 /* The card view (iteration 13, owner ruling): one story as one
- * full screen card. The stage is fitted to the screen by the
- * feed (its height is set in JS against the viewport), the card
- * fills it, and its face holds the whole story at that size:
- * nothing scrolls until the reader expands the card, and then
- * only inside it. The way through the deck overlays the card's
- * foot: a Previous and a Next at the ends, the position in
- * words between them, each on its own chip so the story stays
- * readable beneath. An end of the deck dims its button rather
- * than hiding it, so the shape of the control never changes.
- * The one level below offer rides the same foot, centered above
- * the way through, on the last story only. */
+ * full screen card. The stage's height is a bound the feed
+ * measures once and holds (iteration 22: it no longer breathes
+ * with mobile Chrome's own top bar), and the card takes only
+ * the height its content needs, up to that bound: a short
+ * story's card is short and composed, centered in the stage,
+ * its foot right under its content instead of at the bottom of
+ * a stretched void. A long or expanded story grows to the
+ * bound and scrolls inside its own borders, its foot pinned
+ * over the scroll (the sticky rule below). The way through the
+ * deck is the swipe and the keys; the position rides the
+ * bottom bar's counter (iteration 22, the pager is gone). */
 .feed-list.card-mode { gap: 0; }
-/* The stage is a column (iteration 21 fix): the card takes the
- * space the fitted wrap gives it and scrolls its own content
- * inside its borders; the pager sits in the flow beneath it, in
- * space of its own. Before, the pager was absolutely positioned
- * over the card's foot (covering lines of expanded stories) and
- * an expanded story's text could run past the card's bottom
- * border onto the page. */
 .card-stage-wrap {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  /* A drag that starts in the stage is the deck's; the stage
+   * never hands it to the page's overscroll (iteration 22). */
+  overscroll-behavior: none;
 }
 .card-stage {
-  flex: 1 1 auto;
+  flex: 0 1 auto;
+  max-height: 100%;
   min-height: 0;
   overflow-y: auto;
   display: flex;
@@ -672,29 +716,50 @@ a:hover { text-decoration-thickness: 2px; }
    * up, down, and the double tap are all read by the gesture
    * layer, and an expanded card scrolls through it manually. */
   touch-action: none;
+  overscroll-behavior: none;
+  /* A double tap saves; it must never also select the story's
+   * words (iteration 22, owner found defect). Links and
+   * buttons inside stay tappable; selection is simply not a
+   * thing the deck's surface offers. */
+  -webkit-user-select: none;
+  user-select: none;
 }
-.feed-list .card.card-stage { padding: 1.15rem 1.2rem 1.2rem; }
+/* The stage card's bottom padding moves into its foot
+ * (iteration 22), so the foot can sit flush at the card's
+ * bottom edge while it rides over the card's own scroll. */
+.feed-list .card.card-stage { padding: 1.15rem 1.2rem 0; }
+.card-stage .card-foot {
+  position: sticky;
+  bottom: 0;
+  background: var(--surface);
+  padding: 0.55rem 0 1.2rem;
+  z-index: 2;
+}
 .card-stage .card-headline { font-size: calc(1.5rem * var(--reader-scale, 1)); line-height: 1.25; }
 .card-stage .summary { font-size: calc(1.02rem * var(--reader-scale, 1)); line-height: 1.6; }
-.card-stage-nav {
-  flex: none;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.55rem 0.2rem 0;
+/* The throw and the pull back (iteration 22): the gesture
+ * layer moves the card with the finger itself (inline
+ * transforms); these carry the release. A thrown card eases
+ * in, accelerating away; a settling card and an entering card
+ * ride the house ease. The entering card starts partway in
+ * from the side it was pulled from, so the deck reads as one
+ * continuous stack of cards, never a cut. */
+.card-stage.deck-throwing {
+  transition: transform 0.21s ease-in, opacity 0.21s ease-in;
 }
-.card-stage-nav .arc-button {
-  margin-top: 0;
-  background: var(--surface);
+.card-stage.deck-settling {
+  transition: transform 0.3s var(--ease), opacity 0.3s var(--ease);
 }
-.card-stage-nav .arc-button:disabled {
-  color: var(--muted);
-  border-color: var(--border);
-  background: var(--surface);
-  opacity: 0.55;
-  cursor: default;
+@keyframes deck-in-next {
+  from { transform: translateX(42%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
 }
+@keyframes deck-in-prev {
+  from { transform: translateX(-42%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+.card-stage.deck-enter-next { animation: deck-in-next 0.3s var(--ease); }
+.card-stage.deck-enter-prev { animation: deck-in-prev 0.3s var(--ease); }
 .card-pos {
   color: var(--muted);
   font-size: 0.9rem;
@@ -1365,6 +1430,17 @@ button.tag:active {
 }
 .lean-track { width: 100%; }
 .lean-text { font-size: 0.78rem; color: var(--muted); }
+/* The lean slot's plain state (iteration 22): below the
+ * coverage threshold the slot still stands in the foot, one
+ * quiet line in the bar's own space, so every card's foot has
+ * the same shape. It is a span, not a button: there is no bar
+ * to open from it, and the Sources button beside it still
+ * opens the pop up. */
+.lean-bar-empty {
+  cursor: default;
+  justify-content: center;
+  min-height: 1.9rem;
+}
 .sources-button {
   flex: none;
   background: var(--surface);
@@ -1761,6 +1837,57 @@ a.source-bias:hover {
   font-size: 0.82rem;
 }
 .site-footer a { color: inherit; }
+
+/* The zen focus fade (iteration 22, owner ruling): while the
+ * reader works the deck, the furniture (header, status row,
+ * the bars above the feed, the bottom bar, the small print
+ * under the deck, the footer) fades toward the black the page
+ * ground itself becomes, so the card sits in a darkened stage.
+ * The fade is slow in both directions, a breath, never a cut;
+ * the furniture never leaves the layout and never stops being
+ * tappable, and a tap outside the card restores it whole (the
+ * state machine is in app.js). Reduced motion never engages
+ * it: app.js refuses the state, and the global rule below
+ * would still any transition regardless. */
+body {
+  transition: background-color 0.9s var(--ease), color 0.6s var(--ease);
+}
+body.focus-mode { background: #000; }
+.site-header,
+.status-row,
+.subject-bar,
+.dismiss-bar,
+.bottom-bar,
+.card-bottom-meta,
+.site-footer {
+  transition: opacity 0.9s var(--ease);
+}
+body.focus-mode .site-header,
+body.focus-mode .status-row,
+body.focus-mode .subject-bar,
+body.focus-mode .dismiss-bar,
+body.focus-mode .bottom-bar,
+body.focus-mode .card-bottom-meta,
+body.focus-mode .site-footer {
+  opacity: 0.1;
+}
+
+/* The stepped view tour (iteration 22): short steps in the pop
+ * up's register, a Back and Next row, and the step's own
+ * control lit where it lives on the page. */
+.view-tour-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+.view-tour-nav .arc-button { margin-top: 0; }
+.view-tour-nav .bias-pop-close { margin-left: auto; }
+.tour-spot {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 999px;
+}
 
 @media (prefers-reduced-motion: reduce) {
   * {

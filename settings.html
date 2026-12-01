@@ -47,6 +47,7 @@
   <script src="js/cards.js" defer></script>
   <script src="js/pro.js" defer></script>
   <script src="js/personalize.js" defer></script>
+  <script src="js/sidefeeds.js" defer></script>
   <script src="js/supabase.js" defer></script>
   <script src="js/chrome.js" defer></script>
   <script src="js/account.js" defer></script>
@@ -66,6 +67,8 @@
     </div>
     <nav id="site-menu" class="site-menu" hidden aria-label="Main">
       <a href="index.html">Feed</a>
+      <a href="local.html">Local</a>
+      <a href="ideas.html">Ideas</a>
       <a href="archive.html">Archive</a>
       <a href="about.html">Scoring</a>
       <a href="settings.html" aria-current="page">Settings</a>
@@ -202,6 +205,48 @@
         It is your own habit shown back to you, counted here and
         sent nowhere; turn it off and the plain order returns.</p>
       <p class="settings-note" id="front-page-note" role="status"></p>
+    </section>
+
+    <section class="settings-section">
+      <h2>Side feeds</h2>
+      <p>Two more shelves live in the menu: <a href="local.html">Local</a>,
+        the news of your own place, and <a href="ideas.html">Ideas</a>,
+        essays ranked by breakout rather than fame. Both are Pro
+        features with a free taste: the year's top ten, refreshed
+        once a year. Pro refreshes Local every six hours and Ideas
+        daily.</p>
+
+      <h3 class="settings-subhead">Your region</h3>
+      <p>Local reads your ZIP as a rough region: a metro where one
+        covers it, your state otherwise. It stays on this device.</p>
+      <form id="side-zip-form" class="zip-form">
+        <div class="zip-row">
+          <input type="text" id="side-zip-input" inputmode="numeric"
+                 autocomplete="postal-code" placeholder="ZIP code"
+                 maxlength="10" size="10">
+          <button type="submit" class="filters-button">Set my region</button>
+        </div>
+        <p class="settings-note" id="side-zip-note" role="status"></p>
+      </form>
+
+      <div data-pro-gate="side-feeds">
+        <h3 class="settings-subhead">In your main feed</h3>
+        <p>Fold the side feeds into your main feed. Their stories
+          carry a Local or Ideas badge and join your chosen order
+          by their own lane's score; your bar does not remove them,
+          because the switch is your choice to see them. Local
+          stories score low on the global scale by nature; that is
+          the point of the lane.</p>
+        <label class="check-row">
+          <input type="checkbox" id="side-include-local">
+          Show Local stories in my main feed
+        </label>
+        <label class="check-row">
+          <input type="checkbox" id="side-include-ideas">
+          Show Ideas essays in my main feed
+        </label>
+        <p class="settings-note" id="side-include-note" role="status"></p>
+      </div>
     </section>
 
     <section class="settings-section">

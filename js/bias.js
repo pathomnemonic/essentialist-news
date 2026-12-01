@@ -250,6 +250,22 @@
     return { counts: counts, shares: shares, rated: total, oneSided: oneSided };
   }
 
+  // The rated counts with no threshold (iteration 22, owner
+  // ruling): the card's lean slot now renders on every card, so
+  // the foot needs the counts even when fewer than
+  // COVERAGE_MIN_RATED rated sources cover the story. The bar
+  // itself still waits for the threshold (coverage above); this
+  // only reports what is there: how many rated sources, and how
+  // they split. rated is 0 when no rated source covers the story.
+  function coverageCounts(index, outletNames) {
+    var rated = ratedSources(index, outletNames);
+    var counts = { left: 0, center: 0, right: 0 };
+    rated.forEach(function (entry) {
+      counts[bandOf(entry.position)] += 1;
+    });
+    return { counts: counts, rated: rated.length };
+  }
+
   // The bar's shares in words, so the pattern is stated and not
   // only drawn: "Rated coverage · 2 left · 1 center · 0 right".
   // Zero shares are named too: an absent side is part of the fact.
@@ -428,6 +444,7 @@
     sourceBiasLabel: sourceBiasLabel,
     ratedSources: ratedSources,
     coverage: coverage,
+    coverageCounts: coverageCounts,
     coverageText: coverageText,
     coverageNote: coverageNote,
     breakdownUrl: breakdownUrl,

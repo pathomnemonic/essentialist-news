@@ -1008,26 +1008,44 @@
     if (fromPop) window.scrollTo(0, feedScrollY || 0);
   }
 
-  // The view control (iteration 21, owner ruling): two icon
-  // buttons on the status row, overlapping rectangles for the
-  // card view and a bulleted list for the list view, the way
-  // other platforms mark it. No words; each button names its
-  // view for screen readers and in its tooltip, the pressed one
-  // carries the active state, and both meet the 44px touch
-  // floor (the stylesheet sizes them).
+  // The view control (iteration 21; iteration 22, owner
+  // ruling): ONE toggle button in the bottom bar, not two. It
+  // shows the icon of the view it switches to: in card view the
+  // bulleted list, in list view the overlapping rectangles, the
+  // way other platforms mark them. Its label and tooltip name
+  // the destination too, and it meets the 44px touch floor.
   function updateViewControl() {
-    var cards = document.getElementById("view-cards");
-    var list = document.getElementById("view-list");
-    if (cards)
-      cards.setAttribute(
-        "aria-pressed",
-        state.viewMode === "cards" ? "true" : "false"
-      );
-    if (list)
-      list.setAttribute(
-        "aria-pressed",
-        state.viewMode === "list" ? "true" : "false"
-      );
+    var btn = document.getElementById("view-toggle-btn");
+    if (!btn) return;
+    var toList = state.viewMode === "cards";
+    btn.setAttribute(
+      "aria-label",
+      toList ? "Switch to list view" : "Switch to card view"
+    );
+    btn.title = toList ? "List view" : "Card view";
+    var iconList = btn.querySelector(".icon-to-list");
+    var iconCards = btn.querySelector(".icon-to-cards");
+    if (iconList) iconList.hidden = !toList;
+    if (iconCards) iconCards.hidden = toList;
+    updateDeckCounter();
+  }
+
+  // The bottom bar's counter (iteration 22, owner ruling): the
+  // bare fraction, "11 / 14", present only in card view, where
+  // position in the deck is a fact the reader is living. The
+  // deck's length counts stories, not the end of deck card.
+  function updateDeckCounter() {
+    var counter = document.getElementById("deck-counter");
+    if (!counter) return;
+    if (state.viewMode !== "cards" || !lastVisible.length) {
+      counter.hidden = true;
+      return;
+    }
+    counter.hidden = false;
+    counter.textContent = F.deckCounterText(
+      state.cardIndex,
+      lastVisible.length
+    );
   }
 
   function setViewMode(mode) {
@@ -1053,45 +1071,102 @@
     showViewTour();
   }
 
+  // The view tour (iteration 22, owner ruling, replacing the
+  // iteration 21 pop up): the wall of text is gone. The tour is
+  // a short walk of steps, one idea each, each step lighting
+  // the control it is about. It still fires once, the first
+  // time a reader switches to list view, and it still covers
+  // both views; it just says each thing where the thing is.
+  var VIEW_TOUR_STEPS = [
+    {
+      title: "Welcome to list view",
+      text: "Stories in a scrolling list. Swipe right to save " +
+        "one, left to dismiss it.",
+      target: "#feed-list",
+    },
+    {
+      title: "One story at a time",
+      text: "Card view fills the screen with a single story. " +
+        "This button, in the bar at the bottom, switches views.",
+      target: "#view-toggle-btn",
+    },
+    {
+      title: "In card view",
+      text: "Swipe sideways to move between stories. Swipe up " +
+        "to read the whole story, down to dismiss. Double tap " +
+        "saves.",
+      target: "#feed-list",
+    },
+    {
+      title: "Reading never removes a story",
+      text: "A story leaves only when you dismiss it. Settings " +
+        "can restore everything you have dismissed.",
+      target: "#view-reset",
+    },
+  ];
+
   function showViewTour() {
     if (document.querySelector(".view-tour")) return;
     var overlay = C.el("div", "bias-pop-overlay view-tour-overlay");
     var pop = C.el("div", "bias-pop view-tour");
     pop.setAttribute("role", "dialog");
     pop.setAttribute("aria-modal", "true");
-    pop.setAttribute("aria-label", "Card view and list view");
-    pop.appendChild(C.el("h3", "bias-pop-title", "Two ways to read"));
-    pop.appendChild(C.el(
-      "p", "bias-pop-text",
-      "In card view, one story fills the screen. Swipe sideways " +
-        "to move between stories, and only to move: sideways never " +
-        "saves or dismisses. Double tap a story to save it, and " +
-        "double tap again to let it go. Swipe up to read the whole " +
-        "story, and swipe down to dismiss it. The last card in the " +
-        "deck tells you that you are caught up and offers stories " +
-        "below your bar."
-    ));
-    pop.appendChild(C.el(
-      "p", "bias-pop-text",
-      "List view, where you are now, shows the stories as a " +
-        "scrolling list. There a swipe right saves and a swipe " +
-        "left dismisses, and the More line opens a story in place. " +
-        "In both views, reading a story never removes it: a story " +
-        "leaves only when you dismiss it, and Settings can restore " +
-        "everything you have dismissed."
-    ));
-    var close = C.el("button", "bias-pop-close", "Got it");
-    close.type = "button";
-    close.addEventListener("click", function () {
+    pop.setAttribute("aria-label", "A short tour of the two views");
+    var title = C.el("h3", "bias-pop-title", "");
+    var text = C.el("p", "bias-pop-text", "");
+    pop.appendChild(title);
+    pop.appendChild(text);
+    var nav = C.el("div", "view-tour-nav");
+    var back = C.el("button", "arc-button", "Back");
+    back.type = "button";
+    var next = C.el("button", "bias-pop-close", "Next");
+    next.type = "button";
+    nav.appendChild(back);
+    nav.appendChild(next);
+    pop.appendChild(nav);
+    overlay.appendChild(pop);
+    document.body.appendChild(overlay);
+
+    var step = 0;
+    var spotted = null;
+    function unspot() {
+      if (spotted) spotted.classList.remove("tour-spot");
+      spotted = null;
+    }
+    function finish() {
+      unspot();
       overlay.remove();
       try {
         localStorage.setItem(VIEW_TOUR_KEY, "1");
       } catch (e) { /* storage unavailable */ }
+    }
+    function show() {
+      var s = VIEW_TOUR_STEPS[step];
+      title.textContent = s.title;
+      text.textContent = s.text;
+      back.hidden = step === 0;
+      next.textContent =
+        step === VIEW_TOUR_STEPS.length - 1 ? "Done" : "Next";
+      unspot();
+      var target = document.querySelector(s.target);
+      if (target) {
+        target.classList.add("tour-spot");
+        spotted = target;
+      }
+      next.focus();
+    }
+    back.addEventListener("click", function () {
+      if (step > 0) step -= 1;
+      show();
     });
-    pop.appendChild(close);
-    overlay.appendChild(pop);
-    document.body.appendChild(overlay);
-    close.focus();
+    next.addEventListener("click", function () {
+      if (step === VIEW_TOUR_STEPS.length - 1) finish();
+      else {
+        step += 1;
+        show();
+      }
+    });
+    show();
   }
 
   // The card view (iteration 13, owner ruling): one story as one
@@ -1099,21 +1174,73 @@
   // card's face holds the whole story at that size; the rest
   // waits behind its expand arrow, and only then can the card
   // scroll inside itself. The way through the deck is the swipe
-  // (the card gestures), the keys, and a quiet overlaid way
-  // through kept at the card's foot: a Previous and a Next at
-  // the ends, the position in words between them. On the last
-  // story the one level below offer rides the same foot.
+  // (the card gestures) and the keys; the position rides the
+  // bottom bar's counter (iteration 22, the pager buttons are
+  // gone). The deck's height is a bound, not a stretch: a card
+  // takes the height its content needs, up to the bound, and
+  // sits centered in the stage when it is shorter.
   var stageWrap = null;
+
+  // The deck's height bound (iteration 22, owner found defect):
+  // mobile Chrome hides and shows its own top bar as the reader
+  // scrolls, and window.innerHeight breathes with it. A deck
+  // fitted to the live height stretches and shrinks with the
+  // browser's chrome, and a short story's card ballooned to
+  // fill the taller measure with dead space. The bound is now
+  // measured once per screen width and held: height only
+  // changes from the browser's own bar no longer refit the
+  // deck, so nothing resizes or jumps as the chrome comes and
+  // goes. A real width change (a turn, a new window) remeasures.
+  var deckBoundH = null;
+  var deckBoundW = null;
+
+  function stableDeckViewportH() {
+    if (deckBoundH == null || window.innerWidth !== deckBoundW) {
+      deckBoundH = window.innerHeight;
+      deckBoundW = window.innerWidth;
+    }
+    return deckBoundH;
+  }
 
   function fitStage(wrap) {
     stageWrap = wrap;
     wrap._fit = function () {
       if (!wrap.isConnected) return;
       var top = wrap.getBoundingClientRect().top + window.scrollY;
+      var bar = document.getElementById("bottom-bar");
+      var barH = bar ? bar.offsetHeight : 60;
       wrap.style.height =
-        Math.max(340, window.innerHeight - top - 10) + "px";
+        Math.max(320, stableDeckViewportH() - top - barH - 14) + "px";
     };
     requestAnimationFrame(wrap._fit);
+  }
+
+  // The zen focus fade (iteration 22, owner ruling): while the
+  // reader is working the deck, everything that is not the card
+  // (the header, the controls, the bottom bar, the page ground)
+  // fades toward black, slowly, so the card sits in a darkened
+  // stage. It is a feel of fullscreen without the fullscreen
+  // API. A tap anywhere outside the card restores the furniture
+  // at full strength; the state machine is filters.js
+  // nextFocusState, and the stylesheet carries the slow
+  // transition. With reduced motion there is no fade at all:
+  // the furniture simply stays, which is the calmer reading of
+  // the same rule.
+  var focusState = "full";
+
+  function focusReducedMotion() {
+    return !!(
+      window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    );
+  }
+
+  function applyFocus(event) {
+    if (focusReducedMotion()) return;
+    var nextState = F.nextFocusState(focusState, event);
+    if (nextState === focusState) return;
+    focusState = nextState;
+    document.body.classList.toggle("focus-mode", focusState === "faded");
   }
 
   // Whether the deck's current story is expanded (iteration
@@ -1142,12 +1269,13 @@
       var done = completionBlock(belowCount, viewCriteria, volumeLine);
       done.hidden = false;
       endCard.appendChild(done);
+      markDeckEntry(endCard);
       wrap.appendChild(endCard);
-      wrap.appendChild(deckNav(visible.length, deckLength, true));
       list.appendChild(wrap);
       fitStage(wrap);
       closingBlock = null;
       appendCardBottomMeta(list);
+      updateDeckCounter();
       saveViewState();
       return;
     }
@@ -1172,13 +1300,17 @@
       onDismiss: dismissStory,
     });
     node.setAttribute("data-event-id", ev.id);
+    markDeckEntry(node);
     wrap.appendChild(node);
     list.appendChild(wrap);
-    // The deck's gestures (iteration 21): sideways navigates and
-    // only navigates; double tap saves or unsaves, with the
-    // card's bookmark state changing through the same path the
-    // Save button uses; swipe down dismisses; swipe up expands
-    // or collapses.
+    // The deck's gestures (iteration 21; iteration 22 makes
+    // them physical): sideways navigates and only navigates;
+    // double tap saves or unsaves, with the card's bookmark
+    // state changing through the same path the Save button
+    // uses; swipe down dismisses; swipe up, or keeping
+    // scrolling down on the card, expands or collapses. Every
+    // one of them is also a card interaction for the focus
+    // fade: working the deck dims the furniture around it.
     C.attachDeckGestures(node, {
       isExpanded: function () {
         return deckExpanded;
@@ -1187,12 +1319,14 @@
         goCard(dir);
       },
       onDoubleTap: function () {
+        applyFocus("card");
         flashSaveOutcome(node, toggleSave(ev, node));
       },
       onDismiss: function () {
         dismissStory(ev);
       },
       onToggleExpand: function () {
+        applyFocus("card");
         if (node._toggleExpand) node._toggleExpand();
       },
     });
@@ -1201,55 +1335,41 @@
     // itself never grays the story being read.
     markSeen(ev.id);
 
-    wrap.appendChild(deckNav(state.cardIndex, deckLength, false));
     fitStage(wrap);
+    updateDeckCounter();
 
     closingBlock = null;
     appendCardBottomMeta(list);
     saveViewState();
   }
 
-  // The pager's bar (iteration 21 fix): it lives in the layout
-  // flow under the card, in space the wrap reserves for it,
-  // never over the story's text. Before, it was absolutely
-  // positioned over the card's foot and covered lines of an
-  // expanded story, whose text could also run past the card's
-  // bottom border; the wrap is now a column (card, then pager)
-  // and the card clips and scrolls its own content inside.
-  function deckNav(index, deckLength, atEnd) {
-    var nav = C.el("div", "card-stage-nav");
-    var prev = C.el("button", "arc-button", "Previous");
-    prev.type = "button";
-    prev.disabled = index <= 0;
-    prev.addEventListener("click", function () {
-      goCard(-1);
-    });
-    nav.appendChild(prev);
-    nav.appendChild(
-      C.el(
-        "span",
-        "card-pos",
-        atEnd
-          ? "End of the deck"
-          : F.cardPositionText(index, deckLength - 1)
-      )
+  // The pager is gone (iteration 22, owner ruling): Previous
+  // and Next duplicated the swipe on a phone, and their bar
+  // taxed every card's height. Swipes and the arrow keys move
+  // through the deck; the position rides the bottom bar's
+  // counter as a bare fraction. What replaces the bar here is
+  // the entry motion: the thrown card leaves one side and the
+  // next is pulled in from the side it enters, so paging reads
+  // as one continuous deck, never a jump cut. lastNavDir is
+  // set by goCard and read once by the render that follows it.
+  var lastNavDir = 0;
+
+  function markDeckEntry(node) {
+    if (!lastNavDir || focusReducedMotion()) return;
+    node.classList.add(
+      "deck-enter",
+      lastNavDir > 0 ? "deck-enter-next" : "deck-enter-prev"
     );
-    var next = C.el("button", "arc-button", "Next");
-    next.type = "button";
-    next.disabled = index >= deckLength - 1;
-    next.addEventListener("click", function () {
-      goCard(1);
-    });
-    nav.appendChild(next);
-    return nav;
   }
 
   // The status text at the bottom of card view (iteration 21,
   // owner ruling): the status line, the funnel line, and the
-  // Updated line move below the card and its pager, as small
-  // text at the very bottom, so the card is the first thing on
-  // screen. The elements themselves move; the list view's
-  // placement restores them to the controls row.
+  // Updated line move below the card, as small text at the very
+  // bottom, so the card is the first thing on screen. They sit
+  // above the bottom bar, which is fixed, and the body's bottom
+  // padding keeps them clear of it. The elements themselves
+  // move; the list view's placement restores them to the
+  // status row.
   function appendCardBottomMeta(list) {
     var meta = C.el("div", "card-bottom-meta");
     ["feed-status", "feed-funnel", "feed-updated"].forEach(function (id) {
@@ -1264,9 +1384,8 @@
     var status = document.getElementById("feed-status");
     var funnel = document.getElementById("feed-funnel");
     var updated = document.getElementById("feed-updated");
-    var toggle = document.querySelector(".view-toggle");
-    if (row && status) row.insertBefore(status, toggle || null);
-    if (row && funnel) row.insertBefore(funnel, toggle || null);
+    if (row && status) row.appendChild(status);
+    if (row && funnel) row.appendChild(funnel);
     var main = document.getElementById("main");
     var backdrop = document.getElementById("filter-backdrop");
     if (main && updated) main.insertBefore(updated, backdrop || null);
@@ -1280,9 +1399,15 @@
     );
     if (target === state.cardIndex) return;
     state.cardIndex = target;
+    lastNavDir = delta;
+    applyFocus("card");
     render();
-    var list = document.getElementById("feed-list");
-    if (list) list.scrollIntoView({ block: "start" });
+    lastNavDir = 0;
+    // Paging never scrolls the page (iteration 22, owner
+    // ruling): the old scrollIntoView jumped the whole page so
+    // the header scrolled away and the card snapped to the top.
+    // The deck is fitted where it sits; the card changes, the
+    // page does not move.
   }
 
   function render() {
@@ -1738,22 +1863,33 @@
     window.addEventListener("resize", function () {
       if (stageWrap && stageWrap._fit) stageWrap._fit();
     });
-    // The view control: the two icon buttons on the status row.
-    // The list is the default; the choice is the reader's and
-    // persists like the rest of their state.
-    var viewCards = document.getElementById("view-cards");
-    if (viewCards)
-      viewCards.addEventListener("click", function () {
-        setViewMode("cards");
-      });
-    var viewList = document.getElementById("view-list");
-    if (viewList)
-      viewList.addEventListener("click", function () {
-        setViewMode("list");
+    // The view control (iteration 22): the one toggle button in
+    // the bottom bar. The choice is the reader's and persists
+    // like the rest of their state.
+    var viewToggle = document.getElementById("view-toggle-btn");
+    if (viewToggle)
+      viewToggle.addEventListener("click", function () {
+        setViewMode(state.viewMode === "cards" ? "list" : "cards");
       });
     updateViewControl();
-    // Reset (iteration 21, owner ruling): at the top left of the
-    // feed controls row, balancing the view toggle at the right.
+    // The focus fade's way back (iteration 22): a press
+    // anywhere outside the card, a control included, restores
+    // the furniture. Presses inside the deck are the card's own
+    // business; pop ups and the drawer keep their own ground.
+    document.addEventListener("pointerdown", function (e) {
+      if (focusState !== "faded") return;
+      var t = e.target;
+      if (
+        t.closest &&
+        (t.closest(".card-stage-wrap") ||
+          t.closest(".bias-pop-overlay") ||
+          t.closest(".drawer"))
+      )
+        return;
+      applyFocus("outside");
+    });
+    // Reset (iteration 21, owner ruling; iteration 22 moves it
+    // to the bottom bar as an icon, a circular arrow):
     // It returns the current view to the defaults: the default
     // bar, every domain included, the default timeframe and
     // sort, and no temporary state (no reveal steps, no subject
