@@ -75,7 +75,7 @@
 body {
   margin: 0 auto;
   max-width: 46rem;
-  padding: 0 1rem 3.5rem;
+  padding: 0 0.85rem 3.5rem;
   background: var(--bg);
   color: var(--ink);
   font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -113,8 +113,8 @@ a:hover { text-decoration-thickness: 2px; }
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem 1.5rem;
-  padding: 0.85rem 0 0.95rem;
+  gap: 0.3rem 1.25rem;
+  padding: 0.4rem 0 0.5rem;
   border-bottom: 1px solid var(--border);
   background:
     radial-gradient(34rem 12rem at 12% -30%, var(--aurora-1), transparent 62%),
@@ -124,14 +124,15 @@ a:hover { text-decoration-thickness: 2px; }
 
 .brand {
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.6rem;
+  font-size: 1.15rem;
   font-weight: 700;
+  line-height: 1.1;
   margin: 0;
 }
 .brand a {
   color: var(--ink);
   text-decoration: none;
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 0.65rem;
 }
@@ -156,7 +157,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Brand logo: the light theme shows the ink logo; the dark theme swaps
  * in the reversed variant so the mark and wordmark stay legible on the
  * near black ground. chrome.js owns the data-theme attribute. */
-.brand-logo { display: block; height: 2.1rem; width: auto; }
+.brand-logo { display: block; height: 1.5rem; width: auto; }
 .brand-logo-dark { display: none; }
 [data-theme="dark"] .brand-logo-dark { display: block; }
 [data-theme="dark"] .brand-logo-light { display: none; }
@@ -166,11 +167,12 @@ a:hover { text-decoration-thickness: 2px; }
   flex-wrap: wrap;
   gap: 0.25rem 1rem;
   align-items: baseline;
+  line-height: 1.4;
 }
 .site-header nav a {
   color: var(--ink);
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 .site-header nav a:hover { text-decoration: underline; }
 .site-header nav a[aria-current="page"] {
@@ -191,11 +193,11 @@ a:hover { text-decoration-thickness: 2px; }
   font: inherit;
   display: inline-flex;
   align-items: center;
-  padding: 0.3rem;
+  padding: 0.15rem;
   transition: color 0.5s var(--ease);
 }
 .theme-toggle:hover { color: var(--ink); }
-.theme-icon { display: block; width: 19px; height: 19px; }
+.theme-icon { display: block; width: 17px; height: 17px; }
 .theme-icon-sun { display: none; }
 [data-theme="dark"] .theme-icon-sun { display: block; }
 [data-theme="dark"] .theme-icon-moon { display: none; }
@@ -203,11 +205,11 @@ a:hover { text-decoration-thickness: 2px; }
 /* Feed -------------------------------------------------------------------- */
 
 .page-title {
-  font-size: 2rem;
+  font-size: 1.7rem;
   font-weight: 650;
   letter-spacing: -0.01em;
   line-height: 1.2;
-  margin: 1.5rem 0 0.6rem;
+  margin: 1rem 0 0.45rem;
 }
 .lede { color: var(--muted); margin: 0 0 0.5rem; }
 /* The status row: the status line and the one quiet Filters
@@ -217,9 +219,15 @@ a:hover { text-decoration-thickness: 2px; }
   display: flex;
   align-items: baseline;
   gap: 1rem;
-  margin: 0.15rem 0 0.35rem;
+  margin: 0.1rem 0 0.2rem;
 }
-.feed-status { color: var(--muted); margin: 0; flex: 1 1 auto; }
+.feed-status {
+  color: var(--muted);
+  margin: 0;
+  flex: 1 1 auto;
+  font-size: 0.92rem;
+  line-height: 1.42;
+}
 /* The Filters control is a quiet text control, in the register of
  * the old bar's Adjust word: no border, no fill, the accent at
  * rest, an underline on hover. Closed it reads Filters, or
@@ -230,38 +238,34 @@ a:hover { text-decoration-thickness: 2px; }
   border: none;
   padding: 0.15rem 0;
   font: inherit;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
+  line-height: 1.42;
   color: var(--accent);
   cursor: pointer;
   flex: none;
   white-space: nowrap;
 }
 .filters-button:hover { text-decoration: underline; }
-/* The funnel line sits under the status row, in the same small
- * muted register as the updated line below it: the latest run's
- * scale, stated once, as editorial furniture. It is not a filter
- * and carries no control. When the run's stats are missing the
- * line never renders and the stack is exactly as it was. */
+/* One quiet line under the status row carries the opening's two
+ * facts about the run: the funnel (the latest run's scale, from
+ * the run statistics) and the updated stamp, in the date's short
+ * form. Iteration 9 gave each its own line; iteration 10 merged
+ * them at the owner's density ruling, so the numbers and the stamp
+ * survive in one line of editorial furniture. It is not a filter
+ * and carries no control. Whichever fact is missing simply does
+ * not appear; when both are missing the line never renders. */
 .feed-funnel {
   color: var(--muted);
   font-size: 0.8rem;
-  margin: 0 0 0.15rem;
-}
-/* The updated line sits under the status row, in the date's short
- * form: a small muted line of its own, as it was before it rode in
- * the filter toolbar. */
-.feed-generated {
-  color: var(--muted);
-  font-size: 0.8rem;
-  margin: 0 0 0.9rem;
+  margin: 0 0 0.45rem;
 }
 
-/* A return visit slims the title treatment: smaller, closer, the
- * reader came for the stories. The first visit keeps the full title
- * and the manifesto line under it. */
+/* A return visit slims the title treatment further: smaller,
+ * closer, the reader came for the stories. The first visit keeps
+ * the fuller title and the manifesto line under it. */
 .return-visit .page-title {
-  font-size: 1.45rem;
-  margin: 0.85rem 0 0.35rem;
+  font-size: 1.2rem;
+  margin: 0.4rem 0 0.2rem;
 }
 
 /* The filter panel. It is not part of the opening stack: the
@@ -336,12 +340,14 @@ a:hover { text-decoration-thickness: 2px; }
 .segmented label { font-weight: 400; cursor: pointer; }
 .segmented input { accent-color: var(--accent); }
 
-/* Iteration 6 breathing room: the feed gap, the card padding, and
- * the spacing between the card's headline, metadata line, score
- * line, and summary each grew by one measured step (about a quarter
- * again). Nothing else moved; the rhythm, not the content, was the
- * register gap the panel named. */
-.feed-list { display: grid; gap: 2.25rem; }
+/* Iteration 6 breathing room grew the feed gap, the card padding,
+ * and the spacing inside the card by one measured step. Iteration
+ * 10, at the owner's density ruling, takes that step back: the gap,
+ * the padding, and the card's internal spacing each tighten by one
+ * step so more than one story lives on a phone screen. The owner's
+ * ruling supersedes the panel's breathing room direction where the
+ * two conflict; the rhythm is tighter, the structure unchanged. */
+.feed-list { display: grid; gap: 1.15rem; }
 
 @keyframes card-arrive {
   from { opacity: 0; transform: translateY(8px); }
@@ -352,7 +358,7 @@ a:hover { text-decoration-thickness: 2px; }
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 20px;
-  padding: 1.9rem 1.75rem;
+  padding: 1.15rem 1.2rem;
   box-shadow: var(--shadow);
   animation: card-arrive 0.8s var(--ease) both;
   transition: background-color 0.6s var(--ease),
@@ -453,10 +459,10 @@ a:hover { text-decoration-thickness: 2px; }
 .card-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.4rem 0.75rem;
+  gap: 0.35rem 0.6rem;
   align-items: baseline;
-  margin: 0 0 0.55rem;
-  font-size: 0.85rem;
+  margin: 0 0 0.4rem;
+  font-size: 0.8rem;
   color: var(--muted);
 }
 /* Domain tags on a card are labels, not controls: plain quiet
@@ -464,17 +470,32 @@ a:hover { text-decoration-thickness: 2px; }
  * a tap. The filter chips are the controls, bordered pills with a
  * check; the two treatments never look alike. */
 .tag {
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   font-weight: 600;
   letter-spacing: 0.02em;
   color: var(--muted);
 }
 .card-headline {
-  font-size: 1.45rem;
+  font-size: 1.3rem;
   font-weight: 650;
   letter-spacing: -0.01em;
-  line-height: 1.3;
-  margin: 0 0 0.7rem;
+  line-height: 1.27;
+  margin: 0 0 0.5rem;
+}
+/* The headline is the way into the article (owner ruling,
+ * iteration 10): it opens the event's primary article in a new
+ * tab. At rest it keeps the headline's own treatment exactly: no
+ * underline, no link color. Hover answers with the accent and an
+ * underline; focus takes the global focus ring. */
+.card-headline a {
+  color: inherit;
+  text-decoration: none;
+}
+.card-headline a:hover {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
 }
 .score-line { margin: 0 0 0.8rem; }
 /* The score on the card face is quiet text beside a small dot:
@@ -485,7 +506,7 @@ a:hover { text-decoration-thickness: 2px; }
   align-items: center;
   gap: 0.45rem;
   color: var(--muted);
-  font-size: 0.98rem;
+  font-size: 0.93rem;
   font-variant-numeric: tabular-nums;
 }
 /* The number sits at the same weight and color as the word beside
@@ -499,22 +520,22 @@ a:hover { text-decoration-thickness: 2px; }
   background: var(--accent);
   opacity: 0.75;
 }
-.summary { margin: 0 0 1rem; }
+.summary { font-size: 0.95rem; line-height: 1.55; margin: 0 0 0.6rem; }
 /* The assessment block (iteration 7): the significance line and
  * the trust and arc line grouped under the summary as one quieter
- * unit. A little more leading above the block than either line
- * carried in the old stack, and the two lines close together
- * inside it. */
-.card-assess { margin: 1.15rem 0 0.85rem; }
-.card-assess .score-line { margin: 0 0 0.3rem; }
+ * unit, the two lines close together inside it. Iteration 10
+ * tightened the air above and below the block with the rest of
+ * the card. */
+.card-assess { margin: 0.65rem 0 0.5rem; }
+.card-assess .score-line { margin: 0 0 0.2rem; }
 .card-assess .meta-line { margin: 0; }
 /* One metadata line under the score: the trust words, then the
  * arc's end, on a single row. */
-.meta-line { margin: 0 0 0.8rem; color: var(--muted); font-size: 0.88rem; }
+.meta-line { margin: 0 0 0.5rem; color: var(--muted); font-size: 0.84rem; }
 .differ-kind { font-weight: 600; color: var(--ink); }
 
-.why-score { margin: 0 0 0.75rem; }
-.why-score summary { cursor: pointer; color: var(--accent); font-size: 0.95rem; }
+.why-score { margin: 0 0 0.5rem; }
+.why-score summary { cursor: pointer; color: var(--accent); font-size: 0.92rem; }
 .why-body { padding: 0.5rem 0 0; }
 .meter-row {
   display: grid;
@@ -553,10 +574,12 @@ a:hover { text-decoration-thickness: 2px; }
 .differ {
   border-left: 3px solid var(--border);
   padding: 0.25rem 0 0.25rem 0.9rem;
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
 }
 .differ-title, .sources-title {
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 600;
   margin: 0 0 0.3rem;
   color: var(--ink);
@@ -570,7 +593,7 @@ a:hover { text-decoration-thickness: 2px; }
  * button that opens the full list in place. It is a button, not a
  * link: a soft border and a pill shape, in the register of the
  * other quiet controls, because it expands rather than navigates. */
-.sources-compact { margin: 0; color: var(--muted); }
+.sources-compact { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .sources-more {
   font: inherit;
   font-size: 0.9rem;
@@ -595,7 +618,7 @@ a:hover { text-decoration-thickness: 2px; }
   font-size: 0.75rem;
   font-weight: 600;
 }
-.source-headline { display: block; color: var(--muted); font-size: 0.88rem; }
+.source-headline { display: block; color: var(--muted); font-size: 0.84rem; }
 
 /* Pill actions. Quiet ones rest on a soft border; the follow control
  * carries the accent, as one of the few places the accent is spent;
@@ -604,8 +627,8 @@ a:hover { text-decoration-thickness: 2px; }
   font: inherit;
   cursor: pointer;
   border-radius: 999px;
-  padding: 0.5rem 1.1rem;
-  margin-top: 0.5rem;
+  padding: 0.42rem 1rem;
+  margin-top: 0.4rem;
   transition: background-color 0.5s var(--ease), color 0.5s var(--ease),
     border-color 0.5s var(--ease);
 }
@@ -727,7 +750,7 @@ a:hover { text-decoration-thickness: 2px; }
 .archive-list { list-style: none; padding: 0; margin: 1rem 0; }
 .archive-list li { margin: 0.4rem 0; }
 .archive-day-button { margin-top: 0; width: 100%; text-align: left; }
-#archive-day { display: grid; gap: 2.25rem; margin-top: 1.5rem; }
+#archive-day { display: grid; gap: 1.15rem; margin-top: 1.5rem; }
 .fixture-note { color: var(--muted); }
 
 /* Settings ----------------------------------------------------------------- */
@@ -825,7 +848,7 @@ a:hover { text-decoration-thickness: 2px; }
 }
 
 @media (max-width: 34rem) {
-  .page-title { font-size: 1.6rem; }
-  .card-headline { font-size: 1.25rem; }
+  .page-title { font-size: 1.45rem; }
+  .card-headline { font-size: 1.13rem; }
   .meter-row { grid-template-columns: 5.5rem 1fr 2.2rem; }
 }

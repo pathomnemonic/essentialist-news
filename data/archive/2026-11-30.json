@@ -4,177 +4,296 @@
  "fixture": true,
  "events": [
   {
-   "id": "3bc8da52da110c24",
-   "headline": "Nations sign treaty to phase out coal power by 2040",
-   "consensus_summary": "More than forty countries signed a treaty in Geneva on Monday committing them to phase out coal power by 2040, in what negotiators described as a structural shift in global energy policy.",
+   "id": "fixture-13",
+   "headline": "Gene therapy restores hearing in children born with a rare deafness gene",
+   "consensus_summary": "Children born with a rare genetic form of deafness gained functional hearing after a one-time gene therapy, in results clinicians called the strongest evidence yet that the approach works for this condition.",
    "sources_differ": [
     {
      "type": "fact",
-     "text": "Outlets give different figures for key numbers in this story."
+     "text": "Clinical coverage reports 11 of 12 children responding; one outlet counts 10, excluding a child whose follow-up is incomplete."
+    }
+   ],
+   "scale": 7.5,
+   "permanence": 8.5,
+   "composite": 8.0,
+   "pre_score": 7.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "STAT",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/gene-therapy-hearing",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
+     "tier": 1
     },
     {
-     "type": "framing",
-     "text": "Outlets lead with different aspects of the story."
+     "source": "STAT",
+     "url": "https://fixture.example/articles/gene-therapy-stat",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/gene-therapy-bbc",
+     "title": "Gene therapy restores hearing in children born with a rare deafness gene",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/gene-therapy-hearing",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T03:00:00Z",
+     "scale": 7.5,
+     "permanence": 8.5,
+     "composite": 8.0
+    }
+   ],
+   "event_date": "2026-11-30T03:00:00Z"
+  },
+  {
+   "id": "fixture-17",
+   "headline": "Regional observatory reports a rare comet brightening sharply",
+   "consensus_summary": "A regional observatory reported that a little watched comet has brightened far beyond its forecast as it approaches the sun, a claim no other observatory has yet confirmed; others are checking tonight.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0,
+   "pre_score": 5.7,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 1,
+   "outlet_count": 1,
+   "lineage_count": 1,
+   "single_source": true,
+   "early_developing": true,
+   "sources": [
+    "Sky & Telescope"
+   ],
+   "links": [
+    {
+     "source": "Sky & Telescope",
+     "url": "https://fixture.example/articles/comet-brightening",
+     "title": "Regional observatory reports a rare comet brightening sharply",
+     "tier": 3
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/comet-brightening",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T20:00:00Z",
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-11-30T20:00:00Z"
+  },
+  {
+   "id": "fixture-18",
+   "headline": "Open-weight model matches frontier systems on independent benchmarks",
+   "consensus_summary": "An open-weight AI model released this week matched the leading proprietary systems on a suite of independently run benchmarks, narrowing a capability gap that had defined the industry's economics.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Benchmark coverage differs: two outlets report parity on the full suite; one notes the open model still trails on long horizon agentic tasks."
+    }
+   ],
+   "scale": 8.0,
+   "permanence": 7.0,
+   "composite": 7.5,
+   "pre_score": 7.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "Reuters",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://fixture.example/articles/open-model-benchmarks",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/open-model-reuters",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/open-model-guardian",
+     "title": "Open-weight model matches frontier systems on independent benchmarks",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/open-model-benchmarks",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T14:00:00Z",
+     "scale": 8.0,
+     "permanence": 7.0,
+     "composite": 7.5
+    }
+   ],
+   "event_date": "2026-11-30T14:00:00Z"
+  },
+  {
+   "id": "fixture-22",
+   "headline": "Central bank raises rates by half a point, citing sticky inflation",
+   "consensus_summary": "The central bank raised its benchmark rate by half a percentage point, its largest move this cycle, citing inflation that has stayed above target for nine consecutive months.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "Markets coverage is split on whether this ends the tightening cycle; the bank's own statement pointedly does not say."
     }
    ],
    "scale": 6.0,
    "permanence": 5.0,
    "composite": 5.5,
-   "pre_score": 5.4,
+   "pre_score": 5.2,
    "score_flags": [],
    "summary_kind": "llm",
-   "scored_by": "fake",
+   "scored_by": "fixture",
    "domains": [
     "Macroeconomics"
    ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 2,
-   "languages": [
-    "en"
-   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Fixture Gazette",
-    "Fixture Wire"
+    "Financial Times",
+    "Bloomberg",
+    "Reuters"
    ],
    "links": [
     {
-     "source": "Fixture Wire",
-     "url": "https://fixture.example/articles/coal-treaty",
-     "title": "Nations sign treaty to phase out coal power by 2040",
-     "tier": 1
+     "source": "Financial Times",
+     "url": "https://fixture.example/articles/rates-hike-ft",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 3
     },
     {
-     "source": "Fixture Gazette",
-     "url": "https://fixture.example/articles/geneva-coal",
-     "title": "Coal phase-out treaty agreed in Geneva",
+     "source": "Bloomberg",
+     "url": "https://fixture.example/articles/rates-hike-bb",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
+     "tier": 3
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/rates-hike-reuters",
+     "title": "Central bank raises rates by half a point, citing sticky inflation",
      "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/coal-treaty",
+   "primary_link": "https://fixture.example/articles/rates-hike-ft",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T07:30:00+00:00",
+     "at": "2026-11-30T09:00:00Z",
      "scale": 6.0,
      "permanence": 5.0,
      "composite": 5.5
     }
    ],
-   "event_date": "2026-11-30T07:30:00+00:00"
+   "event_date": "2026-11-30T09:00:00Z"
   },
   {
-   "id": "e92166dccdb44b11",
-   "headline": "Central bank raises interest rates by half a point to fight inflation",
-   "consensus_summary": "The central bank raised its benchmark interest rate by half a percentage point on Monday, citing persistent inflation that has stayed above target for nine consecutive months.",
+   "id": "fixture-27",
+   "headline": "Fusion pilot plant reports net energy gain for a full hour",
+   "consensus_summary": "A fusion pilot plant sustained net energy gain for a full hour, ten times longer than any previous run, a milestone engineers said moves the technology from physics demonstration toward engineering.",
    "sources_differ": [
     {
-     "type": "framing",
-     "text": "Outlets lead with different aspects of the story."
+     "type": "interpretation",
+     "text": "Specialist coverage urges caution: the gain figure counts energy at the plasma, not net electricity to the grid."
     }
    ],
-   "scale": 5.0,
-   "permanence": 4.0,
-   "composite": 4.5,
-   "pre_score": 4.7,
+   "scale": 8.5,
+   "permanence": 7.5,
+   "composite": 8.0,
+   "pre_score": 7.7,
    "score_flags": [],
    "summary_kind": "llm",
-   "scored_by": "fake",
+   "scored_by": "fixture",
    "domains": [
-    "Macroeconomics"
+    "Climate & Energy",
+    "Science & Medicine"
    ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 2,
-   "languages": [
-    "en"
-   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Fixture Gazette",
-    "Fixture Wire"
+    "Nature",
+    "Reuters",
+    "BBC News"
    ],
    "links": [
     {
-     "source": "Fixture Wire",
-     "url": "https://fixture.example/articles/central-bank-rates",
-     "title": "Central bank raises interest rates by half a point to fight inflation",
+     "source": "Nature",
+     "url": "https://fixture.example/articles/fusion-hour",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
      "tier": 1
     },
     {
-     "source": "Fixture Gazette",
-     "url": "https://fixture.example/articles/rates-reaction",
-     "title": "Interest rates go up as central bank acts on inflation",
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/fusion-reuters",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
      "tier": 2
-    }
-   ],
-   "primary_link": "https://fixture.example/articles/central-bank-rates",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-30T08:00:00+00:00",
-     "scale": 5.0,
-     "permanence": 4.0,
-     "composite": 4.5
-    }
-   ],
-   "event_date": "2026-11-30T08:00:00+00:00"
-  },
-  {
-   "id": "c06f04fe492e6176",
-   "headline": "River floods displace thousands after levee breach in the north",
-   "consensus_summary": "Floods displaced thousands of residents after a river levee breached in the north on Monday, with rescue teams moving people from low-lying districts as waters rose through the night.",
-   "sources_differ": null,
-   "scale": 5.0,
-   "permanence": 4.0,
-   "composite": 4.5,
-   "pre_score": 4.4,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "fake",
-   "domains": [
-    "Macroeconomics"
-   ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 1,
-   "languages": [
-    "en"
-   ],
-   "single_source": true,
-   "early_developing": false,
-   "sources": [
-    "Fixture Gazette",
-    "Fixture Wire"
-   ],
-   "links": [
-    {
-     "source": "Fixture Wire",
-     "url": "https://fixture.example/articles/river-floods",
-     "title": "River floods displace thousands after levee breach in the north",
-     "tier": 1
     },
     {
-     "source": "Fixture Gazette",
-     "url": "https://fixture.example/articles/floods-wire-copy",
-     "title": "River floods displace thousands after levee breach",
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/fusion-bbc",
+     "title": "Fusion pilot plant reports net energy gain for a full hour",
      "tier": 2
     }
    ],
-   "primary_link": "https://fixture.example/articles/river-floods",
+   "primary_link": "https://fixture.example/articles/fusion-hour",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-11-30T10:30:00+00:00",
-     "scale": 5.0,
-     "permanence": 4.0,
-     "composite": 4.5
+     "at": "2026-11-30T17:00:00Z",
+     "scale": 8.5,
+     "permanence": 7.5,
+     "composite": 8.0
     }
    ],
-   "event_date": "2026-11-30T10:30:00+00:00"
+   "event_date": "2026-11-30T17:00:00Z"
   }
  ]
 }

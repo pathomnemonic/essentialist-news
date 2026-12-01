@@ -1,0 +1,186 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-11-29",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-03",
+   "headline": "Nations sign treaty to phase out coal power by 2040",
+   "consensus_summary": "More than forty countries signed a treaty in Geneva committing them to phase out coal power by 2040, the first binding international agreement on coal, with a financed transition fund for developing economies.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Most outlets lead on the 2040 deadline; energy press coverage stresses that the enforcement protocol is still unwritten."
+    },
+    {
+     "type": "fact",
+     "text": "One outlet reports 43 signatories; the treaty secretariat's own list shows 41."
+    }
+   ],
+   "scale": 8.5,
+   "permanence": 8.5,
+   "composite": 8.5,
+   "pre_score": 8.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reuters",
+    "BBC News",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/coal-treaty-signed",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/coal-treaty-bbc",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/coal-treaty-guardian",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/coal-treaty-aljazeera",
+     "title": "Nations sign treaty to phase out coal power by 2040",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/coal-treaty-signed",
+   "story_arc_id": "arc-coal-treaty",
+   "score_history": [
+    {
+     "at": "2026-11-29T17:00:00Z",
+     "scale": 8.5,
+     "permanence": 8.5,
+     "composite": 8.5
+    }
+   ],
+   "event_date": "2026-11-29T17:00:00Z"
+  },
+  {
+   "id": "fixture-21",
+   "headline": "Undersea cable fault slows traffic between two continents for a day",
+   "consensus_summary": "A fault on a major undersea cable slowed internet traffic between two continents for roughly a day before repair ships restored full capacity, with no data loss reported.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 2.5,
+   "composite": 3.5,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "fixture",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC News",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/cable-fault",
+     "title": "Undersea cable fault slows traffic between two continents for a day",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/cable-fault-reuters",
+     "title": "Undersea cable fault slows traffic between two continents for a day",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/cable-fault",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-29T19:00:00Z",
+     "scale": 4.5,
+     "permanence": 2.5,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-11-29T19:00:00Z"
+  },
+  {
+   "id": "fixture-31",
+   "headline": "Electoral commission orders a full recount in a disputed region",
+   "consensus_summary": "The electoral commission ordered a full recount of ballots in a disputed region after an audit found mismatched tallies, delaying certification of the national result by at least a week.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "One outlet reports the mismatch affects 2 percent of ballots; the commission's statement says 'a small number of precincts' without a figure."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 3.5,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 1,
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "Associated Press",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Associated Press",
+     "url": "https://fixture.example/articles/recount-ordered",
+     "title": "Electoral commission orders a full recount in a disputed region",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/recount-bbc",
+     "title": "Electoral commission orders a full recount in a disputed region",
+     "tier": 2
+    }
+   ],
+   "primary_link": "https://fixture.example/articles/recount-ordered",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-29T14:00:00Z",
+     "scale": 5.5,
+     "permanence": 3.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-11-29T14:00:00Z"
+  }
+ ]
+}
