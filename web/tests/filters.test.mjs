@@ -873,7 +873,10 @@ test("card order: story first, then the assessment block, then evidence", () => 
       card.children.map((n) => n.className),
       ["card-meta", "card-headline", "summary", "card-assess",
        "why-score", "differ", "sources"]);
-    assert.equal(card.children[1].textContent, "A headline");
+    // The headline's words ride in its link (iteration 10): the
+    // heading holds one anchor, and the anchor holds the text.
+    assert.equal(card.children[1].children.length, 1);
+    assert.equal(card.children[1].children[0].textContent, "A headline");
     assert.equal(card.children[2].textContent, "A summary.");
     // Inside the block: the significance line, then the trust and
     // arc line, close together.
@@ -941,6 +944,65 @@ test("a built card carries the relative time judged against the given clock", ()
     const meta = card.children[0];
     const date = meta.children.find((n) => n.className === "card-date");
     assert.equal(date.textContent, "3 hours ago");
+  } finally {
+    delete globalThis.document;
+  }
+});
+
+test("the headline opens the event's primary article in a new tab", () => {
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const base = {
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 7.5, scale: 7, permanence: 8,
+      source_count: 2, outlet_count: 2, lineage_count: 2,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [],
+      sources_differ: null,
+      story_arc_id: null,
+    };
+    const headlineOf = (card) => card.children[1];
+    // The primary link governs, even when it is not the first
+    // link in the array: it is the pipeline's named article.
+    const withPrimary = Cards.eventCard({
+      ...base, id: "card-link-1",
+      links: [
+        { source: "B", url: "https://x.example/2", title: "A headline", tier: 2 },
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+      ],
+      primary_link: "https://x.example/1",
+    }, {});
+    const anchor = headlineOf(withPrimary).children[0];
+    assert.equal(anchor.tagName, "A");
+    assert.equal(anchor.href, "https://x.example/1");
+    assert.equal(anchor.target, "_blank");
+    assert.equal(anchor.rel, "noopener noreferrer");
+    assert.equal(anchor.textContent, "A headline");
+    // Without a primary link, the first source in the card's own
+    // order stands in.
+    const noPrimary = Cards.eventCard({
+      ...base, id: "card-link-2",
+      links: [
+        { source: "B", url: "https://x.example/2", title: "A headline", tier: 2 },
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+      ],
+      primary_link: null,
+    }, {});
+    assert.equal(headlineOf(noPrimary).children[0].href, "https://x.example/2");
+    // With no links at all, the headline is plain text: no anchor.
+    const noLinks = Cards.eventCard({
+      ...base, id: "card-link-3", links: [], primary_link: null,
+    }, {});
+    assert.equal(headlineOf(noLinks).children.length, 0);
+    assert.equal(headlineOf(noLinks).textContent, "A headline");
+    assert.equal(Cards.headlineHref({ links: [], primary_link: null }), null);
   } finally {
     delete globalThis.document;
   }

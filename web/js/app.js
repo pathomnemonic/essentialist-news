@@ -590,12 +590,34 @@
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
-  // The funnel line: the latest run's scale, in one quiet line
-  // under the status row. It reads data/stats.json, the same file
-  // the Scoring page's run section reads, and it is built by a
-  // pure builder from the numbers that file carries. When the
-  // file is missing or the numbers are absent, the line stays
-  // hidden and the opening stack is unchanged.
+  // The run line: one quiet line under the status row carrying
+  // the opening's two facts about the run, the funnel and the
+  // updated stamp. Iteration 9 gave each its own line; iteration
+  // 10 merged them at the owner's density ruling, so the numbers
+  // and the stamp survive in a single line. The funnel half reads
+  // data/stats.json, the same file the Scoring page's run section
+  // reads, built by a pure builder from the numbers that file
+  // carries; the stamp half comes from the feed itself, in the
+  // date's short form (the full timestamp lives in the data). The
+  // two halves load independently and the line renders whichever
+  // have arrived; when neither has, the line stays hidden.
+  var funnelText = null;
+  var updatedText = null;
+
+  function renderRunLine() {
+    var node = document.getElementById("feed-funnel");
+    if (!node) return;
+    var parts = [];
+    if (funnelText) parts.push(funnelText);
+    if (updatedText) parts.push(updatedText);
+    if (!parts.length) {
+      node.hidden = true;
+      return;
+    }
+    node.textContent = parts.join(" ");
+    node.hidden = false;
+  }
+
   function loadFunnelLine() {
     fetch(cfg.STATS_URL)
       .then(function (r) {
@@ -603,15 +625,11 @@
         return r.json();
       })
       .then(function (stats) {
-        var line = F.funnelLine(stats);
-        var node = document.getElementById("feed-funnel");
-        if (line && node) {
-          node.textContent = line;
-          node.hidden = false;
-        }
+        funnelText = F.funnelLine(stats);
+        renderRunLine();
       })
       .catch(function () {
-        /* No stats file: the line simply never appears. */
+        /* No stats file: the funnel half simply never appears. */
       });
   }
 
@@ -646,12 +664,13 @@
         (feed.story_arcs || []).forEach(function (arc) {
           state.arcs[arc.id] = arc;
         });
-        var gen = document.getElementById("feed-generated");
-        // The updated line sits under the status row in the date's
-        // short form; the full timestamp lives in the data.
-        if (feed.generated_at)
-          gen.textContent = "Updated " + C.formatDate(feed.generated_at);
-        if (feed.fixture) gen.textContent += " · Fixture";
+        // The updated stamp joins the run line under the status
+        // row, after the funnel half when that has loaded.
+        if (feed.generated_at) {
+          updatedText = "Updated " + C.formatDate(feed.generated_at);
+          if (feed.fixture) updatedText += " · Fixture";
+          renderRunLine();
+        }
         render();
       })
       .catch(function () {

@@ -409,6 +409,20 @@
     return parts.length ? parts.join(" · ") : null;
   }
 
+  // The headline's target: the article itself. The event carries
+  // the pipeline's primary link (primary_link: the representative
+  // item's URL, the highest tier source's earliest piece, the same
+  // link the sources list orders first), and the headline opens
+  // it. Without a primary link, the first source in the card's own
+  // order stands in. Without any links at all there is nowhere to
+  // go, and the headline stays plain text. A pure builder, so the
+  // tests can pin the choice without a DOM.
+  function headlineHref(ev) {
+    if (ev.primary_link) return ev.primary_link;
+    var links = orderedLinks(ev);
+    return links.length ? links[0].url : null;
+  }
+
   // Build one event card. opts.onArcClick(arcId), when given, is wired to
   // the "Previously on this story" button for events that belong to an arc.
   // opts.arcStatus, when given, is the arc's lifecycle status; a resolved
@@ -429,8 +443,22 @@
     );
     card.appendChild(meta);
 
-    var headline = el("h2", "card-headline", ev.headline);
+    // The headline opens the article (owner ruling, iteration 10):
+    // the event's primary link, in a new tab, with the source
+    // links' own rel. The anchor keeps the headline's treatment at
+    // rest; the link styling lives in the stylesheet's hover rule.
+    var headline = el("h2", "card-headline");
     headline.id = "h-" + ev.id;
+    var href = headlineHref(ev);
+    if (href) {
+      var headlineLink = el("a", "headline-link", ev.headline);
+      headlineLink.href = href;
+      headlineLink.target = "_blank";
+      headlineLink.rel = "noopener noreferrer";
+      headline.appendChild(headlineLink);
+    } else {
+      headline.textContent = ev.headline;
+    }
     card.appendChild(headline);
 
     // The story reads first: the summary sits directly under the
@@ -500,6 +528,7 @@
     orderedLinks: orderedLinks,
     trustLine: trustLine,
     trustLineText: trustLineText,
+    headlineHref: headlineHref,
     metaLineText: metaLineText,
     scoreFaceText: scoreFaceText,
     scoreHistoryText: scoreHistoryText,
