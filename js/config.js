@@ -22,8 +22,10 @@
   var DEFAULT_MIN_SCORE = 5.5;
 
   // Personal RSS links are static files at unguessable token URLs
-  // (ARCHITECTURE.md SS1b). Display-only until accounts exist.
-  var RSS_URL_TEMPLATE = "/rss/{token}.xml";
+  // (ARCHITECTURE.md SS1b). The template is relative, like FEED_URL:
+  // the site is served from a subpath, so a leading slash would
+  // resolve to the domain root and 404 even when the file exists.
+  var RSS_URL_TEMPLATE = "rss/{token}.xml";
   var RSS_TOKEN_PLACEHOLDER = "your-token";
 
   var AppConfig = {
@@ -163,6 +165,26 @@
     ],
     DEFAULT_TEXT_SIZE: "standard",
     TEXT_SIZE_KEY: "text_size",
+    // Personalization (iteration 21, gap G9): the reader's
+    // per subject bars, watch words, outlet controls, pinned
+    // subjects, density, reading font, and front page choice,
+    // stored as one object on this device under PERSONAL_KEY.
+    // The logic lives in personalize.js; chrome.js applies the
+    // density and font choices on every page, reading them from
+    // the same stored object. READ_COUNTS_KEY holds how many
+    // stories the reader has read per subject on this device:
+    // the personal front page's weights, and nothing else.
+    PERSONAL_KEY: "personalization",
+    READ_COUNTS_KEY: "subject_read_counts",
+    DENSITIES: [
+      { id: "compact", name: "Compact" },
+      { id: "standard", name: "Standard" },
+      { id: "roomy", name: "Roomy" },
+    ],
+    READING_FONTS: [
+      { id: "sans", name: "Sans" },
+      { id: "serif", name: "Serif" },
+    ],
     // The Supabase project every PathoMnemonic app shares. The anon
     // key is a public client key by design (row level security is
     // the boundary); the service role key never appears in client
