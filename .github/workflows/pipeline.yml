@@ -125,7 +125,12 @@ jobs:
         run: |
           git config user.name "pipeline-bot"
           git config user.email "pipeline-bot@users.noreply.github.com"
-          git add web/data web/manifest.webmanifest web/rss app/llm-budget.json
+          git add web/data web/manifest.webmanifest app/llm-budget.json
+          # web/rss exists only when the RSS step generated or the
+          # checkout already carried it; a bare pathspec for a
+          # missing directory fails the whole add (hit 2026-12-01,
+          # when it cost a finished run its publish).
+          if [ -d web/rss ]; then git add web/rss; fi
           if git diff --cached --quiet; then
             echo "Site data unchanged; nothing to commit."
           else

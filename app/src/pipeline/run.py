@@ -689,6 +689,15 @@ def run_live(out_dir: Path) -> dict:
             "llm_budget_allowance": allowance,
             "llm_budget_day_before": ledger,
             "overflow_models_probed": probed,
+            # One contained Batch API probe per run (see llm.py):
+            # settles whether the asynchronous batch product, the
+            # one volume lever with no fidelity cost, is open to
+            # this project's free tier at all.
+            "gemini_batch_probe": (
+                GeminiProvider(os.environ["GEMINI_API_KEY"]).probe_batch_api()
+                if os.environ.get("GEMINI_API_KEY")
+                else "no gemini key"
+            ),
         },
     )
     _record_spend(ledger, wrapper.calls_used)

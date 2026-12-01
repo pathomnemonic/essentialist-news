@@ -229,6 +229,68 @@ class GeminiProvider:
         )
         return validate_result(self._generate_json(prompt))
 
+    def probe_batch_api(self, wait_seconds: float = 150.0) -> str:
+        """Probe the asynchronous Batch API with one tiny request.
+
+        The Batch API is a different product from prompt batching:
+        every request in a batch job is still its own context, so it
+        would multiply volume with no cross event anchoring — if the
+        free tier allows it at all, which is exactly what this probe
+        settles. Returns a short status string for the run report;
+        never raises and never touches production scoring.
+        """
+        import time as _time
+
+        base = "https://generativelanguage.googleapis.com/v1beta"
+        try:
+            created = _post_json(
+                f"{base}/models/{self.model}:batchGenerateContent?key={self.api_key}",
+                {
+                    "batch": {
+                        "display_name": "essentialist-probe",
+                        "input_config": {
+                            "requests": {
+                                "requests": [
+                                    {
+                                        "request": {
+                                            "contents": [
+                                                {"parts": [{"text": "Return only this exact JSON object: {}"}]}
+                                            ],
+                                            "generationConfig": {
+                                                "responseMimeType": "application/json"
+                                            },
+                                        },
+                                        "metadata": {"key": "probe"},
+                                    }
+                                ]
+                            }
+                        },
+                    }
+                },
+                {},
+            )
+            name = created.get("name") or (created.get("batch") or {}).get("name")
+            if not name:
+                return f"unexpected create response: {str(created)[:120]}"
+            deadline = _time.monotonic() + wait_seconds
+            state = "unknown"
+            while True:
+                req = urllib.request.Request(
+                    f"{base}/{name}?key={self.api_key}", method="GET"
+                )
+                with urllib.request.urlopen(req, timeout=60) as resp:
+                    job = json.loads(resp.read().decode("utf-8"))
+                state = (job.get("state") or (job.get("batch") or {}).get("state")
+                         or "unknown")
+                if state not in ("JOB_STATE_PENDING", "JOB_STATE_RUNNING",
+                                 "JOB_STATE_QUEUED", "unknown"):
+                    return f"batch job reached {state}"
+                if _time.monotonic() >= deadline:
+                    return f"batch job accepted, still {state} after {int(wait_seconds)}s"
+                _time.sleep(20.0)
+        except Exception as exc:  # the probe must never fail a run
+            return f"batch api error: {type(exc).__name__}: {str(exc)[:160]}"
+
     def score_batch(self, payloads: list[dict]) -> list[dict | None]:
         """Score several payloads in one request (owner's scale plan).
 

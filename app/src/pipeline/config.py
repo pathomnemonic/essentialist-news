@@ -105,7 +105,20 @@ LLM_CALLS_PER_DAY_BUDGET = 440
 # binding limit is tokens (200k/day), not requests, so this budget is
 # a pacing guard, not the quota itself.
 OVERFLOW_CALLS_PER_RUN_BUDGET = 50
-OVERFLOW_GEMINI_MODELS = ["gemini-2.5-flash-lite", "gemini-3.5-flash"]
+# Probed per run, one tiny request each; only models that answer
+# join the chain. The 2026-12-01 verification run probed
+# gemini-2.5-flash-lite and gemini-3.5-flash: both unreachable for
+# this project. The wider list costs four extra requests a day and
+# settles the remaining generations (3.8 Flash is reported at only
+# ~20 requests/day, but a bucket is a bucket).
+OVERFLOW_GEMINI_MODELS = [
+    "gemini-2.5-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-3.8-flash",
+    "gemini-2.5-flash",
+    "gemini-2.0-flash-lite",
+    "gemini-2.0-flash",
+]
 LLM_MIN_INTERVAL_SECONDS = 4.0    # pacing between calls
 LLM_MAX_RETRIES = 3               # per provider, exponential backoff
 GEMINI_MODEL = "gemini-3.5-flash-lite"
