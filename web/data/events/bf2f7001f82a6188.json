@@ -1,0 +1,80 @@
+{
+ "id": "bf2f7001f82a6188",
+ "headline": "Advances in quantum machine learning and error correction announced across multiple institutions",
+ "consensus_summary": "Recent developments in quantum computing feature both algorithmic improvements and hardware-level error correction breakthroughs. Researchers introduced the Soft Mixture of Quantum Experts (Soft-MoQE) architecture on arXiv, utilizing a classical gating network to combine fixed quantum feature maps without training quantum parameters, thereby avoiding barren plateaus. Simultaneously, industry announcements from NVIDIA and academic studies highlighted enhanced quantum error-correction decoding algorithms, achieving significant speed and accuracy improvements for complex quantum computations.",
+ "summary_long": "Recent developments in quantum computing feature both algorithmic improvements and hardware-level error correction breakthroughs. Researchers introduced the Soft Mixture of Quantum Experts (Soft-MoQE) architecture on arXiv, utilizing a classical gating network to combine fixed quantum feature maps without training quantum parameters, thereby avoiding barren plateaus. Simultaneously, industry announcements from NVIDIA and academic studies highlighted enhanced quantum error-correction decoding algorithms, achieving significant speed and accuracy improvements for complex quantum computations. These advancements collectively address major hurdles in near-term quantum architectures\u2014namely hardware resource limits, noise, and optimization bottlenecks. By demonstrating hybrid classical-quantum models that reduce training costs and improve decoding accuracy, these technical steps pave the way toward more reliable quantum supercomputing infrastructure.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Academic sources focus on architectural efficiency and algorithmic trainability, whereas industry announcements emphasize hardware acceleration and system-level performance."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 4.5,
+ "composite": 3.8,
+ "pre_score": 4.9,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Science & Medicine"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Physics"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "MIT News",
+  "NVIDIA Blog",
+  "The Quantum Insider",
+  "arXiv cs.AI"
+ ],
+ "links": [
+  {
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2611.24798",
+   "title": "Soft Mixture of Quantum Experts for Hybrid Quantum-Classical Learning",
+   "tier": 1
+  },
+  {
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction",
+   "title": "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction",
+   "tier": 1
+  },
+  {
+   "source": "MIT News",
+   "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+   "title": "New study improves error correction in quantum systems",
+   "tier": 3
+  },
+  {
+   "source": "The Quantum Insider",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDNfOVRuUFdhODU3aWl5SUF4ZmRVZmZzdjFkVGoxaUdFN2RwQV9fZHdUcFFLN0hSZnBuYzMzcmx6b1BVbFgtV09LLWNfSmZhZHI0ZTN6WnZLMkR6YnM4alV1TnBGdnEwc3JnQk9LQ2tpVm1aSGsyUUlzdTRTcnRKYkFJdUFUZmU1QXhqdGFaajgwampFZ3p5WlRKbU0?oc=5",
+   "title": "NVIDIA Expands US Technology Initiatives Across Energy, Robotics and Quantum Computing",
+   "tier": 3
+  }
+ ],
+ "primary_link": "https://arxiv.org/abs/2611.24798",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T05:00:00+00:00",
+   "scale": 3.0,
+   "permanence": 4.5,
+   "composite": 3.8
+  }
+ ],
+ "event_date": "2026-12-01T05:00:00+00:00"
+}
