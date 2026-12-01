@@ -11,6 +11,26 @@
   var cfg = window.AppConfig;
   var C = window.Cards;
 
+  // The panel bias ratings (iteration 15): the archive's cards
+  // are the feed's cards, so they carry the same rating surfaces.
+  // Loaded on its own path at startup; a day opened before the
+  // ratings land simply shows none, and later days show them.
+  var biasIndex = null;
+
+  function loadBias() {
+    if (!window.BiasLogic || !cfg.BIAS_RATINGS_URL) return;
+    fetch(cfg.BIAS_RATINGS_URL)
+      .then(function (r) {
+        return r.ok ? r.json() : null;
+      })
+      .then(function (data) {
+        if (data) biasIndex = window.BiasLogic.buildIndex(data);
+      })
+      .catch(function () {
+        /* no ratings file, no bias surfaces; the archive stands */
+      });
+  }
+
   function renderDay(day) {
     var main = document.getElementById("archive-day");
     main.textContent = "";
@@ -42,7 +62,9 @@
       // The same relative time as the feed: inside a day it reads
       // naturally (the day heading already carries the date), and
       // older days fall back to the date on their own.
-      main.appendChild(C.eventCard(ev, { now: Date.now() }));
+      main.appendChild(
+        C.eventCard(ev, { now: Date.now(), biasIndex: biasIndex })
+      );
     });
     main.scrollIntoView();
   }
@@ -61,7 +83,9 @@
       return;
     }
     window.Filters.sortForFeed(events).forEach(function (ev) {
-      main.appendChild(C.eventCard(ev, { now: Date.now() }));
+      main.appendChild(
+        C.eventCard(ev, { now: Date.now(), biasIndex: biasIndex })
+      );
     });
   }
 
@@ -147,6 +171,7 @@
   }
 
   function init() {
+    loadBias();
     buildList();
     var input = document.getElementById("archive-search-input");
     if (input) {

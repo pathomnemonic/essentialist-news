@@ -10,6 +10,28 @@
   var F = window.Filters;
   var C = window.Cards;
 
+  // The panel bias ratings (iteration 15): the saved stories are
+  // the same cards as the feed, so they carry the same rating
+  // surfaces. Loaded on its own path, like the feed loads it; the
+  // view re renders when the index lands.
+  var biasIndex = null;
+
+  function loadBias() {
+    if (!window.BiasLogic || !cfg.BIAS_RATINGS_URL) return;
+    fetch(cfg.BIAS_RATINGS_URL)
+      .then(function (r) {
+        return r.ok ? r.json() : null;
+      })
+      .then(function (data) {
+        if (!data) return;
+        biasIndex = window.BiasLogic.buildIndex(data);
+        render();
+      })
+      .catch(function () {
+        /* no ratings file, no bias surfaces; the view stands */
+      });
+  }
+
   function loadStories() {
     try {
       return F.parseSavedStories(localStorage.getItem(cfg.SAVED_KEY));
@@ -53,6 +75,7 @@
         full: true,
         saved: true,
         now: Date.now(),
+        biasIndex: biasIndex,
         onSave: function (target) {
           storeStories(F.removeSavedStory(loadStories(), target.id));
           render();
@@ -86,7 +109,10 @@
     });
   }
 
-  document.addEventListener("DOMContentLoaded", render);
+  document.addEventListener("DOMContentLoaded", function () {
+    render();
+    loadBias();
+  });
   // Account state can change what this view may do (export unlocks
   // with Pro; synced saves arrive from another device).
   document.addEventListener("essentialist-state-changed", render);
