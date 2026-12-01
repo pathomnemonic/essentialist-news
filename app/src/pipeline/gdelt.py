@@ -151,9 +151,24 @@ def fetch_gdelt_items(
             data = json.loads(fetcher(url))
             articles = data.get("articles") or []
         except Exception as exc:
-            failed += 1
-            if errors is not None:
-                errors.append(f"{domain}: {type(exc).__name__}: {exc}")
-            continue
+            # A 429 from GDELT usually means the shared egress address
+            # (this machine, or GitHub's runners) is over the per IP
+            # rate GDELT asks for, not that the query is wrong: wait
+            # once, longer than the pacing gap, and retry a single
+            # time before counting the query failed.
+            if getattr(exc, "code", None) != 429:
+                failed += 1
+                if errors is not None:
+                    errors.append(f"{domain}: {type(exc).__name__}: {exc}")
+                continue
+            sleeper(45.0)
+            try:
+                data = json.loads(fetcher(url))
+                articles = data.get("articles") or []
+            except Exception as exc2:
+                failed += 1
+                if errors is not None:
+                    errors.append(f"{domain}: {type(exc2).__name__}: {exc2}")
+                continue
         items.extend(articles_to_items(articles, domain, fetched_at))
     return items, feed_domains, failed

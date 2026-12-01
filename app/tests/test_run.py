@@ -26,9 +26,9 @@ def test_demo_run_end_to_end(tmp_path):
     # The three corroborated clusters clear the gate; the bakery does not.
     assert report["candidates"] == 3
     assert report["events_published"] == 3
-    # One batched request scores all three events (batch scoring,
-    # 2026-11-30): the budget counts requests, not events.
-    assert report["llm_calls"] == 1
+    # One call per event: batch scoring is off (it failed its A/B,
+    # 2026-11-30), so the demo's three events cost three calls.
+    assert report["llm_calls"] == 3
 
     feed = json.loads((tmp_path / "feed.json").read_text(encoding="utf-8"))
     assert len(feed["events"]) == 3
