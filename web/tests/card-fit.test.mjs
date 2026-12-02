@@ -44,6 +44,36 @@ test("the stage fit never takes a displaced bar reading at face value", () => {
   }
 });
 
+test("the side lanes' stage is a full stage, not the leftover under the page", () => {
+  // Dec 2, 2026 (owner screenshot): the lanes borrowed the
+  // feed's formula, the room between the stage's top and the
+  // bar, but they stack far more above the stage than the
+  // feed does, so Local's stage measured 103px and showed
+  // only the card's foot. The lane fit now takes the room
+  // directly: the viewport less the bar's own height.
+  assert.ok(
+    sideSource.includes("viewportHeight - barHeight"),
+    "the lane fit must measure the stage against the viewport and the bar alone"
+  );
+  assert.ok(
+    !sideSource.includes("bottom - wrap.getBoundingClientRect().top"),
+    "the lane fit must not subtract the stage's position under the page furniture"
+  );
+});
+
+test("the first visit panel never points at a control off screen", () => {
+  // The first build's Local panel told the reader to set
+  // their ZIP "above", off screen by the time the panel was
+  // read. The panel's copy stays free of directions.
+  const start = sideSource.indexOf("SIDE_INTRO_COPY");
+  const end = sideSource.indexOf("maybeShowSideIntro");
+  assert.ok(start !== -1 && end > start, "the intro copy block must exist");
+  assert.ok(
+    !sideSource.slice(start, end).includes("Set your ZIP"),
+    "the intro copy must not point at the ZIP form"
+  );
+});
+
 test("both decks open a fitting card through the shared fit measurement", () => {
   assert.ok(
     appSource.includes("C.autoExpandIfFits(node, wrap.clientHeight)"),

@@ -2637,6 +2637,11 @@ body.intro-open {
 .tag-lane { --tag-c: var(--accent); --tag-bg: var(--accent-soft, transparent); }
 .lane-why { color: var(--muted); }
 .zip-form { margin: 0 0 1.2rem; }
+/* The folded ZIP form (Dec 2, 2026): once a region is set,
+ * the label and the input row hide and the Change button
+ * shows; the author display rules would otherwise beat the
+ * hidden attribute. */
+.zip-form [hidden] { display: none; }
 .zip-row { display: flex; gap: 0.6rem; align-items: center; margin-top: 0.45rem; }
 .zip-row input {
   font: inherit; color: var(--ink); background: var(--surface);

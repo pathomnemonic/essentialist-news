@@ -44,6 +44,9 @@
   var lastNavDir = 0;
   var dismissedHere = {};
   var stageWrap = null;
+  var zipFormExpanded = false;
+  var zipWired = false;
+  var deckRevealDone = false;
 
   function loadPrefs() {
     try {
@@ -152,9 +155,19 @@
     return outcome;
   }
 
-  // The stage takes the room between its own top and the top
-  // of the fixed bottom bar, measured where both actually are:
-  // the same fit the main deck uses (iteration 23).
+  // The stage is a full screen of its own: the viewport's
+  // height less the bottom bar's own height. The first lane
+  // build borrowed the feed's formula, the room between the
+  // stage's top and the bar, but the lanes stack far more
+  // above the stage than the feed does (title, lede, the ZIP
+  // form, the first visit panel), so the formula handed
+  // Local a 103px sliver that showed only the card's foot: a
+  // progress bar and no stories (Dec 2, 2026, owner
+  // screenshot). The feed's stage works because the deck
+  // owns its screen there; the lanes now take that same room
+  // directly instead of the leftover under the furniture.
+  // The reader scrolls to the deck and finds a whole card,
+  // as on the feed.
   function fitDeck(wrap) {
     stageWrap = wrap;
     wrap._fit = function () {
@@ -163,26 +176,24 @@
       var viewportHeight = viewport
         ? viewport.height
         : document.documentElement.clientHeight;
+      var barHeight = 0;
       var bar = document.getElementById("bottom-bar");
-      var bottom = viewportHeight;
-      if (bar && !bar.hidden) {
+      if (bar && !bar.hidden && bar.offsetHeight) {
         var barTop = bar.getBoundingClientRect().top;
         // The same guard as the main deck's fit (Dec 2, owner
         // found defect): a fixed bar's top can read displaced
         // below the viewport's bottom for a few hundred
-        // milliseconds around a navigation, and taking it at
-        // face value hands the stage the full viewport height.
-        // A reading at or past the viewport bottom cannot be
-        // the bar's resting place; fall back to its own height.
-        bottom = Math.min(
-          bottom,
-          barTop < viewportHeight
-            ? barTop
-            : viewportHeight - bar.offsetHeight
-        );
+        // milliseconds around a navigation. A reading at or
+        // past the viewport bottom cannot be the bar's
+        // resting place; fall back to its own height.
+        var restingTop = barTop < viewportHeight
+          ? barTop
+          : viewportHeight - bar.offsetHeight;
+        barHeight = Math.max(0, viewportHeight - restingTop);
       }
-      var available = Math.max(0, bottom - wrap.getBoundingClientRect().top);
+      var available = Math.max(0, viewportHeight - barHeight);
       wrap.style.height = available + "px";
+      wrap.style.setProperty("--stage-available-height", available + "px");
     };
     requestAnimationFrame(wrap._fit);
     // One more fit once the entry motion and the browser's
@@ -364,6 +375,25 @@
       },
     });
     fitDeck(wrap);
+    // The page opens on the stories (Dec 1 design, Dec 2,
+    // 2026 repair): on a return visit, the first deck render
+    // brings the stage to the top of the screen, where the
+    // full screen stage then sits exactly as the feed's does.
+    // A first visit keeps the reader at the welcome panel;
+    // later renders never move the page under the reader.
+    if (!deckRevealDone) {
+      deckRevealDone = true;
+      var introSeen = true;
+      try {
+        introSeen =
+          localStorage.getItem("side_intro_" + lane + "_seen") === "1";
+      } catch (e) { /* storage unavailable: treat as a return visit */ }
+      if (introSeen) {
+        requestAnimationFrame(function () {
+          if (wrap.isConnected) wrap.scrollIntoView({ block: "start" });
+        });
+      }
+    }
     // Collapsed only when it must be, as on the main deck
     // (Dec 2, owner ruling): a story whose expanded form fits
     // the stage the fit just measured opens expanded.
@@ -411,6 +441,23 @@
             : "")
         : "";
     }
+    // Once a region is set, the ZIP form folds to its status
+    // line and a Change button (Dec 2, 2026): the feed keeps
+    // its controls in the bar and its sheets, not stacked over
+    // the deck, and the lanes now do the same. The full form
+    // is the page's task only until a region exists.
+    if (lane === "local") {
+      var zipForm = document.getElementById("zip-form");
+      if (zipForm) {
+        var folded = Boolean(currentRegion()) && !zipFormExpanded;
+        var zipLabel = zipForm.querySelector("label");
+        var zipRow = zipForm.querySelector(".zip-row");
+        var zipChange = document.getElementById("zip-change");
+        if (zipLabel) zipLabel.hidden = folded;
+        if (zipRow) zipRow.hidden = folded;
+        if (zipChange) zipChange.hidden = !folded;
+      }
+    }
     deckEvents = view.items
       .map(function (item) { return S.toFeedEvent(item); })
       .filter(function (ev) { return ev && !dismissedHere[ev.id]; });
@@ -419,6 +466,24 @@
     }
     if (empty && deckEvents.length) empty.hidden = true;
     if (empty && !deckEvents.length && !view.items.length) {
+      // The empty state says what is actually true (Dec 2,
+      // 2026): a region that is set but whose stories did not
+      // load is a load failure, not an invitation to set the
+      // ZIP again; the ZIP line belongs to a reader who has
+      // not set one, with the form right above it.
+      var emptyLine = empty.querySelector(".quiet-line");
+      if (emptyLine) {
+        if (lane === "local") {
+          emptyLine.textContent = currentRegion()
+            ? "Your region's stories could not be loaded. " +
+              "Check back soon."
+            : "Set your ZIP above and your region's stories " +
+              "will be here.";
+        } else {
+          emptyLine.textContent =
+            "The essay shelf is being restocked. Check back soon.";
+        }
+      }
       empty.hidden = false;
     }
     // The information sheet (Dec 1, owner ruling): the lanes
@@ -431,6 +496,20 @@
         status: region
           ? "Your region: " + region.name + ", " + region.state
           : "",
+        // The lane's own scoring, in the sheet the way the
+        // feed's funnel rides its sheet (Dec 2, 2026): this
+        // text stood over the deck in a disclosure block,
+        // stacked on top of the first visit panel saying the
+        // same thing.
+        funnel: lane === "local"
+          ? "Each story is scored for its own place: how " +
+            "widely your region's own outlets covered it, and " +
+            "how plainly it is your region's story."
+          : "Essays from a curated shelf of blogs, ranked by " +
+            "breakout rather than fame: a post earns its place " +
+            "by far outrunning its own blog's usual reach, or " +
+            "by being picked up across the shelf, and then by " +
+            "whether it will still matter in a year.",
         updated: line && !line.hidden ? line.textContent : "",
         scoringUrl: "about.html",
         scoringLabel: "How scoring works",
@@ -445,41 +524,30 @@
     }
   }
 
-  // The first visit explanation (Dec 1, owner ruling): the
-  // tutorial no longer carries this text. On a reader's first
-  // visit to a lane, the page explains itself here, once only,
-  // in a calm panel above the stories; dismissing it retires
-  // it for good, and the page opens on the stories from then
-  // on. The "How this works" disclosure below the lede is a
-  // separate, standing thing and does not change.
+  // The first visit explanation (Dec 1, owner ruling; cut to
+  // one line Dec 2, 2026): on a reader's first visit to a
+  // lane, the page says the one thing a first visit needs,
+  // once only, in a slim panel that never blocks the stories;
+  // dismissing it retires it for good. The cadence facts ride
+  // the lede and the cadence line, the scoring detail rides
+  // the information sheet, and nothing here points at a
+  // control the reader cannot see: the first build's panel
+  // repeated the standing disclosure at length and told the
+  // reader to set their ZIP "above", off screen by then.
   var SIDE_INTRO_COPY = {
     local: {
       title: "Welcome to Local",
       lines: [
-        "This is the news of your own place, scored for what " +
-          "matters there: how widely your region's own outlets " +
-          "covered a story, and how plainly it is your region's " +
-          "story. A local score is its own lane, never the " +
+        "The news of your own place, scored for what matters " +
+          "there. A local score is its own lane, never the " +
           "global bar.",
-        "Set your ZIP above and this page reads your region. " +
-          "Local is a Pro feature with a free taste: free shows " +
-          "a snapshot of your region's top stories, refreshed " +
-          "once a year. Pro refreshes every six hours.",
       ],
     },
     ideas: {
       title: "Welcome to Ideas",
       lines: [
-        "Essays and ideas that will still matter in a year, " +
-          "ranked by breakout, not fame: a post earns its place " +
-          "by far outrunning its own blog's usual reach, so a " +
-          "small blog's standout week beats a famous name's " +
-          "ordinary one.",
-        "On an Ideas card, the numbers along the top can be " +
-          "tapped to learn what they mean. Ideas is a Pro " +
-          "feature with a free taste: free shows a snapshot of " +
-          "the year's ten best essays, refreshed once a year. " +
-          "Pro refreshes daily.",
+        "Essays ranked by breakout, not fame: a small blog's " +
+          "standout week beats a famous name's ordinary one.",
       ],
     },
   };
@@ -514,14 +582,36 @@
   }
 
   function wireZipForm() {
+    // Wired once (Dec 2, 2026): the boot path calls this
+    // before the regions file lands and again after, and the
+    // second call used to stack a second submit handler on
+    // the form, so every submit loaded the documents twice.
+    if (zipWired) return;
     var form = document.getElementById("zip-form");
     if (!form) return;
+    zipWired = true;
     var input = document.getElementById("zip-input");
     var note = document.getElementById("zip-note");
     var prefs = loadPrefs();
     if (input && prefs.zip) input.value = prefs.zip;
+    var change = document.getElementById("zip-change");
+    if (change) {
+      change.addEventListener("click", function () {
+        zipFormExpanded = true;
+        render();
+        if (input) input.focus();
+      });
+    }
     form.addEventListener("submit", function (event) {
       event.preventDefault();
+      if (!regionsDoc) {
+        if (note) {
+          note.textContent =
+            "The regions are still loading. Try again in a moment.";
+          note.hidden = false;
+        }
+        return;
+      }
       var zip = (input.value || "").trim();
       var region = S.regionForZip(regionsDoc, zip);
       if (!region) {
@@ -537,6 +627,7 @@
       next.regionId = region.id;
       savePrefs(next);
       if (note) note.hidden = true;
+      zipFormExpanded = false;
       dismissedHere = {};
       deckIndex = 0;
       snapshotDoc = null;
@@ -556,6 +647,17 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     maybeShowSideIntro();
+    // A loading word in the cadence line until the first
+    // render replaces it (Dec 2, 2026): the page used to sit
+    // blank above the deck while the files loaded, which read
+    // as the same stall as the broken stage.
+    var loadingLine = document.getElementById("side-cadence");
+    if (loadingLine) {
+      loadingLine.textContent = lane === "local"
+        ? "Loading your region's stories…"
+        : "Loading the year's essays…";
+      loadingLine.hidden = false;
+    }
     // The shared bar's own controls (Dec 1, owner ruling):
     // the view toggle and the reset, wired the way the feed
     // wires its own. Reset returns the lane to its defaults:
