@@ -33,6 +33,19 @@ CLUSTER_SIM_THRESHOLD = 0.30      # TF-IDF cosine, title + summary
 # what it must not be is similar to only one.
 CLUSTER_GROUP_COHERENCE = 0.20
 CLUSTER_WINDOW_HOURS = 48         # only items within this window can cluster
+# Cross-language merge (2026-12-02, audit item 3): the same event in
+# two languages published as two stories because TF-IDF shares almost
+# no tokens across languages. After the TF-IDF stage, two groups with
+# different language sets merge when they share at least this many
+# distinctive anchors (proper nouns and numbers, folded for case and
+# accents), where distinctive means present in at most
+# CROSS_LANGUAGE_ANCHOR_MAX_GROUPS of the run's groups. Two is the
+# floor because one shared name is one public figure, and one public
+# figure anchors many different events; two rare names (or a name
+# and a rare number) inside the window is what one event looks like
+# from two languages.
+CROSS_LANGUAGE_MIN_SHARED_ANCHORS = 2
+CROSS_LANGUAGE_ANCHOR_MAX_GROUPS = 3
 SIMHASH_NEAR_DUP_DISTANCE = 3     # Hamming distance <= this = same wire copy
 MIN_SOURCES_TO_SCORE = 2          # independent outlets required at the gate
 # Max clusters scored per run. The owner's scale ruling (2026-11-30)

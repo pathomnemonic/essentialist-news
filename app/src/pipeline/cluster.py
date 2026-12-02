@@ -1,6 +1,6 @@
 """Clustering: group items that describe the same real-world event.
 
-Two deterministic stages, no LLM, no embeddings:
+Three deterministic stages, no LLM, no embeddings:
 1. SimHash near-duplicate collapse — the same wire copy republished by
    several outlets becomes one item (its extra outlets are remembered).
 2. TF-IDF cosine clustering over title + summary, restricted to a time
@@ -9,6 +9,14 @@ Two deterministic stages, no LLM, no embeddings:
    the similarity threshold proposes a merge, but two groups merge only
    when their mean cross similarity clears a floor, so one bridge item
    cannot chain two unrelated events into a single story.
+3. A cross-language pass over the stage 2 groups (see
+   _merge_cross_language): TF-IDF cannot join the same event reported
+   in two languages (the token sets barely overlap), so groups whose
+   language sets differ merge when they share enough distinctive
+   anchor tokens — proper nouns and numbers, the vocabulary that
+   survives translation — inside the time window. One shared name is
+   never enough: the same public figure anchors many different
+   events, so the bar is two anchors that are rare across the run.
 
 On top of clustering sits reporting lineage: items in a cluster whose text
 is near-identical are the same wire copy lightly edited by each outlet, so
@@ -23,6 +31,8 @@ cheapest significance signal there is.
 from __future__ import annotations
 
 import hashlib
+import re
+import unicodedata
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
@@ -103,10 +113,23 @@ class Cluster:
 
     @property
     def representative(self) -> RawItem:
-        """The item from the highest-tier outlet, earliest first."""
+        """The item the event is presented from.
+
+        An English item stands first when the event has one (owner
+        language ruling, 2026-12-01: when a story has an English
+        source, present the English source — the representative feeds
+        the scoring prompt's lead text and the extractive fallback, so
+        a merged cross-language event must not present from a foreign
+        item while English reporting exists). Within a language, the
+        highest-tier outlet, earliest first.
+        """
         return sorted(
             self.items,
-            key=lambda i: (i.source_tier, i.published_at or i.fetched_at),
+            key=lambda i: (
+                0 if i.language == "en" else 1,
+                i.source_tier,
+                i.published_at or i.fetched_at,
+            ),
         )[0]
 
     @property
@@ -172,6 +195,198 @@ class _UnionFind:
             self.parent[rb] = ra
 
 
+_TOKEN_RE = re.compile(r"[^\W_]+")
+
+
+def _fold(token: str) -> str:
+    """Lowercase a token and strip accents, so a name spelled with an
+    accent in one language still matches its plain form in another."""
+    decomposed = unicodedata.normalize("NFKD", token.lower())
+    return "".join(ch for ch in decomposed if not unicodedata.combining(ch))
+
+
+def _anchor_tokens(text: str) -> set[str]:
+    """The language-neutral anchors in one field of text.
+
+    An anchor is a token that survives translation: a proper name
+    (capitalized mid-sentence — string-initial and post-punctuation
+    tokens are skipped, since any word is capitalized there) or a
+    digit-bearing token (a count, a year, an amount). Consecutive
+    capitalized tokens form ONE phrase anchor ("Benjamin Netanyahu"
+    is one anchor, not two), because the merge bar counts distinct
+    names and numbers, and one person must never clear it alone.
+
+    A phrase also emits its last two tokens and its last token as
+    anchors in their own right: in German every noun is capitalized,
+    so a name arrives glued inside a longer phrase ("Ministerpräsident
+    Benjamin Netanyahu", "Partei Likud"), and the name itself is the
+    phrase's tail. The merge counts shared anchors with nested
+    suffixes counted once (see _count_shared_anchors), so the extra
+    forms never inflate a match: "benjamin netanyahu" and its tail
+    "netanyahu" together are still one shared name.
+
+    Function words and ordinary vocabulary differ across languages
+    and are ignored, which is the point: two reports of one event in
+    different languages share their names and numbers and little
+    else.
+    """
+    anchors: set[str] = set()
+    phrase: list[str] = []
+    prev_end: int | None = None
+    prev_name_like = False
+
+    def flush() -> None:
+        if phrase:
+            anchors.add(" ".join(phrase))
+            if len(phrase) >= 2:
+                anchors.add(" ".join(phrase[-2:]))
+                anchors.add(phrase[-1])
+            phrase.clear()
+
+    for match in _TOKEN_RE.finditer(text):
+        token = match.group(0)
+        joined = (
+            prev_end is not None
+            and prev_name_like
+            and text[prev_end:match.start()].strip() == ""
+        )
+        if any(ch.isdigit() for ch in token):
+            flush()
+            if len(token) >= 2:
+                anchors.add(_fold(token))
+            prev_name_like = False
+            prev_end = match.end()
+            continue
+        if len(token) >= 3 and token[0].isupper():
+            before = text[: match.start()].rstrip()
+            sentence_initial = not before or before[-1] in ".!?:;"
+            if sentence_initial and not joined:
+                # Capitalization proves nothing here; drop the token.
+                # A following capitalized token can still land as the
+                # tail of the name that opened the sentence.
+                flush()
+                prev_name_like = True
+                prev_end = match.end()
+                continue
+            if not joined:
+                flush()
+            phrase.append(_fold(token))
+            prev_name_like = True
+            prev_end = match.end()
+            continue
+        flush()
+        prev_name_like = False
+        prev_end = match.end()
+    flush()
+    return anchors
+
+
+def _item_anchors(item: RawItem) -> set[str]:
+    return _anchor_tokens(item.title) | _anchor_tokens(item.summary)
+
+
+def _count_shared_anchors(a: set[str], b: set[str]) -> int:
+    """How many distinct names and numbers two anchor sets share.
+
+    An anchor that is the token suffix of another shared anchor is
+    the same name in a shorter form (a phrase and its tail, emitted
+    together by _anchor_tokens for languages that glue nouns onto
+    names) and counts only once, as the longer form.
+    """
+    shared = a & b
+    return sum(
+        1
+        for anchor in shared
+        if not any(
+            other != anchor and other.endswith(" " + anchor) for other in shared
+        )
+    )
+
+
+def _merge_cross_language(
+    groups: list[list[int]],
+    kept: list[RawItem],
+    within,
+) -> list[list[int]]:
+    """Merge stage 2 groups that report one event across languages.
+
+    Two groups are candidates only when their language sets differ
+    (same-language groups had their chance at the TF-IDF stage; this
+    pass exists for the pairs that stage structurally cannot join)
+    and some cross pair sits inside the time window. They merge when
+    they share at least config.CROSS_LANGUAGE_MIN_SHARED_ANCHORS
+    distinctive anchors — anchors present in at most
+    config.CROSS_LANGUAGE_ANCHOR_MAX_GROUPS of the run's groups, so
+    a ubiquitous name or the current year counts for nothing, and a
+    single shared name (one public figure, two different events)
+    never merges anything. Candidates are visited strongest first
+    and the test is re-run against the merged sets, so the pass is
+    deterministic and a group can collect several language editions
+    of its event one merge at a time.
+    """
+    active = [g for g in groups if g]
+    if len(active) < 2:
+        return active
+    anchors = [_item_anchors(i) for i in kept]
+    group_anchors: list[set[str]] = []
+    group_langs: list[set[str]] = []
+    for group in active:
+        merged: set[str] = set()
+        for idx in group:
+            merged |= anchors[idx]
+        group_anchors.append(merged)
+        group_langs.append({kept[idx].language for idx in group})
+    doc_freq: dict[str, int] = {}
+    for merged in group_anchors:
+        for anchor in merged:
+            doc_freq[anchor] = doc_freq.get(anchor, 0) + 1
+    distinctive = [
+        {a for a in merged if doc_freq[a] <= config.CROSS_LANGUAGE_ANCHOR_MAX_GROUPS}
+        for merged in group_anchors
+    ]
+
+    def shared_distinctive(a: int, b: int) -> int:
+        return _count_shared_anchors(distinctive[a], distinctive[b])
+
+    def any_within(a: int, b: int) -> bool:
+        return any(within(x, y) for x in active[a] for y in active[b])
+
+    candidates: list[tuple[int, int, int]] = []
+    for a in range(len(active)):
+        for b in range(a + 1, len(active)):
+            if group_langs[a] == group_langs[b]:
+                continue
+            shared = shared_distinctive(a, b)
+            if shared >= config.CROSS_LANGUAGE_MIN_SHARED_ANCHORS and any_within(a, b):
+                candidates.append((shared, a, b))
+    candidates.sort(key=lambda c: (-c[0], c[1], c[2]))
+
+    uf = _UnionFind(len(active))
+    root_members: dict[int, list[int]] = {i: list(active[i]) for i in range(len(active))}
+    root_anchors: dict[int, set[str]] = {i: set(distinctive[i]) for i in range(len(active))}
+    root_langs: dict[int, set[str]] = {i: set(group_langs[i]) for i in range(len(active))}
+    for _shared, a, b in candidates:
+        ra, rb = uf.find(a), uf.find(b)
+        if ra == rb:
+            continue
+        if root_langs[ra] == root_langs[rb]:
+            continue
+        if _count_shared_anchors(root_anchors[ra], root_anchors[rb]) < config.CROSS_LANGUAGE_MIN_SHARED_ANCHORS:
+            continue
+        if not any(within(x, y) for x in root_members[ra] for y in root_members[rb]):
+            continue
+        uf.union(ra, rb)
+        root = uf.find(ra)
+        other = rb if root == ra else ra
+        root_members[root].extend(root_members.pop(other))
+        root_anchors[root] |= root_anchors.pop(other)
+        root_langs[root] |= root_langs.pop(other)
+    merged_groups: dict[int, list[int]] = {}
+    for i in range(len(active)):
+        merged_groups.setdefault(uf.find(i), []).extend(active[i])
+    return list(merged_groups.values())
+
+
 def cluster_items(
     items: list[RawItem],
     threshold: float = config.CLUSTER_SIM_THRESHOLD,
@@ -195,6 +410,11 @@ def cluster_items(
     so the cross mean stays under the floor and the weld is refused;
     the bridge may still join whichever single group it is broadly
     similar to, or stand alone.
+
+    The groups then pass through _merge_cross_language, which joins
+    groups reporting the same event in different languages on their
+    shared distinctive anchors (names and numbers), the one signal
+    TF-IDF cannot supply across languages.
     """
     if not items:
         return []
@@ -206,8 +426,11 @@ def cluster_items(
     # non English document keeps its function words as features,
     # which dilutes its similarity to everything, and two reports of
     # the same event in different languages share few tokens, so
-    # they rarely cluster together. Same language clustering is
-    # unaffected in kind. See textutil.py's language note.
+    # this stage rarely joins them. That gap is the cross-language
+    # pass's job (see _merge_cross_language below): it joins the
+    # groups this stage leaves behind on their shared names and
+    # numbers. Same language clustering is unaffected in kind. See
+    # textutil.py's language note.
     vectorizer = TfidfVectorizer(stop_words="english", min_df=1)
     try:
         matrix = vectorizer.fit_transform(docs)
@@ -246,6 +469,8 @@ def cluster_items(
             group_of[idx] = ga
         groups[ga].extend(groups[gb])
         groups[gb] = []
+
+    groups = _merge_cross_language(groups, kept, within)
 
     clusters: list[Cluster] = []
     for group in groups:
