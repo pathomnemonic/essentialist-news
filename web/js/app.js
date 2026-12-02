@@ -1218,7 +1218,25 @@
       var bar = document.getElementById("bottom-bar");
       var bottom = viewportHeight;
       if (bar && !bar.hidden) {
-        bottom = Math.min(bottom, bar.getBoundingClientRect().top);
+        var barTop = bar.getBoundingClientRect().top;
+        // A fixed bar's top can read displaced for a few hundred
+        // milliseconds around a deck navigation (the browser is
+        // re anchoring its chrome; Dec 2, owner found defect):
+        // the rect lands below the viewport's own bottom, and
+        // taking it at face value hands the stage the full
+        // viewport height, so a tall card grows past the bar and
+        // its foot slides under it, with no later refit to call
+        // it back. A reading at or past the viewport bottom
+        // cannot be the bar's resting place: the bar sits on the
+        // viewport's bottom edge, so its top is one bar height
+        // above that edge. Fall back to the bar's own height,
+        // which does not move.
+        bottom = Math.min(
+          bottom,
+          barTop < viewportHeight
+            ? barTop
+            : viewportHeight - bar.offsetHeight
+        );
       }
       // While the introduction's lessons bar is up, it is the
       // nearer bound (Dec 2): the practice card's foot, which
@@ -1238,6 +1256,11 @@
       wrap.style.setProperty("--stage-available-height", available + "px");
     };
     requestAnimationFrame(wrap._fit);
+    // One more fit once the entry motion and the browser's
+    // chrome have settled (the displaced reading above lasts
+    // about as long as the entry animation): the stage the
+    // reader is left with is measured in calm conditions.
+    window.setTimeout(wrap._fit, 400);
   }
 
   // The zen focus fade (iteration 22, owner ruling): while the
@@ -1389,6 +1412,22 @@
     markSeen(ev.id);
 
     fitStage(wrap);
+
+    // Collapsed only when it must be (Dec 2, owner ruling): a
+    // story whose expanded form fits the stage the fit just
+    // measured opens expanded, with no read further step owed.
+    // The check rides the same frame as the fit, and reads the
+    // same number the fit produced (the wrap's own height), so
+    // the two decisions can never disagree about the room.
+    requestAnimationFrame(function () {
+      if (node.isConnected) C.autoExpandIfFits(node, wrap.clientHeight);
+    });
+    // The fullscreen button's one quiet invitation (Dec 2,
+    // owner ruling): at one stored card index early in the
+    // deck, the chrome gives it the raindrop treatment.
+    if (window.EssentialistChrome && EssentialistChrome.fsDropHint) {
+      EssentialistChrome.fsDropHint(state.cardIndex);
+    }
 
     closingBlock = null;
     saveViewState();

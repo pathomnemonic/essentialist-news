@@ -166,12 +166,28 @@
       var bar = document.getElementById("bottom-bar");
       var bottom = viewportHeight;
       if (bar && !bar.hidden) {
-        bottom = Math.min(bottom, bar.getBoundingClientRect().top);
+        var barTop = bar.getBoundingClientRect().top;
+        // The same guard as the main deck's fit (Dec 2, owner
+        // found defect): a fixed bar's top can read displaced
+        // below the viewport's bottom for a few hundred
+        // milliseconds around a navigation, and taking it at
+        // face value hands the stage the full viewport height.
+        // A reading at or past the viewport bottom cannot be
+        // the bar's resting place; fall back to its own height.
+        bottom = Math.min(
+          bottom,
+          barTop < viewportHeight
+            ? barTop
+            : viewportHeight - bar.offsetHeight
+        );
       }
       var available = Math.max(0, bottom - wrap.getBoundingClientRect().top);
       wrap.style.height = available + "px";
     };
     requestAnimationFrame(wrap._fit);
+    // One more fit once the entry motion and the browser's
+    // chrome have settled, as on the main deck.
+    window.setTimeout(wrap._fit, 400);
   }
 
   function goDeck(dir) {
@@ -348,6 +364,17 @@
       },
     });
     fitDeck(wrap);
+    // Collapsed only when it must be, as on the main deck
+    // (Dec 2, owner ruling): a story whose expanded form fits
+    // the stage the fit just measured opens expanded.
+    requestAnimationFrame(function () {
+      if (node.isConnected) C.autoExpandIfFits(node, wrap.clientHeight);
+    });
+    // The fullscreen button's one quiet invitation, as on the
+    // main deck (Dec 2, owner ruling).
+    if (window.EssentialistChrome && EssentialistChrome.fsDropHint) {
+      EssentialistChrome.fsDropHint(deckIndex);
+    }
   }
 
   function render() {

@@ -60,9 +60,15 @@ test("the orientation captions put the menu and the filter symbol in the bottom 
   assert.ok(
     intro.includes(
       "In the bar at the bottom, the menu: the sections of the app. " +
-        "Beside it, the filter symbol: your bar and your subjects."
+        "At the far end of the bar, the filter symbol: your bar and your subjects."
     ),
-    "the feed orientation caption must name the bottom bar"
+    "the feed orientation caption must name the bottom bar and the filter's far end"
+  );
+  assert.ok(
+    intro.includes(
+      "the filter symbol sits at the far end of the same bar"
+    ),
+    "the menu only orientation caption must place the filter at the bar's far end"
   );
   assert.ok(
     intro.includes(

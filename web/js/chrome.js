@@ -356,12 +356,16 @@
         document.body.appendChild(menu);
       }
       if (menuToggle) bottom.appendChild(menuToggle);
-      if (filter) bottom.appendChild(filter);
       feedControls.forEach(function (node) {
         bottom.appendChild(node);
       });
       bottom.appendChild(fullscreen);
       if (info) bottom.appendChild(info);
+      // The filter stands at the far end of the bar (Dec 2,
+      // owner ruling): the last control in the row, after the
+      // information button. The other controls keep the order
+      // they have always had among themselves.
+      if (filter) bottom.appendChild(filter);
       bottom.hidden = false;
     } else {
       // Top and bottom: the iteration 22 split, plus fullscreen
@@ -389,6 +393,8 @@
     if (!buttons.length) return;
     function sync() {
       var active = !!document.fullscreenElement;
+      // Fullscreen reached by any route retires the invitation.
+      if (active) markFsDropDone();
       buttons.forEach(function (button) {
         button.setAttribute("aria-pressed", active ? "true" : "false");
         button.setAttribute(
@@ -518,7 +524,121 @@
     }, 650);
   }
 
+  // --- The fullscreen invitation (Dec 2, owner ruling) -------------------
+  // Entering fullscreen takes a reader's own tap: the browser
+  // only allows it inside a user gesture, so no page can put a
+  // reader there on load or on a timer. What the app can do is
+  // point, once, quietly. While the reader swipes the deck, at
+  // one card early in the deck (a whole index in the 2 to 4
+  // range, chosen at random once per device and stored), the
+  // fullscreen button gets the raindrop treatment: a gentle
+  // series of drops, the animation Cathology makes when a drop
+  // falls into still water (three concentric rings expanding
+  // and fading; the stylesheet carries it as .fs-drop). The
+  // series runs a few seconds and stops on its own; it never
+  // blocks, delays, or alters a swipe, and the button works
+  // normally throughout. It fires once per device. A reader
+  // who has entered fullscreen by any route never sees it
+  // again, and a reader who prefers reduced motion never sees
+  // it at all, exactly as in Cathology.
+  var FS_DROP_INDEX_KEY = "fs_drop_index";
+  var FS_DROP_DONE_KEY = "fs_drop_done";
+  var FS_DROP_COUNT = 4;
+  var FS_DROP_GAP_MS = 1500;
+
+  function fsStore(key) {
+    try {
+      return localStorage.getItem(key);
+    } catch (e) {
+      return null;
+    }
+  }
+
+  function fsStoreSet(key, value) {
+    try {
+      localStorage.setItem(key, value);
+    } catch (e) {
+      /* storage unavailable: the hint simply stays unfired */
+    }
+  }
+
+  // The stored card index, chosen on first need: a whole
+  // number in the 2 to 4 range, picked once and kept, so the
+  // invitation's place in the deck never re rolls between
+  // sessions.
+  function fsDropIndex() {
+    var stored = parseInt(fsStore(FS_DROP_INDEX_KEY), 10);
+    if (stored >= 2 && stored <= 4) return stored;
+    var picked = 2 + Math.floor(Math.random() * 3);
+    fsStoreSet(FS_DROP_INDEX_KEY, String(picked));
+    return picked;
+  }
+
+  function fsDropDone() {
+    return fsStore(FS_DROP_DONE_KEY) === "1";
+  }
+
+  function markFsDropDone() {
+    fsStoreSet(FS_DROP_DONE_KEY, "1");
+  }
+
+  function fsReducedMotion() {
+    return !!(
+      window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    );
+  }
+
+  // One drop on the button: three rings from its center, the
+  // Cathology shape, appended to the body at the point like
+  // Cathology's own dropAt. The stylesheet animates it; the
+  // element removes itself when the rings are done.
+  function fsDropOnce(button) {
+    if (!button || document.fullscreenElement) return;
+    var rect = button.getBoundingClientRect();
+    var wrap = document.createElement("span");
+    wrap.className = "fs-drop";
+    wrap.setAttribute("aria-hidden", "true");
+    wrap.style.left = rect.left + rect.width / 2 + "px";
+    wrap.style.top = rect.top + rect.height / 2 + "px";
+    for (var i = 0; i < 3; i++) {
+      wrap.appendChild(document.createElement("i"));
+    }
+    document.body.appendChild(wrap);
+    window.setTimeout(function () {
+      if (wrap.parentNode) wrap.parentNode.removeChild(wrap);
+    }, 1400);
+  }
+
+  // Called by the decks as each card is shown, with the card's
+  // index. Fires the series when the card is the stored one;
+  // returns how many drops the series holds, or 0 when it does
+  // not fire.
+  function fsDropHint(cardIndex) {
+    if (fsDropDone()) return 0;
+    if (document.fullscreenElement) {
+      // Fullscreen reached by any route retires the hint.
+      markFsDropDone();
+      return 0;
+    }
+    if (cardIndex !== fsDropIndex()) return 0;
+    if (fsReducedMotion()) return 0;
+    if (!document.querySelector("[data-fullscreen]")) return 0;
+    markFsDropDone();
+    var fired = 0;
+    var tick = function () {
+      if (document.fullscreenElement) return;
+      fsDropOnce(document.querySelector("[data-fullscreen]"));
+      fired += 1;
+      if (fired < FS_DROP_COUNT) window.setTimeout(tick, FS_DROP_GAP_MS);
+    };
+    tick();
+    return FS_DROP_COUNT;
+  }
+
   window.EssentialistChrome = {
+    fsDropHint: fsDropHint,
+    fsDropIndex: fsDropIndex,
     applyScheme: applyScheme,
     currentScheme: currentScheme,
     normalizeScheme: normalizeScheme,
