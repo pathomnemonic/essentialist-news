@@ -1,6 +1,6 @@
 {
  "product": "Essentialist News",
- "method": "Rated by our panel: three AI models rated each outlet independently from the same evidence pack; the published rating is the panel median on a nine point scale.",
+ "method": "Rated by our panel: AI models rated each outlet independently from the same evidence pack; the published rating is the panel's settled position on a nine point scale.",
  "scale": {
   "-4": "Strong Left",
   "-3": "Left",
@@ -12,8 +12,8 @@
   "3": "Right",
   "4": "Strong Right"
  },
- "date_rated": "2026-11-30",
- "cycle": 1,
+ "date_rated": "2026-12-02",
+ "cycle": 2,
  "ratings": {
   "reuters": {
    "outlet": "Reuters",
@@ -289,6 +289,2196 @@
    "cycle": 1,
    "breakdown": "data/bias-breakdowns/ft.json",
    "opinion_note": "Editorial endorsements have crossed party lines (Labour 1992 to 2005, Conservative 2010 to 2019, Labour 2024), so the opinion side is more variable than the news reporting."
+  },
+  "axios": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/axios.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Founded by former Politico leaders and acquired by Cox Enterprises in 2022 for about $525 million; funded by advertising, sponsorships and Axios Pro subscriptions. Public raters converge near Lean Left (one moved it from Center to Lean Left in February 2023; numeric scores slightly left of center with high reliability), with two minority Center ratings one step away, hence Near. It is explicitly news only, with no opinion section, no editorial board and no endorsements, so the lean comes from story selection and framing in news and newsletters. Named sourcing and a formal corrections policy support its reliability record.",
+   "outlet": "Axios",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "cbc-top": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/cbc-top.json",
+   "confidence": "High",
+   "country_frame": "Canada",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "A federal Crown corporation funded mainly by parliamentary appropriation (about 1.44 billion Canadian dollars in 2023 24, roughly 70 percent of budget) plus advertising. All three public raters checked place it at the same step (Lean Left / Left Center): a July 2022 multipartisan editorial review found most news reporting neutral and fact based but a lean left stance on social issues, with left leaning word choice and bias by omission. Its recurring story mix (Indigenous reconciliation, Charter rights, climate, official languages) sits left of the Canadian median voter, and audience trust is sharply split by party. Standards are codified and an independent ombudsman office (since 1992) can require corrections. It makes no candidate endorsements.",
+   "opinion_note": "Straight news is closer to Slight Left (minus 1); CBC Opinion and commentary programming sit further left. The published rating follows the blend most public samples produce.",
+   "outlet": "CBC News",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "dw": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/dw.json",
+   "confidence": "Medium",
+   "country_frame": "Germany",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "A public law institution funded almost entirely from the German federal budget (about 415 million euros for 2026), but the Deutsche Welle Act guarantees editorial independence and bars government instruction on individual reports, so state funding does not translate into a party line. It makes no election endorsements. Its statutory remit (presenting Germany as a European democratic constitutional state) is centrist establishment positioning inside Germany. Public raters sit at Center to Left Center; an independent analysis of 918 English reports found Center framing. Standards enforcement is documented, including 2022 dismissals in the Arabic service after an external review.",
+   "outlet": "Deutsche Welle",
+   "position": 0,
+   "rating": "Center"
+  },
+  "euronews": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/euronews.json",
+   "confidence": "Medium",
+   "country_frame": "Pan European",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Founded in 1993 by a consortium of European public broadcasters; since July 2022 privately owned by Alpac Capital (about 88 to 98 percent), funded by advertising, distribution and European Commission programme contracts (over 350 million euros of EU support over 15 years). Its pro European integration, diplomacy, human rights and international law emphasis reads as establishment center in Brussels terms but pulls story selection slightly left of the wider European median, especially on migration and climate. Counterweights keeping confidence at Medium: a 2024 investigation found about 45 million euros of Hungarian state linked money in the Alpac purchase, and in June 2025 48 staff warned management that government content contracts risked editorial independence, a pressure no rater has yet quantified. No statutory impartiality duty and no endorsement record.",
+   "outlet": "Euronews",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "france24": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/france24.json",
+   "confidence": "Medium",
+   "country_frame": "France",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned by France Médias Monde, 100 percent French state owned and publicly funded (about 304 million euros for the group in 2026), with no documented party slant resulting: French law obliges public broadcasters to ensure honesty, independence and plurality of information, the regulator rather than the government appoints the group president, and the group carries an ethics charter, an independent ethics committee, an audience mediator and Journalism Trust Initiative certification renewed in October 2025. It makes no endorsements. Its identifiable tilt is structural rather than partisan: as France's external broadcaster it aligns with French and European foreign policy perspectives, which inside the French frame is mainstream center ground. Evidence for the English service specifically is thinner than for the brand as a whole.",
+   "outlet": "France 24",
+   "position": 0,
+   "rating": "Center"
+  },
+  "haaretz-en": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/haaretz-en.json",
+   "confidence": "High",
+   "country_frame": "Israel",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned 75 percent by the Schocken family and 25 percent by Leonid Nevzlin. Reference summaries describe its alignment as centre left to left wing, liberal and progressive, and it is widely described as Israel's most liberal newspaper and its major left leaning paper. Public ratings aggregate to Lean Left to Left across the raters checked. Editorially it opposes the continuing occupation of the Palestinian territories, supports peace initiatives and a two state solution, supports the Supreme Court, and is very critical of the Netanyahu government, which in November 2024 ordered a government boycott of the paper.",
+   "opinion_note": "Opinion is further left than news. News reporting is rated High to Very High for factuality by public raters, but story selection on occupation, civil rights and weaker groups in Israeli society mirrors the editorial line.",
+   "outlet": "Haaretz",
+   "position": -3,
+   "rating": "Left"
+  },
+  "jpost": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/jpost.json",
+   "confidence": "Medium",
+   "country_frame": "Israel",
+   "cycle": 2,
+   "date_rated": "2026-12-02",
+   "evidence_basis": "Wikipedia and Britannica both place it centre right and conservative, widely seen in Israel as right of centre although it describes itself as in the Israeli political centre. Ownership history drives much of the evidence: supportive of Labour predecessors until 1989, then bought by Hollinger under Conrad Black and shifted right and pro Likud, sold in 2004 to Mirkaei Tikshoret (Eli Azur). One public rater cites editorial positions favouring the right leaning government and loaded wording favouring conservative causes; its economics are neoliberal and its security coverage hawkish.",
+   "note": "Settled in the split round of 2026-12-02: the panel's second round resolved the earlier split at this position.",
+   "opinion_note": "News is nearer centre, with columnists from across the spectrum historically featured. Editorials and conflict coverage lean right, especially on defence and the Israeli Palestinian conflict.",
+   "outlet": "The Jerusalem Post",
+   "position": 2,
+   "rating": "Lean Right",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "Medium"
+    }
+   }
+  },
+  "nyt-world": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/nyt-world.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Publicly traded New York Times Company controlled by the Ochs Sulzberger family through dual class shares; subscription and advertising funded. Independent public ratings converge on the same step for news (Lean Left / Left Center across all three public raters checked), citing story choice and framing; formal standards and a published corrections practice, with news and opinion structurally separated.",
+   "opinion_note": "The editorial board has endorsed the Democratic presidential nominee in every election since 1960 (most recently Harris in 2024); the opinion side sits a step further left than the news reporting, at Left.",
+   "outlet": "The New York Times",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "pbs-newshour": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/pbs-newshour.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Produced by WETA through NewsHour Productions; funded by Corporation for Public Broadcasting grants, member station contributions and disclosed underwriting, with federal money a minority share. The Public Broadcasting Act framework requires objectivity and balance, and PBS maintains editorial standards, a corrections practice and an ombudsman function. It makes no endorsements. The left placement rests on story selection and emphasis rather than accuracy or loaded wording: one rater moved it from Center to Lean Left in November 2022 citing story choice patterns, another rates its factual reporting High while citing selection; one rater still says Center, its numeric scores only slightly left of center, hence Near.",
+   "opinion_note": "The news report itself is nearer Slight Left (minus 1); the labelled analysis segment pairs a liberal and a conservative voice by design. The programme's topic agenda, set by the news side, drives the published position.",
+   "outlet": "PBS NewsHour",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "politico": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/politico.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned by Axel Springer SE since October 2021 (about $1 billion); revenue from Politico Pro subscriptions, advertising and sponsorships. It has no editorial board and issues no endorsements, so endorsement evidence is absent by design. Public raters cluster just left of center (combined scores at Slight Left to Lean Left), attributing the tilt to framing, sourcing and beat selection reflecting the Washington policy class; its Pro regulatory coverage is largely non partisan and it has reported hard on Democratic administrations.",
+   "outlet": "Politico",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "propublica": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/propublica.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "A 501(c)(3) nonprofit with no owner, launched in 2008 with Sandler Foundation seed funding (about 93 percent of funding in year one, under 10 percent by 2019), now diversified across foundations and tens of thousands of individual donors, with a stated donor editorial firewall, a full time investigative newsroom, fact checkers and a published corrections policy. Its mission is explicitly purposive (exposing abuses of power and betrayals of public trust), which shapes selection toward government, corporate, criminal justice and Supreme Court ethics investigations; conservative critics of that selection corroborate a leftward selection pattern, not a far left one. As a nonprofit it does not endorse candidates and has no separate opinion operation. Direct rater convergence is thinner here than for most of this set, which is why confidence is Medium.",
+   "outlet": "ProPublica",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "the-economist": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-economist.json",
+   "confidence": "Medium",
+   "country_frame": "United Kingdom",
+   "cycle": 2,
+   "date_rated": "2026-12-02",
+   "evidence_basis": "Economist Group ownership is dispersed and trust protected (Exor about 43 percent, Rothschild about 27 percent in the pre 2026 record, a 20 percent voting cap, independent trustees). UK endorsements rotate by perceived competence rather than party: Labour 2001, 2005 and 2024; Conservatives 2010 and 2015; Liberal Democrats 2017 and 2019. Stated alignment is radical centrism with classical, economic and social liberalism.",
+   "note": "Settled in the split round of 2026-12-02: the panel's second round resolved the earlier split at this position.",
+   "opinion_note": "No separate news and opinion desks in the US sense: articles are unsigned and analysis led, and the leader articles are the opinion. The rating applies to the whole product.",
+   "outlet": "The Economist",
+   "position": 2,
+   "rating": "Lean Right",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    }
+   }
+  },
+  "the-hill": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/the-hill.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned by Nexstar Media Group (acquired 2021 for $130 million), funded mainly by digital advertising and sponsored events. All three public raters checked place it in the centre (one at minus 1.64 on a minus 42 to plus 42 scale; an April 2026 editorial panel kept it Center despite a December 2025 blind survey slightly left of center). It describes itself as centrist and nonpartisan, and no credible endorsement history was found.",
+   "opinion_note": "Straight congressional and campaign news is centrist and quote driven. Its large contributor opinion section publishes sharply partisan pieces from both sides, and opinion headlines have at times blurred the separation; the rating covers the news operation.",
+   "outlet": "The Hill",
+   "position": 0,
+   "rating": "Center"
+  },
+  "the-hindu": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-hindu.json",
+   "confidence": "Medium",
+   "country_frame": "India",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned by The Hindu Group (Kasturi and Sons), family owned since 1905, headquartered in Chennai. Reference summaries list its alignment as centre left, secular and social liberal, and a 2025 Indian media analysis places it centre left, critical of government overreach, with emphasis on civil liberties and secularism. Standards evidence is unusually strong: its 2011 Code of Editorial Values commits to secular neutrality on religion and a clear line between news, analysis, opinion and business interests, and it created a Readers Editor in 2006 as an independent internal ombudsman running daily corrections and clarifications.",
+   "opinion_note": "News pages are closer to centre left, constrained by its Readers Editor and corrections column. Editorials and opinion are more clearly left and secular, critical of Hindu nationalist politics and of the current central government.",
+   "outlet": "The Hindu",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "the-verge": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-verge.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned by Vox Media, funded by advertising, affiliate revenue and subscriptions. One measurer rates its editorial lean as Lean Progressive (progressive tone on tech policy) while its own article measurement in the same profile came out Center, hence Near rather than Agreed. Its published ethics statement sets a strict editorial and advertising wall, no paid endorsements and no gifts, with corrections and sourcing standards. Story selection centres on platform power, antitrust, labour in tech, climate tech and regulation of large technology firms, consistently sceptical of corporate concentration. News reporting is closer to centre than its analysis and commentary, which carry most of the progressive framing. No party endorsement record found.",
+   "outlet": "The Verge",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "wapo-world": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/wapo-world.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned since 2013 by Jeff Bezos. Before 2024 its editorial board had endorsed Democrats in 11 presidential races since 1976 and no Republicans. Public ratings converge on Lean Left for news (confirmed in a December 2024 blind survey and January 2025 multipartisan review), citing story choice, viewpoint omission and slant; owner interventions have so far acted on the opinion side, not the newsroom's placement.",
+   "opinion_note": "Opinion is in flux and diverging from news: endorsements ended in 2024 when the owner blocked a drafted Harris endorsement, and in February 2025 the owner directed the opinion pages to defend only personal liberties and free markets; one public rater now lists its opinion as Lean Right at low confidence. Do not apply the news rating to opinion.",
+   "outlet": "The Washington Post",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "wired": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/wired.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Published by Condé Nast (Advance Publications, Newhouse family), funded by subscriptions and advertising. One public rater changed Wired from Center to Left in February 2025 after a multipartisan panel scored it minus 3.00 and an editorial review minus 4.07 on its own scale, citing story choice, slant and spin in political coverage; another's numeric score sits just into its Skews Left band, and community ratings put it at Lean Left to Left, hence Near around minus 3. In 2025 Wired became known for breaking numerous stories on the Trump administration and Elon Musk's DOGE, the clearest recent driver of the shift. Technology, science and product reporting is less political and closer to Lean Left or Center; the Left pattern is in its politics coverage. No candidate endorsement history was documented.",
+   "outlet": "Wired",
+   "position": -3,
+   "rating": "Left"
+  },
+  "wsj-world": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/wsj-world.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Owned by News Corp (Murdoch family) since the 2007 Dow Jones acquisition; subscription funded. Public raters place the news desk at Center to Slight Right (one rater Center outright; a blended website score slightly right of center; one blended rating including opinion at Right Center), within one step. The news desk's tilt is mainly business topic selection and market framing, with rigorous sourcing and a published corrections policy.",
+   "opinion_note": "News and opinion are separate operations with separate leadership. The editorial page is openly conservative (free markets, low taxes, deregulation, strong defence) and rates Lean Right (+2); the news rating does not describe it.",
+   "outlet": "The Wall Street Journal",
+   "position": 0,
+   "rating": "Center"
+  },
+  "20minutos": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/20minutos.json",
+   "confidence": "Low",
+   "country_frame": "Spain",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Spanish free daily and digital outlet. Popular, slightly left leaning selection in the Spanish frame. Rating evidence is thin.",
+   "outlet": "20minutos",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "9to5mac": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/9to5mac.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Apple focused news site. No political editorial line; Center on thin evidence.",
+   "outlet": "9to5Mac",
+   "position": 0,
+   "rating": "Center"
+  },
+  "abc-color": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/abc-color.json",
+   "confidence": "Low",
+   "country_frame": "Paraguay",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Paraguayan daily, editorially conservative and opposition minded toward recent governments. Spanish language; English language rating evidence is thin.",
+   "outlet": "ABC Color",
+   "position": 1,
+   "rating": "Slight Right"
+  },
+  "abc-news-australia": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/abc-news-australia.json",
+   "confidence": "Medium",
+   "country_frame": "Australia",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "News service of the Australian Broadcasting Corporation, publicly funded under a statutory independence charter. Public ratings in the Australian frame sit at Slight Left to Lean Left on selection; straight news is closer to centre.",
+   "outlet": "ABC News Australia",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "anadolu-agency": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/anadolu-agency.json",
+   "confidence": "Medium",
+   "country_frame": "Turkey",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Turkey's state run news agency. Its coverage of Turkish politics and foreign policy follows the government line; in the Turkish frame it sits on the pro government right.",
+   "note": "A state wire: the position describes alignment with the governing camp in its home frame, not a Western left right placement.",
+   "outlet": "Anadolu Agency",
+   "position": 2,
+   "rating": "Lean Right"
+  },
+  "android-authority": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/android-authority.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Consumer technology site focused on Android news and reviews. Minimal political coverage and no endorsement record; placed at Center on thin evidence.",
+   "outlet": "Android Authority",
+   "position": 0,
+   "rating": "Center"
+  },
+  "atlantic-council": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/atlantic-council.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Publication feed of the Atlantic Council think tank, not a newsroom. Its analysis is establishment and hawkish on alliances and defence spending, drawn from former officials of both United States parties; funders include governments and defence companies.",
+   "note": "Rated so that readers are not misled by a missing label: this is expert advocacy analysis from a named institution, not news reporting.",
+   "outlet": "Atlantic Council",
+   "position": 1,
+   "rating": "Slight Right"
+  },
+  "bbc-business": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bbc-business.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Business desk feed of the BBC; the same charter and standards as the pilot rated BBC News record.",
+   "outlet": "BBC Business",
+   "position": 0,
+   "rating": "Center"
+  },
+  "bbc-europe": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bbc-europe.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Europe desk feed of the BBC; the same charter and standards as the pilot rated BBC News record.",
+   "outlet": "BBC Europe",
+   "position": 0,
+   "rating": "Center"
+  },
+  "bbc-politics": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bbc-politics.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Politics desk feed of the BBC; the same charter and standards as the pilot rated BBC News record, with impartiality a legal duty on United Kingdom politics.",
+   "outlet": "BBC Politics",
+   "position": 0,
+   "rating": "Center"
+  },
+  "bbc-science": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bbc-science.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Science desk feed of the BBC; the same charter and standards as the pilot rated BBC News record.",
+   "outlet": "BBC Science",
+   "position": 0,
+   "rating": "Center"
+  },
+  "bbc-technology": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bbc-technology.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Technology desk feed of the BBC; the same charter and standards as the pilot rated BBC News record.",
+   "outlet": "BBC Technology",
+   "position": 0,
+   "rating": "Center"
+  },
+  "bbc-us-canada": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bbc-us-canada.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "North America desk feed of the BBC; the same charter and standards as the pilot rated BBC News record.",
+   "outlet": "BBC US & Canada",
+   "position": 0,
+   "rating": "Center"
+  },
+  "bleepingcomputer": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bleepingcomputer.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Cybersecurity and technology news site. Technical coverage with no partisan record; Center on thin evidence.",
+   "outlet": "BleepingComputer",
+   "position": 0,
+   "rating": "Center"
+  },
+  "bloomberg-com": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/bloomberg-com.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Main feed of Bloomberg News; it mirrors the pilot rated Bloomberg record: Slight Left on selection and framing in political coverage, with straighter markets reporting.",
+   "outlet": "Bloomberg.com",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "business-insider": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/business-insider.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Axel Springer owned digital outlet. Public raters place its news at Lean Left on story selection and framing, while its markets coverage is straighter. No candidate endorsements.",
+   "outlet": "Business Insider",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "cbc-top-stories": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/cbc-top-stories.json",
+   "confidence": "High",
+   "country_frame": "Canada",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Top stories feed of CBC News; the same newsroom rated in the next twenty as CBC News at Lean Left, driven by social issue coverage and story selection.",
+   "opinion_note": "Straight news is closer to Slight Left (minus 1), as in the parent record.",
+   "outlet": "CBC Top Stories",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "cleantechnica": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/cleantechnica.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Clean energy news site with an openly pro transition editorial mission; its selection and framing favour renewables and electric vehicles. Lean Left on energy politics.",
+   "outlet": "CleanTechnica",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "cna": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/cna.json",
+   "confidence": "Medium",
+   "country_frame": "Singapore",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Mediacorp owned Singapore broadcaster, state owned through Temasek. Straight, establishment reporting with little partisan framing; in the Singapore frame it sits at the centre of the local spectrum.",
+   "outlet": "CNA",
+   "position": 0,
+   "rating": "Center"
+  },
+  "cnn-indonesia": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/cnn-indonesia.json",
+   "confidence": "Low",
+   "country_frame": "Indonesia",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Trans Media's licensed CNN brand in Indonesia. Largely straight domestic reporting, centrist in the Indonesian frame. Rating evidence is thin.",
+   "outlet": "CNN Indonesia",
+   "position": 0,
+   "rating": "Center"
+  },
+  "coindesk": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/coindesk.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Cryptocurrency industry news site owned by Bullish. Trade coverage that is pro industry on regulation; no general partisan record. Center on thin evidence.",
+   "outlet": "CoinDesk",
+   "position": 0,
+   "rating": "Center"
+  },
+  "cointelegraph": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/cointelegraph.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Cryptocurrency news site. Pro industry trade coverage with no general partisan record; Center on thin evidence.",
+   "outlet": "Cointelegraph",
+   "position": 0,
+   "rating": "Center"
+  },
+  "computerworld": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/computerworld.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Foundry owned enterprise technology trade title. Product and industry coverage with no meaningful partisan record; Center on thin evidence.",
+   "outlet": "Computerworld",
+   "position": 0,
+   "rating": "Center"
+  },
+  "cyprus-mail": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/cyprus-mail.json",
+   "confidence": "Low",
+   "country_frame": "Cyprus",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Cyprus's English language daily. Centrist, establishment reporting in the Cypriot frame. Rating evidence is thin.",
+   "outlet": "Cyprus Mail",
+   "position": 0,
+   "rating": "Center"
+  },
+  "daily-maverick": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/daily-maverick.json",
+   "confidence": "Medium",
+   "country_frame": "South Africa",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "South African investigative outlet with a progressive editorial line, strongly critical of corruption in the governing party; Lean Left in the South African frame.",
+   "outlet": "Daily Maverick",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "dawn": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/dawn.json",
+   "confidence": "Medium",
+   "country_frame": "Pakistan",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Pakistan's leading English language newspaper, with a liberal, secular editorial tradition; Slight Left in the Pakistani frame and frequently critical of military influence in politics.",
+   "outlet": "Dawn",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "deutsche-welle-espa-ol": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/deutsche-welle-espa-ol.json",
+   "confidence": "Medium",
+   "country_frame": "Germany",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Spanish language service of Deutsche Welle; it mirrors the Deutsche Welle record in the next twenty: Center, publicly funded under a statutory independence guarantee.",
+   "outlet": "Deutsche Welle (Español)",
+   "position": 0,
+   "rating": "Center"
+  },
+  "digi24": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/digi24.json",
+   "confidence": "Low",
+   "country_frame": "Romania",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Romanian news channel and site. Mainstream, pro European centrist reporting in the Romanian frame. Rating evidence is thin.",
+   "outlet": "Digi24",
+   "position": 0,
+   "rating": "Center"
+  },
+  "el-comercio-per": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/el-comercio-per.json",
+   "confidence": "Medium",
+   "country_frame": "Peru",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Peru's oldest major newspaper group. Editorially conservative and market friendly in the Peruvian frame, with straight news pages.",
+   "outlet": "El Comercio (Perú)",
+   "position": 1,
+   "rating": "Slight Right"
+  },
+  "el-heraldo": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/el-heraldo.json",
+   "confidence": "Low",
+   "country_frame": "Colombia",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Colombian daily based in Barranquilla. Mainstream, centrist reporting in the Colombian frame. Rating evidence is thin.",
+   "outlet": "El Heraldo",
+   "position": 0,
+   "rating": "Center"
+  },
+  "el-pa-s": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/el-pa-s.json",
+   "confidence": "Medium",
+   "country_frame": "Spain",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Spain's leading quality newspaper, founded with a social democratic, pro European line; Lean Left in the Spanish frame across news selection and editorials.",
+   "outlet": "El País",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "el-pa-s-english": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/el-pa-s-english.json",
+   "confidence": "Medium",
+   "country_frame": "Spain",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "English edition of El País; it mirrors the El País record in this file: social democratic and pro European, Lean Left in the Spanish frame.",
+   "outlet": "El País (English)",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "el-universal": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/el-universal.json",
+   "confidence": "Low",
+   "country_frame": "Mexico",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "One of Mexico's largest newspapers, historically centrist to centre right and establishment in tone; its current news pages are largely straight reporting. Recent rating evidence is thin.",
+   "outlet": "El Universal",
+   "position": 1,
+   "rating": "Slight Right"
+  },
+  "engadget": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/engadget.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Yahoo owned consumer technology site. Product coverage with a slight progressive tilt on platform and policy stories. Rating evidence is thin.",
+   "outlet": "Engadget",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "euobserver": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/euobserver.json",
+   "confidence": "Low",
+   "country_frame": "Pan European",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Independent Brussels based EU affairs site. Pro European and transparency focused, Slight Left in the Brussels frame. Rating evidence is thin.",
+   "outlet": "EUobserver",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "eurogamer": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/eurogamer.json",
+   "confidence": "Low",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Video game news and reviews site. Consumer coverage with no partisan record; Center on thin evidence.",
+   "outlet": "Eurogamer",
+   "position": 0,
+   "rating": "Center"
+  },
+  "foreign-policy": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/foreign-policy.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Foreign affairs magazine owned by Graham Holdings. Establishment internationalist analysis, slightly left of center in the United States frame on intervention, diplomacy and trade.",
+   "outlet": "Foreign Policy",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "ft-global-economy": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/ft-global-economy.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Global economy feed of the Financial Times; the same newsroom as the pilot rated Financial Times record.",
+   "outlet": "FT Global Economy",
+   "position": 0,
+   "rating": "Center"
+  },
+  "ft-markets": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/ft-markets.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Markets feed of the Financial Times; the same newsroom as the pilot rated Financial Times record.",
+   "outlet": "FT Markets",
+   "position": 0,
+   "rating": "Center"
+  },
+  "gamesindustry-biz": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/gamesindustry-biz.json",
+   "confidence": "Low",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Video game industry trade publication. Business coverage with no partisan record; Center on thin evidence.",
+   "outlet": "GamesIndustry.biz",
+   "position": 0,
+   "rating": "Center"
+  },
+  "gesti-n": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/gesti-n.json",
+   "confidence": "Low",
+   "country_frame": "Peru",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Peruvian business daily of the El Comercio group. Market friendly and Slight Right in the Peruvian frame. Rating evidence is thin.",
+   "outlet": "Gestión",
+   "position": 1,
+   "rating": "Slight Right"
+  },
+  "grist": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/grist.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Nonprofit environmental newsroom with an openly progressive climate mission; selection and framing at Lean Left on energy and environment politics.",
+   "outlet": "Grist",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "heise-online": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/heise-online.json",
+   "confidence": "Medium",
+   "country_frame": "Germany",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "German technology news publisher (Heise Medien). Technically focused and centrist in the German frame, with privacy and digital rights coverage that is critical of surveillance policy.",
+   "outlet": "heise online",
+   "position": 0,
+   "rating": "Center"
+  },
+  "hong-kong-free-press": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/hong-kong-free-press.json",
+   "confidence": "Medium",
+   "country_frame": "Hong Kong",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Independent, crowdfunded Hong Kong newsroom founded in 2015. Factual reporting that is critical of Beijing and the Hong Kong government and pro democracy in the Hong Kong frame.",
+   "outlet": "Hong Kong Free Press",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "infobae": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/infobae.json",
+   "confidence": "Low",
+   "country_frame": "Argentina",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Argentine founded digital news outlet for the Spanish speaking world. Centrist to centre right on economics and regional politics. Rating evidence is thin.",
+   "outlet": "Infobae",
+   "position": 1,
+   "rating": "Slight Right"
+  },
+  "inside-climate-news": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/inside-climate-news.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Nonprofit climate newsroom. Pulitzer winning reporting with an explicit climate focus; selection and framing sit at Lean Left on energy politics.",
+   "outlet": "Inside Climate News",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "la-jornada": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/la-jornada.json",
+   "confidence": "Medium",
+   "country_frame": "Mexico",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Mexican daily with an openly left editorial line: pro labour, critical of United States foreign policy and of neoliberal economics. Left in the Mexican frame.",
+   "outlet": "La Jornada",
+   "position": -3,
+   "rating": "Left"
+  },
+  "la-naci-n": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/la-naci-n.json",
+   "confidence": "Medium",
+   "country_frame": "Argentina",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Argentina's historic conservative daily: market friendly and critical of Peronism. Lean Right in the Argentine frame across news selection and editorials.",
+   "outlet": "La Nación",
+   "position": 2,
+   "rating": "Lean Right"
+  },
+  "la-tercera": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/la-tercera.json",
+   "confidence": "Medium",
+   "country_frame": "Chile",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Chilean newspaper of the Copesa group, editorially conservative and market friendly in the Chilean frame; its news selection on economics and security follows the same line.",
+   "outlet": "La Tercera",
+   "position": 2,
+   "rating": "Lean Right"
+  },
+  "la-vanguardia": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/la-vanguardia.json",
+   "confidence": "Medium",
+   "country_frame": "Spain",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Barcelona based Spanish daily of the Godó group. Centrist and Catalan establishment in tone, supportive of constitutional order in Spain.",
+   "outlet": "La Vanguardia",
+   "position": 0,
+   "rating": "Center"
+  },
+  "light-reading": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/light-reading.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Telecom industry trade publication owned by Informa. Industry coverage with no partisan record; Center on thin evidence.",
+   "outlet": "Light Reading",
+   "position": 0,
+   "rating": "Center"
+  },
+  "macrumors": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/macrumors.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Apple focused news and rumours site. No political editorial line; Center on thin evidence.",
+   "outlet": "MacRumors",
+   "position": 0,
+   "rating": "Center"
+  },
+  "malay-mail": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/malay-mail.json",
+   "confidence": "Low",
+   "country_frame": "Malaysia",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Malaysian English language news site. Largely straight reporting and wire copy, centrist in the Malaysian frame. Rating evidence is thin.",
+   "outlet": "Malay Mail",
+   "position": 0,
+   "rating": "Center"
+  },
+  "marketwatch": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/marketwatch.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Dow Jones financial news site. Market focused reporting in the Wall Street Journal news tradition, straighter than its commentary; public ratings sit at Center.",
+   "outlet": "MarketWatch",
+   "position": 0,
+   "rating": "Center"
+  },
+  "mbito": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/mbito.json",
+   "confidence": "Low",
+   "country_frame": "Argentina",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Feed of the Argentine business newspaper Ámbito Financiero. Economics focused and centrist in the Argentine frame. Rating evidence is thin.",
+   "outlet": "Ámbito",
+   "position": 0,
+   "rating": "Center"
+  },
+  "medcity-news": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/medcity-news.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Health care business trade publication. Industry coverage with no partisan record; Center on thin evidence.",
+   "outlet": "MedCity News",
+   "position": 0,
+   "rating": "Center"
+  },
+  "mehr-news": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/mehr-news.json",
+   "confidence": "Low",
+   "country_frame": "Iran",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Semi official Iranian news agency, close to the Iranian state. Its coverage of Iranian politics and regional affairs follows the official line; in the Iranian frame it sits on the pro establishment right.",
+   "note": "A state aligned agency: the position describes alignment with the governing camp in its home frame, not a Western left right placement.",
+   "outlet": "Mehr News",
+   "position": 2,
+   "rating": "Lean Right"
+  },
+  "middle-east-monitor": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/middle-east-monitor.json",
+   "confidence": "Low",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "United Kingdom based Middle East news and commentary site with an openly pro Palestinian editorial stance; its selection and framing sit left on the conflict. Evidence is thinner than for larger outlets.",
+   "outlet": "Middle East Monitor",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "mobile-world-live": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/mobile-world-live.json",
+   "confidence": "Low",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "GSMA owned mobile industry trade publication. Industry news with no partisan record; Center on thin evidence.",
+   "outlet": "Mobile World Live",
+   "position": 0,
+   "rating": "Center"
+  },
+  "morningstar": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/morningstar.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Investment research firm's news feed. Market data and fund analysis with no partisan record; Center on thin evidence.",
+   "outlet": "Morningstar",
+   "position": 0,
+   "rating": "Center"
+  },
+  "nbc-news": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/nbc-news.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "NBCUniversal's news division. Public raters converge at Lean Left for its news on story selection and framing, with strong sourcing and corrections practice. No separate endorsement operation.",
+   "outlet": "NBC News",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "nikkei-asia": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/nikkei-asia.json",
+   "confidence": "Medium",
+   "country_frame": "Japan",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "English language business publication of Nikkei. Market focused, establishment and centrist in the Japanese frame, with detailed Asia business coverage.",
+   "outlet": "Nikkei Asia",
+   "position": 0,
+   "rating": "Center"
+  },
+  "nrc": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/nrc.json",
+   "confidence": "Medium",
+   "country_frame": "Netherlands",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Dutch quality newspaper, historically liberal and progressive; Slight Left in the Dutch frame, with a strong separation of news and opinion.",
+   "outlet": "NRC",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "nyt-business": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/nyt-business.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Business desk of The New York Times; the same newsroom as the parent record in the next twenty.",
+   "outlet": "NYT Business",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "nyt-climate": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/nyt-climate.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Climate desk of The New York Times; the same newsroom as the parent record in the next twenty.",
+   "outlet": "NYT Climate",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "nyt-science": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/nyt-science.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Science desk of The New York Times; the same newsroom as the parent record in the next twenty.",
+   "outlet": "NYT Science",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "nyt-u-s": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/nyt-u-s.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "United States desk feed of The New York Times; the same newsroom as the parent record in the next twenty.",
+   "outlet": "NYT U.S.",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "pbs": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/pbs.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Network feed of PBS; it mirrors the PBS NewsHour record in the next twenty: Lean Left driven by story selection, under a statutory objectivity framework.",
+   "note": "The feed carries the wider network, not only the NewsHour; the placement follows the network's flagship news operation.",
+   "outlet": "PBS",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "politico-congress": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/politico-congress.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Congressional feed of Politico; it mirrors the Politico record in the next twenty: Slight Left on framing and beat selection, with its professional regulatory coverage largely non partisan.",
+   "outlet": "Politico Congress",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "politico-europe": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/politico-europe.json",
+   "confidence": "Medium",
+   "country_frame": "Pan European",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "European edition of Politico; it mirrors the Politico record in the next twenty: Slight Left on framing and beat selection inside Brussels politics.",
+   "outlet": "Politico Europe",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "popular-science": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/popular-science.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Science and technology magazine. Enthusiast coverage with a slight progressive tilt on climate and research funding stories. Rating evidence is thin.",
+   "outlet": "Popular Science",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "pymnts": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/pymnts.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Payments industry trade publication. Industry coverage with no partisan record; Center on thin evidence.",
+   "outlet": "PYMNTS",
+   "position": 0,
+   "rating": "Center"
+  },
+  "rappler": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/rappler.json",
+   "confidence": "Medium",
+   "country_frame": "Philippines",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Philippine independent digital newsroom, known for investigations of the Duterte administration and disinformation networks; progressive on rights and governance, Lean Left in the Philippine frame.",
+   "outlet": "Rappler",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "reason": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/reason.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Libertarian magazine of the Reason Foundation, with an openly libertarian line across its news analysis and opinion: free markets, deregulation and civil liberties. Placed at Lean Right on the left right axis.",
+   "opinion_note": "It opposes both major parties on many issues; the placement describes its economics and state scepticism, not party loyalty.",
+   "outlet": "Reason",
+   "position": 2,
+   "rating": "Lean Right"
+  },
+  "roll-call": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/roll-call.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Congressional trade publication owned by FiscalNote. Quote driven reporting on Congress and campaigns for a professional audience, no editorial endorsements; public ratings sit at Center.",
+   "outlet": "Roll Call",
+   "position": 0,
+   "rating": "Center"
+  },
+  "rt-news": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/rt-news.json",
+   "confidence": "Medium",
+   "country_frame": "Ireland",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Ireland's public broadcaster, funded by licence fee and advertising and bound by a statutory impartiality duty. Coverage is establishment centrist with a slight left lean on social issues in the Irish frame.",
+   "outlet": "RTÉ News",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "scientific-american": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/scientific-american.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Springer Nature owned science magazine. Its news and features carry an explicit progressive stance on climate and public health, and it made its first ever presidential endorsement in 2020. Public raters place it at Lean Left.",
+   "outlet": "Scientific American",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "scotusblog": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/scotusblog.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Supreme Court specialist publication. Lawyer written, case focused coverage valued across the spectrum for accuracy; no endorsement record and no consistent partisan framing.",
+   "outlet": "SCOTUSblog",
+   "position": 0,
+   "rating": "Center"
+  },
+  "semafor": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/semafor.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Digital news startup founded by former Bloomberg and BuzzFeed News editors. Public ratings sit at Center to Slight Left; its stated model separates facts from analysis, and no endorsement record exists.",
+   "outlet": "Semafor",
+   "position": 0,
+   "rating": "Center"
+  },
+  "siliconangle": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/siliconangle.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Enterprise technology news site. Industry coverage with no partisan record; Center on thin evidence.",
+   "outlet": "SiliconANGLE",
+   "position": 0,
+   "rating": "Center"
+  },
+  "space-com": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/space-com.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Future plc space and science news site. Enthusiast coverage with no meaningful partisan record; Center on thin evidence.",
+   "outlet": "Space.com",
+   "position": 0,
+   "rating": "Center"
+  },
+  "stat-health": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/stat-health.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Health feed of STAT; the same newsroom as the pilot rated STAT record: Center, specialist health and biotech reporting.",
+   "outlet": "STAT Health",
+   "position": 0,
+   "rating": "Center"
+  },
+  "tagesschau": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/tagesschau.json",
+   "confidence": "Medium",
+   "country_frame": "Germany",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "News service of ARD, Germany's main public broadcaster, under the same balanced reporting framework as ZDF. Establishment centrist in the German frame.",
+   "outlet": "tagesschau",
+   "position": 0,
+   "rating": "Center"
+  },
+  "taipei-times": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/taipei-times.json",
+   "confidence": "Low",
+   "country_frame": "Taiwan",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "English language Taiwanese daily of the Liberty Times group, aligned with the pan green, pro independence camp in the Taiwan frame; its international pages are largely wire copy.",
+   "outlet": "Taipei Times",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "techcrunch": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/techcrunch.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Yahoo owned technology news site. Its startup and platform coverage is sceptical of large technology firms and friendly to regulation and labour angles; public raters place its news at Lean Left.",
+   "outlet": "TechCrunch",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "the-atlantic": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-atlantic.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Emerson Collective owned magazine. Public raters place it at Left to Lean Left; its analysis and ideas coverage is progressive, and it has endorsed Democratic presidential candidates in recent cycles.",
+   "outlet": "The Atlantic",
+   "position": -3,
+   "rating": "Left"
+  },
+  "the-conversation": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-conversation.json",
+   "confidence": "Medium",
+   "country_frame": "International",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Nonprofit publisher of articles written by academics about their own research. Expert authored, but story selection and framing lean progressive on climate, health and social policy; public raters place it at Lean Left.",
+   "outlet": "The Conversation",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "the-express-tribune": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-express-tribune.json",
+   "confidence": "Medium",
+   "country_frame": "Pakistan",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Pakistani English language daily published with the International Herald Tribune tradition; liberal and secular in outlook, Slight Left in the Pakistani frame.",
+   "outlet": "The Express Tribune",
+   "position": -1,
+   "rating": "Slight Left"
+  },
+  "the-guardian-business": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/the-guardian-business.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Business desk of The Guardian; the same newsroom as the pilot rated parent.",
+   "outlet": "The Guardian Business",
+   "position": -3,
+   "rating": "Left"
+  },
+  "the-guardian-environment": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/the-guardian-environment.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Environment desk of The Guardian; the same newsroom as the pilot rated parent, including the paper's explicit climate emergency framing.",
+   "outlet": "The Guardian Environment",
+   "position": -3,
+   "rating": "Left"
+  },
+  "the-guardian-technology": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/the-guardian-technology.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Technology desk of The Guardian; the same newsroom as the pilot rated parent, including its sceptical line on platform power.",
+   "outlet": "The Guardian Technology",
+   "position": -3,
+   "rating": "Left"
+  },
+  "the-guardian-uk-news": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/the-guardian-uk-news.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "United Kingdom news desk of The Guardian; the same newsroom as the pilot rated parent.",
+   "outlet": "The Guardian UK News",
+   "position": -3,
+   "rating": "Left"
+  },
+  "the-guardian-us-news": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/the-guardian-us-news.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "United States news desk of The Guardian; the same newsroom and editorial line as the pilot rated parent.",
+   "outlet": "The Guardian US News",
+   "position": -3,
+   "rating": "Left"
+  },
+  "the-guardian-world": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/the-guardian-world.json",
+   "confidence": "High",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "World news desk of The Guardian; the same newsroom, standards and editorial line as the pilot rated parent. Its international coverage carries the paper's liberal framing on climate, migration and United States politics.",
+   "outlet": "The Guardian World",
+   "position": -3,
+   "rating": "Left"
+  },
+  "the-hindu-international": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-hindu-international.json",
+   "confidence": "Medium",
+   "country_frame": "India",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "International feed of The Hindu; the same newsroom as The Hindu record in the next twenty: centre left, secular and social liberal, with a Readers Editor and a daily corrections column.",
+   "outlet": "The Hindu (International)",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "the-japan-times": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-japan-times.json",
+   "confidence": "Medium",
+   "country_frame": "Japan",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "English language Japanese daily. Largely wire and staff reporting, centrist and establishment in the Japanese frame, with progressive opinion contributors.",
+   "outlet": "The Japan Times",
+   "position": 0,
+   "rating": "Center"
+  },
+  "the-kathmandu-post": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-kathmandu-post.json",
+   "confidence": "Low",
+   "country_frame": "Nepal",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Nepal's main English language daily. Centrist, establishment reporting in the Nepali frame. Rating evidence is thin.",
+   "outlet": "The Kathmandu Post",
+   "position": 0,
+   "rating": "Center"
+  },
+  "the-korea-times": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-korea-times.json",
+   "confidence": "Low",
+   "country_frame": "South Korea",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "English language Korean daily owned by Hankook Ilbo. Largely wire and staff reporting on Korean affairs with a centrist, establishment tone in the Korean frame. English language rating evidence is thin.",
+   "outlet": "The Korea Times",
+   "position": 0,
+   "rating": "Center"
+  },
+  "the-record": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-record.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Cybersecurity news site published by Recorded Future. Specialist, factual coverage; no partisan record. Center on thin evidence.",
+   "outlet": "The Record",
+   "position": 0,
+   "rating": "Center"
+  },
+  "the-register": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-register.json",
+   "confidence": "Low",
+   "country_frame": "United Kingdom",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Technology news site known for irreverent coverage of the IT industry. Sceptical of all vendors and governments, with no consistent partisan line.",
+   "outlet": "The Register",
+   "position": 0,
+   "rating": "Center"
+  },
+  "the-straits-times": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-straits-times.json",
+   "confidence": "Medium",
+   "country_frame": "Singapore",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Singapore's main English language broadsheet, owned by SPH Media. Establishment and pro government in the Singapore frame, with straight factual reporting; Slight Right in the local sense of alignment with the governing party.",
+   "outlet": "The Straits Times",
+   "position": 1,
+   "rating": "Slight Right"
+  },
+  "the-verge-ai": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/the-verge-ai.json",
+   "confidence": "Medium",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Artificial intelligence feed of The Verge; it mirrors The Verge record in the next twenty: Lean Left on platform power, antitrust and labour framing.",
+   "outlet": "The Verge (AI)",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "times-of-malta": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/times-of-malta.json",
+   "confidence": "Medium",
+   "country_frame": "Malta",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Malta's main English language newspaper. Centrist, establishment reporting in the Maltese frame, with columnists from both parties.",
+   "outlet": "Times of Malta",
+   "position": 0,
+   "rating": "Center"
+  },
+  "vanguard-nigeria": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/vanguard-nigeria.json",
+   "confidence": "Low",
+   "country_frame": "Nigeria",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Nigerian national daily. Mainstream, centrist reporting in the Nigerian frame. Rating evidence is thin.",
+   "outlet": "Vanguard (Nigeria)",
+   "position": 0,
+   "rating": "Center"
+  },
+  "washington-post-business": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/washington-post-business.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Business desk feed of The Washington Post; it mirrors the parent record in the next twenty.",
+   "outlet": "Washington Post Business",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "washington-post-national": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/washington-post-national.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "National desk feed of The Washington Post; it mirrors the parent record in the next twenty.",
+   "outlet": "Washington Post National",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "washington-post-politics": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/washington-post-politics.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Politics desk feed of The Washington Post; it mirrors the parent record in the next twenty.",
+   "outlet": "Washington Post Politics",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "washington-post-world": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/washington-post-world.json",
+   "confidence": "High",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "World desk feed of The Washington Post; it mirrors the parent record in the next twenty, where the news is rated Lean Left and opinion is excluded.",
+   "outlet": "Washington Post World",
+   "position": -2,
+   "rating": "Lean Left"
+  },
+  "yahoo-finance": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/yahoo-finance.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Financial news aggregator and wire carrier with some staff reporting. No consistent editorial line of its own; Center on thin evidence.",
+   "outlet": "Yahoo Finance",
+   "position": 0,
+   "rating": "Center"
+  },
+  "yonhap-news": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/yonhap-news.json",
+   "confidence": "Medium",
+   "country_frame": "South Korea",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "South Korea's state backed wire agency. Factual, establishment wire reporting carried across Korean media, centrist in the Korean frame.",
+   "outlet": "Yonhap News",
+   "position": 0,
+   "rating": "Center"
+  },
+  "zdf-heute": {
+   "agreement": "Near",
+   "breakdown": "data/bias-breakdowns/zdf-heute.json",
+   "confidence": "Medium",
+   "country_frame": "Germany",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "News service of ZDF, a German public broadcaster bound by interstate treaty to balanced reporting. Establishment centrist in the German frame.",
+   "outlet": "ZDF heute",
+   "position": 0,
+   "rating": "Center"
+  },
+  "zdnet": {
+   "agreement": "Agreed",
+   "breakdown": "data/bias-breakdowns/zdnet.json",
+   "confidence": "Low",
+   "country_frame": "United States",
+   "cycle": 1,
+   "date_rated": "2026-12-01",
+   "evidence_basis": "Technology trade and reviews site. No meaningful partisan record; Center on thin evidence.",
+   "outlet": "ZDNet",
+   "position": 0,
+   "rating": "Center"
+  },
+  "ansa": {
+   "outlet": "ANSA",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Italy",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "the-christian-science-monitor": {
+   "outlet": "The Christian Science Monitor",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "the-guardian-australia": {
+   "outlet": "The Guardian Australia",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Australia",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "hvg": {
+   "outlet": "HVG",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Hungary",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "the-independent": {
+   "outlet": "The Independent",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "inside-higher-ed": {
+   "outlet": "Inside Higher Ed",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "the-intercept": {
+   "outlet": "The Intercept",
+   "rating": "Left",
+   "position": -3,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "jpost-com": {
+   "outlet": "jpost.com",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Israel",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "kff-health-news": {
+   "outlet": "KFF Health News",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "live-science": {
+   "outlet": "Live Science",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "the-markup": {
+   "outlet": "The Markup",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "mit-technology-review": {
+   "outlet": "MIT Technology Review",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "nature-news": {
+   "outlet": "Nature News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "new-scientist": {
+   "outlet": "New Scientist",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "nhk-news": {
+   "outlet": "NHK News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Japan",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "nrk": {
+   "outlet": "NRK",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Norway",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "orlandosentinel-com": {
+   "outlet": "orlandosentinel.com",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "physics-world": {
+   "outlet": "Physics World",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "platformer": {
+   "outlet": "Platformer",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "rest-of-world": {
+   "outlet": "Rest of World",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "science-news": {
+   "outlet": "Science News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "stars-and-stripes": {
+   "outlet": "Stars and Stripes",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "the-sydney-morning-herald": {
+   "outlet": "The Sydney Morning Herald",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Australia",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "universe-today": {
+   "outlet": "Universe Today",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "vg": {
+   "outlet": "VG",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Norway",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "vox": {
+   "outlet": "Vox",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "wbez-chicago": {
+   "outlet": "WBEZ Chicago",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
+  },
+  "wsj": {
+   "outlet": "WSJ",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "Near",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2
   }
  }
 }
