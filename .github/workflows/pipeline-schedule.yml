@@ -1,0 +1,26 @@
+name: pipeline-schedule
+
+# Created 2026-12-02 as a brand new workflow file because the schedule
+# on pipeline.yml never fired once after that file was moved to the
+# repo root (four consecutive slots missed, including after a disable
+# and re-enable cycle and a file touch). Newly created workflow files
+# register their schedules more reliably than moved ones. This file
+# carries the cron; the pipeline workflow itself keeps only its
+# workflow_dispatch trigger, and this workflow dispatches it from
+# inside GitHub on each scheduled tick.
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  actions: write
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch the pipeline workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pipeline.yml --repo "$GITHUB_REPOSITORY" --ref main -f mode=live

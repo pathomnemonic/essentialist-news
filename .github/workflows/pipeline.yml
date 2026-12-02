@@ -1,5 +1,5 @@
 name: pipeline
-# Schedule re-registered 2026-12-02: workflow disabled and re-enabled via the API, file touched so GitHub re-reads the cron from main.
+# Schedule moved 2026-12-02 to .github/workflows/pipeline-schedule.yml (a new file) after this file's cron never fired; that file dispatches this workflow.
 
 # Scheduled pipeline for Essentialist News. This file lives at the
 # repository root because GitHub only reads workflows from
@@ -26,8 +26,6 @@ name: pipeline
 # the gh-pages checkout therefore happens before assembly.
 
 on:
-  schedule:
-    - cron: "17 */6 * * *"
   workflow_dispatch:
     inputs:
       mode:
