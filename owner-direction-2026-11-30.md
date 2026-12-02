@@ -291,3 +291,18 @@ Orion's fixes, to build:
 Owner evidence: a card whose headline and summary are entirely in Spanish (the Eisenkot story, from DW's Spanish edition and other Spanish outlets), shown with no indication. Verified against the live feed: the same story also exists in the feed as a separate English event; the Spanish cluster never merged with it (clustering is token based and the pipeline's own comment notes the same event in different languages shares few tokens), and the Spanish event's summary is the primary source's own lead, untranslated and unmarked.
 
 Ruling: when a story has an English source, the English source is the one we present. When it has none, the story is read and translated by us, and the card says so plainly (a "Translated from Spanish" style indication). Foreign language text is never shown to the reader as if it were our English summary.
+
+## Addendum Dec 1, 2026, 11:05 PM MST: view toggle, side page chrome, tutorial discovery (owner rulings, from live use)
+
+Owner evidence: the card and list view toggle shows both icons at once; on Local and Ideas, buttons that should match the main feed sometimes disappear; the tutorial's Local and Ideas introduction is a wall of text nobody will read.
+
+Rulings:
+- The view toggle shows ONE icon: the view it switches to. In card view, the list icon; in list view, the card icon. Never both at once. Everywhere the toggle appears.
+- Local and Ideas carry the same chrome as the main feed: menu, view toggle, refresh, fullscreen, info, and the bottom bar set, in the same places, from the same shared shell, not a forked one. Lane differences that were ruled stay ruled (Ideas cards have no Sources button; filter and bar controls never apply to lane items, so the free set cannot widen). Buttons must not drop out by page or by layout.
+- The tutorial stops introducing Local and Ideas in text. Those steps come out. At the tutorial's conclusion, one short prompt tells the reader to open the hamburger menu to discover more. The Local and Ideas menu entries carry red dots, like his other apps mark unvisited features, and each dot clears once the reader has visited that page. On a reader's first visit to Local and to Ideas, that page explains itself there, once only, dismissible, in the app's calm register; after that the page opens on the stories as it does now, with its short line and "How this works" disclosure unchanged.
+
+## Addendum Dec 1, 2026, 11:10 PM MST: rate the unrated tail in parallel batches (owner ruling)
+
+Owner direction, in substance: the bias rating grind goes much faster by parallelizing it across GenAI chats, each chat taking a different batch of the small unrated outlets. For these smaller outlets the GenAI pair alone (Claude Opus 4.6 and GPT 6.1 Sol) does the rating; no Gemini leg, so nothing waits on a third rater.
+
+Ruling: the unrated outlets that appear in the feed get rated individually, in parallel batches of 10, judged only by the GenAI pair. Parent brand inheritance is NOT adopted: an unrated outlet never borrows a rated parent's rating. It earns its own rating from the panel, or stays unrated where the panel cannot rate it honestly.

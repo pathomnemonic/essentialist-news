@@ -550,6 +550,11 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 0;
 }
 .view-icon-button svg { width: 1.3rem; height: 1.3rem; display: block; }
+/* A hidden icon stays hidden (Dec 1, owner ruling): the toggle
+ * carries both view icons and the script hides the one that is
+ * not the destination; the display above would otherwise beat
+ * the hidden attribute and show both at once. */
+.view-icon-button svg[hidden] { display: none; }
 .view-icon-button:hover {
   border-color: var(--accent);
   color: var(--accent-strong);
@@ -2891,6 +2896,25 @@ html[data-layout="top"] body { padding-bottom: 1.5rem; }
   align-items: center;
 }
 .how-it-works p { margin: 0.4rem 0; max-width: 62ch; }
+/* The first visit explanation (Dec 1, owner ruling): on a
+ * reader's first visit to Local or Ideas, the page explains
+ * itself here, once only, in the app's calm register; the
+ * dismiss button retires it for good and the page opens on
+ * the stories from then on. */
+.side-intro {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 0.9rem 1rem;
+  margin: 0 0 1rem;
+  max-width: 62ch;
+}
+.side-intro h2 {
+  font-size: 1.02rem;
+  margin: 0 0 0.4rem;
+}
+.side-intro p { margin: 0.4rem 0; color: var(--muted); font-size: 0.94rem; }
+.side-intro .filters-button { margin-top: 0.5rem; }
 .tag-translated {
   border: 1px solid var(--border);
   color: var(--muted);
@@ -2917,6 +2941,20 @@ button.score-tile.ideas-num {
   font-weight: 650;
   letter-spacing: 0.04em;
   vertical-align: 0.12em;
+}
+/* The discovery dot (Dec 1, owner ruling): a plain red dot on
+ * a menu entry the reader has not visited yet, the way his
+ * other apps mark unvisited features. chrome.js adds it and
+ * removes it for good once the page has been visited. */
+.site-menu a { position: relative; }
+.menu-dot {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.7rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #d64545;
 }
 .ripple-host { position: relative; overflow: hidden; }
 .control-ripple {
