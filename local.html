@@ -80,18 +80,16 @@
 
   <main id="main">
     <h1 class="page-title">Local</h1>
+    <!-- The one standing line the page carries (Dec 2, 2026):
+         what the lane is and what the free taste is. The
+         scoring detail rides the information sheet, the way
+         the feed's funnel does; the standing disclosure block
+         that used to sit here repeated the first visit panel
+         and stacked the deck down the page. -->
     <p class="lede">The news of your own place, scored for what
-      matters there.</p>
-    <details class="how-it-works">
-      <summary>How this works</summary>
-      <p>Each story is scored for its own place: how widely your
-        region's own outlets covered it, and how plainly it is
-        your region's story. A local score is its own lane,
-        never the global bar.</p>
-      <p>Local is a Pro feature with a free taste: free shows a
-        snapshot of your region's top stories, refreshed
-        once a year. Pro refreshes every six hours.</p>
-    </details>
+      matters there. Free shows a snapshot of your region's top
+      stories, refreshed once a year; Pro refreshes every six
+      hours.</p>
 
     <form id="zip-form" class="zip-form">
       <label class="filter-group-label" for="zip-input">Your ZIP code
@@ -103,6 +101,8 @@
                maxlength="10" size="10">
         <button type="submit" class="filters-button">Set my region</button>
       </div>
+      <button type="button" id="zip-change" class="filters-button"
+              hidden>Change region</button>
       <p id="zip-note" class="filter-note" hidden></p>
       <p id="side-status" class="filter-note" role="status"></p>
     </form>
