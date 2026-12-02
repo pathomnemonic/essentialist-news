@@ -41,7 +41,7 @@
         document.documentElement.setAttribute(
           "data-layout",
           ["top", "top-bottom", "bottom"].indexOf(layout) !== -1
-            ? layout : "top-bottom");
+            ? layout : "bottom");
       } catch (e) { /* storage unavailable: the defaults apply */ }
     })();
   </script>
@@ -137,11 +137,11 @@
       <h2>Appearance</h2>
       <p>The light and dark switch lives in the menu, one tap from
         every page, so the room can change without a trip here.</p>
-      <div data-pro-gate="layout">
+      <div>
         <h3 class="settings-subhead">Layout</h3>
-        <p>Where the bars sit: everything at the top, everything
-          at the bottom, or split between the two. Top and bottom
-          is where every reader starts.</p>
+        <p>Where the bars sit: everything at the bottom,
+          everything at the top, or split between the two. Bottom
+          bar only is where every reader starts.</p>
         <div id="layout-list" class="scheme-list" role="radiogroup"
              aria-label="Layout"></div>
         <p class="settings-note" id="layout-note" role="status"></p>

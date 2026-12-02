@@ -100,10 +100,16 @@ CHECKS = [
     # cadence in plain words on the page itself.
     ("/local.html", ["side-list", "zip-form", "side-cadence",
                      "js/sidefeeds.js", "js/sidefeeds-page.js",
-                     "once a year"]),
+                     "once a year",
+                     # The shared bottom bar (Dec 1, owner
+                     # ruling): the feed's controls, same IDs.
+                     "bottom-bar", "view-reset", "view-toggle-btn",
+                     "deck-counter"]),
     ("/ideas.html", ["side-list", "side-cadence",
                      "js/sidefeeds.js", "js/sidefeeds-page.js",
-                     "once a year"]),
+                     "once a year",
+                     "bottom-bar", "view-reset", "view-toggle-btn",
+                     "deck-counter"]),
     ("/js/sidefeeds.js", ["visibleItems", "regionForZip", "toFeedEvent",
                           "cadenceLine", "FREE_SET_SIZE", "snapshotHeadline"]),
     ("/css/styles.css", ["--bg", ":focus-visible", '[data-theme="dark"]',
@@ -132,6 +138,9 @@ CHECKS = [
                          # The side feeds (2026-12-01): the lane
                          # badge and the ZIP form row.
                          ".tag-lane", ".zip-row",
+                         # The discovery dot and the first visit
+                         # panel (Dec 1, owner ruling).
+                         ".menu-dot", ".side-intro",
                          ".breakdown-verdict", ".bias-outlets",
                          ".bias-pop", ".lean-bar", ".view-icon-button",
                          ".card-bottom-meta", "[data-scheme=\"white\"]",
@@ -214,6 +223,9 @@ CHECKS = [
                         # sheet, and the splash.
                         "data-layout", "essentialist_layout", "data-fullscreen",
                         "info-sheet", "brand-splash", "setInfo",
+                        # The discovery dots (Dec 1): menu marks
+                        # for the unvisited side lanes.
+                        "menu-dot", "side_visited_local",
                         "EssentialistChrome"]),
     ("/js/bias.js", ["BiasLogic", "primaryRating", "coverage",
                      "coverageCounts",
@@ -233,8 +245,17 @@ CHECKS = [
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
     ("/js/intro.js", ["Welcome", "significance score", "double tap saves",
                       "Restore dismissed stories", "intro_autostart",
-                      "intro_seen", "intro-orient", "practice-story"]),
-    ("/sw.js", ["shell-v30", "no-cache"]),
+                      "intro_seen", "intro-orient", "practice-story",
+                      # The discovery prompt (Dec 1): the tour
+                      # ends pointing at the menu; the shelves
+                      # step is gone.
+                      "intro-discover", "to discover more"]),
+    ("/js/sidefeeds-page.js", ["visibleItems",
+                               # The first visit explanation and
+                               # the shared bar wiring (Dec 1).
+                               "side_intro_", "updateSideViewControl",
+                               "renderList"]),
+    ("/sw.js", ["shell-v33", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

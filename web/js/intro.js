@@ -42,93 +42,13 @@
     return C.el(tag, className, text);
   }
 
-  // --- The shelves step's data (2026-12-01) ----------------------
-  //
-  // Snapshot files only, loaded the first time the step shows.
-  // The Ideas list is the free yearly top ten; the Local list is
-  // the entered region's yearly snapshot. Nothing here can reach
-  // a live side file: the introduction must not be a backdoor.
-  var shelvesLoaded = false;
-  var shelvesRegionsDoc = null;
-  var shelvesIdeasList = null;
-  var shelvesLocalList = null;
-  var shelvesLocalNote = null;
-  var shelvesZipInput = null;
-
-  function shelfTitles(listEl, doc) {
-    listEl.textContent = "";
-    ((doc && doc.items) || []).slice(0, 10).forEach(function (item) {
-      var li = document.createElement("li");
-      var a = document.createElement("a");
-      a.href = item.url;
-      a.target = "_blank";
-      a.rel = "noopener";
-      a.textContent = item.headline;
-      li.appendChild(a);
-      listEl.appendChild(li);
-    });
-  }
-
-  function loadShelves() {
-    if (shelvesLoaded || !window.SideFeedLogic) return;
-    shelvesLoaded = true;
-    fetch("data/side/ideas-snapshot.json")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (doc) {
-        if (shelvesIdeasList) shelfTitles(shelvesIdeasList, doc);
-      })
-      .catch(function () { /* the copy alone still introduces it */ });
-    fetch("data/side/regions.json")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (doc) { shelvesRegionsDoc = doc; })
-      .catch(function () { /* the ZIP can be set later instead */ });
-    // A reader who already set their region sees it named here.
-    try {
-      var prefs = window.SideFeedLogic.parsePrefs(
-        localStorage.getItem(window.SideFeedLogic.PREFS_KEY));
-      if (prefs.zip && shelvesZipInput) shelvesZipInput.value = prefs.zip;
-      if (prefs.regionId) showShelvesRegion();
-    } catch (e) { /* storage unavailable */ }
-  }
-
-  function showShelvesRegion() {
-    var S = window.SideFeedLogic;
-    if (!S || !shelvesZipInput) return;
-    var zip = (shelvesZipInput.value || "").trim();
-    var region = S.regionForZip(shelvesRegionsDoc, zip);
-    if (!region) {
-      if (shelvesLocalNote) {
-        shelvesLocalNote.textContent = shelvesRegionsDoc
-          ? "That does not look like a US ZIP code."
-          : "The region table is still loading; try again in a moment.";
-      }
-      return;
-    }
-    try {
-      var prefs = S.parsePrefs(localStorage.getItem(S.PREFS_KEY));
-      prefs.zip = zip;
-      prefs.regionId = region.id;
-      localStorage.setItem(S.PREFS_KEY, JSON.stringify(prefs));
-    } catch (e) { /* storage unavailable */ }
-    if (shelvesLocalNote) {
-      shelvesLocalNote.textContent =
-        "Your region: " + region.name + ", " + region.state +
-        ". Its top stories of the year:";
-    }
-    fetch("data/side/local/" + region.id + ".snapshot.json")
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (doc) {
-        if (shelvesLocalList) shelfTitles(shelvesLocalList, doc);
-      })
-      .catch(function () { /* the tab will show it later */ });
-  }
-
   // --- The overlay steps: welcome, spiel, orientation -----------
 
   var overlay = null;
   var lastFocus = null;
   var step = "welcome";
   var orientNext = null;
+  var discoverNext = null;
 
   // The orientation captions (iteration 13; the filter symbol,
   // iteration 14): the chrome lesson comes before the reading
@@ -152,7 +72,10 @@
     });
     if (step === "orient") enterOrient();
     else leaveOrient();
-    if (step === "shelves") loadShelves();
+    if (step === "discover" && discoverNext)
+      discoverNext.textContent = document.getElementById("feed-list")
+        ? "Start reading"
+        : "Done";
   }
 
   // The orientation step: the overlay turns clear and the real
@@ -181,12 +104,12 @@
         ? ORIENT_WITH_FILTERS
         : ORIENT_MENU_ONLY;
     // The way forward runs the lessons where the feed lives;
-    // anywhere else, this is the whole tour and the button says
-    // so.
+    // anywhere else, one short discovery prompt closes the
+    // tour (Dec 1, owner ruling).
     if (orientNext)
       orientNext.textContent = document.getElementById("feed-list")
         ? "Now a story"
-        : "Done";
+        : "One last thing";
   }
 
   function leaveOrientSpots() {
@@ -265,87 +188,15 @@
       showStep();
     });
     spielNav.appendChild(spielBack);
-    var toOrient = el("button", "intro-primary", "Two more shelves");
+    var toOrient = el("button", "intro-primary", "See how it works");
     toOrient.type = "button";
     toOrient.addEventListener("click", function () {
-      step = "shelves";
+      step = "orient";
       showStep();
     });
     spielNav.appendChild(toOrient);
     spiel.appendChild(spielNav);
     stage.appendChild(spiel);
-
-    // The shelves (2026-12-01): the two side feeds, introduced
-    // with their free taste and nothing else. Ideas shows the
-    // year's top ten, the same fixed set everyone gets; Local
-    // offers the optional ZIP and answers with that region's
-    // yearly snapshot. Both lists come from the baked snapshot
-    // files alone, so the tour can never become a way to fetch
-    // fresh side content. Skipping the ZIP leaves Local
-    // unconfigured, which the tab itself explains later.
-    var shelves = el("section", "intro-step intro-shelves");
-    shelves.setAttribute("data-step", "shelves");
-    shelves.hidden = true;
-    shelves.appendChild(
-      el("p", "intro-line",
-         "Two more shelves live in the menu, each with its own bar.")
-    );
-    shelves.appendChild(el("h3", "intro-shelf-head", "Ideas"));
-    shelves.appendChild(
-      el("p", "intro-line",
-         "Essays ranked by breakout, not fame: a post far beyond " +
-         "its own blog's usual reach. This year's ten best, free " +
-         "for everyone, refreshed once a year. Pro refreshes daily.")
-    );
-    shelves.appendChild(
-      el("p", "intro-line",
-         "On an Ideas card, the numbers along the top can be " +
-         "tapped to learn what they mean.")
-    );
-    shelvesIdeasList = el("ul", "intro-shelf-list");
-    shelves.appendChild(shelvesIdeasList);
-    shelves.appendChild(el("h3", "intro-shelf-head", "Local"));
-    shelves.appendChild(
-      el("p", "intro-line",
-         "The news of your own place, judged by the coverage " +
-         "around it. Enter a ZIP to see your region's top stories " +
-         "of the year, or skip it and set it later. Pro refreshes " +
-         "Local every six hours.")
-    );
-    var zipRow = el("div", "zip-row");
-    shelvesZipInput = el("input", "intro-zip");
-    shelvesZipInput.type = "text";
-    shelvesZipInput.setAttribute("inputmode", "numeric");
-    shelvesZipInput.setAttribute("autocomplete", "postal-code");
-    shelvesZipInput.setAttribute("placeholder", "ZIP code");
-    shelvesZipInput.setAttribute("maxlength", "10");
-    zipRow.appendChild(shelvesZipInput);
-    var zipGo = el("button", "intro-quiet", "Show my region");
-    zipGo.type = "button";
-    zipGo.addEventListener("click", showShelvesRegion);
-    zipRow.appendChild(zipGo);
-    shelves.appendChild(zipRow);
-    shelvesLocalNote = el("p", "intro-line");
-    shelves.appendChild(shelvesLocalNote);
-    shelvesLocalList = el("ul", "intro-shelf-list");
-    shelves.appendChild(shelvesLocalList);
-    var shelvesNav = el("div", "intro-nav");
-    var shelvesBack = el("button", "intro-quiet", "Back");
-    shelvesBack.type = "button";
-    shelvesBack.addEventListener("click", function () {
-      step = "spiel";
-      showStep();
-    });
-    shelvesNav.appendChild(shelvesBack);
-    var shelvesNext = el("button", "intro-primary", "See how it works");
-    shelvesNext.type = "button";
-    shelvesNext.addEventListener("click", function () {
-      step = "orient";
-      showStep();
-    });
-    shelvesNav.appendChild(shelvesNext);
-    shelves.appendChild(shelvesNav);
-    stage.appendChild(shelves);
 
     // The orientation: before the reading lessons, the chrome
     // itself. The overlay turns clear for this step, the real
@@ -368,12 +219,39 @@
     orientNext.type = "button";
     orientNext.addEventListener("click", function () {
       if (document.getElementById("feed-list")) startFeedLessons();
-      else close();
+      else {
+        step = "discover";
+        showStep();
+      }
     });
     orientNav.appendChild(orientNext);
     orientPanel.appendChild(orientNav);
     orient.appendChild(orientPanel);
     stage.appendChild(orient);
+
+    // The discovery prompt (Dec 1, owner ruling): the tour
+    // ends here, on both paths, with one short line pointing
+    // at the menu. Local and Ideas are not explained in the
+    // tutorial anymore; the menu marks them with a red dot
+    // until they are visited, and each page explains itself
+    // on the reader's first visit there.
+    var discover = el("section", "intro-step intro-discover");
+    discover.setAttribute("data-step", "discover");
+    discover.hidden = true;
+    discover.appendChild(
+      el("p", "intro-line",
+         "That is everything you need. One last thing: open " +
+         "the menu, the three lines, to discover more. Local " +
+         "and Ideas wait there, marked with a red dot until " +
+         "you visit them.")
+    );
+    var discoverNav = el("div", "intro-nav");
+    discoverNext = el("button", "intro-primary", "Start reading");
+    discoverNext.type = "button";
+    discoverNext.addEventListener("click", close);
+    discoverNav.appendChild(discoverNext);
+    discover.appendChild(discoverNav);
+    stage.appendChild(discover);
 
     overlay.appendChild(stage);
     overlay.addEventListener("keydown", function (e) {
@@ -613,7 +491,7 @@
     next.type = "button";
     next.setAttribute("data-lesson-next", "");
     next.addEventListener("click", function () {
-      if (lesson === LESSONS.length - 1) finishLessons();
+      if (lesson === LESSONS.length - 1) concludeLessons();
       else {
         lesson += 1;
         showLesson();
@@ -634,7 +512,7 @@
   function startWatch() {
     stopWatch();
     watchTimer = setInterval(function () {
-      if (practiceCard && !practiceCard.isConnected) finishLessons();
+      if (practiceCard && !practiceCard.isConnected) concludeLessons();
     }, 350);
   }
 
@@ -724,6 +602,29 @@
       window.EssentialistFeed.removePracticeCard();
     practiceCard = null;
     markIntroSeen();
+  }
+
+  // The conclusion (Dec 1, owner ruling): finishing the
+  // lessons, by the last Next or by the practice swipe itself,
+  // lands on the discovery prompt, the same step that closes
+  // the tour on pages without lessons. Skipping the lessons
+  // skips the prompt too: finishLessons above stays the quiet
+  // exit. The prompt's own button closes through close(),
+  // which is what marks the introduction seen.
+  function concludeLessons() {
+    stopWatch();
+    clearFeedSpots();
+    if (bar) bar.hidden = true;
+    if (window.EssentialistFeed)
+      window.EssentialistFeed.removePracticeCard();
+    practiceCard = null;
+    if (!overlay) build();
+    if (!overlay.isConnected) document.body.appendChild(overlay);
+    overlay.hidden = false;
+    document.body.classList.add("intro-open");
+    step = "discover";
+    showStep();
+    if (discoverNext) discoverNext.focus();
   }
 
   document.addEventListener("DOMContentLoaded", function () {

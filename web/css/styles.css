@@ -2609,8 +2609,10 @@ body.intro-open {
 .intro-shelf-list { margin: 0.3rem 0 0.4rem; padding-left: 1.2rem; }
 .intro-shelf-list li { margin: 0.25rem 0; line-height: 1.4; }
 
-/* The bar layouts (iteration 23): the reader's Pro choice rides
- * on <html> as data-layout, set before first paint. The header
+/* The bar layouts (iteration 23; default corrected Dec 1): the
+ * reader's free choice rides on <html> as data-layout, set
+ * before first paint, and bottom bar only is the standard view
+ * every reader starts in. The header
  * stays in flow in the two layouts that have one; the wordmark
  * shows only in top and bottom, the split the wordmark was
  * designed for; bottom bar only has no header at all, and the

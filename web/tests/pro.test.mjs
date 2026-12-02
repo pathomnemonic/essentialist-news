@@ -29,6 +29,15 @@ test("time is free: the timeframe as a whole is not a gate (iteration 14)", () =
   assert.equal(P.canUse(OUT, "timeframe"), true);
 });
 
+test("the layout is never gated: bottom bar only is every reader's (Dec 1)", () => {
+  // Owner correction, 2026-12-01: the standard view has
+  // everything at the bottom for every reader; choosing a bar
+  // layout is not a paid extra, so "layout" gates nothing.
+  assert.equal(P.GATED_FEATURES.includes("layout"), false);
+  assert.equal(P.canUse(FREE, "layout"), true);
+  assert.equal(P.canUse(OUT, "layout"), true);
+});
+
 test("the bar itself is never gated", () => {
   assert.equal(P.canUse(FREE, "bar"), true);
   assert.equal(P.canUse(OUT, "score"), true);
