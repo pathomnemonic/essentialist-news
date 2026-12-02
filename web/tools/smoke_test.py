@@ -240,6 +240,12 @@ CHECKS = [
     ("/data/bias-ratings.json", ["ratings", "agreement", "position"]),
     ("/data/bias-breakdowns/reuters.json", ["raters", "evidence",
                                             "aggregation"]),
+    # A post pilot outlet's generated breakdown (Dec 2, 2026
+    # fix): the why page must find a file for every rated
+    # outlet, carrying the verdict and the evidence summary.
+    ("/data/bias-breakdowns/the-economist.json", ["Lean Right",
+                                                  "evidence_basis",
+                                                  "aggregation"]),
     ("/js/stats.js", ["STATS_URL", "feed-stats", "scoreHistogram",
                       "candidates_eligible", "renderFunnelWalk"]),
     ("/js/saved.js", ["parseSavedStories", "saved-list"]),
@@ -255,7 +261,7 @@ CHECKS = [
                                # the shared bar wiring (Dec 1).
                                "side_intro_", "updateSideViewControl",
                                "renderList"]),
-    ("/sw.js", ["shell-v36", "no-cache"]),
+    ("/sw.js", ["shell-v37", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

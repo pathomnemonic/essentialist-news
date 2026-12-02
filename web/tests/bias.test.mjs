@@ -272,6 +272,28 @@ test("breakdownView normalizes raters, rounds, and evidence order", () => {
   assert.equal(view.opinionNote, null);
 });
 
+test("breakdownView carries the evidence summary section last", () => {
+  // Outlets rated after the pilot carry their evidence as one
+  // summary paragraph (the ratings record's evidence_basis);
+  // their breakdown files use the evidence_basis key, which
+  // renders after the four keyed sections, under its own title.
+  const view = B.breakdownView(
+    Object.assign({}, BREAKDOWN, {
+      raters: [],
+      evidence: {
+        evidence_basis: "Summary text.",
+        ownership_and_funding: "Ownership text.",
+      },
+    })
+  );
+  assert.deepEqual(
+    view.evidence.map((s) => s.key),
+    ["ownership_and_funding", "evidence_basis"]
+  );
+  assert.equal(view.evidence[1].title, "Evidence summary");
+  assert.equal(view.evidence[1].text, "Summary text.");
+});
+
 test("breakdownView drops a malformed aggregate whole", () => {
   assert.equal(B.breakdownView(null), null);
   assert.equal(B.breakdownView({}), null);

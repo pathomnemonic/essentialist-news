@@ -316,6 +316,11 @@
     ["endorsement_history", "Endorsement history"],
     ["story_selection_and_language", "Story selection and language"],
     ["corrections_and_standards", "Corrections and standards"],
+    // The summary form: outlets rated after the pilot carry
+    // their evidence as one summary paragraph in the ratings
+    // record, and their breakdown files (built by
+    // tools/build_breakdowns.py) carry it under this key.
+    ["evidence_basis", "Evidence summary"],
   ];
 
   // Normalize one per outlet breakdown file into the view model
