@@ -5,10 +5,12 @@
 // in Settings), the hamburger menu as a side drawer carrying
 // the navigation and the theme control (iteration 12: navigation
 // leaves the top row; iteration 13: the drawer and the theme move),
-// the reader's bar layout (iteration 23, Pro: top bar only, top and
-// bottom, or bottom bar only; the bars' contents follow the layout),
-// the fullscreen button, the shared information sheet, the brand
-// splash, and service worker registration. Loaded on all pages.
+// the reader's bar layout (iteration 23; default corrected Dec 1:
+// bottom bar only for every reader, the owner's standing order;
+// top bar only and top and bottom remain free choices in
+// Settings), the fullscreen button, the shared information
+// sheet, the brand splash, and service worker registration.
+// Loaded on all pages.
 (function () {
   "use strict";
 
@@ -24,8 +26,11 @@
       : cfg.PRODUCT_NAME;
   }
 
-  // --- Bar layout (iteration 23) ----------------------------------------
-  // A Pro choice in Settings, stored on device like the theme. The
+  // --- Bar layout (iteration 23; default corrected Dec 1) --------------
+  // A free choice in Settings, stored on device like the theme.
+  // The standard view is bottom bar only for every reader, Free
+  // and Pro alike: the owner ordered everything at the bottom,
+  // so the default is "bottom" and the choice is not gated. The
   // stored value becomes a data-layout attribute on <html> (the
   // first paint script in each page's head sets it before the
   // stylesheet, so the bars never flash in the wrong shape), and
@@ -35,7 +40,7 @@
   // exists. chrome.js owns moving the controls between the bars;
   // the elements keep their IDs and listeners wherever they land.
   var LAYOUT_KEY = "essentialist_layout";
-  var DEFAULT_LAYOUT = "top-bottom";
+  var DEFAULT_LAYOUT = "bottom";
   var LAYOUTS = ["top", "top-bottom", "bottom"];
 
   function normalizeLayout(value) {
@@ -58,14 +63,6 @@
       return localStorage.getItem(LAYOUT_KEY);
     } catch (e) {
       return null;
-    }
-  }
-
-  function saveLayout(layout) {
-    try {
-      localStorage.setItem(LAYOUT_KEY, layout);
-    } catch (e) {
-      /* storage unavailable: the attribute still applies this page */
     }
   }
 
@@ -271,8 +268,8 @@
   // layout calls for. Nothing is cloned: an element lives in
   // exactly one bar, with its listeners intact. The fullscreen
   // button is the shell's own, created here; the information
-  // button exists only on the feed page, the one page that has
-  // information to put in the sheet.
+  // button rides the reading pages (the feed and both side
+  // lanes), each of which fills the sheet with its own lines.
   function makeIconButton(label, attribute, markup) {
     var button = document.createElement("button");
     button.type = "button";
@@ -323,10 +320,16 @@
       'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ' +
       'aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5"/>' +
       "</svg>");
+    // The information button rides every reading page (Dec 1,
+    // owner ruling): the feed and both side lanes share the
+    // shell, so the button and its sheet exist wherever the
+    // deck does; each page fills the sheet with its own lines
+    // through setInfo.
     var info = null;
-    if (document.getElementById("feed-list")) {
+    if (document.getElementById("feed-list") ||
+        document.getElementById("side-list")) {
       info = makeIconButton(
-        "About your feed", "data-info-open",
+        "About this page", "data-info-open",
         '<span aria-hidden="true" class="info-glyph">i</span>');
     }
 
@@ -361,9 +364,8 @@
       if (info) bottom.appendChild(info);
       bottom.hidden = false;
     } else {
-      // Top and bottom, the default: the iteration 22 split,
-      // plus fullscreen and the information button in the
-      // bottom bar.
+      // Top and bottom: the iteration 22 split, plus fullscreen
+      // and the information button in the bottom bar.
       if (menuToggle && menuToggle.parentNode !== topbar) {
         topbar.insertBefore(menuToggle, topbar.firstChild);
       }
@@ -465,6 +467,8 @@
     }
     function setInfo(data) {
       data = data || {};
+      var title = document.getElementById("info-sheet-title");
+      if (title && data.title) title.textContent = data.title;
       setText("info-status", data.status);
       setText("info-funnel", data.funnel);
       setText("info-updated", data.updated);
@@ -484,22 +488,6 @@
     }
     infoApi = { open: open, close: close, setInfo: setInfo };
     return infoApi;
-  }
-
-  // The layout is Pro: when the account state resolves and the
-  // reader may not use it, a stored non default layout falls back
-  // to the default, here and in the stored value, so no surface
-  // keeps a shape the reader's tier does not carry.
-  function initLayoutGate() {
-    document.addEventListener("essentialist-state-changed", function () {
-      var account = window.EssentialistAccount;
-      if (!account || !account.canUse) return;
-      if (account.canUse("layout")) return;
-      if (currentLayout() === DEFAULT_LAYOUT) return;
-      saveLayout(DEFAULT_LAYOUT);
-      applyLayout(DEFAULT_LAYOUT);
-      window.location.reload();
-    });
   }
 
   // --- The splash (iteration 23) ------------------------------------------
@@ -613,6 +601,46 @@
     });
   }
 
+  // --- Discovery dots (Dec 1, owner ruling) ------------------------------
+  // The tutorial no longer explains Local and Ideas in text; it
+  // ends by pointing at the menu, and the menu marks the two
+  // lanes with a red dot until the reader has visited each.
+  // The visited state lives on device, one key per lane. Being
+  // on a lane's page is the visit: the shell records it here,
+  // so the dot clears even before the page's own script runs.
+  var SIDE_VISITED_KEYS = {
+    local: "side_visited_local",
+    ideas: "side_visited_ideas",
+  };
+
+  function sideVisited(lane) {
+    try {
+      return localStorage.getItem(SIDE_VISITED_KEYS[lane]) === "1";
+    } catch (e) {
+      return true; // storage unavailable: never nag
+    }
+  }
+
+  function initDiscoverDots() {
+    var here = document.body.getAttribute("data-side-lane");
+    if (here && SIDE_VISITED_KEYS[here]) {
+      try {
+        localStorage.setItem(SIDE_VISITED_KEYS[here], "1");
+      } catch (e) { /* ignore */ }
+    }
+    var menu = document.getElementById("site-menu");
+    if (!menu) return;
+    Object.keys(SIDE_VISITED_KEYS).forEach(function (lane) {
+      if (sideVisited(lane)) return;
+      var link = menu.querySelector('a[href="' + lane + '.html"]');
+      if (!link) return;
+      var dot = document.createElement("span");
+      dot.className = "menu-dot";
+      dot.setAttribute("aria-hidden", "true");
+      link.appendChild(dot);
+    });
+  }
+
   function registerServiceWorker() {
     if (!("serviceWorker" in navigator)) return;
     // When a new shell takes over (iteration 13): if this page
@@ -643,7 +671,7 @@
     initBars();
     initInfoSheet();
     initMenu();
-    initLayoutGate();
+    initDiscoverDots();
     initSplash();
     registerServiceWorker();
   });

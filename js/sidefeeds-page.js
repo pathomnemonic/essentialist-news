@@ -5,9 +5,16 @@
 // What a reader sees is decided by SideFeedLogic.visibleItems:
 // Pro readers get the live file, everyone else gets the baked
 // yearly snapshot, and the live file is not even fetched until
-// the account state says Pro. There is no filter and no bar on
-// these pages: nothing here can widen a free reader's set past
-// the snapshot's ten.
+// the account state says Pro. Filter and bar controls never
+// apply to lane items: nothing here can widen a free reader's
+// set past the snapshot's ten.
+//
+// The chrome is the main feed's own (Dec 1, owner ruling): the
+// pages carry the shared bottom bar markup, chrome.js moves
+// the same set between the bars by layout, and this script
+// wires the view toggle (card deck or list) and the reset the
+// way the feed wires its own. On a reader's first visit the
+// page also explains itself once, below.
 //
 // The stories render through the same card deck as the main
 // feed (iteration 23, owner ruling): one stage card at a time,
@@ -33,6 +40,7 @@
   var deckEvents = [];
   var deckIndex = 0;
   var deckExpanded = false;
+  var viewMode = "cards";
   var lastNavDir = 0;
   var dismissedHere = {};
   var stageWrap = null;
@@ -186,6 +194,60 @@
     renderDeckOrEmpty();
   }
 
+  // The view control (Dec 1, owner ruling): the same one
+  // toggle button the feed carries, showing the icon of the
+  // view it switches to. The lanes read as a deck or as a
+  // list, the way the feed does; the choice lasts the visit.
+  function updateSideViewControl() {
+    var btn = document.getElementById("view-toggle-btn");
+    if (!btn) return;
+    var toList = viewMode === "cards";
+    btn.setAttribute(
+      "aria-label",
+      toList ? "Switch to list view" : "Switch to card view"
+    );
+    btn.title = toList ? "List view" : "Card view";
+    var iconList = btn.querySelector(".icon-to-list");
+    var iconCards = btn.querySelector(".icon-to-cards");
+    if (iconList) iconList.hidden = !toList;
+    if (iconCards) iconCards.hidden = toList;
+  }
+
+  function dismissListed(ev) {
+    dismissedHere[ev.id] = true;
+    deckEvents = deckEvents.filter(function (item) {
+      return item.id !== ev.id;
+    });
+    if (deckIndex >= deckEvents.length) {
+      deckIndex = Math.max(0, deckEvents.length - 1);
+    }
+    if (deckEvents.length) renderList();
+    else renderDeckOrEmpty();
+  }
+
+  function renderList() {
+    var list = document.getElementById("side-list");
+    if (!list) return;
+    list.textContent = "";
+    deckEvents.forEach(function (ev) {
+      var node = C.eventCard(ev, {
+        now: Date.now(),
+        biasIndex: biasIndex,
+        saved: isSaved(ev.id),
+        onSave: function () {
+          C.flashStamp(node, toggleSave(ev, node) === "unsaved"
+            ? "unsave"
+            : "save");
+        },
+        onDismiss: function () {
+          dismissListed(ev);
+        },
+      });
+      node.setAttribute("data-event-id", ev.id);
+      list.appendChild(node);
+    });
+  }
+
   function renderDeckOrEmpty() {
     var empty = document.getElementById("side-empty");
     if (!deckEvents.length) {
@@ -332,12 +394,96 @@
     if (empty && !deckEvents.length && !view.items.length) {
       empty.hidden = false;
     }
+    // The information sheet (Dec 1, owner ruling): the lanes
+    // fill the shared sheet with their own lines, the way the
+    // feed fills it with its status and funnel lines.
+    if (window.EssentialistChrome) {
+      var region = lane === "local" ? currentRegion() : null;
+      window.EssentialistChrome.setInfo({
+        title: lane === "local" ? "About Local" : "About Ideas",
+        status: region
+          ? "Your region: " + region.name + ", " + region.state
+          : "",
+        updated: line && !line.hidden ? line.textContent : "",
+        scoringUrl: "about.html",
+        scoringLabel: "How scoring works",
+      });
+    }
     if (deckEvents.length) {
-      renderDeck();
+      if (viewMode === "list") renderList();
+      else renderDeck();
     } else {
       var list = document.getElementById("side-list");
       if (list) list.textContent = "";
     }
+  }
+
+  // The first visit explanation (Dec 1, owner ruling): the
+  // tutorial no longer carries this text. On a reader's first
+  // visit to a lane, the page explains itself here, once only,
+  // in a calm panel above the stories; dismissing it retires
+  // it for good, and the page opens on the stories from then
+  // on. The "How this works" disclosure below the lede is a
+  // separate, standing thing and does not change.
+  var SIDE_INTRO_COPY = {
+    local: {
+      title: "Welcome to Local",
+      lines: [
+        "This is the news of your own place, scored for what " +
+          "matters there: how widely your region's own outlets " +
+          "covered a story, and how plainly it is your region's " +
+          "story. A local score is its own lane, never the " +
+          "global bar.",
+        "Set your ZIP above and this page reads your region. " +
+          "Local is a Pro feature with a free taste: free shows " +
+          "a snapshot of your region's top stories, refreshed " +
+          "once a year. Pro refreshes every six hours.",
+      ],
+    },
+    ideas: {
+      title: "Welcome to Ideas",
+      lines: [
+        "Essays and ideas that will still matter in a year, " +
+          "ranked by breakout, not fame: a post earns its place " +
+          "by far outrunning its own blog's usual reach, so a " +
+          "small blog's standout week beats a famous name's " +
+          "ordinary one.",
+        "On an Ideas card, the numbers along the top can be " +
+          "tapped to learn what they mean. Ideas is a Pro " +
+          "feature with a free taste: free shows a snapshot of " +
+          "the year's ten best essays, refreshed once a year. " +
+          "Pro refreshes daily.",
+      ],
+    },
+  };
+
+  function maybeShowSideIntro() {
+    var key = "side_intro_" + lane + "_seen";
+    try {
+      if (localStorage.getItem(key) === "1") return;
+    } catch (e) {
+      return; // storage unavailable: never nag
+    }
+    var copy = SIDE_INTRO_COPY[lane];
+    var main = document.getElementById("main");
+    if (!copy || !main) return;
+    var panel = el("section", "side-intro");
+    panel.appendChild(el("h2", null, copy.title));
+    copy.lines.forEach(function (line) {
+      panel.appendChild(el("p", null, line));
+    });
+    var done = el("button", "filters-button", "Got it");
+    done.type = "button";
+    done.addEventListener("click", function () {
+      try {
+        localStorage.setItem(key, "1");
+      } catch (e) { /* ignore */ }
+      if (panel.parentNode) panel.parentNode.removeChild(panel);
+    });
+    panel.appendChild(done);
+    var anchor = main.querySelector(".side-cadence-row");
+    if (anchor) main.insertBefore(panel, anchor);
+    else main.appendChild(panel);
   }
 
   function wireZipForm() {
@@ -382,6 +528,30 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    maybeShowSideIntro();
+    // The shared bar's own controls (Dec 1, owner ruling):
+    // the view toggle and the reset, wired the way the feed
+    // wires its own. Reset returns the lane to its defaults:
+    // nothing dismissed, the deck back at the first story. It
+    // touches nothing saved and no preference.
+    var viewToggle = document.getElementById("view-toggle-btn");
+    if (viewToggle) {
+      viewToggle.addEventListener("click", function () {
+        viewMode = viewMode === "cards" ? "list" : "cards";
+        updateSideViewControl();
+        render();
+        window.scrollTo(0, 0);
+      });
+    }
+    updateSideViewControl();
+    var viewReset = document.getElementById("view-reset");
+    if (viewReset) {
+      viewReset.addEventListener("click", function () {
+        dismissedHere = {};
+        deckIndex = 0;
+        render();
+      });
+    }
     wireZipForm();
     loadBias();
     if (lane === "local") {

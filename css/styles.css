@@ -550,6 +550,11 @@ a:hover { text-decoration-thickness: 2px; }
   padding: 0;
 }
 .view-icon-button svg { width: 1.3rem; height: 1.3rem; display: block; }
+/* A hidden icon stays hidden (Dec 1, owner ruling): the toggle
+ * carries both view icons and the script hides the one that is
+ * not the destination; the display above would otherwise beat
+ * the hidden attribute and show both at once. */
+.view-icon-button svg[hidden] { display: none; }
 .view-icon-button:hover {
   border-color: var(--accent);
   color: var(--accent-strong);
@@ -706,7 +711,7 @@ a:hover { text-decoration-thickness: 2px; }
    * never hands it to the page's overscroll (iteration 22). */
   overscroll-behavior: none;
 }
-.card-stage {
+.card.card-stage {
   flex: 0 1 auto;
   max-height: 100%;
   min-height: 0;
@@ -715,7 +720,15 @@ a:hover { text-decoration-thickness: 2px; }
   flex-direction: column;
   /* The deck's gestures own the card's surface: sideways,
    * up, down, and the double tap are all read by the gesture
-   * layer, and an expanded card scrolls through it manually. */
+   * layer, and an expanded card scrolls through it manually.
+   * The doubled class is load bearing, not style: the list
+   * card's `.card { touch-action: pan-y }` sits later in this
+   * file at equal specificity, and while it won the cascade
+   * the browser claimed every vertical drag for its own
+   * scrolling and fired pointercancel, so swipe up and swipe
+   * down on the deck never reached the gesture layer at all
+   * (Dec 1, 2026, owner found defect). At this specificity
+   * the stage rule wins regardless of order. */
   touch-action: none;
   overscroll-behavior: none;
   /* A double tap saves; it must never also select the story's
@@ -2609,8 +2622,10 @@ body.intro-open {
 .intro-shelf-list { margin: 0.3rem 0 0.4rem; padding-left: 1.2rem; }
 .intro-shelf-list li { margin: 0.25rem 0; line-height: 1.4; }
 
-/* The bar layouts (iteration 23): the reader's Pro choice rides
- * on <html> as data-layout, set before first paint. The header
+/* The bar layouts (iteration 23; default corrected Dec 1): the
+ * reader's free choice rides on <html> as data-layout, set
+ * before first paint, and bottom bar only is the standard view
+ * every reader starts in. The header
  * stays in flow in the two layouts that have one; the wordmark
  * shows only in top and bottom, the split the wordmark was
  * designed for; bottom bar only has no header at all, and the
@@ -2881,6 +2896,25 @@ html[data-layout="top"] body { padding-bottom: 1.5rem; }
   align-items: center;
 }
 .how-it-works p { margin: 0.4rem 0; max-width: 62ch; }
+/* The first visit explanation (Dec 1, owner ruling): on a
+ * reader's first visit to Local or Ideas, the page explains
+ * itself here, once only, in the app's calm register; the
+ * dismiss button retires it for good and the page opens on
+ * the stories from then on. */
+.side-intro {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 0.9rem 1rem;
+  margin: 0 0 1rem;
+  max-width: 62ch;
+}
+.side-intro h2 {
+  font-size: 1.02rem;
+  margin: 0 0 0.4rem;
+}
+.side-intro p { margin: 0.4rem 0; color: var(--muted); font-size: 0.94rem; }
+.side-intro .filters-button { margin-top: 0.5rem; }
 .tag-translated {
   border: 1px solid var(--border);
   color: var(--muted);
@@ -2907,6 +2941,20 @@ button.score-tile.ideas-num {
   font-weight: 650;
   letter-spacing: 0.04em;
   vertical-align: 0.12em;
+}
+/* The discovery dot (Dec 1, owner ruling): a plain red dot on
+ * a menu entry the reader has not visited yet, the way his
+ * other apps mark unvisited features. chrome.js adds it and
+ * removes it for good once the page has been visited. */
+.site-menu a { position: relative; }
+.menu-dot {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.7rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: #d64545;
 }
 .ripple-host { position: relative; overflow: hidden; }
 .control-ripple {

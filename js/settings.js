@@ -276,16 +276,18 @@
   // once (chrome.js owns the attribute the stylesheet reads) and
   // persists under the config's key, so every page renders at
   // the reader's size from then on.
-  // --- Navigation layout (iteration 23) --------------------------------
-  // The bars' shape, a Pro choice stored on device by chrome.js.
-  // Locked readers see the default selected and the buttons
-  // disabled, the established gate pattern; choosing one saves
-  // the value and reloads, so the shell rebuilds in the new
-  // shape rather than rearranging itself live.
+  // --- Navigation layout (iteration 23; ungated Dec 1) -----------------
+  // The bars' shape, a free choice for every reader stored on
+  // device by chrome.js: the owner's order is that the standard
+  // view has everything at the bottom, so bottom bar only is
+  // where every reader starts and picking a shape is not a paid
+  // extra. Choosing one saves the value and reloads, so the
+  // shell rebuilds in the new shape rather than rearranging
+  // itself live.
   var LAYOUT_OPTIONS = [
-    { id: "top", name: "Top bar only" },
+    { id: "bottom", name: "Bottom bar only" },
     { id: "top-bottom", name: "Top and bottom" },
-    { id: "bottom", name: "Bottom bar only" }
+    { id: "top", name: "Top bar only" }
   ];
 
   function storedLayout() {
@@ -296,14 +298,13 @@
       saved = localStorage.getItem("essentialist_layout");
     } catch (e) { /* storage unavailable */ }
     return LAYOUT_OPTIONS.some(function (o) { return o.id === saved; })
-      ? saved : "top-bottom";
+      ? saved : "bottom";
   }
 
   function renderLayouts() {
     var host = el("layout-list");
     if (!host) return;
-    var locked = A ? !A.canUse("layout") : true;
-    var current = locked ? "top-bottom" : storedLayout();
+    var current = storedLayout();
     host.textContent = "";
     LAYOUT_OPTIONS.forEach(function (option) {
       var button = document.createElement("button");
@@ -313,10 +314,8 @@
       button.setAttribute("role", "radio");
       button.setAttribute(
         "aria-checked", option.id === current ? "true" : "false");
-      button.disabled = locked;
       button.appendChild(document.createTextNode(option.name));
       button.addEventListener("click", function () {
-        if (locked) return;
         try {
           localStorage.setItem("essentialist_layout", option.id);
         } catch (e) { /* the reload below still applies it if stored */ }
