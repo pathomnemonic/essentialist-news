@@ -1,0 +1,61 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-07-31",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-95",
+   "headline": "Mangrove planting programme passes a million hectares",
+   "consensus_summary": "A coastal planting programme passed a million hectares of restored mangroves, which its coordinators said now protect shorelines used by some forty million people.",
+   "summary_long": "A coastal planting programme passed a million hectares of restored mangroves. Mangroves protect shorelines from storm surge, nurse the fish stocks coastal towns eat, and store carbon in their mud at rates few ecosystems match, which is why their restoration drew money from climate funds and fishing communities alike. Planting is the easy part and the programme's own reports say so: survival rates, not planting counts, decide success, and this programme publishes them, which is rarer than it should be. Its coordinators estimate the restored belt now shelters some forty million people.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 4.0,
+   "composite": 3.5,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/mangroves",
+     "title": "Mangrove planting programme passes a million hectares",
+     "tier": 2
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/mangroves-aj",
+     "title": "Mangrove planting programme passes a million hectares",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/mangroves",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-07-31T18:00:00Z",
+     "scale": 3.0,
+     "permanence": 4.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-07-31T18:00:00Z",
+   "item_count": 7
+  }
+ ]
+}

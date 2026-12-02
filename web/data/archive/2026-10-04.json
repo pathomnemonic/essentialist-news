@@ -1,0 +1,70 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-04",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-130",
+   "headline": "One dose vaccine prevents a major childhood disease in a large trial",
+   "consensus_summary": "A single dose vaccine prevented a major childhood disease in a large trial across three countries, a result health agencies said could transform campaigns that struggle to bring children back for second doses.",
+   "summary_long": "A single dose vaccine prevented a major childhood disease in a large trial across three countries. The result matters as much for logistics as for medicine: the children vaccination campaigns miss are usually missed at the second visit, so a vaccine that finishes in one visit reaches the places multi dose schedules cannot. Health agencies said the result could transform campaigns in remote regions, and manufacturers will now face the production question, since a one dose product used worldwide is needed in quantities few plants can make. Pricing for public programmes was pledged in principle at the announcement.",
+   "sources_differ": null,
+   "scale": 7.5,
+   "permanence": 7.5,
+   "composite": 7.5,
+   "pre_score": 7.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "STAT",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Nature",
+     "url": "https://fixture.example/articles/one-dose-vaccine-nature",
+     "title": "One dose vaccine prevents a major childhood disease in a large trial",
+     "tier": 1
+    },
+    {
+     "source": "STAT",
+     "url": "https://fixture.example/articles/one-dose-vaccine-stat",
+     "title": "One dose vaccine prevents a major childhood disease in a large trial",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/one-dose-vaccine-bbc",
+     "title": "One dose vaccine prevents a major childhood disease in a large trial",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
+   "primary_link": "https://fixture.example/articles/one-dose-vaccine-nature",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-04T21:00:00Z",
+     "scale": 7.5,
+     "permanence": 7.5,
+     "composite": 7.5
+    }
+   ],
+   "event_date": "2026-10-04T21:00:00Z",
+   "item_count": 21
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-10-02",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-141",
+   "headline": "Farmers adopt a water saving irrigation standard",
+   "consensus_summary": "Farmers across a dry basin adopted a shared irrigation standard that its trials showed cuts water use by a quarter without reducing yields.",
+   "summary_long": "Farmers across a dry basin adopted a shared irrigation standard that trials showed cuts water use by a quarter without reducing yields. The standard is mostly about timing and measurement: soil moisture read before watering rather than after, and deliveries scheduled by need across the basin instead of by rotation. Its adoption was voluntary and spread farm to farm, which agronomists say is why it is holding. In a basin where every user's saving is another's supply, a shared standard also gives the river authority numbers it can plan against.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 4.0,
+   "composite": 3.5,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/irrigation-aj",
+     "title": "Farmers adopt a water saving irrigation standard",
+     "tier": 2
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://fixture.example/articles/irrigation-standard",
+     "title": "Farmers adopt a water saving irrigation standard",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/irrigation-aj",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-02T23:00:00Z",
+     "scale": 3.0,
+     "permanence": 4.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-10-02T23:00:00Z",
+   "item_count": 7
+  },
+  {
+   "id": "fixture-142",
+   "headline": "Consulates agree shared visa processing for students",
+   "consensus_summary": "Consulates of three states agreed to process student visas jointly, letting applicants file once for study in any of the three.",
+   "summary_long": "Consulates of three states agreed to process student visas jointly. An applicant files once, at any of the three consulates, for study in any of the three, replacing parallel applications with different forms, fees, and queues. The agreement grew out of the three states' shared university programmes, whose students move between campuses and were being re vetted at every border. Joint processing requires shared standards for refusal, which is the sensitive part the negotiators say took longest. Universities in the three states expect applications to rise now that the paperwork has halved.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 2.5,
+   "composite": 2.5,
+   "pre_score": 2.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC News",
+    "Reuters"
+   ],
+   "links": [
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/student-visas-bbc",
+     "title": "Consulates agree shared visa processing for students",
+     "tier": 2
+    },
+    {
+     "source": "Reuters",
+     "url": "https://fixture.example/articles/student-visas-reuters",
+     "title": "Consulates agree shared visa processing for students",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/student-visas-bbc",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-02T11:00:00Z",
+     "scale": 2.5,
+     "permanence": 2.5,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-10-02T11:00:00Z",
+   "item_count": 6
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "product": "Essentialist News",
+ "date": "2026-09-24",
+ "fixture": true,
+ "events": [
+  {
+   "id": "fixture-117",
+   "headline": "Ferry service resumes between two island states",
+   "consensus_summary": "A ferry service between two island states resumed after an eight year gap, restoring the cheapest link for passengers and freight between the islands.",
+   "summary_long": "A ferry service between two island states resumed after an eight year gap. The route is the cheapest link for passengers and freight between the islands, and its absence pushed trade onto small aircraft and informal boats, at prices that shaped what islanders ate and built with. The service stopped over a dispute about port fees and restarted when a new port authority split the difference. The first sailings carried a waiting list, and the operator, a public company, has promised the timetable will survive the winter schedule review.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "fixture",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Al Jazeera",
+    "BBC News"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://fixture.example/articles/ferry-resumes-aj",
+     "title": "Ferry service resumes between two island states",
+     "tier": 2
+    },
+    {
+     "source": "BBC News",
+     "url": "https://fixture.example/articles/ferry-resumes-bbc",
+     "title": "Ferry service resumes between two island states",
+     "tier": 2
+    }
+   ],
+   "regions": [],
+   "subtopics": [],
+   "primary_link": "https://fixture.example/articles/ferry-resumes-aj",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-09-24T12:00:00Z",
+     "scale": 3.5,
+     "permanence": 3.5,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-09-24T12:00:00Z",
+   "item_count": 7
+  }
+ ]
+}

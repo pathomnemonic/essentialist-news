@@ -208,6 +208,89 @@ test("a sideways drag past the threshold pages the deck", async () => {
   assert.deepEqual(calls.nav, [1]);
 });
 
+// --- The deck centering contract (Dec 2, owner found defect) ---
+//
+// The owner watched cards settle slightly, sometimes very,
+// off center. The layout half of that defect lives in the
+// stylesheet (the stage wrap's grid minimum; pinned by the
+// cascade tests below). The gesture layer's half is the
+// settled offset itself: a card that stays in the deck must
+// come home to exactly zero, every time, after any sequence
+// of gestures, and a card that leaves must leave by one card
+// width plus the fixed margin, computed fresh from the card's
+// own width, never a sum over past gestures.
+
+test("a run of settled gestures leaves the card exactly centered every time", () => {
+  reduced = false;
+  const { node, calls } = rig({ atBoundary: () => true });
+  const expectHome = (label) =>
+    assert.ok(
+      !node.style.transform,
+      `${label}: settled offset must be zero, got "${node.style.transform}"`
+    );
+  // Short sideways drags, both ways: under the paging
+  // threshold and under the flick floor, so each one settles.
+  drag(node, 200, 100, [
+    [190, 100],
+    [182, 100],
+  ]);
+  expectHome("short drag left");
+  drag(node, 100, 100, [
+    [110, 100],
+    [118, 100],
+  ]);
+  expectHome("short drag right");
+  // Boundary drags past the threshold settle home too.
+  drag(node, 100, 100, [
+    [150, 100],
+    [190, 100],
+  ]);
+  expectHome("boundary drag right");
+  drag(node, 300, 100, [
+    [250, 100],
+    [210, 100],
+  ]);
+  expectHome("boundary drag left");
+  // A gesture the browser cancels mid drag settles home.
+  node.fire("pointerdown", { clientX: 200, clientY: 100 });
+  node.fire("pointermove", { clientX: 160, clientY: 100 });
+  node.fire("pointercancel", { clientX: 160, clientY: 100 });
+  expectHome("cancelled drag");
+  // A short downward drag settles home.
+  drag(node, 100, 100, [
+    [100, 110],
+    [100, 118],
+  ]);
+  expectHome("short drag down");
+  assert.deepEqual(calls.nav, [], "nothing paged during the settles");
+  assert.equal(calls.dismiss, 0, "nothing dismissed during the settles");
+});
+
+test("a navigation throw is one card width plus the margin, computed fresh", async () => {
+  reduced = false;
+  const { node, calls } = rig();
+  // A settle first: the throw that follows must not inherit
+  // anything from it.
+  drag(node, 200, 100, [
+    [190, 100],
+    [182, 100],
+  ]);
+  assert.ok(!node.style.transform, "settled before the throw");
+  drag(node, 300, 100, [
+    [240, 100],
+    [180, 100],
+  ]);
+  // The fake card is 360 wide; the throw is exactly its width
+  // plus the fixed 90px margin, in the drag's direction.
+  assert.equal(
+    node.style.transform,
+    "translateX(-450px) rotate(-3deg)",
+    "the throw is computed from the card's own width alone"
+  );
+  await new Promise((r) => setTimeout(r, 300));
+  assert.deepEqual(calls.nav, [1]);
+});
+
 // --- The cascade that gates all of the above on a real phone ---
 
 function touchActionWinner(css, elementClasses) {
@@ -270,4 +353,51 @@ test("a plain list card keeps pan-y, so the list still scrolls natively", () => 
   const winner = touchActionWinner(css, ["card"]);
   assert.ok(winner, "some rule must set touch-action on a list card");
   assert.equal(winner.value, "pan-y");
+});
+
+// The layout half of the centering contract: the stage wrap
+// is a grid item in the feed list's grid, and a grid item's
+// automatic minimum size is its content's min-content. A
+// story whose top line runs long (two subject tags, the date,
+// the score tile) pushes that minimum past the column, the
+// page widens to fit, and the deck renders wider than the
+// screen, off center with its right edge clipped. The wrap
+// must be allowed to shrink to the column, like the card
+// itself already is.
+function ruleBody(css, selector) {
+  const stripped = css.replace(/\/\*[\s\S]*?\*\//g, "");
+  const re = /([^{}]+)\{([^{}]*)\}/g;
+  let m;
+  while ((m = re.exec(stripped)) !== null) {
+    const sels = m[1].split(",").map((s) => s.trim());
+    if (sels.includes(selector)) return m[2];
+  }
+  return null;
+}
+
+test("the stage wrap can shrink to its grid column, so a long top line cannot widen the deck", () => {
+  const css = readFileSync(join(here, "..", "css", "styles.css"), "utf8");
+  const wrap = ruleBody(css, ".card-stage-wrap");
+  assert.ok(wrap, "the .card-stage-wrap rule must exist");
+  assert.match(
+    wrap,
+    /min-width:\s*0/,
+    "the stage wrap needs min-width: 0, or a wide card top line " +
+      "widens the whole page and the deck sits off center"
+  );
+  const card = ruleBody(css, ".card");
+  assert.ok(card, "the .card rule must exist");
+  assert.match(
+    card,
+    /min-width:\s*0/,
+    "the card itself must keep min-width: 0 (iteration 13)"
+  );
+  const tag = ruleBody(css, ".card-meta .tag");
+  assert.ok(tag, "the .card-meta .tag rule must exist");
+  assert.match(
+    tag,
+    /min-width:\s*0/,
+    "the meta row's tags must be able to shrink and ellipsize " +
+      "inside the card the wrap now holds to the column"
+  );
 });
