@@ -1,0 +1,127 @@
+{
+ "id": "c7121fb2e0fc6954",
+ "headline": "Anthropic releases theoretical AI-generated algorithm targeting post-quantum encryption",
+ "consensus_summary": "Anthropic has published a new algorithm developed with AI assistance that theoretically compromises structured-lattice cryptography, a foundational element of post-quantum security frameworks. However, cryptography researchers have confirmed that the attack is purely theoretical, requiring quantum hardware far beyond current capabilities and astronomical processing times to execute, leaving current internet security entirely unaffected.",
+ "summary_long": "Anthropic has released new research detailing an AI-generated algorithm capable of breaking specific structured-lattice encryption systems, which were designed to protect data against future quantum computers. The disclosure, preceded by widespread speculation and a private briefing with cryptography experts at MIT, initially sparked concerns regarding digital security. Subsequent analysis by independent researchers and security firms, including Cloudflare, established that the attack is completely impractical in the real world. The algorithm suffers from extreme computational inefficiency, requiring nonexistent quantum hardware and runtimes exceeding the age of the universe to successfully decrypt data. While the findings lower long-term confidence in structured-lattice cryptography and provide valuable insights for future security standards, current internet encryption remains entirely safe.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focused on the potential vulnerability of blockchain and global encryption standards, while others emphasized the extreme impracticality of the algorithm."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 6.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Science & Medicine"
+ ],
+ "source_count": 9,
+ "outlet_count": 9,
+ "lineage_count": 11,
+ "item_count": 11,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Physics"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Cloudflare Blog",
+  "CoinDesk",
+  "MIT Technology Review",
+  "Nature News",
+  "New Scientist",
+  "Schneier on Security",
+  "Science",
+  "The Economist Science & Technology"
+ ],
+ "links": [
+  {
+   "source": "Nature News",
+   "url": "https://www.nature.com/articles/d41586-026-03913-3",
+   "title": "Anthropic releases quantum code-breaking algorithm \u2014 but the Internet is safe for now",
+   "tier": 1
+  },
+  {
+   "source": "Science",
+   "url": "https://www.science.org/content/article/does-ai-threaten-cryptography-here-s-what-you-need-know",
+   "title": "Does AI threaten cryptography? Here\u2019s what you need to know",
+   "tier": 1
+  },
+  {
+   "source": "New Scientist",
+   "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical",
+   "title": "AI threat to cryptography revealed as massively impractical",
+   "tier": 2
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+   "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+   "tier": 2
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine",
+   "title": "The Download: AI\u2019s impacts on cryptography and medicine",
+   "tier": 2
+  },
+  {
+   "source": "The Economist Science & Technology",
+   "url": "https://www.economist.com/science-and-technology/2026/12/01/are-ai-models-putting-cryptography-at-risk",
+   "title": "Are AI models putting cryptography at risk?",
+   "tier": 2
+  },
+  {
+   "source": "MIT Technology Review",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGEyQjJjenU1ZHhJVnFfQy1qZjlUYTluZkpTdFEzcXRfWTQxNXpRSFFQQXdRNkRKZ2hOU2MwVTR6NWpHUkNuTDZFd3NEM3hTMll6VUZuTlJiVlR5Z2Ezc0hZZkFNS1ZzVHdyMElZNEZWZTJMMVIyeXE5ZG9rR0hvVTh5ME1ac0pmd1NwQnRXRjR3ZkItYWpMblQwVDdpX21nMjN0QzBLQVloaF9odHVLYllfakFza3JwSjFqc2NfX2VOQdIBxwFBVV95cUxPNmJxOHAwcDNCRExEUlVCQ3FKU0ZEX2VpZ09VMkdXOUYwcEwwYWV6cVpqRkhrUi1aNHVHdG5KcHJFejkwS1YwU3pIcmFDSGI4OW1iNzZmaHN1a19jaUJmSU93eDhQSmdKQThTVUM3MDdFSlVaUXpWLVJ6cG90TzZua3o5blFNR215emdLcXFlcUhhTkM3QkZQenVjT3hPTGtTQXRJbC1MRTh4UnBRWVlxczhwWFl5VllmcUdjazFOYU5yWWxLTUo4?oc=5",
+   "title": "Anthropic\u2019s bombshell cryptography breakthrough is kind of fine, actually",
+   "tier": 3
+  },
+  {
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe",
+   "title": "Post-quantum cryptography is still safe",
+   "tier": 3
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "tier": 3
+  },
+  {
+   "source": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+   "title": "Will AI Break Cryptography This Week?",
+   "tier": 3
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic",
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "tier": 3
+  }
+ ],
+ "primary_link": "https://www.nature.com/articles/d41586-026-03913-3",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-11-30T17:45:16+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-11-30T17:45:16+00:00"
+}
