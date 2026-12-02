@@ -3,8 +3,8 @@
 // before the feed. The word Welcome arrives slowly; a short
 // spiel says what the app is, in the developer's own voice, few
 // words; then an orientation step points at the real controls
-// in the real header, the menu and the filter symbol, before
-// any reading starts. Then the overlay steps aside and the
+// in the real bar at the foot of the screen, the menu and the
+// filter symbol, before any reading starts. Then the overlay steps aside and the
 // lessons run in the real feed, on a practice story the feed
 // lends the tutorial: a playful meta news story about the
 // app's own promise, a real card in every way that shows, which
@@ -51,20 +51,22 @@
   var discoverNext = null;
 
   // The orientation captions (iteration 13; the filter symbol,
-  // iteration 14): the chrome lesson comes before the reading
-  // lessons, pointing at the real controls in the real header.
-  // Only the feed carries the filter symbol, so the caption
-  // comes in two honest forms.
+  // iteration 14; the bottom bar, Dec 2): the chrome lesson
+  // comes before the reading lessons, pointing at the real
+  // controls in the bar at the foot of the screen, where the
+  // standard layout keeps everything. Only the feed carries
+  // the filter symbol, so the caption comes in two honest
+  // forms.
   var ORIENT_WITH_FILTERS =
-    "First, the two controls that run everything. Top left, the " +
-    "menu: the sections of the app. Top right, the filter " +
-    "symbol: your bar and your subjects. Tap it any time to " +
-    "change what reaches you.";
+    "First, the two controls that run everything. In the bar " +
+    "at the bottom, the menu: the sections of the app. Beside " +
+    "it, the filter symbol: your bar and your subjects. Tap " +
+    "it any time to change what reaches you.";
   var ORIENT_MENU_ONLY =
-    "First, the control that runs everything here: the menu, top " +
-    "left, holds the sections of the app. On the feed, the " +
-    "filter symbol sits top right: your bar and your subjects, " +
-    "one tap away.";
+    "First, the control that runs everything here: the menu, " +
+    "in the bar at the bottom, holds the sections of the app. " +
+    "On the feed, the filter symbol sits beside it in the " +
+    "same bar: your bar and your subjects, one tap away.";
 
   function showStep() {
     overlay.querySelectorAll(".intro-step").forEach(function (s) {
@@ -79,10 +81,10 @@
   }
 
   // The orientation step: the overlay turns clear and the real
-  // header shows through, its menu and filter symbol ringed,
-  // while the caption rides in a panel at the foot of the
-  // screen. Leaving the step, by any path, puts the chrome back
-  // exactly as it was.
+  // bar shows through, its menu and filter symbol ringed,
+  // while the caption rides in a panel above the bar, clear of
+  // the controls it names. Leaving the step, by any path, puts
+  // the chrome back exactly as it was.
   var orientSpots = [];
 
   function enterOrient() {
@@ -200,8 +202,8 @@
 
     // The orientation: before the reading lessons, the chrome
     // itself. The overlay turns clear for this step, the real
-    // header shows through with its controls ringed, and this
-    // panel rides at the foot.
+    // bar shows through with its controls ringed, and this
+    // panel rides above it.
     var orient = el("section", "intro-step intro-orient");
     orient.setAttribute("data-step", "orient");
     orient.hidden = true;
@@ -394,7 +396,8 @@
       caption:
         "The colored tile beside it is the story's subject. Tap " +
         "a subject tile, any time, and the feed reads only that " +
-        "subject.",
+        "subject. The pill that names it then carries a small " +
+        "X: one tap, and you are back to all subjects.",
       spot: ".tag",
     },
     {
@@ -431,10 +434,11 @@
         "Good to know. Reading a story never removes it: a story " +
         "leaves only when you dismiss it, and Settings holds " +
         "Restore dismissed stories, with the count, when you " +
-        "want them back. Reset, at the top left of the feed, " +
-        "returns the view to its defaults and touches nothing " +
-        "saved. Anything marked Pro shows greyed and locked " +
-        "until your plan includes it; nothing Pro is hidden. " +
+        "want them back. Reset, in the bar at the bottom of " +
+        "the feed, returns the view to its defaults and " +
+        "touches nothing saved. Anything marked Pro shows " +
+        "greyed and locked until your plan includes it; " +
+        "nothing Pro is hidden. " +
         "Your digest arrives on the cadence you chose; when too " +
         "few stories clear your bar it fills from just below it, " +
         "and signed out readers receive no digest, because there " +
@@ -446,11 +450,11 @@
         "Last thing, and it is the whole habit. In list view, " +
         "swipe right to save a story, right again to let it go, " +
         "and left to dismiss. In card view, sideways only moves " +
-        "between stories: double tap saves, swipe down " +
-        "dismisses, swipe up opens the story, and the deck's " +
-        "last card offers stories below your bar. Try a gesture " +
-        "on this one. It counts as read, like any story you " +
-        "practice on.",
+        "between stories: double tap saves a story, or lets it " +
+        "go again; swipe down dismisses, swipe up opens the " +
+        "story, and the deck's last card offers stories below " +
+        "your bar. Try a gesture on this one. It counts as " +
+        "read, like any story you practice on.",
       spot: null,
     },
   ];
@@ -459,6 +463,15 @@
   var lesson = 0;
   var practiceCard = null;
   var watchTimer = null;
+
+  // The deck's stage refits on window resize; while the
+  // lessons bar is up it refits above the bar instead of
+  // behind it, and when the bar leaves it takes the room back.
+  function refitFeed() {
+    try {
+      window.dispatchEvent(new Event("resize"));
+    } catch (e) { /* no window events here */ }
+  }
 
   function buildBar() {
     bar = el("div", "intro-bar");
@@ -538,7 +551,14 @@
     });
     bar.querySelector("[data-lesson-next]").textContent =
       lesson === LESSONS.length - 1 ? "Start reading" : "Next";
-    practiceCard.scrollIntoView({ block: "center" });
+    // The ringed element itself comes into view, centered, not
+    // just its card (Dec 2): the lessons bar rides at the foot
+    // of the screen, and a target left near the foot can sit
+    // behind it. The resize nudge lets the deck's stage refit
+    // above the bar while the lessons run, so in card view the
+    // practice card's own foot stays clear of the bar too.
+    (target || practiceCard).scrollIntoView({ block: "center" });
+    refitFeed();
     // On the practice lesson the swipe itself is the teacher:
     // when the card leaves, by swipe, button, or subject tap,
     // the lessons are done.
@@ -583,6 +603,7 @@
     stopWatch();
     clearFeedSpots();
     if (bar) bar.hidden = true;
+    refitFeed();
     if (window.EssentialistFeed)
       window.EssentialistFeed.removePracticeCard();
     practiceCard = null;
@@ -598,6 +619,7 @@
     stopWatch();
     clearFeedSpots();
     if (bar) bar.hidden = true;
+    refitFeed();
     if (window.EssentialistFeed)
       window.EssentialistFeed.removePracticeCard();
     practiceCard = null;
@@ -615,6 +637,7 @@
     stopWatch();
     clearFeedSpots();
     if (bar) bar.hidden = true;
+    refitFeed();
     if (window.EssentialistFeed)
       window.EssentialistFeed.removePracticeCard();
     practiceCard = null;

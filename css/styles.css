@@ -522,6 +522,13 @@ a:hover { text-decoration-thickness: 2px; }
   gap: 0.5rem 1rem;
   margin: 0.1rem 0 0.2rem;
 }
+/* A hidden status row stays hidden (Dec 2, owner found defect):
+ * the feed hides the row in card view, where the status, funnel,
+ * and Updated lines live in the information sheet instead, but
+ * the flex display above beat the hidden attribute's UA rule, so
+ * the whole block rendered over the deck anyway. The same trap
+ * as the view toggle's icons; the same cure. */
+.status-row[hidden] { display: none; }
 /* The funnel line (iteration 21): the scale of what was
  * filtered, under the status line in list view, and carried
  * with the status text to the bottom in card view. */
@@ -707,6 +714,18 @@ a:hover { text-decoration-thickness: 2px; }
   display: flex;
   flex-direction: column;
   justify-content: center;
+  /* The wrap is a grid item (the feed list is a grid), and a
+   * grid item's automatic minimum size is its content's
+   * min-content: the card's top line (two subject tags, the
+   * date, the score tile) sums past the column on stories with
+   * long or multiple subjects, and the whole page widened to
+   * fit, so the deck rendered wider than the screen and the
+   * card sat off center, its right edge clipped (Dec 2, owner
+   * found defect). min-width: 0 lets the wrap take the column's
+   * width like the cards themselves do (the card's own
+   * min-width: 0, iteration 13); inside, the meta row's tags
+   * shrink and ellipsize, which they were already built to do. */
+  min-width: 0;
   /* A drag that starts in the stage is the deck's; the stage
    * never hands it to the page's overscroll (iteration 22). */
   overscroll-behavior: none;
@@ -2425,9 +2444,15 @@ body.intro-open {
 }
 
 /* The orientation step (iteration 13): the overlay turns clear
- * and the page's own header shows through, its controls ringed
+ * and the page's own bar shows through, its controls ringed
  * by the same spot treatment, while the caption rides in a
- * panel at the foot of the screen. */
+ * panel above the bar. The panel's clearance matches the
+ * body's own bottom reserve, so the controls it points at
+ * (the menu and the filter symbol, in the bottom bar in the
+ * standard layout) stay visible below it at phone width
+ * (Dec 2, owner found defect: the caption still named the
+ * removed top bar, and a panel at the screen's foot would
+ * cover the very controls it highlights). */
 .intro-clear {
   background: transparent;
 }
@@ -2436,7 +2461,7 @@ body.intro-open {
   position: absolute;
   left: 1rem;
   right: 1rem;
-  bottom: 1rem;
+  bottom: 5.75rem;
   max-width: 34rem;
   margin: 0 auto;
   background: var(--surface);

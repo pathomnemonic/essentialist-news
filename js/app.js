@@ -1087,7 +1087,7 @@
     {
       title: "Welcome to list view",
       text: "Stories in a scrolling list. Swipe right to save " +
-        "one, left to dismiss it.",
+        "one, right again to let it go, left to dismiss it.",
       target: "#feed-list",
     },
     {
@@ -1100,13 +1100,15 @@
       title: "In card view",
       text: "Swipe sideways to move between stories. Swipe up " +
         "to read the whole story, down to dismiss. Double tap " +
-        "saves.",
+        "saves, or lets go again.",
       target: "#feed-list",
     },
     {
       title: "Reading never removes a story",
-      text: "A story leaves only when you dismiss it. Settings " +
-        "can restore everything you have dismissed.",
+      text: "A story leaves only when you dismiss it, and " +
+        "Settings can restore everything you have dismissed. " +
+        "This button resets the view itself, back to its " +
+        "defaults.",
       target: "#view-reset",
     },
   ];
@@ -1218,6 +1220,18 @@
       if (bar && !bar.hidden) {
         bottom = Math.min(bottom, bar.getBoundingClientRect().top);
       }
+      // While the introduction's lessons bar is up, it is the
+      // nearer bound (Dec 2): the practice card's foot, which
+      // two lessons point at, stays above the bar instead of
+      // behind it. The lessons nudge a resize when the bar
+      // shows and hides, so this bound comes and goes with it.
+      var lessonBar = document.querySelector(".intro-bar");
+      if (lessonBar && !lessonBar.hidden) {
+        bottom = Math.min(
+          bottom,
+          lessonBar.getBoundingClientRect().top - 8
+        );
+      }
       var top = wrap.getBoundingClientRect().top;
       var available = Math.max(0, bottom - top);
       wrap.style.height = available + "px";
@@ -1252,15 +1266,23 @@
   // open story scrolls it instead of dismissing it.
   var deckExpanded = false;
 
-  function renderCardView(list, visible, belowCount, viewCriteria, volumeLine) {
-    // Card view carries no small print of its own (iteration
-    // 23): the status row and the Updated line hide here; the
-    // information sheet holds their text. List view restores
-    // them in restoreTopMeta.
+  // Card view carries no small print of its own (iteration
+  // 23): the status row and the Updated line hide here; the
+  // information sheet holds their text. List view restores
+  // them in restoreTopMeta. Every card view render path hides
+  // them, the empty view included (Dec 2): the empty path
+  // returns before renderCardView, and the row rendered over
+  // the deck anyway, its flex display beating the hidden
+  // attribute until the stylesheet's own hidden rule landed.
+  function hideTopMeta() {
     var statusRow = document.querySelector(".status-row");
     if (statusRow) statusRow.hidden = true;
     var updatedLine = document.getElementById("feed-updated");
     if (updatedLine) updatedLine.hidden = true;
+  }
+
+  function renderCardView(list, visible, belowCount, viewCriteria, volumeLine) {
+    hideTopMeta();
     syncFeedInfo();
     if (pendingCardId != null) {
       state.cardIndex = F.cardIndexForId(visible, pendingCardId);
@@ -1286,7 +1308,6 @@
       list.appendChild(wrap);
       fitStage(wrap);
       closingBlock = null;
-      updateDeckCounter();
       saveViewState();
       return;
     }
@@ -1401,6 +1422,11 @@
     var status = document.getElementById("feed-status");
     var funnel = document.getElementById("feed-funnel");
     var updated = document.getElementById("feed-updated");
+    // The Updated line comes back with the row (Dec 2): card
+    // view hides it, and nothing here used to unhide it, so a
+    // reader who had visited card view never saw it in list
+    // view again, where iteration 23 keeps it.
+    if (updated) updated.hidden = false;
     if (row && status) row.appendChild(status);
     if (row && funnel) row.appendChild(funnel);
     var main = document.getElementById("main");
@@ -1613,6 +1639,23 @@
 
     if (displayVisible.length === 0) {
       status.textContent = "";
+      if (state.viewMode === "cards") {
+        // The empty view is still card view (Dec 2): the top
+        // block hides here too, and the information sheet
+        // carries the counts, with nothing above the bar.
+        var emptyFunnel = document.getElementById("feed-funnel");
+        if (emptyFunnel) {
+          var emptyFunnelText = F.windowFunnelLine(
+            F.windowStoryTotal(pool, viewCriteria),
+            F.scoredInScope(pool, criteria),
+            0
+          );
+          emptyFunnel.textContent = emptyFunnelText || "";
+          emptyFunnel.hidden = !emptyFunnelText;
+        }
+        hideTopMeta();
+        syncFeedInfo();
+      }
       if (inView.length > 0) {
         // The view held stories and the reader dismissed every
         // one of them: that is a finish, not an empty result, and
@@ -1662,8 +1705,9 @@
     );
     // The funnel (iteration 21, owner ruling): the scale of
     // what was filtered, in this window, beside the status line
-    // in list view and with it at the bottom in card view. The
-    // cleared count is the status line's own number.
+    // in list view and with it in the information sheet in
+    // card view. The cleared count is the status line's own
+    // number.
     var funnelEl = document.getElementById("feed-funnel");
     if (funnelEl) {
       var funnelText = F.windowFunnelLine(
@@ -2151,6 +2195,7 @@
     practiceSaved = false;
     var node = C.eventCard(ev, {
       stage: state.viewMode === "cards",
+      biasIndex: state.biasIndex,
       now: Date.now(),
       onSubjectClick: setSubject,
       saved: false,
