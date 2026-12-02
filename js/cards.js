@@ -167,7 +167,7 @@
         el(
           "p",
           "why-facts",
-          "The summary below is extractive: it is the lead of the primary " +
+          "The summary on this card is extractive: it is the lead of the primary " +
             "source, shown because no AI summary was available. It is not " +
             "an AI-written consensus summary."
         )
@@ -2160,6 +2160,29 @@
     return open;
   }
 
+  // Collapsed only when it must be (Dec 2, owner ruling): a
+  // stage card whose expanded form fits the stage opens
+  // expanded, so a story that fits never asks for a read
+  // further step. The measure is the card's own full height
+  // with its region shown, read against the stage height the
+  // deck's fit produced (the caller passes the wrap's fitted
+  // height, the same number the fit decisions use). The card
+  // opens through its own toggle, so the state the gesture
+  // layer reads (through onToggleExpand) is the state a tap
+  // or a swipe would have set. Returns whether it opened.
+  function autoExpandIfFits(node, availableHeight) {
+    if (!node || node._noExpand) return false;
+    if (typeof node._toggleExpand !== "function") return false;
+    var region = findByClass(node, "card-more");
+    if (!region || !region.hidden) return false;
+    region.hidden = false;
+    var fits = node.scrollHeight <= availableHeight + 1;
+    region.hidden = true;
+    if (!fits) return false;
+    node._toggleExpand();
+    return true;
+  }
+
   var EXPAND_CHEVRON_SVG =
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
     'stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" ' +
@@ -2248,6 +2271,7 @@
     sourcesList: sourcesList,
     applySeen: applySeen,
     setCardExpanded: setCardExpanded,
+    autoExpandIfFits: autoExpandIfFits,
     flashStamp: flashStamp,
     showSaveConfirmation: showSaveConfirmation,
     setStageProgress: setStageProgress,

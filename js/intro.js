@@ -59,14 +59,14 @@
   // forms.
   var ORIENT_WITH_FILTERS =
     "First, the two controls that run everything. In the bar " +
-    "at the bottom, the menu: the sections of the app. Beside " +
-    "it, the filter symbol: your bar and your subjects. Tap " +
-    "it any time to change what reaches you.";
+    "at the bottom, the menu: the sections of the app. At the " +
+    "far end of the bar, the filter symbol: your bar and your " +
+    "subjects. Tap it any time to change what reaches you.";
   var ORIENT_MENU_ONLY =
     "First, the control that runs everything here: the menu, " +
     "in the bar at the bottom, holds the sections of the app. " +
-    "On the feed, the filter symbol sits beside it in the " +
-    "same bar: your bar and your subjects, one tap away.";
+    "On the feed, the filter symbol sits at the far end of " +
+    "the same bar: your bar and your subjects, one tap away.";
 
   function showStep() {
     overlay.querySelectorAll(".intro-step").forEach(function (s) {
