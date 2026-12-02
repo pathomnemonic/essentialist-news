@@ -861,10 +861,21 @@
   // there. In the expansion the words are plain text buttons.
   // Save is a toggle: at rest it reads Save, saved it reads
   // Saved and carries the pressed state. Dismiss takes the story
-  // out of the feed. Cards whose page wires no actions (the
-  // archive) carry none.
+  // out of the feed. Share (Dec 2, 2026) hands the story to
+  // someone else as a link; it is a reader tool, carries no
+  // counts and no names, and asks for nothing back. Cards whose
+  // page wires no actions (the archive) carry none.
   function actionsRow(ev, opts) {
     var row = el("div", "card-actions");
+    if (opts.onShare) {
+      var share = el("button", "card-action card-action-share", "Share");
+      share.type = "button";
+      share.setAttribute("aria-label", "Share this story");
+      share.addEventListener("click", function () {
+        opts.onShare(ev);
+      });
+      row.appendChild(share);
+    }
     if (opts.onSave) {
       var save = el(
         "button",

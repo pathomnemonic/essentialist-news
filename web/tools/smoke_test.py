@@ -255,7 +255,7 @@ CHECKS = [
                                # the shared bar wiring (Dec 1).
                                "side_intro_", "updateSideViewControl",
                                "renderList"]),
-    ("/sw.js", ["shell-v35", "no-cache"]),
+    ("/sw.js", ["shell-v36", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

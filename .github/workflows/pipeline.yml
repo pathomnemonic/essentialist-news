@@ -221,3 +221,22 @@ jobs:
         env:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: python -m src.pipeline.digest_send
+
+      # Push alerts (owner ask, Dec 2, 2026): the same edition
+      # landing carries the push runner, right after the digests.
+      # It reads the push subscriptions of readers who turned push
+      # on and sends at most one alert per reader for this edition
+      # (a followed arc resolving, or the highest scoring followed
+      # story over the reader's own bar), and nothing at all when
+      # nothing cleared a bar. The VAPID private key is a repo
+      # secret; the public half lives in web/js/config.js. The
+      # runner self gates: no service key or no VAPID key ends the
+      # step as a plainly printed no op.
+      - name: Send due push alerts
+        if: steps.keys.outputs.ready == 'true'
+        working-directory: app
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+          VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+        run: python -m src.pipeline.push_send

@@ -198,6 +198,11 @@
   var viewState = loadViewState();
   state.viewMode = viewState.mode;
   var pendingCardId = viewState.eventId;
+  // A story named by a share or push link (#story=), resolved
+  // once the feed lands: the deck opens on it, and render()
+  // seats it at the head of the view for that first render even
+  // when the reader's own filters would have left it out.
+  var linkedStoryId = null;
   var lastVisible = [];
 
   function loadViewState() {
@@ -1352,6 +1357,7 @@
       onSave: function (e) {
         flashSaveOutcome(node, saveFromGesture(e, node));
       },
+      onShare: shareStoryLink,
       onDismiss: dismissStory,
     });
     node.setAttribute("data-event-id", ev.id);
@@ -1489,8 +1495,39 @@
       funnel: funnel ? funnel.textContent : "",
       updated: updated ? updated.textContent : "",
       scoringUrl: "about.html",
-      scoringLabel: "How scoring works"
+      scoringLabel: "How scoring works",
+      shareLabel: "Share this view",
+      onShare: shareCurrentView
     });
+  }
+
+  // Edition share (Dec 2, 2026): the view in front of the reader
+  // as a link, from the information sheet. The link carries the
+  // view's own state in the feed's hash (share.js spells it), so
+  // the recipient opens the same view: the subject if there is
+  // one, the bar, the window, the order, the subjects switched
+  // on. Nothing about the reader rides along.
+  function shareCurrentView() {
+    if (!window.EssentialistShare) return;
+    window.EssentialistShare.shareView(
+      {
+        subject: state.subject,
+        minScore: state.minScore,
+        timeframe: state.timeframe,
+        sort: state.sort,
+        domains: state.domains,
+      },
+      {
+        minScore: cfg.DEFAULT_MIN_SCORE,
+        timeframe: F.DEFAULT_TIMEFRAME,
+        sort: F.DEFAULT_SORT,
+        domains: cfg.DOMAINS,
+      }
+    );
+  }
+
+  function shareStoryLink(ev) {
+    if (window.EssentialistShare) window.EssentialistShare.shareStory(ev);
   }
 
   // The deck's edges answer back (iteration 23): the message
@@ -1598,6 +1635,30 @@
       });
       if (laneVisible.length) {
         visible = F.sortEvents(visible.concat(laneVisible), state.sort);
+      }
+    }
+    // A story arrived by link (Dec 2, 2026): the link names one
+    // story, and the feed opens on it even when this reader's
+    // own view would have filtered it out (the sender's bar is
+    // not the recipient's). It takes the head of the view for
+    // this render, the way lane items join; the flag clears as
+    // it is seated, so from the next render on the view is the
+    // reader's own again.
+    if (linkedStoryId && state.events.length) {
+      var linkedId = linkedStoryId;
+      linkedStoryId = null;
+      var linkedEv = null;
+      state.events.forEach(function (ev) {
+        if (ev.id === linkedId) linkedEv = ev;
+      });
+      if (
+        linkedEv &&
+        dismissedIds.indexOf(linkedId) === -1 &&
+        !visible.some(function (ev) {
+          return ev.id === linkedId;
+        })
+      ) {
+        visible = [linkedEv].concat(visible);
       }
     }
     // The below your bar count (iteration 13, owner ruling):
@@ -1794,6 +1855,7 @@
         onSave: function (e) {
           flashSaveOutcome(node, toggleSave(e, node));
         },
+        onShare: shareStoryLink,
         onDismiss: dismissStory,
       });
       node.setAttribute("data-event-id", ev.id);
@@ -2005,6 +2067,37 @@
   }
 
   function init() {
+    // A view or a story can arrive by link (Dec 2, 2026): the
+    // hash spells it (share.js owns the spelling), and the view
+    // parts land before the filter bar is built from the state,
+    // so the controls and the view agree. Each part validates on
+    // its own; a part the link got wrong names nothing. The
+    // subject part keeps its own older handling below.
+    if (window.EssentialistShare) {
+      var linkParts = window.EssentialistShare.parseHash(location.hash);
+      if (linkParts.minScore != null) state.minScore = linkParts.minScore;
+      if (
+        linkParts.timeframe &&
+        ["24h", "7d", "30d", "major", "all"].indexOf(linkParts.timeframe) !== -1
+      ) {
+        state.timeframe = linkParts.timeframe;
+      }
+      if (
+        linkParts.sort &&
+        ["significance-desc", "significance-asc", "time-desc", "time-asc"].indexOf(
+          linkParts.sort
+        ) !== -1
+      ) {
+        state.sort = linkParts.sort;
+      }
+      if (linkParts.domains && linkParts.domains.length) {
+        var namedDomains = linkParts.domains.filter(function (name) {
+          return cfg.DOMAINS.indexOf(name) !== -1;
+        });
+        if (namedDomains.length) state.domains = namedDomains;
+      }
+      if (linkParts.storyId) linkedStoryId = linkParts.storyId;
+    }
     buildFilterBar();
     // The full screen card refits when the screen changes size
     // or turns (iteration 13).
@@ -2187,6 +2280,16 @@
       })
       .then(function (feed) {
         state.events = feed.events || [];
+        // A story named by a link: the card deck opens on it
+        // (render() seats it in the view; this aims the deck).
+        if (
+          linkedStoryId &&
+          state.events.some(function (ev) {
+            return ev.id === linkedStoryId;
+          })
+        ) {
+          pendingCardId = linkedStoryId;
+        }
         state.now = Date.now(); // freeze the briefing at page open
         saveSeenState(); // record this visit for the next one
         (feed.story_arcs || []).forEach(function (arc) {
