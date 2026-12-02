@@ -706,7 +706,7 @@ a:hover { text-decoration-thickness: 2px; }
    * never hands it to the page's overscroll (iteration 22). */
   overscroll-behavior: none;
 }
-.card-stage {
+.card.card-stage {
   flex: 0 1 auto;
   max-height: 100%;
   min-height: 0;
@@ -715,7 +715,15 @@ a:hover { text-decoration-thickness: 2px; }
   flex-direction: column;
   /* The deck's gestures own the card's surface: sideways,
    * up, down, and the double tap are all read by the gesture
-   * layer, and an expanded card scrolls through it manually. */
+   * layer, and an expanded card scrolls through it manually.
+   * The doubled class is load bearing, not style: the list
+   * card's `.card { touch-action: pan-y }` sits later in this
+   * file at equal specificity, and while it won the cascade
+   * the browser claimed every vertical drag for its own
+   * scrolling and fired pointercancel, so swipe up and swipe
+   * down on the deck never reached the gesture layer at all
+   * (Dec 1, 2026, owner found defect). At this specificity
+   * the stage rule wins regardless of order. */
   touch-action: none;
   overscroll-behavior: none;
   /* A double tap saves; it must never also select the story's
