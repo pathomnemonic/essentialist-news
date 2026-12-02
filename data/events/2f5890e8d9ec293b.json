@@ -1,0 +1,156 @@
+{
+ "id": "2f5890e8d9ec293b",
+ "headline": "FAA attributes nationwide flight ground stop to faulty router installation in Arkansas",
+ "consensus_summary": "Federal Aviation Administration officials told Congress that a nationwide ground stop of U.S. flights last month was triggered by an improperly installed network router in Arkansas, which caused a cascading data overload across legacy air traffic control systems.",
+ "summary_long": "The Federal Aviation Administration revealed that last month's unprecedented nationwide flight ground stop originated from a single misconfigured network router in El Dorado, Arkansas. FAA Administrator Bryan Bedford testified before Congress that a technician forced the device onto a fiber optic line despite configuration issues, creating a massive signaling flood across backup copper lines that destabilized radar and communication systems at 17 regional air traffic control centers. The disruption, which resulted in the longest national ground stop since the September 11 attacks, highlighted the acute vulnerabilities of the United States' aging aviation infrastructure. While the FAA pointed primarily to the installation error, contractor L3Harris described the incident as an incompatibility issue between different types of network routers, prompting bipartisan scrutiny and renewed calls for substantial funding to modernize the nation's air traffic control network.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "The FAA emphasized technician error during installation, whereas contractor L3Harris highlighted technical incompatibility between network router types."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 6.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "Policy & Law",
+  "AI & Technology"
+ ],
+ "source_count": 12,
+ "outlet_count": 12,
+ "lineage_count": 15,
+ "item_count": 15,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Legislation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "ABC7 Los Angeles",
+  "Ars Technica",
+  "CNBC Top News",
+  "Charleston Gazette-Mail",
+  "Chicago Sun-Times",
+  "NPR News",
+  "NYT U.S.",
+  "PBS",
+  "Roll Call",
+  "The Guardian Business",
+  "The Hill",
+  "Washington Post National"
+ ],
+ "links": [
+  {
+   "source": "Washington Post National",
+   "url": "https://www.washingtonpost.com/transportation/2026/11/30/faa-contractor-says-routers-incompatibility-led-nationwide-ground-stop",
+   "title": "FAA says it has preliminary culprits for nationwide ground stop",
+   "tier": 2
+  },
+  {
+   "source": "The Guardian Business",
+   "url": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+   "title": "Faulty router caused rare nationwide ground stop of US flights, FAA chief says",
+   "tier": 2
+  },
+  {
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight",
+   "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+   "tier": 2
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+   "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+   "tier": 2
+  },
+  {
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+   "title": "FAA head details causes behind November national ground stop",
+   "tier": 2
+  },
+  {
+   "source": "NYT U.S.",
+   "url": "https://www.nytimes.com/2026/12/01/us/faa-nationwide-ground-stop-routers.html",
+   "title": "Contractor and Configuration Errors Led to Nationwide Ground Stop, F.A.A. Chief Says",
+   "tier": 2
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/transportation/6252014-l3harris-technician-failed-install",
+   "title": "FAA zeroes in on tech failures that caused nationwide ground stop",
+   "tier": 3
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6250468-watch-live-faa-chief-bryan-bedford-house-hearing-ground-stop-air-traffic-control-modernization",
+   "title": "Watch: FAA chief testifies before House on ground stop, modernization push",
+   "tier": 3
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/house/6252350-trump-administration-air-traffic-scrutiny",
+   "title": "FAA chief faces bipartisan grilling over $50 billion request",
+   "tier": 3
+  },
+  {
+   "source": "PBS",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTzFMSkdoRlhMVndXSFBtMlM0RDFmV0ZMRzBjN2JHM0RzVEUxS1p6TTBxUFh6NDNjRHpNVWZxbEJpdXVDdXdXQ2ZRN3E1ZWVOcDlmanhfVEtRNWNkR0V1cm1aSHVyUlJ2b3ljSEtLVFJqNnAzSlJNVDlUT1NlSWdXQzRQb3B3Ynh1RXFubHhZSzJ4NUVMUnJsQjRvRXZTSGtfSTMwc1lhMUpnV0RtYXhDRzZRR3hkWWt4NDVKNThvYmsxa25pZjAySjdjcw?oc=5",
+   "title": "WATCH: FAA administrator testifies on how faulty technology in Arkansas led to national ground stop",
+   "tier": 3
+  },
+  {
+   "source": "ABC7 Los Angeles",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSDNUUHlMbFhYaDJEQnd5VHF0NnFiaG5jbjkwTXRlM2hzcXlEOXNia3RCSGRwZVpESmZFNjQ2bGVsMndRWG1xNUQ3NlhCMDZ4aHBTYjF2LUptLWc2MWxFdlI3SHJDRy1TbkxCS3RDdGVxOHNkblFJaXdfV2M1RGRtbTBYR3lFZW4yUGdFNTg1WVgtdmM4WmdYYW9lajlrT2RNdzdCRVVuRnpqU1h2dlhJM0RQeHUzaHdNQXBTdFl0T0VnUlU0WlpDaWxxQkQxMC1tQ1RWN05XcTJoZjdYLUHSAeMBQVVfeXFMTUhoZ09IM0ZFWXdiSnlfamNUR3ZwY1dmTk1VaUhVdDgwQmJjbFdmclB6bFB5eW9xTEpyUlRxTTNRLUF2TjItTVdWazdLVTFOR1VtWVkwbk0zcjJXZ3BHT0k2OFB5SWdQc09INzdlTGV0S2xYV0N6azhONzR1Q2VfbF9NZGFNX244dU5yZGpsNHNlTDMwN1M5TnRjT0tPRlVNN0JnUlpFREp3R0ViN0xQS25UbW4zQnZGTDRjeGI0MlFTU3FrN01KcGNwVDdDa05CX3N6QWdQSVlDQVVoVTIyLVVmdFE?oc=5",
+   "title": "FAA chief Bryan Bedford explains how faulty technology in Arkansas disrupted air traffic across the US",
+   "tier": 3
+  },
+  {
+   "source": "Charleston Gazette-Mail",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQTkVPR2h5MWhEa0NmYUNBRkRsU3JWNm5Ia01XbWtpNTdKcmJlZEN1aGFPU0Y1LWV3Slh0ZmdwMkVOb2FNZUNZdHN0Sjc5WW0xSnZkUDkwM05vWWFpUDE4LVg3VGVTU1BDek5ndVh5QTdqNnpFUW9uemxjVENTdmRRdnRMVk5tdHZrRjFTb253VlR3Tk1RQjVVQzgwSnZ4MlhMbE45ZlpfNlFPU0U3d18yV2pwWHNWVVFTUURLZVZtRUU5VGVVVWhLS25HYlhUYmNnX0JmNlVvSWQ3Qk5rYlctZjFrcGk4aVp3VWhXLUh1MXlTS3E2R090Y0pMTHRBTHY3YzFBd19oc1NQdUJFM1E?oc=5",
+   "title": "FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US",
+   "tier": 3
+  },
+  {
+   "source": "Chicago Sun-Times",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLUs1d2dTZnJxT3ExU1VNTXQxOVFkM3dKVE1KbUhZZDdHVFQ3XzNSczBLVVN4TXUtdm9TSVV5QWRTOXR6bU1zX005a2ctd05DWUpMVGQyc3BlUHd5dnZaTlI5Q1dQVlc5UmpBZzBweFNIT2pqMllQSXJRcEdzallLU0lzMkl1eU9JT3NjX3M4a243SV80QlRhNUd3cDJRVkxpUnh5ejRiSmJNeWFaa0tUeWxUbE9WSUtrTU5qam1mS09LMlVDTmVXTXpYTjVwNTg?oc=5",
+   "title": "Faulty technology in Arkansas disrupted air traffic nationwide, FAA chief says",
+   "tier": 3
+  },
+  {
+   "source": "Roll Call",
+   "url": "https://rollcall.com/2026/12/01/aviation-package-could-be-funded-on-installment-plan-faa-says",
+   "title": "Aviation package could be funded on installment plan, FAA says",
+   "tier": 3
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/transportation/6250490-l3harris-faa-ground-stop-router-incompatibility",
+   "title": "L3Harris attributes FAA ground stop to \u2018incompatibility\u2019 of network routers",
+   "tier": 3
+  }
+ ],
+ "primary_link": "https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T14:05:20+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-01T14:05:20+00:00"
+}
