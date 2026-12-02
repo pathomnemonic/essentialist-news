@@ -421,6 +421,12 @@
             "from there.";
         }
       }
+      if (!pushOn && A && A.unsubscribePush) {
+        // Turning push off takes the device back out (Dec 2,
+        // 2026): the stored subscription goes with the
+        // preference, so nothing can arrive later by accident.
+        A.unsubscribePush();
+      }
       if (pushOn && A) {
         A.subscribePush().then(function (res) {
           var pushNote = document.getElementById("push-note");

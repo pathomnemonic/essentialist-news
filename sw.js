@@ -3,7 +3,7 @@
  * loaded stays readable offline. Data fetches revalidate (no-cache), so
  * the browser's own HTTP cache never serves a stale feed over a fresh
  * one. Bump VERSION when the shell changes. */
-var VERSION = "shell-v35";
+var VERSION = "shell-v36";
 var SHELL = [
   "./",
   "index.html",
@@ -36,6 +36,7 @@ var SHELL = [
   "js/sidefeeds.js",
   "js/sidefeeds-page.js",
   "js/supabase.js",
+  "js/share.js",
   "js/account.js",
   "js/account-page.js",
   "favicon.svg",
@@ -82,12 +83,14 @@ self.addEventListener("activate", function (event) {
   );
 });
 
-/* Web push alerts (accounts task): arc resolutions and followed
- * topic surfaces, sent by app/src/pipeline/push_send.py. The
- * payload is { title, body }; tapping the notification opens the
- * feed. */
+/* Web push alerts: arc resolutions and followed topic surfaces,
+ * sent by app/src/pipeline/push_send.py. The payload is
+ * { title, body, url }: the story's headline and its sources,
+ * and the story's deep link. Tapping the notification lands on
+ * that story: an open feed window is navigated to the link, and
+ * otherwise a new window opens on it. */
 self.addEventListener("push", function (event) {
-  var data = { title: "Essentialist News", body: "" };
+  var data = { title: "Essentialist News", body: "", url: "index.html" };
   try {
     if (event.data) data = Object.assign(data, event.data.json());
   } catch (e) {
@@ -97,20 +100,30 @@ self.addEventListener("push", function (event) {
     self.registration.showNotification(data.title, {
       body: data.body,
       icon: "icons/icon-192.png",
+      data: { url: data.url },
     })
   );
 });
 
 self.addEventListener("notificationclick", function (event) {
   event.notification.close();
+  var target =
+    (event.notification.data && event.notification.data.url) || "index.html";
   event.waitUntil(
     self.clients
       .matchAll({ type: "window", includeUncontrolled: true })
       .then(function (windows) {
         for (var i = 0; i < windows.length; i++) {
-          if ("focus" in windows[i]) return windows[i].focus();
+          if ("focus" in windows[i]) {
+            var win = windows[i];
+            return win.focus().then(function (focused) {
+              var client = focused || win;
+              if ("navigate" in client) return client.navigate(target);
+              return client;
+            });
+          }
         }
-        return self.clients.openWindow("index.html");
+        return self.clients.openWindow(target);
       })
   );
 });

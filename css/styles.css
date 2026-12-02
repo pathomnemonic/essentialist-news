@@ -2721,6 +2721,47 @@ html[data-layout="top"] body { padding-bottom: 1.5rem; }
 }
 .info-sheet p { margin: 0.6rem 0; line-height: 1.5; color: var(--muted); }
 .info-sheet a { color: var(--accent-strong); }
+/* Edition share (Dec 2, 2026): one quiet button in the sheet,
+   in the sheet's own voice. */
+.info-share-btn {
+  min-height: 44px;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--accent-strong);
+  font: inherit;
+  cursor: pointer;
+}
+/* The share fallback's one quiet note (Dec 2, 2026): the link
+   was copied, said once at the foot of the screen, then gone.
+   It takes no input and asks for nothing. */
+.share-note {
+  position: fixed;
+  left: 50%;
+  bottom: calc(5.5rem + env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  z-index: 100;
+  max-width: min(92vw, 34rem);
+  padding: 0.55rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+  font-size: 0.92rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  pointer-events: none;
+}
+/* The saved list's share row (Dec 2, 2026). */
+.saved-share { margin: 1.2rem 0 0; }
+.saved-share-note {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
 @keyframes info-sheet-rise {
   from { transform: translateY(100%); }
   to { transform: translateY(0); }

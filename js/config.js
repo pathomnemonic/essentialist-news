@@ -194,10 +194,12 @@
     SUPABASE_URL: "https://replaqmcwynrxclunkck.supabase.co",
     SUPABASE_ANON_KEY:
       "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJlcGxhcW1jd3lucnhjbHVua2NrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODk0NDM0ODMsImV4cCI6MjEwNTAxOTQ4M30.Eoe2ObROPcSWIi_7JypKo1IEjGprNS4mlRL68OyUW2k",
-    // The Web Push public key (VAPID). Empty until the owner
-    // generates the key pair; push sign up stays quietly
-    // unavailable until then.
-    VAPID_PUBLIC_KEY: "",
+    // The Web Push public key (VAPID), generated Dec 2, 2026.
+    // Public by design: it names this sender to the push
+    // services. The private half is a repository secret
+    // (VAPID_PRIVATE_KEY) read only by the pipeline's push
+    // runner; it never appears in client code.
+    VAPID_PUBLIC_KEY: "BPoujBcoJa7jwuU6ZchW-jPGaMmzuYDmDrE-dfSntRdBrDYyQF1GI7l9x5t2QNUdERhnrbOOP6YBmlZY_J2OS0M",
   };
 
   global.AppConfig = AppConfig;

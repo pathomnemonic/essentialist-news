@@ -438,7 +438,9 @@
       '<p id="info-status" hidden></p>' +
       '<p id="info-funnel" hidden></p>' +
       '<p id="info-updated" hidden></p>' +
-      '<p id="info-scoring" hidden></p>';
+      '<p id="info-scoring" hidden></p>' +
+      '<p id="info-share" hidden>' +
+      '<button type="button" class="info-share-btn"></button></p>';
     var backdrop = document.createElement("div");
     backdrop.className = "info-backdrop";
     backdrop.hidden = true;
@@ -490,6 +492,26 @@
       } else {
         scoring.hidden = !data.scoringText;
         scoring.textContent = data.scoringText || "";
+      }
+      // Edition share (Dec 2, 2026): when the page hands the
+      // sheet a share action, one quiet button carries it; the
+      // sheet owns no share logic of its own. The handler rides
+      // the button's onclick, so a later setInfo replaces it
+      // rather than stacking handlers.
+      var shareRow = document.getElementById("info-share");
+      if (shareRow) {
+        var shareBtn = shareRow.querySelector(".info-share-btn");
+        if (data.onShare && shareBtn) {
+          shareBtn.textContent = data.shareLabel || "Share this view";
+          shareBtn.onclick = function () {
+            close();
+            data.onShare();
+          };
+          shareRow.hidden = false;
+        } else {
+          if (shareBtn) shareBtn.onclick = null;
+          shareRow.hidden = true;
+        }
       }
     }
     infoApi = { open: open, close: close, setInfo: setInfo };

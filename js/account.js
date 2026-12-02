@@ -566,7 +566,10 @@
                   endpoint: json.endpoint,
                   subscription: json,
                 },
-                { onConflict: "user_id,endpoint" }
+                // The endpoint is the table's unique key (an
+                // endpoint belongs to one browser, whoever is
+                // signed in on it), so it is the conflict target.
+                { onConflict: "endpoint" }
               ).then(function () { return { ok: true }; });
             });
           });
@@ -574,10 +577,77 @@
     }).catch(function () { return { ok: false, reason: "error" }; });
   }
 
+  // Turning push off takes the device back out: the stored
+  // subscription row goes and the browser subscription ends, so
+  // the sender's silence is structural, not just a preference it
+  // honors. Best effort throughout: a failure leaves the
+  // preference off, and the sender skips the reader either way.
+  function unsubscribePush() {
+    if (!("serviceWorker" in navigator) || !("PushManager" in window)) {
+      return Promise.resolve({ ok: true });
+    }
+    return navigator.serviceWorker.ready
+      .then(function (reg) {
+        return reg.pushManager.getSubscription();
+      })
+      .then(function (subscription) {
+        if (!subscription) return { ok: true };
+        var endpoint = subscription.endpoint;
+        var drop = state.user
+          ? client().then(function (sb) {
+              return sb
+                .from("push_subscriptions")
+                .delete()
+                .eq("endpoint", endpoint);
+            })
+          : Promise.resolve();
+        return drop.then(function () {
+          return subscription.unsubscribe();
+        }).then(function () { return { ok: true }; });
+      })
+      .catch(function () { return { ok: false, reason: "error" }; });
+  }
+
+  // --- Shared saved list -----------------------------------------------------
+
+  // A read only link to the reader's saved stories (Dec 2, 2026):
+  // the profile carries an unguessable share token (its own, not
+  // the RSS token, whose URLs sit in a public repo), and the
+  // shared_saved_list function answers it with the snapshots and
+  // nothing else: no name, no count, no account surface. The
+  // owner's link comes from their own profile row; anyone's list
+  // can be read back through the same function given the token.
+
+  function savedShareUrl() {
+    if (!state.user || !state.profile || !state.profile.saved_share_token) {
+      return Promise.resolve(null);
+    }
+    var clean = window.location.href.split("#")[0].split("?")[0];
+    var base = clean.slice(0, clean.lastIndexOf("/") + 1);
+    return Promise.resolve(
+      base + "saved.html?list=" + state.profile.saved_share_token
+    );
+  }
+
+  function fetchSharedSavedList(token) {
+    if (!token) return Promise.resolve(null);
+    return client()
+      .then(function (sb) {
+        return sb.rpc("shared_saved_list", { token: token });
+      })
+      .then(function (res) {
+        if (res.error || !Array.isArray(res.data)) return null;
+        return res.data;
+      })
+      .catch(function () {
+        return null;
+      });
+  }
+
   // --- Session ---------------------------------------------------------------
 
   function ensureProfile(sb, user) {
-    return sb.from("profiles").select("id,rss_token").eq("id", user.id)
+    return sb.from("profiles").select("id,rss_token,saved_share_token").eq("id", user.id)
       .then(function (res) {
         if (res.data && res.data.length > 0) return res.data[0];
         // The trigger normally creates the row at sign up; this is
@@ -766,6 +836,9 @@
     syncSavedStories: syncSavedStories,
     syncArcFollows: syncArcFollows,
     subscribePush: subscribePush,
+    unsubscribePush: unsubscribePush,
+    savedShareUrl: savedShareUrl,
+    fetchSharedSavedList: fetchSharedSavedList,
     listBars: listBars,
     addBar: addBar,
     deleteBar: deleteBar,
