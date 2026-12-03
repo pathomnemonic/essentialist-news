@@ -47,7 +47,7 @@ import urllib.parse
 from datetime import datetime, timezone
 
 from . import config
-from .accounts_io import SupabaseREST, load_published_events, service_key
+from .accounts_io import SupabaseREST, guarded_main, load_published_events, service_key
 from .digest_send import followed_hits
 from .email_template import SITE_BASE
 
@@ -244,4 +244,4 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(guarded_main("Push alerts", main, sys.argv[1:]))

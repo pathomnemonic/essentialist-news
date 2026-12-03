@@ -20,6 +20,8 @@ from __future__ import annotations
 
 import json
 import os
+import sys
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -30,6 +32,38 @@ WEB_DATA = Path(__file__).resolve().parents[3] / "web" / "data"
 
 def service_key() -> str | None:
     return os.environ.get("SUPABASE_SERVICE_ROLE_KEY") or None
+
+
+def guarded_main(label: str, main, argv: list[str]) -> int:
+    """Run an account-side runner without letting its database fail the run.
+
+    The RSS, digest and push runners only serve readers' accounts. If the
+    account database refuses us (a wrong or rotated service key, an
+    outage, a timeout), that must not block publishing the news itself,
+    which is what the later pipeline steps do. So an HTTP or network
+    failure here is reported loudly, as a red annotation on the run and a
+    line in the job summary, and the step exits 0. Anything else, such as
+    a code bug, still raises and fails the step.
+    """
+    try:
+        return main(argv)
+    except urllib.error.HTTPError as exc:
+        detail = f"HTTP {exc.code} {exc.reason} from the account database"
+        hint = (
+            " The SUPABASE_SERVICE_ROLE_KEY secret was rejected; check the "
+            "value and that it belongs to this Supabase project."
+            if exc.code in (401, 403) else ""
+        )
+    except (urllib.error.URLError, TimeoutError) as exc:
+        detail = f"network failure reaching the account database: {exc}"
+        hint = ""
+    msg = f"{label} skipped: {detail}.{hint} Nothing was sent or written."
+    print(f"::error title={label} skipped::{msg}")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        with open(summary, "a", encoding="utf-8") as fh:
+            fh.write(f"### {label} skipped\n{msg}\n")
+    return 0
 
 
 class SupabaseREST:

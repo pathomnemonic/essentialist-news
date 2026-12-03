@@ -1,0 +1,20 @@
+name = "essentialist-news-scheduler"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Every 3 hours, off the top of the hour. One lost tick still leaves a run
+# inside 6 hours, because the gap check below lets a run through at 5h+.
+[triggers]
+crons = ["7 */3 * * *"]
+
+[vars]
+REPO = "pathomnemonic/essentialist-news"
+WORKFLOW = "pipeline.yml"
+REF = "main"
+MIN_GAP_HOURS = "5"      # skip dispatch if the last run started less than this ago
+RETRY_GAP_HOURS = "1"    # retry a failed run after this long
+STALE_HOURS = "7"        # alert when the last SUCCESS is older than this
+
+# Secrets, set with `npx wrangler secret put NAME` (never in this file):
+#   GITHUB_TOKEN   fine-grained token, this repo only, Actions: read and write
+#   ALERT_WEBHOOK  optional: ntfy.sh topic URL, Slack or Discord webhook

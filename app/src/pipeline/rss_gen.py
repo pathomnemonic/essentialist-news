@@ -21,7 +21,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 from . import config
-from .accounts_io import SupabaseREST, load_published_events, service_key
+from .accounts_io import SupabaseREST, guarded_main, load_published_events, service_key
 
 RSS_DIR = Path(__file__).resolve().parents[3] / "web" / "rss"
 MAX_ITEMS = 50
@@ -102,4 +102,4 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(guarded_main("Personal RSS feeds", main, sys.argv[1:]))
