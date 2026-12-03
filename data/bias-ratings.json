@@ -71,30 +71,24 @@
    "opinion_note": "The editorial side endorses Labour and tactical voting against the Conservatives; opinion is, if anything, more overtly left than the news reporting."
   },
   "bbc-world": {
-   "outlet": "BBC News",
-   "rating": "Center",
-   "position": 0,
+   "outlet": "BBC World",
+   "rating": "Slight Left",
+   "position": -1,
    "agreement": "Agreed",
    "panel": {
     "Claude Opus 4.6": {
-     "rating": "Center",
-     "position": 0,
-     "confidence": "Medium"
+     "rating": "Slight Left",
+     "position": -1
     },
     "GPT 6.1 Sol": {
-     "rating": "Center",
-     "position": 0,
-     "confidence": "Medium"
-    },
-    "Gemini": {
-     "rating": "Center",
-     "position": 0,
-     "confidence": "Medium"
+     "rating": "Slight Left",
+     "position": -1
     }
    },
    "country_frame": "United Kingdom",
-   "date_rated": "2026-11-30",
-   "cycle": 1,
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 25 item sample of its world coverage: Spain's election and the rightward shift it brought, the Duterte crimes against humanity trial at the ICC, Israel and Hezbollah, North Korea and China, and the war in Ukraine), not from prior knowledge. Both raters landed on Slight Left from the evidence: the sample's story selection gave sustained, sympathetic attention to Palestinian civilians, ICC prosecution and far right scrutiny in Spain, with no balancing selection in the other direction. This rating supersedes the outlet's cycle 1 pilot rating, which was made from prior knowledge under the name BBC News.",
    "breakdown": "data/bias-breakdowns/bbc-world.json"
   },
   "bloomberg": {
@@ -3382,6 +3376,646 @@
    "cycle": 2,
    "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 10 item sample: Wisconsin Badgers sports, a state government appointment, crime and police reporting, weather and disaster coverage, and human interest stories), not from prior knowledge; in the earlier memory round neither model knew the outlet well enough to rate it. Both raters found straightforward, non evaluative headlines across the sample, with no directional political framing or ideological story selection pattern. One rater marked its Center call provisional, because the sample's limited political coverage makes the assessment tentative.",
    "breakdown": "data/bias-breakdowns/channel-3000.json"
+  },
+  "ktvb": {
+   "outlet": "KTVB",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 11 item sample: Boise State and college sports, crime and court reports, and Idaho community news), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. Two items touched city government (a former police chief's lawsuit against the city, and a council pause on data center applications), both reported straight; the rest was sports, crime and community news with no political framing.",
+   "breakdown": "data/bias-breakdowns/ktvb.json"
+  },
+  "kare11-com": {
+   "outlet": "kare11.com",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 13 item sample: college basketball recaps, a health report, a power outage and a rescue honor), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. Nothing in the sample concerned politics or government at all; sports recaps made up nearly all of it.",
+   "breakdown": "data/bias-breakdowns/kare11-com.json"
+  },
+  "kob-4": {
+   "outlet": "KOB 4",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 13 item sample: New Mexico weather, Lobos football, crime reports and community stories), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. One item reported the state's lawsuit against xAI, as straight news; the rest was weather, sports, crime and community coverage with no political framing.",
+   "breakdown": "data/bias-breakdowns/kob-4.json"
+  },
+  "247sports": {
+   "outlet": "247Sports",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 11 item sample: college sports, recruiting, coaching changes and playoff rankings), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. Every item in the sample was sports coverage; nothing in it concerned politics or government.",
+   "breakdown": "data/bias-breakdowns/247sports.json"
+  },
+  "anchorage-daily-news": {
+   "outlet": "Anchorage Daily News",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 10 item sample: Alaska weather and earthquake news, court and state government reports, community stories and two labeled opinion pieces), not from prior knowledge; in the earlier memory round one rater knew it as Lean Left and the other did not know it well enough to rate it. The news items ran straight (a Senate confirmation, a state House recount, a school superintendent dispute); the sample's only advocacy sat in its two labeled opinion pieces.",
+   "breakdown": "data/bias-breakdowns/anchorage-daily-news.json"
+  },
+  "espn": {
+   "outlet": "ESPN",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 13 item sample: sports scores, game recaps and coaching news), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. Every item was sports coverage but one, a fired coach's Title IX court case; nothing in the sample concerned politics.",
+   "breakdown": "data/bias-breakdowns/espn.json"
+  },
+  "kansas-city-star": {
+   "outlet": "Kansas City Star",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 11 item sample: college and professional sports, a school report card story, a fatal crash, and restaurant and road news), not from prior knowledge; in the earlier memory round one rater knew it as Lean Left and the other did not know it well enough to rate it. Nothing in the sample concerned politics or government; sports made up most of it, with crime, schools and community news behind.",
+   "breakdown": "data/bias-breakdowns/kansas-city-star.json"
+  },
+  "nbc4-wcmh-tv": {
+   "outlet": "NBC4 WCMH-TV",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 11 item sample: Ohio state government and courts news, entertainment, gas prices and Columbus crime reports), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. State politics made up a larger share of this sample than of most in this group (a governor elect's task force, a bill's hearings, an elections case, a school vouchers appeal), all of it reported as straight news with no directional framing; the rest was entertainment, prices and crime.",
+   "breakdown": "data/bias-breakdowns/nbc4-wcmh-tv.json"
+  },
+  "atlanta-news-first": {
+   "outlet": "Atlanta News First",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 7 item sample: crime reports, college football and Georgia state politics), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. Three of the seven items concerned state politics (an ethics complaint against a commissioner elect, a House seat's effect on the majority, a gas tax suspension), each reported straight; the rest was crime, sports and travel.",
+   "breakdown": "data/bias-breakdowns/atlanta-news-first.json"
+  },
+  "az-family": {
+   "outlet": "AZ Family",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 12 item sample: community events, crime reports, two Supreme Court case reports and Phoenix weather), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. The two court items were national reports of arguments heard, carried without framing in either direction; the rest was community news, crime and weather.",
+   "breakdown": "data/bias-breakdowns/az-family.json"
+  },
+  "news-9": {
+   "outlet": "News 9",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 15 item sample: Oklahoma crime and crash reports, sports, and community and nonprofit news), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. One wire item reported a Supreme Court case; everything else was crime, sports and community news, with no politics in it.",
+   "breakdown": "data/bias-breakdowns/news-9.json"
+  },
+  "hawaii-news-now": {
+   "outlet": "Hawaii News Now",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 25 item sample: Hawaii local government and services, weather and surf forecasts, sports and crime reports), not from prior knowledge; in the earlier memory round the two raters had split, one at Lean Left and one at Center. The government coverage was municipal (a mayor's swearing in, a council inquiry, agency leadership changes after a fuel spill), reported straight; the rest was weather, sports and crime.",
+   "breakdown": "data/bias-breakdowns/hawaii-news-now.json"
+  },
+  "nbc4-washington": {
+   "outlet": "NBC4 Washington",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 11 item sample: Washington area news, a mass shooting and its aftermath, city council legislation, a school budget proposal, and hockey), not from prior knowledge; in the earlier memory round the two raters had split, one at Lean Left and one at Center. One item reported a presidential statement about the area; the council and budget items ran as straight local government news, and crime reporting made up most of the sample.",
+   "breakdown": "data/bias-breakdowns/nbc4-washington.json"
+  },
+  "abc7-chicago": {
+   "outlet": "ABC7 Chicago",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 12 item sample: Chicago crime reports, the Bears stadium legislation story, court rulings and a labor endorsement), not from prior knowledge; in the earlier memory round the two raters had split, one at Lean Left and one at Center. The stadium story (three items) mixed sports with state legislation and was reported straight; the rest was crime, courts and city news.",
+   "breakdown": "data/bias-breakdowns/abc7-chicago.json"
+  },
+  "legacy-obituary": {
+   "outlet": "Legacy obituary",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 25 item sample: obituary notices from funeral homes and newspapers across the United States), not from prior knowledge; in the earlier memory round neither rater knew the outlet well enough to rate it. Every item in the sample was an obituary; the outlet carries no news coverage for the scale to describe.",
+   "breakdown": "data/bias-breakdowns/legacy-obituary.json"
+  },
+  "legacy": {
+   "outlet": "Legacy",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 25 item sample: obituary notices from funeral homes and newspapers across the United States), not from prior knowledge; in the earlier memory round neither rater knew the outlet well enough to rate it. Every item in the sample was an obituary; the outlet carries no news coverage for the scale to describe.",
+   "breakdown": "data/bias-breakdowns/legacy.json"
+  },
+  "on3": {
+   "outlet": "On3",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 19 item sample: college sports recruiting, coaching changes and game coverage), not from prior knowledge; in the earlier memory round neither rater knew the outlet well enough to rate it. Every item in the sample was sports coverage; nothing in it concerned politics or government.",
+   "breakdown": "data/bias-breakdowns/on3.json"
+  },
+  "tribute-archive": {
+   "outlet": "Tribute Archive",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 13 item sample: obituary notices from funeral homes across the United States), not from prior knowledge; in the earlier memory round neither rater knew the outlet well enough to rate it. Every item in the sample was an obituary; the outlet carries no news coverage for the scale to describe.",
+   "breakdown": "data/bias-breakdowns/tribute-archive.json"
+  },
+  "wjar": {
+   "outlet": "WJAR",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 10 item sample: Rhode Island courts and state government news, weather and crime reports), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. The government items were judicial nominations and a gun law explainer, reported straight; the rest was weather, crime and a sports betting launch.",
+   "breakdown": "data/bias-breakdowns/wjar.json"
+  },
+  "albuquerque-journal": {
+   "outlet": "Albuquerque Journal",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 10 item sample: Albuquerque crime and court reports, weather and Lobos football), not from prior knowledge; in the earlier memory round one rater knew it as Lean Right and the other did not know it well enough to rate it. Nothing in the sample concerned politics; crime, courts, weather and sports made up all of it.",
+   "breakdown": "data/bias-breakdowns/albuquerque-journal.json"
+  },
+  "the-arkansas-democrat-gazette": {
+   "outlet": "The Arkansas Democrat-Gazette",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 9 item sample: Arkansas basketball, local election results, city government, crime and arts news), not from prior knowledge; in the earlier memory round one rater knew it as Lean Right and the other did not know it well enough to rate it. The election items were results roundups (a runoff, a mayoral upset, a bond vote), reported as results; the rest was sports, crime and community news.",
+   "breakdown": "data/bias-breakdowns/the-arkansas-democrat-gazette.json"
+  },
+  "wsmv": {
+   "outlet": "WSMV",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 11 item sample: Nashville crime and court reports, Tennessee execution stories, community news and weather), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. Three items covered the death penalty (two on a failed execution, one on a lawmaker's firing squad proposal), reported as news without advocacy; the rest was crime, community and weather.",
+   "breakdown": "data/bias-breakdowns/wsmv.json"
+  },
+  "kwch": {
+   "outlet": "KWCH",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 10 item sample: Wichita crime and crash reports, college basketball and a city council item), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. One national wire item reported a Supreme Court case; the rest was crime, crashes and sports.",
+   "breakdown": "data/bias-breakdowns/kwch.json"
+  },
+  "wyomingnews-com": {
+   "outlet": "WyomingNews.com",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 9 item sample: Wyoming community events, crime reports and local government items), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. The government items were a tax amendment's committee vote and council ordinance decisions, reported straight; the rest was events, crime and community news.",
+   "breakdown": "data/bias-breakdowns/wyomingnews-com.json"
+  },
+  "12news": {
+   "outlet": "12News",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 8 item sample: Arizona crime reports, weather and community stories), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. One item noted the governor skipping a presidential visit, as a straight news brief; everything else was crime, weather and community news.",
+   "breakdown": "data/bias-breakdowns/12news.json"
+  },
+  "5-eyewitness-news": {
+   "outlet": "5 EYEWITNESS NEWS",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 7 item sample: Minnesota news, a measles death, a theft case, an immigration operations report, a congressional recount, a state oversight report, a crash and a fair concert announcement), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. The sample is small, and several of its items touch government, each reported straight and briefly; the rest was health, crime and community news.",
+   "breakdown": "data/bias-breakdowns/5-eyewitness-news.json"
+  },
+  "alaska-public-media": {
+   "outlet": "Alaska Public Media",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (a 7 item sample: Alaska courts, election results, schools, water systems and crime reports), not from prior knowledge; in the earlier memory round one rater knew it as Lean Left and the other did not know it well enough to rate it. The election items were a recount confirmation and a governor's race result, reported as results; the rest was courts, schools, infrastructure and crime.",
+   "breakdown": "data/bias-breakdowns/alaska-public-media.json"
+  },
+  "boston-25-news": {
+   "outlet": "Boston 25 News",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 8 item sample: Massachusetts crime and cold case reports, Bruins hockey and college football rankings), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. Nothing in the sample concerned politics or government; crime and sports made up nearly all of it.",
+   "breakdown": "data/bias-breakdowns/boston-25-news.json"
+  },
+  "delawareonline-com": {
+   "outlet": "Delawareonline.com",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 8 item sample: Delaware crime reports, school news, restaurant inspections, a fatal crash and high school football), not from prior knowledge; in the earlier memory round one rater knew it as Lean Left and the other did not know it well enough to rate it. Nothing in the sample concerned politics or government; crime, schools and community news made up all of it.",
+   "breakdown": "data/bias-breakdowns/delawareonline-com.json"
+  },
+  "east-idaho-news": {
+   "outlet": "East Idaho News",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 8 item sample: Idaho crime and court reports, a missing person alert and high school basketball), not from prior knowledge; in the earlier memory round one rater knew it as Center and the other did not know it well enough to rate it. One item reported the Legislature's new website dropping email addresses, as a straight news brief; the rest was crime, courts and sports.",
+   "breakdown": "data/bias-breakdowns/east-idaho-news.json"
+  },
+  "fox-4-news-dallas-fort-worth": {
+   "outlet": "FOX 4 News Dallas-Fort Worth",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 8 item sample: Dallas Fort Worth sports and development news, and a police arrest), not from prior knowledge; in the earlier memory round one rater knew it as Lean Right and the other did not know it well enough to rate it. One item reported the county sheriff's ICE enforcement agreement, stated neutrally with no advocacy in either direction; the rest was sports, development and crime.",
+   "breakdown": "data/bias-breakdowns/fox-4-news-dallas-fort-worth.json"
+  },
+  "fox-59": {
+   "outlet": "Fox 59",
+   "rating": "Apolitical",
+   "position": null,
+   "agreement": "OneSided",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Insufficient evidence"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "evidence_basis": "Rated from the outlet's own output in the Essentialist corpus (an 8 item sample: Indianapolis crime reports, college football rankings and a utility rate dispute), not from prior knowledge; in the earlier memory round one rater knew it as Lean Right and the other did not know it well enough to rate it. The rate items reported a proposed hike and lawmakers' call to reject it as straight news; the rest was crime and sports.",
+   "breakdown": "data/bias-breakdowns/fox-59.json"
   }
  }
 }

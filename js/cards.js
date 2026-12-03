@@ -582,7 +582,7 @@
       var entry =
         biasIndex && bl ? bl.ratingFor(biasIndex, link.source) : null;
       if (entry) {
-        var colors = bl.pillColors(entry.position);
+        var colors = bl.pillColors(entry.position, entry.rating);
         var url = bl.breakdownUrlFor(entry);
         var pill = el(
           url ? "a" : "span",
