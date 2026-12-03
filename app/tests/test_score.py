@@ -16,9 +16,29 @@ from pipeline.score import (
 from conftest import make_item
 
 
+# Distinct wordings of one treaty signing, one per outlet: a cluster
+# built from these holds that many independent reports. (Identical
+# texts would be one report carried by many mastheads, which is a
+# different shape — see the wire cluster tests below.)
+_TREATY_SUMMARIES = [
+    "Countries signed a treaty.",
+    "Delegates from dozens of states put their names to the accord after a final night of talks.",
+    "The agreement was confirmed at a ceremony in the Swiss city, ending years of negotiation.",
+    "Foreign ministers gathered to sign the pact, which enters into force once parliaments approve it.",
+    "After months of deadlock, envoys reached a deal and signed it in Geneva on Friday.",
+    "The signing ceremony drew representatives from across Europe, Asia and the Americas.",
+    "Officials said the document commits signatories to shared rules on trade and security.",
+    "Applause broke out in the hall as the last delegation added its signature to the text.",
+    "The pact, negotiated over six years, was finally concluded and signed by all parties.",
+    "Diplomats described the agreement as a landmark for cooperation between the signatory states.",
+    "With the ceremony complete, the accord now goes to national legislatures for ratification.",
+    "The deal was sealed in Geneva, where talks had been held since the spring session.",
+]
+
+
 def _cluster(n_sources):
     items = [
-        make_item(f"Outlet {i}", "Treaty signed in Geneva", "Countries signed a treaty.",
+        make_item(f"Outlet {i}", "Treaty signed in Geneva", _TREATY_SUMMARIES[i],
                   f"https://x.example/{i}", tier=1 if i == 0 else 2)
         for i in range(n_sources)
     ]
@@ -131,16 +151,32 @@ def test_high_band_gate_opens_for_exceptional_corroboration():
 
 
 def test_pre_score_no_longer_pays_for_corroboration_alone():
-    # Five outlets carrying a story with no rubric keyword signals and
-    # no tier 1 source: corroboration by itself reaches only 5.0, and
-    # no cluster pre score exceeds the 7.0 cap.
+    # Five independent reports of a story with no rubric keyword
+    # signals and no tier 1 source: corroboration by itself reaches
+    # only 5.0, and no cluster pre score exceeds the 7.0 cap. The
+    # five items are five reports, each in its own words — five
+    # outlets carrying one text would be one report, and the ladder
+    # would pay the one report rung instead (pinned below).
     plain = [
-        make_item(f"Outlet {i}", "Council approves the annual budget",
+        make_item("Outlet 0", "Council approves the annual budget",
                   "The council voted on the budget on Tuesday.",
-                  f"https://x.example/p{i}", tier=2)
-        for i in range(5)
+                  "https://x.example/p0", tier=2),
+        make_item("Outlet 1", "Budget passed by town council in late vote",
+                  "Councillors backed the spending plan after a long evening session at the town hall.",
+                  "https://x.example/p1", tier=2),
+        make_item("Outlet 2", "Town budget clears its final hurdle",
+                  "The spending package for next year was waved through with only two members voting against it.",
+                  "https://x.example/p2", tier=2),
+        make_item("Outlet 3", "Councillors sign off on next year's spending",
+                  "A majority on the council endorsed the figures following three hours of debate about road repairs.",
+                  "https://x.example/p3", tier=2),
+        make_item("Outlet 4", "Annual spending plan gets the green light",
+                  "The chamber agreed the budget shortly before midnight, closing weeks of committee scrutiny.",
+                  "https://x.example/p4", tier=2),
     ]
-    assert deterministic_pre_score(Cluster(items=plain)) == 5.0
+    cluster = Cluster(items=plain)
+    assert cluster.news_lineage_count == 5
+    assert deterministic_pre_score(cluster) == 5.0
     assert deterministic_pre_score(_cluster(12)) <= 7.0
 
 
@@ -281,31 +317,51 @@ def test_intent_cap_leaves_a_change_in_force_uncapped():
     assert flags == []
 
 
-def test_extractive_fallback_cannot_publish_words_at_six():
-    # The reported card, rebuilt: two surviving tier 3 items and
-    # eight collapsed sister titles carrying the same wire story
-    # (news source count 10, lineage count 2), pre score 5.8, the
-    # fallback's 6.0 on both axes. The intent cap is what now stands
-    # between that arithmetic and a 6.0 Permanence for an
-    # announcement: the guarded record lands below the 5.5 floor.
-    title = (
-        "Streeting : united kingdom must overhaul defence procurement "
-        "to be  warfighting ready"
-    )
+_WIRE_COLLAPSED = [
+    "Andover Advertiser", "Bridport News", "Dunmow Broadcast",
+    "Gazette News", "News and Star", "Stourbridge News",
+    "Times and Star", "WH Times",
+]
+
+
+def _wire_cluster():
+    """The reported card's shape: ten mastheads, one wire story.
+
+    Two copies of the story survived near duplicate collapse, each
+    in its own wording (the real event's lineage count was 2); the
+    other eight mastheads are collapsed sister titles. Both kept
+    items are tier 3 and their text carries no rubric keyword
+    signals, so the pre score is the corroboration rung alone.
+    """
+    title = "UK must overhaul defence procurement, Streeting says"
     items = [
-        make_item("Burnham and Highbridge Weekly News", title, "",
+        make_item("Burnham and Highbridge Weekly News", title,
+                  "The UK must overhaul its complacent peacetime model "
+                  "of defence procurement to be ready to fight by "
+                  "2030, Wes Streeting said.",
                   "https://x.example/burnham", tier=3),
-        make_item("Herald Series", title, "",
+        make_item("Herald Series", title,
+                  "Britain needs to change how it buys military "
+                  "equipment so the armed forces can fight, the "
+                  "defence secretary told MPs during a Commons "
+                  "debate on Monday afternoon.",
                   "https://x.example/herald", tier=3),
     ]
-    collapsed = [
-        "Andover Advertiser", "Bridport News", "Dunmow Broadcast",
-        "Gazette News", "News and Star", "Stourbridge News",
-        "Times and Star", "WH Times",
-    ]
-    cluster = Cluster(items=items, collapsed_sources=collapsed)
+    return Cluster(items=items, collapsed_sources=list(_WIRE_COLLAPSED))
+
+
+def test_extractive_fallback_wire_story_scores_at_its_lineage():
+    # The reported card, rebuilt faithfully (news source count 10,
+    # lineage count 2). Under the masthead ladder this shape pre
+    # scored 5.8 and the fallback published 6.0 on both axes; only
+    # the intent cap stood in the way. The ladder now pays the two
+    # report rung, so the fallback's own arithmetic lands at 3.0
+    # and no guard has to rescue the card.
+    cluster = _wire_cluster()
+    assert cluster.news_source_count == 10
+    assert cluster.news_lineage_count == 2
     pre = deterministic_pre_score(cluster)
-    assert pre == 5.8
+    assert pre == 3.0
     result = extractive_result(
         cluster,
         "The UK must overhaul its \u201ccomplacent peacetime model\u201d "
@@ -313,8 +369,133 @@ def test_extractive_fallback_cannot_publish_words_at_six():
         "Streeting said. The Defence Secretary announced reforms to "
         "the way military equipment is purchased.",
     )
-    assert result["composite"] == 6.0  # the fallback's raw arithmetic
-    out, flags = apply_guards(result, cluster.news_lineage_count, pre)
+    assert result["composite"] == 3.0  # the fallback's raw arithmetic
+    out, _flags = apply_guards(result, cluster.news_lineage_count, pre)
     assert out["permanence"] <= 3.0
     assert out["composite"] < 5.5
+
+
+def test_intent_cap_still_binds_the_fallback_when_reports_are_real():
+    # Five independent reports of the same announcement: the
+    # corroboration is genuine, so the ladder pays 5.0 and the
+    # fallback would publish 5.0 on both axes. The intent cap is
+    # still what holds a words only event down: Permanence lands
+    # at the words step, flagged, composite below the floor.
+    title = "UK must overhaul defence procurement, Streeting says"
+    items = [
+        make_item("Burnham and Highbridge Weekly News", title,
+                  "The UK must overhaul its complacent peacetime model "
+                  "of defence procurement to be ready to fight by "
+                  "2030, Wes Streeting said.",
+                  "https://x.example/burnham", tier=3),
+        make_item("Herald Series", "Streeting: defence buying must change",
+                  "Britain needs to change how it buys military "
+                  "equipment so the armed forces can fight, the "
+                  "defence secretary told MPs during a Commons "
+                  "debate on Monday afternoon.",
+                  "https://x.example/herald", tier=3),
+        make_item("Gazette News", "Minister calls time on peacetime procurement model",
+                  "The way Britain purchases kit for its services is "
+                  "too slow and complacent, according to the minister, "
+                  "who promised a different approach in a speech on "
+                  "Tuesday.",
+                  "https://x.example/gazette", tier=3),
+        make_item("News and Star", "Defence procurement not fit for purpose, minister says",
+                  "Speaking at a conference in London, the secretary "
+                  "of state said the current system leaves the country "
+                  "unprepared and demanded a complete rethink of "
+                  "buying.",
+                  "https://x.example/newsandstar", tier=3),
+        make_item("WH Times", "Call for overhaul of military purchasing",
+                  "A senior minister has said the machinery for "
+                  "equipping the armed forces belongs to another era "
+                  "and must be rebuilt around smaller suppliers and "
+                  "faster contracts.",
+                  "https://x.example/whtimes", tier=3),
+    ]
+    cluster = Cluster(items=items)
+    assert cluster.news_lineage_count == 5
+    pre = deterministic_pre_score(cluster)
+    assert pre == 5.0
+    result = extractive_result(cluster, None)
+    assert result["composite"] == 5.0  # the fallback's raw arithmetic
+    out, flags = apply_guards(result, cluster.news_lineage_count, pre)
+    assert out["permanence"] == 3.0
+    assert out["composite"] < 5.5
     assert "intent_cap" in flags
+
+
+# --- Corroboration counts lineages, not mastheads ----------------------------
+
+_INDEPENDENT_TEXTS = [
+    ("Central bank raises interest rates by half a point",
+     "The central bank lifted its benchmark rate on Tuesday, citing stubborn inflation across the economy."),
+    ("Rate rise decided by central bank after inflation report",
+     "Policymakers voted to increase borrowing costs following another month of rising prices for households."),
+    ("Interest rates climb as bank acts on prices",
+     "The benchmark rate went up by fifty basis points in a move officials said was needed to cool demand."),
+    ("Bank of the republic tightens policy again",
+     "A further rise in the policy rate was announced this morning after the monthly price index surprised forecasters."),
+    ("Borrowing costs rise in latest bank decision",
+     "Mortgage holders face higher repayments after the rate setting committee backed a half point increase."),
+    ("Central bank hikes rates to fight inflation",
+     "The hike, the third this year, follows warnings that price growth remains well above the two percent target."),
+    ("Rates up half a point in unanimous bank vote",
+     "Every member of the committee supported the increase, minutes show, amid concern over wage growth."),
+    ("Bank raises rates despite growth worries",
+     "Officials acknowledged the slowdown but said controlling prices had to come first in Tuesdays decision."),
+    ("Policy rate lifted as price pressures persist",
+     "The move takes the benchmark to its highest level in fifteen years, the bank said in its statement."),
+    ("Interest rate rise confirmed by central bank",
+     "Markets had largely expected the decision after speeches by two deputy governors last week hinted at it."),
+]
+
+
+def _independent_reports(n):
+    items = [
+        make_item(f"Outlet {i}", t, s, f"https://x.example/ind/{i}", tier=2)
+        for i, (t, s) in enumerate(_INDEPENDENT_TEXTS[:n])
+    ]
+    return Cluster(items=items)
+
+
+def test_prescore_pays_lineages_not_mastheads():
+    # The reported card's shape: ten mastheads carrying one wire
+    # story, two independent reports. The masthead ladder paid the
+    # ten source rung (5.75, published as 5.8) for this shape; the
+    # lineage ladder pays the two report rung, 3.0.
+    cluster = _wire_cluster()
+    assert cluster.news_source_count == 10
+    assert cluster.news_lineage_count == 2
+    assert deterministic_pre_score(cluster) == 3.0
+
+
+def test_prescore_true_ten_lineages_keep_the_old_level():
+    # A genuinely independent ten report event scores exactly what
+    # ten mastheads used to score: the rungs are unchanged, only
+    # what counts toward them changed.
+    cluster = _independent_reports(10)
+    assert cluster.news_lineage_count == 10
+    assert deterministic_pre_score(cluster) == 5.8
+
+
+def test_prescore_sister_titles_rise_only_with_reports():
+    # Ten mastheads throughout; only the number of independent
+    # reports varies. The pre score rises with reports and is flat
+    # in mastheads: the same two reports score the same with eight
+    # collapsed sister titles behind them as without any.
+    scores = []
+    for reports in (1, 2, 3, 5, 10):
+        base = _independent_reports(reports)
+        sisters = Cluster(
+            items=list(base.items),
+            collapsed_sources=[f"Sister {i}" for i in range(10 - reports)],
+        )
+        assert sisters.news_source_count == 10
+        assert sisters.news_lineage_count == reports
+        scores.append(deterministic_pre_score(sisters))
+    assert scores == [1.5, 3.0, 4.0, 5.0, 5.8]
+    two = _independent_reports(2)
+    carried = Cluster(items=list(two.items),
+                      collapsed_sources=list(_WIRE_COLLAPSED))
+    assert deterministic_pre_score(carried) == deterministic_pre_score(two)

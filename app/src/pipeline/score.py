@@ -74,14 +74,23 @@ def deterministic_pre_score(cluster: Cluster) -> float:
     well covered stories: before this rebalance a five outlet cluster
     could reach a 7.5 pre score and a 10.5 clamp ceiling, which was no
     ceiling at all.
+
+    Corroboration is counted in independent reports (news lineages),
+    not mastheads (2026-12-02 ruling): one wire story syndicated
+    across ten sister titles is one act of reporting, and the ladder
+    pays for the reporting, never the distribution. The ladder keyed
+    on mastheads until this ruling, so the reported Streeting card —
+    ten Newsquest titles carrying one wire story, two lineages —
+    drew the ten source rung (5.75) and the extractive fallback
+    published it at 6.0. The guards already bound by lineage; the
+    ladder now agrees with them.
     """
-    # Corroboration counts reporting outlets only: an analysis piece
-    # is not evidence the event happened (2026-12-02 ruling).
-    by_sources = {0: 1.0, 1: 1.5, 2: 3.0, 3: 4.0, 4: 4.6, 5: 5.0}
-    score = by_sources.get(
-        cluster.news_source_count,
-        5.0 + 0.15 * (cluster.news_source_count - 5),
-    )
+    # Corroboration counts independent news reports only: an analysis
+    # piece is not evidence the event happened, and a wire copy is
+    # not a second report (2026-12-02 rulings).
+    by_lineages = {0: 1.0, 1: 1.5, 2: 3.0, 3: 4.0, 4: 4.6, 5: 5.0}
+    lineages = cluster.news_lineage_count
+    score = by_lineages.get(lineages, 5.0 + 0.15 * (lineages - 5))
     if cluster.best_tier == 1:
         score += 0.3
     words = keywords(cluster.text())
@@ -118,8 +127,18 @@ def _corroboration_note(cluster: Cluster) -> str:
     # getattr fallbacks: batch tests drive the prompt builder with
     # partial cluster doubles that predate the news/analysis split.
     news_count = getattr(cluster, "news_source_count", cluster.source_count)
+    lineages = getattr(cluster, "news_lineage_count", None)
     analysis = getattr(cluster, "analysis_sources", [])
-    note = f"{news_count} independent reporting outlet(s)"
+    if lineages is None:
+        note = f"{news_count} independent reporting outlet(s)"
+    else:
+        # Independent reports corroborate; mastheads merely carry.
+        # Ten sister titles running one wire story are one report,
+        # and the prompt must not tell the model otherwise.
+        note = (
+            f"{lineages} independent report(s), "
+            f"carried by {news_count} reporting outlet(s)"
+        )
     if analysis:
         note += (
             "; opinion/analysis from "

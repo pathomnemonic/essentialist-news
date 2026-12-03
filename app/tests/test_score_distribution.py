@@ -41,10 +41,26 @@ def _result(scale, permanence):
     }
 
 
+# Each additional outlet reports the event in its own words: an
+# angle sentence appended to the shared summary. Without it the
+# items are one report carried by n mastheads, and since the
+# pre-score ladder counts independent reports (2026-12-02), an
+# "n-source" fixture would silently be a one-lineage fixture.
+_ANGLES = [
+    "Reaction came quickly from nearby residents, several of whom said they had waited years for any movement on the question at all.",
+    "Officials stressed that the timetable remains provisional and that further details would be published once the paperwork is complete.",
+    "Opposition figures questioned the costings and promised to scrutinise the small print when the full document appears next month.",
+    "The announcement follows months of quiet negotiation behind closed doors, according to people familiar with the discussions.",
+    "What happens next depends on a further vote scheduled for the spring, when members return from the recess break.",
+]
+
+
 def _cluster(title, summary, n_sources, first_tier=2):
     items = [
         make_item(
-            f"Outlet {i}", title, summary, f"https://x.example/{title[:12]}/{i}",
+            f"Outlet {i}", title,
+            summary if i == 0 else f"{summary} {_ANGLES[i - 1]}",
+            f"https://x.example/{title[:12]}/{i}",
             tier=first_tier if i == 0 else 2,
         )
         for i in range(n_sources)
