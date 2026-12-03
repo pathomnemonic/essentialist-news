@@ -759,6 +759,37 @@ a:hover { text-decoration-thickness: 2px; }
    * never hands it to the page's overscroll (iteration 22). */
   overscroll-behavior: none;
 }
+/* The side lanes' stage (Dec 2, 2026, owner found defect):
+ * a lane stage is a full screen stage set into a scrolling
+ * page, under the page's own furniture, not a screen of its
+ * own like the feed's. Centered in that stage, a card hung
+ * halfway down it: on a first visit the reader at the top of
+ * the page saw an empty gap, the card's top half, and its
+ * foot under the bottom bar. Lane cards stand at the stage's
+ * top instead, so the first card is whole above the bar
+ * before any scroll, and a swipe never moves a card
+ * vertically. The feed's stage owns its screen and keeps the
+ * centering above. */
+.card-stage-wrap.side-stage {
+  justify-content: flex-start;
+}
+
+/* On the lanes the deck enter animation is a fade only.
+ * The shared slide (transform and opacity together) makes
+ * the browser shift the page's scroll by one row on the
+ * first swipe after the stage is scrolled to the top
+ * (reproduced at phone size, Dec 2, 2026); the fade does
+ * not, and neither does the slide alone. The feed keeps
+ * the slide: its page never scrolls. */
+@keyframes lane-deck-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.card-stage-wrap.side-stage .card-stage.deck-enter-next,
+.card-stage-wrap.side-stage .card-stage.deck-enter-prev {
+  animation: lane-deck-fade .28s ease;
+}
 .card.card-stage {
   flex: 0 1 auto;
   max-height: 100%;

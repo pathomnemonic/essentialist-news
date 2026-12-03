@@ -47,6 +47,8 @@
   var zipFormExpanded = false;
   var zipWired = false;
   var deckRevealDone = false;
+  var lastStageHeight = 0;
+  var introDismissedReveal = false;
 
   function loadPrefs() {
     try {
@@ -168,6 +170,21 @@
   // directly instead of the leftover under the furniture.
   // The reader scrolls to the deck and finds a whole card,
   // as on the feed.
+  //
+  // The height is also continuous across renders (Dec 2,
+  // 2026, owner found defect: "every time I swipe it
+  // jumps"). A swipe rebuilds the stage, and a new wrap used
+  // to be born at its card's natural height, growing to the
+  // measured height only when a later fit landed. In between,
+  // the page's height collapsed by the difference, the
+  // browser clamped the reader's scroll back to the top, and
+  // the card teleported down when the fit arrived. The feed
+  // never showed it because its page cannot scroll, so there
+  // was no scroll to clamp. A new wrap is therefore born
+  // wearing the last measured height, and the fit also runs
+  // in the same task as the render, before the browser can
+  // clamp anything; the frame and 400ms fits remain as
+  // backstops for the browser's own chrome settling.
   function fitDeck(wrap) {
     stageWrap = wrap;
     wrap._fit = function () {
@@ -192,9 +209,16 @@
         barHeight = Math.max(0, viewportHeight - restingTop);
       }
       var available = Math.max(0, viewportHeight - barHeight);
+      lastStageHeight = available;
       wrap.style.height = available + "px";
       wrap.style.setProperty("--stage-available-height", available + "px");
     };
+    if (lastStageHeight > 0) {
+      wrap.style.height = lastStageHeight + "px";
+      wrap.style.setProperty(
+        "--stage-available-height", lastStageHeight + "px");
+    }
+    wrap._fit();
     requestAnimationFrame(wrap._fit);
     // One more fit once the entry motion and the browser's
     // chrome have settled, as on the main deck.
@@ -306,7 +330,7 @@
     deckExpanded = false;
     var ev = deckEvents[deckIndex];
     if (!ev) return;
-    var wrap = el("div", "card-stage-wrap");
+    var wrap = el("div", "card-stage-wrap side-stage");
     var node = C.eventCard(ev, {
       stage: true,
       now: Date.now(),
@@ -379,8 +403,12 @@
     // 2026 repair): on a return visit, the first deck render
     // brings the stage to the top of the screen, where the
     // full screen stage then sits exactly as the feed's does.
-    // A first visit keeps the reader at the welcome panel;
-    // later renders never move the page under the reader.
+    // A first visit keeps the reader at the welcome panel
+    // until they dismiss it, and the dismissal brings the
+    // stage up the same way (the Got it handler below, for a
+    // deck already rendered; the flag here, for one still
+    // loading). Later renders never move the page under the
+    // reader.
     if (!deckRevealDone) {
       deckRevealDone = true;
       var introSeen = true;
@@ -388,9 +416,15 @@
         introSeen =
           localStorage.getItem("side_intro_" + lane + "_seen") === "1";
       } catch (e) { /* storage unavailable: treat as a return visit */ }
-      if (introSeen) {
+      if (introSeen || introDismissedReveal) {
         requestAnimationFrame(function () {
-          if (wrap.isConnected) wrap.scrollIntoView({ block: "start" });
+          /* Scroll the CURRENT stage: a re-render landing
+           * before this frame replaces the wrap, and
+           * scrolling the detached one does nothing (the
+           * reveal was lost that way, Dec 2, 2026). */
+          if (stageWrap && stageWrap.isConnected) {
+            stageWrap.scrollIntoView({ block: "start" });
+          }
         });
       }
     }
@@ -574,6 +608,15 @@
         localStorage.setItem(key, "1");
       } catch (e) { /* ignore */ }
       if (panel.parentNode) panel.parentNode.removeChild(panel);
+      // Dismissing the panel is the reader saying they are
+      // here for the stories (Dec 2, 2026): bring the stage
+      // to the top of the screen, the way a return visit
+      // opens. If the deck has not rendered yet, the flag
+      // makes its first render do it.
+      introDismissedReveal = true;
+      if (stageWrap && stageWrap.isConnected) {
+        stageWrap.scrollIntoView({ block: "start" });
+      }
     });
     panel.appendChild(done);
     var anchor = main.querySelector(".side-cadence-row");
