@@ -1,0 +1,37 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { decide, hoursSinceSuccess, tick } from "./worker.js";
+
+const H = 3600 * 1000;
+const now = Date.parse("2026-12-04T12:00:00Z");
+const cfg = { minGapHours: 5, retryGapHours: 1, stuckHours: 3 };
+const run = (hAgo, conclusion = "success", status = "completed") => ({
+  created_at: new Date(now - hAgo * H).toISOString(), conclusion, status,
+});
+
+test("no runs: dispatch", () => assert.equal(decide([], now, cfg).dispatch, true));
+test("recent success: skip", () => assert.equal(decide([run(3)], now, cfg).dispatch, false));
+test("5h+ since success: dispatch", () => assert.equal(decide([run(5.2)], now, cfg).dispatch, true));
+test("in progress: wait", () => assert.equal(decide([run(0.5, null, "in_progress")], now, cfg).dispatch, false));
+test("stuck run: dispatch", () => assert.equal(decide([run(4, null, "in_progress")], now, cfg).dispatch, true));
+test("fresh failure: wait", () => assert.equal(decide([run(0.5, "failure")], now, cfg).dispatch, false));
+test("old failure: retry", () => assert.equal(decide([run(1.5, "failure")], now, cfg).dispatch, true));
+test("cancelled runs ignored", () => assert.equal(decide([run(0.1, "cancelled"), run(6)], now, cfg).dispatch, true));
+test("staleness uses last success", () => {
+  assert.equal(hoursSinceSuccess([run(1, "failure"), run(8)], now), 8);
+  assert.equal(hoursSinceSuccess([run(1, "failure")], now), Infinity);
+});
+
+test("tick dispatches and alerts when stale", async () => {
+  const calls = [];
+  globalThis.fetch = async (url, init = {}) => {
+    calls.push([init.method || "GET", String(url)]);
+    if (String(url).includes("/runs")) return new Response(JSON.stringify({ workflow_runs: [run(9)] }), { status: 200 });
+    if (String(url).includes("/dispatches")) return new Response(null, { status: 204 });
+    return new Response("ok", { status: 200 });
+  };
+  const r = await tick({ GITHUB_TOKEN: "t", ALERT_WEBHOOK: "https://hook.example/x" }, now);
+  assert.equal(r.dispatched, true);
+  assert.ok(calls.some(([m, u]) => m === "POST" && u.includes("/dispatches")));
+  assert.ok(calls.some(([, u]) => u === "https://hook.example/x"), "stale alert sent");
+});
