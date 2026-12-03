@@ -1,15 +1,10 @@
 {
  "id": "42a49d7f20a88a2c",
- "headline": "Software Updates Cause Brief Google Authenticator Outage on iOS and Critical HPE Flaws",
- "consensus_summary": "Google released a software update for its iOS Authenticator app that caused widespread crashing upon launch, temporarily locking users out of two-factor authentication codes before a patch was issued within half a day. Simultaneously, Hewlett Packard Enterprise disclosed and patched multiple critical security vulnerabilities, including hardcoded credentials in its Networking Central On-Premises management platform.",
- "summary_long": "Google released version 5.2.2 of its Authenticator app for iOS and iPadOS, which contained a bug that caused the application to crash immediately upon launch for numerous users. The glitch prevented affected individuals from accessing their two-factor authentication codes for roughly half a day until Google deployed a corrective update, version 5.2.3. Tech commentators noted that the incident highlighted the operational risks of relying on single-source software applications for critical account access. In a separate enterprise security development, Hewlett Packard Enterprise issued advisories and patches for twenty-one vulnerabilities in its Networking Central On-Premises management platform, which included maximum-severity hardcoded credential flaws.",
- "simple_summary": "A bad software update briefly broke an app people use to log into their accounts securely on iPhones, but the company fixed it later that day. At the same time, another company found and fixed several serious security flaws in its computer network management systems.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets focused on the consumer inconvenience of the Google app crash, while others emphasized broader enterprise security vulnerabilities."
-  }
- ],
+ "headline": "Software Updates Cause Brief Google Authenticator Outage on iOS and Critical Vulnerabilities in HPE Management Platforms",
+ "consensus_summary": "A software update for the Google Authenticator app on iOS temporarily prevented users from launching the application and accessing their two-factor authentication codes before a patch was released. Concurrently, Hewlett Packard Enterprise issued security advisories addressing multiple vulnerabilities, including critical hardcoded credential flaws, in its Networking Central On-Premises management platform.",
+ "summary_long": "Recent software releases introduced significant issues across two distinct enterprise and consumer platforms. Google deployed an update to its iOS Authenticator application that caused an immediate launch crash for numerous users, temporarily locking them out of their two-factor authentication codes until a subsequent patch restored functionality within hours. Separately, Hewlett Packard Enterprise published security advisories disclosing 21 vulnerabilities within its Networking Central On-Premises management platform, which included critical flaws involving hardcoded credentials. These incidents highlight ongoing vulnerabilities in software deployment and enterprise infrastructure management, prompting immediate patching and remediation efforts from both vendors.",
+ "simple_summary": "An update for a security app on iPhones briefly stopped working and locked people out of their accounts until a fix was released. At the same time, a technology company found and fixed serious security flaws in its networking software.",
+ "sources_differ": null,
  "scale": 2.0,
  "permanence": 2.0,
  "composite": 2.0,
