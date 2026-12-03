@@ -20,6 +20,19 @@
 // An outlet the panel has not rated shows nothing: no placeholder,
 // no guess, no inherited rating from a parent brand.
 //
+// Provisional ratings (owner ruling, 2026-12-03): a finding the
+// panel could not settle — OneSided, where only one rater could
+// rate the outlet, or Split, where the raters disagreed — is
+// published rather than held, and marked provisional everywhere
+// it shows: a yellow pill, the word Provisional beside the
+// label, and an explanation on the Why this rating page. A
+// provisional record carries status "provisional"; every settled
+// record (Agreed, Near, and the settled Apolitical findings)
+// carries status "settled" and renders exactly as before. A
+// Split record's position is the midpoint of the two raters'
+// calls, halves rounded toward Center; both calls stay in the
+// record's panel, and the breakdown page shows the spread.
+//
 // One rating sits off the scale entirely (owner ruling,
 // 2026-12-02): Apolitical. Where an outlet's own output is
 // overwhelmingly not about politics (weather, sports, community
@@ -75,6 +88,11 @@
         rating: rec.rating,
         position: rec.position,
         agreement: rec.agreement,
+        // The publication status (owner ruling, 2026-12-03):
+        // only an explicit "provisional" marks a record as
+        // provisional; anything else is a settled rating and
+        // renders exactly as it always has.
+        status: rec.status === "provisional" ? "provisional" : "settled",
       };
     });
     return { byName: byName };
@@ -135,7 +153,15 @@
   // step out to deep at four, and the ink flips to white once
   // the ground is deep enough that white reads better (contrast
   // at least 4.5:1 at every step).
-  function pillColors(position, rating) {
+  function pillColors(position, rating, status) {
+    // A provisional rating (owner ruling, 2026-12-03) is yellow
+    // wherever its pill shows, whatever its position: the yellow
+    // is the mark that the finding is not settled. The ink is
+    // the same dark navy the pale scale steps use, which reads
+    // on yellow well past the contrast floor.
+    if (status === "provisional") {
+      return { background: "#f2c230", color: "#1c2b3a" };
+    }
     if (rating === "Apolitical") {
       return { background: "#e2efe3", color: "#2f4d34" };
     }
@@ -232,9 +258,41 @@
   function sourceBiasLabel(entry) {
     // The rating word alone (iteration 21, owner ruling): the
     // panel's agreement state appears only on the Why this
-    // rating page, never on an article surface.
+    // rating page, never on an article surface. The one addition
+    // (owner ruling, 2026-12-03): a provisional rating carries
+    // the word Provisional beside its word, on every surface, so
+    // an unsettled finding never reads as a settled one.
     if (!entry) return null;
+    if (entry.status === "provisional") return entry.rating + " · Provisional";
     return entry.rating;
+  }
+
+  // What Provisional means, in plain words, for the surfaces
+  // that explain a rating (the Why this rating page and the
+  // rating pop up), in the same voice as the agreement notes.
+  // The two shapes are explained differently because they are
+  // different facts: one rater's call alone, or two calls that
+  // disagreed, with the midpoint shown.
+  function provisionalNote(agreement) {
+    if (agreement === "Split") {
+      return (
+        "Provisional rating: the panel's raters disagreed by two " +
+        "steps or more, so the panel has no settled position for " +
+        "this outlet. The position shown is the midpoint of their " +
+        "calls. It is published as provisional, marked in yellow, " +
+        "until a later round settles it."
+      );
+    }
+    if (agreement === "OneSided") {
+      return (
+        "Provisional rating: only one of the panel's raters was " +
+        "able to rate this outlet from the evidence available; " +
+        "the other could not. The position shown is that one " +
+        "rater's call. It is published as provisional, marked in " +
+        "yellow, until a fuller panel round settles it."
+      );
+    }
+    return "";
   }
 
   // The story's rated outlets, one per outlet, in the order the
@@ -436,6 +494,7 @@
       rating: data.rating,
       position: data.position,
       agreement: data.agreement,
+      status: data.status === "provisional" ? "provisional" : "settled",
       countryFrame:
         typeof data.country_frame === "string" && data.country_frame
           ? data.country_frame
@@ -478,6 +537,7 @@
         outlet: entry.outlet,
         rating: entry.rating,
         agreement: entry.agreement,
+        status: entry.status,
         url: breakdownUrl(entry.feedId),
       });
     });
@@ -504,6 +564,7 @@
     pillColors: pillColors,
     agreementPhrase: agreementPhrase,
     agreementNote: agreementNote,
+    provisionalNote: provisionalNote,
     apoliticalNote: apoliticalNote,
     sourceBiasLabel: sourceBiasLabel,
     ratedSources: ratedSources,

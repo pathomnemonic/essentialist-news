@@ -61,8 +61,16 @@
       var a = el("a", "bias-outlet-link");
       a.href = o.url;
       a.appendChild(el("span", "bias-outlet-name", o.outlet));
+      // A provisional rating (owner ruling, 2026-12-03) is
+      // marked in yellow and carries the word Provisional, in
+      // the list as on every other surface.
+      var provisional = o.status === "provisional";
       a.appendChild(
-        el("span", "bias-outlet-rating", o.rating)
+        el(
+          "span",
+          "bias-outlet-rating" + (provisional ? " provisional" : ""),
+          provisional ? o.rating + " · Provisional" : o.rating
+        )
       );
       li.appendChild(a);
       list.appendChild(li);
@@ -81,6 +89,13 @@
       el("span", "breakdown-outlet", view.outlet)
     );
     verdict.appendChild(document.createTextNode(" · " + view.rating));
+    // A provisional verdict (owner ruling, 2026-12-03) carries
+    // its yellow tag in the verdict line itself, with the plain
+    // language explanation under it (added below, with the
+    // agreement lines).
+    if (view.status === "provisional") {
+      verdict.appendChild(el("span", "provisional-tag", "Provisional"));
+    }
     host.appendChild(verdict);
     // The agreement, in plain words with its one line
     // explanation (iteration 21, owner ruling): this page is
@@ -101,6 +116,14 @@
       if (view.rating === "Apolitical") {
         host.appendChild(
           el("p", "breakdown-agreement-note", BL2.apoliticalNote())
+        );
+      }
+      // A provisional verdict (owner ruling, 2026-12-03)
+      // carries its explanation in the same place: what the
+      // mark means and why this finding is published unsettled.
+      if (view.status === "provisional") {
+        host.appendChild(
+          el("p", "breakdown-provisional", BL2.provisionalNote(view.agreement))
         );
       }
     }
@@ -221,6 +244,16 @@
             "full breakdown of how each rating was decided. Most " +
             "outlets are not rated yet; an unrated outlet shows " +
             "nothing, here or on its stories."
+        )
+      );
+      breakdownHost.appendChild(
+        el(
+          "p",
+          null,
+          "Ratings marked Provisional, shown in yellow, rest on " +
+            "one rater's call, or on raters who disagreed: they " +
+            "are published as provisional until a fuller panel " +
+            "round settles them."
         )
       );
       fetchJson(RATINGS_URL)

@@ -1653,6 +1653,51 @@ a.source-bias:hover {
 }
 .bias-outlet-rating { color: var(--muted); font-size: 0.9rem; }
 
+/* Provisional ratings (owner ruling, 2026-12-03): an unsettled
+ * finding is marked in yellow wherever it shows. The yellow is
+ * one fixed pair in both schemes — a bright yellow ground with
+ * the dark navy ink the pale scale steps use — because the mark
+ * has to read as the same mark everywhere, like the coverage
+ * bar's fixed segment colors. The pill's ground itself arrives
+ * inline from bias.js pillColors; these rules carry the word
+ * Provisional and the label surfaces. */
+.provisional-tag {
+  display: inline-block;
+  margin-left: 0.5rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  background: #f2c230;
+  color: #1c2b3a;
+  font-size: 0.72rem;
+  font-weight: 700;
+  vertical-align: middle;
+}
+.bias-pill.provisional {
+  box-shadow: inset 0 0 0 2px rgba(28, 43, 58, 0.35);
+}
+.source-bias.provisional {
+  background: #f2c230;
+  color: #1c2b3a;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  text-decoration-color: rgba(28, 43, 58, 0.45);
+}
+.bias-outlet-rating.provisional {
+  background: #f2c230;
+  color: #1c2b3a;
+  padding: 0.05rem 0.45rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.breakdown-provisional {
+  background: #f2c230;
+  color: #1c2b3a;
+  padding: 0.55rem 0.8rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
 /* Below the bar (iteration 15): a story the subject view's
  * reveal let in under the reader's bar reads quieter than the
  * stories that cleared it: the whole card steps back a little,
