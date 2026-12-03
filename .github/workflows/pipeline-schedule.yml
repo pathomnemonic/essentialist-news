@@ -10,6 +10,7 @@ name: pipeline-schedule
 # inside GitHub on each scheduled tick.
 
 on:
+  workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
 
