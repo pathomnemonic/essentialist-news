@@ -1129,6 +1129,75 @@
 
 
 
+  // --- Read state (Dec 2, 2026, owner refinement) -------------------
+  //
+  // Grey means READ, not merely passed: a story counts as read
+  // only on real engagement (the feed's dwell, expansion, and
+  // save signals in app.js). The read set is kept per edition,
+  // on this device only, as { edition, ids }: the edition is
+  // the feed's own generated_at stamp, and a stored set whose
+  // edition does not match the loaded feed belongs to an older
+  // edition and starts empty. The seen state's family is device
+  // only by the same ruling, and no account sync exists for
+  // per story marks of this kind (the account syncs the view
+  // and, for Pro, saved stories), so none is built here.
+  // Storage lives in app.js; this is only the parse and merge.
+
+  function parseReadState(raw) {
+    var empty = { edition: null, ids: [] };
+    if (!raw) return empty;
+    var data;
+    try {
+      data = JSON.parse(raw);
+    } catch (e) {
+      return empty;
+    }
+    if (!data || !Array.isArray(data.ids)) return empty;
+    return {
+      edition: typeof data.edition === "string" ? data.edition : null,
+      ids: mergeSeenIds(
+        data.ids.filter(function (id) {
+          return typeof id === "string";
+        }),
+        []
+      ),
+    };
+  }
+
+  // The read ids that belong to the loaded edition: the stored
+  // set when its edition stamp matches the feed's, else none.
+  function readIdsForEdition(readState, edition) {
+    if (!readState || !edition || readState.edition !== edition) return [];
+    return readState.ids.slice();
+  }
+
+  // The pipeline's schedule (the schedule workflow runs at 17
+  // minutes past every sixth hour UTC): the next such slot
+  // strictly after the given instant, as epoch milliseconds, or
+  // null when the instant does not parse. The bottom bar states
+  // this as the expected next update, derived from the last
+  // edition's own stamp.
+  function nextEditionSlot(iso) {
+    var t = Date.parse(iso);
+    if (!isFinite(t)) return null;
+    var d = new Date(t);
+    var dayStart = Date.UTC(
+      d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
+    var hours = [0, 6, 12, 18, 24];
+    for (var i = 0; i < hours.length; i++) {
+      var slot = dayStart + hours[i] * 3600000 + 17 * 60000;
+      if (slot > t) return slot;
+    }
+    return null;
+  }
+
+  // The Simple (plain language) view preference, kept on this
+  // device with the reader's other view state. Stored as the
+  // word "1" when on; anything else is off.
+  function parseSimpleMode(raw) {
+    return raw === "1";
+  }
+
   function formatCount(n) {
     return n.toLocaleString("en-US");
   }
@@ -1387,10 +1456,15 @@
     groupByDate: groupByDate,
     countWords: countWords,
     readingMinutes: readingMinutes,
+    idLookup: idLookup,
     partitionBySeen: partitionBySeen,
     allSeen: allSeen,
     mergeSeenIds: mergeSeenIds,
     parseSeenState: parseSeenState,
+    parseReadState: parseReadState,
+    readIdsForEdition: readIdsForEdition,
+    nextEditionSlot: nextEditionSlot,
+    parseSimpleMode: parseSimpleMode,
     isFirstVisit: isFirstVisit,
     restoreView: restoreView,
     initialDigestDomains: initialDigestDomains,

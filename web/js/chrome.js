@@ -307,9 +307,13 @@
       document.body.appendChild(bottom);
     }
 
-    // The feed's own controls, in their standing order.
+    // The feed's own controls, in their standing order. The
+    // update times and the Simple toggle (Dec 2, 2026) ride
+    // with them, so they land in whichever bar the layout
+    // gives the feed's controls, beside the view toggle.
     var feedControls = [];
-    ["view-reset", "deck-counter", "view-toggle-btn"].forEach(function (id) {
+    ["view-reset", "deck-counter", "view-toggle-btn", "feed-times",
+     "simple-toggle"].forEach(function (id) {
       var node = document.getElementById(id);
       if (node) feedControls.push(node);
     });

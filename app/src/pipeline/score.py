@@ -162,6 +162,7 @@ Return ONLY a JSON object with exactly these keys:
   "headline": "neutral headline for the event, in your own words",
   "consensus_summary": "one paragraph of established facts, in your own words, no copied sentences",
   "summary_long": "the extended telling of the same event, several sentences, in your own words: the consensus facts first and in full, then the background a reader needs to understand why it happened and what it changes, noting briefly where sources differ when it matters. No copied sentences. This is the version for a reader who wants the story without opening the article.",
+  "simple_summary": "the same established facts in plain language a ten year old could follow: short sentences, common words, no jargon and no unexplained terms, two or three sentences, in your own words, no copied sentences",
   "sources_differ": [{{"type": <one of: {', '.join(config.DIFFER_TYPES)}>, "text": "one short sentence"}}] or null if the outlets agree. Type each difference: fact = the outlets report different facts or figures; framing = same facts, different emphasis or lead; interpretation = different explanations of cause or meaning; forecast = different predictions of what happens next. At most one entry per type.
   "scale": <number, half-point steps>,
   "permanence": <number, half-point steps>,
@@ -244,6 +245,7 @@ Return ONLY a JSON object {{"results": [...]}} whose results array holds exactly
   "headline": "neutral headline for the event, in your own words",
   "consensus_summary": "one paragraph of established facts, in your own words, no copied sentences",
   "summary_long": "the extended telling of the same event, several sentences, in your own words: the consensus facts first and in full, then the background a reader needs to understand why it happened and what it changes, noting briefly where sources differ when it matters. No copied sentences. This is the version for a reader who wants the story without opening the article.",
+  "simple_summary": "the same established facts in plain language a ten year old could follow: short sentences, common words, no jargon and no unexplained terms, two or three sentences, in your own words, no copied sentences",
   "sources_differ": [{{"type": <one of: {', '.join(config.DIFFER_TYPES)}>, "text": "one short sentence"}}] or null if the outlets agree. Type each difference: fact = the outlets report different facts or figures; framing = same facts, different emphasis or lead; interpretation = different explanations of cause or meaning; forecast = different predictions of what happens next. At most one entry per type.
   "scale": <number, half-point steps>,
   "permanence": <number, half-point steps>,
@@ -541,6 +543,7 @@ def extractive_result(cluster: Cluster, extracted_text: str | None) -> dict:
         "headline": rep.title,
         "consensus_summary": first_sentence(source_text),
         "summary_long": opening_sentences(source_text),
+        "simple_summary": first_sentence(source_text),
         "sources_differ": None,
         "scale": snapped,
         "permanence": snapped,

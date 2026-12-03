@@ -39,6 +39,20 @@
     // (the bar, a domain, the timeframe, the subject) closes the
     // reveal back to the reader's own bar.
     revealLevels: 0,
+    // The end of deck read review (Dec 2, 2026): while on, the
+    // view shows only the stories the reader has read that meet
+    // their bar, in their grey read state. Session state like
+    // the reveal: changing any filter or the subject closes it.
+    readReview: false,
+    // Simple mode (Dec 2, 2026): the plain language version of
+    // each story on the face, when the feed carries one. A view
+    // preference like the mode, kept on this device; restored
+    // at load below, beside the reading view state.
+    simpleMode: false,
+    // The loaded feed's own stamp (its generated_at), resolved
+    // when the feed lands: the read set's edition, and the
+    // bottom bar's update times both key off it.
+    edition: null,
     // The reader's order (iteration 13): one of the Filters
     // sort values, restored and stored with the rest of the view.
     sort: "significance-desc",
@@ -150,6 +164,124 @@
     noteRead(id);
   }
 
+  // --- Read state (Dec 2, 2026, owner refinement) -------------------
+  //
+  // Grey means READ, not merely passed, and it survives a
+  // refresh. A story counts as read only on real engagement,
+  // through exactly three signals:
+  //   1. Dwell: the story stayed the active card (the deck's
+  //      current card, or a list card at least 60 percent on
+  //      screen) for READ_DWELL_MS without interruption.
+  //   2. Opening: the reader expanded the story, in either view.
+  //   3. Saving: the reader saved the story.
+  // A fast swipe through reaches none of them: the dwell timer
+  // is cancelled the moment the card stops being active, so a
+  // card that was only passed stays unread, ungreyed, and back
+  // in the unread flow on the next load.
+  //
+  // The set is kept per edition on this device only, as
+  // { edition, ids } under its own key (shape owned by
+  // Filters.parseReadState): the edition is the feed's
+  // generated_at stamp, resolved when the feed lands, and a
+  // new edition starts a new set. Device only, deliberately:
+  // the seen state's family is device only, and the account
+  // sync that exists covers the view (and, for Pro, saved
+  // stories), never per story marks of this kind, so no new
+  // sync system is built for it.
+  var READ_KEY = "feed_read_state";
+  var READ_DWELL_MS = 2500;
+  var readIds = [];
+  var readIdSet = {};
+  var deckDwellTimer = null;
+  var listDwellTimers = {};
+
+  function loadReadState() {
+    try {
+      return F.parseReadState(localStorage.getItem(READ_KEY));
+    } catch (e) {
+      return F.parseReadState(null);
+    }
+  }
+
+  function saveReadState() {
+    try {
+      localStorage.setItem(
+        READ_KEY,
+        JSON.stringify({ edition: state.edition || null, ids: readIds })
+      );
+    } catch (e) {
+      /* storage unavailable; read still paints for this session */
+    }
+  }
+
+  // Called when the feed lands: the stored set belongs to the
+  // loaded edition or to none.
+  function resolveReadState(edition) {
+    state.edition = edition || null;
+    var stored = loadReadState();
+    readIds = F.readIdsForEdition(stored, edition);
+    readIdSet = F.idLookup(readIds);
+    if (stored.edition !== (edition || null)) saveReadState();
+  }
+
+  function markRead(id) {
+    if (!id || readIdSet[id]) return;
+    readIds = F.mergeSeenIds(readIds, [id]);
+    readIdSet = F.idLookup(readIds);
+    saveReadState();
+    // The grey lands live, on every rendered copy of the story.
+    var nodes = document.querySelectorAll("#feed-list .card");
+    for (var i = 0; i < nodes.length; i++) {
+      if (nodes[i].getAttribute("data-event-id") === id) {
+        C.applyRead(nodes[i]);
+      }
+    }
+  }
+
+  function isRead(id) {
+    return !!readIdSet[id];
+  }
+
+  // The deck's dwell: armed for the card on screen, cancelled
+  // by any render (the deck rebuilds on every move), so only a
+  // card that stays active the whole threshold counts.
+  function armDeckDwell(id) {
+    clearDeckDwell();
+    if (!id || readIdSet[id]) return;
+    deckDwellTimer = setTimeout(function () {
+      deckDwellTimer = null;
+      markRead(id);
+    }, READ_DWELL_MS);
+  }
+
+  function clearDeckDwell() {
+    if (deckDwellTimer) {
+      clearTimeout(deckDwellTimer);
+      deckDwellTimer = null;
+    }
+  }
+
+  // The list's dwell: one timer per card, armed while a real
+  // share of the card is on screen, cancelled when it leaves.
+  function armListDwell(id) {
+    if (!id || readIdSet[id] || listDwellTimers[id]) return;
+    listDwellTimers[id] = setTimeout(function () {
+      delete listDwellTimers[id];
+      markRead(id);
+    }, READ_DWELL_MS);
+  }
+
+  function disarmListDwell(id) {
+    if (listDwellTimers[id]) {
+      clearTimeout(listDwellTimers[id]);
+      delete listDwellTimers[id];
+    }
+  }
+
+  function clearListDwell() {
+    Object.keys(listDwellTimers).forEach(disarmListDwell);
+  }
+
   // Personalization (iteration 21, gap G9): the reader's settings
   // object, parsed by personalize.js from its device store. The
   // feed applies it only for Pro readers (the roadmap's basis);
@@ -205,6 +337,27 @@
   var VIEW_KEY = "feed_view_state";
   var viewState = loadViewState();
   state.viewMode = viewState.mode;
+  // The Simple preference rides its own key (the view state's
+  // shape is pinned by its parser and its tests), restored the
+  // same way: a stored choice is the reader's and stands.
+  var SIMPLE_KEY = "feed_simple_mode";
+  state.simpleMode = loadSimpleMode();
+
+  function loadSimpleMode() {
+    try {
+      return F.parseSimpleMode(localStorage.getItem(SIMPLE_KEY));
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function saveSimpleMode() {
+    try {
+      localStorage.setItem(SIMPLE_KEY, state.simpleMode ? "1" : "0");
+    } catch (e) {
+      /* storage unavailable; the mode holds for this session */
+    }
+  }
   var pendingCardId = viewState.eventId;
   // A story named by a share or push link (#story=), resolved
   // once the feed lands: the deck opens on it, and render()
@@ -364,6 +517,10 @@
     }
     storeSavedStories();
     if (node) C.setSavedState(node, isSaved(ev.id));
+    // Saving is engagement (Dec 2, 2026): a saved story counts
+    // as read, and takes the grey at once. Letting it go again
+    // does not unread it; the reader plainly read it.
+    if (outcome === "saved") markRead(ev.id);
     return outcome;
   }
 
@@ -538,6 +695,7 @@
         }
         state.domains = F.toggleDomain(state.domains, domain);
         state.revealLevels = 0;
+        state.readReview = false;
         state.subjectReveal = false;
         chip.setAttribute(
           "aria-pressed",
@@ -555,6 +713,7 @@
     slider.addEventListener("input", function () {
       state.minScore = parseFloat(slider.value);
       state.revealLevels = 0;
+      state.readReview = false;
         state.subjectReveal = false;
       out.textContent = state.minScore.toFixed(1);
       render();
@@ -637,6 +796,7 @@
           var was = state.timeframe;
           state.timeframe = radio.value;
           state.revealLevels = 0;
+          state.readReview = false;
         state.subjectReveal = false;
           // All time (iteration 12, owner ruling 2026-11-30):
           // choosing it moves the bar to 8.0 as a starting
@@ -661,6 +821,7 @@
       radio.addEventListener("change", function () {
         state.sort = radio.value;
         state.revealLevels = 0;
+        state.readReview = false;
         state.subjectReveal = false;
         state.cardIndex = 0;
         render();
@@ -799,6 +960,21 @@
   // the window's volume, articles read and stories scored, the
   // read count the status line no longer mixes into its own
   // comparison. It arrives built (or null) from render.
+  // The read review's population (Dec 2, 2026): the stories
+  // the reader has read that meet their own bar, the saved bar
+  // through the same floor logic the feed itself uses, never
+  // the reveal's lowered floor, and never a dismissed story.
+  function readAtBarEvents() {
+    var criteria = currentCriteria();
+    return state.events.filter(function (ev) {
+      return (
+        dismissedIds.indexOf(ev.id) === -1 &&
+        readIdSet[ev.id] &&
+        ev.composite >= F.floorForEvent(criteria, ev)
+      );
+    });
+  }
+
   function completionBlock(belowCount, viewCriteria, volumeLine) {
     var wrap = C.el("div", "completion-state");
     wrap.appendChild(
@@ -833,6 +1009,38 @@
       wrap.appendChild(
         C.el("p", "completion-line completion-volume", volumeLine)
       );
+    }
+    // The end of deck read option (Dec 2, 2026, owner ruling):
+    // reopen what you already read that meets your bar, in its
+    // grey read state. In the review itself the same place
+    // offers the way back to the full feed. The band reveal
+    // below is untouched either way.
+    var reviewWrap = C.el("div", "reveal-block");
+    var reviewBtn;
+    if (state.readReview) {
+      reviewBtn = C.el("button", "reveal-button", "Back to the full feed");
+      reviewBtn.type = "button";
+      reviewBtn.addEventListener("click", function () {
+        state.readReview = false;
+        state.cardIndex = 0;
+        render();
+      });
+      reviewWrap.appendChild(reviewBtn);
+      wrap.appendChild(reviewWrap);
+    } else if (readAtBarEvents().length > 0) {
+      reviewBtn = C.el(
+        "button",
+        "reveal-button",
+        "See articles you already read that meet your bar"
+      );
+      reviewBtn.type = "button";
+      reviewBtn.addEventListener("click", function () {
+        state.readReview = true;
+        state.cardIndex = 0;
+        render();
+      });
+      reviewWrap.appendChild(reviewBtn);
+      wrap.appendChild(reviewWrap);
     }
     var reveal = revealBlock(viewCriteria);
     if (reveal) wrap.appendChild(reveal);
@@ -991,17 +1199,25 @@
   }
 
   // A card counts as seen when a real share of it has been on screen.
-  // Seen no longer removes or moves anything (iteration 11): the
-  // card takes the muted treatment in its place, as it is passed.
-  // Without IntersectionObserver, fall back to counting rendered cards
-  // as seen so the completion state still works.
+  // Seen no longer removes or moves anything (iteration 11), and
+  // since Dec 2, 2026 it no longer paints anything either: grey
+  // means READ, and read is the engagement state above (dwell,
+  // opening, saving), never a card merely scrolled past. Seen
+  // stays what it always was underneath: the new and earlier
+  // split, and the completion state at the end of the feed.
+  // The same observer carries the list's dwell signal: a card
+  // at least 60 percent on screen arms its read timer, and
+  // leaving the screen cancels it, so a fast scroll through
+  // marks nothing read. Without IntersectionObserver, fall back
+  // to counting rendered cards as seen so the completion state
+  // still works; read then rests on opening and saving alone.
   function watchCards(cards, visible) {
     if (seenObserver) seenObserver.disconnect();
     seenObserver = null;
+    clearListDwell();
     if (!("IntersectionObserver" in window)) {
       cards.forEach(function (node) {
         markSeen(node.getAttribute("data-event-id"));
-        C.applySeen(node);
       });
       refreshCompletion(visible);
       return;
@@ -1009,14 +1225,14 @@
     seenObserver = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          markSeen(entry.target.getAttribute("data-event-id"));
-          C.applySeen(entry.target);
-          seenObserver.unobserve(entry.target);
+          var id = entry.target.getAttribute("data-event-id");
+          if (entry.isIntersecting) markSeen(id);
+          if (entry.intersectionRatio >= 0.6) armListDwell(id);
+          else disarmListDwell(id);
         });
         refreshCompletion(visible);
       },
-      { threshold: 0.2 }
+      { threshold: [0.2, 0.6] }
     );
     cards.forEach(function (node) {
       seenObserver.observe(node);
@@ -1137,6 +1353,10 @@
     if (open) {
       if (openCard && openCard !== node) C.setCardExpanded(openCard, false);
       openCard = node;
+      // Opening a story is engagement (Dec 2, 2026): the story
+      // counts as read from the moment it opens.
+      var id = node.getAttribute && node.getAttribute("data-event-id");
+      if (id) markRead(id);
     } else if (openCard === node) {
       openCard = null;
     }
@@ -1198,6 +1418,7 @@
     state.poolView = null;
     state.poolReturn = null;
     state.revealLevels = 0;
+    state.readReview = false;
     state.subjectReveal = false;
     state.cardIndex = 0;
     if (entering && !(opts && opts.viaLink) && !suppressHistory) {
@@ -1217,6 +1438,7 @@
     state.poolView = null;
     state.poolReturn = null;
     state.revealLevels = 0;
+    state.readReview = false;
     state.subjectReveal = false;
     state.cardIndex = 0;
     // A subject arrived by link (the Scoring page) should not
@@ -1250,9 +1472,46 @@
   }
 
 
+  // The Simple control (Dec 2, 2026, owner ruling): one toggle
+  // button in the bottom bar, in the bar's own icon style. It
+  // shows where the reader is: a crayon in simple mode, a pen
+  // in normal mode. The mode itself is a view preference like
+  // the reading mode, kept on this device, and it changes only
+  // the article text on the face: never a score, a rating, or
+  // the bar. The larger simple text rides a data attribute on
+  // the root, set here and at first paint in index.html.
+  function updateSimpleControl() {
+    if (state.simpleMode) {
+      document.documentElement.setAttribute("data-simple", "1");
+    } else {
+      document.documentElement.removeAttribute("data-simple");
+    }
+    var btn = document.getElementById("simple-toggle");
+    if (!btn) return;
+    btn.setAttribute("aria-pressed", state.simpleMode ? "true" : "false");
+    btn.setAttribute(
+      "aria-label",
+      state.simpleMode ? "Simple version on" : "Simple version"
+    );
+    btn.title = state.simpleMode ? "Simple on" : "Simple";
+    var crayon = btn.querySelector(".icon-crayon");
+    var pen = btn.querySelector(".icon-pen");
+    if (crayon) crayon.hidden = !state.simpleMode;
+    if (pen) pen.hidden = state.simpleMode;
+  }
+
+  function setSimpleMode(on) {
+    if (state.simpleMode === on) return;
+    state.simpleMode = on;
+    saveSimpleMode();
+    updateSimpleControl();
+    render();
+  }
+
   function setViewMode(mode) {
     if (state.viewMode === mode) return;
     state.viewMode = mode;
+    state.readReview = false;
     saveViewState();
     render();
     window.scrollTo(0, 0);
@@ -1531,6 +1790,41 @@
       done.hidden = false;
       endCard.appendChild(done);
       markDeckEntry(endCard);
+      // The caught up card is not a dead end (Dec 2, 2026,
+      // owner ruling): swiping back from it returns to the
+      // last card, the same backward navigation the deck
+      // offers everywhere. It rides the deck's own gesture
+      // layer as a card that is always "expanded": sideways
+      // swipes page, vertical drags only scroll its content,
+      // and nothing can dismiss it. Forward is the deck's end
+      // and answers with the boundary message; the wheel
+      // scrolling back steps back too, one card per gesture.
+      C.attachDeckGestures(endCard, {
+        isExpanded: function () {
+          return true;
+        },
+        onNav: function (dir) {
+          goCard(dir);
+        },
+        atBoundary: function (dir) {
+          return dir > 0 ? true : state.cardIndex <= 0;
+        },
+        onBoundary: function (dir) {
+          showDeckBoundary(
+            dir < 0
+              ? "You've reached the first card"
+              : "You've reached the end of the deck"
+          );
+        },
+      });
+      var endWheelAt = 0;
+      endCard.addEventListener("wheel", function (e) {
+        if (e.deltaY >= -2) return;
+        var now = Date.now();
+        if (now - endWheelAt < 350) return;
+        endWheelAt = now;
+        goCard(-1);
+      });
       wrap.appendChild(endCard);
       list.appendChild(wrap);
       fitStage(wrap);
@@ -1547,6 +1841,8 @@
       arcStatus: arc ? arc.status : null,
       now: state.now,
       biasIndex: state.biasIndex,
+      read: isRead(ev.id),
+      simple: state.simpleMode,
       belowBar: !!belowIdSet[ev.id],
       onSubjectClick: setSubject,
       onToggleExpand: function (cardNode, open) {
@@ -1608,13 +1904,25 @@
         dismissStory(ev);
       },
       onToggleExpand: function () {
+            // Opening the story from the gesture layer is the
+            // reader's own expansion (Dec 2, 2026): it counts
+            // as read. The same call closing an open card, and
+            // the fit's automatic opening of a card that fits,
+            // never reach this handler as an opening: the fit
+            // calls the card's own toggle, not the gesture's.
+            var opening = !deckExpanded;
             if (node._toggleExpand) node._toggleExpand();
+            if (opening && deckExpanded) markRead(ev.id);
       },
     });
-    // The story on the screen counts as read, for the list's
-    // muted treatment and for the completion state; the deck
-    // itself never grays the story being read.
+    // The story on the screen counts as seen, for the new and
+    // earlier split and the completion state. Seen paints
+    // nothing since Dec 2, 2026: the grey is read's, and read
+    // is armed as a dwell for the card now on screen, so a
+    // card the reader stays on turns grey here, and a card
+    // swiped past quickly never does.
     markSeen(ev.id);
+    armDeckDwell(ev.id);
 
     fitStage(wrap);
 
@@ -1659,18 +1967,23 @@
 
 
   function restoreTopMeta() {
-    var statusRowEl = document.querySelector(".status-row");
-    if (statusRowEl) statusRowEl.hidden = false;
+    // The top of the feed opens straight into the stories
+    // (Dec 2, 2026, owner ruling): the status line, the funnel
+    // line, and the Updated line no longer stand above the
+    // feed in either view. Their text is still computed on
+    // every render and mirrored into the information sheet by
+    // syncFeedInfo, which is where those stats live now; the
+    // update times themselves ride the bottom bar. So this
+    // still brings the elements home before the list rebuilds
+    // (nothing can strand them inside it), and it keeps them
+    // hidden, in list view exactly as in card view.
     syncFeedInfo();
     var row = document.querySelector(".status-row");
     var status = document.getElementById("feed-status");
     var funnel = document.getElementById("feed-funnel");
     var updated = document.getElementById("feed-updated");
-    // The Updated line comes back with the row (Dec 2): card
-    // view hides it, and nothing here used to unhide it, so a
-    // reader who had visited card view never saw it in list
-    // view again, where iteration 23 keeps it.
-    if (updated) updated.hidden = false;
+    if (row) row.hidden = true;
+    if (updated) updated.hidden = true;
     if (row && status) row.appendChild(status);
     if (row && funnel) row.appendChild(funnel);
     var main = document.getElementById("main");
@@ -1729,6 +2042,40 @@
     if (window.EssentialistShare) window.EssentialistShare.shareStory(ev);
   }
 
+  // The bottom bar's update times (Dec 2, 2026, owner ruling):
+  // when this edition was made, and when the next is expected,
+  // in the reader's own local time, small, on the bar itself.
+  // The last update is the feed's own edition stamp, the data
+  // the app already loads. The next is the pipeline's schedule
+  // read off that stamp: the schedule runs at 17 minutes past
+  // every sixth hour UTC, and the next such slot after the
+  // edition is the expectation (Filters.nextEditionSlot owns
+  // the math). "About", because a schedule is a plan, not a
+  // promise, and GitHub's scheduler is the plan's keeper.
+  function formatClockTime(date) {
+    return date.toLocaleTimeString([], {
+      hour: "numeric",
+      minute: "2-digit",
+    });
+  }
+
+  function updateFeedTimes(feed) {
+    var wrap = document.getElementById("feed-times");
+    if (!wrap || !feed || !feed.generated_at) return;
+    var made = new Date(feed.generated_at);
+    if (!isFinite(made)) return;
+    var upEl = document.getElementById("feed-times-updated");
+    var nextEl = document.getElementById("feed-times-next");
+    if (upEl) upEl.textContent = "Updated " + formatClockTime(made);
+    var slot = F.nextEditionSlot(feed.generated_at);
+    if (nextEl) {
+      nextEl.textContent = slot
+        ? "Next about " + formatClockTime(new Date(slot))
+        : "";
+    }
+    wrap.hidden = false;
+  }
+
   // The deck's edges answer back (iteration 23): the message
   // itself lives in cards.js, shared by every deck in the app.
   function showDeckBoundary(message) {
@@ -1758,6 +2105,10 @@
   }
 
   function render() {
+    // A rebuild restarts every dwell: the card on screen after
+    // the render arms its own timer (renderCardView, watchCards).
+    clearDeckDwell();
+    clearListDwell();
     // The status elements live in the controls row in list view
     // and at the deck's bottom in card view; bring them home
     // before the list is rebuilt, so clearing the list can never
@@ -1934,6 +2285,19 @@
       F.windowStoryTotal(pool, viewCriteria),
       F.scoredInScope(pool, viewCriteria)
     );
+    // The read review (Dec 2, 2026): while it is on, the view
+    // is only what the reader already read that meets their
+    // bar, computed with the same floor logic as the feed.
+    // Every count above still describes the reader's own view;
+    // the review is a reading of it, not a new filter.
+    if (state.readReview) {
+      displayVisible = displayVisible.filter(function (ev) {
+        return (
+          readIdSet[ev.id] &&
+          ev.composite >= F.floorForEvent(criteria, ev)
+        );
+      });
+    }
     lastVisible = displayVisible;
     openCard = null;
     // The view on screen is the view that gets kept: saving here,
@@ -2058,7 +2422,11 @@
         // The card's relative time is judged against the frozen
         // briefing clock, like everything else in the view.
         now: state.now,
-        seen: sessionSeenIds.indexOf(ev.id) !== -1,
+        // Grey is read's now (Dec 2, 2026): a card the reader
+        // engaged with carries the muted treatment; a card
+        // merely passed in an earlier session does not.
+        read: isRead(ev.id),
+        simple: state.simpleMode,
         biasIndex: state.biasIndex,
         belowBar: !!belowIdSet[ev.id],
         onSubjectClick: setSubject,
@@ -2338,6 +2706,15 @@
         setViewMode(state.viewMode === "cards" ? "list" : "cards");
       });
     updateViewControl();
+    // The Simple toggle (Dec 2, 2026): the bottom bar's plain
+    // language switch, restored before the feed lands so the
+    // first cards already read the reader's way.
+    var simpleToggle = document.getElementById("simple-toggle");
+    if (simpleToggle)
+      simpleToggle.addEventListener("click", function () {
+        setSimpleMode(!state.simpleMode);
+      });
+    updateSimpleControl();
     // Reset (iteration 21, owner ruling; iteration 22 moves it
     // to the bottom bar as an icon, a circular arrow):
     // It returns the current view to the defaults: the default
@@ -2363,6 +2740,7 @@
         state.sort = defaults.sort;
         state.bias = "any";
         state.revealLevels = 0;
+        state.readReview = false;
         state.subjectReveal = false;
         state.cardIndex = 0;
         if (state.subject) state.subject = null;
@@ -2508,16 +2886,23 @@
         (feed.story_arcs || []).forEach(function (arc) {
           state.arcs[arc.id] = arc;
         });
+        // The read set resolves against this edition before
+        // anything renders (Dec 2, 2026): a stored set from an
+        // older edition starts empty, this edition's stands.
+        resolveReadState(feed.generated_at);
         // The one quiet line the opening keeps about the run
         // (iteration 13, owner ruling): how long ago the feed
         // was made, in the same relative voice as the cards'
-        // own timestamps. No counts, no stamp, no labels.
+        // own timestamps. No counts, no stamp, no labels. Its
+        // text now feeds the information sheet alone (Dec 2,
+        // 2026: the top of the feed carries none of these
+        // lines); the bar's own times are set just below.
         var updated = document.getElementById("feed-updated");
         if (updated && feed.generated_at) {
           updated.textContent =
             "Updated " + C.formatRelative(feed.generated_at, Date.now());
-          updated.hidden = false;
         }
+        updateFeedTimes(feed);
         render();
         loadSideEvents();
       })

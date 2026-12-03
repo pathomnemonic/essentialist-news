@@ -27,6 +27,10 @@ CHECKS = [
            "filter-close", "filter-backdrop", 'name="sort"',
            "Everything so far",
            "view-reset", "view-toggle-btn", "bottom-bar", "deck-counter", "feed-funnel", "subject-bar",
+           # The bottom bar's update times and the Simple
+           # toggle (Dec 2, 2026).
+           "feed-times", "feed-times-updated", "feed-times-next",
+           "simple-toggle", "icon-crayon", "icon-pen",
            "data-menu-toggle", "site-menu", "dismiss-bar",
            'value="all"', "saved.html", "digest.html", "js/intro.js",
            "pro-subfilters", "account.html", 'data-pro-gate="domains"',
@@ -261,7 +265,7 @@ CHECKS = [
                                # the shared bar wiring (Dec 1).
                                "side_intro_", "updateSideViewControl",
                                "renderList"]),
-    ("/sw.js", ["shell-v40", "no-cache"]),
+    ("/sw.js", ["shell-v41", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

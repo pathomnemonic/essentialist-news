@@ -52,6 +52,15 @@ def validate_result(obj) -> dict:
         raise ContractError("consensus_summary must be a non-empty string")
     if not isinstance(obj["summary_long"], str) or not obj["summary_long"].strip():
         raise ContractError("summary_long must be a non-empty string")
+    # simple_summary (Dec 2, 2026) rides the same scoring pass
+    # as the other summaries, at no added cost: the prompt asks
+    # for it beside them. It stays optional in the contract so
+    # a result written before it existed still validates; when
+    # present it must be real text. The web falls back to the
+    # consensus summary for any event that lacks it.
+    if "simple_summary" in obj and obj["simple_summary"] is not None:
+        if not isinstance(obj["simple_summary"], str) or not obj["simple_summary"].strip():
+            raise ContractError("simple_summary must be a non-empty string when present")
     differ = obj["sources_differ"]
     if differ is not None:
         # The differ note is a list of typed entries, never a bare string:
@@ -466,6 +475,7 @@ class FakeProvider:
                 "headline": rep.title,
                 "consensus_summary": first_sentence(text),
                 "summary_long": opening_sentences(text),
+                "simple_summary": first_sentence(text),
                 "sources_differ": _fake_differences(cluster),
                 "scale": scale,
                 "permanence": permanence,

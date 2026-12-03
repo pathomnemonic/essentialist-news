@@ -854,6 +854,34 @@
     }
   }
 
+  // The read treatment (Dec 2, 2026, owner refinement): grey
+  // means READ, not merely passed. A story the reader actually
+  // engaged with (the feed's dwell, expansion, and save signals)
+  // takes the same muted treatment the seen class carries, under
+  // its own class, so the two states never blur: seen is the
+  // feed's bookkeeping, read is the reader's engagement, and
+  // only read paints. Building a card with opts.read lands in
+  // exactly this state.
+  function applyRead(node) {
+    if (!node) return;
+    if ((" " + (node.className || "") + " ").indexOf(" card-read ") === -1) {
+      node.className = ((node.className || "") + " card-read").trim();
+    }
+  }
+
+  function findAllByClass(node, cls, out) {
+    out = out || [];
+    if (!node) return out;
+    if ((" " + (node.className || "") + " ").indexOf(" " + cls + " ") !== -1) {
+      out.push(node);
+    }
+    var kids = node.children || [];
+    for (var i = 0; i < kids.length; i++) {
+      findAllByClass(kids[i], cls, out);
+    }
+    return out;
+  }
+
   // The card's actions (iteration 12; moved in iteration 13,
   // owner ruling): the non touch equivalents of the swipe model.
   // They live in the expanded set now, never on the face: the
@@ -905,20 +933,87 @@
     return row;
   }
 
+  // The face's quick actions (Dec 2, 2026, owner ruling): on a
+  // stage card, Share and Save stand on the card itself, always
+  // visible with no scrolling and no expansion. The owner
+  // accepts that this breaks the one top line rule on purpose:
+  // the two tools a reader reaches for mid story do not hide
+  // behind the expansion. They are icon buttons in the app's
+  // icon style, they run the same handlers the expansion's text
+  // actions run (the share behavior and the save toggle), and
+  // the double tap save keeps working beside them; the button
+  // is an addition, not a replacement. The list form keeps its
+  // actions in the expansion, as before.
+  var QUICK_SHARE_SVG =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ' +
+    'aria-hidden="true"><circle cx="6" cy="12" r="2.6"/>' +
+    '<circle cx="17.5" cy="5.5" r="2.6"/>' +
+    '<circle cx="17.5" cy="18.5" r="2.6"/>' +
+    '<path d="M8.3 10.8l6.9-4M8.3 13.2l6.9 4"/></svg>';
+  var QUICK_SAVE_SVG =
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" ' +
+    'stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ' +
+    'aria-hidden="true"><path d="M6.5 4h11v16l-5.5-4-5.5 4z"/></svg>';
+
+  function quickActionsRow(ev, opts) {
+    var row = el("div", "card-quick");
+    if (opts.onShare) {
+      var share = el("button", "card-quick-btn card-quick-share");
+      share.type = "button";
+      share.setAttribute("aria-label", "Share this story");
+      share.title = "Share";
+      share.innerHTML = QUICK_SHARE_SVG;
+      share.addEventListener("click", function (e) {
+        e.stopPropagation();
+        opts.onShare(ev);
+      });
+      row.appendChild(share);
+    }
+    if (opts.onSave) {
+      var save = el("button", "card-quick-btn card-quick-save");
+      save.type = "button";
+      save.setAttribute("aria-pressed", opts.saved ? "true" : "false");
+      save.setAttribute(
+        "aria-label",
+        opts.saved ? "Remove from saved" : "Save for later"
+      );
+      save.title = opts.saved ? "Saved" : "Save";
+      save.innerHTML = QUICK_SAVE_SVG;
+      save.addEventListener("click", function (e) {
+        e.stopPropagation();
+        opts.onSave(ev);
+      });
+      row.appendChild(save);
+    }
+    return row;
+  }
+
   // Bring a rendered card's save control in line with the store,
   // in place, the way applySeen brings the seen treatment: the
   // feed calls this when a swipe or a button changes the state,
   // so the card never has to rebuild to say it is saved.
   function setSavedState(node, saved) {
     if (!node) return;
-    var btn = findByClass(node, "card-action-save");
-    if (!btn) return;
-    btn.textContent = saved ? "Saved" : "Save";
-    btn.setAttribute("aria-pressed", saved ? "true" : "false");
-    btn.setAttribute(
-      "aria-label",
-      saved ? "Remove from saved" : "Save for later"
-    );
+    // Every save control on the card follows the store: the
+    // expansion's text button and, on a stage card, the face's
+    // quick save button (Dec 2, 2026), which carries the state
+    // in its pressed state and its filled bookmark alone.
+    findAllByClass(node, "card-action-save").forEach(function (btn) {
+      btn.textContent = saved ? "Saved" : "Save";
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      btn.setAttribute(
+        "aria-label",
+        saved ? "Remove from saved" : "Save for later"
+      );
+    });
+    findAllByClass(node, "card-quick-save").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", saved ? "true" : "false");
+      btn.setAttribute(
+        "aria-label",
+        saved ? "Remove from saved" : "Save for later"
+      );
+    });
   }
 
   // The swipe model (iteration 12; the motion itself reworked in
@@ -1361,6 +1456,34 @@
     var samples = []; // recent [time, x, y] for the throw's momentum
     var thrown = false;
     var expandFired = false;
+    // Collapse on scroll back (Dec 2, 2026, owner ruling): a
+    // drag that starts with an expanded card already at its top
+    // and pulls down past the throw threshold collapses the
+    // card mid gesture, the mirror of the read further drag
+    // that opens it; collapseFired then holds the rest of the
+    // gesture to a settle, so the release can never dismiss
+    // the card it just closed.
+    var collapseFired = false;
+    var startAtTop = false;
+    // The dismissal's X (Dec 2, 2026, owner ruling): as the
+    // reader swipes down, the same dismiss stamp the list's
+    // swipe uses fades in with the drag's progress, the pair to
+    // the save symbol's treatment, and rides the card off on a
+    // completed dismissal. Built lazily, and only where the
+    // node and the document support it.
+    var stampDismiss = null;
+
+    function dismissStamp() {
+      if (stampDismiss) return stampDismiss;
+      if (!node.appendChild || typeof document === "undefined") return null;
+      stampDismiss = makeStamp("dismiss");
+      node.appendChild(stampDismiss);
+      return stampDismiss;
+    }
+
+    function clearDismissStamp() {
+      if (stampDismiss) stampDismiss.style.opacity = "";
+    }
 
     function interactive(target) {
       var n = target;
@@ -1394,6 +1517,7 @@
       node.classList.add("deck-settling");
       node.style.transform = "";
       node.style.opacity = "";
+      clearDismissStamp();
       setTimeout(function () {
         node.classList.remove("deck-settling");
       }, 320);
@@ -1462,6 +1586,9 @@
       axis = null;
       thrown = false;
       expandFired = false;
+      collapseFired = false;
+      startAtTop = node.scrollTop <= 0;
+      clearDismissStamp();
       samples = [[Date.now(), e.clientX, e.clientY]];
       node.classList.remove("deck-settling", "deck-throwing");
       node.style.transform = "";
@@ -1503,7 +1630,31 @@
         axis = "y";
         node.style.transform = "";
       }
+      if (axis === "y" && collapseFired) {
+        // The drag already closed the story mid gesture; the
+        // rest of it is a hand coming to rest, moving nothing.
+        lastY = e.clientY;
+        return;
+      }
       if (axis === "y" && expanded()) {
+        // Collapse on scroll back (Dec 2, 2026): the reader has
+        // scrolled the open story back to its top (this drag
+        // started there) and keeps pulling down; past the same
+        // threshold the opening drag uses, the card collapses
+        // under the finger, symmetric with the drag that opened
+        // it. A drag that started mid scroll only scrolls.
+        if (
+          !node._noExpand &&
+          startAtTop &&
+          dy >= 56 &&
+          handlers.onToggleExpand
+        ) {
+          collapseFired = true;
+          node.style.transform = "";
+          handlers.onToggleExpand();
+          lastY = e.clientY;
+          return;
+        }
         node.scrollTop -= e.clientY - lastY;
         lastY = e.clientY;
         return;
@@ -1545,7 +1696,14 @@
           "translateX(" + dx + "px) rotate(" + tilt + "deg)";
       } else if (dy > 0) {
         node.style.transform = "translateY(" + dy + "px)";
+        // The dismissal's X fades in with the swipe's progress,
+        // full at the threshold the release will judge by.
+        var stamp = dismissStamp();
+        if (stamp) {
+          stamp.style.opacity = String(Math.min(1, dy / 56));
+        }
       } else {
+        clearDismissStamp();
         // Upward drags lean against the expansion rather than
         // travelling with it: a third of the travel, so the
         // card strains toward opening without leaving its place.
@@ -1571,6 +1729,13 @@
         } else {
           lastTapAt = now;
         }
+        return;
+      }
+      if (collapseFired) {
+        // The drag already collapsed the story; its release is
+        // a settle, never the dismissal the same downward
+        // travel would mean on a closed card.
+        settle();
         return;
       }
       var verticalRelease = ady > adx * 1.3;
@@ -1611,6 +1776,9 @@
           settle();
           if (handlers.onToggleExpand) handlers.onToggleExpand();
         } else {
+          // The X rides the card off at full strength, the way
+          // the list's dismiss stamp rides its card.
+          if (stampDismiss) stampDismiss.style.opacity = "1";
           throwOutSlow("translateY(105%)", function () {
             if (handlers.onDismiss) handlers.onDismiss();
           });
@@ -1630,9 +1798,26 @@
     // full story (iteration 22): a downward wheel over the card
     // opens it instead of moving the page past it. Once open,
     // the wheel scrolls the card's own content natively and
-    // this stands aside.
+    // this stands aside. Scrolling back collapses it (Dec 2,
+    // 2026, owner ruling): a wheel up on an open card whose
+    // content is already at its top closes the card, the exact
+    // mirror of the wheel down that opened it; a wheel up with
+    // content still scrolled just scrolls, natively.
     function onWheel(e) {
-      if (expanded()) return;
+      if (expanded()) {
+        if (
+          !node._noExpand &&
+          handlers.isExpanded &&
+          handlers.isExpanded() &&
+          e.deltaY < -2 &&
+          node.scrollTop <= 0 &&
+          handlers.onToggleExpand
+        ) {
+          if (e.cancelable) e.preventDefault();
+          handlers.onToggleExpand();
+        }
+        return;
+      }
       if (e.deltaY > 2) {
         if (e.cancelable) e.preventDefault();
         if (handlers.onToggleExpand) handlers.onToggleExpand();
@@ -1746,6 +1931,9 @@
     opts = opts || {};
     var full = !!opts.full;
     var card = el("article", opts.seen ? "card card-seen" : "card");
+    // Read (Dec 2, 2026): a story the reader engaged with takes
+    // the muted read treatment from the start.
+    if (opts.read) card.className += " card-read";
     // Below the bar (iteration 15): a story the subject view's
     // reveal let in under the reader's bar carries the quieter
     // treatment, so it never reads as the equal of the stories
@@ -1929,7 +2117,18 @@
     // The story reads first: the summary sits directly under the
     // headline, before any assessment. What happened, then why it
     // matters and how it was assessed, then the supporting evidence.
-    card.appendChild(el("p", "summary", ev.consensus_summary));
+    // Simple mode (Dec 2, 2026): the face shows the story's plain
+    // language version when the feed carries one (the pipeline's
+    // simple_summary, written by the same pass that writes the
+    // summaries); editions without the field fall back to the
+    // consensus summary, so the mode works on every edition. The
+    // headline always shows whole, and nothing about the score,
+    // the ratings, or the bar changes with the wording.
+    var faceSummary =
+      opts.simple && ev.simple_summary
+        ? ev.simple_summary
+        : ev.consensus_summary;
+    card.appendChild(el("p", "summary", faceSummary));
 
     // The story's lean spectrum rides at the bottom of the card
     // (built at the end of this function, after the expansion
@@ -2134,6 +2333,13 @@
       card.appendChild(buildCardFoot());
       return card;
     }
+    // The stage form's quick actions (Dec 2, 2026, owner
+    // ruling): Share and Save on the face, under the summary,
+    // before everything that waits in the expansion, so both
+    // are visible with no scrolling at all.
+    if (stage && (opts.onShare || opts.onSave)) {
+      card.appendChild(quickActionsRow(ev, opts));
+    }
     var region = el("div", "card-more");
     region.hidden = true;
     region.appendChild(buildAssess());
@@ -2305,6 +2511,7 @@
     moreSourcesLabel: moreSourcesLabel,
     sourcesList: sourcesList,
     applySeen: applySeen,
+    applyRead: applyRead,
     setCardExpanded: setCardExpanded,
     autoExpandIfFits: autoExpandIfFits,
     flashStamp: flashStamp,

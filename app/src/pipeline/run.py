@@ -66,6 +66,10 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
         "headline": result["headline"],
         "consensus_summary": result["consensus_summary"],
         "summary_long": result.get("summary_long") or result["consensus_summary"],
+        # The plain language version (Dec 2, 2026), from the
+        # same scoring pass; null when a result predates it, and
+        # the web falls back to the consensus summary then.
+        "simple_summary": result.get("simple_summary") or None,
         "sources_differ": result.get("sources_differ"),
         "scale": result["scale"],
         "permanence": result["permanence"],
