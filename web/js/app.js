@@ -65,6 +65,14 @@
     // the subject or any filter closes it, and it never touches
     // the saved bar.
     subjectReveal: false,
+    // The end of feed pools (owner refinement, 2026-12-02):
+    // which pool the reader opened from the completion state,
+    // "widely" or "underrated", or null in the feed itself.
+    // Session state only, like the reveal; the pools are
+    // resolved fresh on every render from the reader's current
+    // bar, so a bar change re judges them in place.
+    poolView: null,
+    poolReturn: null,
   };
 
   var follows = loadFollows();
@@ -339,7 +347,19 @@
       savedStories = F.removeSavedStory(savedStories, ev.id);
       outcome = "unsaved";
     } else {
-      savedStories = F.upsertSavedStory(savedStories, ev);
+      // A pool story saved for later is saved as the story
+      // itself: the pool mark and its coverage count are this
+      // view's, not the story's, and the Saved view renders the
+      // plain card with its score, like any saved story.
+      var snapshot = ev;
+      if (ev.pool) {
+        snapshot = {};
+        Object.keys(ev).forEach(function (key) {
+          if (key !== "pool" && key !== "coverage_count")
+            snapshot[key] = ev[key];
+        });
+      }
+      savedStories = F.upsertSavedStory(savedStories, snapshot);
       outcome = "saved";
     }
     storeSavedStories();
@@ -784,6 +804,28 @@
     wrap.appendChild(
       C.el("p", "completion-title", F.SILENCE_TITLES["caught-up"])
     );
+    if (state.poolView) {
+      // The end of a pool: the reader has seen everything the
+      // pool holds, and the one way onward is back to the feed.
+      wrap.appendChild(
+        C.el(
+          "p",
+          "completion-line",
+          state.poolView === "widely"
+            ? "That is everything widely discussed right now."
+            : "That is everything underrated right now."
+        )
+      );
+      var backWrap = C.el("div", "reveal-block");
+      var backBtn = C.el("button", "reveal-button", "Back to your feed");
+      backBtn.type = "button";
+      backBtn.addEventListener("click", function () {
+        exitPool(false);
+      });
+      backWrap.appendChild(backBtn);
+      wrap.appendChild(backWrap);
+      return wrap;
+    }
     wrap.appendChild(
       C.el("p", "completion-line", F.completionLine(belowCount))
     );
@@ -794,7 +836,152 @@
     }
     var reveal = revealBlock(viewCriteria);
     if (reveal) wrap.appendChild(reveal);
+    // The end of feed pools (owner refinement, 2026-12-02):
+    // on the main feed only, never in a subject view, each
+    // option present only while its pool holds stories.
+    if (!state.subject) {
+      var widelyOption = poolOptionBlock("widely");
+      if (widelyOption) wrap.appendChild(widelyOption);
+      var underratedOption = poolOptionBlock("underrated");
+      if (underratedOption) wrap.appendChild(underratedOption);
+    }
     return wrap;
+  }
+
+  // --- The end of feed pools -----------------------------------
+  //
+  // Widely discussed and underrated (owner refinement,
+  // 2026-12-02): two pools of below bar stories, offered only
+  // at the end of the main feed, each under the owner's label
+  // with the reader's current bar in the number's place. The
+  // definitions live in filters.js (resolvePoolEvents) and are
+  // judged against the reader's own bar on every render; the
+  // edition data carries the same pools at the default bar.
+  // Opening a pool is a place, like a subject view: it pushes
+  // a history state, Back returns to the feed, and the feed's
+  // place (deck position, scroll) is remembered and restored.
+
+  function poolEvents(kind) {
+    return F.sortEvents(
+      F.resolvePoolEvents(
+        state.events,
+        currentCriteria(),
+        kind,
+        dismissedIds,
+        state.now || Date.now()
+      ),
+      state.sort
+    );
+  }
+
+  function poolOptionBlock(kind) {
+    var events = poolEvents(kind);
+    if (!events.length) return null;
+    var wrap = C.el("div", "reveal-block pool-block");
+    var btn = C.el(
+      "button",
+      "reveal-button",
+      F.poolButtonLabel(kind, state.minScore, events.length)
+    );
+    btn.type = "button";
+    btn.addEventListener("click", function () {
+      openPool(kind);
+    });
+    wrap.appendChild(btn);
+    return wrap;
+  }
+
+  function openPool(kind) {
+    state.poolReturn = {
+      cardIndex: state.cardIndex,
+      scrollY: window.scrollY || 0,
+    };
+    state.poolView = kind;
+    state.cardIndex = 0;
+    if (!suppressHistory) {
+      try {
+        history.pushState({ essentialist: "pool" }, "");
+      } catch (e) { /* history unavailable; the view still works */ }
+    }
+    render();
+    window.scrollTo(0, 0);
+  }
+
+  function exitPool(fromPop) {
+    if (!state.poolView) return;
+    state.poolView = null;
+    var ret = state.poolReturn;
+    state.poolReturn = null;
+    state.cardIndex = ret ? ret.cardIndex : 0;
+    render();
+    if (state.viewMode !== "cards") {
+      window.scrollTo(0, ret ? ret.scrollY : 0);
+    }
+  }
+
+  function poolHeadingBlock() {
+    var wrap = C.el("div", "pool-heading");
+    wrap.appendChild(
+      groupLabel(F.poolHeading(state.poolView, state.minScore))
+    );
+    var back = C.el("button", "quiet-adjust pool-back", "Back to your feed");
+    back.type = "button";
+    back.addEventListener("click", function () {
+      exitPool(false);
+    });
+    wrap.appendChild(back);
+    return wrap;
+  }
+
+  function renderPoolView(list, status, poolList) {
+    lastVisible = poolList;
+    openCard = null;
+    saveSeenState();
+    list.textContent = "";
+    list.classList.toggle("card-mode", state.viewMode === "cards");
+    closingBlock = null;
+    if (seenObserver) seenObserver.disconnect();
+    if (state.viewMode === "cards") {
+      renderCardView(list, poolList, 0, currentCriteria(), null);
+      return;
+    }
+    restoreTopMeta();
+    status.textContent = "";
+    var funnelEl = document.getElementById("feed-funnel");
+    if (funnelEl) {
+      funnelEl.textContent = "";
+      funnelEl.hidden = true;
+    }
+    syncFeedInfo();
+    list.appendChild(poolHeadingBlock());
+    var cards = [];
+    poolList.forEach(function (ev) {
+      var arc = ev.story_arc_id ? state.arcs[ev.story_arc_id] : null;
+      var node = C.eventCard(ev, {
+        onArcClick: openArc,
+        arcStatus: arc ? arc.status : null,
+        now: state.now,
+        seen: sessionSeenIds.indexOf(ev.id) !== -1,
+        biasIndex: state.biasIndex,
+        onSubjectClick: setSubject,
+        onToggleExpand: trackOpenCard,
+        saved: isSaved(ev.id),
+        onSave: function (e) {
+          flashSaveOutcome(node, toggleSave(e, node));
+        },
+        onShare: shareStoryLink,
+        onDismiss: dismissStory,
+      });
+      node.setAttribute("data-event-id", ev.id);
+      list.appendChild(node);
+      attachCardGestures(node, ev);
+      cards.push(node);
+    });
+    closingBlock = completionBlock(0, currentCriteria(), null);
+    closingBlock.hidden = true;
+    list.appendChild(closingBlock);
+    watchCards(cards, poolList);
+    refreshCompletion(poolList);
   }
 
   // Show the closing block once every visible event has been seen.
@@ -1008,6 +1195,8 @@
     if (cfg.DOMAINS.indexOf(domain) === -1) return;
     var entering = state.subject !== domain;
     state.subject = domain;
+    state.poolView = null;
+    state.poolReturn = null;
     state.revealLevels = 0;
     state.subjectReveal = false;
     state.cardIndex = 0;
@@ -1025,6 +1214,8 @@
   function clearSubject(fromPop) {
     if (!state.subject) return;
     state.subject = null;
+    state.poolView = null;
+    state.poolReturn = null;
     state.revealLevels = 0;
     state.subjectReveal = false;
     state.cardIndex = 0;
@@ -1325,6 +1516,14 @@
     state.cardIndex = F.clampCardIndex(state.cardIndex, deckLength);
     deckExpanded = false;
     var wrap = C.el("div", "card-stage-wrap");
+    // An opened pool names itself once at the top of its deck,
+    // with the same criteria text its button carried. The end
+    // of deck card is not a story and carries no heading.
+    if (state.poolView && state.cardIndex < visible.length) {
+      list.appendChild(
+        groupLabel(F.poolHeading(state.poolView, state.minScore))
+      );
+    }
 
     if (state.cardIndex >= visible.length) {
       var endCard = C.el("article", "card card-stage completion-card");
@@ -1582,6 +1781,19 @@
           F.effectiveFloor(criteria) - state.revealLevels
         ),
       });
+    }
+    // An open pool owns the render (owner refinement,
+    // 2026-12-02): its stories, judged at the reader's current
+    // bar, in the reader's order. A pool the bar or a dismissal
+    // has emptied closes itself and the feed renders as usual.
+    if (state.poolView) {
+      var poolNow = poolEvents(state.poolView);
+      if (poolNow.length) {
+        renderPoolView(list, status, poolNow);
+        return;
+      }
+      state.poolView = null;
+      state.poolReturn = null;
     }
     // The reader's order (iteration 13): significance or time,
     // each way, across the whole window.
@@ -2196,6 +2408,7 @@
     window.addEventListener("popstate", function () {
       suppressHistory = true;
       if (filterOpen) setFilterOpen(false);
+      else if (state.poolView) exitPool(true);
       else if (state.subject) clearSubject(true);
       suppressHistory = false;
     });

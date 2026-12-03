@@ -1751,6 +1751,14 @@
     // treatment, so it never reads as the equal of the stories
     // that cleared the bar. Its score tile still shows its score.
     if (opts.belowBar) card.className += " card-below-bar";
+    // An end of feed pool story (widely discussed, underrated):
+    // it never cleared the bar, so it carries no score anywhere
+    // on the card: no tile in the top line, no breakdown in the
+    // expansion. The pool mark rides in on the event copy the
+    // feed's resolver built (ev.pool); ordinary feed cards have
+    // no mark and render exactly as before.
+    var inPool = !!ev.pool;
+    if (inPool) card.className += " card-pool card-pool-" + ev.pool;
     card.setAttribute("aria-labelledby", "h-" + ev.id);
 
     var meta = el("p", "card-meta");
@@ -1794,9 +1802,13 @@
     );
     // The score rides the same line as a small tile (iteration
     // 13, owner ruling): just the number, nothing else. The full
-    // sentence form lives in the expanded set.
+    // sentence form lives in the expanded set. Pool stories skip
+    // the tile entirely: their composite is the one number this
+    // card must never show.
     var tile;
-    if (ev.lane === "ideas") {
+    if (inPool) {
+      // no tile
+    } else if (ev.lane === "ideas") {
       tile = el(
         "button",
         "score-tile ideas-num " + scoreHeatClass(ev.composite),
@@ -1823,7 +1835,7 @@
         "Significance score " + ev.composite.toFixed(1) + " of 10"
       );
     }
-    meta.appendChild(tile);
+    if (tile) meta.appendChild(tile);
     if (ev.lane === "ideas" && ev.reach_multiplier != null) {
       var reachChip = el(
         "button",
@@ -1948,6 +1960,17 @@
       if (ev.lane && ev.lane_why) {
         assess.appendChild(el("p", "meta-line lane-why", ev.lane_why));
       }
+      // A widely discussed story states its coverage plainly,
+      // in the same quiet register: the count is the reason it
+      // is here, and it is a count of outlets, never a score.
+      if (ev.pool === "widely") {
+        var covered = ev.coverage_count != null ? ev.coverage_count : ev.outlet_count;
+        if (covered != null) {
+          assess.appendChild(
+            el("p", "meta-line pool-coverage", "Covered by " + covered + " outlets")
+          );
+        }
+      }
       return assess;
     }
 
@@ -1961,7 +1984,8 @@
       if (extended) parent.appendChild(extended);
       var note = personalNote(ev);
       if (note) parent.appendChild(note);
-      if (ev.lane !== "ideas") parent.appendChild(scoreBreakdown(ev));
+      if (ev.lane !== "ideas" && !inPool)
+        parent.appendChild(scoreBreakdown(ev));
       var differ = differBlock(ev);
       if (differ) parent.appendChild(differ);
       // The inline sources list is gone (iteration 21, owner

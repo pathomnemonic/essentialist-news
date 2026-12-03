@@ -2220,3 +2220,158 @@ test("window funnel line: real stages or nothing (iteration 21)", () => {
   assert.equal(Filters.windowFunnelLine(null, 39, 14), null);
   assert.equal(Filters.windowFunnelLine(10500, undefined, 14), null);
 });
+
+// --- The end of feed pools (owner refinement, 2026-12-02) -------------
+
+function poolEv(id, scale, permanence, outlets, hoursAgo, domains = ["Geopolitics"]) {
+  const base = ev(id, (scale + permanence) / 2, domains, hoursAgo);
+  base.scale = scale;
+  base.permanence = permanence;
+  base.outlet_count = outlets;
+  return base;
+}
+
+const POOL_CRIT = { minScore: 5.5, domains: [], timeframe: "30d", now: NOW };
+
+test("pool labels: the owner's pattern with the reader's bar in the number's place", () => {
+  assert.equal(
+    Filters.poolButtonLabel("widely", 5.5, 3),
+    "Show widely discussed (Scale > 5.5, low Permanence) · 3 stories");
+  assert.equal(
+    Filters.poolButtonLabel("widely", 5.5, 1),
+    "Show widely discussed (Scale > 5.5, low Permanence) · 1 story");
+  assert.equal(
+    Filters.poolButtonLabel("underrated", 5.5, 2),
+    "Show underrated (low Scale, Permanence > 5.5) · 2 stories");
+  // A different reader, a different number: the bar is theirs.
+  assert.equal(
+    Filters.poolButtonLabel("widely", 6.0, 3),
+    "Show widely discussed (Scale > 6.0, low Permanence) · 3 stories");
+  assert.equal(
+    Filters.poolButtonLabel("underrated", 4.5, 1),
+    "Show underrated (low Scale, Permanence > 4.5) · 1 story");
+  assert.equal(
+    Filters.poolHeading("widely", 5.5),
+    "Widely discussed (Scale > 5.5, low Permanence)");
+  assert.equal(
+    Filters.poolHeading("underrated", 5.5),
+    "Underrated (low Scale, Permanence > 5.5)");
+});
+
+test("widely discussed: Scale over the bar, low Permanence, wide, fresh, below the composite bar", () => {
+  const story = poolEv("talked", 7.5, 2.5, 95, 13);
+  const out = Filters.resolvePoolEvents([story], POOL_CRIT, "widely", [], NOW);
+  assert.equal(out.length, 1);
+  assert.equal(out[0].pool, "widely");
+  assert.equal(out[0].coverage_count, 95);
+  // The resolver marks a copy; the edition's own record is untouched.
+  assert.equal(story.pool, undefined);
+  // Each condition is load bearing.
+  const rejects = [
+    poolEv("low-scale", 5.0, 2.5, 95, 13),       // Scale not over the bar
+    poolEv("high-perm", 7.5, 5.5, 95, 13),       // Permanence not below it
+    poolEv("in-feed", 9.0, 5.4, 95, 13),         // composite 7.2: in the feed
+    poolEv("narrow", 7.5, 2.5, 29, 13),          // under the outlet threshold
+    poolEv("stale-48", 7.5, 2.5, 95, 48),        // the hard window's edge
+    poolEv("stale-old", 7.5, 2.5, 95, 72),       // past the window
+  ];
+  assert.deepEqual(
+    Filters.resolvePoolEvents(rejects, POOL_CRIT, "widely", [], NOW), []);
+  // The reader's own bar judges: at a bar of 4.0 a Scale of 5.5
+  // clears it, and the same story fails at the default bar.
+  const lowerBarStory = poolEv("lower-bar", 5.5, 2.0, 60, 5);
+  assert.equal(
+    Filters.resolvePoolEvents([lowerBarStory],
+      { ...POOL_CRIT, minScore: 4.0 }, "widely", [], NOW).length, 1);
+  assert.equal(
+    Filters.resolvePoolEvents([lowerBarStory], POOL_CRIT, "widely", [], NOW)
+      .length, 0);
+  // Dismissed stories stay out, and scope still applies.
+  assert.deepEqual(
+    Filters.resolvePoolEvents([story], POOL_CRIT, "widely", ["talked"], NOW),
+    []);
+  assert.deepEqual(
+    Filters.resolvePoolEvents([story],
+      { ...POOL_CRIT, domains: ["Climate & Energy"] }, "widely", [], NOW),
+    []);
+});
+
+test("underrated: Permanence over the bar, low Scale, below the composite bar, no 48 hour expiry", () => {
+  const story = poolEv("slow-burn", 2.5, 7.5, 3, 24 * 20);
+  const out = Filters.resolvePoolEvents([story], POOL_CRIT, "underrated", [], NOW);
+  assert.equal(out.length, 1);
+  assert.equal(out[0].pool, "underrated");
+  // The mirror conditions are load bearing too.
+  const rejects = [
+    poolEv("low-perm", 2.5, 5.0, 3, 5),          // Permanence not over the bar
+    poolEv("high-scale", 5.5, 7.5, 3, 5),        // Scale not below it
+    poolEv("in-feed", 5.4, 9.0, 3, 5),           // composite 7.2: in the feed
+  ];
+  assert.deepEqual(
+    Filters.resolvePoolEvents(rejects, POOL_CRIT, "underrated", [], NOW), []);
+  // No expiry of its own, but the edition's normal story window
+  // applies: outside the view's window it is out, in Everything
+  // so far it is in.
+  const ancient = poolEv("ancient", 2.5, 7.5, 3, 24 * 40);
+  assert.deepEqual(
+    Filters.resolvePoolEvents([ancient], POOL_CRIT, "underrated", [], NOW), []);
+  assert.equal(
+    Filters.resolvePoolEvents([ancient],
+      { ...POOL_CRIT, timeframe: "all" }, "underrated", [], NOW).length, 1);
+});
+
+test("a pool card shows no score tile and no score breakdown", () => {
+  globalThis.document = {
+    createElement: fakeElement,
+    createTextNode: (text) => ({ text }),
+  };
+  try {
+    const base = {
+      id: "pool-card",
+      headline: "A headline",
+      consensus_summary: "A summary.",
+      domains: ["Geopolitics"],
+      event_date: "2026-11-30T10:00:00Z",
+      composite: 5.0, scale: 7.5, permanence: 2.5,
+      source_count: 40, outlet_count: 95, lineage_count: 30,
+      single_source: false, early_developing: false,
+      summary_kind: "ai",
+      score_history: [{ at: "2026-11-29T10:00:00Z", composite: 5.0 }],
+      sources_differ: null,
+      links: [
+        { source: "A", url: "https://x.example/1", title: "A headline", tier: 2 },
+      ],
+      primary_link: "https://x.example/1",
+      story_arc_id: null,
+      pool: "widely",
+      coverage_count: 95,
+    };
+    const findByClass = (node, cls) => {
+      if ((node.className || "").split(" ").includes(cls)) return node;
+      for (const child of node.children || []) {
+        const hit = findByClass(child, cls);
+        if (hit) return hit;
+      }
+      return null;
+    };
+    const card = Cards.eventCard(base, { now: NOW });
+    assert.ok(card.className.includes("card-pool-widely"));
+    assert.equal(findByClass(card, "score-tile"), null,
+      "no score tile on a pool card");
+    assert.equal(findByClass(card, "why-score"), null,
+      "no score breakdown on a pool card");
+    // The coverage count is stated plainly instead.
+    const coverage = findByClass(card, "pool-coverage");
+    assert.ok(coverage, "the coverage line renders");
+    assert.equal(coverage.textContent, "Covered by 95 outlets");
+    // The same story without the pool mark renders its score as usual.
+    const plain = { ...base };
+    delete plain.pool;
+    delete plain.coverage_count;
+    const feedCard = Cards.eventCard(plain, { now: NOW });
+    assert.ok(findByClass(feedCard, "score-tile"));
+    assert.ok(findByClass(feedCard, "why-score"));
+  } finally {
+    delete globalThis.document;
+  }
+});

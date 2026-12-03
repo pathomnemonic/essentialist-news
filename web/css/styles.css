@@ -3084,3 +3084,12 @@ button.score-tile.ideas-num {
 @media (prefers-reduced-motion: reduce) {
   .fs-drop { display: none; }
 }
+
+/* The end of feed pools (owner refinement, 2026-12-02): the
+   opened pool names itself once at the top, in the feed group
+   label's register, with its way back under it; the pool
+   options at the end of the feed stack under the below bar
+   reveal in the same reveal block spacing. */
+.pool-heading { text-align: center; margin: 0 0 1rem; }
+.pool-heading .feed-group-label { margin-bottom: 0.4rem; }
+.pool-block { margin-top: 0.6rem; }

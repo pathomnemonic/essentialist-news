@@ -25,7 +25,7 @@ import argparse
 import json
 import os
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import config
@@ -173,6 +173,103 @@ def _absorb_into_arc(arc: Arc, record: dict, result: dict, records_by_id: dict) 
         headline["permanence"] = permanence
         headline["composite"] = comp
         headline["score_history"] = [dict(e) for e in arc.score_history]
+
+
+def build_widely_discussed(events, now, bar=None, min_outlets=None) -> list:
+    """The edition's widely discussed stories, in feed data shape.
+
+    The owner's two pool definitions (2026-12-02 refinement): a
+    widely discussed story is the lopsided one everyone carried:
+    Scale above the bar, Permanence below the bar, and the
+    composite (their average) still below the bar, so it is not
+    already in the feed. It must also be carried widely, at least
+    ``min_outlets`` distinct outlets, inside a hard 48 hour
+    window ending at ``now`` (a small future skew is tolerated,
+    the same hour the rest of the pipeline allows for clock
+    drift). The result is deliberately small: an id the web side
+    resolves against the edition's own event records, the
+    coverage count, and the moment the story leaves this list.
+    No composite rides along: this list is not scored reading,
+    and nothing in it may read as a score. Ordered by coverage,
+    widest first, then freshest.
+
+    The bar here is the default bar, the only bar an edition can
+    know. The web side rechecks the same definition against the
+    reader's own current bar when it builds the end of feed
+    option, so the words on the button and the stories behind it
+    agree for that reader.
+    """
+    if bar is None:
+        bar = config.DEFAULT_NOISE_FLOOR
+    if min_outlets is None:
+        min_outlets = config.WIDELY_DISCUSSED_MIN_OUTLETS
+    window = timedelta(hours=config.WIDELY_DISCUSSED_WINDOW_HOURS)
+    skew = timedelta(hours=1)
+    picked = []
+    for event in events:
+        try:
+            scale = float(event["scale"])
+            permanence = float(event["permanence"])
+            composite = float(event["composite"])
+            outlets = int(event["outlet_count"])
+            event_at = datetime.fromisoformat(event["event_date"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if event_at.tzinfo is None:
+            event_at = event_at.replace(tzinfo=timezone.utc)
+        if not (scale > bar and permanence < bar and composite < bar):
+            continue
+        if outlets < min_outlets:
+            continue
+        if event_at > now + skew or now - event_at >= window:
+            continue
+        picked.append(
+            (
+                outlets,
+                event_at,
+                {
+                    "id": event["id"],
+                    "coverage_count": outlets,
+                    "expires_at": (event_at + window).isoformat(),
+                },
+            )
+        )
+    picked.sort(key=lambda row: (-row[0], -row[1].timestamp()))
+    return [row[2] for row in picked]
+
+
+def build_underrated(events, bar=None) -> list:
+    """The edition's underrated stories, in feed data shape.
+
+    The mirror pool (owner refinement, 2026-12-02): Permanence
+    above the bar, Scale below the bar, and the composite still
+    below the bar, so the story is not already in the feed. No
+    48 hour expiry applies here: the pool rides the edition's
+    normal story window, which the web side applies through the
+    reader's current view. The result is ids only, smallest
+    shape; the web side rechecks the same definition against
+    the reader's own current bar, the way it does for widely
+    discussed. Ordered by permanence, highest first, then
+    freshest, matching how the pipeline orders its own lists.
+    """
+    if bar is None:
+        bar = config.DEFAULT_NOISE_FLOOR
+    picked = []
+    for event in events:
+        try:
+            scale = float(event["scale"])
+            permanence = float(event["permanence"])
+            composite = float(event["composite"])
+            event_at = datetime.fromisoformat(event["event_date"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if event_at.tzinfo is None:
+            event_at = event_at.replace(tzinfo=timezone.utc)
+        if not (permanence > bar and scale < bar and composite < bar):
+            continue
+        picked.append((permanence, event_at, {"id": event["id"]}))
+    picked.sort(key=lambda row: (-row[0], -row[1].timestamp()))
+    return [row[2] for row in picked]
 
 
 def score_bands(events) -> list:
@@ -494,12 +591,21 @@ def run_pipeline(
     report["score_distribution_note"] = note
 
     events.sort(key=lambda e: (-e["composite"], e["event_date"]))
+    # Widely discussed is selected only now, on final composites:
+    # arc absorption above can move a headline event's score, and
+    # a story the absorption lifted over the bar must not appear.
+    widely_discussed = build_widely_discussed(events, now)
+    report["widely_discussed"] = len(widely_discussed)
+    underrated = build_underrated(events)
+    report["underrated"] = len(underrated)
     out_dir = Path(out_dir)
     (out_dir / "events").mkdir(parents=True, exist_ok=True)
     feed_doc = {
         "product": config.PRODUCT_NAME,
         "generated_at": now.isoformat(),
         "events": events,
+        "widely_discussed": widely_discussed,
+        "underrated": underrated,
         "story_arcs": [arc_output(a) for a in arcs],
     }
     (out_dir / "feed.json").write_text(json.dumps(feed_doc, indent=1), encoding="utf-8")

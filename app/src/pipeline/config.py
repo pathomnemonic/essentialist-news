@@ -142,6 +142,23 @@ GROQ_MODEL = "openai/gpt-oss-120b"
 SINGLE_SOURCE_CEILING = 6.0       # composite cap for one-outlet events
 PRESCORE_CLAMP_MARGIN = 3.0       # composite may exceed pre-score by at most this
 DEFAULT_NOISE_FLOOR = 5.5
+# Widely discussed (owner ruling, 2026-12-02): a story below the
+# default bar can still be the thing everyone is talking about. It
+# earns a place at the end of the feed, never in the scored deck,
+# when at least this many distinct outlets carried it inside the
+# window below. The threshold is set from the live edition of
+# 2026-12-02 (134 events): outlet counts ran median 8, 75th
+# percentile 11, 90th percentile 20, 95th percentile 30, maximum
+# 135. Thirty is the 95th percentile: broad enough to be rare
+# (seven events in that edition, four of them fresh and below the
+# bar), low enough that a genuinely talked about death or upset
+# clears it. The window is hard: at 48 hours the story drops out
+# however wide the coverage stays. The owner's refinement the same
+# day narrowed the pool itself: Scale above the bar, Permanence
+# below it, composite below it. On that live edition the narrowed
+# pool is empty, which the product accepts: silence is valid.
+WIDELY_DISCUSSED_MIN_OUTLETS = 30
+WIDELY_DISCUSSED_WINDOW_HOURS = 48
 # The high band gate (iteration 11): a composite above HIGH_BAND_THRESHOLD
 # needs exceptional corroboration, at least this many independent reports
 # (lineages) and a pre score that itself reached HIGH_BAND_MIN_PRESCORE,

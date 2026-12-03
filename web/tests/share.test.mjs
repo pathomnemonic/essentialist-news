@@ -129,7 +129,9 @@ test("wiring: cards carry Share, the feed passes it in both views", () => {
   assert.ok(cards.includes("opts.onShare"), "the Share action is opt-in per page");
   const app = read("../js/app.js");
   const passes = app.split("onShare: shareStoryLink").length - 1;
-  assert.equal(passes, 2, "card view and list view both pass onShare");
+  // Card view, list view, and the end of feed pool view (2026-12-02):
+  // every card rendering path passes onShare.
+  assert.equal(passes, 3, "card view, list view, and pool view pass onShare");
   assert.ok(app.includes("parseHash(location.hash)"), "the feed reads share links");
   assert.ok(app.includes("linkedStoryId"), "a linked story is seated in the view");
   assert.ok(app.includes("shareCurrentView"), "the edition share exists");
@@ -137,7 +139,7 @@ test("wiring: cards carry Share, the feed passes it in both views", () => {
 
 test("wiring: the service worker lands a tap on the story", () => {
   const sw = read("../sw.js");
-  assert.ok(sw.includes("shell-v38"), "shell bumped");
+  assert.ok(sw.includes("shell-v39"), "shell bumped");
   assert.ok(sw.includes('"js/share.js"'), "share.js is in the shell");
   assert.ok(sw.includes("data: { url: data.url }"), "the push payload's url rides the notification");
   assert.ok(sw.includes("navigate"), "an open window is navigated to the story");
