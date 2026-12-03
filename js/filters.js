@@ -136,6 +136,102 @@
     }).length;
   }
 
+  // --- The end of feed pools (owner refinement, 2026-12-02) --------
+  //
+  // Two pools sit at the end of the main feed, each named by the
+  // owner's own label pattern with the reader's current bar in the
+  // number's place: "Show widely discussed (Scale > 5.5, low
+  // Permanence)" and "Show underrated (low Scale, Permanence >
+  // 5.5)". Both pools hold only stories whose composite sits below
+  // the bar, so nothing here is already in the feed. Widely
+  // discussed is the lopsided story everyone carried: Scale above
+  // the bar, Permanence below it, at least WIDELY_MIN_OUTLETS
+  // distinct outlets (the pipeline's threshold, set from the live
+  // edition's distribution: the 95th percentile of outlet counts),
+  // inside a hard 48 hour window. Underrated is the mirror:
+  // Permanence above the bar, Scale below it, with no 48 hour
+  // expiry; it rides the view's normal story window instead. The
+  // definitions are checked here, against the reader's own bar,
+  // because the bar is the reader's: the edition data carries the
+  // same pools computed at the default bar, and this resolver is
+  // what the button's words promise.
+
+  var WIDELY_MIN_OUTLETS = 30;
+  var WIDELY_WINDOW_MS = 48 * HOUR_MS;
+
+  function poolBar(criteria) {
+    return criteria && typeof criteria.minScore === "number" &&
+      isFinite(criteria.minScore)
+      ? criteria.minScore
+      : 0;
+  }
+
+  function isWidelyDiscussed(ev, bar, now) {
+    if (!ev || ev.lane) return false;
+    if (!(ev.scale > bar && ev.permanence < bar && ev.composite < bar))
+      return false;
+    if (!(ev.outlet_count >= WIDELY_MIN_OUTLETS)) return false;
+    var t = Date.parse(ev.event_date);
+    if (isNaN(t)) return false;
+    if (t - now > HOUR_MS) return false; // the usual 1h clock skew
+    return now - t < WIDELY_WINDOW_MS;
+  }
+
+  function isUnderrated(ev, bar) {
+    if (!ev || ev.lane) return false;
+    return ev.permanence > bar && ev.scale < bar && ev.composite < bar;
+  }
+
+  // The pool's stories for this view: in the view's scope (its
+  // timeframe, domains, and subject, through inScope) and matching
+  // the pool's definition at the view's own bar. Dismissed stories
+  // stay out, the way they stay out of the feed. Each story comes
+  // back as a copy marked with its pool, so the card builder can
+  // hold the composite back: neither pool shows a score.
+  function resolvePoolEvents(events, criteria, kind, dismissedIds, now) {
+    var bar = poolBar(criteria);
+    var dismissed = idLookup(dismissedIds || []);
+    var at = typeof now === "number" ? now : criteria.now;
+    var out = [];
+    (events || []).forEach(function (ev) {
+      if (dismissed[ev.id]) return;
+      if (!inScope(ev, criteria)) return;
+      var hit =
+        kind === "widely"
+          ? isWidelyDiscussed(ev, bar, at)
+          : kind === "underrated"
+            ? isUnderrated(ev, bar)
+            : false;
+      if (!hit) return;
+      var copy = {};
+      Object.keys(ev).forEach(function (key) {
+        copy[key] = ev[key];
+      });
+      copy.pool = kind;
+      if (kind === "widely") copy.coverage_count = ev.outlet_count;
+      out.push(copy);
+    });
+    return out;
+  }
+
+  // The button words, the owner's pattern with the reader's bar
+  // rendered the way the app renders scores (one decimal).
+  function poolButtonLabel(kind, bar, count) {
+    var base =
+      kind === "widely"
+        ? "Show widely discussed (Scale > " + bar.toFixed(1) + ", low Permanence)"
+        : "Show underrated (low Scale, Permanence > " + bar.toFixed(1) + ")";
+    return base + " · " + count + (count === 1 ? " story" : " stories");
+  }
+
+  // The heading over an opened pool: the same criteria text,
+  // without the button's verb.
+  function poolHeading(kind, bar) {
+    return kind === "widely"
+      ? "Widely discussed (Scale > " + bar.toFixed(1) + ", low Permanence)"
+      : "Underrated (low Scale, Permanence > " + bar.toFixed(1) + ")";
+  }
+
   // --- One level below (iteration 13) --------------------------------
   //
   // The end of feed reveal (owner ruling, 2026-11-30): a button at
@@ -1255,6 +1351,12 @@
     belowBarCount: belowBarCount,
     scopeCount: scopeCount,
     bandBelow: bandBelow,
+    resolvePoolEvents: resolvePoolEvents,
+    isWidelyDiscussed: isWidelyDiscussed,
+    isUnderrated: isUnderrated,
+    poolButtonLabel: poolButtonLabel,
+    poolHeading: poolHeading,
+    WIDELY_MIN_OUTLETS: WIDELY_MIN_OUTLETS,
     loweredFloor: loweredFloor,
     revealLabel: revealLabel,
     silenceKind: silenceKind,
