@@ -582,9 +582,10 @@ a:hover { text-decoration-thickness: 2px; }
   width: min(46rem, 100%);
   box-sizing: border-box;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.15rem 1rem;
   padding: 0.45rem 0.85rem calc(0.45rem + env(safe-area-inset-bottom));
   background: var(--surface);
   border-top: 1px solid var(--border);
@@ -598,6 +599,34 @@ a:hover { text-decoration-thickness: 2px; }
   letter-spacing: 0.04em;
 }
 .deck-counter[hidden] { display: none; }
+/* The bottom bar's update times (Dec 2, 2026): one small
+ * line on the bar's own second row, the edition's own time
+ * and the next expected one, in the reader's local time. The
+ * controls keep their row exactly as it was; the times never
+ * crowd them, and the pair stays on the bottom bar as the
+ * owner asked, kept small. */
+.feed-times {
+  flex: 1 0 100%;
+  order: 99;
+  color: var(--muted);
+  font-size: 0.7rem;
+  line-height: 1.25;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+}
+.feed-times:has(#feed-times-next:not(:empty)) #feed-times-updated::after {
+  content: " · ";
+}
+.feed-times[hidden] { display: none; }
+/* The Simple toggle's on state (Dec 2, 2026): the crayon
+ * shows, and the button takes the accent tint the app's other
+ * pressed controls carry. */
+#simple-toggle[aria-pressed="true"] {
+  color: var(--accent-strong);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
 /* Card view's bottom meta (iteration 21): the status, funnel,
  * and Updated lines as small text at the very bottom of the
  * view, below the card and its pager. */
@@ -1014,13 +1043,17 @@ a:hover { text-decoration-thickness: 2px; }
  * above); nothing here uses opacity, which would spend contrast
  * nobody measured. Opened, the card's detail reads at full
  * strength: the quiet is the face's, not the story's. */
-.card-seen {
+.card-seen,
+.card-read {
   background: var(--bg);
   box-shadow: none;
 }
 .card-seen .card-headline,
-.card-seen .summary { color: var(--muted); }
-.card-seen .score-dot { opacity: 0.4; }
+.card-seen .summary,
+.card-read .card-headline,
+.card-read .summary { color: var(--muted); }
+.card-seen .score-dot,
+.card-read .score-dot { opacity: 0.4; }
 
 /* The expand control (iteration 14, owner ruling): a More line
  * centered at the foot of the card face, in the card's flow
@@ -2168,6 +2201,54 @@ a.source-bias:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
   font-weight: 600;
+}
+
+/* The stage card's quick actions (Dec 2, 2026, owner ruling):
+ * Share and Save on the face itself, under the summary, always
+ * visible with no scrolling. Icon buttons in the app's icon
+ * style, at the end the reader's thumb reaches; saved, the
+ * button takes the pressed tint and the bookmark fills. */
+.card-quick {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0.15rem 0 0.35rem;
+}
+.card-quick-btn {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0;
+}
+.card-quick-btn svg { width: 1.15rem; height: 1.15rem; display: block; }
+.card-quick-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+.card-quick-save[aria-pressed="true"] {
+  color: var(--accent-strong);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.card-quick-save[aria-pressed="true"] svg path { fill: currentColor; }
+
+/* Simple mode's text (Dec 2, 2026): the plain language
+ * version reads a step larger and looser, within the room the
+ * card fit already measures; the fit decides expansion from
+ * the live card, so a simple card that no longer fits simply
+ * stays collapsed, the way any long card does. */
+html[data-simple="1"] .summary {
+  font-size: calc(1.02rem * var(--reader-scale, 1));
+  line-height: 1.62;
+}
+html[data-simple="1"] .card-stage .summary {
+  font-size: calc(1.1rem * var(--reader-scale, 1));
+  line-height: 1.65;
 }
 
 .visually-hidden {
