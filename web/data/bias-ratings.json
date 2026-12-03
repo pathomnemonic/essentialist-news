@@ -20,6 +20,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -47,6 +48,7 @@
    "rating": "Left",
    "position": -3,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Left",
@@ -75,6 +77,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -96,6 +99,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -124,6 +128,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -151,6 +156,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -179,6 +185,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -206,6 +213,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -233,6 +241,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -261,6 +270,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -286,6 +296,7 @@
   },
   "axios": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/axios.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -298,6 +309,7 @@
   },
   "cbc-top": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/cbc-top.json",
    "confidence": "High",
    "country_frame": "Canada",
@@ -311,6 +323,7 @@
   },
   "dw": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/dw.json",
    "confidence": "Medium",
    "country_frame": "Germany",
@@ -323,6 +336,7 @@
   },
   "euronews": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/euronews.json",
    "confidence": "Medium",
    "country_frame": "Pan European",
@@ -335,6 +349,7 @@
   },
   "france24": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/france24.json",
    "confidence": "Medium",
    "country_frame": "France",
@@ -347,6 +362,7 @@
   },
   "haaretz-en": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/haaretz-en.json",
    "confidence": "High",
    "country_frame": "Israel",
@@ -360,6 +376,7 @@
   },
   "jpost": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/jpost.json",
    "confidence": "Medium",
    "country_frame": "Israel",
@@ -386,6 +403,7 @@
   },
   "nyt-world": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nyt-world.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -399,6 +417,7 @@
   },
   "pbs-newshour": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/pbs-newshour.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -412,6 +431,7 @@
   },
   "politico": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/politico.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -424,6 +444,7 @@
   },
   "propublica": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/propublica.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -436,6 +457,7 @@
   },
   "the-economist": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-economist.json",
    "confidence": "Medium",
    "country_frame": "United Kingdom",
@@ -462,6 +484,7 @@
   },
   "the-hill": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-hill.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -475,6 +498,7 @@
   },
   "the-hindu": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-hindu.json",
    "confidence": "Medium",
    "country_frame": "India",
@@ -488,6 +512,7 @@
   },
   "the-verge": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-verge.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -500,6 +525,7 @@
   },
   "wapo-world": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/wapo-world.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -513,6 +539,7 @@
   },
   "wired": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/wired.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -525,6 +552,7 @@
   },
   "wsj-world": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/wsj-world.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -538,6 +566,7 @@
   },
   "20minutos": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/20minutos.json",
    "confidence": "Low",
    "country_frame": "Spain",
@@ -550,6 +579,7 @@
   },
   "9to5mac": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/9to5mac.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -562,6 +592,7 @@
   },
   "abc-color": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/abc-color.json",
    "confidence": "Low",
    "country_frame": "Paraguay",
@@ -574,6 +605,7 @@
   },
   "abc-news-australia": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/abc-news-australia.json",
    "confidence": "Medium",
    "country_frame": "Australia",
@@ -586,6 +618,7 @@
   },
   "anadolu-agency": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/anadolu-agency.json",
    "confidence": "Medium",
    "country_frame": "Turkey",
@@ -599,6 +632,7 @@
   },
   "android-authority": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/android-authority.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -611,6 +645,7 @@
   },
   "atlantic-council": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/atlantic-council.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -624,6 +659,7 @@
   },
   "bbc-business": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bbc-business.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -636,6 +672,7 @@
   },
   "bbc-europe": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bbc-europe.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -648,6 +685,7 @@
   },
   "bbc-politics": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bbc-politics.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -660,6 +698,7 @@
   },
   "bbc-science": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bbc-science.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -672,6 +711,7 @@
   },
   "bbc-technology": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bbc-technology.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -684,6 +724,7 @@
   },
   "bbc-us-canada": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bbc-us-canada.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -696,6 +737,7 @@
   },
   "bleepingcomputer": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bleepingcomputer.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -708,6 +750,7 @@
   },
   "bloomberg-com": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/bloomberg-com.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -720,6 +763,7 @@
   },
   "business-insider": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/business-insider.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -732,6 +776,7 @@
   },
   "cbc-top-stories": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/cbc-top-stories.json",
    "confidence": "High",
    "country_frame": "Canada",
@@ -745,6 +790,7 @@
   },
   "cleantechnica": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/cleantechnica.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -757,6 +803,7 @@
   },
   "cna": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/cna.json",
    "confidence": "Medium",
    "country_frame": "Singapore",
@@ -769,6 +816,7 @@
   },
   "cnn-indonesia": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/cnn-indonesia.json",
    "confidence": "Low",
    "country_frame": "Indonesia",
@@ -781,6 +829,7 @@
   },
   "coindesk": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/coindesk.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -793,6 +842,7 @@
   },
   "cointelegraph": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/cointelegraph.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -805,6 +855,7 @@
   },
   "computerworld": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/computerworld.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -817,6 +868,7 @@
   },
   "cyprus-mail": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/cyprus-mail.json",
    "confidence": "Low",
    "country_frame": "Cyprus",
@@ -829,6 +881,7 @@
   },
   "daily-maverick": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/daily-maverick.json",
    "confidence": "Medium",
    "country_frame": "South Africa",
@@ -841,6 +894,7 @@
   },
   "dawn": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/dawn.json",
    "confidence": "Medium",
    "country_frame": "Pakistan",
@@ -853,6 +907,7 @@
   },
   "deutsche-welle-espa-ol": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/deutsche-welle-espa-ol.json",
    "confidence": "Medium",
    "country_frame": "Germany",
@@ -865,6 +920,7 @@
   },
   "digi24": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/digi24.json",
    "confidence": "Low",
    "country_frame": "Romania",
@@ -877,6 +933,7 @@
   },
   "el-comercio-per": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/el-comercio-per.json",
    "confidence": "Medium",
    "country_frame": "Peru",
@@ -889,6 +946,7 @@
   },
   "el-heraldo": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/el-heraldo.json",
    "confidence": "Low",
    "country_frame": "Colombia",
@@ -901,6 +959,7 @@
   },
   "el-pa-s": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/el-pa-s.json",
    "confidence": "Medium",
    "country_frame": "Spain",
@@ -913,6 +972,7 @@
   },
   "el-pa-s-english": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/el-pa-s-english.json",
    "confidence": "Medium",
    "country_frame": "Spain",
@@ -925,6 +985,7 @@
   },
   "el-universal": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/el-universal.json",
    "confidence": "Low",
    "country_frame": "Mexico",
@@ -937,6 +998,7 @@
   },
   "engadget": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/engadget.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -949,6 +1011,7 @@
   },
   "euobserver": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/euobserver.json",
    "confidence": "Low",
    "country_frame": "Pan European",
@@ -961,6 +1024,7 @@
   },
   "eurogamer": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/eurogamer.json",
    "confidence": "Low",
    "country_frame": "United Kingdom",
@@ -973,6 +1037,7 @@
   },
   "foreign-policy": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/foreign-policy.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -985,6 +1050,7 @@
   },
   "ft-global-economy": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/ft-global-economy.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -997,6 +1063,7 @@
   },
   "ft-markets": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/ft-markets.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -1009,6 +1076,7 @@
   },
   "gamesindustry-biz": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/gamesindustry-biz.json",
    "confidence": "Low",
    "country_frame": "United Kingdom",
@@ -1021,6 +1089,7 @@
   },
   "gesti-n": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/gesti-n.json",
    "confidence": "Low",
    "country_frame": "Peru",
@@ -1033,6 +1102,7 @@
   },
   "grist": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/grist.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1045,6 +1115,7 @@
   },
   "heise-online": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/heise-online.json",
    "confidence": "Medium",
    "country_frame": "Germany",
@@ -1057,6 +1128,7 @@
   },
   "hong-kong-free-press": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/hong-kong-free-press.json",
    "confidence": "Medium",
    "country_frame": "Hong Kong",
@@ -1069,6 +1141,7 @@
   },
   "infobae": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/infobae.json",
    "confidence": "Low",
    "country_frame": "Argentina",
@@ -1081,6 +1154,7 @@
   },
   "inside-climate-news": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/inside-climate-news.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1093,6 +1167,7 @@
   },
   "la-jornada": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/la-jornada.json",
    "confidence": "Medium",
    "country_frame": "Mexico",
@@ -1105,6 +1180,7 @@
   },
   "la-naci-n": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/la-naci-n.json",
    "confidence": "Medium",
    "country_frame": "Argentina",
@@ -1117,6 +1193,7 @@
   },
   "la-tercera": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/la-tercera.json",
    "confidence": "Medium",
    "country_frame": "Chile",
@@ -1129,6 +1206,7 @@
   },
   "la-vanguardia": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/la-vanguardia.json",
    "confidence": "Medium",
    "country_frame": "Spain",
@@ -1141,6 +1219,7 @@
   },
   "light-reading": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/light-reading.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1153,6 +1232,7 @@
   },
   "macrumors": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/macrumors.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1165,6 +1245,7 @@
   },
   "malay-mail": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/malay-mail.json",
    "confidence": "Low",
    "country_frame": "Malaysia",
@@ -1177,6 +1258,7 @@
   },
   "marketwatch": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/marketwatch.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1189,6 +1271,7 @@
   },
   "mbito": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/mbito.json",
    "confidence": "Low",
    "country_frame": "Argentina",
@@ -1201,6 +1284,7 @@
   },
   "medcity-news": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/medcity-news.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1213,6 +1297,7 @@
   },
   "mehr-news": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/mehr-news.json",
    "confidence": "Low",
    "country_frame": "Iran",
@@ -1226,6 +1311,7 @@
   },
   "middle-east-monitor": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/middle-east-monitor.json",
    "confidence": "Low",
    "country_frame": "United Kingdom",
@@ -1238,6 +1324,7 @@
   },
   "mobile-world-live": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/mobile-world-live.json",
    "confidence": "Low",
    "country_frame": "United Kingdom",
@@ -1250,6 +1337,7 @@
   },
   "morningstar": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/morningstar.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1262,6 +1350,7 @@
   },
   "nbc-news": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nbc-news.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1274,6 +1363,7 @@
   },
   "nikkei-asia": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nikkei-asia.json",
    "confidence": "Medium",
    "country_frame": "Japan",
@@ -1286,6 +1376,7 @@
   },
   "nrc": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nrc.json",
    "confidence": "Medium",
    "country_frame": "Netherlands",
@@ -1298,6 +1389,7 @@
   },
   "nyt-business": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nyt-business.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1310,6 +1402,7 @@
   },
   "nyt-climate": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nyt-climate.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1322,6 +1415,7 @@
   },
   "nyt-science": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nyt-science.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1334,6 +1428,7 @@
   },
   "nyt-u-s": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/nyt-u-s.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1346,6 +1441,7 @@
   },
   "pbs": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/pbs.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1359,6 +1455,7 @@
   },
   "politico-congress": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/politico-congress.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1371,6 +1468,7 @@
   },
   "politico-europe": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/politico-europe.json",
    "confidence": "Medium",
    "country_frame": "Pan European",
@@ -1383,6 +1481,7 @@
   },
   "popular-science": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/popular-science.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1395,6 +1494,7 @@
   },
   "pymnts": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/pymnts.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1407,6 +1507,7 @@
   },
   "rappler": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/rappler.json",
    "confidence": "Medium",
    "country_frame": "Philippines",
@@ -1419,6 +1520,7 @@
   },
   "reason": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/reason.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1432,6 +1534,7 @@
   },
   "roll-call": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/roll-call.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1444,6 +1547,7 @@
   },
   "rt-news": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/rt-news.json",
    "confidence": "Medium",
    "country_frame": "Ireland",
@@ -1456,6 +1560,7 @@
   },
   "scientific-american": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/scientific-american.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1468,6 +1573,7 @@
   },
   "scotusblog": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/scotusblog.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1480,6 +1586,7 @@
   },
   "semafor": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/semafor.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1492,6 +1599,7 @@
   },
   "siliconangle": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/siliconangle.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1504,6 +1612,7 @@
   },
   "space-com": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/space-com.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1516,6 +1625,7 @@
   },
   "stat-health": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/stat-health.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1528,6 +1638,7 @@
   },
   "tagesschau": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/tagesschau.json",
    "confidence": "Medium",
    "country_frame": "Germany",
@@ -1540,6 +1651,7 @@
   },
   "taipei-times": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/taipei-times.json",
    "confidence": "Low",
    "country_frame": "Taiwan",
@@ -1552,6 +1664,7 @@
   },
   "techcrunch": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/techcrunch.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1564,6 +1677,7 @@
   },
   "the-atlantic": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-atlantic.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1576,6 +1690,7 @@
   },
   "the-conversation": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-conversation.json",
    "confidence": "Medium",
    "country_frame": "International",
@@ -1588,6 +1703,7 @@
   },
   "the-express-tribune": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-express-tribune.json",
    "confidence": "Medium",
    "country_frame": "Pakistan",
@@ -1600,6 +1716,7 @@
   },
   "the-guardian-business": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-guardian-business.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -1612,6 +1729,7 @@
   },
   "the-guardian-environment": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-guardian-environment.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -1624,6 +1742,7 @@
   },
   "the-guardian-technology": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-guardian-technology.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -1636,6 +1755,7 @@
   },
   "the-guardian-uk-news": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-guardian-uk-news.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -1648,6 +1768,7 @@
   },
   "the-guardian-us-news": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-guardian-us-news.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -1660,6 +1781,7 @@
   },
   "the-guardian-world": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-guardian-world.json",
    "confidence": "High",
    "country_frame": "United Kingdom",
@@ -1672,6 +1794,7 @@
   },
   "the-hindu-international": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-hindu-international.json",
    "confidence": "Medium",
    "country_frame": "India",
@@ -1684,6 +1807,7 @@
   },
   "the-japan-times": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-japan-times.json",
    "confidence": "Medium",
    "country_frame": "Japan",
@@ -1696,6 +1820,7 @@
   },
   "the-kathmandu-post": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-kathmandu-post.json",
    "confidence": "Low",
    "country_frame": "Nepal",
@@ -1708,6 +1833,7 @@
   },
   "the-korea-times": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-korea-times.json",
    "confidence": "Low",
    "country_frame": "South Korea",
@@ -1720,6 +1846,7 @@
   },
   "the-record": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-record.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1732,6 +1859,7 @@
   },
   "the-register": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-register.json",
    "confidence": "Low",
    "country_frame": "United Kingdom",
@@ -1744,6 +1872,7 @@
   },
   "the-straits-times": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-straits-times.json",
    "confidence": "Medium",
    "country_frame": "Singapore",
@@ -1756,6 +1885,7 @@
   },
   "the-verge-ai": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/the-verge-ai.json",
    "confidence": "Medium",
    "country_frame": "United States",
@@ -1768,6 +1898,7 @@
   },
   "times-of-malta": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/times-of-malta.json",
    "confidence": "Medium",
    "country_frame": "Malta",
@@ -1780,6 +1911,7 @@
   },
   "vanguard-nigeria": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/vanguard-nigeria.json",
    "confidence": "Low",
    "country_frame": "Nigeria",
@@ -1792,6 +1924,7 @@
   },
   "washington-post-business": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/washington-post-business.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1804,6 +1937,7 @@
   },
   "washington-post-national": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/washington-post-national.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1816,6 +1950,7 @@
   },
   "washington-post-politics": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/washington-post-politics.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1828,6 +1963,7 @@
   },
   "washington-post-world": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/washington-post-world.json",
    "confidence": "High",
    "country_frame": "United States",
@@ -1840,6 +1976,7 @@
   },
   "yahoo-finance": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/yahoo-finance.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1852,6 +1989,7 @@
   },
   "yonhap-news": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/yonhap-news.json",
    "confidence": "Medium",
    "country_frame": "South Korea",
@@ -1864,6 +2002,7 @@
   },
   "zdf-heute": {
    "agreement": "Near",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/zdf-heute.json",
    "confidence": "Medium",
    "country_frame": "Germany",
@@ -1876,6 +2015,7 @@
   },
   "zdnet": {
    "agreement": "Agreed",
+   "status": "settled",
    "breakdown": "data/bias-breakdowns/zdnet.json",
    "confidence": "Low",
    "country_frame": "United States",
@@ -1891,6 +2031,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -1912,6 +2053,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -1933,6 +2075,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -1954,6 +2097,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -1975,6 +2119,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -1996,6 +2141,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -2017,6 +2163,7 @@
    "rating": "Left",
    "position": -3,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Left",
@@ -2038,6 +2185,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -2059,6 +2207,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2080,6 +2229,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2101,6 +2251,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2122,6 +2273,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -2143,6 +2295,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2164,6 +2317,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -2185,6 +2339,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2206,6 +2361,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2227,6 +2383,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2248,6 +2405,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2269,6 +2427,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -2290,6 +2449,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2311,6 +2471,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2332,6 +2493,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2353,6 +2515,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2374,6 +2537,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2395,6 +2559,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -2416,6 +2581,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2437,6 +2603,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -2458,6 +2625,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -2479,6 +2647,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -2500,6 +2669,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -2521,6 +2691,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2541,6 +2712,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2561,6 +2733,7 @@
    "rating": "Right",
    "position": 3,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Right",
@@ -2581,6 +2754,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2601,6 +2775,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2621,6 +2796,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2641,6 +2817,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2661,6 +2838,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -2681,6 +2859,7 @@
    "rating": "Right",
    "position": 3,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Right",
@@ -2701,6 +2880,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2721,6 +2901,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2741,6 +2922,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2761,6 +2943,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2781,6 +2964,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2801,6 +2985,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2821,6 +3006,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2841,6 +3027,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2861,6 +3048,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -2881,6 +3069,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2901,6 +3090,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2921,6 +3111,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -2941,6 +3132,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2961,6 +3153,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -2981,6 +3174,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -3001,6 +3195,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3021,6 +3216,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -3041,6 +3237,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -3061,6 +3258,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -3081,6 +3279,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -3101,6 +3300,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -3121,6 +3321,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3141,6 +3342,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3161,6 +3363,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3181,6 +3384,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -3201,6 +3405,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3221,6 +3426,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -3241,6 +3447,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -3261,6 +3468,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -3281,6 +3489,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -3301,6 +3510,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -3321,6 +3531,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3341,6 +3552,7 @@
    "rating": "Slight Right",
    "position": 1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Right",
@@ -3361,6 +3573,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3382,6 +3595,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3402,6 +3616,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3422,6 +3637,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3442,6 +3658,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3462,6 +3679,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -3482,6 +3700,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3502,6 +3721,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3522,6 +3742,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -3542,6 +3763,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3562,6 +3784,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3582,6 +3805,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3602,6 +3826,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3622,6 +3847,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3642,6 +3868,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -3662,6 +3889,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3682,6 +3910,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3702,6 +3931,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3722,6 +3952,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3742,6 +3973,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3762,6 +3994,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3782,6 +4015,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3802,6 +4036,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3822,6 +4057,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3842,6 +4078,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3862,6 +4099,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3882,6 +4120,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3902,6 +4141,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3922,6 +4162,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3942,6 +4183,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3962,6 +4204,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -3982,6 +4225,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4002,6 +4246,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4022,6 +4267,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4042,6 +4288,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4062,6 +4309,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4082,6 +4330,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4102,6 +4351,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4122,6 +4372,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4142,6 +4393,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4162,6 +4414,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4182,6 +4435,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4202,6 +4456,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4222,6 +4477,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4242,6 +4498,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4262,6 +4519,7 @@
    "rating": "Apolitical",
    "position": null,
    "agreement": "OneSided",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4282,6 +4540,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4302,6 +4561,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4322,6 +4582,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4342,6 +4603,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4362,6 +4624,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4382,6 +4645,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -4402,6 +4666,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4422,6 +4687,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4442,6 +4708,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4462,6 +4729,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4482,6 +4750,7 @@
    "rating": "Lean Right",
    "position": 2,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Right",
@@ -4502,6 +4771,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4522,6 +4792,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -4542,6 +4813,7 @@
    "rating": "Lean Left",
    "position": -2,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Lean Left",
@@ -4562,6 +4834,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4582,6 +4855,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -4602,6 +4876,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4622,6 +4897,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -4642,6 +4918,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Near",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -4662,6 +4939,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4682,6 +4960,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4702,6 +4981,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4722,6 +5002,7 @@
    "rating": "Slight Right",
    "position": 1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Right",
@@ -4742,6 +5023,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4762,6 +5044,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4782,6 +5065,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4802,6 +5086,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4822,6 +5107,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4842,6 +5128,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -4862,6 +5149,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4882,6 +5170,7 @@
    "rating": "Slight Left",
    "position": -1,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Slight Left",
@@ -4902,6 +5191,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4922,6 +5212,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4942,6 +5233,7 @@
    "rating": "Center",
    "position": 0,
    "agreement": "Agreed",
+   "status": "settled",
    "panel": {
     "Claude Opus 4.6": {
      "rating": "Center",
@@ -4956,6 +5248,5001 @@
    "date_rated": "2026-12-03",
    "cycle": 2,
    "breakdown": "data/bias-breakdowns/dc-news-now.json"
+  },
+  "10tv": {
+   "outlet": "10TV",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/10tv.json"
+  },
+  "11alive-com": {
+   "outlet": "11Alive.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/11alive-com.json"
+  },
+  "13wmaz": {
+   "outlet": "13WMAZ",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/13wmaz.json"
+  },
+  "4029tv-com": {
+   "outlet": "4029tv.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/4029tv-com.json"
+  },
+  "9news": {
+   "outlet": "9News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Australia",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/9news.json"
+  },
+  "aaj-tak": {
+   "outlet": "Aaj Tak",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "India",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/aaj-tak.json"
+  },
+  "abc4-utah": {
+   "outlet": "ABC4 Utah",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/abc4-utah.json"
+  },
+  "abcnews-com": {
+   "outlet": "abcnews.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/abcnews-com.json"
+  },
+  "al-jazeera-arabic": {
+   "outlet": "Al Jazeera (Arabic)",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Middle East / Qatar",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/al-jazeera-arabic.json"
+  },
+  "alaska-s-news-source": {
+   "outlet": "Alaska's News Source",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/alaska-s-news-source.json"
+  },
+  "amar-ujala": {
+   "outlet": "Amar Ujala",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Low"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "India",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/amar-ujala.json"
+  },
+  "anadolu-ajans": {
+   "outlet": "Anadolu Ajansı",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Turkey",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/anadolu-ajans.json"
+  },
+  "aninews-in": {
+   "outlet": "aninews.in",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "India",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/aninews-in.json"
+  },
+  "aol-com": {
+   "outlet": "aol.com",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/aol-com.json"
+  },
+  "ap-news": {
+   "outlet": "AP News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ap-news.json"
+  },
+  "arabnews-com": {
+   "outlet": "arabnews.com",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Saudi Arabia",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/arabnews-com.json"
+  },
+  "the-asahi-shimbun": {
+   "outlet": "The Asahi Shimbun",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Japan",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-asahi-shimbun.json"
+  },
+  "audacy": {
+   "outlet": "Audacy",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/audacy.json"
+  },
+  "azcentral-com": {
+   "outlet": "azcentral.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Split",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/azcentral-com.json"
+  },
+  "the-arizona-republic": {
+   "outlet": "The Arizona Republic",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Split",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-arizona-republic.json"
+  },
+  "bakersfieldnow-com": {
+   "outlet": "bakersfieldnow.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bakersfieldnow-com.json"
+  },
+  "balkan-insight": {
+   "outlet": "Balkan Insight",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Balkans (regional)",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/balkan-insight.json"
+  },
+  "bangor-daily-news": {
+   "outlet": "Bangor Daily News",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bangor-daily-news.json"
+  },
+  "bbc-arabic": {
+   "outlet": "BBC Arabic",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-arabic.json"
+  },
+  "bbc-asia": {
+   "outlet": "BBC Asia",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-asia.json"
+  },
+  "bbc-bangla": {
+   "outlet": "BBC Bangla",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-bangla.json"
+  },
+  "bbc-chinese": {
+   "outlet": "BBC Chinese",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-chinese.json"
+  },
+  "bbc-hindi": {
+   "outlet": "BBC Hindi",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-hindi.json"
+  },
+  "bbc-latin-america": {
+   "outlet": "BBC Latin America",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-latin-america.json"
+  },
+  "bbc-middle-east": {
+   "outlet": "BBC Middle East",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-middle-east.json"
+  },
+  "bbc-mundo": {
+   "outlet": "BBC Mundo",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom / Latin America",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-mundo.json"
+  },
+  "bbc-persian": {
+   "outlet": "BBC Persian",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-persian.json"
+  },
+  "bbc-russian": {
+   "outlet": "BBC Russian",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-russian.json"
+  },
+  "bbc-t-rk-e": {
+   "outlet": "BBC Türkçe",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-t-rk-e.json"
+  },
+  "bbc-uk": {
+   "outlet": "BBC UK",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-uk.json"
+  },
+  "bbc-urdu": {
+   "outlet": "BBC Urdu",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bbc-urdu.json"
+  },
+  "biopharma-dive": {
+   "outlet": "BioPharma Dive",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/biopharma-dive.json"
+  },
+  "bleacher-report": {
+   "outlet": "Bleacher Report",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/bleacher-report.json"
+  },
+  "book-riot": {
+   "outlet": "Book Riot",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/book-riot.json"
+  },
+  "buenos-aires-times": {
+   "outlet": "Buenos Aires Times",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Argentina",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/buenos-aires-times.json"
+  },
+  "business-standard": {
+   "outlet": "Business Standard",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "India",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/business-standard.json"
+  },
+  "canary-media": {
+   "outlet": "Canary Media",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/canary-media.json"
+  },
+  "cap-city-news": {
+   "outlet": "Cap City News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/cap-city-news.json"
+  },
+  "capitol-news-illinois": {
+   "outlet": "Capitol News Illinois",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/capitol-news-illinois.json"
+  },
+  "carbon-brief": {
+   "outlet": "Carbon Brief",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/carbon-brief.json"
+  },
+  "cbsnews-com": {
+   "outlet": "cbsnews.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/cbsnews-com.json"
+  },
+  "chicago-tribune": {
+   "outlet": "Chicago Tribune",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/chicago-tribune.json"
+  },
+  "click2houston": {
+   "outlet": "Click2Houston",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/click2houston.json"
+  },
+  "clickondetroit-wdiv-local-4": {
+   "outlet": "ClickOnDetroit | WDIV Local 4",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/clickondetroit-wdiv-local-4.json"
+  },
+  "clickorlando-com": {
+   "outlet": "clickorlando.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/clickorlando-com.json"
+  },
+  "clinical-trials-arena": {
+   "outlet": "Clinical Trials Arena",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/clinical-trials-arena.json"
+  },
+  "cnbc": {
+   "outlet": "CNBC",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Split",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/cnbc.json"
+  },
+  "cnn-arabic": {
+   "outlet": "CNN Arabic",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/cnn-arabic.json"
+  },
+  "columbia-missourian": {
+   "outlet": "Columbia Missourian",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/columbia-missourian.json"
+  },
+  "connecticut-public": {
+   "outlet": "Connecticut Public",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/connecticut-public.json"
+  },
+  "contemporary-pediatrics": {
+   "outlet": "Contemporary Pediatrics",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/contemporary-pediatrics.json"
+  },
+  "crain-s-grand-rapids-business": {
+   "outlet": "Crain's Grand Rapids Business",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/crain-s-grand-rapids-business.json"
+  },
+  "ct-mirror": {
+   "outlet": "CT Mirror",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ct-mirror.json"
+  },
+  "cyprus-mail-com": {
+   "outlet": "cyprus-mail.com",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Cyprus",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/cyprus-mail-com.json"
+  },
+  "dailyliberal-com-au": {
+   "outlet": "dailyliberal.com.au",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Australia",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/dailyliberal-com-au.json"
+  },
+  "dailynews-com": {
+   "outlet": "dailynews.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/dailynews-com.json"
+  },
+  "dakota-news-now": {
+   "outlet": "Dakota News Now",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/dakota-news-now.json"
+  },
+  "defense-news": {
+   "outlet": "Defense News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/defense-news.json"
+  },
+  "democracy-docket": {
+   "outlet": "Democracy Docket",
+   "rating": "Left",
+   "position": -3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/democracy-docket.json"
+  },
+  "denver-gazette": {
+   "outlet": "Denver Gazette",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "Split",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/denver-gazette.json"
+  },
+  "denverpost-com": {
+   "outlet": "denverpost.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/denverpost-com.json"
+  },
+  "der-spiegel": {
+   "outlet": "Der Spiegel",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Germany",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/der-spiegel.json"
+  },
+  "der-standard": {
+   "outlet": "Der Standard",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Austria",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/der-standard.json"
+  },
+  "die-zeit": {
+   "outlet": "Die Zeit",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Germany",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/die-zeit.json"
+  },
+  "the-diplomat": {
+   "outlet": "The Diplomat",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States (though focused on Asia-Pacific affairs)",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-diplomat.json"
+  },
+  "the-economist-asia": {
+   "outlet": "The Economist Asia",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-economist-asia.json"
+  },
+  "the-economist-business": {
+   "outlet": "The Economist Business",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-economist-business.json"
+  },
+  "the-economist-united-states": {
+   "outlet": "The Economist United States",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-economist-united-states.json"
+  },
+  "el-comercio-ecuador": {
+   "outlet": "El Comercio (Ecuador)",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Ecuador",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/el-comercio-ecuador.json"
+  },
+  "el-mundo": {
+   "outlet": "El Mundo",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Spain",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/el-mundo.json"
+  },
+  "el-paso-times": {
+   "outlet": "El Paso Times",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/el-paso-times.json"
+  },
+  "eldiario-es": {
+   "outlet": "elDiario.es",
+   "rating": "Left",
+   "position": -3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Spain",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/eldiario-es.json"
+  },
+  "electrek": {
+   "outlet": "Electrek",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/electrek.json"
+  },
+  "elko-daily-free-press": {
+   "outlet": "Elko Daily Free Press",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/elko-daily-free-press.json"
+  },
+  "err-news": {
+   "outlet": "ERR News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Estonia",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/err-news.json"
+  },
+  "forbes": {
+   "outlet": "Forbes",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/forbes.json"
+  },
+  "fox-13-news-utah": {
+   "outlet": "FOX 13 News Utah",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox-13-news-utah.json"
+  },
+  "fox-13-tampa-bay": {
+   "outlet": "FOX 13 Tampa Bay",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox-13-tampa-bay.json"
+  },
+  "fox-2": {
+   "outlet": "FOX 2",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox-2.json"
+  },
+  "fox-35-orlando": {
+   "outlet": "FOX 35 Orlando",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox-35-orlando.json"
+  },
+  "fox-9-minneapolis-st-paul": {
+   "outlet": "FOX 9 Minneapolis-St. Paul",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox-9-minneapolis-st-paul.json"
+  },
+  "fox-business": {
+   "outlet": "Fox Business",
+   "rating": "Right",
+   "position": 3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Right",
+     "position": 3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox-business.json"
+  },
+  "fox5-vegas": {
+   "outlet": "FOX5 Vegas",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox5-vegas.json"
+  },
+  "foxnews-com": {
+   "outlet": "foxnews.com",
+   "rating": "Right",
+   "position": 3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Right",
+     "position": 3,
+     "confidence": "High"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/foxnews-com.json"
+  },
+  "frankfurter-allgemeine": {
+   "outlet": "Frankfurter Allgemeine",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Germany",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/frankfurter-allgemeine.json"
+  },
+  "ft-energy": {
+   "outlet": "FT Energy",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ft-energy.json"
+  },
+  "game-developer": {
+   "outlet": "Game Developer",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/game-developer.json"
+  },
+  "guampdn-com": {
+   "outlet": "guampdn.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/guampdn-com.json"
+  },
+  "the-guardian-climate-crisis": {
+   "outlet": "The Guardian Climate Crisis",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-guardian-climate-crisis.json"
+  },
+  "the-guardian-energy-industry": {
+   "outlet": "The Guardian Energy Industry",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-guardian-energy-industry.json"
+  },
+  "the-guardian-law": {
+   "outlet": "The Guardian Law",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-guardian-law.json"
+  },
+  "the-guardian-science": {
+   "outlet": "The Guardian Science",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-guardian-science.json"
+  },
+  "the-guardian-us-politics": {
+   "outlet": "The Guardian US Politics",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-guardian-us-politics.json"
+  },
+  "handelsblatt": {
+   "outlet": "Handelsblatt",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Germany",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/handelsblatt.json"
+  },
+  "hartford-courant": {
+   "outlet": "Hartford Courant",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Split",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/hartford-courant.json"
+  },
+  "hindustan-times": {
+   "outlet": "Hindustan Times",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "India",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/hindustan-times.json"
+  },
+  "human-rights-watch": {
+   "outlet": "Human Rights Watch",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/human-rights-watch.json"
+  },
+  "ibtimes-com": {
+   "outlet": "ibtimes.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ibtimes-com.json"
+  },
+  "idaho-news-6": {
+   "outlet": "Idaho News 6",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/idaho-news-6.json"
+  },
+  "independent-arabia": {
+   "outlet": "Independent Arabia",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Saudi Arabia",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/independent-arabia.json"
+  },
+  "the-indian-express": {
+   "outlet": "The Indian Express",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "India",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-indian-express.json"
+  },
+  "infoworld": {
+   "outlet": "InfoWorld",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/infoworld.json"
+  },
+  "insider-nj": {
+   "outlet": "Insider NJ",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/insider-nj.json"
+  },
+  "interaksyon-philstar-com": {
+   "outlet": "interaksyon.philstar.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Philippines",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/interaksyon-philstar-com.json"
+  },
+  "irna-english": {
+   "outlet": "IRNA (English)",
+   "rating": "Strong Left",
+   "position": -4,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Strong Left",
+     "position": -4,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Iran",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/irna-english.json"
+  },
+  "kake": {
+   "outlet": "KAKE",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kake.json"
+  },
+  "kark": {
+   "outlet": "KARK",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kark.json"
+  },
+  "katu-com": {
+   "outlet": "katu.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/katu-com.json"
+  },
+  "kctv": {
+   "outlet": "KCTV",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kctv.json"
+  },
+  "ketr-org": {
+   "outlet": "ketr.org",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ketr-org.json"
+  },
+  "kgw": {
+   "outlet": "KGW",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kgw.json"
+  },
+  "kiro-7-news-seattle": {
+   "outlet": "KIRO 7 News Seattle",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kiro-7-news-seattle.json"
+  },
+  "kitv-com": {
+   "outlet": "kitv.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kitv-com.json"
+  },
+  "klas-8-news-now": {
+   "outlet": "KLAS 8 News Now",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/klas-8-news-now.json"
+  },
+  "kmj-now": {
+   "outlet": "KMJ Now",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kmj-now.json"
+  },
+  "kmuw-org": {
+   "outlet": "kmuw.org",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kmuw-org.json"
+  },
+  "koaa-com": {
+   "outlet": "koaa.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/koaa-com.json"
+  },
+  "koat": {
+   "outlet": "KOAT",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/koat.json"
+  },
+  "koco": {
+   "outlet": "KOCO",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/koco.json"
+  },
+  "koin-com": {
+   "outlet": "KOIN.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/koin-com.json"
+  },
+  "koreatimes-co-kr": {
+   "outlet": "koreatimes.co.kr",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "South Korea",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/koreatimes-co-kr.json"
+  },
+  "krqe": {
+   "outlet": "KRQE",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/krqe.json"
+  },
+  "ksat": {
+   "outlet": "KSAT",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ksat.json"
+  },
+  "ksat-com": {
+   "outlet": "ksat.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ksat-com.json"
+  },
+  "ksn-com": {
+   "outlet": "KSN.com",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ksn-com.json"
+  },
+  "ksn-tv": {
+   "outlet": "KSN-TV",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ksn-tv.json"
+  },
+  "ktar-news-92-3-fm": {
+   "outlet": "KTAR News 92.3 FM",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ktar-news-92-3-fm.json"
+  },
+  "ktvn": {
+   "outlet": "KTVN",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ktvn.json"
+  },
+  "kunm-org": {
+   "outlet": "kunm.org",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kunm-org.json"
+  },
+  "kvoa": {
+   "outlet": "KVOA",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kvoa.json"
+  },
+  "kwit-org": {
+   "outlet": "kwit.org",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kwit-org.json"
+  },
+  "kxly-com": {
+   "outlet": "KXLY.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kxly-com.json"
+  },
+  "kzyx-org": {
+   "outlet": "kzyx.org",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kzyx-org.json"
+  },
+  "lianhe-zaobao": {
+   "outlet": "Lianhe Zaobao",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Singapore",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/lianhe-zaobao.json"
+  },
+  "local21news-com": {
+   "outlet": "local21news.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/local21news-com.json"
+  },
+  "localnews8-com": {
+   "outlet": "localnews8.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/localnews8-com.json"
+  },
+  "lowellsun-com": {
+   "outlet": "lowellsun.com",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/lowellsun-com.json"
+  },
+  "lsm-english": {
+   "outlet": "LSM (English)",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Latvia",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/lsm-english.json"
+  },
+  "marginal-revolution": {
+   "outlet": "Marginal Revolution",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/marginal-revolution.json"
+  },
+  "marketplace-org": {
+   "outlet": "Marketplace.org",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/marketplace-org.json"
+  },
+  "maryland-daily-record": {
+   "outlet": "Maryland Daily Record",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/maryland-daily-record.json"
+  },
+  "mint": {
+   "outlet": "Mint",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "India",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/mint.json"
+  },
+  "mississippi-free-press": {
+   "outlet": "Mississippi Free Press",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/mississippi-free-press.json"
+  },
+  "mlb-com": {
+   "outlet": "MLB.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/mlb-com.json"
+  },
+  "mlive-com": {
+   "outlet": "MLive.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/mlive-com.json"
+  },
+  "mother-jones": {
+   "outlet": "Mother Jones",
+   "rating": "Left",
+   "position": -3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/mother-jones.json"
+  },
+  "mystateline": {
+   "outlet": "MyStateline",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/mystateline.json"
+  },
+  "naftemporiki": {
+   "outlet": "Naftemporiki",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Greece",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/naftemporiki.json"
+  },
+  "national-park-service-gov": {
+   "outlet": "National Park Service (.gov)",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/national-park-service-gov.json"
+  },
+  "nbc-7-san-diego": {
+   "outlet": "NBC 7 San Diego",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nbc-7-san-diego.json"
+  },
+  "nbc-connecticut": {
+   "outlet": "NBC Connecticut",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nbc-connecticut.json"
+  },
+  "nbc-montana": {
+   "outlet": "NBC Montana",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nbc-montana.json"
+  },
+  "nbc-new-york": {
+   "outlet": "NBC New York",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nbc-new-york.json"
+  },
+  "nbcchicago-com": {
+   "outlet": "nbcchicago.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nbcchicago-com.json"
+  },
+  "nbclosangeles-com": {
+   "outlet": "nbclosangeles.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nbclosangeles-com.json"
+  },
+  "nebraska-examiner": {
+   "outlet": "Nebraska Examiner",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nebraska-examiner.json"
+  },
+  "nebraska-public-media": {
+   "outlet": "Nebraska Public Media",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nebraska-public-media.json"
+  },
+  "network-world": {
+   "outlet": "Network World",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/network-world.json"
+  },
+  "the-new-stack": {
+   "outlet": "The New Stack",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-new-stack.json"
+  },
+  "news-on-6": {
+   "outlet": "News On 6",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/news-on-6.json"
+  },
+  "news-prairiepublic-org": {
+   "outlet": "news.prairiepublic.org",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/news-prairiepublic-org.json"
+  },
+  "news4sanantonio-com": {
+   "outlet": "news4sanantonio.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/news4sanantonio-com.json"
+  },
+  "newscentermaine-com": {
+   "outlet": "newscentermaine.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/newscentermaine-com.json"
+  },
+  "newschannel9-com": {
+   "outlet": "newschannel9.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/newschannel9-com.json"
+  },
+  "newsday-com": {
+   "outlet": "newsday.com",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/newsday-com.json"
+  },
+  "newser-com": {
+   "outlet": "newser.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/newser-com.json"
+  },
+  "north-dakota-monitor": {
+   "outlet": "North Dakota Monitor",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/north-dakota-monitor.json"
+  },
+  "npr-health": {
+   "outlet": "NPR Health",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/npr-health.json"
+  },
+  "npr-illinois": {
+   "outlet": "NPR Illinois",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/npr-illinois.json"
+  },
+  "npr-science": {
+   "outlet": "NPR Science",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/npr-science.json"
+  },
+  "nu-nl": {
+   "outlet": "NU.nl",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Netherlands",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nu-nl.json"
+  },
+  "nyt-well-health": {
+   "outlet": "NYT Well/Health",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nyt-well-health.json"
+  },
+  "oilprice-com": {
+   "outlet": "OilPrice.com",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/oilprice-com.json"
+  },
+  "orf": {
+   "outlet": "ORF",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Austria",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/orf.json"
+  },
+  "park-record-park-city-utah": {
+   "outlet": "Park Record | Park City, Utah",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/park-record-park-city-utah.json"
+  },
+  "patch": {
+   "outlet": "Patch",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/patch.json"
+  },
+  "phys-org": {
+   "outlet": "Phys.org",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "International science reporting, assessed against the United States political spectrum",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/phys-org.json"
+  },
+  "pjmedia-com": {
+   "outlet": "pjmedia.com",
+   "rating": "Right",
+   "position": 3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Right",
+     "position": 3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/pjmedia-com.json"
+  },
+  "the-punch": {
+   "outlet": "The Punch",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Nigeria",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-punch.json"
+  },
+  "the-quantum-insider": {
+   "outlet": "The Quantum Insider",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-quantum-insider.json"
+  },
+  "radio-free-europe-radio-liberty": {
+   "outlet": "Radio Free Europe/Radio Liberty",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/radio-free-europe-radio-liberty.json"
+  },
+  "the-regulatory-review": {
+   "outlet": "The Regulatory Review",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-regulatory-review.json"
+  },
+  "rhode-island-current": {
+   "outlet": "Rhode Island Current",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/rhode-island-current.json"
+  },
+  "rnz-co-nz": {
+   "outlet": "rnz.co.nz",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "New Zealand",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/rnz-co-nz.json"
+  },
+  "s-ddeutsche-zeitung": {
+   "outlet": "Süddeutsche Zeitung",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Germany",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/s-ddeutsche-zeitung.json"
+  },
+  "sbs-com-au": {
+   "outlet": "sbs.com.au",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Australia",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/sbs-com-au.json"
+  },
+  "science": {
+   "outlet": "Science",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/science.json"
+  },
+  "smithsonian-magazine": {
+   "outlet": "Smithsonian Magazine",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/smithsonian-magazine.json"
+  },
+  "south-china-morning-post": {
+   "outlet": "South China Morning Post",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Hong Kong",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/south-china-morning-post.json"
+  },
+  "south-dakota-searchlight": {
+   "outlet": "South Dakota Searchlight",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/south-dakota-searchlight.json"
+  },
+  "spectrum-news": {
+   "outlet": "Spectrum News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/spectrum-news.json"
+  },
+  "stat-news-outlet": {
+   "outlet": "STAT News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/stat-news-outlet.json"
+  },
+  "the-state": {
+   "outlet": "The State",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/the-state.json"
+  },
+  "stuff": {
+   "outlet": "Stuff",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "New Zealand",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/stuff.json"
+  },
+  "svt-nyheter": {
+   "outlet": "SVT Nyheter",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Sweden",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/svt-nyheter.json"
+  },
+  "taz": {
+   "outlet": "taz",
+   "rating": "Left",
+   "position": -3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Left",
+     "position": -3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "Germany",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/taz.json"
+  },
+  "techrepublic": {
+   "outlet": "TechRepublic",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/techrepublic.json"
+  },
+  "theepochtimes-com": {
+   "outlet": "theepochtimes.com",
+   "rating": "Right",
+   "position": 3,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Not ratable"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Right",
+     "position": 3,
+     "confidence": "Medium"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/theepochtimes-com.json"
+  },
+  "thegazette-com": {
+   "outlet": "thegazette.com",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/thegazette-com.json"
+  },
+  "ukiahdailyjournal-com": {
+   "outlet": "ukiahdailyjournal.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Low"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ukiahdailyjournal-com.json"
+  },
+  "ukrainska-pravda-english": {
+   "outlet": "Ukrainska Pravda (English)",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Ukraine",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ukrainska-pravda-english.json"
+  },
+  "ukrinform": {
+   "outlet": "Ukrinform",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Ukraine",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/ukrinform.json"
+  },
+  "un-news": {
+   "outlet": "UN News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "International / multilateral",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/un-news.json"
+  },
+  "valley-news-live": {
+   "outlet": "Valley News Live",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/valley-news-live.json"
+  },
+  "verfassungsblog": {
+   "outlet": "Verfassungsblog",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "Germany",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/verfassungsblog.json"
+  },
+  "voice-of-america": {
+   "outlet": "Voice of America",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "High"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/voice-of-america.json"
+  },
+  "vtdigger": {
+   "outlet": "VTDigger",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/vtdigger.json"
+  },
+  "wbaltv-com": {
+   "outlet": "wbaltv.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wbaltv-com.json"
+  },
+  "wbay-com": {
+   "outlet": "wbay.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wbay-com.json"
+  },
+  "wbtv": {
+   "outlet": "WBTV",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wbtv.json"
+  },
+  "wdbo-com": {
+   "outlet": "wdbo.com",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wdbo-com.json"
+  },
+  "wdel": {
+   "outlet": "WDEL",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wdel.json"
+  },
+  "weau-com": {
+   "outlet": "weau.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/weau-com.json"
+  },
+  "wfae-org": {
+   "outlet": "wfae.org",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wfae-org.json"
+  },
+  "wgauradio-com": {
+   "outlet": "wgauradio.com",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wgauradio-com.json"
+  },
+  "wglt-org": {
+   "outlet": "wglt.org",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wglt-org.json"
+  },
+  "whdh": {
+   "outlet": "WHDH",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/whdh.json"
+  },
+  "whqr-org": {
+   "outlet": "whqr.org",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/whqr-org.json"
+  },
+  "winknews-com": {
+   "outlet": "winknews.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/winknews-com.json"
+  },
+  "wisn-com": {
+   "outlet": "wisn.com",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wisn-com.json"
+  },
+  "wkmg": {
+   "outlet": "WKMG",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wkmg.json"
+  },
+  "wkms-org": {
+   "outlet": "wkms.org",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wkms-org.json"
+  },
+  "wkno-fm": {
+   "outlet": "WKNO FM",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wkno-fm.json"
+  },
+  "wlbt": {
+   "outlet": "WLBT",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wlbt.json"
+  },
+  "wmtw-com": {
+   "outlet": "wmtw.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wmtw-com.json"
+  },
+  "wpde-com": {
+   "outlet": "wpde.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wpde-com.json"
+  },
+  "wsls": {
+   "outlet": "WSLS",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wsls.json"
+  },
+  "wsls-com": {
+   "outlet": "wsls.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wsls-com.json"
+  },
+  "wthr": {
+   "outlet": "WTHR",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wthr.json"
+  },
+  "wtop-news": {
+   "outlet": "WTOP News",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wtop-news.json"
+  },
+  "wuft-org": {
+   "outlet": "wuft.org",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wuft-org.json"
+  },
+  "wv-news": {
+   "outlet": "WV News",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wv-news.json"
+  },
+  "wwltv-com": {
+   "outlet": "WWLTV.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wwltv-com.json"
+  },
+  "wxii12-com": {
+   "outlet": "wxii12.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/wxii12-com.json"
+  },
+  "yahoo-finance-uk": {
+   "outlet": "Yahoo Finance UK",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "OneSided",
+   "status": "provisional",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0,
+     "confidence": "Medium"
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Not ratable"
+    }
+   },
+   "country_frame": "United Kingdom",
+   "date_rated": "2026-12-02",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/yahoo-finance-uk.json"
   }
  }
 }

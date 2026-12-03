@@ -67,7 +67,32 @@ def aggregation_for(rec):
                 text += " with %s confidence" % call["confidence"]
             calls.append(text)
         parts.append(" and ".join(calls) + ".")
-        if rec["rating"] == "Apolitical":
+        if rec.get("status") == "provisional":
+            # A provisional rating (owner ruling, 2026-12-03):
+            # published rather than held, and marked as resting
+            # on less than a settled panel. The sentence says
+            # which shape it is, mechanically, from the record's
+            # own agreement state.
+            if rec["agreement"] == "Split":
+                parts.append(
+                    "The published rating is %s %s, the midpoint "
+                    "of the raters' two calls, published as "
+                    "provisional because the raters disagreed, "
+                    "with agreement state %s."
+                    % (rec["rating"], fmt_pos(rec["position"]),
+                       rec["agreement"])
+                )
+            else:
+                parts.append(
+                    "The published rating is %s %s, one rater's "
+                    "call, published as provisional because the "
+                    "other rater could not rate the outlet from "
+                    "the evidence available, with agreement "
+                    "state %s."
+                    % (rec["rating"], fmt_pos(rec["position"]),
+                       rec["agreement"])
+                )
+        elif rec["rating"] == "Apolitical":
             parts.append(
                 "The published rating is Apolitical: the outlet "
                 "sits off the left right scale rather than on it, "
@@ -112,6 +137,7 @@ def build(feed_id, rec, scale):
         "position": position,
         "agreement": rec["agreement"],
         "country_frame": rec.get("country_frame"),
+        **({"status": rec["status"]} if rec.get("status") else {}),
         "date_rated": rec.get("date_rated"),
         "cycle": rec.get("cycle"),
     }

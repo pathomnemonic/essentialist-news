@@ -259,9 +259,16 @@
       biasIndex && bl ? bl.ratingFor(biasIndex, link.source) : null;
     var biasLabel = bl ? bl.sourceBiasLabel(biasEntry) : null;
     if (biasLabel) {
+      // A provisional rating (owner ruling, 2026-12-03) carries
+      // the provisional class beside its word: the stylesheet
+      // marks it in yellow, so an unsettled finding never reads
+      // as a settled one.
+      var biasClass =
+        "source-bias" +
+        (biasEntry.status === "provisional" ? " provisional" : "");
       var biasUrl = bl.breakdownUrlFor(biasEntry);
       if (biasUrl) {
-        var biasLink = el("a", "source-bias", biasLabel);
+        var biasLink = el("a", biasClass, biasLabel);
         biasLink.href = biasUrl;
         biasLink.setAttribute(
           "aria-label",
@@ -269,7 +276,7 @@
         );
         li.appendChild(biasLink);
       } else {
-        li.appendChild(el("span", "source-bias", biasLabel));
+        li.appendChild(el("span", biasClass, biasLabel));
       }
     }
     // The outlet's own headline shows only when it says something
@@ -486,16 +493,28 @@
     pop.appendChild(el("h3", "bias-pop-title", entry.outlet));
     pop.appendChild(el(
       "p", "bias-pop-rating",
-      "Rated " + entry.rating
+      "Rated " + entry.rating +
+        (entry.status === "provisional" ? " · Provisional" : "")
     ));
-    pop.appendChild(el(
-      "p", "bias-pop-text",
-      "This is our own rating. A panel of three AI reviewers rated " +
-        "this outlet independently, each working from an evidence pack " +
-        "covering its ownership, funding and sponsorships, endorsement " +
-        "history, and corrections practice. The published rating is " +
-        "the panel's middle rating."
-    ));
+    if (entry.status === "provisional") {
+      // The provisional explanation (owner ruling, 2026-12-03),
+      // in place of the settled panel text below: this rating
+      // did not come from a settled panel, and the pop up says
+      // so in plain words.
+      pop.appendChild(el(
+        "p", "bias-pop-text",
+        bl.provisionalNote(entry.agreement)
+      ));
+    } else {
+      pop.appendChild(el(
+        "p", "bias-pop-text",
+        "This is our own rating. A panel of three AI reviewers rated " +
+          "this outlet independently, each working from an evidence pack " +
+          "covering its ownership, funding and sponsorships, endorsement " +
+          "history, and corrections practice. The published rating is " +
+          "the panel's middle rating."
+      ));
+    }
     var url = bl.breakdownUrlFor(entry);
     if (url) {
       var link = el("a", "bias-pop-link", "The full breakdown");
@@ -582,11 +601,16 @@
       var entry =
         biasIndex && bl ? bl.ratingFor(biasIndex, link.source) : null;
       if (entry) {
-        var colors = bl.pillColors(entry.position, entry.rating);
+        // A provisional rating (owner ruling, 2026-12-03):
+        // pillColors returns the yellow ground for it, and the
+        // word Provisional rides beside the pill, so the mark
+        // is carried in words as well as in color.
+        var provisional = entry.status === "provisional";
+        var colors = bl.pillColors(entry.position, entry.rating, entry.status);
         var url = bl.breakdownUrlFor(entry);
         var pill = el(
           url ? "a" : "span",
-          "bias-pill source-pill",
+          "bias-pill source-pill" + (provisional ? " provisional" : ""),
           entry.outlet
         );
         pill.style.background = colors.background;
@@ -595,10 +619,14 @@
           pill.href = url;
           pill.setAttribute(
             "aria-label",
-            "Why this rating? " + entry.outlet + ": " + entry.rating
+            "Why this rating? " + entry.outlet + ": " + entry.rating +
+              (provisional ? " (provisional)" : "")
           );
         }
         li.appendChild(pill);
+        if (provisional) {
+          li.appendChild(el("span", "provisional-tag", "Provisional"));
+        }
       }
       list.appendChild(li);
     });

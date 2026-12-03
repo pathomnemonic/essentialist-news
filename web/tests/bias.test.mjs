@@ -438,3 +438,111 @@ test("pillColors: blue to red at the rating's intensity, purple at center, green
       .includes("from Slight Left to Slight Right"));
   assert.equal(B.agreementNote("bogus", []), "");
 });
+
+// Provisional ratings (owner ruling, 2026-12-03): a finding the
+// panel could not settle (OneSided or Split) is published rather
+// than held, marked provisional in yellow with the word
+// Provisional beside it. Settled ratings render exactly as
+// before; these tests pin both halves of that rule.
+const PROVISIONAL = {
+  product: "Essentialist News",
+  ratings: {
+    reuters: { outlet: "Reuters", rating: "Center", position: 0, agreement: "Agreed", status: "settled" },
+    vtdigger: { outlet: "VTDigger", rating: "Slight Left", position: -1, agreement: "OneSided", status: "provisional" },
+    cnbc: { outlet: "CNBC", rating: "Center", position: 0, agreement: "Split", status: "provisional" },
+    "legacy-wire": { outlet: "Legacy Wire", rating: "Lean Right", position: 2, agreement: "Near" },
+  },
+};
+
+test("buildIndex carries the status, defaulting a record without one to settled", () => {
+  const index = B.buildIndex(PROVISIONAL);
+  assert.equal(B.ratingFor(index, "VTDigger").status, "provisional");
+  assert.equal(B.ratingFor(index, "CNBC").status, "provisional");
+  assert.equal(B.ratingFor(index, "Reuters").status, "settled");
+  assert.equal(B.ratingFor(index, "Legacy Wire").status, "settled");
+});
+
+test("pillColors is yellow for a provisional rating at any position", () => {
+  const yellow = { background: "#f2c230", color: "#1c2b3a" };
+  assert.deepEqual(B.pillColors(-1, "Slight Left", "provisional"), yellow);
+  assert.deepEqual(B.pillColors(0, "Center", "provisional"), yellow);
+  assert.deepEqual(B.pillColors(3, "Right", "provisional"), yellow);
+  // The settled calls, with or without the new argument, are
+  // exactly the colors they were before the status existed.
+  assert.deepEqual(B.pillColors(-1, "Slight Left", "settled"), B.pillColors(-1, "Slight Left"));
+  assert.deepEqual(B.pillColors(0, "Center"), { background: "#e9e4f2", color: "#463663" });
+  assert.deepEqual(B.pillColors(null, "Apolitical", "settled"), { background: "#e2efe3", color: "#2f4d34" });
+});
+
+test("sourceBiasLabel adds the word Provisional only to a provisional rating", () => {
+  const index = B.buildIndex(PROVISIONAL);
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "VTDigger")), "Slight Left · Provisional");
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "CNBC")), "Center · Provisional");
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "Reuters")), "Center");
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "Legacy Wire")), "Lean Right");
+});
+
+test("provisionalNote explains the two provisional shapes and nothing else", () => {
+  assert.ok(B.provisionalNote("OneSided").includes("only one of the panel's raters"));
+  assert.ok(B.provisionalNote("Split").includes("midpoint of their calls"));
+  assert.ok(B.provisionalNote("Split").includes("yellow"));
+  assert.equal(B.provisionalNote("Agreed"), "");
+  assert.equal(B.provisionalNote("Near"), "");
+  assert.equal(B.provisionalNote("bogus"), "");
+});
+
+test("ratedOutlets and breakdownView carry the status through", () => {
+  const list = B.ratedOutlets(PROVISIONAL);
+  assert.equal(list.find((o) => o.feedId === "vtdigger").status, "provisional");
+  assert.equal(list.find((o) => o.feedId === "reuters").status, "settled");
+  const view = B.breakdownView({
+    outlet: "VTDigger", rating: "Slight Left", position: -1,
+    agreement: "OneSided", status: "provisional", feed_id: "vtdigger",
+  });
+  assert.equal(view.status, "provisional");
+  const settled = B.breakdownView({
+    outlet: "Reuters", rating: "Center", position: 0,
+    agreement: "Agreed", feed_id: "reuters",
+  });
+  assert.equal(settled.status, "settled");
+});
+
+test("the published ratings file: settled entries untouched, provisionals well formed", async () => {
+  const fs = await import("node:fs");
+  const dataUrl = new URL("../data/bias-ratings.json", import.meta.url);
+  const data = JSON.parse(fs.readFileSync(dataUrl, "utf8"));
+  const records = Object.entries(data.ratings);
+  const settled = records.filter(([, r]) => r.status === "settled");
+  const provisional = records.filter(([, r]) => r.status === "provisional");
+  // Every record carries a status, and the split is the one the
+  // 2026-12-03 backfill produced: the 292 settled records that
+  // were live before it, plus the held findings it published.
+  assert.equal(settled.length + provisional.length, records.length);
+  assert.equal(settled.length, 292);
+  assert.equal(provisional.length, 240);
+  for (const [key, r] of records) {
+    // The label always matches the file's own scale.
+    if (r.rating !== "Apolitical") assert.equal(data.scale[String(r.position)], r.rating, key);
+    // A provisional record is only ever a OneSided or a Split
+    // finding; a settled panel outcome is never provisional.
+    if (r.status === "provisional") assert.ok(r.agreement === "OneSided" || r.agreement === "Split", key);
+    if (r.agreement === "Agreed" || r.agreement === "Near") assert.equal(r.status, "settled", key);
+    // Every record's breakdown file exists beside the ratings
+    // file (keyed by feed id; the oldest records predate the
+    // breakdown pointer field, so the check goes by key).
+    const bd = new URL("../data/bias-breakdowns/" + key + ".json", import.meta.url);
+    assert.ok(fs.existsSync(bd), key + " breakdown");
+  }
+  // The provisional panels record both raters' calls: a
+  // OneSided panel holds exactly one position, a Split panel
+  // holds two, and the published position is the midpoint.
+  for (const [key, r] of provisional) {
+    const calls = Object.values(r.panel).filter((c) => typeof c.position === "number");
+    if (r.agreement === "OneSided") assert.equal(calls.length, 1, key);
+    if (r.agreement === "Split") {
+      assert.equal(calls.length, 2, key);
+      const mid = (calls[0].position + calls[1].position) / 2;
+      assert.equal(r.position, Math.trunc(mid), key);
+    }
+  }
+});
