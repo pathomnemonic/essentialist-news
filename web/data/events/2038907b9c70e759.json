@@ -1,22 +1,20 @@
 {
  "id": "2038907b9c70e759",
  "headline": "Nvidia and SpaceX partner to launch orbital AI data centers",
- "consensus_summary": "Nvidia has announced a partnership with SpaceX to develop an orbital computing platform featuring Nvidia Kyber Galaxy infrastructure based on the Vera Rubin architecture, with plans to launch AI data centers into space by 2027.",
- "summary_long": "Nvidia has announced a collaboration with SpaceX to build a full-stack space computing platform designed to bring accelerated artificial intelligence infrastructure into Earth's orbit. Unveiled at GTC Washington, D.C., the initiative utilizes Nvidia's Kyber Galaxy system\u2014a redrawn version of the Vera Rubin NVL72 architecture\u2014to power satellite-based AI data centers and geospatial agent workflows. The first deployment of this orbital supercomputer hardware is scheduled for 2027. This development extends Nvidia's expanding enterprise offerings, which also include general availability of Vera Rubin systems on Amazon Web Services for terrestrial model training and agentic AI.",
- "simple_summary": "Nvidia and SpaceX are teaming up to put artificial intelligence computers into space. They plan to launch special data centers into orbit by the year 2027.",
+ "consensus_summary": "Nvidia has announced a partnership with SpaceX to deploy orbital data centers and AI computing infrastructure using Nvidia's Vera Rubin architecture, with initial launches slated for 2027. The initiative aims to process geospatial data and run AI workloads directly from space.",
+ "summary_long": "Nvidia and SpaceX have announced a collaboration to build a space-based computing platform designed to host artificial intelligence workloads in orbit. Unveiled at a conference in Washington, D.C., the initiative will utilize Nvidia's newly available Vera Rubin NVL72 architecture adapted into a specialized orbital system known as Kyber Galaxy, integrated into SpaceX satellites. Company executives emphasize the potential to industrialize space through localized data processing and satellite-to-insight workflows. At the same time, Nvidia also rolled out terrestrial enterprise advancements, bringing its Vera Rubin hardware to general availability on Amazon Web Services to support large-scale model training and agentic AI systems.",
+ "simple_summary": "Nvidia and SpaceX are teaming up to send computer servers into space. These orbiting data centers will use artificial intelligence to process pictures and data from satellites starting in 2027.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some reports emphasize the corporate cloud integration on Earth, while others focus on the futuristic prospect of industrializing space via SpaceX."
+   "text": "Some reports emphasize the broader AWS cloud release, while others focus specifically on the SpaceX orbital computing partnership."
   }
  ],
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 5.8,
- "score_flags": [
-  "intent_cap"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -109,9 +107,9 @@
  "score_history": [
   {
    "at": "2026-12-01T12:03:08+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-01T12:03:08+00:00"
