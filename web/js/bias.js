@@ -19,6 +19,16 @@
 //
 // An outlet the panel has not rated shows nothing: no placeholder,
 // no guess, no inherited rating from a parent brand.
+//
+// One rating sits off the scale entirely (owner ruling,
+// 2026-12-02): Apolitical. Where an outlet's own output is
+// overwhelmingly not about politics (weather, sports, community
+// news, crime), a left or right position does not apply, and the
+// outlet is published as Apolitical rather than as Center or not
+// at all. Its record carries the word with a null position: no
+// step of the nine point scale is claimed for it, it belongs to
+// no band, and the coverage counts never include it, but the
+// outlet still shows its label everywhere a rated outlet does.
 (function (global) {
   "use strict";
 
@@ -50,7 +60,14 @@
       if (!rec || typeof rec !== "object") return;
       if (typeof rec.outlet !== "string" || !rec.outlet) return;
       if (typeof rec.rating !== "string" || !rec.rating) return;
-      if (typeof rec.position !== "number" || !isFinite(rec.position)) return;
+      // A scale rating needs its numeric position; an Apolitical
+      // record needs exactly the opposite, a null position, so
+      // neither shape can borrow the other's claim.
+      if (rec.rating === "Apolitical") {
+        if (rec.position !== null) return;
+      } else if (typeof rec.position !== "number" || !isFinite(rec.position)) {
+        return;
+      }
       if (typeof rec.agreement !== "string" || !rec.agreement) return;
       byName[normalizeOutletName(rec.outlet)] = {
         feedId: feedId,
@@ -110,13 +127,20 @@
   // outlet's name on a ground colored by its lean, blue for the
   // left and red for the right on the United States convention
   // the coverage bar already uses, at an intensity that grows
-  // with the distance from center. Center is a neutral gray.
-  // Lightness runs from pale at one step out to deep at four, and
-  // the ink flips to white once the ground is deep enough that
-  // white reads better (contrast at least 4.5:1 at every step).
-  function pillColors(position) {
+  // with the distance from center. Center is purple (owner
+  // ruling, 2026-12-02: pale lavender, deep purple ink), and
+  // Apolitical is green (the same ruling: pale sage, deep green
+  // ink), the one color no step of the scale uses, because the
+  // rating is not on the scale. Lightness runs from pale at one
+  // step out to deep at four, and the ink flips to white once
+  // the ground is deep enough that white reads better (contrast
+  // at least 4.5:1 at every step).
+  function pillColors(position, rating) {
+    if (rating === "Apolitical") {
+      return { background: "#e2efe3", color: "#2f4d34" };
+    }
     if (typeof position !== "number" || !isFinite(position) || position === 0) {
-      return { background: "#e8edf3", color: "#43536a" };
+      return { background: "#e9e4f2", color: "#463663" };
     }
     var t = Math.min(1, Math.abs(position) / 4);
     var light = 88 - 43 * t;
@@ -174,6 +198,22 @@
     return "";
   }
 
+  // What Apolitical means, in plain words, for the Why this
+  // rating page (owner ruling, 2026-12-02): the one place the
+  // category is explained, in the same voice as the agreement
+  // notes. It is a description of what the outlet covers, never
+  // a midpoint claim.
+  function apoliticalNote() {
+    return (
+      "Apolitical means this outlet's own coverage is overwhelmingly " +
+      "not about politics: weather, sports, community news and crime " +
+      "make up nearly all of it, so a left or right position does " +
+      "not apply. It is a description of what the outlet covers, " +
+      "not a midpoint between left and right, and the outlet sits " +
+      "off the scale rather than at its center."
+    );
+  }
+
   // The card face's line for the lead outlet, quiet and factual:
   // the outlet, its rating word, and how much the panel agreed.
   // "Lead source Reuters · Center · Agreed". Null when the lead
@@ -225,8 +265,18 @@
   var ONE_SIDED_SHARE = 0.7;
   var ONE_SIDED_OPPOSITE = 0.1;
 
+  // The rated sources that sit on the scale: an Apolitical
+  // outlet is rated, and shows its label, but it has no band, so
+  // the coverage of the scale (its shares, its threshold, its
+  // counts) never includes it.
+  function scaledSources(index, outletNames) {
+    return ratedSources(index, outletNames).filter(function (entry) {
+      return bandOf(entry.position) !== null;
+    });
+  }
+
   function coverage(index, outletNames) {
-    var rated = ratedSources(index, outletNames);
+    var rated = scaledSources(index, outletNames);
     if (rated.length < COVERAGE_MIN_RATED) return null;
     var counts = { left: 0, center: 0, right: 0 };
     rated.forEach(function (entry) {
@@ -255,10 +305,12 @@
   // the foot needs the counts even when fewer than
   // COVERAGE_MIN_RATED rated sources cover the story. The bar
   // itself still waits for the threshold (coverage above); this
-  // only reports what is there: how many rated sources, and how
-  // they split. rated is 0 when no rated source covers the story.
+  // only reports what is there: how many rated sources sit on
+  // the scale, and how they split. rated is 0 when no on scale
+  // rated source covers the story (an Apolitical source, rated
+  // but off the scale, never counts here).
   function coverageCounts(index, outletNames) {
-    var rated = ratedSources(index, outletNames);
+    var rated = scaledSources(index, outletNames);
     var counts = { left: 0, center: 0, right: 0 };
     rated.forEach(function (entry) {
       counts[bandOf(entry.position)] += 1;
@@ -336,8 +388,14 @@
     if (!data || typeof data !== "object") return null;
     if (typeof data.outlet !== "string" || !data.outlet) return null;
     if (typeof data.rating !== "string" || !data.rating) return null;
-    if (typeof data.position !== "number" || !isFinite(data.position))
+    // Same schema rule as the ratings index: a scale breakdown
+    // needs its numeric position, an Apolitical breakdown needs
+    // its null one.
+    if (data.rating === "Apolitical") {
+      if (data.position !== null) return null;
+    } else if (typeof data.position !== "number" || !isFinite(data.position)) {
       return null;
+    }
     if (typeof data.agreement !== "string" || !data.agreement) return null;
     if (typeof data.feed_id !== "string" || !data.feed_id) return null;
     var raters = [];
@@ -446,6 +504,7 @@
     pillColors: pillColors,
     agreementPhrase: agreementPhrase,
     agreementNote: agreementNote,
+    apoliticalNote: apoliticalNote,
     sourceBiasLabel: sourceBiasLabel,
     ratedSources: ratedSources,
     coverage: coverage,

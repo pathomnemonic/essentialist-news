@@ -52,20 +52,33 @@ def aggregation_for(rec):
     if isinstance(panel, dict) and panel:
         calls = []
         for model, call in panel.items():
-            text = "%s rated it %s %s" % (
-                model,
-                call.get("rating"),
-                fmt_pos(call["position"]),
-            )
+            if "position" in call:
+                text = "%s rated it %s %s" % (
+                    model,
+                    call.get("rating"),
+                    fmt_pos(call["position"]),
+                )
+            else:
+                # A call with no position is an abstention, not a
+                # rating: the evidence round's "Insufficient
+                # evidence" answers are recorded this way.
+                text = "%s answered %s" % (model, call.get("rating"))
             if call.get("confidence"):
                 text += " with %s confidence" % call["confidence"]
             calls.append(text)
         parts.append(" and ".join(calls) + ".")
-        parts.append(
-            "The published rating is %s %s, the panel's settled "
-            "position, with agreement state %s."
-            % (rec["rating"], fmt_pos(rec["position"]), rec["agreement"])
-        )
+        if rec["rating"] == "Apolitical":
+            parts.append(
+                "The published rating is Apolitical: the outlet "
+                "sits off the left right scale rather than on it, "
+                "with agreement state %s." % rec["agreement"]
+            )
+        else:
+            parts.append(
+                "The published rating is %s %s, the panel's settled "
+                "position, with agreement state %s."
+                % (rec["rating"], fmt_pos(rec["position"]), rec["agreement"])
+            )
     if rec.get("note"):
         parts.append(rec["note"])
     return " ".join(parts) if parts else None
@@ -75,13 +88,21 @@ def build(feed_id, rec, scale):
     if not rec.get("outlet") or not rec.get("rating"):
         raise ValueError("%s: missing outlet or rating" % feed_id)
     position = rec.get("position")
-    if not isinstance(position, int):
-        raise ValueError("%s: position is not an integer" % feed_id)
-    if scale.get(str(position)) != rec["rating"]:
-        raise ValueError(
-            "%s: label %r does not match scale position %d"
-            % (feed_id, rec["rating"], position)
-        )
+    if rec["rating"] == "Apolitical":
+        # Off the scale (owner ruling, 2026-12-02): the position
+        # is null by schema, and no scale label check applies.
+        if position is not None:
+            raise ValueError(
+                "%s: Apolitical position is not null" % feed_id
+            )
+    else:
+        if not isinstance(position, int):
+            raise ValueError("%s: position is not an integer" % feed_id)
+        if scale.get(str(position)) != rec["rating"]:
+            raise ValueError(
+                "%s: label %r does not match scale position %d"
+                % (feed_id, rec["rating"], position)
+            )
     if not rec.get("agreement"):
         raise ValueError("%s: missing agreement" % feed_id)
     out = {

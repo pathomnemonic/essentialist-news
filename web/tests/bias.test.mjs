@@ -205,6 +205,101 @@ test("one sided coverage: 70 percent one side, at most 10 the other", () => {
   assert.match(B.coverageNote(lean), /leans left/);
 });
 
+const APOLITICAL = {
+  ratings: Object.assign({}, RATINGS.ratings, {
+    "ktvb": { outlet: "KTVB", rating: "Apolitical", position: null, agreement: "OneSided" },
+  }),
+};
+
+test("buildIndex accepts an Apolitical record only with a null position", () => {
+  const index = B.buildIndex(APOLITICAL);
+  const entry = B.ratingFor(index, "KTVB");
+  assert.equal(entry.rating, "Apolitical");
+  assert.equal(entry.position, null);
+  assert.equal(entry.feedId, "ktvb");
+  // Neither shape may borrow the other's claim: an Apolitical
+  // word with a scale position, or a scale word with a null
+  // position, is malformed and drops whole.
+  const bad = B.buildIndex({
+    ratings: {
+      a: { outlet: "Posed", rating: "Apolitical", position: 0, agreement: "OneSided" },
+      b: { outlet: "Floating", rating: "Center", position: null, agreement: "Agreed" },
+    },
+  });
+  assert.equal(B.ratingFor(bad, "Posed"), null);
+  assert.equal(B.ratingFor(bad, "Floating"), null);
+});
+
+test("an Apolitical lead outlet has no band, so it matches no band filter", () => {
+  const index = B.buildIndex(APOLITICAL);
+  const event = ev({ sources: ["KTVB"], links: [], primary_link: "" });
+  assert.equal(B.primaryRating(index, event).rating, "Apolitical");
+  assert.equal(B.primaryBand(index, event), null);
+  assert.equal(B.bandOf(null), null);
+  assert.equal(B.sourceBiasLabel(B.ratingFor(index, "KTVB")), "Apolitical");
+});
+
+test("coverage never counts an Apolitical source, in counts or in the threshold", () => {
+  const index = B.buildIndex(APOLITICAL);
+  // Two on scale plus the Apolitical outlet: still below the
+  // bar's threshold of 3, because the bar is coverage OF the
+  // scale.
+  assert.equal(B.coverage(index, ["Reuters", "BBC News", "KTVB"]), null);
+  assert.deepEqual(B.coverageCounts(index, ["Reuters", "BBC News", "KTVB"]), {
+    counts: { left: 0, center: 2, right: 0 },
+    rated: 2,
+  });
+  // With a third on scale source the bar appears, and its
+  // shares still fold only the on scale three.
+  const cov = B.coverage(index, ["Reuters", "BBC News", "The Guardian", "KTVB"]);
+  assert.equal(cov.rated, 3);
+  assert.deepEqual(cov.counts, { left: 1, center: 2, right: 0 });
+  assert.equal(
+    B.coverageText(cov),
+    "Rated coverage · 1 left · 2 center · 0 right"
+  );
+});
+
+test("ratedOutlets lists an Apolitical outlet with its breakdown address", () => {
+  const list = B.ratedOutlets(APOLITICAL);
+  const ktvb = list.find((o) => o.feedId === "ktvb");
+  assert.equal(ktvb.rating, "Apolitical");
+  assert.equal(ktvb.url, "bias.html?outlet=ktvb");
+});
+
+test("breakdownView accepts an Apolitical breakdown only with a null position", () => {
+  const view = B.breakdownView({
+    outlet: "KTVB",
+    feed_id: "ktvb",
+    rating: "Apolitical",
+    position: null,
+    agreement: "OneSided",
+    raters: [],
+    evidence: { evidence_basis: "Sample text." },
+  });
+  assert.equal(view.rating, "Apolitical");
+  assert.equal(view.position, null);
+  assert.equal(view.evidence[0].key, "evidence_basis");
+  assert.equal(
+    B.breakdownView({
+      outlet: "KTVB", feed_id: "ktvb", rating: "Apolitical",
+      position: 0, agreement: "OneSided",
+    }),
+    null
+  );
+  assert.equal(
+    B.breakdownView(Object.assign({}, BREAKDOWN, { position: null })),
+    null
+  );
+});
+
+test("apoliticalNote explains the category as coverage, not a midpoint", () => {
+  const note = B.apoliticalNote();
+  assert.match(note, /overwhelmingly not about politics/);
+  assert.match(note, /not a midpoint between left and right/);
+  assert.match(note, /off the scale/);
+});
+
 test("biasFilterName keeps the four values and falls back to any", () => {
   assert.equal(B.biasFilterName("left"), "left");
   assert.equal(B.biasFilterName("center"), "center");
@@ -314,9 +409,16 @@ test("ratedOutlets lists the rated outlets with breakdown addresses", () => {
   assert.deepEqual(B.ratedOutlets({ ratings: { x: { outlet: "Bad" } } }), []);
 });
 
-test("pillColors: blue to red at the rating's intensity, gray at center", () => {
-  assert.deepEqual(B.pillColors(0), { background: "#e8edf3", color: "#43536a" });
-  assert.deepEqual(B.pillColors(null), { background: "#e8edf3", color: "#43536a" });
+test("pillColors: blue to red at the rating's intensity, purple at center, green off the scale", () => {
+  // Center purple and the Apolitical green are deliberate pins
+  // (owner ruling, 2026-12-02), in the palette's muted register.
+  assert.deepEqual(B.pillColors(0), { background: "#e9e4f2", color: "#463663" });
+  assert.deepEqual(B.pillColors(null), { background: "#e9e4f2", color: "#463663" });
+  assert.deepEqual(B.pillColors(0, "Center"), { background: "#e9e4f2", color: "#463663" });
+  assert.deepEqual(B.pillColors(null, "Apolitical"), { background: "#e2efe3", color: "#2f4d34" });
+  // The word decides, not the position: an Apolitical entry is
+  // green whatever sits in the position slot.
+  assert.deepEqual(B.pillColors(0, "Apolitical"), { background: "#e2efe3", color: "#2f4d34" });
   const left = B.pillColors(-4);
   assert.ok(left.background.includes("217"), left.background);
   assert.equal(left.color, "#ffffff");

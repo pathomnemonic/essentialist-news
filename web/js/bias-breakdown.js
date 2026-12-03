@@ -95,6 +95,14 @@
         view.raters.map(function (r) { return r.rating; })
       );
       if (note) host.appendChild(el("p", "breakdown-agreement-note", note));
+      // An Apolitical verdict carries its own explanation in
+      // place of a scale position (owner ruling, 2026-12-02):
+      // what the word means, stated where the rating is shown.
+      if (view.rating === "Apolitical") {
+        host.appendChild(
+          el("p", "breakdown-agreement-note", BL2.apoliticalNote())
+        );
+      }
     }
     var meta = [];
     if (view.countryFrame) meta.push("Rated in the frame of " + view.countryFrame + ".");
@@ -155,11 +163,18 @@
       el(
         "p",
         "breakdown-method",
-        "Rated by our panel: AI models rated this outlet " +
-          "independently from the same evidence pack, and the " +
-          "published rating is the panel median. Ratings are " +
-          "re-run on a regular cycle. The method is described on " +
-          "the Scoring page."
+        view.rating === "Apolitical"
+          ? "Rated by our panel from the outlet's own recent " +
+              "output. Where that output is overwhelmingly not " +
+              "about politics, the finding is published as " +
+              "Apolitical rather than as a position on the scale. " +
+              "Ratings are re-run on a regular cycle. The method " +
+              "is described on the Scoring page."
+          : "Rated by our panel: AI models rated this outlet " +
+              "independently from the same evidence pack, and the " +
+              "published rating is the panel median. Ratings are " +
+              "re-run on a regular cycle. The method is described on " +
+              "the Scoring page."
       )
     );
   }

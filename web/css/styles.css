@@ -1608,8 +1608,12 @@ button.tag:active {
 }
 .coverage-seg { display: block; height: 100%; }
 .coverage-left { background: #7d9fc4; }
-.coverage-center { background: #b9c2cc; }
+.coverage-center { background: #a79bc2; }
 .coverage-right { background: #c49a7d; }
+/* Apolitical (owner ruling, 2026-12-02): muted sage, the one
+ * segment color no band of the scale uses, for any surface that
+ * ever needs to draw the off scale category. */
+.coverage-apolitical { background: #86ac8a; }
 .coverage-text { margin: 0.35rem 0 0; font-size: 0.8rem; color: var(--muted); }
 .coverage-note { margin: 0.2rem 0 0; font-size: 0.8rem; color: var(--muted); }
 
