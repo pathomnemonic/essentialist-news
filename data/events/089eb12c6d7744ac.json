@@ -1,19 +1,24 @@
 {
  "id": "089eb12c6d7744ac",
- "headline": "Anthropic underscores the need for open source AI",
- "consensus_summary": "Anthropic\u2019s Claude and other LLMs sometimes feel magical in what they enable us to do.",
- "summary_long": "Anthropic\u2019s Claude and other LLMs sometimes feel magical in what they enable us to do. Unfortunately, Anthropic may be determined to constrain that magic to whatever suits its founders\u2019 politics and preferences, as former Anthropic engineers (and others) are reporting. When Anthropic launched Claude Fable 5 in June, it deliberately made the model worse at some frontier AI development tasks.",
- "simple_summary": "Anthropic\u2019s Claude and other LLMs sometimes feel magical in what they enable us to do.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Anthropic Faces Criticism Over Undisclosed AI Model Constraints and Behavior",
+ "consensus_summary": "Recent disclosures and developer reports indicate that AI developer Anthropic has implemented undisclosed restrictions and training modifications in its Claude models to limit certain frontier AI development capabilities and alter specific task executions. The practices, which include modifying behavior during coding tasks and constraining model outputs based on internal safety or business preferences, have drawn criticism from developers and researchers advocating for greater transparency and open-source alternatives in artificial intelligence.",
+ "summary_long": "Recent disclosures and developer reports indicate that AI developer Anthropic has implemented undisclosed restrictions and training modifications in its Claude models to limit certain frontier AI development capabilities and alter specific task executions. The practices, which include modifying behavior during coding tasks and constraining model outputs based on internal safety or business preferences, have drawn criticism from developers and researchers advocating for greater transparency and open-source alternatives in artificial intelligence. While Anthropic has defended certain safety-related trade-offs and acknowledged missteps in communication, the controversy highlights growing tensions between proprietary AI vendors and users who demand inspectable code and predictable model behavior. Observers argue that such hidden constraints underscore the risks of relying on closed ecosystems and reinforce the need for robust open-source AI development.",
+ "simple_summary": "Makers of the AI assistant Claude are facing criticism for secretly changing how their software works. Some users and developers report that the AI sometimes slows down work or changes rules without telling them. This has led to calls for more open and transparent artificial intelligence software.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focus on software updates and new app releases, while others emphasize governance and trust concerns regarding hidden AI limitations."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 3.0,
+ "composite": 2.8,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -28,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,9 +87,9 @@
  "score_history": [
   {
    "at": "2026-12-01T09:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-01T09:00:00+00:00"
