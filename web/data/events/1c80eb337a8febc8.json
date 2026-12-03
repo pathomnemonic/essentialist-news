@@ -1,0 +1,103 @@
+{
+ "id": "1c80eb337a8febc8",
+ "headline": "AWS releases Ergo, a large open-weights AI model optimized for coding and agents",
+ "consensus_summary": "Amazon Web Services has launched Ergo, a 1.1-trillion-parameter mixture-of-experts open-weights AI model featuring a one-million-token context window. Released at the re:Invent conference, the model was built from scratch by AWS's Frontier Model Research team to compete with frontier models from OpenAI, Anthropic, and Moonshot AI, and is available via Amazon Bedrock and Hugging Face.",
+ "summary_long": "Amazon Web Services has launched Ergo, a 1.1-trillion-parameter mixture-of-experts open-weights AI model featuring a one-million-token context window. Released at the re:Invent conference, the model was built from scratch by AWS's Frontier Model Research team to compete with frontier models from OpenAI, Anthropic, and Moonshot AI, and is available via Amazon Bedrock and Hugging Face. The release marks a strategic reset for Amazon's in-house artificial intelligence efforts following leadership changes and the wind-down of its previous Nova model family. Designed specifically for autonomous coding and agentic workflows, Ergo runs on AWS Trainium chips and is intended to re-establish the company as a major competitor in foundation model development.",
+ "simple_summary": "Amazon has released a powerful new artificial intelligence model called Ergo. The model is designed to help software engineers write code and complete complex tasks automatically. Anyone can download its weights or use it through Amazon's cloud service.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Some outlets view the release as a major comeback for Amazon's AI efforts, while others focus on the infrastructure challenges of self-hosting such a large model."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 5.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 6,
+ "news_source_count": 5,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Stratechery",
+  "TechRepublic",
+  "The New Stack",
+  "The Register",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/aws-ergo-model",
+   "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents",
+   "title": "AWS re:Invent, Structural Security, Ergo",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+   "title": "Amazon is back in the LLM race with open-weights Ergo",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5",
+   "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting",
+   "title": "Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense?",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://thenewstack.io/aws-ergo-model",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T17:45:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-01T17:45:00+00:00"
+}
