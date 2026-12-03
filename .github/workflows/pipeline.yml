@@ -240,3 +240,14 @@ jobs:
           VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
           VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
         run: python -m src.pipeline.push_send
+
+      # Run level verdict for the account steps. The RSS, digest and push
+      # runners exit 0 on an account database failure so the news still
+      # publishes; each skip is recorded in a ledger. This last step reads
+      # the ledger and fails the job if anything was skipped, so such a run
+      # cannot look green. It runs after publishing, so it never blocks the
+      # site. Skipped when the run was gated off or cancelled.
+      - name: Fail the run if account steps were skipped
+        if: steps.keys.outputs.ready == 'true' && !cancelled()
+        working-directory: app
+        run: python -m src.pipeline.account_gate

@@ -42,6 +42,13 @@ def test_fixture_distribution_is_calibrated_and_matches_stats():
     assert above < len(composites) - above
     assert statistics.median(composites) < 5.5
     assert max(composites) < 8.5
-    stats = json.loads(STATS.read_text(encoding="utf-8"))
-    assert stats["totals"]["above_bar"] == above
-    assert stats["totals"]["events_published"] == len(events)
+    # web/data/stats.json describes the fixture only while the published
+    # feed is still fixture stamped. Once the live pipeline commits real
+    # data it rewrites stats.json (and feed.json, which then has no fixture
+    # stamp), so pinning it to the fixture would fail the pipeline's own
+    # test gate on every run after the first live one.
+    published = json.loads((ROOT / "web" / "data" / "feed.json").read_text(encoding="utf-8"))
+    if published.get("fixture"):
+        stats = json.loads(STATS.read_text(encoding="utf-8"))
+        assert stats["totals"]["above_bar"] == above
+        assert stats["totals"]["events_published"] == len(events)

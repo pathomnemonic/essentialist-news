@@ -16,7 +16,7 @@ tick it reads the latest `pipeline.yml` runs and decides:
 | none | dispatch |
 | in progress, under 3 h old | wait |
 | in progress, over 3 h old | dispatch (treated as stuck) |
-| failed or timed out, 1 h+ ago | dispatch (retry) |
+| failed or timed out, 1 h+ ago | dispatch (retry), up to `MAX_RETRIES` (3) in a row; after that the normal 5 h gap applies |
 | failed, under 1 h ago | wait |
 | succeeded, 5 h+ ago | dispatch |
 | succeeded, under 5 h ago | skip |
@@ -32,6 +32,12 @@ one tick is lost, the next tick 3 hours later still lands inside the limit.
 Each tick also checks the **last successful run**. If it is older than 7 hours,
 it sends an alert to `ALERT_WEBHOOK`. This catches the case dispatch cannot fix:
 the pipeline running but failing.
+
+A run can now be red because an account step (RSS, digest or push) was
+skipped after the news had already published; the pipeline's last step,
+`account_gate`, fails the job for that. The retry cap above keeps such a run from
+being re-dispatched hourly, since each full run spends LLM budget. After editing
+`wrangler.toml` or `worker.js`, redeploy with `npx wrangler deploy`.
 
 ## Setup (about 15 minutes)
 
