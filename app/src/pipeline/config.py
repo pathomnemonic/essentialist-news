@@ -33,6 +33,24 @@ CLUSTER_SIM_THRESHOLD = 0.30      # TF-IDF cosine, title + summary
 # what it must not be is similar to only one.
 CLUSTER_GROUP_COHERENCE = 0.20
 CLUSTER_WINDOW_HOURS = 48         # only items within this window can cluster
+# Shared-evidence floor for a stage 2 merge (2026-12-02): similarity
+# alone welded four Taiwan items into one "story" — a chip-industry
+# think piece, a tariff explainer, a daily market close, and a heroin
+# smuggling case — because their pairwise cosines rested on ONE shared
+# term: the place name "taiwan" carried 84–100% of every dot product,
+# plus a digit collision ("15 years" vs "1.15%"). A merge below
+# CLUSTER_STRONG_SIMILARITY must therefore share at least
+# CLUSTER_MIN_SHARED_TERMS content terms across the two groups
+# (the TF-IDF vocabulary: stop words already removed, pure digit
+# terms excluded because digit tokens collide across unrelated
+# contexts). No rarity cap: in a small corpus an event's own core
+# names are its most frequent terms, and rarity was never the
+# signal — breadth is. Same-event coverage shares names,
+# organizations, and specifics, half a dozen terms or more; the
+# welded pairs shared one or two. At or above the strong bar the
+# text is near-verbatim and needs no term count.
+CLUSTER_MIN_SHARED_TERMS = 3
+CLUSTER_STRONG_SIMILARITY = 0.55
 # Cross-language merge (2026-12-02, audit item 3): the same event in
 # two languages published as two stories because TF-IDF shares almost
 # no tokens across languages. After the TF-IDF stage, two groups with

@@ -10,8 +10,9 @@ anti gaming core of the design:
   content on demand for a free reader; the web client only ever
   fetches the live files when the reader's own Pro state says so,
   and the free reader's filters never see more than the snapshot.
-- Pro readers get the live files: Local rebuilt on every pipeline
-  run (the normal six hour cycle), Ideas rebuilt once a day.
+- Pro readers get the live files: Local and Ideas both rebuilt on
+  every pipeline run (the normal six hour cycle). Ideas was once a
+  day until the daily gate left its live file stale (2026-12-02).
 
 LOCAL. Ingest is Google News RSS per region (free, no key): the
 region query for current stories, and the same query with a
@@ -192,8 +193,11 @@ def snapshot_due(state: dict, now: datetime) -> bool:
 
 
 def ideas_live_due(state: dict, now: datetime) -> bool:
-    """Ideas live refreshes once a day (Pacific, like the budget
-    ledger: the free tier day is a Pacific day)."""
+    """Whether Ideas live has already been built today (Pacific).
+
+    Retained as a ledger query only: run_side_feeds no longer gates
+    on it (2026-12-02 — every lane's live file regenerates each
+    run), but the daily rhythm is still what the state records."""
     from zoneinfo import ZoneInfo
 
     today = now.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
@@ -727,27 +731,33 @@ def run_side_feeds(*, data_dir: Path, state_path: Path, fetcher,
             }
         report["baselines_refreshed"] = len(fresh)
 
-    # Ideas live: daily.
-    if ideas_live_due(state, now) or not (data_dir / "ideas-live.json").exists():
-        try:
-            stories, info = build_ideas_live(
-                fetcher=fetcher, json_get=json_get, now=now,
-                baselines=baselines, bar_provider=bar_provider,
-            )
-            _write(data_dir / "ideas-live.json", {
-                "lane": "ideas", "generated_at": now.isoformat(),
-                "items": stories,
-            })
-            from zoneinfo import ZoneInfo
+    # Ideas live: every run, like Local. It used to sit behind a
+    # once-a-Pacific-day state gate (ideas_live_due); the Dec 2 run
+    # landed at 22:07 Pacific on Dec 1, read the state date as
+    # "today", and skipped, so the live file stayed at Dec 1 while
+    # Local refreshed — and with the scheduler unreliable, no later
+    # run repaired it (2026-12-02 audit). A lane's live file
+    # regenerates each run; the state entry remains as a ledger of
+    # the last build, not a gate.
+    try:
+        stories, info = build_ideas_live(
+            fetcher=fetcher, json_get=json_get, now=now,
+            baselines=baselines, bar_provider=bar_provider,
+        )
+        _write(data_dir / "ideas-live.json", {
+            "lane": "ideas", "generated_at": now.isoformat(),
+            "items": stories,
+        })
+        from zoneinfo import ZoneInfo
 
-            state["ideas_live"] = {
-                "date": now.astimezone(
-                    ZoneInfo("America/Los_Angeles")).date().isoformat(),
-                "generated_at": now.isoformat(),
-            }
-            report["ideas_live"] = info
-        except Exception as exc:  # the lane failing never fails the run
-            report["ideas_live_error"] = str(exc)[:200]
+        state["ideas_live"] = {
+            "date": now.astimezone(
+                ZoneInfo("America/Los_Angeles")).date().isoformat(),
+            "generated_at": now.isoformat(),
+        }
+        report["ideas_live"] = info
+    except Exception as exc:  # the lane failing never fails the run
+        report["ideas_live_error"] = str(exc)[:200]
 
     # Snapshots: the yearly gate, and the free reader's whole world.
     if force_snapshot or snapshot_due(state, now):

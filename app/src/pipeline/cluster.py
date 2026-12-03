@@ -5,10 +5,13 @@ Three deterministic stages, no LLM, no embeddings:
    several outlets becomes one item (its extra outlets are remembered).
 2. TF-IDF cosine clustering over title + summary, restricted to a time
    window, so a burst of coverage becomes one candidate event. Merging is
-   agglomerative with a coherence guard (see cluster_items): a pair at
-   the similarity threshold proposes a merge, but two groups merge only
-   when their mean cross similarity clears a floor, so one bridge item
-   cannot chain two unrelated events into a single story.
+   agglomerative with two guards (see cluster_items): a coherence guard
+   (two groups merge only when their mean cross similarity clears a
+   floor, so one bridge item cannot chain two unrelated events into a
+   single story) and a shared-evidence guard (below a strong similarity
+   bar, a merge must share several distinctive content terms, so a
+   single repeated place name cannot weld different events that merely
+   share a topic).
 3. A cross-language pass over the stage 2 groups (see
    _merge_cross_language): TF-IDF cannot join the same event reported
    in two languages (the token sets barely overlap), so groups whose
@@ -36,6 +39,7 @@ import unicodedata
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 
+import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
@@ -48,6 +52,11 @@ from .textutil import hamming, jaccard, keywords, simhash64
 class Cluster:
     items: list[RawItem]
     collapsed_sources: list[str] = field(default_factory=list)  # near-dup outlets
+    # Source names of collapsed near-duplicates whose item was
+    # analysis rather than news (parallel to nothing: names only,
+    # used to keep analysis out of the news corroboration counts
+    # while still crediting the outlet in analysis_sources).
+    collapsed_analysis_sources: list[str] = field(default_factory=list)
 
     @property
     def sources(self) -> list[str]:
@@ -58,6 +67,39 @@ class Cluster:
     @property
     def source_count(self) -> int:
         return len(self.sources)
+
+    @property
+    def news_items(self) -> list[RawItem]:
+        """Items that report the event. Analysis pieces comment on an
+        event; they are not reports of it (2026-12-02 ruling)."""
+        return [i for i in self.items if i.kind != "analysis"]
+
+    @property
+    def analysis_items(self) -> list[RawItem]:
+        return [i for i in self.items if i.kind == "analysis"]
+
+    @property
+    def news_sources(self) -> list[str]:
+        """Distinct outlets that REPORTED this event, collapsed
+        near-duplicate news copies included. Analysis outlets are
+        excluded: a think piece must not corroborate a news event."""
+        analysis = set(self.analysis_sources)
+        names = {i.source_name for i in self.news_items}
+        names |= set(self.collapsed_sources) - analysis
+        return sorted(names)
+
+    @property
+    def news_source_count(self) -> int:
+        return len(self.news_sources)
+
+    @property
+    def analysis_sources(self) -> list[str]:
+        """Distinct outlets contributing opinion or analysis pieces,
+        collapsed near-duplicate analysis copies included. Published
+        on the event record so the pieces are marked, never silent."""
+        names = {i.source_name for i in self.analysis_items}
+        names |= set(self.collapsed_analysis_sources)
+        return sorted(names)
 
     @property
     def languages(self) -> list[str]:
@@ -74,6 +116,19 @@ class Cluster:
         """Distinct mastheads carrying the event, wire copies included."""
         return self.source_count
 
+    @staticmethod
+    def _group_lineages(items: list[RawItem]) -> list[list[RawItem]]:
+        uf = _UnionFind(len(items))
+        words = [keywords(f"{i.title} {i.summary}") for i in items]
+        for a in range(len(items)):
+            for b in range(a + 1, len(items)):
+                if jaccard(words[a], words[b]) >= config.LINEAGE_TEXT_SIMILARITY:
+                    uf.union(a, b)
+        groups: dict[int, list[RawItem]] = {}
+        for idx, item in enumerate(items):
+            groups.setdefault(uf.find(idx), []).append(item)
+        return list(groups.values())
+
     @property
     def lineage_groups(self) -> list[list[RawItem]]:
         """This cluster's items grouped into reporting lineages.
@@ -86,16 +141,7 @@ class Cluster:
         edited, so they join one lineage too. Everything else is an
         independent report.
         """
-        uf = _UnionFind(len(self.items))
-        words = [keywords(f"{i.title} {i.summary}") for i in self.items]
-        for a in range(len(self.items)):
-            for b in range(a + 1, len(self.items)):
-                if jaccard(words[a], words[b]) >= config.LINEAGE_TEXT_SIMILARITY:
-                    uf.union(a, b)
-        groups: dict[int, list[RawItem]] = {}
-        for idx, item in enumerate(self.items):
-            groups.setdefault(uf.find(idx), []).append(item)
-        return list(groups.values())
+        return self._group_lineages(self.items)
 
     @property
     def lineage_count(self) -> int:
@@ -103,9 +149,22 @@ class Cluster:
         return len(self.lineage_groups)
 
     @property
+    def news_lineage_groups(self) -> list[list[RawItem]]:
+        """Lineages among news items only. An analysis piece is one
+        writer's reading of an event, not an independent report of
+        it, so it never forms or extends a corroborating lineage."""
+        return self._group_lineages(self.news_items)
+
+    @property
+    def news_lineage_count(self) -> int:
+        return len(self.news_lineage_groups)
+
+    @property
     def single_source(self) -> bool:
-        """True when every copy of the event traces to one report."""
-        return self.lineage_count == 1
+        """True when the event's NEWS reporting traces to at most one
+        report. Analysis pieces do not lift an event out of
+        single-source status (2026-12-02 ruling)."""
+        return self.news_lineage_count <= 1
 
     @property
     def best_tier(self) -> int:
@@ -151,16 +210,20 @@ class Cluster:
 
 def collapse_near_duplicates(
     items: list[RawItem], max_distance: int = config.SIMHASH_NEAR_DUP_DISTANCE
-) -> tuple[list[RawItem], dict[str, list[str]], int]:
+) -> tuple[list[RawItem], dict[str, list[str]], dict[str, list[str]], int]:
     """Collapse items whose title+summary SimHash is within max_distance.
 
-    Returns (kept items, {kept url: [extra source names]}, dropped count).
-    The earliest, highest-tier copy is kept as the representative.
+    Returns (kept items, {kept url: [extra source names]},
+    {kept url: [extra items' kinds]}, dropped count). The kind map
+    rides along so a collapsed analysis copy is not later counted as
+    a collapsed news report (see Cluster.news_sources). The earliest,
+    highest-tier copy is kept as the representative.
     """
     ordered = sorted(items, key=lambda i: (i.source_tier, i.published_at or ""))
     kept: list[RawItem] = []
     kept_hashes: list[int] = []
     extra_sources: dict[str, list[str]] = {}
+    extra_kinds: dict[str, list[str]] = {}
     dropped = 0
     for item in ordered:
         digest = simhash64(f"{item.title} {item.summary}")
@@ -176,7 +239,8 @@ def collapse_near_duplicates(
             dropped += 1
             rep = kept[match]
             extra_sources.setdefault(rep.url, []).append(item.source_name)
-    return kept, extra_sources, dropped
+            extra_kinds.setdefault(rep.url, []).append(item.kind)
+    return kept, extra_sources, extra_kinds, dropped
 
 
 class _UnionFind:
@@ -211,7 +275,9 @@ def _anchor_tokens(text: str) -> set[str]:
     An anchor is a token that survives translation: a proper name
     (capitalized mid-sentence — string-initial and post-punctuation
     tokens are skipped, since any word is capitalized there) or a
-    digit-bearing token (a count, a year, an amount). Consecutive
+    digit-bearing token with at least three digits (a count, a year,
+    an amount; shorter digit tokens collide too easily to anchor
+    anything). Consecutive
     capitalized tokens form ONE phrase anchor ("Benjamin Netanyahu"
     is one anchor, not two), because the merge bar counts distinct
     names and numbers, and one person must never clear it alone.
@@ -252,7 +318,14 @@ def _anchor_tokens(text: str) -> set[str]:
         )
         if any(ch.isdigit() for ch in token):
             flush()
-            if len(token) >= 2:
+            # A number anchors only when it carries at least three
+            # digits (a year, a vote count, a casualty figure). Short
+            # digit tokens collide across unrelated events: "15" is
+            # both a sentence of years and the tail of "1.15%", and
+            # the tokenizer splits both out as the same token, so a
+            # crime story and a market close shared it as an anchor
+            # (2026-12-02). One or two digits prove nothing.
+            if sum(ch.isdigit() for ch in token) >= 3:
                 anchors.add(_fold(token))
             prev_name_like = False
             prev_end = match.end()
@@ -411,6 +484,19 @@ def cluster_items(
     the bridge may still join whichever single group it is broadly
     similar to, or stand alone.
 
+    A second guard sits beside coherence (2026-12-02): below
+    CLUSTER_STRONG_SIMILARITY a merge must also share at least
+    CLUSTER_MIN_SHARED_TERMS content terms across the two groups.
+    Coherence alone let four Taiwan items weld — a think
+    piece, a tariff explainer, a market close, and a heroin case —
+    because every pairwise cosine rested on the single shared term
+    "taiwan" (84–100% of each dot product) plus a digit collision,
+    and the 0.20 floor is easily cleared by one strong term repeated
+    in doubled titles. Similarity measures how much text overlaps;
+    the term count measures how many different things the overlap is
+    about. Same-event coverage shares several; topic siblings share
+    a place and a theme.
+
     The groups then pass through _merge_cross_language, which joins
     groups reporting the same event in different languages on their
     shared distinctive anchors (names and numbers), the one signal
@@ -419,7 +505,7 @@ def cluster_items(
     if not items:
         return []
     reference = reference or datetime.now(timezone.utc)
-    kept, extra_sources, _ = collapse_near_duplicates(items)
+    kept, extra_sources, extra_kinds, _ = collapse_near_duplicates(items)
 
     docs = [f"{i.title} {i.title} {i.summary}" for i in kept]
     # The vectorizer's stop words are English (iteration 9 note): a
@@ -438,6 +524,17 @@ def cluster_items(
         return [Cluster(items=[i]) for i in kept]
     sims = cosine_similarity(matrix)
 
+    # Content terms per document, for the shared-evidence guard: the
+    # TF-IDF vocabulary (stop words already removed by the
+    # vectorizer), digit-only terms excluded. Read off the sparse
+    # matrix rows.
+    vocab = vectorizer.get_feature_names_out()
+    csr = matrix.tocsr()
+    doc_terms: list[set[str]] = []
+    for r in range(csr.shape[0]):
+        cols = csr.indices[csr.indptr[r] : csr.indptr[r + 1]]
+        doc_terms.append({vocab[c] for c in cols if not vocab[c].isdigit()})
+
     window = timedelta(hours=window_hours)
     dts = [i.effective_dt(reference) for i in kept]
 
@@ -454,6 +551,7 @@ def cluster_items(
 
     groups: list[list[int]] = [[idx] for idx in range(len(kept))]
     group_of = list(range(len(kept)))
+    group_terms: list[set[str]] = [set(t) for t in doc_terms]
     for _, a, b in pairs:
         ga, gb = group_of[a], group_of[b]
         if ga == gb:
@@ -463,12 +561,21 @@ def cluster_items(
             for x in groups[ga]
             for y in groups[gb]
         ]
-        if sum(cross) / len(cross) < coherence:
+        mean_cross = sum(cross) / len(cross)
+        if mean_cross < coherence:
+            continue
+        if (
+            mean_cross < config.CLUSTER_STRONG_SIMILARITY
+            and len(group_terms[ga] & group_terms[gb])
+            < config.CLUSTER_MIN_SHARED_TERMS
+        ):
             continue
         for idx in groups[gb]:
             group_of[idx] = ga
         groups[ga].extend(groups[gb])
         groups[gb] = []
+        group_terms[ga] |= group_terms[gb]
+        group_terms[gb] = set()
 
     groups = _merge_cross_language(groups, kept, within)
 
@@ -478,9 +585,21 @@ def cluster_items(
             continue
         members = [kept[idx] for idx in group]
         collapsed: list[str] = []
+        collapsed_analysis: list[str] = []
         for item in members:
             collapsed.extend(extra_sources.get(item.url, []))
-        clusters.append(Cluster(items=members, collapsed_sources=collapsed))
+            for name, kind in zip(
+                extra_sources.get(item.url, []), extra_kinds.get(item.url, [])
+            ):
+                if kind == "analysis":
+                    collapsed_analysis.append(name)
+        clusters.append(
+            Cluster(
+                items=members,
+                collapsed_sources=collapsed,
+                collapsed_analysis_sources=collapsed_analysis,
+            )
+        )
     return clusters
 
 
@@ -493,8 +612,8 @@ def rank_clusters(clusters: list[Cluster], prescores: dict[str, float]) -> list[
     return sorted(
         clusters,
         key=lambda c: (
-            0 if c.source_count >= 2 else 1,
-            -c.source_count,
+            0 if c.news_source_count >= 2 else 1,
+            -c.news_source_count,
             -prescores.get(c.id, 0.0),
             c.id,
         ),
@@ -504,20 +623,22 @@ def rank_clusters(clusters: list[Cluster], prescores: dict[str, float]) -> list[
 def coverage_flags(cluster: Cluster, composite: float, now: datetime) -> dict:
     """The trust flags published on an event card. Pure code, no LLM.
 
-    single_source: every copy of the event traces to one independent
-    report (lineage count of 1), however many outlets carried it.
+    single_source: every news copy of the event traces to one
+    independent report (news lineage count of at most 1), however
+    many outlets carried it. Analysis pieces never count as reports
+    here (2026-12-02 ruling).
 
     early_developing: the event is still fresh (its earliest item is at
     most EARLY_DEVELOPING_WINDOW_HOURS old at run time), it already scores
     as significant (composite at or above EARLY_DEVELOPING_MIN_COMPOSITE),
     and it rests on at most EARLY_DEVELOPING_MAX_LINEAGES independent
-    reports — a small base for a score that size, so the picture is likely
-    to move as more reporting lands.
+    news reports — a small base for a score that size, so the picture is
+    likely to move as more reporting lands.
     """
     age = now - cluster.event_dt
     early = (
         age <= timedelta(hours=config.EARLY_DEVELOPING_WINDOW_HOURS)
         and composite >= config.EARLY_DEVELOPING_MIN_COMPOSITE
-        and cluster.lineage_count <= config.EARLY_DEVELOPING_MAX_LINEAGES
+        and cluster.news_lineage_count <= config.EARLY_DEVELOPING_MAX_LINEAGES
     )
     return {"single_source": cluster.single_source, "early_developing": early}

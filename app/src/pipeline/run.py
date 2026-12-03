@@ -78,6 +78,14 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
         "source_count": cluster.source_count,
         "outlet_count": cluster.outlet_count,
         "lineage_count": cluster.lineage_count,
+        # News-only corroboration (2026-12-02): how many outlets
+        # REPORTED the event, and which outlets contributed opinion
+        # or analysis instead. Analysis pieces are listed on the
+        # event and marked per link below; they never raise these
+        # counts, so a think piece cannot corroborate a news event.
+        "news_source_count": cluster.news_source_count,
+        "news_lineage_count": cluster.news_lineage_count,
+        "analysis_sources": cluster.analysis_sources,
         # The individual stories read that clustered into this
         # event: the raw articles behind the one card. The feed's
         # status line counts these per window ("N out of X stories
@@ -116,6 +124,10 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
                 # so the frontend can label primary documents from
                 # data rather than from the link's position.
                 "tier": i.source_tier,
+                # "news" or "analysis" (2026-12-02): the Sources
+                # sheet can label opinion and analysis pieces instead
+                # of presenting them as reports of the event.
+                "kind": i.kind,
             }
             for i in sorted(cluster.items, key=lambda x: x.source_tier)
         ],
@@ -444,16 +456,19 @@ def run_pipeline(
 
     clusters = cluster_items(items, reference=now)
     report["clusters"] = len(clusters)
-    # Single source is counted by lineage, not masthead: a cluster carried
-    # by several outlets running the same wire copy is single source too.
-    report["single_source_clusters"] = sum(1 for c in clusters if c.lineage_count < 2)
+    # Single source is counted by news lineage, not masthead: a cluster
+    # carried by several outlets running the same wire copy is single
+    # source too, and analysis pieces never add a lineage.
+    report["single_source_clusters"] = sum(
+        1 for c in clusters if c.news_lineage_count < 2
+    )
 
     prescores = {c.id: deterministic_pre_score(c) for c in clusters}
     ranked = rank_clusters(clusters, prescores)
     eligible = [
         c
         for c in ranked
-        if c.source_count >= config.MIN_SOURCES_TO_SCORE
+        if c.news_source_count >= config.MIN_SOURCES_TO_SCORE
         or prescores[c.id] >= config.MIN_PRESCORE_TO_SCORE
     ]
     # The gate's honest width (owner ruling, 2026-11-30): how many
@@ -537,9 +552,12 @@ def run_pipeline(
             n_extractive += 1
         else:
             n_llm += 1
-        # The scoring guards bound corroboration by independent reports
-        # (lineages), not mastheads: wire copies add no verification.
-        result, _flags = apply_guards(result, cluster.lineage_count, prescores[cluster.id])
+        # The scoring guards bound corroboration by independent news
+        # reports (lineages), not mastheads: wire copies add no
+        # verification, and neither do analysis pieces.
+        result, _flags = apply_guards(
+            result, cluster.news_lineage_count, prescores[cluster.id]
+        )
         arc = match_event(
             EventText(result["headline"], result["consensus_summary"]),
             cluster.event_dt,

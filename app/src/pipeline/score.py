@@ -72,8 +72,13 @@ def deterministic_pre_score(cluster: Cluster) -> float:
     could reach a 7.5 pre score and a 10.5 clamp ceiling, which was no
     ceiling at all.
     """
-    by_sources = {1: 1.5, 2: 3.0, 3: 4.0, 4: 4.6, 5: 5.0}
-    score = by_sources.get(cluster.source_count, 5.0 + 0.15 * (cluster.source_count - 5))
+    # Corroboration counts reporting outlets only: an analysis piece
+    # is not evidence the event happened (2026-12-02 ruling).
+    by_sources = {0: 1.0, 1: 1.5, 2: 3.0, 3: 4.0, 4: 4.6, 5: 5.0}
+    score = by_sources.get(
+        cluster.news_source_count,
+        5.0 + 0.15 * (cluster.news_source_count - 5),
+    )
     if cluster.best_tier == 1:
         score += 0.3
     words = keywords(cluster.text())
@@ -91,14 +96,41 @@ def composite(scale: float, permanence: float) -> float:
     return round(0.5 * scale + 0.5 * permanence, 1)
 
 
+def _coverage_lines(cluster: Cluster) -> str:
+    """The prompt's source list. Analysis pieces are marked inline:
+    the model must see them as commentary, not as reports."""
+    lines = []
+    for item in sorted(cluster.items, key=lambda i: i.source_tier):
+        mark = (
+            " (opinion/analysis — not a report of the event)"
+            if getattr(item, "kind", "news") == "analysis"
+            else ""
+        )
+        lines.append(f"- [{item.source_name}]{mark} {item.title} :: {item.summary[:300]}")
+    return "\n".join(lines)
+
+
+def _corroboration_note(cluster: Cluster) -> str:
+    """One line stating what corroborates the event, for prompts."""
+    # getattr fallbacks: batch tests drive the prompt builder with
+    # partial cluster doubles that predate the news/analysis split.
+    news_count = getattr(cluster, "news_source_count", cluster.source_count)
+    analysis = getattr(cluster, "analysis_sources", [])
+    note = f"{news_count} independent reporting outlet(s)"
+    if analysis:
+        note += (
+            "; opinion/analysis from "
+            + ", ".join(analysis)
+            + " is marked below and does not count as reporting"
+        )
+    return note
+
+
 def build_scoring_prompt(
     cluster: Cluster, extracted_text: str | None, open_arcs: list[dict]
 ) -> str:
     """The full scoring + synthesis prompt for one cluster."""
-    coverage = "\n".join(
-        f"- [{item.source_name}] {item.title} :: {item.summary[:300]}"
-        for item in sorted(cluster.items, key=lambda i: i.source_tier)
-    )
+    coverage = _coverage_lines(cluster)
     body = (extracted_text or "")[:8000]
     arcs = "\n".join(
         f"- arc_id={a['id']}: {a['title']}" for a in open_arcs
@@ -113,7 +145,7 @@ were an English summary.
 
 {RUBRIC_TEXT}
 
-EVENT CLUSTER — {cluster.source_count} independent outlet(s):
+EVENT CLUSTER — {_corroboration_note(cluster)}:
 {coverage}
 
 FULL TEXT OF THE BEST SOURCE (may be empty):
@@ -170,18 +202,14 @@ def build_batch_scoring_prompt(payloads: list[dict]) -> str:
     blocks = []
     for idx, payload in enumerate(payloads, start=1):
         cluster = payload["cluster"]
-        coverage = "\n".join(
-            f"- [{item.source_name}] {item.title} :: {item.summary[:300]}"
-            for item in sorted(cluster.items, key=lambda i: i.source_tier)
-        )
+        coverage = _coverage_lines(cluster)
         body = (payload.get("extracted_text") or "")[:8000]
         blocks.append(
             f"===== EVENT {idx} OF {len(payloads)} — score this event "
             f"by the rubric printed in this block, on this block's "
             f"evidence alone =====\n\n"
             f"{RUBRIC_TEXT}\n"
-            f"EVENT {idx} CLUSTER — {cluster.source_count} independent "
-            f"outlet(s):\n{coverage}\n\n"
+            f"EVENT {idx} CLUSTER — {_corroboration_note(cluster)}:\n{coverage}\n\n"
             f"FULL TEXT OF THE BEST SOURCE FOR EVENT {idx} (may be "
             f"empty):\n{body}\n\n"
             f"For EVENT {idx}: name the closest rubric anchor above "

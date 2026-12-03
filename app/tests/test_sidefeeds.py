@@ -109,3 +109,53 @@ def test_local_lane_score_is_coverage_times_proximity():
     civic = local_lane_score(1, "School board sets budget", "", ["KOLD"], tucson)
     plain = local_lane_score(1, "New bakery opens", "", ["KOLD"], tucson)
     assert civic > plain
+
+
+def test_ideas_live_regenerates_every_run(tmp_path):
+    """Every lane's live file regenerates each run (2026-12-02).
+
+    Ideas live used to sit behind a once-a-Pacific-day state gate.
+    The Dec 2 run landed at 22:07 Pacific on Dec 1, the state
+    already said Dec 1, and the lane was skipped: Local refreshed
+    and ideas-live.json stayed at its Dec 1 build. The gate is
+    gone; a state entry saying "already built today" must not stop
+    the rebuild.
+    """
+    import json
+
+    from pipeline.sidefeeds import run_side_feeds
+
+    now = datetime(2026, 12, 2, 6, 7, tzinfo=timezone.utc)  # 22:07 PT, Dec 1
+    data_dir = tmp_path / "data"
+    data_dir.mkdir(parents=True)
+    (data_dir / "ideas-live.json").write_text(
+        json.dumps({
+            "lane": "ideas",
+            "generated_at": "2026-12-01T17:34:00+00:00",
+            "items": [],
+        }),
+        encoding="utf-8",
+    )
+    state_path = tmp_path / "state.json"
+    state_path.write_text(
+        json.dumps({
+            "ideas_live": {
+                "date": "2026-12-01",
+                "generated_at": "2026-12-01T17:34:00+00:00",
+            },
+            "snapshot": {"generated_at": now.isoformat()},
+            "baselines": {"generated_at": now.isoformat(), "by_domain": {}},
+        }),
+        encoding="utf-8",
+    )
+    report = run_side_feeds(
+        data_dir=data_dir,
+        state_path=state_path,
+        fetcher=lambda url: "",
+        json_get=lambda url: {"hits": []},
+        now=now,
+        regions=[],
+    )
+    out = json.loads((data_dir / "ideas-live.json").read_text(encoding="utf-8"))
+    assert out["generated_at"] == now.isoformat()
+    assert "ideas_live" in report

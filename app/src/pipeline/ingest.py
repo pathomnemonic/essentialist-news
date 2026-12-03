@@ -6,6 +6,7 @@ run entirely offline against fixtures.
 
 from __future__ import annotations
 
+import html
 import json
 import re
 import time
@@ -39,6 +40,12 @@ class RawItem:
     # time from the Feed record. Defaults to English so items built
     # by hand (tests, older JSONL) stay valid.
     language: str = "en"
+    # "news" for a report of an event, "analysis" for an opinion or
+    # analysis piece, stamped at parse time by classify_kind
+    # (2026-12-02). Analysis pieces are published and marked, but
+    # they never count as corroborating reports of an event: a think
+    # piece must not silently corroborate a news story.
+    kind: str = "news"
 
     def published_dt(self) -> datetime | None:
         if not self.published_at:
@@ -74,7 +81,18 @@ def canonicalize_url(url: str) -> str:
 def _clean_text(text: str | None) -> str:
     if not text:
         return ""
-    return _WS_RE.sub(" ", _HTML_TAG_RE.sub(" ", text)).strip()
+    # Strip markup first, then decode entities. Feed descriptions
+    # arrive as CDATA HTML that no XML parser entity-decodes (Google
+    # News descriptions are the standing example: a headline link,
+    # then "&nbsp;&nbsp;", then the outlet name in a font tag), so
+    # without the unescape the literal text "&nbsp;&nbsp;" survived
+    # into item summaries and, through the extractive fallback, onto
+    # published card faces (2026-12-02). Unescape turns entities
+    # into the characters they mean; the non-breaking space is then
+    # normalized with the rest of the whitespace.
+    text = _HTML_TAG_RE.sub(" ", text)
+    text = html.unescape(text).replace("\xa0", " ")
+    return _WS_RE.sub(" ", text).strip()
 
 
 def _entry_datetime(entry) -> str | None:
@@ -85,6 +103,54 @@ def _entry_datetime(entry) -> str | None:
                 time.mktime(parsed), tz=timezone.utc
             ).isoformat()
     return None
+
+
+# --- Opinion / analysis classification (2026-12-02) -------------------------
+# An item is "analysis" when the feed itself marks it as something
+# other than a report: an opinion/analysis URL section, an
+# "Opinion |"-style title prefix, an RSS category saying so, or one
+# of a small set of essay title frames ("What X can teach Y", "The
+# case for Z"). The signals are structural and conservative — most
+# items stay "news" — because the consequence is narrow: an analysis
+# piece still publishes and is named on the event, it just never
+# counts as a corroborating report (see Cluster.news_sources). The
+# defect this closes: an NYT first-person essay on Taiwan's chip
+# industry sat in a story's source list as if it were a fourth
+# report of the event.
+_ANALYSIS_URL_SEGMENTS = {
+    "opinion",
+    "analysis",
+    "commentisfree",
+    "commentary",
+    "editorial",
+    "editorials",
+    "perspective",
+    "viewpoints",
+    "ideas",
+}
+_ANALYSIS_TITLE_PREFIX = re.compile(
+    r"^(opinion|analysis|commentary|perspective|editorial)\s*[|:\u2014-]",
+    re.IGNORECASE,
+)
+_ANALYSIS_TITLE_FRAME = re.compile(
+    r"^(what .+ can teach .+|the case (for|against) .+)", re.IGNORECASE
+)
+_ANALYSIS_CATEGORY = re.compile(
+    r"\b(opinion|analysis|commentary|editorial)\b", re.IGNORECASE
+)
+
+
+def classify_kind(title: str, url: str, categories: list[str]) -> str:
+    """Return "analysis" for an opinion or analysis piece, else "news"."""
+    segments = {seg for seg in urlsplit(url).path.lower().split("/") if seg}
+    if segments & _ANALYSIS_URL_SEGMENTS:
+        return "analysis"
+    stripped = title.strip()
+    if _ANALYSIS_TITLE_PREFIX.match(stripped) or _ANALYSIS_TITLE_FRAME.match(stripped):
+        return "analysis"
+    if any(_ANALYSIS_CATEGORY.search(c or "") for c in categories):
+        return "analysis"
+    return "news"
 
 
 def parse_feed(xml_text: str, feed: Feed, fetched_at: str | None = None) -> list[RawItem]:
@@ -109,6 +175,11 @@ def parse_feed(xml_text: str, feed: Feed, fetched_at: str | None = None) -> list
             if headline.strip() and outlet.strip():
                 title = headline.strip()
                 source_name = outlet.strip()
+        categories = [
+            tag.get("term", "")
+            for tag in (getattr(entry, "tags", None) or [])
+            if isinstance(tag, dict)
+        ]
         items.append(
             RawItem(
                 source_name=source_name,
@@ -121,6 +192,7 @@ def parse_feed(xml_text: str, feed: Feed, fetched_at: str | None = None) -> list
                 published_at=_entry_datetime(entry),
                 fetched_at=fetched_at,
                 language=feed.language,
+                kind=classify_kind(title, link, categories),
             )
         )
     return items
