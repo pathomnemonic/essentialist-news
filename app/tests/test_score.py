@@ -1,10 +1,12 @@
 from pipeline.cluster import Cluster
 from pipeline.score import (
+    RUBRIC_TEXT,
     apply_guards,
     build_scoring_prompt,
     composite,
     deterministic_pre_score,
     distribution_note,
+    enactment_stage,
     extractive_result,
     record_score,
     rescore_on_development,
@@ -172,3 +174,147 @@ def test_extractive_result_carries_summary_long():
     )
     assert out["summary_long"].strip()
     assert len(out["summary_long"]) >= len(out["consensus_summary"])
+
+
+# --- Intent is not change: the enactment ladder (2026-12-02) ------------------
+#
+# Owner report, Dec 2, 2026: a card scored 6.0/6.0 for a minister
+# saying defence procurement "must" be overhauled. Nothing had been
+# enacted, funded, or implemented; the score came from the extractive
+# fallback (pre score 5.8, snapped to 6.0 on both axes) and no guard
+# encoded the rubric's intent skepticism. The ladder now binds twice:
+# rubric rule 5 states it for the model, and apply_guards enforces
+# the Permanence ceilings deterministically on every result,
+# fallback included.
+
+def _text_result(scale, permanence, headline, summary):
+    result = _result(scale, permanence)
+    result["headline"] = headline
+    result["consensus_summary"] = summary
+    return result
+
+
+def test_rubric_states_the_enactment_ladder():
+    assert "Intent is not change" in RUBRIC_TEXT
+    assert "enactment ladder" in RUBRIC_TEXT
+    # The words-alone step names its Permanence ceiling, and the
+    # rubric reaches the model verbatim in the scoring prompt.
+    assert "Permanence stays at or below 3" in RUBRIC_TEXT
+    assert "Intent is not change" in build_scoring_prompt(_cluster(2), "", [])
+
+
+def test_enactment_stage_reads_the_ladder():
+    assert enactment_stage(
+        "The UK must overhaul defence procurement, the minister said."
+    ) == "words"
+    assert enactment_stage(
+        "The cabinet approved the reform programme on Tuesday."
+    ) == "decided"
+    assert enactment_stage(
+        "The Treasury allocated the money over five years."
+    ) == "funded"
+    assert enactment_stage(
+        "The new procurement law takes effect on Monday."
+    ) == "in_force"
+    # No markers at all: an event that simply happened is uncapped.
+    assert enactment_stage("Library extends its evening opening hours.") is None
+    # A signed treaty changes things by itself: in force, not decided.
+    assert enactment_stage("Long war ends with a signed peace treaty.") == "in_force"
+    # A ruling that someone "must" act is the ruling, not the words.
+    assert enactment_stage("Court rules minister must publish the contracts.") == "in_force"
+
+
+def test_intent_cap_holds_words_alone_to_the_words_step():
+    out, flags = apply_guards(
+        _text_result(
+            7.0, 7.0,
+            "Minister: UK must overhaul defence procurement",
+            "The UK must overhaul its peacetime model of defence "
+            "procurement, the minister said.",
+        ),
+        source_count=3, pre_score=7.5,
+    )
+    assert out["permanence"] == 3.0
+    assert out["composite"] == 5.0
+    assert "intent_cap" in flags
+
+
+def test_intent_cap_decision_made_sits_one_step_up():
+    out, flags = apply_guards(
+        _text_result(
+            7.0, 7.0,
+            "Cabinet approves defence procurement overhaul",
+            "The cabinet approved the reform programme on Tuesday; "
+            "details of implementation are to follow.",
+        ),
+        source_count=3, pre_score=7.5,
+    )
+    assert out["permanence"] == 5.0
+    assert "intent_cap" in flags
+
+
+def test_intent_cap_funded_program_sits_above_a_decision():
+    out, flags = apply_guards(
+        _text_result(
+            8.0, 8.0,
+            "Treasury allocates funds to defence procurement reform",
+            "The Treasury allocated the money over five years, with "
+            "contracts to be awarded next year.",
+        ),
+        source_count=3, pre_score=7.5,
+    )
+    assert out["permanence"] == 6.5
+    assert "intent_cap" in flags
+
+
+def test_intent_cap_leaves_a_change_in_force_uncapped():
+    out, flags = apply_guards(
+        _text_result(
+            7.5, 7.5,
+            "New defence procurement law takes effect",
+            "The law came into force on Monday, replacing the old "
+            "purchasing rules.",
+        ),
+        source_count=3, pre_score=7.5,
+    )
+    assert out["permanence"] == 7.5
+    assert flags == []
+
+
+def test_extractive_fallback_cannot_publish_words_at_six():
+    # The reported card, rebuilt: two surviving tier 3 items and
+    # eight collapsed sister titles carrying the same wire story
+    # (news source count 10, lineage count 2), pre score 5.8, the
+    # fallback's 6.0 on both axes. The intent cap is what now stands
+    # between that arithmetic and a 6.0 Permanence for an
+    # announcement: the guarded record lands below the 5.5 floor.
+    title = (
+        "Streeting : united kingdom must overhaul defence procurement "
+        "to be  warfighting ready"
+    )
+    items = [
+        make_item("Burnham and Highbridge Weekly News", title, "",
+                  "https://x.example/burnham", tier=3),
+        make_item("Herald Series", title, "",
+                  "https://x.example/herald", tier=3),
+    ]
+    collapsed = [
+        "Andover Advertiser", "Bridport News", "Dunmow Broadcast",
+        "Gazette News", "News and Star", "Stourbridge News",
+        "Times and Star", "WH Times",
+    ]
+    cluster = Cluster(items=items, collapsed_sources=collapsed)
+    pre = deterministic_pre_score(cluster)
+    assert pre == 5.8
+    result = extractive_result(
+        cluster,
+        "The UK must overhaul its \u201ccomplacent peacetime model\u201d "
+        "of defence procurement to be ready for war by 2030, Wes "
+        "Streeting said. The Defence Secretary announced reforms to "
+        "the way military equipment is purchased.",
+    )
+    assert result["composite"] == 6.0  # the fallback's raw arithmetic
+    out, flags = apply_guards(result, cluster.news_lineage_count, pre)
+    assert out["permanence"] <= 3.0
+    assert out["composite"] < 5.5
+    assert "intent_cap" in flags

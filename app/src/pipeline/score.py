@@ -8,9 +8,12 @@ Three layers, in order:
    anchors and anti-inflation rules included.
 3. ``apply_guards`` — deterministic bounds on whatever the LLM returns:
    half-point snapping, the single-source ceiling, a clamp so a composite
-   cannot float far above what the cheap signals support, and the high
+   cannot float far above what the cheap signals support, the high
    band gate, which holds any composite above 8.5 to exceptional
-   corroboration.
+   corroboration, and the intent cap, which holds Permanence to the
+   enactment stage the event's own text evidences (rubric rule 5 in
+   code), so words alone never publish with the Permanence of deeds —
+   on the extractive fallback's scores too, which no model ever judged.
 """
 
 from __future__ import annotations
@@ -19,7 +22,7 @@ import math
 
 from . import config
 from .cluster import Cluster
-from .textutil import keywords
+from .textutil import keywords, tokenize
 
 RUBRIC_TEXT = """\
 Score the event on two axes, 0.0 to 10.0, in half-point steps only.
@@ -41,7 +44,7 @@ ANTI-INFLATION RULES (non-negotiable):
 2. Base-rate discipline: of 100 candidate events, roughly 60 land below 5.0 composite, ~30 between 5.0 and 6.9, ~9 between 7.0 and 8.4, ~1 at 8.5+. Score against that distribution, not against the day's mood. Judge it per week, not per day: across a normal week of world news only a handful of events clear 5.5, most days clear none, and a day where nothing clears the bar is a normal day, not a failure. A 7 means the week will remember it; an 8 means the year will.
 3. An event reported by only one outlet cannot exceed 6.0 composite.
 4. No credit for outrage: emotional intensity, celebrity involvement, and social-media virality contribute zero to both axes.
-5. Permanence skepticism: announced intentions (a bill introduced, a merger proposed, a plan unveiled) score Permanence on the announcement's durability, not the hoped-for outcome's.
+5. Intent is not change: score what has actually happened, never what is announced, proposed, pledged, or demanded. Place the event on the enactment ladder using only the steps the reporting itself evidences: (a) words alone — a statement, a plan unveiled, a bill introduced, a pledge, a call that something "must" change: nothing has changed yet, so Permanence stays at or below 3, and Scale counts only the announcement's real reach today, never the promised outcome's reach; (b) a decision made — approved, adopted, awarded, signed: Permanence at or below 5, unless the decision changes things by itself, the way a court ruling or a signed treaty does; (c) funding committed — money appropriated, allocated, or contracted: Permanence at or below 6.5; (d) implementation begun, or the change in force: the full anchors apply. A minister saying a system must be overhauled is step (a), however senior the speaker and however large the promised reform.
 6. A score of exactly 10 on either axis requires justifying why the once-a-year anchor fits.
 7. When in doubt, the lower score: a score between two anchors is a claim that the event plainly exceeds the lower anchor's examples. If you cannot say how it exceeds them, assign the lower anchor's score. The benefit of the doubt always goes down, never up.
 """
@@ -259,6 +262,86 @@ Return ONLY a JSON object {{"results": [...]}} whose results array holds exactly
 """
 
 
+# The enactment ladder (rubric rule 5) as deterministic markers, so
+# the rule binds in code and not only in the prompt: a scoring result
+# whose own headline and summary evidence words but no enactment
+# cannot publish with the Permanence of deeds, and neither can the
+# extractive fallback, whose scores no model ever judged. Deliberately
+# small and legible, like the pre-score signals: single words match
+# as tokens, phrases as substrings of the lowered text.
+_INTENT_TOKENS = {
+    "must", "should", "pledge", "pledges", "pledged", "proposes",
+    "proposed", "proposal", "proposals", "urges", "urged", "demands",
+    "vows", "promises",
+}
+_INTENT_PHRASES = {
+    "calls for", "call for", "plans to", "plan to", "seeks to",
+    "aims to", "wants to", "bill introduced", "introduced a bill",
+}
+_DECIDED_TOKENS = {
+    "approves", "approved", "adopts", "adopted", "awards", "awarded",
+    "authorizes", "authorised", "ratifies", "ratified", "enacts",
+    "enacted", "agrees", "agreed",
+}
+_DECIDED_PHRASES = {
+    "signed into law", "signs into law", "deal reached",
+    "agreement reached", "votes to approve", "voted to approve",
+}
+_FUNDED_TOKENS = {
+    "funding", "funded", "appropriation", "appropriations",
+    "allocates", "allocated", "earmarked",
+}
+_FUNDED_PHRASES = {"spending package", "funding package", "budget for"}
+# Steps that change things by themselves when they land: a ruling, a
+# treaty signed, an order in force, an event that physically happened.
+_IN_FORCE_TOKENS = {
+    "verdict", "resigns", "resigned", "dies", "died", "erupts",
+    "erupted", "collapses", "collapsed", "opens", "opened",
+    "launches", "launched", "begins", "began", "inaugurated",
+}
+_IN_FORCE_PHRASES = {
+    "takes effect", "took effect", "comes into force",
+    "came into force", "enters into force", "entered into force",
+    "in force", "peace treaty", "executive order", "court rules",
+    "court ruled", "court orders", "supreme court rules",
+    "sworn in", "takes office", "took office", "signs treaty",
+    "signed treaty", "sign treaty",
+}
+
+_STAGE_CAPS = {
+    "words": config.WORDS_ONLY_PERMANENCE_CAP,
+    "decided": config.DECIDED_PERMANENCE_CAP,
+    "funded": config.FUNDED_PERMANENCE_CAP,
+}
+
+
+def enactment_stage(text: str) -> str | None:
+    """The highest enactment step a text evidences, or None.
+
+    The ladder (rubric rule 5): "in_force" > "funded" > "decided" >
+    "words". Higher steps are checked first, so a court ruling that
+    a minister "must" act reads as the ruling it is, not as words.
+    None means the text carries neither intent nor enactment markers:
+    the ordinary case for events that simply happened, which no cap
+    touches.
+    """
+    lowered = text.lower()
+    tokens = set(tokenize(lowered))
+
+    def hits(words: set[str], phrases: set[str]) -> bool:
+        return bool(tokens & words) or any(p in lowered for p in phrases)
+
+    if hits(_IN_FORCE_TOKENS, _IN_FORCE_PHRASES):
+        return "in_force"
+    if hits(_FUNDED_TOKENS, _FUNDED_PHRASES):
+        return "funded"
+    if hits(_DECIDED_TOKENS, _DECIDED_PHRASES):
+        return "decided"
+    if hits(_INTENT_TOKENS, _INTENT_PHRASES):
+        return "words"
+    return None
+
+
 def _reduce_to_composite(scale: float, permanence: float, cap: float) -> tuple[float, float]:
     """Lower the larger axis in half steps until the composite fits the cap."""
     scale, permanence = snap_half(scale), snap_half(permanence)
@@ -273,7 +356,11 @@ def _reduce_to_composite(scale: float, permanence: float, cap: float) -> tuple[f
 def apply_guards(
     result: dict, source_count: int, pre_score: float
 ) -> tuple[dict, list[str]]:
-    """Bound an LLM scoring result deterministically. Returns (result, flags)."""
+    """Bound a scoring result deterministically. Returns (result, flags).
+
+    Applies to LLM results and to the extractive fallback alike:
+    run.py passes every result it publishes through here.
+    """
     out = dict(result)
     flags: list[str] = []
     scale = snap_half(float(out["scale"]))
@@ -289,6 +376,20 @@ def apply_guards(
     if composite(scale, permanence) > ceiling:
         scale, permanence = _reduce_to_composite(scale, permanence, ceiling)
         flags.append("clamped_to_prescore")
+
+    # The intent cap (rubric rule 5, deterministic form): Permanence
+    # cannot exceed what the event's own enactment stage supports.
+    # The stage is read from the result's own headline and summary,
+    # so the extractive fallback is bound by the same ladder as a
+    # model score. A change in force, and text with no markers at
+    # all, are uncapped.
+    stage = enactment_stage(
+        f"{out.get('headline', '')} {out.get('consensus_summary', '')}"
+    )
+    stage_cap = _STAGE_CAPS.get(stage) if stage else None
+    if stage_cap is not None and permanence > stage_cap:
+        permanence = stage_cap
+        flags.append("intent_cap")
 
     # The high band is exceptional by definition (rubric rule 2: about 1
     # candidate in 100 at 8.5+). A composite above the threshold must be

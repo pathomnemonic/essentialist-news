@@ -183,6 +183,14 @@ WIDELY_DISCUSSED_WINDOW_HOURS = 48
 HIGH_BAND_THRESHOLD = 8.5
 HIGH_BAND_MIN_LINEAGES = 4
 HIGH_BAND_MIN_PRESCORE = 6.0
+# The intent cap (score.apply_guards, rubric rule 5 in code):
+# Permanence ceilings by the enactment stage a story's own text
+# evidences. Words alone persist for nobody, however senior the
+# speaker; a decision made and funding committed each raise the
+# ceiling one step; a change in force is uncapped.
+WORDS_ONLY_PERMANENCE_CAP = 3.0
+DECIDED_PERMANENCE_CAP = 5.0
+FUNDED_PERMANENCE_CAP = 6.5
 
 # --- Story arcs ----------------------------------------------------------------
 ARC_LINK_THRESHOLD = 0.65         # code score at/above this links on its own
