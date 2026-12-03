@@ -3,7 +3,7 @@
  * loaded stays readable offline. Data fetches revalidate (no-cache), so
  * the browser's own HTTP cache never serves a stale feed over a fresh
  * one. Bump VERSION when the shell changes. */
-var VERSION = "shell-v41";
+var VERSION = "shell-v42";
 var SHELL = [
   "./",
   "index.html",
@@ -150,14 +150,28 @@ self.addEventListener("fetch", function (event) {
           return response;
         })
         .catch(function () {
-          return caches.match(request);
+          // This version's cache only: a cache-wide match
+          // could serve a shell file another version stored
+          // under the same URL (Dec 2, 2026).
+          return caches.open(VERSION).then(function (cache) {
+            return cache.match(request);
+          });
         })
     );
     return;
   }
 
+  // Shell requests match within this version's cache only.
+  // A cache-wide match could assemble a mixed shell (one
+  // version's page, another's scripts) in the window before
+  // the old cache is deleted (Dec 2, 2026).
   event.respondWith(
-    caches.match(request).then(function (cached) {
+    caches
+      .open(VERSION)
+      .then(function (cache) {
+        return cache.match(request);
+      })
+      .then(function (cached) {
       return (
         cached ||
         fetch(request).then(function (response) {
