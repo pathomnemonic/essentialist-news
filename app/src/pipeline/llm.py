@@ -14,6 +14,7 @@ FakeProvider implements the same contract deterministically.
 from __future__ import annotations
 
 import json
+import re
 import time
 import urllib.error
 import urllib.request
@@ -32,6 +33,22 @@ class RateLimitError(Exception):
 
 class ProviderError(Exception):
     """Any other provider failure."""
+
+
+_SECRET_QUERY = re.compile(
+    r"([?&;](?:key|api_key|apikey|access_token|token)=)[^&\s\"')]+", re.I
+)
+
+
+def redact_secrets(text: str) -> str:
+    """Blank credentials carried in URL query strings.
+
+    Gemini takes its API key as a ?key= query parameter, so any error
+    text that quotes the request URL would put the key in the run log,
+    and this repository's logs are public. GitHub only masks the exact
+    registered secret value, which this does not rely on.
+    """
+    return _SECRET_QUERY.sub(r"\1REDACTED", text)
 
 
 def validate_result(obj) -> dict:
@@ -172,10 +189,10 @@ def _post_json(url: str, body: dict, headers: dict) -> dict:
             return json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         if exc.code == 429:
-            raise RateLimitError(f"HTTP 429 from {url}") from exc
-        raise ProviderError(f"HTTP {exc.code} from {url}") from exc
+            raise RateLimitError(f"HTTP 429 from {redact_secrets(url)}") from exc
+        raise ProviderError(f"HTTP {exc.code} from {redact_secrets(url)}") from exc
     except (urllib.error.URLError, TimeoutError) as exc:
-        raise ProviderError(f"request failed: {exc}") from exc
+        raise ProviderError(f"request failed: {redact_secrets(str(exc))}") from exc
 
 
 class GeminiProvider:
@@ -298,7 +315,10 @@ class GeminiProvider:
                     return f"batch job accepted, still {state} after {int(wait_seconds)}s"
                 _time.sleep(20.0)
         except Exception as exc:  # the probe must never fail a run
-            return f"batch api error: {type(exc).__name__}: {str(exc)[:160]}"
+            return (
+                f"batch api error: {type(exc).__name__}: "
+                f"{redact_secrets(str(exc))[:160]}"
+            )
 
     def score_batch(self, payloads: list[dict]) -> list[dict | None]:
         """Score several payloads in one request (owner's scale plan).

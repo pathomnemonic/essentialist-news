@@ -65,7 +65,7 @@ import uuid
 from datetime import datetime, timezone
 
 from . import config
-from .accounts_io import PROJECT_URL, WEB_DATA, SupabaseREST, load_published_events, parse_dt, service_key
+from .accounts_io import PROJECT_URL, WEB_DATA, SupabaseREST, guarded_main, load_published_events, parse_dt, service_key
 from .digest import DigestEvent, UserPreferences, cadence_due, closest_events, closest_limit, plan_daily_sends, qualifying_events, send_digest, should_send_digest, styled_stories, watch_word_hits
 from .email_template import primary_link, render_digest_email
 
@@ -470,4 +470,4 @@ def main(argv: list[str]) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1:]))
+    sys.exit(guarded_main("Digest sending", main, sys.argv[1:]))
