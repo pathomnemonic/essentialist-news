@@ -1,19 +1,25 @@
 {
  "id": "496f930d45606716",
- "headline": "RFK, Jr., names \u2018MAHA mom\u2019 Sara Brenner to lead FDA on interim basis once again",
- "consensus_summary": "With no permanent leader in sight, \u201cMake America Healthy Again\u201d (MAHA) ally Sara Brenner has been tapped to lead the Food and Drug Administration on an interim basis for the second time.",
- "summary_long": "With no permanent leader in sight, \u201cMake America Healthy Again\u201d (MAHA) ally Sara Brenner has been tapped to lead the Food and Drug Administration on an interim basis for the second time. Secretary of Health and Human Services Robert F. Kennedy, Jr., announced the appointment in a statement posted to social media on Monday.",
- "simple_summary": "With no permanent leader in sight, \u201cMake America Healthy Again\u201d (MAHA) ally Sara Brenner has been tapped to lead the Food and Drug Administration on an interim basis for the second time.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Sara Brenner appointed acting FDA commissioner amid ongoing leadership vacancy",
+ "consensus_summary": "Health and Human Services Secretary Robert F. Kennedy, Jr., has appointed Sara Brenner as the acting commissioner of the Food and Drug Administration, marking her second interim tenure leading the agency. The FDA has lacked a Senate-confirmed permanent leader since Marty Makary resigned in May, and analysts suggest the position may remain vacant for the remainder of President Donald Trump's term.",
+ "summary_long": "Health and Human Services Secretary Robert F. Kennedy, Jr., has appointed Sara Brenner as the acting commissioner of the Food and Drug Administration, marking her second interim tenure leading the agency. Brenner, a preventive medicine physician and former White House policy aide associated with the \"Make America Healthy Again\" initiative, previously served as acting commissioner and principal deputy commissioner. The FDA has operated without a Senate-confirmed permanent leader since Marty Makary resigned in May, following the withdrawal of a previous presidential nominee due to lack of a confirmation path. Industry analysts suggest Brenner's return to the role as an interim appointee signals that the agency will likely remain without a permanent, confirmed chief for the remainder of President Donald Trump's second term. The appointment has drawn scrutiny from science advocacy groups concerned about her past support for agency workforce reductions and her public skepticism regarding vaccine safety and efficacy.",
+ "simple_summary": "The U.S. government has chosen Sara Brenner to run the Food and Drug Administration temporarily. The agency has not had a permanent, approved leader for many months. Some health groups are worried about the choice because she has previously questioned vaccine safety.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "General news outlets emphasize her vaccine skepticism and workforce cuts, while specialized health publications focus on the structural permanence of an interim commissioner heading the agency."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Policy & Law",
+  "Science & Medicine"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -27,7 +33,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Legislation",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -53,16 +62,16 @@
    "kind": "news"
   },
   {
-   "source": "Fierce Healthcare",
-   "url": "https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
-   "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
+   "source": "BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969",
+   "title": "Sara Brenner again tapped to lead FDA as \u2018acting\u2019 commissioner",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "BioPharma Dive",
-   "url": "https://www.biopharmadive.com/news/sara-brenner-fda-acting-commissioner-heidi-overton/875969",
-   "title": "Sara Brenner again tapped to lead FDA as \u2018acting\u2019 commissioner",
+   "source": "Fierce Healthcare",
+   "url": "https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
+   "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
    "tier": 3,
    "kind": "news"
   }
@@ -72,9 +81,9 @@
  "score_history": [
   {
    "at": "2026-12-01T17:03:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-01T17:03:00+00:00"
