@@ -44,6 +44,10 @@ def guarded_main(label: str, main, argv: list[str]) -> int:
     failure here is reported loudly, as a red annotation on the run and a
     line in the job summary, and the step exits 0. Anything else, such as
     a code bug, still raises and fails the step.
+
+    The skip is also written to a ledger so that account_gate, the last
+    step of the job, can turn the run red after everything has published.
+    A step that exits 0 behind an annotation must not leave a green run.
     """
     try:
         return main(argv)
@@ -63,7 +67,30 @@ def guarded_main(label: str, main, argv: list[str]) -> int:
     if summary:
         with open(summary, "a", encoding="utf-8") as fh:
             fh.write(f"### {label} skipped\n{msg}\n")
+    _record_skip(label, msg)
     return 0
+
+
+def skip_ledger_path() -> Path | None:
+    """Where skipped account steps are recorded for the end of run gate.
+
+    ACCOUNT_STEP_LEDGER overrides; otherwise a file in the runner's temp
+    directory, which is shared by every step of one job and gone after it.
+    Outside CI (no RUNNER_TEMP) there is no ledger and nothing is recorded.
+    """
+    override = os.environ.get("ACCOUNT_STEP_LEDGER")
+    if override:
+        return Path(override)
+    temp = os.environ.get("RUNNER_TEMP")
+    return Path(temp) / "account-step-skips.txt" if temp else None
+
+
+def _record_skip(label: str, msg: str) -> None:
+    path = skip_ledger_path()
+    if path is None:
+        return
+    with open(path, "a", encoding="utf-8") as fh:
+        fh.write(msg.replace("\n", " ") + "\n")
 
 
 class SupabaseREST:

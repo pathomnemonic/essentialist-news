@@ -4,7 +4,7 @@ import { decide, hoursSinceSuccess, tick } from "./worker.js";
 
 const H = 3600 * 1000;
 const now = Date.parse("2026-12-04T12:00:00Z");
-const cfg = { minGapHours: 5, retryGapHours: 1, stuckHours: 3 };
+const cfg = { minGapHours: 5, retryGapHours: 1, stuckHours: 3, maxRetries: 3 };
 const run = (hAgo, conclusion = "success", status = "completed") => ({
   created_at: new Date(now - hAgo * H).toISOString(), conclusion, status,
 });
@@ -34,4 +34,18 @@ test("tick dispatches and alerts when stale", async () => {
   assert.equal(r.dispatched, true);
   assert.ok(calls.some(([m, u]) => m === "POST" && u.includes("/dispatches")));
   assert.ok(calls.some(([, u]) => u === "https://hook.example/x"), "stale alert sent");
+});
+
+test("failure streak: retries up to maxRetries, then backs off to the normal gap", () => {
+  const f = (h) => run(h, "failure");
+  // 3 failures in a row, newest 1.5h ago: still a retry
+  assert.equal(decide([f(1.5), f(3), f(5)], now, cfg).dispatch, true);
+  // 4 in a row: backed off, 1.5h is under the 5h gap
+  const d = decide([f(1.5), f(3), f(5), f(7)], now, cfg);
+  assert.equal(d.dispatch, false);
+  assert.match(d.reason, /consecutive failures/);
+  // 4 in a row, newest 5.5h ago: normal gap reached
+  assert.equal(decide([f(5.5), f(7), f(9), f(11)], now, cfg).dispatch, true);
+  // a success in between resets the streak
+  assert.equal(decide([f(1.5), run(3), f(5), f(7), f(9)], now, cfg).dispatch, true);
 });

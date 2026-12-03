@@ -32,9 +32,24 @@ export function decide(runs, now, cfg) {
       : { dispatch: false, reason: "run in progress" };
   }
   if (last.conclusion === "failure" || last.conclusion === "timed_out") {
-    return ageH >= cfg.retryGapHours
-      ? { dispatch: true, reason: `retry after failure ${ageH.toFixed(1)}h ago` }
-      : { dispatch: false, reason: "failure too recent to retry" };
+    // Count the unbroken run of failures, newest first. A failed run can mean
+    // the account steps were skipped (the news still published), and a full
+    // pipeline run costs LLM budget, so a persistent failure must not be
+    // retried hourly forever. After maxRetries consecutive failures the
+    // normal gap applies instead.
+    let streak = 0;
+    for (const r of live) {
+      if (r.status === "completed" && (r.conclusion === "failure" || r.conclusion === "timed_out")) streak++;
+      else break;
+    }
+    if (streak <= cfg.maxRetries) {
+      return ageH >= cfg.retryGapHours
+        ? { dispatch: true, reason: `retry ${streak}/${cfg.maxRetries} after failure ${ageH.toFixed(1)}h ago` }
+        : { dispatch: false, reason: "failure too recent to retry" };
+    }
+    return ageH >= cfg.minGapHours
+      ? { dispatch: true, reason: `${streak} consecutive failures, normal gap applies (${ageH.toFixed(1)}h)` }
+      : { dispatch: false, reason: `${streak} consecutive failures, backing off to the normal gap` };
   }
   return ageH >= cfg.minGapHours
     ? { dispatch: true, reason: `last run ${ageH.toFixed(1)}h ago` }
@@ -54,6 +69,7 @@ function config(env) {
     ref: env.REF || "main",
     minGapHours: Number(env.MIN_GAP_HOURS || 5),
     retryGapHours: Number(env.RETRY_GAP_HOURS || 1),
+    maxRetries: Number(env.MAX_RETRIES || 3),
     stuckHours: Number(env.STUCK_HOURS || 3),
     staleHours: Number(env.STALE_HOURS || 7),
   };

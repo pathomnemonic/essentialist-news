@@ -13,6 +13,7 @@ WORKFLOW = "pipeline.yml"
 REF = "main"
 MIN_GAP_HOURS = "5"      # skip dispatch if the last run started less than this ago
 RETRY_GAP_HOURS = "1"    # retry a failed run after this long
+MAX_RETRIES = "3"        # then fall back to the normal gap (a red run can be a skipped account step)
 STALE_HOURS = "7"        # alert when the last SUCCESS is older than this
 
 # Secrets, set with `npx wrangler secret put NAME` (never in this file):
