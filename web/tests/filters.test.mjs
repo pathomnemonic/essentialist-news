@@ -2258,7 +2258,7 @@ test("pool labels: the owner's pattern with the reader's bar in the number's pla
     "Underrated (low Scale, Permanence > 5.5)");
 });
 
-test("widely discussed: Scale over the bar, low Permanence, wide, fresh, below the composite bar", () => {
+test("widely discussed: Scale over the bar, low Permanence, fresh, below the composite bar", () => {
   const story = poolEv("talked", 7.5, 2.5, 95, 13);
   const out = Filters.resolvePoolEvents([story], POOL_CRIT, "widely", [], NOW);
   assert.equal(out.length, 1);
@@ -2266,12 +2266,18 @@ test("widely discussed: Scale over the bar, low Permanence, wide, fresh, below t
   assert.equal(out[0].coverage_count, 95);
   // The resolver marks a copy; the edition's own record is untouched.
   assert.equal(story.pool, undefined);
-  // Each condition is load bearing.
+  // No coverage gate (the owner removed the 30 outlet threshold
+  // on 2026-12-02): a narrowly carried story qualifies, and its
+  // count rides along as information.
+  const narrow = poolEv("narrow", 7.5, 2.5, 3, 13);
+  const narrowOut = Filters.resolvePoolEvents([narrow], POOL_CRIT, "widely", [], NOW);
+  assert.equal(narrowOut.length, 1);
+  assert.equal(narrowOut[0].coverage_count, 3);
+  // Each remaining condition is load bearing.
   const rejects = [
     poolEv("low-scale", 5.0, 2.5, 95, 13),       // Scale not over the bar
     poolEv("high-perm", 7.5, 5.5, 95, 13),       // Permanence not below it
     poolEv("in-feed", 9.0, 5.4, 95, 13),         // composite 7.2: in the feed
-    poolEv("narrow", 7.5, 2.5, 29, 13),          // under the outlet threshold
     poolEv("stale-48", 7.5, 2.5, 95, 48),        // the hard window's edge
     poolEv("stale-old", 7.5, 2.5, 95, 72),       // past the window
   ];

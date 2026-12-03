@@ -145,10 +145,10 @@
   // 5.5)". Both pools hold only stories whose composite sits below
   // the bar, so nothing here is already in the feed. Widely
   // discussed is the lopsided story everyone carried: Scale above
-  // the bar, Permanence below it, at least WIDELY_MIN_OUTLETS
-  // distinct outlets (the pipeline's threshold, set from the live
-  // edition's distribution: the 95th percentile of outlet counts),
-  // inside a hard 48 hour window. Underrated is the mirror:
+  // the bar, Permanence below it, inside a hard 48 hour window.
+  // How widely it was carried is shown on its card as information;
+  // it is not a gate (the owner removed the 30 outlet threshold
+  // on 2026-12-02). Underrated is the mirror:
   // Permanence above the bar, Scale below it, with no 48 hour
   // expiry; it rides the view's normal story window instead. The
   // definitions are checked here, against the reader's own bar,
@@ -156,7 +156,6 @@
   // same pools computed at the default bar, and this resolver is
   // what the button's words promise.
 
-  var WIDELY_MIN_OUTLETS = 30;
   var WIDELY_WINDOW_MS = 48 * HOUR_MS;
 
   function poolBar(criteria) {
@@ -170,7 +169,6 @@
     if (!ev || ev.lane) return false;
     if (!(ev.scale > bar && ev.permanence < bar && ev.composite < bar))
       return false;
-    if (!(ev.outlet_count >= WIDELY_MIN_OUTLETS)) return false;
     var t = Date.parse(ev.event_date);
     if (isNaN(t)) return false;
     if (t - now > HOUR_MS) return false; // the usual 1h clock skew
@@ -1356,7 +1354,6 @@
     isUnderrated: isUnderrated,
     poolButtonLabel: poolButtonLabel,
     poolHeading: poolHeading,
-    WIDELY_MIN_OUTLETS: WIDELY_MIN_OUTLETS,
     loweredFloor: loweredFloor,
     revealLabel: revealLabel,
     silenceKind: silenceKind,

@@ -187,18 +187,19 @@ def _absorb_into_arc(arc: Arc, record: dict, result: dict, records_by_id: dict) 
         headline["score_history"] = [dict(e) for e in arc.score_history]
 
 
-def build_widely_discussed(events, now, bar=None, min_outlets=None) -> list:
+def build_widely_discussed(events, now, bar=None) -> list:
     """The edition's widely discussed stories, in feed data shape.
 
     The owner's two pool definitions (2026-12-02 refinement): a
     widely discussed story is the lopsided one everyone carried:
     Scale above the bar, Permanence below the bar, and the
     composite (their average) still below the bar, so it is not
-    already in the feed. It must also be carried widely, at least
-    ``min_outlets`` distinct outlets, inside a hard 48 hour
-    window ending at ``now`` (a small future skew is tolerated,
-    the same hour the rest of the pipeline allows for clock
-    drift). The result is deliberately small: an id the web side
+    already in the feed, inside a hard 48 hour window ending at
+    ``now`` (a small future skew is tolerated, the same hour the
+    rest of the pipeline allows for clock drift). How widely the
+    story was carried is no gate (the owner removed the coverage
+    criterion on 2026-12-02); the count rides along as
+    information for the card. The result is deliberately small: an id the web side
     resolves against the edition's own event records, the
     coverage count, and the moment the story leaves this list.
     No composite rides along: this list is not scored reading,
@@ -213,8 +214,6 @@ def build_widely_discussed(events, now, bar=None, min_outlets=None) -> list:
     """
     if bar is None:
         bar = config.DEFAULT_NOISE_FLOOR
-    if min_outlets is None:
-        min_outlets = config.WIDELY_DISCUSSED_MIN_OUTLETS
     window = timedelta(hours=config.WIDELY_DISCUSSED_WINDOW_HOURS)
     skew = timedelta(hours=1)
     picked = []
@@ -230,8 +229,6 @@ def build_widely_discussed(events, now, bar=None, min_outlets=None) -> list:
         if event_at.tzinfo is None:
             event_at = event_at.replace(tzinfo=timezone.utc)
         if not (scale > bar and permanence < bar and composite < bar):
-            continue
-        if outlets < min_outlets:
             continue
         if event_at > now + skew or now - event_at >= window:
             continue

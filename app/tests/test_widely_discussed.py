@@ -55,9 +55,14 @@ def test_widely_discussed_drops_out_at_48_hours():
     assert build_widely_discussed([stale, older], NOW) == []
 
 
-def test_widely_discussed_needs_the_coverage_threshold():
-    narrow = _wide("narrow", outlets=config.WIDELY_DISCUSSED_MIN_OUTLETS - 1)
-    assert build_widely_discussed([narrow], NOW) == []
+def test_widely_discussed_has_no_coverage_threshold():
+    # The owner removed the 30 outlet criterion on 2026-12-02:
+    # a narrowly carried lopsided story qualifies, and its count
+    # rides along as information for the card.
+    narrow = _wide("narrow", outlets=3)
+    picked = build_widely_discussed([narrow], NOW)
+    assert [row["id"] for row in picked] == ["narrow"]
+    assert picked[0]["coverage_count"] == 3
 
 
 def test_widely_discussed_order_is_widest_first_then_freshest():
