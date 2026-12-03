@@ -105,6 +105,31 @@ the alert.
 Do not edit `pipeline-schedule.yml`. It stays as a free third backup; the gap
 check stops it from causing duplicate runs.
 
+## Supabase trigger (no Cloudflare needed)
+
+`supabase/pg_cron_dispatch.sql` runs the same job from inside the shared
+Supabase project, using `pg_cron` and `pg_net`. It lives in its own `ops`
+schema (not exposed through the REST API; `slow_news` is untouched).
+
+Each hour at :07 it resolves earlier requests, skips if a dispatch succeeded in
+the last 5 hours, otherwise POSTs `workflow_dispatch` for `pipeline.yml`
+(`mode=live`). A failed dispatch is retried the next hour. If nothing has
+succeeded for 7 hours it alerts the optional Vault secret `alert_webhook` (at
+most every 3 hours); with no webhook it only logs a row.
+
+1. Enable `pg_cron` and `pg_net` (Database, Extensions) if the file reports
+   them missing.
+2. Run the file once in the SQL editor. It is safe to re-run.
+3. Store the token in Vault (the commented step A at the bottom of the file).
+   Use its own fine-grained token, separate from the Worker's.
+4. Verify with `select ops.dispatch_pipeline(true);` and read `ops.dispatch_log`
+   (step B in the file). A `status_code` of 204 means GitHub accepted it.
+
+This job cannot see runs started by other triggers, so running it alongside the
+Worker can occasionally start one extra run per cycle. The pipeline's
+`concurrency` group queues it and the Worker's gap check sees real runs, so the
+cost is one redundant run at most.
+
 ## Changing the cadence
 
 Edit `wrangler.toml`, then `npx wrangler deploy`:
