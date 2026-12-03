@@ -2,6 +2,7 @@ name: cron-test
 on:
   schedule:
     - cron: "23 * * * *"
+  workflow_dispatch:
 jobs:
   ping:
     runs-on: ubuntu-latest
