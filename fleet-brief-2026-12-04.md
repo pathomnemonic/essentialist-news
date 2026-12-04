@@ -68,3 +68,41 @@ rehearsals with real evidence. Continue with:
   account). This is the cheapest way to lift the 110 call allowance.
 - Whether extractive-scored events may appear in the top of the feed at all.
   My recommendation: no. Silence beats a made-up score.
+
+## Update, same day: what I did and what Orion does now
+
+**Done by me (code, tested, 305 tests pass):** an unjudged event can no longer
+clear the default bar. `config.EXTRACTIVE_SCORE_CEILING` (bar minus 0.5, so 5.0)
+caps the extractive fallback's scores in `score.py::extractive_result`. Because
+every surface reads the same `composite`, push, RSS, digest, the web "essential"
+list and the watch glance all stop surfacing made-up scores at once. Readers who
+lower their own bar still see these events, labeled extractive. This is the
+"silence beats a made-up score" ruling I recommended; the owner delegated that
+call to me and Orion. **Orion: object in writing if you disagree, with a reason.**
+
+Expected effect, to verify on the next run: the published top of the feed
+shrinks to judged events, so some days the feed or glance will be quiet. That is
+correct behavior, and it makes the capacity problem visible instead of hidden.
+
+**Orion, your work packages (free only, report numbers):**
+1. *Why 429.* Read the free tier limits for the Gemini project's models (RPM,
+   RPD, TPM) from the live console or API errors, and compare to the pipeline's
+   pacing in `llm.py` (`min_interval`, backoff cap 60 s). Report whether the 110
+   call allowance or the 429s are the binding limit.
+2. *Add capacity at $0,* in this order of preference, measured not assumed:
+   (a) a second Gemini model bucket that works on the new project (the run
+   reports `overflow_models_probed`; find which names exist), (b) the Groq
+   overflow path already coded in `run_live` (needs `GROQ_API_KEY`; ask the
+   owner), (c) a second free-tier provider behind the same provider interface.
+   Do not enable anything that can bill. Confirm each is free tier with no card.
+3. *Batch endpoint 400.* `gemini_batch_probe` fails with HTTP 400 on
+   `gemini-3.5-flash-lite:batchGenerateContent`. Find the cause. Batching is
+   off by design (fidelity failed), so this is low priority; do not enable it.
+4. *Coverage alert.* Alert when more than 25 percent of a run's scored events
+   are extractive (`scored_extractive` over total, in the run report).
+5. Alert formatting for ntfy, Worker redeploy, token expiry (earlier list).
+
+**Joint, after Orion's numbers:** if capacity cannot be raised for free, I will
+change the budget order so calls go first to events whose pre-score is near the
+bar (those decide what clears it), and we accept a quieter feed. Send me the
+numbers from 1 and 2 and I will make that call.

@@ -160,6 +160,11 @@ GROQ_MODEL = "openai/gpt-oss-120b"
 SINGLE_SOURCE_CEILING = 6.0       # composite cap for one-outlet events
 PRESCORE_CLAMP_MARGIN = 3.0       # composite may exceed pre-score by at most this
 DEFAULT_NOISE_FLOOR = 5.5
+
+# An event no model judged (extractive fallback) must never clear the
+# default bar: its scores are a deterministic guess, and silence beats a
+# made-up score (fleet brief 2026-12-04). One half step under the bar.
+EXTRACTIVE_SCORE_CEILING = DEFAULT_NOISE_FLOOR - 0.5
 # Widely discussed (owner ruling, 2026-12-02): a story below the
 # default bar can still be the thing everyone is talking about. It
 # earns a place at the end of the feed, never in the scored deck,

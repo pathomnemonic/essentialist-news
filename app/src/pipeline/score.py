@@ -557,7 +557,7 @@ def extractive_result(cluster: Cluster, extracted_text: str | None) -> dict:
 
     source_text = strip_title_prefix(source_text, rep.title)
     pre = deterministic_pre_score(cluster)
-    snapped = snap_half(pre)
+    snapped = min(snap_half(pre), config.EXTRACTIVE_SCORE_CEILING)
     return {
         "headline": rep.title,
         "consensus_summary": first_sentence(source_text),
