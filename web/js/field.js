@@ -267,7 +267,8 @@
       var shown = Math.min(list.length, 9);
       var start = Math.max(0, Math.min(sel - 4, list.length - shown));
       for (var i = start; i < start + shown; i++) pager.appendChild(el("i", i === sel ? "on" : ""));
-      var open = el("button", "field-open", "Read");
+      var open = el("button", "field-open", "Swipe up \u2191");
+      open.setAttribute("aria-label", "Read this story");
       open.type = "button";
       open.addEventListener("click", function () { hold(); ctx.onOpen(ev); });
       prev.addEventListener("click", function () { hold(); step(-1); });
@@ -362,15 +363,28 @@
     dragGrip(gripPerm, "permanence");
 
     // Swipe the caption to browse.
-    var sx = null;
-    reel.addEventListener("pointerdown", function (e) { sx = e.clientX; hold(); });
+    // Swipe sideways to browse; swipe up to open the story (the same
+    // gesture the deck uses to expand a card). A tap on the card also opens.
+    var sx = null, sy = null;
+    reel.addEventListener("pointerdown", function (e) {
+      if (e.target.closest("button")) return;
+      sx = e.clientX; sy = e.clientY; hold();
+    });
     reel.addEventListener("pointerup", function (e) {
       if (sx == null) return;
-      var dx = e.clientX - sx;
-      sx = null;
-      if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1);
+      var dx = e.clientX - sx, dy = e.clientY - sy;
+      sx = sy = null;
+      if (Math.abs(dy) > 40 && Math.abs(dy) > Math.abs(dx) && dy < 0) {
+        var list = cleared();
+        if (list.length) ctx.onOpen(list[sel]);
+      } else if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+        step(dx < 0 ? 1 : -1);
+      } else if (Math.abs(dx) < 8 && Math.abs(dy) < 8) {
+        var tapped = cleared();
+        if (tapped.length) ctx.onOpen(tapped[sel]);
+      }
     });
-    reel.addEventListener("pointercancel", function () { sx = null; });
+    reel.addEventListener("pointercancel", function () { sx = sy = null; });
 
     // The slow cycle: off for reduced motion, paused while the reader acts
     // or the page is hidden. It only turns the page; it never opens anything.
