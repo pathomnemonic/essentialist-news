@@ -229,7 +229,7 @@
     return ids.indexOf(saved) !== -1 ? saved : cfg.DEFAULT_SCHEME;
   }
 
-  function renderSchemes() {
+  function renderSchemesClassic() {
     var host = el("scheme-list");
     if (!host) return;
     var locked = A ? !A.canUse("color-schemes") : true;
@@ -267,6 +267,168 @@
       });
       host.appendChild(btn);
     });
+  }
+
+  // Scheme tiles (2026-12-04): each scheme shown as a small live preview of
+  // a story card in that scheme's own colors. The tile carries data-scheme
+  // and data-theme itself, so the stylesheet's own scheme blocks color it:
+  // there is no second copy of the palettes to keep in step. The classic
+  // dot picker above stays in this file; set <html data-ui="classic"> to
+  // get it back.
+  function currentMode() {
+    var saved = null;
+    try { saved = localStorage.getItem("theme"); } catch (e) { /* ignore */ }
+    return saved === "light" || saved === "system" ? saved : (saved === "dark" ? "dark" : "dark");
+  }
+
+  function shownTheme() {
+    return document.documentElement.getAttribute("data-theme") === "light"
+      ? "light" : "dark";
+  }
+
+  var SCHEME_MOODS = {
+    dusk: "The default. Deep blue, quiet.",
+    mist: "Soft sage grey. Restful.",
+    dawn: "Warm paper. Easy in daylight.",
+    lagoon: "Clear teal. Fresh and calm.",
+    slate: "Neutral graphite. Serious.",
+    midnight: "Deep indigo. For late nights.",
+    forest: "Muted green.",
+    ember: "Warm terracotta.",
+    plum: "Soft violet.",
+    rose: "Dusty rose.",
+    white: "Plain white.",
+    black: "True black."
+  };
+
+  function renderSchemeTiles() {
+    var host = el("scheme-list");
+    if (!host) return;
+    var locked = A ? !A.canUse("color-schemes") : true;
+    var current = storedScheme();
+    var theme = shownTheme();
+    host.textContent = "";
+    host.classList.add("scheme-tiles");
+    cfg.COLOR_SCHEMES.forEach(function (scheme) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "scheme-tile" + (scheme.id === current ? " is-selected" : "");
+      btn.setAttribute("data-scheme", scheme.id);
+      btn.setAttribute("data-theme", theme);
+      btn.setAttribute("role", "radio");
+      btn.setAttribute("aria-checked", scheme.id === current ? "true" : "false");
+      btn.setAttribute("aria-label", scheme.name + ". " + (SCHEME_MOODS[scheme.id] || ""));
+      btn.disabled = locked;
+      var preview = document.createElement("span");
+      preview.className = "scheme-preview";
+      preview.setAttribute("aria-hidden", "true");
+      preview.innerHTML =
+        '<span class="sp-top"><i class="sp-tag"></i><i class="sp-score"></i></span>' +
+        '<span class="sp-line sp-l1"></span><span class="sp-line sp-l2"></span>' +
+        '<span class="sp-meter"><i></i></span>';
+      var name = document.createElement("span");
+      name.className = "scheme-name";
+      name.textContent = scheme.name;
+      var mood = document.createElement("span");
+      mood.className = "scheme-mood";
+      mood.textContent = SCHEME_MOODS[scheme.id] || "";
+      btn.appendChild(preview);
+      btn.appendChild(name);
+      btn.appendChild(mood);
+      btn.addEventListener("click", function () {
+        try {
+          localStorage.setItem(cfg.SCHEME_KEY, scheme.id);
+        } catch (e) { /* the attribute below still recolors this page */ }
+        if (window.EssentialistChrome) {
+          window.EssentialistChrome.applyScheme(scheme.id);
+        } else {
+          document.documentElement.setAttribute("data-scheme", scheme.id);
+        }
+        if (A) A.noteViewChanged();
+        var note = el("scheme-note");
+        if (note) note.textContent = "Color scheme: " + scheme.name + ".";
+        renderSchemes();
+      });
+      host.appendChild(btn);
+    });
+  }
+
+  var MODE_OPTIONS = [
+    { id: "light", name: "Light" },
+    { id: "dark", name: "Dark" },
+    { id: "system", name: "Match my device" }
+  ];
+
+  function renderModes() {
+    var host = el("mode-list");
+    if (!host) return;
+    var current = currentMode();
+    host.textContent = "";
+    MODE_OPTIONS.forEach(function (option) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "scheme-option" + (option.id === current ? " is-selected" : "");
+      button.setAttribute("role", "radio");
+      button.setAttribute("aria-checked", option.id === current ? "true" : "false");
+      button.appendChild(document.createTextNode(option.name));
+      button.addEventListener("click", function () {
+        try { localStorage.setItem("theme", option.id); } catch (e) { /* ignore */ }
+        var chrome = window.EssentialistChrome;
+        var resolved = option.id === "system"
+          ? (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+          : option.id;
+        if (chrome && chrome.applyTheme) chrome.applyTheme(resolved);
+        else document.documentElement.setAttribute("data-theme", resolved);
+        if (A) A.noteViewChanged();
+        var note = el("mode-note");
+        if (note) note.textContent = "Mode: " + option.name + ".";
+        renderModes();
+        renderSchemes();
+      });
+      host.appendChild(button);
+    });
+  }
+
+  var UI_OPTIONS = [
+    { id: "refreshed", name: "Refreshed" },
+    { id: "classic", name: "Classic" }
+  ];
+
+  function renderUiLooks() {
+    var host = el("ui-list");
+    if (!host) return;
+    var current = document.documentElement.getAttribute("data-ui") === "classic"
+      ? "classic" : "refreshed";
+    host.textContent = "";
+    UI_OPTIONS.forEach(function (option) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "scheme-option" + (option.id === current ? " is-selected" : "");
+      button.setAttribute("role", "radio");
+      button.setAttribute("aria-checked", option.id === current ? "true" : "false");
+      button.appendChild(document.createTextNode(option.name));
+      button.addEventListener("click", function () {
+        try { localStorage.setItem(cfg.UI_KEY || "ui_style", option.id); } catch (e) { /* ignore */ }
+        if (window.EssentialistChrome && window.EssentialistChrome.applyUi) {
+          window.EssentialistChrome.applyUi(option.id);
+        } else {
+          document.documentElement.setAttribute("data-ui", option.id);
+        }
+        var note = el("ui-note");
+        if (note) note.textContent = "Look: " + option.name + ".";
+        renderUiLooks();
+        renderSchemes();
+      });
+      host.appendChild(button);
+    });
+  }
+
+  function renderSchemes() {
+    if (document.documentElement.getAttribute("data-ui") === "classic") {
+      renderSchemesClassic();
+    } else {
+      renderSchemeTiles();
+    }
   }
 
   // Reader text size (iteration 15, gap G8): the same picker
@@ -793,6 +955,12 @@
     initBars();
     initExport();
     renderSchemes();
+    renderUiLooks();
+    renderModes();
+    if (window.MutationObserver) {
+      new MutationObserver(function () { renderSchemes(); renderModes(); })
+        .observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    }
     renderTextSizes();
     renderLayouts();
     renderPersonalization();
@@ -800,6 +968,8 @@
       renderAccountLine();
       renderSavedLine();
       renderBars();
+      renderUiLooks();
+      renderModes();
       renderSchemes();
       renderTextSizes();
       renderLayouts();

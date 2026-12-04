@@ -1,0 +1,265 @@
+/* The refreshed look (2026-12-04).
+ *
+ * Additive layer: it only restyles, and every rule is scoped under
+ * html:not([data-ui="classic"]). Nothing in styles.css was edited for it.
+ * To go back at once, any of these three works:
+ *   1. Settings, Look, Classic (per reader, stored on the device);
+ *   2. set DEFAULT_UI to "classic" in js/config.js (everyone);
+ *   3. delete the <link> to this file from the pages.
+ * It reads the same color variables as styles.css, so every color scheme
+ * and both modes work with it unchanged. Behavior, gestures, markup and
+ * the bottom placement of the controls are untouched.
+ *
+ * Ideas: a softer, deeper stage with atmosphere; a card that feels like a
+ * lifted sheet of paper (editorial serif headlines); a floating dock for
+ * the bottom controls (same reach, less clutter); settings as calm grouped
+ * cards. Motion stays on the house ease and is off under reduced motion. */
+
+/* --- Atmosphere ----------------------------------------------------------
+ * A fixed, very quiet wash behind everything: two soft pools of the scheme's
+ * own accent. It never moves and never competes with the text. */
+html:not([data-ui="classic"]) body {
+  background:
+    radial-gradient(120% 55% at 50% -8%, var(--aurora-1), transparent 62%),
+    radial-gradient(90% 45% at 100% 105%, var(--aurora-2), transparent 60%),
+    var(--bg);
+  background-attachment: fixed;
+}
+
+/* --- The card: a lifted sheet --------------------------------------------- */
+html:not([data-ui="classic"]) .card {
+  border-radius: 30px;
+  border-color: color-mix(in srgb, var(--border) 55%, transparent);
+  background:
+    linear-gradient(180deg,
+      color-mix(in srgb, var(--surface) 93%, var(--accent) 7%) 0%,
+      var(--surface) 38%);
+  box-shadow:
+    0 1px 0 color-mix(in srgb, var(--ink) 7%, transparent) inset,
+    0 2px 6px rgba(0, 0, 0, 0.06),
+    0 24px 48px -12px rgba(0, 0, 0, 0.28);
+}
+html:not([data-ui="classic"]) .feed-list .card.card-stage {
+  padding: 1.4rem 1.45rem 0;
+}
+
+/* The headline is the voice: an editorial serif, set tight and large. */
+html:not([data-ui="classic"]) .card-headline {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+html:not([data-ui="classic"]) .card-stage .card-headline {
+  font-size: calc(1.72rem * var(--reader-scale, 1));
+  margin-bottom: 0.7rem;
+}
+html:not([data-ui="classic"]) .card-stage .summary {
+  color: color-mix(in srgb, var(--ink) 88%, var(--muted));
+  font-size: calc(1.04rem * var(--reader-scale, 1));
+  line-height: 1.68;
+}
+
+/* The top line: subject, date, score. The score is the one number a reader
+ * looks for, so it gets presence without turning into an alarm. */
+html:not([data-ui="classic"]) .card-meta { margin-bottom: 0.7rem; gap: 0.5rem; }
+html:not([data-ui="classic"]) .tag {
+  border-radius: 999px;
+  padding: 0.24rem 0.62rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  border-color: transparent;
+}
+html:not([data-ui="classic"]) .score-tile {
+  font-size: 0.9rem;
+  padding: 0.38rem 0.7rem;
+  letter-spacing: 0.01em;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--heat-ink, var(--accent)) 22%, transparent) inset;
+}
+
+/* The foot: quiet separation instead of a hard edge. */
+html:not([data-ui="classic"]) .card-stage .card-foot {
+  padding-top: 0.8rem;
+}
+html:not([data-ui="classic"]) .sources-button {
+  border-radius: 999px;
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent-soft) 55%, transparent);
+  color: var(--accent-strong);
+}
+html:not([data-ui="classic"]) .sources-button:hover { background: var(--accent-soft); }
+
+/* --- The floating dock ------------------------------------------------------
+ * Same bottom placement and the same 44px touch targets; the bar lifts off
+ * the screen edge as a rounded, translucent dock, and the buttons lose their
+ * individual outlines so seven controls read as one calm object. */
+html:not([data-ui="classic"]) .bottom-bar {
+  width: min(44rem, calc(100% - 1.2rem));
+  bottom: calc(0.55rem + env(safe-area-inset-bottom));
+  padding: 0.4rem 0.55rem 0.35rem;
+  border: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+  border-radius: 34px;
+  background: color-mix(in srgb, var(--surface) 80%, transparent);
+  -webkit-backdrop-filter: blur(18px) saturate(1.3);
+  backdrop-filter: blur(18px) saturate(1.3);
+  box-shadow: 0 10px 36px -8px rgba(0, 0, 0, 0.45);
+}
+html:not([data-ui="classic"]) .bottom-bar > button,
+html:not([data-ui="classic"]) .bottom-bar > .view-icon-button {
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+  transition: background-color 0.35s var(--ease), color 0.35s var(--ease);
+}
+html:not([data-ui="classic"]) .bottom-bar > button:hover,
+html:not([data-ui="classic"]) .bottom-bar > button:focus-visible {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+html:not([data-ui="classic"]) .bottom-bar > button[aria-pressed="true"],
+html:not([data-ui="classic"]) .bottom-bar > button[aria-expanded="true"] {
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+}
+html:not([data-ui="classic"]) .feed-times {
+  color: color-mix(in srgb, var(--muted) 85%, transparent);
+  letter-spacing: 0.02em;
+}
+/* The dock floats, so the page keeps clear room beneath its content. */
+html:not([data-ui="classic"]) body { padding-bottom: 7rem; }
+html:not([data-ui="classic"])[data-layout="top"] body { padding-bottom: 1.5rem; }
+
+/* --- Pages: grouped calm cards ---------------------------------------------- */
+html:not([data-ui="classic"]) .page-title,
+html:not([data-ui="classic"]) main > h1 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  font-weight: 600;
+  font-size: 2rem;
+  letter-spacing: -0.015em;
+}
+html:not([data-ui="classic"]) .settings-section {
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  border: 1px solid color-mix(in srgb, var(--border) 60%, transparent);
+  border-radius: 26px;
+  padding: 1.2rem 1.25rem 1.3rem;
+  margin: 1rem 0;
+  box-shadow: var(--shadow);
+}
+html:not([data-ui="classic"]) .settings-section h2 {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-weight: 600;
+  font-size: 1.35rem;
+  letter-spacing: -0.01em;
+}
+html:not([data-ui="classic"]) .settings-subhead {
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--muted);
+  margin-top: 1.4rem;
+}
+html:not([data-ui="classic"]) #prefs-form fieldset,
+html:not([data-ui="classic"]) fieldset {
+  border-radius: 22px;
+  border-color: color-mix(in srgb, var(--border) 60%, transparent);
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+}
+
+/* Option pills (layout, mode, text size) */
+html:not([data-ui="classic"]) .scheme-option {
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  min-height: 44px;
+  transition: background-color 0.3s var(--ease), border-color 0.3s var(--ease);
+}
+html:not([data-ui="classic"]) .scheme-option.is-selected {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent-strong);
+}
+
+/* --- Scheme tiles ------------------------------------------------------------
+ * Each tile carries its own data-scheme and data-theme, so the same scheme
+ * blocks that color the app color the preview. Dusk's light values live on
+ * :root, which a tile cannot inherit once the page is another scheme, so
+ * they are restated here for the one case. */
+.scheme-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(8.6rem, 1fr));
+  gap: 0.75rem;
+  margin: 0.6rem 0 0.2rem;
+}
+.scheme-tile[data-scheme="dusk"]:not([data-theme="dark"]) {
+  --bg: #edf3fa; --surface: #ffffff; --ink: #1c2b3a; --muted: #52687f;
+  --border: #d3e0ef; --accent: #2565c7; --accent-soft: #dce8f7;
+}
+.scheme-tile {
+  font: inherit;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 0.55rem;
+  border-radius: 22px;
+  border: 2px solid transparent;
+  background: var(--bg);
+  color: var(--ink);
+  cursor: pointer;
+  box-shadow: 0 0 0 1px var(--border) inset;
+  transition: transform 0.35s var(--ease), border-color 0.3s var(--ease);
+}
+.scheme-tile:hover:not([disabled]) { transform: translateY(-2px); }
+.scheme-tile[disabled] { cursor: default; opacity: 0.7; }
+.scheme-tile.is-selected { border-color: var(--accent); }
+.scheme-tile:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.scheme-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 0.32rem;
+  padding: 0.6rem 0.6rem 0.65rem;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 1px 0 var(--border) inset;
+}
+.sp-top { display: flex; justify-content: space-between; align-items: center; }
+.sp-tag { width: 38%; height: 0.55rem; border-radius: 999px; background: var(--accent-soft); box-shadow: 0 0 0 1px var(--accent) inset; opacity: 0.9; }
+.sp-score { width: 1.4rem; height: 0.55rem; border-radius: 999px; background: var(--accent); }
+.sp-line { display: block; height: 0.42rem; border-radius: 999px; background: var(--ink); opacity: 0.82; }
+.sp-l1 { width: 92%; }
+.sp-l2 { width: 64%; }
+.sp-meter { display: block; height: 0.3rem; border-radius: 999px; background: var(--accent-soft); overflow: hidden; margin-top: 0.1rem; }
+.sp-meter i { display: block; width: 62%; height: 100%; background: var(--accent); border-radius: 999px; }
+.scheme-name { font-weight: 650; font-size: 0.95rem; padding: 0 0.15rem; color: var(--ink); }
+.scheme-mood { font-size: 0.75rem; line-height: 1.3; padding: 0 0.15rem 0.1rem; color: var(--muted); }
+
+@media (prefers-reduced-motion: reduce) {
+  .scheme-tile, html:not([data-ui="classic"]) .bottom-bar > button { transition: none; }
+}
+
+/* Locked pickers show their colors: the tiles are previews, and a grey
+ * preview would hide the very thing the reader is deciding about. The
+ * tiles stay disabled until the reader has the plan. */
+html:not([data-ui="classic"]) [data-pro-gate="color-schemes"].is-locked {
+  filter: none;
+  opacity: 1;
+}
+html:not([data-ui="classic"]) [data-pro-gate="color-schemes"].is-locked .scheme-tile { opacity: 0.92; }
+
+/* Quiet callouts: a lede reads as an introduction, a field note as a soft
+ * panel instead of more body text. */
+html:not([data-ui="classic"]) .lede {
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+html:not([data-ui="classic"]) .field-note {
+  background: color-mix(in srgb, var(--accent-soft) 60%, transparent);
+  border-radius: 20px;
+  padding: 0.85rem 1.05rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+html:not([data-ui="classic"]) .field-note[hidden] { display: none; }

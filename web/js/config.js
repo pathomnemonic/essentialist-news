@@ -150,8 +150,20 @@
       { id: "rose", name: "Rose", light: "#b83a5e", dark: "#f28bab" },
       { id: "white", name: "White", light: "#ffffff", dark: "#f5f5f5" },
       { id: "black", name: "Black", light: "#000000", dark: "#000000" },
+      // Added 2026-12-04 (css/schemes-extra.css). Quiet, low saturation
+      // families chosen for a calm reading app.
+      { id: "mist", name: "Mist", light: "#37746d", dark: "#7fcfc4" },
+      { id: "dawn", name: "Dawn", light: "#9c5a24", dark: "#e6b06d" },
+      { id: "lagoon", name: "Lagoon", light: "#12788f", dark: "#5fd0e6" },
+      { id: "slate", name: "Slate", light: "#4f6aa5", dark: "#9bb0e6" },
+      { id: "midnight", name: "Midnight", light: "#4b4fb8", dark: "#8f9bff" },
     ],
     DEFAULT_SCHEME: "dusk",
+    // The look (2026-12-04): "refreshed" is the new layer in css/refresh.css,
+    // "classic" is the look before it. Set this to "classic" to put every
+    // reader back; a reader's own Settings choice wins.
+    DEFAULT_UI: "refreshed",
+    UI_KEY: "ui_style",
     SCHEME_KEY: "color_scheme",
     // Reader text sizes (iteration 15, gap G8): presets that scale
     // the story text (headlines, summaries, the expansion's body)
