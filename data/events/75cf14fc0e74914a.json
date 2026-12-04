@@ -1,19 +1,24 @@
 {
  "id": "75cf14fc0e74914a",
- "headline": "Kyiv shopping centre hit after days of deadly strikes",
- "consensus_summary": "Russia launched drone and missile attacks that killed at least 25 people across Ukraine while the German embassy became the latest diplomatic building hit in the capital.",
- "summary_long": "Russia launched drone and missile attacks that killed at least 25 people across Ukraine while the German embassy became the latest diplomatic building hit in the capital. Ten people were killed in Russian attacks in the Kyiv region, according to authorities, and six in a strike on a bus station in Kharkiv that President Volodymyr Zelensky condemned as \"horrific\". Germany's Foreign Minister Johann Wadephul accused Russia's President Vladimir Putin of \"duplicity\" after confirming the damage to the German embassy in Kyiv.",
- "simple_summary": "Russia launched drone and missile attacks that killed at least 25 people across Ukraine while the German embassy became the latest diplomatic building hit in the capital.",
- "sources_differ": null,
+ "headline": "Intensified Russian Air Strikes Hit Kyiv and Damage Diplomatic Buildings",
+ "consensus_summary": "A wave of Russian drone and missile strikes across Ukraine killed at least 25 people, including several in central Kyiv where attacks struck a shopping mall, the National Opera, and the German Embassy. The escalation coincides with sub-freezing winter temperatures and targeted assaults on critical energy infrastructure, while large-scale drone barrages were reported by both sides.",
+ "summary_long": "A wave of Russian drone and missile strikes across Ukraine killed at least 25 people and injured dozens more, with multiple impacts in the heart of Kyiv. Attacks in the capital struck a shopping center, the National Opera building\u2014resulting in the death of a long-serving orchestra member\u2014and the German Embassy, prompting diplomatic summons and strong condemnation from European officials. The bombardment is part of an intensified winter air campaign by Moscow targeting Ukraine's energy network, transport links, and urban centers. Meanwhile, both nations reported repelling massive overnight drone attacks, with hundreds of unmanned aerial vehicles intercepted over Russian and Ukrainian territory as diplomatic efforts to broker a peace deal remain stalled.",
+ "simple_summary": "Russia launched heavy drone and missile attacks across Ukraine, killing at least 25 people. Several bombs hit the center of Kyiv, damaging a shopping mall, an opera house, and the German embassy while leaving many without heat and power in the freezing winter.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Russian officials claimed damage to the British ambassador's residence may have been caused by Ukrainian air defense systems rather than a direct Russian strike."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 7.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics"
  ],
  "source_count": 13,
  "outlet_count": 13,
@@ -29,7 +34,9 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Conflict"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -174,8 +181,8 @@
   {
    "at": "2026-12-02T23:54:35+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-02T23:54:35+00:00"

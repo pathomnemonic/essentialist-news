@@ -1,19 +1,24 @@
 {
  "id": "be85b27136181cf6",
- "headline": "Spotify Wrapped: What this year's streaming stats tell us about the state of music",
- "consensus_summary": "- Published Who's the most-streamed artist in the world this year? It depends on who you ask.",
- "summary_long": "- Published Who's the most-streamed artist in the world this year? It depends on who you ask. Spotify has just dropped its hugely anticipated Wrapped campaign - which means everyone and their pet dog will get a personalised round-up of the top songs, artists and genres they've listened to this year.",
- "simple_summary": "- Published Who's the most-streamed artist in the world this year? It depends on who you ask.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Annual music streaming summaries highlight algorithmic curation and industry fragmentation",
+ "consensus_summary": "Major streaming platforms including Spotify and Apple Music have released their annual year-in-review data, revealing distinct top artists across different services while demonstrating the continued dominance of catalog tracks and established acts over new releases.",
+ "summary_long": "Streaming services have published their annual listening summaries, offering users personalized statistics while providing a snapshot of global audio consumption trends for the year. The data reveals significant variance across platforms\u2014such as Bad Bunny leading on Spotify, Drake on Apple Music, and Taylor Swift on Amazon Music\u2014reflecting differing user demographics and regional market strengths. Analysts note that older catalog music continues to command a major share of listening time, driven by viral trends, cinematic releases, and social media campaigns, while new music faces structural hurdles in breaking through algorithm-driven recommendation systems.",
+ "simple_summary": "Music apps like Spotify and Apple have released their yearly lists of the most-played songs and artists. The results show that people are listening to older songs and familiar stars more than brand-new music. Each app also shows different top artists depending on who uses it.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets vary between treating the annual data drop as a playful cultural moment or as evidence of problematic algorithmic biases."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -29,7 +34,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -97,9 +104,9 @@
  "score_history": [
   {
    "at": "2026-12-02T12:59:18+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
   }
  ],
  "event_date": "2026-12-02T12:59:18+00:00"
