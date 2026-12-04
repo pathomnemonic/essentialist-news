@@ -1,19 +1,21 @@
 {
  "id": "575f56e303dbe777",
- "headline": "Most detailed Milky Way map yet reveals hidden black holes and host of new planets",
- "consensus_summary": "Thank you for visiting nature.com.",
- "summary_long": "Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer).",
- "simple_summary": "Thank you for visiting nature.com.",
+ "headline": "European Space Agency Releases Final Gaia Telescope Data Catalog",
+ "consensus_summary": "The European Space Agency has released the final data catalog from its retired Gaia space telescope, providing detailed measurements of 2.8 billion stars and celestial objects in the Milky Way. The comprehensive dataset, compiled from 1.5 trillion observations collected between 2014 and 2020, has already enabled astronomers to identify dozens of dormant black holes and thousands of potential exoplanets. Among the findings is a dormant black hole measured at 37 solar masses, presenting new questions for stellar evolution theory.",
+ "summary_long": "The European Space Agency has released the comprehensive final data catalog from its retired Gaia space telescope, offering the most detailed map of the Milky Way ever produced. Operating between 2014 and 2020, Gaia gathered 1.5 trillion observations across 2.8 billion stars and other celestial objects, tracking positions and movements with unprecedented precision. Although the spacecraft ceased operations last year, the newly published dataset has immediately yielded major astronomical discoveries. Researchers analyzing the catalog have identified dozens of previously hidden dormant black holes\u2014objects that do not emit X-rays because they are too far from their companion stars to consume material rapidly. These include a black hole weighing 37 times the mass of the Sun, challenging existing models of stellar evolution that predicted lower mass limits for such bodies. The release also includes thousands of candidate exoplanets and extensive measurements of stellar populations, providing astronomers with foundational data expected to shape research for decades.",
+ "simple_summary": "Scientists have released a giant new map of our galaxy, the Milky Way, made by a space telescope called Gaia. The map contains information about nearly three billion stars, thousands of possible new planets, and hidden black holes. One of these newly found black holes is much larger than scientists expected, which will help researchers learn more about how stars live and die.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.5,
+ "permanence": 6.5,
+ "composite": 6.5,
  "pre_score": 6.3,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 11,
  "outlet_count": 11,
@@ -27,7 +29,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Biology",
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -88,6 +93,20 @@
   },
   {
    "source": "Space.com",
+   "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
+   "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Physics World",
+   "url": "https://physicsworld.com/a/european-space-agencys-gaia-mission-releases-vast-new-catalogue-of-cosmic-data",
+   "title": "European Space Agency\u2019s Gaia mission releases vast new catalogue of cosmic data",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Space.com",
    "url": "https://www.space.com/astronomy/heres-what-2-8-billion-stars-look-like-inside-gaia-spacecrafts-massive-new-map-of-the-universe-video",
    "title": "Here's what 2.8 billion stars look like: Inside Gaia spacecraft's massive new map of the universe (video)",
    "tier": 3,
@@ -108,20 +127,6 @@
    "kind": "news"
   },
   {
-   "source": "Space.com",
-   "url": "https://www.space.com/astronomy/watch-live-europe-unveils-gaia-space-telescopes-largest-goldmine-of-cosmic-data-today",
-   "title": "Watch live: Europe unveils Gaia space telescope's largest 'goldmine of cosmic data' today",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Physics World",
-   "url": "https://physicsworld.com/a/european-space-agencys-gaia-mission-releases-vast-new-catalogue-of-cosmic-data",
-   "title": "European Space Agency\u2019s Gaia mission releases vast new catalogue of cosmic data",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
    "source": "EarthSky",
    "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets",
    "title": "Landmark Gaia data release! New closest black hole to Earth, and much more",
@@ -135,8 +140,14 @@
   {
    "at": "2026-12-02T00:00:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 6.5,
+   "composite": 5.8
+  },
+  {
+   "at": "2026-12-04T21:14:40.353087+00:00",
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5
   }
  ],
  "event_date": "2026-12-02T00:00:00+00:00"

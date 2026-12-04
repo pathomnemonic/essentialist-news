@@ -169,7 +169,9 @@
           "why-facts",
           "The summary on this card is extractive: it is the lead of the primary " +
             "source, shown because no AI summary was available. It is not " +
-            "an AI-written consensus summary."
+            "an AI-written consensus summary. Its Scale and Permanence are " +
+            "a rough estimate from how widely it was reported, not an AI " +
+            "judgment, so treat the scores as provisional."
         )
       );
     }

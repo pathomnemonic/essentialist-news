@@ -89,6 +89,21 @@
     });
   }
 
+  // The look: html[data-ui="classic"] switches css/refresh.css off.
+  function applyUi(ui) {
+    var v = ui === "classic" ? "classic" : "refreshed";
+    document.documentElement.setAttribute("data-ui", v);
+    return v;
+  }
+
+  function initUi() {
+    var saved = null;
+    try {
+      saved = localStorage.getItem((cfg && cfg.UI_KEY) || "ui_style");
+    } catch (e) { /* storage unavailable */ }
+    applyUi(saved || (cfg && cfg.DEFAULT_UI) || "refreshed");
+  }
+
   function initTheme() {
     var saved = null;
     try {
@@ -99,7 +114,23 @@
     // Dark is the default (iteration 13, owner ruling): a new
     // visitor who has never chosen meets the dark room. A stored
     // choice still wins, either way it was made.
-    applyTheme(saved || "dark");
+    // "system" (added 2026-12-04, Settings, Mode) follows the device's
+    // light or dark setting and keeps following it while the page is open.
+    // The menu's toggle still flips to an explicit light or dark.
+    var media = window.matchMedia
+      ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+    if (saved === "system" && media) {
+      applyTheme(media.matches ? "dark" : "light");
+      var follow = function (e) {
+        var now = null;
+        try { now = localStorage.getItem("theme"); } catch (err) { /* ignore */ }
+        if (now === "system") applyTheme(e.matches ? "dark" : "light");
+      };
+      if (media.addEventListener) media.addEventListener("change", follow);
+      else if (media.addListener) media.addListener(follow);
+    } else {
+      applyTheme(saved && saved !== "system" ? saved : "dark");
+    }
     document.querySelectorAll("[data-theme-toggle]").forEach(function (b) {
       b.addEventListener("click", function () {
         var next =
@@ -666,6 +697,8 @@
     fsDropHint: fsDropHint,
     fsDropIndex: fsDropIndex,
     applyScheme: applyScheme,
+    applyTheme: applyTheme,
+    applyUi: applyUi,
     currentScheme: currentScheme,
     normalizeScheme: normalizeScheme,
     applyTextSize: applyTextSize,
@@ -810,6 +843,7 @@
   document.addEventListener("DOMContentLoaded", function () {
     initLayout();
     applyBrand();
+    initUi();
     initTheme();
     initScheme();
     initTextSize();

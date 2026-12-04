@@ -124,6 +124,21 @@
       })
       .then(function (index) {
         indexCache = index;
+        var minDays = cfg.ARCHIVE_MIN_DAYS || 0;
+        if (index.length < minDays && !/[?&]all\b/.test(location.search)) {
+          var search = document.querySelector(".archive-search");
+          if (search) search.hidden = true;
+          list.appendChild(
+            C.el(
+              "li",
+              "archive-funnel-note",
+              "The archive opens when it holds " + minDays +
+                " days of record. It holds " + index.length +
+                " so far. Until then, today's stories are on the main page."
+            )
+          );
+          return;
+        }
         if (!index.length) {
           list.appendChild(
             C.el("li", null, "No days in the archive yet.")

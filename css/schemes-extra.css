@@ -1,0 +1,188 @@
+/* Additional color schemes (2026-12-04). Additive: nothing in styles.css
+ * is changed, and deleting this file (and its <link>) restores exactly the
+ * seven schemes that existed before. Same contract as styles.css: a scheme
+ * overrides only the room's colors; the heat scale and subject colors stay
+ * functional and never appear here. Every text pair below measures AA
+ * (4.5:1 or better) in both modes, checked by app/tests/test_schemes.py.
+ * The ids match COLOR_SCHEMES in config.js.
+ */
+[data-scheme="mist"] {
+  --bg: #eef2f1;
+  --surface: #ffffff;
+  --ink: #1f2a2a;
+  --muted: #566665;
+  --border: #d5dfdd;
+  --accent: #37746d;
+  --accent-strong: #2a5a54;
+  --accent-soft: #dcebe8;
+  --accent-ink: #ffffff;
+  --focus: #2a5a54;
+  --meter-track: #dcebe8;
+  --footer-ink: #566665;
+  --aurora-1: rgba(63,127,120, 0.13);
+  --aurora-2: rgba(63,127,120, 0.1);
+  --aurora-wash: #dcebe8;
+  --shadow: 0 1px 2px rgba(63,127,120,0.05), 0 10px 30px rgba(63,127,120,0.07);
+}
+[data-theme="dark"][data-scheme="mist"] {
+  --bg: #0f1c1d;
+  --surface: #182b2c;
+  --ink: #e8f1f0;
+  --muted: #a6bdbb;
+  --border: #2a4647;
+  --accent: #7fcfc4;
+  --accent-strong: #b5e6df;
+  --accent-soft: #1d3a3b;
+  --accent-ink: #0f1c1d;
+  --focus: #7fcfc4;
+  --meter-track: #1d3a3b;
+  --footer-ink: #a6bdbb;
+  --aurora-1: rgba(127,207,196, 0.24);
+  --aurora-2: rgba(127,207,196, 0.12);
+  --aurora-wash: #122728;
+  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 10px 30px rgba(0,0,0,0.3);
+}
+[data-scheme="dawn"] {
+  --bg: #f6f0e6;
+  --surface: #fffdf8;
+  --ink: #2c261e;
+  --muted: #6a5f50;
+  --border: #e5dccb;
+  --accent: #9c5a24;
+  --accent-strong: #7c4519;
+  --accent-soft: #f1e3cf;
+  --accent-ink: #ffffff;
+  --focus: #7c4519;
+  --meter-track: #f1e3cf;
+  --footer-ink: #6a5f50;
+  --aurora-1: rgba(168,100,43, 0.13);
+  --aurora-2: rgba(168,100,43, 0.1);
+  --aurora-wash: #f3e5d0;
+  --shadow: 0 1px 2px rgba(168,100,43,0.05), 0 10px 30px rgba(168,100,43,0.07);
+}
+[data-theme="dark"][data-scheme="dawn"] {
+  --bg: #1d1812;
+  --surface: #2a231a;
+  --ink: #f3ebdd;
+  --muted: #c4b8a3;
+  --border: #44392b;
+  --accent: #e6b06d;
+  --accent-strong: #f2cc9a;
+  --accent-soft: #3a2f20;
+  --accent-ink: #1d1812;
+  --focus: #e6b06d;
+  --meter-track: #3a2f20;
+  --footer-ink: #c4b8a3;
+  --aurora-1: rgba(230,176,109, 0.24);
+  --aurora-2: rgba(230,176,109, 0.12);
+  --aurora-wash: #261e14;
+  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 10px 30px rgba(0,0,0,0.3);
+}
+[data-scheme="lagoon"] {
+  --bg: #e9f4f6;
+  --surface: #ffffff;
+  --ink: #14303a;
+  --muted: #4b6a75;
+  --border: #cde2e7;
+  --accent: #12788f;
+  --accent-strong: #0c5e72;
+  --accent-soft: #d3ebf0;
+  --accent-ink: #ffffff;
+  --focus: #0c5e72;
+  --meter-track: #d3ebf0;
+  --footer-ink: #4b6a75;
+  --aurora-1: rgba(18,120,143, 0.13);
+  --aurora-2: rgba(18,120,143, 0.1);
+  --aurora-wash: #d3ebf0;
+  --shadow: 0 1px 2px rgba(18,120,143,0.05), 0 10px 30px rgba(18,120,143,0.07);
+}
+[data-theme="dark"][data-scheme="lagoon"] {
+  --bg: #06242d;
+  --surface: #0d3440;
+  --ink: #e6f5f8;
+  --muted: #9fc4cd;
+  --border: #1b4f5e;
+  --accent: #5fd0e6;
+  --accent-strong: #a6e6f2;
+  --accent-soft: #12475a;
+  --accent-ink: #06242d;
+  --focus: #5fd0e6;
+  --meter-track: #12475a;
+  --footer-ink: #9fc4cd;
+  --aurora-1: rgba(95,208,230, 0.24);
+  --aurora-2: rgba(95,208,230, 0.12);
+  --aurora-wash: #0a2d38;
+  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 10px 30px rgba(0,0,0,0.3);
+}
+[data-scheme="slate"] {
+  --bg: #eceef1;
+  --surface: #ffffff;
+  --ink: #1f2430;
+  --muted: #596273;
+  --border: #d6dae1;
+  --accent: #4f6aa5;
+  --accent-strong: #3b5084;
+  --accent-soft: #e0e5f1;
+  --accent-ink: #ffffff;
+  --focus: #3b5084;
+  --meter-track: #e0e5f1;
+  --footer-ink: #596273;
+  --aurora-1: rgba(79,106,165, 0.13);
+  --aurora-2: rgba(79,106,165, 0.1);
+  --aurora-wash: #e0e5f1;
+  --shadow: 0 1px 2px rgba(79,106,165,0.05), 0 10px 30px rgba(79,106,165,0.07);
+}
+[data-theme="dark"][data-scheme="slate"] {
+  --bg: #14171d;
+  --surface: #1e222b;
+  --ink: #eceff4;
+  --muted: #a9b1c0;
+  --border: #313744;
+  --accent: #9bb0e6;
+  --accent-strong: #c5d1f5;
+  --accent-soft: #28304a;
+  --accent-ink: #14171d;
+  --focus: #9bb0e6;
+  --meter-track: #28304a;
+  --footer-ink: #a9b1c0;
+  --aurora-1: rgba(155,176,230, 0.24);
+  --aurora-2: rgba(155,176,230, 0.12);
+  --aurora-wash: #191d26;
+  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 10px 30px rgba(0,0,0,0.3);
+}
+[data-scheme="midnight"] {
+  --bg: #eeeff8;
+  --surface: #ffffff;
+  --ink: #1d1f3a;
+  --muted: #5a5d80;
+  --border: #d9dbef;
+  --accent: #4b4fb8;
+  --accent-strong: #393d94;
+  --accent-soft: #e1e2f6;
+  --accent-ink: #ffffff;
+  --focus: #393d94;
+  --meter-track: #e1e2f6;
+  --footer-ink: #5a5d80;
+  --aurora-1: rgba(75,79,184, 0.13);
+  --aurora-2: rgba(75,79,184, 0.1);
+  --aurora-wash: #e1e2f6;
+  --shadow: 0 1px 2px rgba(75,79,184,0.05), 0 10px 30px rgba(75,79,184,0.07);
+}
+[data-theme="dark"][data-scheme="midnight"] {
+  --bg: #070a1a;
+  --surface: #0f1430;
+  --ink: #e9ebff;
+  --muted: #a3a9d6;
+  --border: #222a5a;
+  --accent: #8f9bff;
+  --accent-strong: #c0c6ff;
+  --accent-soft: #1a2150;
+  --accent-ink: #070a1a;
+  --focus: #8f9bff;
+  --meter-track: #1a2150;
+  --footer-ink: #a3a9d6;
+  --aurora-1: rgba(143,155,255, 0.24);
+  --aurora-2: rgba(143,155,255, 0.12);
+  --aurora-wash: #0c1127;
+  --shadow: 0 1px 2px rgba(0,0,0,0.3), 0 10px 30px rgba(0,0,0,0.3);
+}
