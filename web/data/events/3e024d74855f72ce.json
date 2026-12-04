@@ -1,18 +1,26 @@
 {
  "id": "3e024d74855f72ce",
- "headline": "Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers",
- "consensus_summary": "The camera and license plate reader company Flock will lay off about 28 percent of its staff, or more than 350 people, the company announced on Wednesday.",
- "summary_long": "The camera and license plate reader company Flock will lay off about 28 percent of its staff, or more than 350 people, the company announced on Wednesday. \u201cWe recognize the importance of managing our costs, and given slower growth in 2026, we unfortunately need to reduce the size of our team,\u201d Flock cofounders Garrett Langley and Paige Todd wrote in a note to remaining employees that they posted online. The memo was first reported by Axios.",
- "simple_summary": "The camera and license plate reader company Flock will lay off about 28 percent of its staff, or more than 350 people, the company announced on Wednesday.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Flock Safety Cuts 28 Percent of Staff as Municipalities Cancel Surveillance Contracts",
+ "consensus_summary": "Surveillance technology firm Flock Safety is laying off approximately 350 employees\u2014about 28 percent of its workforce\u2014following a surge in contract cancellations by state and local government clients. Nearly 300 municipalities and public agencies have ended or declined to renew agreements for the company's automated license plate readers over the past year amid widespread privacy concerns, public backlash, and documented instances of misuse by law enforcement. To manage costs and adapt to slower projected growth, Flock plans to consolidate its business and shift greater focus toward its expanding drone surveillance division.",
+ "summary_long": "Surveillance hardware and software company Flock Safety announced it is eliminating around 350 positions, representing 28 percent of its workforce, due to slowing financial growth. The downsizing follows a year in which nearly 300 state and local government entities dropped or refused to renew contracts for Flock's automated license plate readers, which operate across thousands of communities nationwide. The cancellations follow heightened scrutiny from civil rights advocates, bipartisan criticism from lawmakers, and documented incidents of officer misuse. Flock leadership previously cited public misinformation regarding the system's capabilities as a primary driver of client hesitation, but the deep workforce cuts follow earlier voluntary buyouts and reported considerations of a company sale. Moving forward, Flock plans to pivot toward its fastest-growing sector by consolidating its drone technology unit under the Aerodrome brand.",
+ "simple_summary": "Flock Safety, a company that makes surveillance cameras that read license plates, is laying off about 350 workers. Nearly 300 cities and local governments stopped using the cameras this year because people complained about privacy and technology misuse. The company plans to focus more on building police drones instead.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Flock's leadership attributed contract cancellations primarily to public misinformation about its technology, while civil rights organizations and media reports pointed to documented privacy violations and misuse."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "AI & Technology",
   "Policy & Law"
  ],
  "source_count": 4,
@@ -71,9 +79,9 @@
  "score_history": [
   {
    "at": "2026-12-02T19:33:33+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
   }
  ],
  "event_date": "2026-12-02T19:33:33+00:00"
