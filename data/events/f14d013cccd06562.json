@@ -1,18 +1,18 @@
 {
  "id": "f14d013cccd06562",
- "headline": "AWS Releases Ergo, a 1.1-Trillion-Parameter Open-Weights AI Model",
- "consensus_summary": "Amazon Web Services has launched Ergo, a 1.1-trillion-parameter open-weights artificial intelligence model, at its annual re:Invent conference. Developed by Amazon's frontier model research team, Ergo uses a mixture-of-experts architecture running 55 billion active parameters per token and is specifically tailored for automated software coding and complex enterprise workflows. The model weights are published on Hugging Face under a license permitting commercial use and self-hosting. In benchmark results published by AWS, Ergo demonstrates competitive performance against top-tier proprietary and open-weights models, signaling a renewed effort by Amazon to establish itself as a primary developer of frontier AI models rather than solely a cloud host.",
- "summary_long": "At its annual re:Invent conference, Amazon Web Services introduced Ergo, an open-weights model designed to compete directly with leading U.S. and Chinese AI offerings. Featuring a 1-million-token context window and optimized for agentic coding, Ergo represents a major strategic reset for Amazon following earlier restructuring and layoffs within its AGI organization. The model is accessible via Amazon Bedrock as well as open source platforms like Hugging Face, enabling enterprise teams to choose between cloud deployment on Amazon's Trainium chips or on-premise hosting. AWS benchmarks highlight Ergo's cost and speed advantages over competitors on specific coding tasks, though third-party evaluations continue to assess how its performance translates outside controlled benchmark environments.",
- "simple_summary": "Amazon has launched a powerful new artificial intelligence model called Ergo that can write software code and process large amounts of data. The underlying code files for Ergo are free for businesses and developers to download and run on their own computers. This release is Amazon's effort to create its own top-tier AI models instead of just hosting models built by other companies.",
+ "headline": "Amazon Web Services Releases 1.1-Trillion Parameter Open-Weights AI Model Ergo",
+ "consensus_summary": "Amazon Web Services launched Ergo, a 1.1-trillion-parameter open-weights artificial intelligence model designed primarily for agentic software engineering and enterprise tasks. Introduced at the company's annual re:Invent conference, Ergo utilizes a mixture-of-experts architecture operating with 55 billion active parameters per token and supports a 1-million-token context window. AWS released the model weights on Hugging Face under a permissive license that permits commercial use and self-hosting, alongside hosting options on Amazon Bedrock and SageMaker AI. Internal benchmarks released by AWS indicate competitive performance against existing open and proprietary models in targeted coding evaluations.",
+ "summary_long": "Amazon Web Services (AWS) announced Ergo, a 1.1-trillion-parameter open-weights model, marking a significant entry by the cloud provider into frontier open-source artificial intelligence. Built around a mixture-of-experts design that activates 55 billion parameters per token, Ergo features a 1-million-token context window and is targeted at enterprise developers executing complex, multi-step coding workflows. AWS published the weights on Hugging Face under an open commercial license, enabling organizations to host the model on their own infrastructure or run it via AWS cloud services. The launch follows an internal restructuring earlier in the year in which Amazon consolidated its frontier research efforts under a unified team led by Pieter Abbeel. While AWS internal tests report that Ergo leads on certain automated coding benchmarks compared to rival open models, independent third-party evaluations will determine its relative performance against industry standards.",
+ "simple_summary": "Amazon Web Services has released a powerful new artificial intelligence model called Ergo that is free for businesses to download and customize. The model is specifically designed to write code and perform multi-step computer tasks. Because its core files are publicly available, companies can run Ergo on their own private servers rather than sending data to external software vendors.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Outlets differ on whether to frame the launch primarily as Amazon challenging foreign open-weights rivals like DeepSeek or as a practical cost decision for enterprise IT teams choosing between cloud hosting and self-hosting."
+   "text": "Outlets differ on whether Ergo represents a primary technological leap for frontier models or a strategic move by AWS to retain cloud infrastructure clients through open weights."
   }
  ],
- "scale": 6.5,
+ "scale": 6.0,
  "permanence": 5.5,
- "composite": 6.0,
+ "composite": 5.8,
  "pre_score": 5.0,
  "score_flags": [],
  "summary_kind": "llm",
@@ -59,16 +59,16 @@
    "kind": "news"
   },
   {
-   "source": "TechRepublic",
-   "url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting",
-   "title": "Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense?",
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5",
+   "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "The New Stack",
-   "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5",
-   "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting",
+   "title": "Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense?",
    "tier": 3,
    "kind": "news"
   },
@@ -85,9 +85,9 @@
  "score_history": [
   {
    "at": "2026-12-01T17:45:00+00:00",
-   "scale": 6.5,
+   "scale": 6.0,
    "permanence": 5.5,
-   "composite": 6.0
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-01T17:45:00+00:00"
