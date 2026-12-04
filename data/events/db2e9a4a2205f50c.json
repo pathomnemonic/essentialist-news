@@ -1,19 +1,19 @@
 {
  "id": "db2e9a4a2205f50c",
- "headline": "AWS and NVIDIA launch Vera Rubin cloud infrastructure and partner on orbital AI systems",
- "consensus_summary": "Amazon Web Services and NVIDIA have made NVIDIA Vera Rubin systems generally available on Amazon EC2, introducing high-performance GPU and CPU instances designed for large-scale AI training, inference, and agentic workflows. Simultaneously, NVIDIA announced a collaboration with SpaceX to deploy Vera Rubin architecture in orbit through the Kyber Galaxy platform, bringing accelerated AI computing to space-based data centers and satellite networks by 2027.",
- "summary_long": "Amazon Web Services and NVIDIA have officially made NVIDIA Vera Rubin systems generally available across Amazon EC2, providing enterprise customers with advanced computing capacity for large language model training, inference, and autonomous agentic workflows. The new infrastructure delivers substantial performance improvements over previous generations, supporting multitrillion-parameter models and integrating with NVIDIA software libraries for accelerated data processing. Alongside this cloud rollout, NVIDIA announced a partnership with SpaceX to adapt the Vera Rubin NVL72 architecture for orbital deployment. The resulting Kyber Galaxy platform aims to establish space-based AI computing centers starting in 2027, expanding accelerated computing beyond Earth's atmosphere to support satellite-to-insight workflows and geospatial intelligence.",
- "simple_summary": "Amazon and NVIDIA are now offering powerful new computer chips in the cloud to help companies build and run advanced artificial intelligence. At the same time, NVIDIA and SpaceX announced plans to launch these same powerful computer systems into space on satellites by the year 2027.",
+ "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+ "consensus_summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers\u2019 access to accelerated computing for model training, inference and agentic AI.",
+ "summary_long": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers\u2019 access to accelerated computing for model training, inference and agentic AI. The new EC2 P7 UltraServers and instances give customers access to NVIDIA\u2019s latest infrastructure through the AWS services and operational tools they already use. In addition, the companies are advancing software integrations for inference, accelerated data processing, enterprise agents and robotics.",
+ "simple_summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers\u2019 access to accelerated computing for model training, inference and agentic AI.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 6.0,
+ "scale": 5.5,
+ "permanence": 5.5,
  "composite": 5.5,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -27,9 +27,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Chips"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -88,8 +86,8 @@
  "score_history": [
   {
    "at": "2026-12-01T12:03:08+00:00",
-   "scale": 5.0,
-   "permanence": 6.0,
+   "scale": 5.5,
+   "permanence": 5.5,
    "composite": 5.5
   }
  ],
