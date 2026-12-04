@@ -477,7 +477,7 @@ quiet, unavailable, one story, three stories, edge text.
 
 ### 15.1 Owner decisions
 
-**G0, cost and distribution (blocks native work).** Options: (A) stay with the
+**G0, cost and distribution. RESOLVED 2026-12-04: option C, both platforms; the owner has already paid the Apple and Google fees, which are exempt from the $0 rule. Native work is unblocked.** Options: (A) stay with the
 zero cost push path only (no apps); (B) Wear OS first, sideloaded, no store fee;
 (C) both platforms, accepting developer program fees (from memory about $99 a
 year for Apple, about $25 once for Google Play; verify). Recommendation: B, then

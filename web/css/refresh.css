@@ -263,3 +263,11 @@ html:not([data-ui="classic"]) .field-note {
   line-height: 1.55;
 }
 html:not([data-ui="classic"]) .field-note[hidden] { display: none; }
+
+/* Closing ritual: the last line of the day, set in the editorial voice. */
+html:not([data-ui="classic"]) .completion-ritual {
+  font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  font-size: 1.15rem;
+  color: var(--ink);
+  margin-top: 0.9rem;
+}

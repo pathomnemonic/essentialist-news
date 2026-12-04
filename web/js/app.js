@@ -1005,6 +1005,21 @@
     wrap.appendChild(
       C.el("p", "completion-line", F.completionLine(belowCount))
     );
+    // Closing ritual: one quiet sentence saying the day is done.
+    // A count of what the reader read, never a streak or a goal.
+    var readCount = readAtBarEvents().length;
+    if (readCount > 0 && !state.readReview) {
+      wrap.appendChild(
+        C.el(
+          "p",
+          "completion-line completion-ritual",
+          "You read " +
+            readCount +
+            (readCount === 1 ? " story" : " stories") +
+            " that mattered. That is the day."
+        )
+      );
+    }
     if (volumeLine) {
       wrap.appendChild(
         C.el("p", "completion-line completion-volume", volumeLine)

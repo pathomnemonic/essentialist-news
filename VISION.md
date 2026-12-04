@@ -13,7 +13,7 @@ Concretely:
 - Stories are followed over time. An arc shows what happened before and says when it resolves.
 - The reader sets the bar. Digests arrive only when enough clears the reader's own threshold. Silence is a valid output; a quiet day produces no email and no guilt.
 - Calm by design. No infinite scroll of outrage, no streaks, no engagement bait, no push for its own sake.
-- Zero dollars per month, forever, on free tiers only. Any feature that needs paid infrastructure is out, whatever its merits.
+- Zero dollars per month, forever, on free tiers only. Any feature that needs paid infrastructure is out, whatever its merits. Exception (owner, 2026-12-04): Apple and Google store publishing fees are already paid and are exempt; they do not license any other spend.
 
 ## Look and feel
 
