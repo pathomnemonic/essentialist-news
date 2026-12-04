@@ -106,3 +106,40 @@ correct behavior, and it makes the capacity problem visible instead of hidden.
 change the budget order so calls go first to events whose pre-score is near the
 bar (those decide what clears it), and we accept a quieter feed. Send me the
 numbers from 1 and 2 and I will make that call.
+
+## Update 2: what else I found and fixed (all pushed, 308 Python tests pass)
+
+1. **A rate limited run erased earlier judgments.** The pipeline re-scores every
+   candidate each run, and `feed.json` (hence the glance, push and RSS) holds only
+   the latest run's events. When a run hit 429 it published a deterministic guess
+   for stories a model had judged hours earlier. Fixed in `web/tools/build_site.py`:
+   `keep_judged` swaps an extractive event for the archive's judged copy (same
+   `primary_link`), and the archive merge never lets an extractive event replace a
+   judged one. Tested.
+2. **Card copy was wrong for extractive events.** It said scores come from an AI
+   model. It now says the scores are a rough provisional estimate (`web/js/cards.js`).
+3. **The pending queue is write-only.** `PendingQueue.enqueue` is called, but
+   nothing ever reads `pending_ids()` or removes entries, so "stays queued for a
+   later run" is not true. Nothing relies on it today because each run
+   re-derives candidates from the feeds. Do not build on it; either delete it or
+   drain it (my call, later).
+
+**For Orion, new items:**
+- *Stop re-scoring judged stories (largest free capacity gain, not done).* Each
+  run spends calls re-judging stories already judged. Design: before scoring,
+  read the judged `primary_link`s from `web/data/archive` (it is committed to
+  main, so the pipeline step can read it without the gh-pages checkout), skip
+  those clusters in `run_pipeline` before `select_candidates`, and have
+  `build_site` carry the skipped events into `feed.json` from the archive for the
+  last 24 hours. That changes what `feed.json` means, so write it as a proposal
+  with the exact files and a test plan and I will review before it merges. Report
+  the expected calls saved using the last 5 runs' `llm_calls`.
+- *Pre-existing failing web tests:* `web/tests/bias.test.mjs` (1) and
+  `web/tests/filters.test.mjs` (5) fail on main (verified at 04cedd3, before my
+  changes). They assume `feed.json` is the fixture feed, which a live build
+  replaces, the same cause as the earlier `test_fixture_feed` fix. Make them
+  skip unless the feed is fixture stamped. They are not in the pipeline's gate,
+  so check whether any CI runs them.
+- *429 retries count against the budget.* In `llm.py`, each retry after a
+  RateLimitError increments `calls_used`. Measure whether the free tier counts
+  them; if not, stop counting them so the allowance is not burned on backoff.
