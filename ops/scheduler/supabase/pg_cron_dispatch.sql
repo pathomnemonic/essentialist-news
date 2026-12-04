@@ -92,6 +92,8 @@ as $$
 declare
   v_hook text;
   v_last timestamptz;
+  v_target text;
+  v_body jsonb;
 begin
   select last_alert into v_last from ops.alert_state where id;
   if v_last is not null and v_last > now() - interval '3 hours' then
@@ -103,10 +105,26 @@ begin
   select decrypted_secret into v_hook
     from vault.decrypted_secrets where name = 'alert_webhook';
   if v_hook is not null then
+    -- ntfy renders a generic JSON body as raw text, and a pg_net body
+    -- is always jsonb, so for an ntfy webhook use ntfy's JSON
+    -- publishing: POST to the server root with the topic (the webhook
+    -- URL's last path segment) and a title inside the body. Other
+    -- webhooks keep the {text, content} body posted to the URL itself.
+    if v_hook like '%ntfy%' then
+      v_target := regexp_replace(v_hook, '^(https?://[^/]+).*$', '\1');
+      v_body := jsonb_build_object(
+        'topic', regexp_replace(v_hook, '^.*/([^/]+)/?$', '\1'),
+        'title', 'Essentialist scheduler',
+        'message', p_text
+      );
+    else
+      v_target := v_hook;
+      v_body := jsonb_build_object('text', p_text, 'content', p_text);
+    end if;
     perform net.http_post(
-      url     := v_hook,
+      url     := v_target,
       headers := jsonb_build_object('Content-Type', 'application/json'),
-      body    := jsonb_build_object('text', p_text, 'content', p_text)
+      body    := v_body
     );
   end if;
 end;
