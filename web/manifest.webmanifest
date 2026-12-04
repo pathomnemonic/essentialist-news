@@ -2,9 +2,29 @@
  "name": "Essentialist News",
  "short_name": "Essentialist",
  "description": "Only the news that matters, scored for significance.",
+ "id": ".",
+ "lang": "en",
  "start_url": ".",
  "scope": ".",
  "display": "standalone",
+ "orientation": "portrait",
+ "categories": [
+  "news"
+ ],
+ "shortcuts": [
+  {
+   "name": "Saved",
+   "short_name": "Saved",
+   "description": "Stories you kept for later",
+   "url": "saved.html"
+  },
+  {
+   "name": "Digest",
+   "short_name": "Digest",
+   "description": "Your digest settings",
+   "url": "digest.html"
+  }
+ ],
  "background_color": "#edf3fa",
  "theme_color": "#0b1e3f",
  "icons": [

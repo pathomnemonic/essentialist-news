@@ -1921,6 +1921,12 @@ a.source-bias:hover {
 #prefs-form legend { font-weight: 700; padding: 0 0.3rem; }
 .check-row { display: block; margin: 0.45rem 0; font-weight: 400; cursor: pointer; }
 .check-row input { accent-color: var(--accent); }
+/* Every native control takes the house accent, so a slider or tick on
+ * Settings and Digest matches the rest of the app instead of the
+ * browser's grey default. */
+input[type="range"],
+input[type="checkbox"],
+input[type="radio"] { accent-color: var(--accent); }
 #prefs-form input[type="number"] {
   font: inherit;
   padding: 0.3rem 0.5rem;
