@@ -12,7 +12,7 @@
     { target: ".field-grip-scale", title: "Two lines are your bar",
       body: "Drag the lines, or use the arrow keys. A story has to clear both, so the bright corner is what matters to you. Both start at 5.5." },
     { target: ".field-reel", title: "Headlines come to you",
-      body: "This card shows one story at a time and turns on its own. Swipe it to browse, tap Read to open one." },
+      body: "This card shows one story at a time and turns on its own. Swipe it sideways to browse, or up to read the story." },
   ];
 
   function seen() {

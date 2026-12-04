@@ -140,7 +140,7 @@ test("wiring: cards carry Share, the feed passes it in both views", () => {
 
 test("wiring: the service worker lands a tap on the story", () => {
   const sw = read("../sw.js");
-  assert.ok(sw.includes("shell-v51"), "shell bumped");
+  assert.ok(sw.includes("shell-v52"), "shell bumped");
   assert.ok(sw.includes('"js/share.js"'), "share.js is in the shell");
   assert.ok(sw.includes("data: { url: data.url }"), "the push payload's url rides the notification");
   assert.ok(sw.includes("navigate"), "an open window is navigated to the story");

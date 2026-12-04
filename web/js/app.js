@@ -2164,7 +2164,18 @@
       onOpen: openFieldStory,
     });
     if (window.FieldCoach && !window.FieldCoach.seen()) {
-      setTimeout(function () { window.FieldCoach.start(); }, 400);
+      // Wait for the app's own first-run intro to be put away, so two
+      // overlays never stack.
+      var waited = 0;
+      var tryCoach = function () {
+        if (document.querySelector(".intro") && waited < 120000) {
+          waited += 700;
+          setTimeout(tryCoach, 700);
+          return;
+        }
+        if (document.querySelector(".field-view")) window.FieldCoach.start();
+      };
+      setTimeout(tryCoach, 400);
     }
   }
 
@@ -2201,6 +2212,13 @@
     function onKey(e) { if (e.key === "Escape") done(); }
     close.addEventListener("click", done);
     document.addEventListener("keydown", onKey);
+    // Swipe down from the top of the card to put it away, the way it came.
+    var dragY = null;
+    body.addEventListener("pointerdown", function (e) { dragY = body.scrollTop <= 0 ? e.clientY : null; });
+    body.addEventListener("pointerup", function (e) {
+      if (dragY != null && e.clientY - dragY > 90 && body.scrollTop <= 0) done();
+      dragY = null;
+    });
     sheet.appendChild(body);
     sheet.appendChild(close);
     document.body.appendChild(sheet);
