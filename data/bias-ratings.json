@@ -10432,6 +10432,111 @@
    "date_rated": "2026-12-03",
    "cycle": 2,
    "breakdown": "data/bias-breakdowns/milwaukee-journal-sentinel.json"
+  },
+  "nbc-5-chicago": {
+   "outlet": "NBC 5 Chicago",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nbc-5-chicago.json"
+  },
+  "newsnation": {
+   "outlet": "NewsNation",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/newsnation.json"
+  },
+  "nonstop-local-khq": {
+   "outlet": "NonStop Local KHQ",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/nonstop-local-khq.json"
+  },
+  "omaha-world-herald": {
+   "outlet": "Omaha World-Herald",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/omaha-world-herald.json"
+  },
+  "opb": {
+   "outlet": "OPB",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/opb.json"
   }
  }
 }
