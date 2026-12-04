@@ -66,6 +66,61 @@ def default_bar() -> float:
     return float(m.group(1)) if m else 5.5
 
 
+GLANCE_MAX = 3
+
+
+def site_base() -> str:
+    """The published site's base URL, read from the pipeline's email
+    template (SITE_BASE) so there is one place that names it."""
+    src = (APP / "src" / "pipeline" / "email_template.py").read_text()
+    m = re.search(r'^SITE_BASE\s*=\s*"([^"]+)"', src, re.M)
+    return m.group(1) if m else ""
+
+
+def glance_payload(feed: dict, bar: float, base: str = "") -> dict:
+    """The watch glance: a tiny, fixed shape for wrist surfaces.
+
+    A watch tile or complication should not parse the whole feed or
+    re-implement the bar, so the pipeline publishes the answer: the
+    few stories (at most GLANCE_MAX) that clear the default bar,
+    strongest first. Silence is a valid output: when nothing clears
+    the bar, `stories` is empty and `quiet` is true, and the wrist
+    shows that and nothing else. This file is generic (the default
+    bar); a signed in reader's own bar lives in their account.
+    """
+    events = [
+        e for e in feed.get("events", [])
+        if float(e.get("composite") or 0) >= bar
+    ]
+    events.sort(
+        key=lambda e: (float(e.get("composite") or 0),
+                       e.get("event_date") or ""),
+        reverse=True,
+    )
+    stories = [
+        {
+            "id": str(e["id"]),
+            "headline": e.get("headline") or "",
+            "scale": e.get("scale"),
+            "permanence": e.get("permanence"),
+            "composite": e.get("composite"),
+            "event_date": e.get("event_date"),
+        }
+        for e in events[:GLANCE_MAX]
+    ]
+    payload = {
+        "schema": 1,
+        "generated_at": feed.get("generated_at"),
+        "bar": bar,
+        "quiet": not stories,
+        "stories": stories,
+        "story_url": base + "index.html#story={id}" if base else None,
+    }
+    if feed.get("fixture"):
+        payload["fixture"] = True
+    return payload
+
+
 def phoenix_date(iso_ts: str) -> str:
     """The America/Phoenix calendar date of an ISO timestamp."""
     return datetime.fromisoformat(iso_ts).astimezone(PHOENIX).date().isoformat()
@@ -195,6 +250,9 @@ def main():
 
     (data_dir / "feed.json").write_text(
         json.dumps(feed, indent=1, ensure_ascii=False) + "\n")
+    (data_dir / "glance.json").write_text(
+        json.dumps(glance_payload(feed, default_bar(), site_base()),
+                   indent=1, ensure_ascii=False) + "\n")
 
     stats_source = source.parent / "stats.json"
     stats_target = data_dir / "stats.json"
