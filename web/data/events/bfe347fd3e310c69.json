@@ -1,0 +1,113 @@
+{
+ "id": "bfe347fd3e310c69",
+ "headline": "AWS Introduces Mathematical Policy Enforcement Tool for Enterprise AI Agents",
+ "consensus_summary": "Amazon Web Services has launched AWS Greenlight in preview, a service designed to use automated reasoning to mathematically prove and enforce operational boundaries for artificial intelligence agents. The platform translates agent traces and developer documentation into formal logic policies, attempting to address the reliability issues that currently stall enterprise AI deployments.",
+ "summary_long": "Amazon Web Services has launched AWS Greenlight in preview at its re:Invent conference, introducing a service designed to use automated reasoning to mathematically prove and enforce operational boundaries for artificial intelligence agents. The platform addresses a primary hurdle in enterprise adoption: the high failure rate and unpredictability of agents executing tool calls in complex business environments. By generating formal logic policies from developer documentation, system instructions, and execution traces, Greenlight runs external deterministic checks rather than relying on probabilistic models or simple sandboxes to govern agent behavior. Several major enterprises, including Salesforce, ServiceNow, and Delta Air Lines, are reportedly evaluating the service to secure production deployments. The rollout builds on AWS's existing automated reasoning tools, such as Zelkova and Bedrock Guardrails, marking an incremental expansion of formal verification techniques into generative AI orchestration layers.",
+ "simple_summary": "Amazon has released a new tool to help companies make sure their artificial intelligence workers follow the rules. The software uses math to check what the AI is allowed to do before it makes mistakes, like canceling the wrong airline ticket. This helps businesses trust the AI enough to use it for real work.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 5.5,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 7,
+ "outlet_count": 7,
+ "lineage_count": 8,
+ "news_source_count": 7,
+ "news_lineage_count": 8,
+ "analysis_sources": [],
+ "item_count": 8,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Computerworld",
+  "InfoQ",
+  "InfoWorld",
+  "Stratechery",
+  "TechRepublic",
+  "The New Stack",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/aws-greenlight-automated-reasoning",
+   "title": "AWS Greenlight proves what your AI agents can\u2019t do",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html",
+   "title": "AWS tackles AI agents\u2019 permission problem with a new mathematical enforcement layer",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents",
+   "title": "AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/aws-context-ga",
+   "title": "AWS Context Goes Generally Available with Free Shared Graphs for Business Agents",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future",
+   "title": "An Interview With AWS CEO Matt Garman About AWS\u2019s Past and Future",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-south-australia-apac-aws-cloud-procurement-deal",
+   "title": "South Australia Joins AWS Cloud Deal: What Agencies Still Need to Check",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html",
+   "title": "Evaluating sovereign cloud: A complete overview",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+   "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://thenewstack.io/aws-greenlight-automated-reasoning",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T16:30:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-01T16:30:00+00:00"
+}
