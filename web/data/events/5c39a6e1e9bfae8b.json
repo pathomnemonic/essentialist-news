@@ -1,0 +1,216 @@
+{
+ "id": "5c39a6e1e9bfae8b",
+ "headline": "Tech Giants and NSA Urge Accelerated Migration to Post-Quantum Cryptography After AI Discoveries",
+ "consensus_summary": "Following private briefings on discoveries by frontier artificial intelligence companies concerning cryptographic vulnerabilities, the U.S. National Security Agency and eight major technology corporations issued a joint call for organizations to immediately accelerate their transition to post-quantum cryptography. While the underlying research, including an algorithm released by Anthropic, identifies theoretical weaknesses in certain structured-lattice encryption methods, security researchers emphasize that exploiting these vulnerabilities requires advanced quantum computers that do not yet exist, posing no immediate threat to current internet security.",
+ "summary_long": "Following private disclosures by frontier artificial intelligence companies regarding potential cryptographic vulnerabilities, the U.S. National Security Agency alongside major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a coordinated warning urging organizations to immediately accelerate their migration to post-quantum cryptography. The push was prompted in part by Anthropic's release of an algorithm demonstrating theoretical weaknesses in structured-lattice encryption systems. Cryptography researchers and cybersecurity experts have clarified that the algorithm relies on 'galactic' computational inefficiency and requires large-scale, fault-tolerant quantum computers that are not currently available, meaning deployed systems and everyday internet traffic remain entirely secure. Nevertheless, the findings have prompted industry leaders to treat post-quantum encryption upgrades as an urgent engineering priority rather than a distant planning item.",
+ "simple_summary": "Major tech companies and the U.S. government are telling organizations to upgrade their online security systems sooner than planned. This follows new artificial intelligence research showing potential weaknesses in future encryption methods. Experts say our current internet data is still completely safe because computers powerful enough to exploit these weaknesses do not exist yet.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize an urgent security emergency while others stress that the underlying mathematical vulnerability is purely theoretical and poses no immediate threat."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 7.0,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 15,
+ "outlet_count": 15,
+ "lineage_count": 20,
+ "news_source_count": 14,
+ "news_lineage_count": 19,
+ "analysis_sources": [
+  "EFF"
+ ],
+ "item_count": 20,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Regulation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "Ars Technica",
+  "Axios",
+  "Cloudflare Blog",
+  "Computerworld",
+  "EE News",
+  "EFF",
+  "Live Science",
+  "Nature News",
+  "Network World",
+  "OpenAI News",
+  "Schneier on Security",
+  "SiliconANGLE",
+  "The Guardian US News",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "Nature News",
+   "url": "https://www.nature.com/articles/d41586-026-03971-7",
+   "title": "Internet security needs urgent \u2018post-quantum\u2019 upgrade \u2014 what you need to know",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Nature News",
+   "url": "https://www.nature.com/articles/d41586-026-03989-x",
+   "title": "What\u2019s going on with AI and Internet encryption?",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Nature News",
+   "url": "https://www.nature.com/articles/d41586-026-03913-3",
+   "title": "Anthropic releases quantum code-breaking algorithm \u2014 but the Internet is safe for now",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning",
+   "title": "NSA calls for immediate encryption upgrade after private warnings from frontier AI companies",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+   "title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography",
+   "title": "The NSA's six steps to prepare for post-quantum cryptography",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian US News",
+   "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+   "title": "No 10 says UK has \u2018some of strongest defences in world\u2019 after tech giants\u2019 encryption warning; Bitcoin tumbles most in four years \u2013 as it happened",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/02/apple-and-other-tech-giants-back-us-governments-new-encryption-guidance",
+   "title": "Apple and other tech giants back US government\u2019s new encryption guidance",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "EE News",
+   "url": "https://www.eenewseurope.com/en/microsoft-anthropic-post-quantum-cryptography-migration",
+   "title": "Microsoft, Anthropic urge post-quantum cryptography migration",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/03/tech-giants-ai-labs-back-push-to-accelerate-post-quantum-cryptography-adoption",
+   "title": "Tech giants, AI labs back push to accelerate post-quantum cryptography adoption",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/project-quantum-leap",
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4256431/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs-2.html",
+   "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/04/post-quantum-encryption-upgrades-could-fall-cloud-ai-agents-awsreinvent",
+   "title": "Post-quantum encryption upgrades could fall to cloud AI agents",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe",
+   "title": "Post-quantum cryptography is still safe",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4255820/no-ai-hasnt-broken-imessages-encryption-but-heres-what-it-did-find.html",
+   "title": "No, AI hasn\u2019t broken iMessage\u2019s encryption, but here\u2019s what it did find",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "EFF",
+   "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "title": "What This Week's Cryptography News Means for You",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "Live Science",
+   "url": "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable",
+   "title": "Is post-quantum cryptography still 'unhackable'?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
+   "title": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.nature.com/articles/d41586-026-03913-3",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T00:00:00+00:00",
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-01T00:00:00+00:00"
+}
