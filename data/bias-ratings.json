@@ -11104,6 +11104,132 @@
    "date_rated": "2026-12-03",
    "cycle": 2,
    "breakdown": "data/bias-breakdowns/clickondetroit-com.json"
+  },
+  "creative-loafing-tampa": {
+   "outlet": "Creative Loafing Tampa",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Left",
+     "position": -3
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/creative-loafing-tampa.json"
+  },
+  "denver7": {
+   "outlet": "Denver7",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/denver7.json"
+  },
+  "el-paso-matters": {
+   "outlet": "El Paso Matters",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/el-paso-matters.json"
+  },
+  "florida-politics": {
+   "outlet": "Florida Politics",
+   "rating": "Slight Right",
+   "position": 1,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Right",
+     "position": 1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/florida-politics.json"
+  },
+  "fort-worth-star-telegram": {
+   "outlet": "Fort Worth Star-Telegram",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fort-worth-star-telegram.json"
+  },
+  "fox-13-seattle": {
+   "outlet": "FOX 13 Seattle",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/fox-13-seattle.json"
   }
  }
 }
