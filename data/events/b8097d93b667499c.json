@@ -1,19 +1,25 @@
 {
  "id": "b8097d93b667499c",
- "headline": "Iowa\u2019s Toxic Explosion",
- "consensus_summary": "On Wednesday, despite an outcry from local residents, the Army is scheduled to blow up 9,600 pounds of dangerously unstable explosives at a facility in southeastern Iowa.",
- "summary_long": "On Wednesday, despite an outcry from local residents, the Army is scheduled to blow up 9,600 pounds of dangerously unstable explosives at a facility in southeastern Iowa. The blast has the potential to produce a dust cloud containing lead and other compounds that could drift for more than 100 miles. There are no safe levels of lead exposure, and children and pregnant women are particularly vulnerable.",
- "simple_summary": "On Wednesday, despite an outcry from local residents, the Army is scheduled to blow up 9,600 pounds of dangerously unstable explosives at a facility in southeastern Iowa.",
- "sources_differ": null,
- "scale": 5.5,
- "permanence": 5.5,
- "composite": 5.5,
+ "headline": "Independent Testing Confirms Army Detonation in Iowa Released No Toxic Lead Dust",
+ "consensus_summary": "Independent researchers from the University of Iowa and the U.S. Environmental Protection Agency have confirmed that a controlled military detonation of nearly five tons of degraded explosives near an ammunition plant in southeast Iowa did not release a toxic plume of lead dust into the surrounding area. The findings contradict initial fears and warnings regarding potential environmental and health contamination from the nearly 10,000 pounds of lead azide.",
+ "summary_long": "Independent researchers from the University of Iowa, alongside the U.S. Environmental Protection Agency, have verified that a controlled military detonation of nearly five tons of degraded explosives in southeast Iowa produced no offsite lead contamination. The operation, which involved destroying roughly 9,600 pounds of unstable lead azide at an Army facility, had previously triggered widespread concern among local residents, farmers, and lawmakers over the potential spread of toxic dust across multiple counties. While the Army defended the controlled blast as a necessary safety measure before colder weather increased spontaneous detonation risks, critics questioned the handling of the munitions and whether cleaner alternatives were ignored. Subsequent field testing and environmental monitoring ultimately found no elevated lead levels in the expected path of the plume, corroborating federal data and alleviating immediate health and environmental fears.",
+ "simple_summary": "The U.S. Army blew up nearly five tons of old explosives at a plant in Iowa. People living nearby were worried poisonous lead dust would spread through the air. However, independent scientists tested the area and found no dangerous lead dust at all.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focused heavily on the initial public alarm and political demands for investigations, while others emphasized the reassuring results of the independent scientific testing."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -27,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -93,9 +101,9 @@
  "score_history": [
   {
    "at": "2026-12-01T21:01:43+00:00",
-   "scale": 5.5,
-   "permanence": 5.5,
-   "composite": 5.5
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-01T21:01:43+00:00"
