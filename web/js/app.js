@@ -719,6 +719,32 @@
       render();
     });
 
+    // "How much to read" chips (2026-12-04): each sets the bar that
+    // shows about that many stories from what the feed holds now.
+    // The slider stays the precise control; this is the plain one.
+    var countHint = document.getElementById("count-hint");
+    document.querySelectorAll(".count-chips [data-count]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var pick = F.barForCount(
+          state.events,
+          currentCriteria(),
+          parseInt(b.getAttribute("data-count"), 10)
+        );
+        state.minScore = pick.bar;
+        state.revealLevels = 0;
+        state.readReview = false;
+        state.subjectReveal = false;
+        slider.value = String(pick.bar);
+        out.textContent = pick.bar.toFixed(1);
+        if (countHint) {
+          countHint.textContent =
+            "Bar set to " + pick.bar.toFixed(1) + ": " + pick.count +
+            (pick.count === 1 ? " story" : " stories") + " right now.";
+        }
+        render();
+      });
+    });
+
     // Layout (iteration 21, owner addition): the density choice
     // sits in the Filters sheet itself, where a reader looks for
     // it, visible to everyone and locked for Free under the

@@ -116,6 +116,12 @@
         <input type="range" id="min-score" min="0" max="10" step="0.5"
                value="5.5" aria-describedby="min-score-value">
         <div class="slider-ends" aria-hidden="true"><span>0</span><span>10</span></div>
+        <div class="count-chips" role="group" aria-label="Or choose how much to read">
+          <button type="button" class="chip" data-count="3">A few</button>
+          <button type="button" class="chip" data-count="6">A handful</button>
+          <button type="button" class="chip" data-count="12">Plenty</button>
+        </div>
+        <p class="filter-note" id="count-hint" aria-live="polite"></p>
       </div>
       <fieldset class="filter-row" data-pro-gate="domains">
         <legend>Domains</legend>

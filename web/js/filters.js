@@ -115,6 +115,28 @@
     });
   }
 
+  // The bar that shows about n stories (2026-12-04, owner: a reader
+  // thinks in "how much do I want to read", not in scores). Counts
+  // the in-scope stories at each half step bar and returns the bar
+  // whose count is nearest n in ratio terms, so a cliff such as 2 at
+  // 5.5 and 18 at 5.0 resolves to the nearer side rather than to an
+  // overshoot. Also returns the count it will show.
+  function barForCount(events, criteria, n) {
+    var pool = events.filter(function (ev) {
+      return !ev.lane && inScope(ev, criteria);
+    });
+    var best = null;
+    for (var bar = 0; bar <= 10; bar += 0.5) {
+      var count = pool.filter(function (ev) {
+        return ev.composite >= bar;
+      }).length;
+      if (count < 1) continue;
+      var off = Math.abs(Math.log(count / n));
+      if (!best || off < best.off - 1e-9) best = { bar: bar, count: count, off: off };
+    }
+    return best ? { bar: best.bar, count: best.count } : { bar: 0, count: 0 };
+  }
+
   // How many events sit in the view's scope (same domains, same
   // timeframe) but under its score floor. The completion block quotes
   // this number: the stories that happened and did not need the reader.
@@ -1415,6 +1437,7 @@
     filterEvents: filterEvents,
     effectiveFloor: effectiveFloor,
     floorForEvent: floorForEvent,
+    barForCount: barForCount,
     belowBarCount: belowBarCount,
     scopeCount: scopeCount,
     bandBelow: bandBelow,
