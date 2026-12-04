@@ -1,0 +1,94 @@
+{
+ "id": "f14d013cccd06562",
+ "headline": "AWS Releases Ergo, a 1.1-Trillion-Parameter Open-Weights AI Model",
+ "consensus_summary": "Amazon Web Services has launched Ergo, a 1.1-trillion-parameter open-weights artificial intelligence model, at its annual re:Invent conference. Developed by Amazon's frontier model research team, Ergo uses a mixture-of-experts architecture running 55 billion active parameters per token and is specifically tailored for automated software coding and complex enterprise workflows. The model weights are published on Hugging Face under a license permitting commercial use and self-hosting. In benchmark results published by AWS, Ergo demonstrates competitive performance against top-tier proprietary and open-weights models, signaling a renewed effort by Amazon to establish itself as a primary developer of frontier AI models rather than solely a cloud host.",
+ "summary_long": "At its annual re:Invent conference, Amazon Web Services introduced Ergo, an open-weights model designed to compete directly with leading U.S. and Chinese AI offerings. Featuring a 1-million-token context window and optimized for agentic coding, Ergo represents a major strategic reset for Amazon following earlier restructuring and layoffs within its AGI organization. The model is accessible via Amazon Bedrock as well as open source platforms like Hugging Face, enabling enterprise teams to choose between cloud deployment on Amazon's Trainium chips or on-premise hosting. AWS benchmarks highlight Ergo's cost and speed advantages over competitors on specific coding tasks, though third-party evaluations continue to assess how its performance translates outside controlled benchmark environments.",
+ "simple_summary": "Amazon has launched a powerful new artificial intelligence model called Ergo that can write software code and process large amounts of data. The underlying code files for Ergo are free for businesses and developers to download and run on their own computers. This release is Amazon's effort to create its own top-tier AI models instead of just hosting models built by other companies.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets differ on whether to frame the launch primarily as Amazon challenging foreign open-weights rivals like DeepSeek or as a practical cost decision for enterprise IT teams choosing between cloud hosting and self-hosting."
+  }
+ ],
+ "scale": 6.5,
+ "permanence": 5.5,
+ "composite": 6.0,
+ "pre_score": 5.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 5,
+ "news_source_count": 4,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "PYMNTS",
+  "Stratechery",
+  "TechRepublic",
+  "The New Stack"
+ ],
+ "links": [
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/aws-ergo-model",
+   "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents",
+   "title": "AWS re:Invent, Structural Security, Ergo",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting",
+   "title": "Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5",
+   "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo",
+   "title": "Amazon Enters the Open Model Race With Ergo",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://thenewstack.io/aws-ergo-model",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T17:45:00+00:00",
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0
+  }
+ ],
+ "event_date": "2026-12-01T17:45:00+00:00"
+}
