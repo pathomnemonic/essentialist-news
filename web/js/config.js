@@ -168,6 +168,12 @@
     // reader back; a reader's own Settings choice wins.
     DEFAULT_UI: "refreshed",
     UI_KEY: "ui_style",
+    // The field view (2026-12-04): off by default. Home view is "deck"
+    // (today's behavior) or "field"; the two bars and the tour flag are
+    // kept on this device.
+    HOME_VIEW_KEY: "home_view",
+    FIELD_BARS_KEY: "field_bars",
+    FIELD_COACH_KEY: "field_coach_seen",
     SCHEME_KEY: "color_scheme",
     // Reader text sizes (iteration 15, gap G8): presets that scale
     // the story text (headlines, summaries, the expansion's body)
