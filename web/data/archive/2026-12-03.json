@@ -20237,49 +20237,39 @@
    "event_date": "2026-12-01T16:58:02+00:00"
   },
   {
-   "id": "496f930d45606716",
-   "headline": "Sara Brenner appointed acting FDA commissioner amid ongoing leadership vacancy",
-   "consensus_summary": "Health and Human Services Secretary Robert F. Kennedy, Jr., has appointed Sara Brenner as the acting commissioner of the Food and Drug Administration, marking her second interim tenure leading the agency. The FDA has lacked a Senate-confirmed permanent leader since Marty Makary resigned in May, and analysts suggest the position may remain vacant for the remainder of President Donald Trump's term.",
-   "summary_long": "Health and Human Services Secretary Robert F. Kennedy, Jr., has appointed Sara Brenner as the acting commissioner of the Food and Drug Administration, marking her second interim tenure leading the agency. Brenner, a preventive medicine physician and former White House policy aide associated with the \"Make America Healthy Again\" initiative, previously served as acting commissioner and principal deputy commissioner. The FDA has operated without a Senate-confirmed permanent leader since Marty Makary resigned in May, following the withdrawal of a previous presidential nominee due to lack of a confirmation path. Industry analysts suggest Brenner's return to the role as an interim appointee signals that the agency will likely remain without a permanent, confirmed chief for the remainder of President Donald Trump's second term. The appointment has drawn scrutiny from science advocacy groups concerned about her past support for agency workforce reductions and her public skepticism regarding vaccine safety and efficacy.",
-   "simple_summary": "The U.S. government has chosen Sara Brenner to run the Food and Drug Administration temporarily. The agency has not had a permanent, approved leader for many months. Some health groups are worried about the choice because she has previously questioned vaccine safety.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "General news outlets emphasize her vaccine skepticism and workforce cuts, while specialized health publications focus on the structural permanence of an interim commissioner heading the agency."
-    }
-   ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 4.6,
+   "id": "2ce5587d51378215",
+   "headline": "RFK, Jr., names ‘MAHA mom’ Sara Brenner to lead FDA on interim basis once again",
+   "consensus_summary": "With no permanent leader in sight, “Make America Healthy Again” (MAHA) ally Sara Brenner has been tapped to lead the Food and Drug Administration on an interim basis for the second time.",
+   "summary_long": "With no permanent leader in sight, “Make America Healthy Again” (MAHA) ally Sara Brenner has been tapped to lead the Food and Drug Administration on an interim basis for the second time. Secretary of Health and Human Services Robert F. Kennedy, Jr., announced the appointment in a statement posted to social media on Monday.",
+   "simple_summary": "With no permanent leader in sight, “Make America Healthy Again” (MAHA) ally Sara Brenner has been tapped to lead the Food and Drug Administration on an interim basis for the second time.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
    "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
    "domains": [
-    "Policy & Law",
-    "Science & Medicine"
+    "Climate & Energy"
    ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 4,
-   "news_source_count": 5,
-   "news_lineage_count": 4,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 3,
+   "news_source_count": 4,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [
-    "Legislation",
-    "Regulation"
-   ],
+   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
     "BioPharma Dive",
-    "Fierce Healthcare",
     "Healthcare Dive",
     "NYT Well/Health",
     "Scientific American"
@@ -20305,13 +20295,6 @@
      "title": "Sara Brenner again tapped to lead FDA as ‘acting’ commissioner",
      "tier": 3,
      "kind": "news"
-    },
-    {
-     "source": "Fierce Healthcare",
-     "url": "https://www.fiercehealthcare.com/biotech/secretary-kennedy-taps-sara-brenner-new-acting-fda-commissioner",
-     "title": "MAHA-backed Sara Brenner tapped to replace Kyle Diamantas as acting FDA commissioner",
-     "tier": 3,
-     "kind": "news"
     }
    ],
    "primary_link": "https://www.scientificamerican.com/article/rfk-jr-names-maha-mom-sara-brenner-to-lead-fda-on-interim-basis-once-again",
@@ -20319,9 +20302,9 @@
    "score_history": [
     {
      "at": "2026-12-01T17:03:00+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
     }
    ],
    "event_date": "2026-12-01T17:03:00+00:00"
@@ -20525,36 +20508,35 @@
    "event_date": "2026-12-01T17:43:01+00:00"
   },
   {
-   "id": "1c80eb337a8febc8",
-   "headline": "AWS releases Ergo, a large open-weights AI model optimized for coding and agents",
-   "consensus_summary": "Amazon Web Services has launched Ergo, a 1.1-trillion-parameter mixture-of-experts open-weights AI model featuring a one-million-token context window. Released at the re:Invent conference, the model was built from scratch by AWS's Frontier Model Research team to compete with frontier models from OpenAI, Anthropic, and Moonshot AI, and is available via Amazon Bedrock and Hugging Face.",
-   "summary_long": "Amazon Web Services has launched Ergo, a 1.1-trillion-parameter mixture-of-experts open-weights AI model featuring a one-million-token context window. Released at the re:Invent conference, the model was built from scratch by AWS's Frontier Model Research team to compete with frontier models from OpenAI, Anthropic, and Moonshot AI, and is available via Amazon Bedrock and Hugging Face. The release marks a strategic reset for Amazon's in-house artificial intelligence efforts following leadership changes and the wind-down of its previous Nova model family. Designed specifically for autonomous coding and agentic workflows, Ergo runs on AWS Trainium chips and is intended to re-establish the company as a major competitor in foundation model development.",
-   "simple_summary": "Amazon has released a powerful new artificial intelligence model called Ergo. The model is designed to help software engineers write code and complete complex tasks automatically. Anyone can download its weights or use it through Amazon's cloud service.",
+   "id": "f14d013cccd06562",
+   "headline": "AWS Releases Ergo, a 1.1-Trillion-Parameter Open-Weights AI Model",
+   "consensus_summary": "Amazon Web Services has launched Ergo, a 1.1-trillion-parameter open-weights artificial intelligence model, at its annual re:Invent conference. Developed by Amazon's frontier model research team, Ergo uses a mixture-of-experts architecture running 55 billion active parameters per token and is specifically tailored for automated software coding and complex enterprise workflows. The model weights are published on Hugging Face under a license permitting commercial use and self-hosting. In benchmark results published by AWS, Ergo demonstrates competitive performance against top-tier proprietary and open-weights models, signaling a renewed effort by Amazon to establish itself as a primary developer of frontier AI models rather than solely a cloud host.",
+   "summary_long": "At its annual re:Invent conference, Amazon Web Services introduced Ergo, an open-weights model designed to compete directly with leading U.S. and Chinese AI offerings. Featuring a 1-million-token context window and optimized for agentic coding, Ergo represents a major strategic reset for Amazon following earlier restructuring and layoffs within its AGI organization. The model is accessible via Amazon Bedrock as well as open source platforms like Hugging Face, enabling enterprise teams to choose between cloud deployment on Amazon's Trainium chips or on-premise hosting. AWS benchmarks highlight Ergo's cost and speed advantages over competitors on specific coding tasks, though third-party evaluations continue to assess how its performance translates outside controlled benchmark environments.",
+   "simple_summary": "Amazon has launched a powerful new artificial intelligence model called Ergo that can write software code and process large amounts of data. The underlying code files for Ergo are free for businesses and developers to download and run on their own computers. This release is Amazon's effort to create its own top-tier AI models instead of just hosting models built by other companies.",
    "sources_differ": [
     {
-     "type": "interpretation",
-     "text": "Some outlets view the release as a major comeback for Amazon's AI efforts, while others focus on the infrastructure challenges of self-hosting such a large model."
+     "type": "framing",
+     "text": "Outlets differ on whether to frame the launch primarily as Amazon challenging foreign open-weights rivals like DeepSeek or as a practical cost decision for enterprise IT teams choosing between cloud hosting and self-hosting."
     }
    ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 5.2,
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0,
+   "pre_score": 5.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "AI & Technology"
    ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 6,
-   "news_source_count": 5,
-   "news_lineage_count": 6,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 5,
+   "news_source_count": 4,
+   "news_lineage_count": 5,
    "analysis_sources": [],
-   "item_count": 6,
+   "item_count": 5,
    "languages": [
-    "de",
     "en"
    ],
    "translated_from": null,
@@ -20565,20 +20547,12 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
+    "PYMNTS",
     "Stratechery",
     "TechRepublic",
-    "The New Stack",
-    "The Register",
-    "heise online"
+    "The New Stack"
    ],
    "links": [
-    {
-     "source": "heise online",
-     "url": "https://www.heise.de/news/Amazon-Ergo-Open-Weights-Modell-mit-1-1-Billionen-Parametern-11536078.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "title": "Amazon Ergo: MoE-Modell mit 1 Million Tokens Kontext und offenen Gewichten",
-     "tier": 2,
-     "kind": "news"
-    },
     {
      "source": "The New Stack",
      "url": "https://thenewstack.io/aws-ergo-model",
@@ -20594,9 +20568,9 @@
      "kind": "news"
     },
     {
-     "source": "The Register",
-     "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-     "title": "Amazon is back in the LLM race with open-weights Ergo",
+     "source": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting",
+     "title": "Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense?",
      "tier": 3,
      "kind": "news"
     },
@@ -20608,9 +20582,9 @@
      "kind": "news"
     },
     {
-     "source": "TechRepublic",
-     "url": "https://www.techrepublic.com/article/news-amazon-ergo-bedrock-self-hosting",
-     "title": "Amazon Ergo Lands on Bedrock: When Does Self-Hosting Make Sense?",
+     "source": "PYMNTS",
+     "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-enters-the-open-model-race-with-ergo",
+     "title": "Amazon Enters the Open Model Race With Ergo",
      "tier": 3,
      "kind": "news"
     }
@@ -20620,9 +20594,9 @@
    "score_history": [
     {
      "at": "2026-12-01T17:45:00+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
+     "scale": 6.5,
+     "permanence": 5.5,
+     "composite": 6.0
     }
    ],
    "event_date": "2026-12-01T17:45:00+00:00"
@@ -21654,6 +21628,87 @@
     }
    ],
    "event_date": "2026-12-01T19:00:04+00:00"
+  },
+  {
+   "id": "7cddca7d6873d497",
+   "headline": "Anthropic just released the first Claude app for Apple Watch",
+   "consensus_summary": "Claude users can now access Anthropic’s AI tools directly on the Apple Watch.",
+   "summary_long": "Claude users can now access Anthropic’s AI tools directly on the Apple Watch. The latest version of Claude’s iPhone app is the first to add support for watchOS. Anthropic beats OpenAI to the Apple Watch with today’s release.",
+   "simple_summary": "Claude users can now access Anthropic’s AI tools directly on the Apple Watch.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "9to5Mac",
+    "Android Authority",
+    "TechRepublic",
+    "heise online"
+   ],
+   "links": [
+    {
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Gemini-App steuert Mac, Claude kommt auf die Apple Watch",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch",
+     "title": "Anthropic just released the first Claude app for Apple Watch",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/claude-apple-watch-3742134",
+     "title": "Claude is now on Apple Watch, but it’s still missing from Wear OS",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-claude-apple-watch",
+     "title": "Claude Comes to Apple Watch: What Users Can Do From Their Wrist",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-01T19:22:05+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-01T19:22:05+00:00"
   },
   {
    "id": "406f1ed498662494",
@@ -23083,109 +23138,6 @@
    "event_date": "2026-12-02T00:00:00+00:00"
   },
   {
-   "id": "6818ab65b8130116",
-   "headline": "Medical journals highlight growing debates over clinical trial geographic bias and autonomous AI adoption in hospitals",
-   "consensus_summary": "Recent reports in scientific journals examine structural challenges facing modern medicine, focusing on the geographic concentration of clinical trials in high-income nations and the rapid integration of autonomous artificial intelligence systems into hospital workflows ahead of robust clinical evidence.",
-   "summary_long": "Major scientific and medical publications have highlighted two critical structural issues facing healthcare: the persistent geographic bias in clinical trials and the accelerating deployment of agentic artificial intelligence in clinical settings. Clinical trials remain disproportionately concentrated in wealthy nations, limiting the generalizability of medical research and reinforcing global health inequities. Simultaneously, autonomous AI tools are transitioning from drug discovery into active hospital workflows, prompting urgent questions from researchers about whether clinical adoption is outpacing validation and evidence. These analyses underscore the tensions between technological capability, systemic equity, and the standards required to safely transform medical practice.",
-   "simple_summary": "Medical journals are pointing out two big problems in healthcare. First, most medical tests still happen in rich countries, leaving out many patients. Second, hospitals are starting to use computer AI programs to help make medical choices before researchers fully know if the AI is always safe.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets focus primarily on geographic inequities in trial placement, while others emphasize the premature clinical adoption of autonomous AI."
-    }
-   ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 5.7,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Science & Medicine",
-    "AI & Technology"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 6,
-   "news_source_count": 4,
-   "news_lineage_count": 6,
-   "analysis_sources": [],
-   "item_count": 6,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [
-    "Artificial Intelligence",
-    "Medicine"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Medscape",
-    "Nature",
-    "Nature Medicine",
-    "Nature News"
-   ],
-   "links": [
-    {
-     "source": "Nature News",
-     "url": "https://www.nature.com/articles/d41586-026-03613-y",
-     "title": "Clinical trials happen where the resources are, not where the diseases are",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Nature Medicine",
-     "url": "https://www.nature.com/articles/s41591-026-04791-y",
-     "title": "Eleven clinical trials that will shape medicine in 2027",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Nature Medicine",
-     "url": "https://www.nature.com/articles/s41591-026-04795-8",
-     "title": "Is medicine ready for agentic AI?",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Medscape",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQmpicnpscGVYejRQSGFGbzJxWVVJbTd5eXhIRDNzVlphMDJYSkZMNnBveWlpNUkyUU5TVU9jcVNPZzVhVmJOdlNvVUY2TGNqZnpKZGx1YjVvOUpVTVBRV19HdWtEaW5FSTZ5SkRLU25JajJZZmNqVFViRlRoYWN5YXdnVjMzMVVNOTVvSDVxTHdsOTQwcWJVbWdsdkwyQkk?oc=5",
-     "title": "AI in Medicine: Is Clinical Adoption Outpacing Evidence?",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Nature",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oSW9UZzNSVUlzdFBXQlVRNlpDRDk0WXJVUzFGMW9ja2tQb1FiUDRucktCTUFIQUNjWWlYUUUzMHYwNVlGd2xBVkpDRmxnSnoyN1J6MGFoQk16T1FFOV9N?oc=5",
-     "title": "Eleven clinical trials that will shape medicine in 2027",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Nature",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpakphZnFTUXBpb29pNE1zQmRJWWY3R19ZVmJJa3ZSbUFnSHVObDY3Z01xOTE0aXo2ZEVnZnlELVZkREh1UUpXNjJ4bnlLcXVKTE5sUnZwT2N2S2hFUWR3?oc=5",
-     "title": "Is medicine ready for agentic AI?",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.nature.com/articles/d41586-026-03613-y",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-02T00:00:00+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-12-02T00:00:00+00:00"
-  },
-  {
    "id": "ae16862dd541bd53",
    "headline": "Bringing dots to more people in ChatGPT",
    "consensus_summary": "We’re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
@@ -23437,6 +23389,92 @@
    "event_date": "2026-12-02T00:00:00+00:00"
   },
   {
+   "id": "d6e0cc036bf5155b",
+   "headline": "Clinical trials happen where the resources are, not where the diseases are",
+   "consensus_summary": "Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.1038/d41586-026-03613-y References - Lou, W.",
+   "summary_long": "Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.1038/d41586-026-03613-y References - Lou, W. et al. Nature https://doi.org/10.1038/s41586-026-11334-5 (2026).",
+   "simple_summary": "Access options Access Nature and 54 other Nature Portfolio journals Get Nature+, our best-value online-access subscription Subscribe to this journal Receive 51 print issues and online access Rent or buy this article Prices vary by article type Prices may be subject to local taxes which are calculated during checkout doi: https://doi.org/10.1038/d41586-026-03613-y References - Lou, W.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5,
+   "pre_score": 5.5,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 5,
+   "news_source_count": 3,
+   "news_lineage_count": 5,
+   "analysis_sources": [],
+   "item_count": 5,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature",
+    "Nature Medicine",
+    "Nature News"
+   ],
+   "links": [
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03613-y",
+     "title": "Clinical trials happen where the resources are, not where the diseases are",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature Medicine",
+     "url": "https://www.nature.com/articles/s41591-026-04791-y",
+     "title": "Eleven clinical trials that will shape medicine in 2027",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature Medicine",
+     "url": "https://www.nature.com/articles/s41591-026-04795-8",
+     "title": "Is medicine ready for agentic AI?",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oSW9UZzNSVUlzdFBXQlVRNlpDRDk0WXJVUzFGMW9ja2tQb1FiUDRucktCTUFIQUNjWWlYUUUzMHYwNVlGd2xBVkpDRmxnSnoyN1J6MGFoQk16T1FFOV9N?oc=5",
+     "title": "Eleven clinical trials that will shape medicine in 2027",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Nature",
+     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpakphZnFTUXBpb29pNE1zQmRJWWY3R19ZVmJJa3ZSbUFnSHVObDY3Z01xOTE0aXo2ZEVnZnlELVZkREh1UUpXNjJ4bnlLcXVKTE5sUnZwT2N2S2hFUWR3?oc=5",
+     "title": "Is medicine ready for agentic AI?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nature.com/articles/d41586-026-03613-y",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T00:00:00+00:00",
+     "scale": 5.5,
+     "permanence": 5.5,
+     "composite": 5.5
+    }
+   ],
+   "event_date": "2026-12-02T00:00:00+00:00"
+  },
+  {
    "id": "ec1ff3e4369dd982",
    "headline": "Analysis of 78,000 Clinical Trials Shows Geographic Disparities Drive Global Health Inequalities",
    "consensus_summary": "A comprehensive study analyzing more than 78,000 randomized controlled trials conducted between 2000 and 2024 has found that geographic disparities in research infrastructure, rather than disease burden, account for nearly 89% of global inequalities in clinical trial participation. The findings demonstrate that trial enrollment remains heavily concentrated in the Global North, limiting the generalizability of medical evidence and restricting access to experimental therapies for populations in low- and middle-income countries.",
@@ -23668,46 +23706,41 @@
    "event_date": "2026-12-02T01:03:01+00:00"
   },
   {
-   "id": "5e95e3999e30cb17",
-   "headline": "England Launches Vaccine Trial for One-Year-Olds Amid Early Flu Surge",
-   "consensus_summary": "Health authorities in England have initiated a clinical trial offering nasal flu vaccines to thousands of one-year-olds to evaluate effectiveness for potential nationwide rollout, as hospitals face record seasonal admissions.",
-   "summary_long": "Health authorities in England have initiated a clinical trial offering nasal flu vaccines to thousands of one-year-olds to evaluate their effectiveness for a potential nationwide rollout. The trial, involving 133 general practices, seeks to determine whether expanding the existing immunization program to include all one-year-olds is viable. This effort coincides with an early seasonal surge in influenza cases that has resulted in record hospital admissions for this time of year, placing significant strain on the National Health Service and prompting concerns regarding winter social gatherings.",
-   "simple_summary": "Doctors in England are testing a nasal flu spray on one-year-old babies to see if it safely protects them from getting very sick. This comes as hospitals are treating a record number of people for the flu early this winter.",
+   "id": "7ebf358403358b86",
+   "headline": "Thousands of one-year-olds invited for flu vaccine across England",
+   "consensus_summary": "- Published Thousands of one-year-olds are being offered the nasal flu vaccine in England this winter to check if it works well enough for the NHS to start recommending it to all young toddlers across the UK.",
+   "summary_long": "- Published Thousands of one-year-olds are being offered the nasal flu vaccine in England this winter to check if it works well enough for the NHS to start recommending it to all young toddlers across the UK. It comes as health chiefs have warned of an early 'horrible spike' in flu, with hospital cases high for this time of the year. Depending on the results of the study, involving 133 GP surgeries, the NHS could decide to offer the vaccine free to all one-year-olds as early as next year, in addition to children aged two and over, and those with underlying health problems who are already invited.",
+   "simple_summary": "- Published Thousands of one-year-olds are being offered the nasal flu vaccine in England this winter to check if it works well enough for the NHS to start recommending it to all young toddlers across the UK.",
    "sources_differ": null,
-   "scale": 4.5,
-   "permanence": 3.0,
-   "composite": 3.8,
-   "pre_score": 5.2,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 5.0,
    "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
    "domains": [
-    "Science & Medicine",
-    "Policy & Law"
+    "Climate & Energy"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 6,
-   "news_source_count": 4,
-   "news_lineage_count": 6,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 5,
+   "news_source_count": 3,
+   "news_lineage_count": 5,
    "analysis_sources": [],
-   "item_count": 6,
+   "item_count": 5,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [
-    "Courts",
-    "Medicine"
-   ],
+   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
     "BBC Health",
     "The Guardian UK News",
-    "The Guardian World",
-    "gov.uk"
+    "The Guardian World"
    ],
    "links": [
     {
@@ -23744,13 +23777,6 @@
      "title": "Flu in five charts: How bad could it get this winter?",
      "tier": 2,
      "kind": "news"
-    },
-    {
-     "source": "gov.uk",
-     "url": "https://www.gov.uk/government/news/flu-hospitalisations-almost-double",
-     "title": "Flu hospitalisations almost double",
-     "tier": 3,
-     "kind": "news"
     }
    ],
    "primary_link": "https://www.bbc.co.uk/news/articles/c6x2e5n5kgnko?at_medium=RSS&at_campaign=rss",
@@ -23758,9 +23784,9 @@
    "score_history": [
     {
      "at": "2026-12-02T01:24:37+00:00",
-     "scale": 4.5,
-     "permanence": 3.0,
-     "composite": 3.8
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
     }
    ],
    "event_date": "2026-12-02T01:24:37+00:00"
@@ -25144,6 +25170,87 @@
     }
    ],
    "event_date": "2026-12-02T08:05:49+00:00"
+  },
+  {
+   "id": "4fb0824c2bc3a115",
+   "headline": "Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel",
+   "consensus_summary": "You’ll soon be able to pipe your calls or car’s navigation straight into Meta’s smart glasses.",
+   "summary_long": "You’ll soon be able to pipe your calls or car’s navigation straight into Meta’s smart glasses.",
+   "simple_summary": "You’ll soon be able to pipe your calls or car’s navigation straight into Meta’s smart glasses.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Android Authority",
+    "Der Standard",
+    "InsideEVs",
+    "heise online"
+   ],
+   "links": [
+    {
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Mercedes-Benz-unterstuetzt-ab-2027-Metas-KI-Brillen-11545391.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Mercedes-Benz unterstützt ab 2027 Metas KI-Brillen",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Der Standard",
+     "url": "https://www.derstandard.at/story/3000000352209/mercedes-integriert-metas-smart-glasses-direkt-ins-bordsystem",
+     "title": "Mercedes integriert Metas Smart Glasses direkt ins Bordsystem",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226",
+     "title": "Mercedes-Benz is turning Meta’s smart glasses into a private in-car audio channel",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/817571/mercedes-benz-meta-glasses-partnership",
+     "title": "Mercedes And Meta Want To Make Smart Glasses Work With Your Car",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.androidauthority.com/meta-smart-glasses-mercedes-benz-integration-3742226",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T08:13:00+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-02T08:13:00+00:00"
   },
   {
    "id": "124e79818e53613b",
@@ -27294,20 +27401,20 @@
   },
   {
    "id": "0fa53d816b5de847",
-   "headline": "Verizon teams with Boldyn to bring 5G to NYC subway tunnels",
-   "consensus_summary": "Boldyn Networks (Boldyn), the world's leader in shared network infrastructure, today announced that Verizon is now live on its advanced 5G DAS network across sections of the Metropolitan Transportation Authority's (MTA) New York City Subway.",
-   "summary_long": "Boldyn Networks (Boldyn), the world's leader in shared network infrastructure, today announced that Verizon is now live on its advanced 5G DAS network across sections of the Metropolitan Transportation Authority's (MTA) New York City Subway. The activation includes the 4/5 lines between Borough Hall and Fulton Street stations and the G line between Court Square and Hoyt-Schermerhorn Streets stations, delivering reliable wireless connectivity across multiple boroughs for thousands of Verizon riders. This milestone is the result of a partnership built on shared ambition and complementary strengths.",
-   "simple_summary": "Boldyn Networks (Boldyn), the world's leader in shared network infrastructure, today announced that Verizon is now live on its advanced 5G DAS network across sections of the Metropolitan Transportation Authority's (MTA) New York City Subway.",
+   "headline": "Verizon expands 5G service into select New York City subway tunnels",
+   "consensus_summary": "Verizon has activated 5G wireless connectivity across specific tunnel sections of the New York City subway system through a partnership with neutral-host network provider Boldyn Networks. The activation delivers high-speed cellular coverage along parts of the G line between Queens and Brooklyn and segments of the 4/5 lines connecting Brooklyn to Lower Manhattan. The infrastructure upgrade allows commuters to access mobile data underground, advancing a broader multi-year project to expand wireless service throughout the transit network.",
+   "summary_long": "Verizon has officially brought 5G coverage to select underground stretches of the New York City subway network, utilizing shared distributed antenna system (DAS) infrastructure deployed by Boldyn Networks. The initial tunnel coverage spans twelve segments of the Crosstown G line between Queens and Brooklyn, as well as three segments of the 4/5 lines between Brooklyn and Lower Manhattan, including the underwater Joralemon Street tunnel. Equipping century-old subterranean transit tunnels with high-bandwidth cellular signals requires specialized engineering and neutral-host architecture designed to support multiple carrier networks. Boldyn Networks holds a long-term agreement with the Metropolitan Transportation Authority (MTA) to build and operate wireless infrastructure across subway stations and tunnels, aimed at improving connectivity and public safety communications throughout the city's transit system.",
+   "simple_summary": "Verizon has turned on 5G phone service inside some New York City subway tunnels. Passengers riding certain G, 4, and 5 trains between Queens, Brooklyn, and Manhattan can now use high-speed internet underground. This rollout is part of a larger plan to bring mobile phone service to the entire subway system.",
    "sources_differ": null,
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5,
+   "scale": 2.5,
+   "permanence": 5.0,
+   "composite": 3.8,
    "pre_score": 4.6,
    "score_flags": [],
-   "summary_kind": "extractive",
-   "scored_by": "extractive",
+   "summary_kind": "llm",
+   "scored_by": "gemini",
    "domains": [
-    "Climate & Energy"
+    "AI & Technology"
    ],
    "source_count": 4,
    "outlet_count": 4,
@@ -27365,9 +27472,9 @@
    "score_history": [
     {
      "at": "2026-12-02T15:00:26+00:00",
-     "scale": 4.5,
-     "permanence": 4.5,
-     "composite": 4.5
+     "scale": 2.5,
+     "permanence": 5.0,
+     "composite": 3.8
     }
    ],
    "event_date": "2026-12-02T15:00:26+00:00"
@@ -27519,6 +27626,86 @@
     }
    ],
    "event_date": "2026-12-02T15:25:16+00:00"
+  },
+  {
+   "id": "a50b2e991f69c5a6",
+   "headline": "Private companies added 76,000 jobs in November, close to expectations",
+   "consensus_summary": "Private sector employers added jobs at a steady pace in November, with gains concentrated in healthcare, hospitality and a handful of other sectors, ADP reported Wednesday.",
+   "summary_long": "Private sector employers added jobs at a steady pace in November, with gains concentrated in healthcare, hospitality and a handful of other sectors, ADP reported Wednesday. The payrolls processing firm said employment rose by 76,000 for the month, an increase from the downwardly revised 67,000 in October and 1,000 more than the Dow Jones consensus estimate. Continuing a pattern, education and health services led with 40,000 new jobs.",
+   "simple_summary": "Private sector employers added jobs at a steady pace in November, with gains concentrated in healthcare, hospitality and a handful of other sectors, ADP reported Wednesday.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CNBC",
+    "CNBC Economy",
+    "CNBC Top News",
+    "Yahoo Finance"
+   ],
+   "links": [
+    {
+     "source": "CNBC Economy",
+     "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+     "title": "Private companies added 76,000 jobs in November, close to expectations",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+     "title": "The big November jobs report will be released Friday. Here's what to expect",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUkZlaGViQlZuNVlDalpLdUlvRWhxNW05YVp0QUhBMDQ0V2QxUUpibHNxbXM1OC1yQnJrWTJ5QmVHa3pZdE5SbFlhd3ZUUzdTNUhHSEVJZ1VLalk1OVNGMzNRcngwLVEzeVcxYzllUl96dXF4ZThzRnFNcjFoYjdfeTZtd2RJeHFTTVRkQU5adFFhUS1HU0gyZGd1QWpmaXhGYUxFN2dDUzY4aU1zQXQ0a1o2MUJGR0dwdVMxU2hEeTdLbTIxNVM2OGRuVkFUZmpQNndF?oc=5",
+     "title": "Friday's jobs report is expected to show a labor market that's back to slow growth",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qNDhEMlZXc2hVcVRwTTE4SS1TZUV3VHNXOHh5QVFJOGh1MVE3aHloOXFLclk0QThOOEhoZ09MQ0xYWDBGMk1pUll1Smp5SFZPTG9ZYWdubE5zZTVRbGR2M1liWmFBV1BpV293ZVZvS0Fsa0lsVXpUR0lTTEFsMUHSAYQBQVVfeXFMTzdxRmhDUzI2M1g4OXhDM1VuWWJib1k3ejBGZ1d4TTEwcGhIWndJNWpXMndZYWVZcFYxWG1SZnRBM3BDU0lTZDZrNDhTQmo4b05kR3Z3eEtZRmREVFBuZ19VT2N5WEFRenc1dTE3S1pxb3hvYmI3a09jS21jeGdIUDczYl9X?oc=5",
+     "title": "The big November jobs report will be released Friday. Here's what to expect",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T15:25:52+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-02T15:25:52+00:00"
   },
   {
    "id": "be0816291b657f6e",
@@ -29825,35 +30012,37 @@
    "event_date": "2026-12-02T19:16:33+00:00"
   },
   {
-   "id": "b70927b2f9813450",
-   "headline": "Surveillance Camera Maker Flock Cuts 28 Percent of Staff Amid Public Pushback",
-   "consensus_summary": "Surveillance technology firm Flock Safety is laying off approximately 28 percent of its workforce, impacting over 350 employees, following a challenging period marked by customer cancellations and public scrutiny. Nearly 300 state and local governments have dropped or declined to renew their contracts with the company over privacy and data-sharing concerns. Flock leadership stated the cuts are necessary due to slower growth, while the company attempts to pivot its focus toward its expanding drone operations and new public-good product lines.",
-   "summary_long": "Surveillance technology firm Flock Safety is laying off approximately 28 percent of its workforce, impacting over 350 employees, following a challenging period marked by customer cancellations and public scrutiny. Nearly 300 state and local governments have dropped or declined to renew their contracts with the company over privacy and data-sharing concerns. Flock leadership stated the cuts are necessary due to slower growth, while the company attempts to pivot its focus toward its expanding drone operations and new public-good product lines. The layoffs follow a year of intense backlash from civil rights organizations, advocacy groups, and lawmakers over the widespread use of automated license plate readers and data-sharing networks. Despite the company attributing some resistance to technological misinformation and vandalism of its hardware, the rising tide of canceled municipal contracts has forced a significant contraction of its core business model.",
-   "simple_summary": "A company that makes security cameras for police is laying off over a quarter of its workers. Many cities have stopped using the cameras because people are worried about privacy. The company plans to focus more on flying drones instead.",
+   "id": "3e024d74855f72ce",
+   "headline": "Flock Safety Cuts 28% of Workforce as Cities Cancel Automated Surveillance Contracts",
+   "consensus_summary": "Automated license plate reader startup Flock Safety is laying off approximately 28 percent of its staff, impacting more than 350 employees. The company cited a need to cut costs and manage slower growth as nearly 300 state and local government clients dropped or chose not to renew their contracts over the past year amid growing privacy concerns. As part of the restructuring, Flock plans to consolidate its drone hardware and software business into a standalone unit operating under the name Aerodrome.",
+   "summary_long": "Flock Safety, a prominent supplier of automated license plate readers and surveillance cameras to US municipal police forces, announced it will lay off roughly 28 percent of its workforce, affecting over 350 workers. The decision comes after nearly 300 government agencies and local councils canceled or declined to renew their contracts with the company due to escalating public scrutiny, bipartisan political criticism, and reports of officer misuse. Flock executives characterized the layoffs as a necessary adjustment for slower revenue growth expected in 2026 rather than a direct result of public resistance. To adapt, the firm is shifting focus toward its rapidly growing drone technology operations, consolidating them into an independent division named Aerodrome, while also promising new public safety products designed to bolster privacy safeguards.",
+   "simple_summary": "A company named Flock Safety makes cameras that track car license plates for the police. They are firing more than 350 workers because hundreds of cities decided to stop buying their technology over privacy worries. Now the company plans to focus more on building drones instead.",
    "sources_differ": [
     {
-     "type": "framing",
-     "text": "Some outlets emphasize the internal financial and strategic pivot toward drones, while others focus primarily on the public backlash and privacy concerns driving the customer cancellations."
+     "type": "interpretation",
+     "text": "Flock leadership attributes the layoffs to general cost management and slower projected growth, while reporting outlets connect the downsizing directly to public outrage and hundreds of canceled city contracts."
     }
    ],
-   "scale": 2.5,
+   "scale": 3.0,
    "permanence": 3.0,
-   "composite": 2.8,
-   "pre_score": 5.5,
-   "score_flags": [],
+   "composite": 3.0,
+   "pre_score": 4.6,
+   "score_flags": [
+    "intent_cap"
+   ],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "AI & Technology",
     "Policy & Law"
    ],
-   "source_count": 8,
-   "outlet_count": 8,
-   "lineage_count": 8,
-   "news_source_count": 8,
-   "news_lineage_count": 8,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 8,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -29865,11 +30054,7 @@
    "sources": [
     "Ars Technica",
     "Engadget",
-    "KTLA",
     "The Guardian Business",
-    "The Hill",
-    "The Record",
-    "The Verge",
     "Wired"
    ],
    "links": [
@@ -29895,38 +30080,10 @@
      "kind": "news"
     },
     {
-     "source": "The Verge",
-     "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
-     "title": "Flock is laying off 28 percent of its workers after ‘challenging’ year",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
      "source": "Ars Technica",
      "url": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows",
      "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
      "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/business/6254992-flock-safety-lays-off-staff",
-     "title": "Flock lays off more than a quarter of its staff amid camera scrutiny",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "The Record",
-     "url": "https://therecord.media/flock-safety-cameras-layoffs",
-     "title": "Flock announces major staff reduction amid ongoing backlash",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "KTLA",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNampFbjNyb3pPVzhxb1pQT09OdzhaYU83T2M5QTRteE9UbzBUSUVEenNuaG1VcWw2ZmxHWFdXQzVseEVRQi1jT1l1dGZQNk9wWDQ2ZW5LUURuZ1VabW5aQzRyZ1BqaHp1MkFndzBoSjdDMThVdUF1bjMydUlPM2JfSUN6WXNYYXpzRGJLTjlPSmFranhSX0h2dmQ0RXVla2pKbzlXVXNEYk5qREZfbk1GT0oxaE1vVFU1d2dR0gHAAUFVX3lxTE5DRXVmWXViQzRqeHRlWDVyel9mblB1ckVBS2tyNlA1M3ltbDdpMnRXOTRwdVlnUTZoajR5Rm9sRF9HUXZOTVBKaUI3UVh2VUFsQmVaNDFaVWRoNnN0dFFuZy0yX1I4ZTloT3ZTY2hhNm1fNGs3cHhoZnBhekRUd3ZlY0dHLWFkbEdrRmwtekQ4OHRqd0Q4NnoxNVNodHY4Z0JiSlowNV9CNldSalhaNC1NanZZZ09Danc2dDJzXzhULQ?oc=5",
-     "title": "Flock camera leads to Southern California arrest amid mounting scrutiny of technology",
-     "tier": 3,
      "kind": "news"
     }
    ],
@@ -29935,9 +30092,9 @@
    "score_history": [
     {
      "at": "2026-12-02T19:33:33+00:00",
-     "scale": 2.5,
+     "scale": 3.0,
      "permanence": 3.0,
-     "composite": 2.8
+     "composite": 3.0
     }
    ],
    "event_date": "2026-12-02T19:33:33+00:00"
@@ -31413,6 +31570,88 @@
     }
    ],
    "event_date": "2026-12-02T21:44:47+00:00"
+  },
+  {
+   "id": "b27f43868a45abcb",
+   "headline": "Justice Department says schools must share gender identity records with parents",
+   "consensus_summary": "The Justice Department’s Office of Legal Counsel issued an opinion saying a federal privacy law requires schools to furnish parents with such information upon request.",
+   "summary_long": "The Justice Department’s Office of Legal Counsel issued an opinion saying a federal privacy law requires schools to furnish parents with such information upon request.",
+   "simple_summary": "The Justice Department’s Office of Legal Counsel issued an opinion saying a federal privacy law requires schools to furnish parents with such information upon request.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 3.0,
+   "composite": 3.8,
+   "pre_score": 4.6,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Hill",
+    "Washington Post National",
+    "foxnews.com",
+    "newsbusters.org"
+   ],
+   "links": [
+    {
+     "source": "Washington Post National",
+     "url": "https://www.washingtonpost.com/education/2026/12/02/justice-department-says-schools-must-share-gender-identity-records-with-parents",
+     "title": "Justice Department says schools must share gender identity records with parents",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "foxnews.com",
+     "url": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
+     "title": "Department of Justice says schools cant hide gender transitions from parents",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/education/6256522-school-gender-identity-records-students-parents-doj",
+     "title": "School gender identity records must be shared with parents: DOJ",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "newsbusters.org",
+     "url": "https://www.newsbusters.org/blogs/cnsnews/craig-bannister/2026/12/03/doj-thousands-schools-using-tricks-deny-parental-rights",
+     "title": "DOJ Warns Schools Against Hiding Gender Info , Affirms Parental Rights",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.washingtonpost.com/education/2026/12/02/justice-department-says-schools-must-share-gender-identity-records-with-parents",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T21:56:08+00:00",
+     "scale": 4.5,
+     "permanence": 3.0,
+     "composite": 3.8
+    }
+   ],
+   "event_date": "2026-12-02T21:56:08+00:00"
   },
   {
    "id": "a541de507af4a24e",
@@ -40992,6 +41231,89 @@
    "event_date": "2026-12-03T13:59:51+00:00"
   },
   {
+   "id": "02b4296bfe997f02",
+   "headline": "Canada Unveils Federal and Territorial Plans to Reach Net-Zero Emissions by 2050",
+   "consensus_summary": "The government of Canada and the Northwest Territories government have introduced frameworks outlining plans to achieve net-zero greenhouse gas emissions by 2050. The strategies focus on transitioning energy infrastructure, expanding clean energy deployment, and curbing emissions across key economic sectors.",
+   "summary_long": "Canadian federal authorities and the Northwest Territories government have released policy agendas outlining pathways to reach net-zero emissions by 2050. The federal Net-Zero Action Agenda sets targeted emission-reduction goals and identifies priority sectors for clean energy expansion and technological modernization. Concurrently, territorial leaders framed regional energy priorities suited to northern infrastructure needs. Because these announcements represent policy proposals rather than passed legislation or binding operational contracts, subsequent legislative approval and dedicated funding allocations will be required to implement the proposed measures.",
+   "simple_summary": "Canada's government announced a new plan aiming to reach net-zero emissions by 2050. The outline focuses on expanding clean energy and reducing pollution across different industries. Specific laws and spending will still be needed to put the plan into action.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 2.5,
+   "composite": 3.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CBC",
+    "Prime Minister of Canada",
+    "en.ce.cn",
+    "english.news.cn"
+   ],
+   "links": [
+    {
+     "source": "CBC",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYzZjX2d3eGVnNE03dGdKalNKcjZuZGd1ekxwNlhhaWhIN0pUM3NDVVl1UDh0azhlOEtQWGl2Qkg1SkZGNWtJU3pPTWNmRHR6X2JxWU4tWm9VdjZUUi1iZXdSY1ROUDEyTlFmUGtIeDZDaEtEQ3c1MHRfWFkxT0tuT3A5MDJUSG5jTHl1cFlVTkdMTGRwYjR2b1Q0LThhMzh4b3lXTVFLQlhaRFB2THd5Y2ZKN1g0UmU0VVhZSTRuTQ?oc=5",
+     "title": "N.W.T. government lays out energy-focused road to net-zero emissions by 2050",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Prime Minister of Canada",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWtRM28xX3Q1V3IzMkhoOXVZbEo3Y1hPblBrNkNCblN0M015V2lUd1UyVWVPUVBqNFh1SVNxeW5ReTk1ZS1fd2ZDcTVZVG0ya2FVc2hNNHRsNU1aTnMtTkk3aGNPaVU4RmVMelI1QU5SVWpPaHpoYl9UWUQ3QVgzS1FSQ09mMEFpbk5OSHZUbERmbFV1Ul9BVkVYQkhHMmNFNjI1Z25qRm9yaVMwS1RsTGprVmZSRG5RRzNaUEtB?oc=5",
+     "title": "Prime Minister Carney launches Net-Zero Action Agenda to cut emissions and build a stronger economy",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "english.news.cn",
+     "url": "https://english.news.cn/20261204/044b82e54f0044bab6ff7d0b1f2147b4/c.html",
+     "title": "Canada launches net - zero action agenda - Xinhua",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "en.ce.cn",
+     "url": "http://en.ce.cn/main/latest/202612/t20261204_3319931.shtml",
+     "title": "Canada launches net - zero action agenda -- China Economic Net",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWtRM28xX3Q1V3IzMkhoOXVZbEo3Y1hPblBrNkNCblN0M015V2lUd1UyVWVPUVBqNFh1SVNxeW5ReTk1ZS1fd2ZDcTVZVG0ya2FVc2hNNHRsNU1aTnMtTkk3aGNPaVU4RmVMelI1QU5SVWpPaHpoYl9UWUQ3QVgzS1FSQ09mMEFpbk5OSHZUbERmbFV1Ul9BVkVYQkhHMmNFNjI1Z25qRm9yaVMwS1RsTGprVmZSRG5RRzNaUEtB?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T14:00:00+00:00",
+     "scale": 3.5,
+     "permanence": 2.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-03T14:00:00+00:00"
+  },
+  {
    "id": "2a3ee32d19c78978",
    "headline": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
    "consensus_summary": "Hand tracking fails are incredibly frustrating on a product that costs over $2,000.",
@@ -41060,6 +41382,86 @@
     }
    ],
    "primary_link": "https://www.engadget.com/2334218/snap-specs-review",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T14:00:00+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "id": "a59c4b1d1820191f",
+   "headline": "Motorola Signature 27 Review: Daring and Decadent",
+   "consensus_summary": "There’s also an EVS (Event-Based Vision) action sensor, which is supposed to help you capture moving subjects without blurring.",
+   "summary_long": "There’s also an EVS (Event-Based Vision) action sensor, which is supposed to help you capture moving subjects without blurring. Unfortunately, it doesn’t work automatically; you have to tap the action shot icon. I took several shots of seagulls and my cats playing and chasing around, and it worked pretty well.",
+   "simple_summary": "There’s also an EVS (Event-Based Vision) action sensor, which is supposed to help you capture moving subjects without blurring.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Android Authority",
+    "Engadget",
+    "TechRepublic",
+    "Wired"
+   ],
+   "links": [
+    {
+     "source": "Wired",
+     "url": "https://www.wired.com/review/motorola-signature-27",
+     "title": "Motorola Signature 27 Review: Daring and Decadent",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Engadget",
+     "url": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority",
+     "title": "Motorola Signature 27 review: Technical superiority",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/motorola-razr-flex-green-and-white-renders-3742675",
+     "title": "Razr Flex 27 leak displays Motorola’s wide foldable from every angle",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-motorola-signature-27-india-launch-price-specs-apac",
+     "title": "Motorola Signature 27 India Launch: Pricing Leak, Specs and Availability",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.wired.com/review/motorola-signature-27",
    "story_arc_id": null,
    "score_history": [
     {
@@ -42042,6 +42444,166 @@
    "event_date": "2026-12-03T15:51:50+00:00"
   },
   {
+   "id": "57a6f3a14d4b039c",
+   "headline": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "consensus_summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that’s designed for “co-creation with AI,” according to a blog post.",
+   "summary_long": "Google is announcing a new experimental AI game-making tool called Pillowfort that’s designed for “co-creation with AI,” according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer Ustwo Games) and Plai have already used Pillowfort to build games.",
+   "simple_summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that’s designed for “co-creation with AI,” according to a blog post.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Game Developer",
+    "SiliconANGLE",
+    "TechCrunch",
+    "The Verge (AI)"
+   ],
+   "links": [
+    {
+     "source": "The Verge (AI)",
+     "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+     "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Game Developer",
+     "url": "https://www.gamedeveloper.com/pc/google-unveils-another-experimental-ai-game-dev-tool-called-pillowfort",
+     "title": "Google unveils new AI game dev tool called Pillowfort",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort",
+     "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games",
+     "title": "Google launches Pillowfort, a browser-based AI canvas for building 2D and 3D games",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T15:55:13+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-03T15:55:13+00:00"
+  },
+  {
+   "id": "e7a8a178a5e7ecdc",
+   "headline": "Hibernating tardigrades could survive over 1,000 years on Mars",
+   "consensus_summary": "The tardigrade is an evolutionary wonder.",
+   "summary_long": "The tardigrade is an evolutionary wonder. The ancient, nearly microscopic creature can survive at least 30 years without food or water, withstand the vacuum of space, and endure hefty doses of cosmic radiation. But even the impressive “water bear” has its limits.",
+   "simple_summary": "The tardigrade is an evolutionary wonder.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Popular Science",
+    "Sci.News",
+    "Space.com",
+    "ZME Science"
+   ],
+   "links": [
+    {
+     "source": "ZME Science",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVDlMTTNBNDJsZ1c0X3lsVVFUaC1kUEl3QnY4NXFsd2wxQkZNZjIxd2E0cmV5ZUFvYWtSU2NFbjFKNHdOeGlLblV0S1lxcmhCcEF5NTdkNGZ0d01nR0dHejNsUXJjOG9aWFZpZDVMazZUWTU3dGlUZW8zZmFpZmk2REk0QjQ?oc=5",
+     "title": "Mars May Have Been Habitable Just 500,000 Years Ago and Scientists Say Life Could Still Survive There Today",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Popular Science",
+     "url": "https://www.popsci.com/science/tardigrade-survive-on-mars",
+     "title": "Hibernating tardigrades could survive over 1,000 years on Mars",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Sci.News",
+     "url": "https://www.sci.news/biology/mars-tardigrades-15238.html",
+     "title": "Tardigrades Can Survive Mars-Like Conditions, New Experiments Show",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Space.com",
+     "url": "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say",
+     "title": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.popsci.com/science/tardigrade-survive-on-mars",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T16:01:00+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-03T16:01:00+00:00"
+  },
+  {
    "id": "281f71d32c8bc1ad",
    "headline": "Russia uses fabricated transcript to accuse France and UK of plotting Kaliningrad blockade",
    "consensus_summary": "Russia's Foreign Ministry summoned the French and British ambassadors following the circulation of a fabricated transcript detailing a purported conversation between French President Emmanuel Macron and UK Prime Minister Andy Burnham. The forged document claimed the two leaders discussed blockading the Russian exclave of Kaliningrad and prolonging the war in Ukraine. Both London and Paris dismissed the document as a crude forgery and Russian propaganda, while the Kremlin insisted on its authenticity to justify refusing diplomatic engagement with the two nations.",
@@ -42192,29 +42754,114 @@
    "event_date": "2026-12-03T16:50:38+00:00"
   },
   {
-   "id": "80b420ebc65afa75",
-   "headline": "Media Outlets Report Upcoming Streaming Series Release Dates",
-   "consensus_summary": "Various entertainment news outlets have published schedule and release date announcements for upcoming streaming television series, including the Korean drama 'The Don', the final season of 'The Morning Show', and a biographical series titled 'Kennedy' set for release in 2027.",
-   "summary_long": "Several entertainment publications have detailed upcoming premiere dates and broadcast schedules for upcoming streaming television content across major platforms. The announcements cover various regional and international productions, providing viewers with episodic release calendars and platform availability details. These announcements represent standard promotional schedules for upcoming entertainment media rather than structural or economic shifts.",
-   "simple_summary": "News outlets have shared the release dates and schedules for several upcoming streaming television shows. Viewers can now check when these new series will become available to watch online.",
+   "id": "8b22f6596e777fb9",
+   "headline": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+   "consensus_summary": "The price of the standard plan last went up in December 2024.",
+   "summary_long": "The price of the standard plan last went up in December 2024. The base YouTube TV plan just got more expensive. The price for the standard offering, which features more than 100 channels, is going up by $7 to $90 per month.",
+   "simple_summary": "The price of the standard plan last went up in December 2024.",
    "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 5.0,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Android Authority",
+    "Engadget",
+    "MacRumors",
+    "TechCrunch"
+   ],
+   "links": [
+    {
+     "source": "Engadget",
+     "url": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike",
+     "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750",
+     "title": "YouTube TV raises its base plan to $89.99 per month",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7",
+     "title": "YouTube TV’s base plan price is increasing by $7",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/03/youtube-tv-price-increase-2026",
+     "title": "YouTube TV Price Climbs Again, Now Nearly $90 a Month",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T17:40:04+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-03T17:40:04+00:00"
+  },
+  {
+   "id": "41f79f433b5ab705",
+   "headline": "Streaming platforms publish release schedules for upcoming original series",
+   "consensus_summary": "Major streaming services have announced release schedules and premiere dates for several upcoming original television productions. Netflix detailed the weekly episode rollout for its Korean sports drama series \"El don\" across December 2026 and January 2027, alongside a premiere date of March 25, 2027, for its historical drama about the Kennedy family. Reports also noted that the fifth and final season of Apple TV+'s \"The Morning Show\" will begin airing on March 31.",
+   "summary_long": "Entertainment outlets reported upcoming programming schedules for major video-on-demand platforms. Netflix detailed the 12-episode release calendar for \"El don,\" a South Korean fantasy sports series starring Kim Woo-bin as a high school baseball coach who gains the ability to discern human potential, scheduled to run from December 5, 2026, to January 10, 2027. Netflix additionally set a premiere date of March 25, 2027, for its eight-episode original series covering the Kennedy family. Concurrently, reporting outlined the release strategy for the fifth season of \"The Morning Show,\" which will premiere its first two episodes on March 31 before moving to a weekly release format ending in May. These announcements represent standard commercial slate scheduling by global entertainment distributors.",
+   "simple_summary": "Streaming services announced premiere dates for several upcoming TV shows. Netflix shared release schedules for a new Korean baseball drama and a show about the Kennedy family. Reports also detailed when the final season of \"The Morning Show\" will begin airing.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets highlighted distinct programming titles and individual platform calendars rather than covering a single unified industry event."
+    }
+   ],
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Policy & Law"
+    "Macroeconomics"
    ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 5,
-   "news_source_count": 5,
-   "news_lineage_count": 5,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 5,
+   "item_count": 4,
    "languages": [
     "es"
    ],
@@ -42227,7 +42874,6 @@
     "ABC Color",
     "El Heraldo",
     "Gestión",
-    "Infobae",
     "Ámbito"
    ],
    "links": [
@@ -42239,9 +42885,16 @@
      "kind": "news"
     },
     {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/espectaculos/netflix-anuncio-la-fecha-estreno-kennedy-su-nueva-serie-la-iconica-familia-estadounidense-n6352268",
+     "title": "Netflix anunció la fecha de estreno de \"Kennedy\", su nueva serie sobre la icónica familia estadounidense",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
      "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/12/03/la-temporada-final-de-la-serie-the-morning-show-se-estrenara-el-31-de-marzo",
-     "title": "La temporada final de la serie 'The Morning Show' se estrenará el 31 de marzo",
+     "url": "https://www.abc.com.py/internacionales/2026/12/03/la-serie-kennedy-sobre-la-afamada-familia-de-politicos-de-eeuu-se-lanzara-el-25-de-marzo",
+     "title": "La serie 'Kennedy' sobre la afamada familia de políticos de EEUU se lanzará el 25 de marzo",
      "tier": 2,
      "kind": "news"
     },
@@ -42251,20 +42904,6 @@
      "title": "La temporada final de la serie ‘The Morning Show’ se estrenará el 31 de marzo",
      "tier": 2,
      "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/espectaculos/netflix-anuncio-la-fecha-estreno-kennedy-su-nueva-serie-la-iconica-familia-estadounidense-n6352268",
-     "title": "Netflix anunció la fecha de estreno de \"Kennedy\", su nueva serie sobre la icónica familia estadounidense",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/america/agencias/2026/12/03/la-serie-kennedy-sobre-la-familia-de-politicos-estadounidenses-estrenara-el-25-de-marzo",
-     "title": "La serie 'Kennedy' sobre la familia de políticos estadounidenses estrenará el 25 de marzo",
-     "tier": 2,
-     "kind": "news"
     }
    ],
    "primary_link": "https://gestion.pe/mix/tendencias-mix/el-don-llega-a-netflix-calendario-completo-de-episodios-y-a-que-hora-ver-la-nueva-serie-coreana-nnda-nnlt-noticia",
@@ -42272,9 +42911,9 @@
    "score_history": [
     {
      "at": "2026-12-03T17:58:52+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "scale": 1.0,
+     "permanence": 1.0,
+     "composite": 1.0
     }
    ],
    "event_date": "2026-12-03T17:58:52+00:00"
@@ -42372,6 +43011,88 @@
     }
    ],
    "event_date": "2026-12-03T18:25:17+00:00"
+  },
+  {
+   "id": "24044e9269578375",
+   "headline": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "consensus_summary": "The Commodity Futures Trading Commission on Thursday announced that it was seeking new rules to protect retail traders on prediction markets.",
+   "summary_long": "The Commodity Futures Trading Commission on Thursday announced that it was seeking new rules to protect retail traders on prediction markets. In a notice of proposed rulemaking, the agency announced it was planning new rules regarding incentive programs and the marketing practices of its regulated exchanges. The CFTC will now allow for a public comment period on the rules.",
+   "simple_summary": "The Commodity Futures Trading Commission on Thursday announced that it was seeking new rules to protect retail traders on prediction markets.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 3.0,
+   "composite": 3.8,
+   "pre_score": 4.6,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CNBC Top News",
+    "CoinDesk",
+    "PYMNTS",
+    "wlwt.com"
+   ],
+   "links": [
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+     "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets",
+     "title": "CFTC proposes new protections for retail investors as it embraces prediction markets",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PYMNTS",
+     "url": "https://www.pymnts.com/economy/markets/2026/cftc-proposes-new-customer-protections-as-retail-investors-flood-prediction-markets",
+     "title": "CFTC Proposes New Customer Protections as Retail Investors Flood Prediction Markets",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "wlwt.com",
+     "url": "https://www.wlwt.com/article/federal-new-consumer-protections-prediction-markets/74604426",
+     "title": "Federal regulator proposes new consumer protections for prediction markets",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T18:27:37+00:00",
+     "scale": 4.5,
+     "permanence": 3.0,
+     "composite": 3.8
+    }
+   ],
+   "event_date": "2026-12-03T18:27:37+00:00"
   },
   {
    "id": "36922f32f7851d50",
@@ -42822,6 +43543,91 @@
    "event_date": "2026-12-03T20:27:00+00:00"
   },
   {
+   "id": "654184fd731a8516",
+   "headline": "Archaeologists discover 1,650-year-old intact Maya royal tombs in Guatemala",
+   "consensus_summary": "Archaeologists in Guatemala's Petén region have uncovered two intact royal Maya tombs dating to around 378 CE, alongside a burial pit containing human remains and ritual artifacts. Found beneath an ancient palace near the Belize border, the undisturbed sites offer rare physical evidence from a pivotal era in Maya history. Researchers believe the artifacts and skeletal remains could help settle a longstanding academic debate over whether the ancient central Mexican power of Teotihuacan peacefully influenced or violently subjugated Maya society following a historical military intervention known as the 'entrada.'",
+   "summary_long": "An international archaeological team working in Guatemala's northern Petén department has revealed the discovery of two intact Maya royal tombs dating back approximately 1,650 years, along with a nearby pit containing human remains and funerary offerings. The sites remained untouched by looters who targeted the surrounding area in late 20th century. The findings correspond to a critical juncture in Mesoamerican history around 378 CE, when forces from Teotihuacan invaded the region and established political influence over local Maya rulers. The discovery provides uncorrupted material evidence—including ceramic vessels, jewelry, and human remains showing evidence of post-mortem rituals—that scholars hope will resolve opposing historical models. One theory holds that relations between Teotihuacan and the Maya quickly normalized into trade and diplomatic exchange, while an alternate view argues Teotihuacan maintained rule through sustained violence and cultural imposition.",
+   "simple_summary": "Scientists in Guatemala found two untouched royal tombs and ancient treasures from over 1,500 years ago. The discoveries belonged to the Maya civilization during a time when a neighboring empire invaded their lands. The artifacts will help experts learn whether the two ancient cultures eventually lived together peacefully or continued fighting.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Outlets report different numbers for the human remains found in the burial pit, ranging from at least 90 to over 100 individuals."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 7.5,
+   "composite": 4.8,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Ars Technica",
+    "Cyprus Mail",
+    "Deutsche Welle",
+    "Euronews"
+   ],
+   "links": [
+    {
+     "source": "Ars Technica",
+     "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle",
+     "title": "Two intact royal tombs discovered in Guatemalan jungle",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Cyprus Mail",
+     "url": "https://cyprus-mail.com/2026/12/03/archaeologists-find-two-royal-tombs-at-maya-sites-in-guatemala",
+     "title": "Archaeologists find two royal tombs at Maya sites in Guatemala",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Euronews",
+     "url": "https://www.euronews.com/2026/12/03/archaeologists-in-guatemala-uncover-two-royal-maya-tombs-and-pit-with-over-100-human-remai",
+     "title": "Archaeologists in Guatemala uncover two royal Maya tombs and pit with over 100 human remains",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/guatemala-unveils-discovery-of-rare-intact-maya-royal-tombs/a-80137286?maca=en-rss-en-all-1573-rdf",
+     "title": "Guatemala unveils discovery of rare intact Maya royal tombs",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T20:35:00+00:00",
+     "scale": 2.0,
+     "permanence": 7.5,
+     "composite": 4.8
+    }
+   ],
+   "event_date": "2026-12-03T20:35:00+00:00"
+  },
+  {
    "id": "fe4d59922d785d99",
    "headline": "Former NASA Contractor Pleads Guilty to Stealing Lunar Rover Wheel",
    "consensus_summary": "A former NASA contractor has pleaded guilty to stealing a specialized wheel intended for the Volatiles Investigating Polar Exploration Rover and attempting to sell the hardware on Facebook Marketplace. The component, valued at roughly $40,000, was listed for $2,000 by the 28-year-old former aerospace worker before federal authorities intervened. The theft highlights vulnerabilities in the supply chain security of high-value space exploration equipment.",
@@ -42974,18 +43780,78 @@
     }
    ],
    "event_date": "2026-12-03T21:30:00+00:00"
+  },
+  {
+   "id": "b3fa7b60e053d785",
+   "headline": "New California laws taking effect Jan . 1 , 2027",
+   "consensus_summary": "Dozens of new laws are set to take effect in California on Jan.",
+   "summary_long": "Dozens of new laws are set to take effect in California on Jan. 1, 2027. These laws cover everything from food dyes and diet pills to car seats and social media safety for kids.",
+   "simple_summary": "Dozens of new laws are set to take effect in California on Jan.",
+   "sources_differ": null,
+   "scale": 1.5,
+   "permanence": 1.5,
+   "composite": 1.5,
+   "pre_score": 1.5,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 1,
+   "news_source_count": 4,
+   "news_lineage_count": 1,
+   "analysis_sources": [],
+   "item_count": 1,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "chicoer.com",
+    "redbluffdailynews.com",
+    "thereporter.com",
+    "ukiahdailyjournal.com"
+   ],
+   "links": [
+    {
+     "source": "ukiahdailyjournal.com",
+     "url": "https://www.ukiahdailyjournal.com/2026/12/03/new-california-laws-2027",
+     "title": "New California laws taking effect Jan . 1 , 2027",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ukiahdailyjournal.com/2026/12/03/new-california-laws-2027",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T00:30:00+00:00",
+     "scale": 1.5,
+     "permanence": 1.5,
+     "composite": 1.5
+    }
+   ],
+   "event_date": "2026-12-04T00:30:00+00:00"
   }
  ],
  "runs": [
   "2026-12-03T09:17:27.859457+00:00",
   "2026-12-03T12:13:29.490137+00:00",
   "2026-12-03T18:15:08.802561+00:00",
-  "2026-12-03T23:13:33.909854+00:00"
+  "2026-12-03T23:13:33.909854+00:00",
+  "2026-12-04T04:13:40.657157+00:00"
  ],
  "funnel": {
-  "items_read": 102044,
-  "events_scored": 271,
-  "above_bar": 32,
+  "items_read": 128098,
+  "events_scored": 283,
+  "above_bar": 34,
   "bar": 5.5
  }
 }
