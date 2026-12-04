@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pathomnemonic.github.io/essentialist-news/watch/glance.schema.json",
+  "title": "Essentialist News watch glance (schema 1)",
+  "description": "What the pipeline publishes at data/glance.json. Strict for the emitter (no stray fields); consumers MUST ignore unknown fields and MUST reject a schema number they do not know.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "generated_at", "edition", "bar", "score_max", "quiet", "stories", "story_url", "hints"],
+  "properties": {
+    "schema": {"const": 1},
+    "generated_at": {"type": "string", "description": "ISO 8601 UTC. When the pipeline produced the feed. Staleness is measured from this."},
+    "edition": {"type": "string", "pattern": "^[0-9a-f]{12}$", "description": "Stable id of this set of stories. Unchanged edition means nothing to redraw or re-announce."},
+    "bar": {"type": "number", "minimum": 0, "maximum": 10},
+    "score_max": {"const": 10},
+    "quiet": {"type": "boolean", "description": "True exactly when stories is empty."},
+    "stories": {"type": "array", "maxItems": 3, "items": {"$ref": "#/$defs/story"}},
+    "story_url": {"type": ["string", "null"], "description": "Template; replace {id}."},
+    "hints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["refresh_minutes", "stale_after_hours", "hide_after_hours"],
+      "properties": {
+        "refresh_minutes": {"type": "integer", "minimum": 15},
+        "stale_after_hours": {"type": "integer", "minimum": 1},
+        "hide_after_hours": {"type": "integer", "minimum": 1}
+      }
+    },
+    "fixture": {"const": true, "description": "Demo data. Never shown to a reader."}
+  },
+  "$defs": {
+    "story": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "headline", "short", "summary", "scale", "permanence", "composite", "domain", "domain_label", "outlets", "reports", "differ", "event_date"],
+      "properties": {
+        "id": {"type": "string"},
+        "headline": {"type": "string", "maxLength": 200, "description": "Whole headline. Detail screens show this."},
+        "short": {"type": "string", "maxLength": 60, "description": "At most 40 display columns. Complications, tiles and Smart Stack only."},
+        "summary": {"type": "string", "maxLength": 160, "description": "One plain sentence, AI written only. Empty string when none: omit the section."},
+        "scale": {"type": "number", "minimum": 0, "maximum": 10},
+        "permanence": {"type": "number", "minimum": 0, "maximum": 10},
+        "composite": {"type": "number", "minimum": 0, "maximum": 10},
+        "domain": {"type": ["string", "null"], "pattern": "^[a-z0-9-]+$"},
+        "domain_label": {"type": ["string", "null"]},
+        "outlets": {"type": ["integer", "null"], "minimum": 0},
+        "reports": {"type": ["integer", "null"], "minimum": 0},
+        "differ": {"type": "boolean", "description": "Outlets differ on framing or facts."},
+        "event_date": {"type": ["string", "null"]}
+      }
+    }
+  }
+}

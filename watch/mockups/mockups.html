@@ -1,0 +1,115 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Essentialist News watch mockups</title>
+<style>
+  /* Product dark tokens (web/css/styles.css). Illustrations, not pixel specs:
+     real devices use SF Pro / Roboto Flex; this page falls back to system-ui. */
+  :root{--bg:#0b1e3f;--surface:#152c52;--ink:#edf3fc;--muted:#a9bcd6;--border:#27436e;
+    --accent:#8ab4ff;--accent-soft:#1c3560;--track:#1c3560;
+    --d-geopolitics:#b3a5f5;--ds-geopolitics:#2a2350;--d-science-medicine:#6fd3a2;--ds-science-medicine:#123527;
+    --d-ai-technology:#8ab4ff;--ds-ai-technology:#1c3560;--d-macroeconomics:#e8c56a;--ds-macroeconomics:#3d2f0c;
+    --d-climate-energy:#4fd2e8;--ds-climate-energy:#0d3542;--d-policy-law:#eda0c8;--ds-policy-law:#3d1a2e}
+  *{box-sizing:border-box;margin:0}
+  body{background:#e9edf3;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:24px;color:#1c2b3a}
+  h2{font-size:15px;margin:28px 0 10px;color:#1c2b3a} h2:first-child{margin-top:0}
+  .row{display:flex;flex-wrap:wrap;gap:22px;align-items:flex-start}
+  figure{display:flex;flex-direction:column;gap:6px;align-items:center}
+  figcaption{font-size:12px;color:#52687f;max-width:230px;text-align:center}
+  .dev{position:relative;overflow:hidden;background:var(--bg);color:var(--ink)}
+  .apple{width:208px;height:248px;border-radius:44px}
+  .round{width:228px;height:228px;border-radius:50%}
+  .comp{background:#000;display:flex;align-items:center;justify-content:center}
+  .pad-a{padding:34px 26px 16px 14px}         /* Apple: status time sits top-right, ~28pt clear */
+  .pad-w{padding:24px 40px 22px}         /* Wear round: content inside the inscribed safe box */
+  .pill{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px}
+  .hl{font-size:17px;line-height:1.22;font-weight:600;letter-spacing:-.01em;margin:8px 0 10px}
+  .round .hl{font-size:15px;text-align:center;margin:7px 0 8px}
+  .meter{display:grid;grid-template-columns:74px 1fr 26px;gap:6px;align-items:center;font-size:11px;color:var(--muted);margin-top:5px}
+  .round .meter{grid-template-columns:70px 1fr 24px;font-size:10.5px}
+  .track{height:5px;border-radius:3px;background:var(--track);overflow:hidden}
+  .fill{height:100%;background:var(--accent);border-radius:3px}
+  .val{color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+  .small{font-size:11px;color:var(--muted)}
+  .body14{font-size:14px;line-height:1.3;margin-top:4px}
+  .btn{margin-top:12px;background:var(--accent);color:#0b1e3f;border-radius:22px;height:44px;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px}
+  .center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;height:100%}
+  .quiet{font-size:20px;font-weight:300;letter-spacing:.01em}
+  .dots{position:absolute;right:7px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:5px}
+  .dots i{width:5px;height:5px;border-radius:50%;background:var(--track)} .dots i.on{background:var(--accent)}
+  .ring{position:relative;width:60px;height:60px}
+  .ring svg{position:absolute;inset:0} .ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:600}
+  .amb{background:#000;color:#cfd8e6} .amb .hl{font-weight:400;color:#cfd8e6} .amb .small{color:#7f8da3}
+  .rect{width:100%;padding:8px 10px;background:#000;border-radius:14px;color:var(--ink)}
+  .rect .t,.tclamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .tile .tclamp{-webkit-line-clamp:3}
+  .rect .t{font-size:13px;font-weight:600;line-height:1.2;margin-top:2px}
+  .rect .d{font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between}
+  .inline{font-size:14px;background:#000;color:var(--ink);padding:6px 12px;border-radius:12px;white-space:nowrap}
+  .tile{width:228px;height:228px;border-radius:50%;padding:30px 40px}
+  .wide{width:184px;padding:0 4px}
+</style>
+<body>
+<div id="root"></div>
+<script>
+const FX = ["glance-3-stories","glance-quiet","glance-edge-text"];
+const dom = s => s.domain || "ai-technology";
+const pill = s => `<span class="pill" style="background:var(--ds-${dom(s)});color:var(--d-${dom(s)})">${s.domain_label||""}</span>`;
+const meter = (l,v) => `<div class="meter"><span>${l}</span><span class="track"><span class="fill" style="display:block;width:${v*10}%"></span></span><span class="val">${v.toFixed(1)}</span></div>`;
+const smeter = (l,v) => `<div style="width:124px;margin-top:4px"><div style="display:flex;justify-content:space-between;font-size:10.5px;color:var(--muted)"><span>${l}</span><span class="val">${v.toFixed(1)}</span></div><div class="track" style="margin-top:2px"><div class="fill" style="width:${v*10}%"></div></div></div>`;
+const ring = (v,size=60,stroke=6) => {const r=(size-stroke)/2,c=2*Math.PI*r;return `<div class="ring" style="width:${size}px;height:${size}px"><svg width="${size}" height="${size}"><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--track)" stroke-width="${stroke}"/><circle cx="${size/2}" cy="${size/2}" r="${r}" fill="none" stroke="var(--accent)" stroke-width="${stroke}" stroke-linecap="round" stroke-dasharray="${c*v/10} ${c}" transform="rotate(-90 ${size/2} ${size/2})"/></svg><b>${v.toFixed(1)}</b></div>`};
+const dots = (n,i) => `<div class="dots">${Array.from({length:n},(_,k)=>`<i class="${k==i?"on":""}"></i>`).join("")}</div>`;
+const fig = (id,cap,cls,inner) => `<figure><div class="dev ${cls}" data-id="${id}">${inner}</div><figcaption>${cap}</figcaption></figure>`;
+const facts = s => `Reported by ${s.outlets} outlets in ${s.reports} independent reports${s.differ?". Outlets differ.":"."}`;
+
+function glance(s,n,i,platform,label){
+  const pad = platform==="apple"?"pad-a":"pad-w";
+  return `<div class="${pad}" style="height:100%;display:flex;flex-direction:column;${platform==="wear"?"align-items:center;":""}">
+    ${label?`<div class="small" style="text-align:center;margin:-14px 0 6px">${label}</div>`:""}
+    <div>${pill(s)}</div><div class="hl">${s.headline}</div>
+    ${platform==="apple"?`<div style="width:100%">${meter("Scale",s.scale)}${meter("Permanence",s.permanence)}</div>`:smeter("Scale",s.scale)+smeter("Permanence",s.permanence)}${dots(n,i)}</div>`;
+}
+function detail(s,platform){
+  const pad = platform==="apple"?"pad-a":"pad-w";
+  return `<div class="${pad}" style="padding-top:${platform==="apple"?18:22}px">
+    ${s.summary?`<div class="small">What happened</div><div class="body14">${s.summary}</div>`:""}
+    <div class="small" style="margin-top:10px">${facts(s)}</div>
+    <div class="btn" style="${platform==="wear"?"width:124px;margin:12px auto 0;height:40px":""}">${platform==="apple"?"Open on iPhone":"Open on phone"}</div></div>`;
+}
+const quiet = () => `<div class="center"><div class="quiet">Nothing today</div></div>`;
+const hidden = () => `<div class="center" style="padding:0 22px"><div style="font-size:18px;font-weight:500">Out of date</div><div class="small" style="margin-top:8px;font-size:13px">Open Essentialist on your phone.</div></div>`;
+const ambient = s => `<div class="pad-a" style="height:100%"><div class="small">${s.domain_label}</div><div class="hl">${s.headline}</div><div class="small" style="font-size:13px">${s.composite.toFixed(1)}</div></div>`;
+
+(async()=>{
+  const get = async n => (await fetch(`../fixtures/${n}.json`)).json();
+  const [three,q,edge] = await Promise.all(FX.map(get));
+  const a=three.stories[0], b=three.stories[1], c=three.stories[2];
+  let h="";
+  h+=`<h2>Apple Watch, app (46 mm, 208 × 248 pt): one story per page, the Digital Crown moves between stories</h2><div class="row">`;
+  h+=fig("apple-glance","Story page 1 of 3: domain, whole headline, Scale and Permanence","apple",glance(a,3,0,"apple"));
+  h+=fig("apple-detail","Detail screen (tap a story page): AI summary when present, provenance, handoff","apple",detail(a,"apple"));
+  h+=fig("apple-no-summary","Detail with no AI summary: the section is simply absent","apple",detail(b,"apple"));
+  h+=fig("apple-quiet","Nothing cleared the bar: the whole screen says so","apple",quiet());
+  h+=fig("apple-stale","13 hours old: one muted line, nothing alarming","apple",glance(a,3,0,"apple","Updated 13 hours ago"));
+  h+=fig("apple-hidden","36 hours or more: stories withheld","apple",hidden());
+  h+=fig("apple-ambient","Always on, luminance reduced: black, no meters, no motion","apple amb",ambient(a));
+  h+=`</div><h2>Apple Watch, complications and Smart Stack (WidgetKit accessory families)</h2><div class="row">`;
+  h+=fig("apple-comp-circular","accessoryCircular: composite as a gauge ring","comp",`<div style="width:76px;height:76px;border-radius:50%;background:#111;display:flex;align-items:center;justify-content:center">${ring(a.composite,60,6)}</div>`);
+  h+=fig("apple-comp-circular-quiet","accessoryCircular, quiet: empty ring, an en dash","comp",`<div style="width:76px;height:76px;border-radius:50%;background:#111;display:flex;align-items:center;justify-content:center"><div class="ring"><svg width="60" height="60"><circle cx="30" cy="30" r="27" fill="none" stroke="var(--track)" stroke-width="6"/></svg><b style="color:var(--muted)">–</b></div></div>`);
+  h+=fig("apple-comp-rect","accessoryRectangular / Smart Stack: domain, short headline, score","comp wide",`<div class="rect"><div class="d"><span>${a.domain_label}</span><span>${a.composite.toFixed(1)}</span></div><div class="t">${a.short}</div></div>`);
+  h+=fig("apple-comp-rect-quiet","accessoryRectangular, quiet","comp wide",`<div class="rect"><div class="d"><span>Essentialist</span></div><div class="t" style="font-weight:400">Nothing today</div></div>`);
+  h+=fig("apple-comp-inline","accessoryInline: score and domain, one line","comp wide",`<div class="inline">${a.composite.toFixed(1)} · ${a.domain_label}</div>`);
+  h+=`</div><h2>Wear OS, app (large round, 228 dp): one story per page, the rotary moves between stories</h2><div class="row">`;
+  h+=fig("wear-glance","Story page: content kept inside the round safe box","round",glance(a,3,0,"wear"));
+  h+=fig("wear-detail","Detail screen (tap a story page): summary, provenance, handoff","round",detail(a,"wear"));
+  h+=fig("wear-quiet","Nothing today","round",quiet());
+  h+=fig("wear-edge-cjk","Edge text: CJK headline wraps by width, no mid-glyph cut","round",glance(edge.stories[0],3,0,"wear"));
+  h+=fig("wear-edge-rtl","Edge text: Arabic headline, layout mirrors","round",`<div dir="rtl" style="height:100%">${glance(edge.stories[1],3,1,"wear")}</div>`);
+  h+=`</div><h2>Wear OS, tile and complications</h2><div class="row">`;
+  h+=fig("wear-tile","Tile (one story): domain, short headline, score ring; tap opens the app","tile round",`<div style="display:flex;flex-direction:column;align-items:center;gap:5px">${pill(a)}<div style="font-size:14px;font-weight:600;text-align:center;line-height:1.2" class="tclamp">${a.short}</div><div style="margin-top:4px">${ring(a.composite,36,4)}</div></div>`);
+  h+=fig("wear-comp-short","SHORT_TEXT: the score; title is the domain, trimmed to 7","comp round",`<div style="width:86px;height:86px;border-radius:50%;background:#111;display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font-size:11px;color:var(--muted)">Macro</div><div style="font-size:22px;font-weight:600">${a.composite.toFixed(1)}</div></div>`);
+  h+=fig("wear-comp-ranged","RANGED_VALUE: composite on a 0 to 10 ring","comp round",`<div style="width:86px;height:86px;border-radius:50%;background:#111;display:flex;align-items:center;justify-content:center">${ring(a.composite,70,6)}</div>`);
+  h+=fig("wear-comp-long","LONG_TEXT: title is the domain, text is the short headline","comp wide",`<div class="rect"><div class="d"><span>${a.domain_label}</span></div><div class="t">${a.short}</div></div>`);
+  h+="</div>";
+  document.getElementById("root").innerHTML=h; document.body.dataset.ready="1";
+})();
+</script>

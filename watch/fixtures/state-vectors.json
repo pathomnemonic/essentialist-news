@@ -1,0 +1,25 @@
+{
+  "description": "Conformance vectors for the watch glance state machine (watch/tools/glance_state.py). Each client must produce exactly `expect` for the given fixture (or inline doc) and clock. Expectations are written by hand, not generated.",
+  "generated_at_of_fixtures": "2026-12-04T06:00:00+00:00",
+  "vectors": [
+    {"name": "fresh, 3 stories", "fixture": "glance-3-stories.json", "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "stories", "pages": 3, "label": null}},
+    {"name": "just under the stale line", "fixture": "glance-3-stories.json", "now": "2026-12-04T17:54:00+00:00", "expect": {"state": "stories", "pages": 3, "label": null}},
+    {"name": "stale at 12 hours", "fixture": "glance-3-stories.json", "now": "2026-12-04T18:00:00+00:00", "expect": {"state": "stories", "pages": 3, "label": "Updated 12 hours ago"}},
+    {"name": "stale at 23.9 hours", "fixture": "glance-3-stories.json", "now": "2026-12-05T05:54:00+00:00", "expect": {"state": "stories", "pages": 3, "label": "Updated 23 hours ago"}},
+    {"name": "yesterday at 24 hours", "fixture": "glance-3-stories.json", "now": "2026-12-05T06:00:00+00:00", "expect": {"state": "stories", "pages": 3, "label": "Updated yesterday"}},
+    {"name": "yesterday at 35.9 hours", "fixture": "glance-3-stories.json", "now": "2026-12-05T17:54:00+00:00", "expect": {"state": "stories", "pages": 3, "label": "Updated yesterday"}},
+    {"name": "hidden at 36 hours", "fixture": "glance-3-stories.json", "now": "2026-12-05T18:00:00+00:00", "expect": {"state": "hidden", "pages": 0, "label": "Out of date"}},
+    {"name": "one story", "fixture": "glance-1-story.json", "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "stories", "pages": 1, "label": null}},
+    {"name": "quiet, fresh", "fixture": "glance-quiet.json", "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "quiet", "pages": 0, "label": null}},
+    {"name": "quiet, stale", "fixture": "glance-quiet.json", "now": "2026-12-04T19:00:00+00:00", "expect": {"state": "quiet", "pages": 0, "label": "Updated 13 hours ago"}},
+    {"name": "quiet, hidden", "fixture": "glance-quiet.json", "now": "2026-12-06T00:00:00+00:00", "expect": {"state": "hidden", "pages": 0, "label": "Out of date"}},
+    {"name": "unknown fields are ignored", "fixture": "glance-unknown-fields.json", "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "stories", "pages": 3, "label": null}},
+    {"name": "newer schema is refused", "fixture": "glance-schema-2.json", "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "unsupported", "pages": 0, "label": "Update Essentialist"}},
+    {"name": "demo data is never shown", "fixture": "glance-fixture-data.json", "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "unavailable", "pages": 0, "label": "Can't reach Essentialist"}},
+    {"name": "clock a little behind the server is clamped", "fixture": "glance-3-stories.json", "now": "2026-12-04T05:30:00+00:00", "expect": {"state": "stories", "pages": 3, "label": null}},
+    {"name": "clock far behind is not trusted", "fixture": "glance-3-stories.json", "now": "2026-12-04T03:00:00+00:00", "expect": {"state": "unavailable", "pages": 0, "label": "Can't reach Essentialist"}},
+    {"name": "garbage document", "doc": {}, "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "unavailable", "pages": 0, "label": "Can't reach Essentialist"}},
+    {"name": "unparseable timestamp", "doc": {"schema": 1, "generated_at": "yesterday", "stories": []}, "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "unavailable", "pages": 0, "label": "Can't reach Essentialist"}},
+    {"name": "not an object", "doc": [1, 2, 3], "now": "2026-12-04T08:00:00+00:00", "expect": {"state": "unavailable", "pages": 0, "label": "Can't reach Essentialist"}}
+  ]
+}
