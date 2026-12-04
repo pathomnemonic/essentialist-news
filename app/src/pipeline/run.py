@@ -44,6 +44,7 @@ from .tags import regions_for, subtopics_for
 from .extract import fetch_and_extract
 from .feeds import FEEDS, Feed
 from .ingest import dedup_items, default_fetcher, fetch_feed, prefilter
+from .dedupe import merge_same_story
 from .llm import FakeProvider, GeminiProvider, GroqProvider, PendingQueue, ScoringService
 from .score import (
     apply_guards,
@@ -704,6 +705,10 @@ def run_pipeline(
     note = distribution_note([e["composite"] for e in events])
     report["score_distribution_note"] = note
 
+    before_merge = len(events)
+    events = merge_same_story(events)
+    report["merged_duplicates"] = before_merge - len(events)
+    report["events_published"] = len(events)
     events.sort(key=lambda e: (-e["composite"], e["event_date"]))
     # Widely discussed is selected only now, on final composites:
     # arc absorption above can move a headline event's score, and
