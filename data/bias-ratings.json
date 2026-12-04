@@ -12469,6 +12469,48 @@
    "date_rated": "2026-12-04",
    "cycle": 2,
    "breakdown": "data/bias-breakdowns/cbs8-com.json"
+  },
+  "chattanooga-times-free-press": {
+   "outlet": "Chattanooga Times Free Press",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-04",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/chattanooga-times-free-press.json"
+  },
+  "city-state-new-york": {
+   "outlet": "City & State New York",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-04",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/city-state-new-york.json"
   }
  }
 }
