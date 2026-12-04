@@ -190,6 +190,7 @@ def glance_payload(feed: dict, bar: float, base: str = "") -> dict:
     ]
     events.sort(
         key=lambda e: (float(e.get("composite") or 0),
+                       int(e.get("outlet_count") or 0),
                        e.get("event_date") or ""),
         reverse=True,
     )

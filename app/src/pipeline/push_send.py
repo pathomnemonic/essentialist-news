@@ -130,6 +130,7 @@ def plan_pushes(rest: SupabaseREST, events: list[dict]) -> list[dict]:
         hits.sort(
             key=lambda h: (
                 float(h["event"].get("composite") or 0),
+                int(h["event"].get("outlet_count") or 0),
                 h["event"].get("event_date") or "",
             ),
             reverse=True,

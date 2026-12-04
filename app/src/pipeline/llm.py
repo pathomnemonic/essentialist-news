@@ -255,6 +255,12 @@ class GeminiProvider:
         )
         return validate_result(self._generate_json(prompt))
 
+    def rerank(self, batch: list[dict]):
+        """One listwise call over the crowded middle band (see rerank.py)."""
+        from .rerank import build_rerank_prompt
+
+        return self._generate_json(build_rerank_prompt(batch))
+
     def probe_batch_api(self, wait_seconds: float = 150.0) -> str:
         """Probe the asynchronous Batch API with one tiny request.
 
@@ -506,6 +512,14 @@ class FakeProvider:
                 "arc_synthesis": arc_synthesis,
             }
         )
+
+    def rerank(self, batch: list[dict]) -> dict:
+        """Deterministic spread: more outlets, a little higher; fewer, lower."""
+        rows = []
+        for e in batch:
+            bump = 1.0 if e.get("outlet_count", 0) >= 10 else (-1.0 if e.get("outlet_count", 0) <= 4 else 0.0)
+            rows.append({"id": e["id"], "scale": e["scale"] + bump, "permanence": e["permanence"] + bump / 2})
+        return {"results": rows}
 
     def score_batch(self, payloads: list[dict]) -> list[dict | None]:
         """The fake scores deterministically, so batching changes

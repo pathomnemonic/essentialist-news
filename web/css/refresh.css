@@ -273,6 +273,6 @@ html:not([data-ui="classic"]) .completion-ritual {
 }
 
 /* "How much to read" chips under the bar slider. */
-.count-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.7rem; }
-.count-chips .chip { min-height: 44px; }
-.filter-note { color: var(--muted); font-size: 0.85rem; margin: 0.4rem 0 0; min-height: 1.2em; }
+html:not([data-ui="classic"]) .count-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.7rem; }
+html:not([data-ui="classic"]) .count-chips .chip { min-height: 44px; }
+html:not([data-ui="classic"]) .filter-note { color: var(--muted); font-size: 0.85rem; margin: 0.4rem 0 0; min-height: 1.2em; }

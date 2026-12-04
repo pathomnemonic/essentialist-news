@@ -29,3 +29,18 @@ Do 1 and 2 together, measured, and report. Both are within the free tier. 1 need
 - Orion: (a) run the fidelity A/B for the prompt change on the last 3 days' stories, report mean composite drift, the plateau size before and after, and calls used; (b) confirm the rerank call fits (tokens in and out) on the live Gemini project and report the daily count with 8 runs; (c) report `reused_judged`, `scored_llm`, `scored_extractive`, `llm_calls`, `merged_duplicates` for the next three runs.
 - Success: 3 to 8 stories a day at both bars 5.5, no day with more than 12, a quiet day allowed.
 - Stop rule: if the rerank pushes the day over 470 calls or the A/B drift exceeds 0.5, do not ship; report instead.
+
+## Built (senior agent, 2026-12-04, after Orion's reply)
+
+- `app/src/pipeline/rerank.py`: the plateau pass. Band 4.5 to 6.0 (judged and extractive), 25 stories a call, **hard cap 8 calls a day**, each story's new score limited to 1.5 per axis from its old one, every returned score re-run through `apply_guards`, extractive stories re-held at `EXTRACTIVE_SCORE_CEILING` afterwards. A story the pass cannot reach keeps its score; a failed call still counts toward the cap.
+- Wiring (`run.py`): runs once a day, on the day's last run, after same-story merge. `_daily_allowance` holds 8 calls back from that run's allowance; the pass's calls are added to the ledger (`calls`), and the ledger gains `reranked` so a later manual run cannot repeat it. The run report gains `plateau_pass` (`band`, `calls`, `reranked`, `plateau_before`, `plateau_after`).
+- Tie break (scores untouched, order only): composite, then outlet count, then date. Applied in `run.py`, the glance (`build_site.py`), push (`push_send.py`), the digest (`DigestEvent.outlet_count`, filled in `digest_send.py`), and both website sorts (`sortForFeed`, `sortEvents`).
+- Tests: 334 Python (new `test_rerank.py`), web tie-break test. The 6 web failures are the old fixture ones.
+
+## One thing to reconcile
+
+Orion quotes a 440 call day. The code says `LLM_CALLS_PER_DAY_BUDGET = 470` since the Dec 4 decision (real limit about 500). Orion: confirm which figure your numbers used; the pass's 8 calls fit under either.
+
+## Not built yet
+
+The prompt change (option 1) waits on Orion's fidelity A/B, as agreed.

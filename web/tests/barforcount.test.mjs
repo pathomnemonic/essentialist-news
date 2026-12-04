@@ -23,3 +23,11 @@ test("a smooth spread lands on about n", () => {
 test("an empty feed gives bar 0 and count 0", () => {
   assert.deepEqual(F.barForCount([], crit, 5), { bar: 0, count: 0 });
 });
+
+test("sorts break composite ties by outlet count", () => {
+  const t = new Date().toISOString();
+  const a = { id: "a", composite: 5, outlet_count: 4, event_date: t };
+  const b = { id: "b", composite: 5, outlet_count: 90, event_date: t };
+  assert.equal(F.sortEvents([a, b], "significance-desc")[0].id, "b");
+  assert.equal(F.sortForFeed([a, b])[0].id, "b");
+});

@@ -33,7 +33,7 @@ def _ledger_file(tmp_path, monkeypatch, ledger=None):
 def test_allowance_fresh_day_splits_the_cap_evenly(tmp_path, monkeypatch):
     _ledger_file(tmp_path, monkeypatch)
     allowance, ledger = _daily_allowance(NOW)
-    assert ledger == {"date": TODAY_PT, "calls": 0, "runs": 0}
+    assert ledger == {"date": TODAY_PT, "calls": 0, "runs": 0, "reranked": False}
     assert allowance == min(
         config.LLM_CALLS_PER_RUN_BUDGET,
         -(-config.LLM_CALLS_PER_DAY_BUDGET // 4),
@@ -46,7 +46,9 @@ def test_allowance_shrinks_as_the_day_spends(tmp_path, monkeypatch):
         {"date": TODAY_PT, "calls": config.LLM_CALLS_PER_DAY_BUDGET - 10, "runs": 3},
     )
     allowance, _ = _daily_allowance(NOW)
-    assert allowance == 10
+    # The last run of the day holds back the plateau pass's calls.
+    from pipeline import rerank
+    assert allowance == max(0, 10 - rerank.MAX_CALLS_PER_DAY)
 
 
 def test_allowance_is_zero_when_the_cap_is_spent(tmp_path, monkeypatch):
@@ -72,7 +74,7 @@ def test_record_spend_accumulates(tmp_path, monkeypatch):
     path = _ledger_file(tmp_path, monkeypatch)
     _record_spend({"date": TODAY_PT, "calls": 5, "runs": 1}, 40)
     saved = json.loads(path.read_text(encoding="utf-8"))
-    assert saved == {"date": TODAY_PT, "calls": 45, "runs": 2}
+    assert saved == {"date": TODAY_PT, "calls": 45, "runs": 2, "reranked": False}
 
 
 def test_overflow_service_takes_the_tail(tmp_path, monkeypatch):

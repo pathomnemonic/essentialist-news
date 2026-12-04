@@ -649,6 +649,10 @@
       var db = dayKey(b);
       if (da !== db) return da < db ? 1 : -1;
       if (b.composite !== a.composite) return b.composite - a.composite;
+      // Ties break by how many outlets carried it (2026-12-04), then time.
+      if ((b.outlet_count || 0) !== (a.outlet_count || 0)) {
+        return (b.outlet_count || 0) - (a.outlet_count || 0);
+      }
       return Date.parse(b.event_date) - Date.parse(a.event_date);
     });
   }
@@ -675,7 +679,11 @@
     switch (SORT_NAMES[sort] ? sort : DEFAULT_SORT) {
       case "significance-asc":
         list.sort(function (a, b) {
-          return a.composite - b.composite || byTimeDesc(a, b);
+          return (
+            a.composite - b.composite ||
+            (a.outlet_count || 0) - (b.outlet_count || 0) ||
+            byTimeDesc(a, b)
+          );
         });
         break;
       case "time-desc":
@@ -688,7 +696,11 @@
         break;
       default:
         list.sort(function (a, b) {
-          return b.composite - a.composite || byTimeDesc(a, b);
+          return (
+            b.composite - a.composite ||
+            (b.outlet_count || 0) - (a.outlet_count || 0) ||
+            byTimeDesc(a, b)
+          );
         });
     }
     return list;

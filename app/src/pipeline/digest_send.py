@@ -207,6 +207,7 @@ def digest_events_for(events: list[dict]) -> list[DigestEvent]:
             composite=float(ev["composite"]),
             domains=list(ev.get("domains") or []),
             event_date=parse_dt(ev.get("event_date")) or datetime.now(timezone.utc),
+            outlet_count=int(ev.get("outlet_count") or 0),
         )
         for ev in events
     ]
