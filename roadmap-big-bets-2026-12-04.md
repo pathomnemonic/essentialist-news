@@ -13,3 +13,12 @@ Owner approved all six on 2026-12-04. Store fees are paid (exempt from $0).
 | Extras | | Voice briefing via platform speech; corroboration view (same-story outlets side by side, `merged_event_ids` already carries them); the bar as a draggable dial on the score field |
 
 Rules for the fleet: screenshots for every UI claim, no scoring changes without review.
+
+## Round 2 decisions (owner feedback, 2026-12-04)
+
+- **No tiny targets.** The score field is an overview, not the control. Primary path: a caption card shows one full headline at a time, cycles slowly, glows the matching dot, swipe to browse, tap to read. Dots stay tappable but nothing needs them. Reduced motion turns cycling off. A List and a Cards mode exist for readers who want no field.
+- **Two bars** (Scale, Permanence), replacing the single composite bar. A story must clear both. Two large grips on the field and two sliders in Settings. Mockups: `design/mockups/4-two-bars.png`, `5-coach.png`, `6-settings.png`.
+- **Open question on defaults:** on the last 4 days of judged, deduped events, both bars at 5.5 yields about 2 stories a day, the old single bar at 5.5 about 5, and 5.0 on both about 18. Scores sit on half steps, so there is a cliff between 5.0 and 5.5. Default needs an owner decision (see the reply that accompanied this file).
+- **Tutorial:** three-step coach, shown once, replayable from Settings.
+- **Arcs:** wait for about 14 days of history, as agreed.
+- **Archive:** hidden behind `ARCHIVE_MIN_DAYS` (14) until it looks full; `?all` previews it.
