@@ -10327,6 +10327,111 @@
    "date_rated": "2026-12-03",
    "cycle": 2,
    "breakdown": "data/bias-breakdowns/keye.json"
+  },
+  "kfox": {
+   "outlet": "KFOX",
+   "rating": "Lean Right",
+   "position": 2,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Right",
+     "position": 2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Right",
+     "position": 1
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kfox.json"
+  },
+  "kqed": {
+   "outlet": "KQED",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Lean Left",
+     "position": -2
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kqed.json"
+  },
+  "kshb-41-kansas-city": {
+   "outlet": "KSHB 41 Kansas City",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kshb-41-kansas-city.json"
+  },
+  "kxan-austin": {
+   "outlet": "KXAN Austin",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/kxan-austin.json"
+  },
+  "milwaukee-journal-sentinel": {
+   "outlet": "Milwaukee Journal Sentinel",
+   "rating": "Lean Left",
+   "position": -2,
+   "agreement": "Near",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Lean Left",
+     "position": -2
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-03",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/milwaukee-journal-sentinel.json"
   }
  }
 }
