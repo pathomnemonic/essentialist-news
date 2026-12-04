@@ -12217,6 +12217,69 @@
    "date_rated": "2026-12-03",
    "cycle": 2,
    "breakdown": "data/bias-breakdowns/wztv.json"
+  },
+  "10tv-com": {
+   "outlet": "10tv.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-04",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/10tv-com.json"
+  },
+  "5newsonline-com": {
+   "outlet": "5newsonline.com",
+   "rating": "Center",
+   "position": 0,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Center",
+     "position": 0
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Center",
+     "position": 0
+    }
+   },
+   "country_frame": "United States",
+   "date_rated": "2026-12-04",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/5newsonline-com.json"
+  },
+  "abc-net-au": {
+   "outlet": "abc.net.au",
+   "rating": "Slight Left",
+   "position": -1,
+   "agreement": "Agreed",
+   "status": "settled",
+   "panel": {
+    "Claude Opus 4.6": {
+     "rating": "Slight Left",
+     "position": -1
+    },
+    "GPT 6.1 Sol": {
+     "rating": "Slight Left",
+     "position": -1
+    }
+   },
+   "country_frame": "Australia",
+   "date_rated": "2026-12-04",
+   "cycle": 2,
+   "breakdown": "data/bias-breakdowns/abc-net-au.json"
   }
  }
 }
