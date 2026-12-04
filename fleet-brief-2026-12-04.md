@@ -125,7 +125,7 @@ numbers from 1 and 2 and I will make that call.
    drain it (my call, later).
 
 **For Orion, new items:**
-- *Stop re-scoring judged stories (largest free capacity gain, not done).* Each
+- *(DONE by me, see update 3) Stop re-scoring judged stories.* Each
   run spends calls re-judging stories already judged. Design: before scoring,
   read the judged `primary_link`s from `web/data/archive` (it is committed to
   main, so the pipeline step can read it without the gh-pages checkout), skip
@@ -143,3 +143,24 @@ numbers from 1 and 2 and I will make that call.
 - *429 retries count against the budget.* In `llm.py`, each retry after a
   RateLimitError increments `calls_used`. Measure whether the free tier counts
   them; if not, stop counting them so the allowance is not burned on backoff.
+
+## Update 3: Orion's numbers and my decisions
+
+Orion measured: Gemini returned zero 429s (only GDELT did); the run stopped at 105
+of 110 calls because the code's own allowance binds (440 a day over runs left),
+while the real daily limit is 500. The batch endpoint is not on the free tier.
+Coverage alert landed and fired: 47 of 115 scored events were extractive (41%).
+
+My decisions, pushed (316 tests pass):
+1. **Reuse judged stories.** `run.py::load_known_judged` reads model-judged events
+   from the last 24 hours in `web/data/archive`; `run_pipeline` carries them over
+   (report key `reused_judged`) instead of judging them again, freeing calls for
+   unjudged stories. Tested end to end with zero model calls on the reuse path.
+2. **Daily budget 440 to 470**, a 30 call margin under the real 500. Not higher: the
+   figure is reported, not guaranteed, and retries count.
+3. **Capacity beyond that:** Groq once the key is added; gemini-3.8-flash and
+   gemini-3.5-flash are small extra buckets already probed. OpenRouter free models
+   (50 requests a day, no card) are acceptable as a third overflow only if still
+   short after the next three runs. Orion: report `reused_judged`, `scored_llm`,
+   `scored_extractive` and `llm_calls` for the next three runs so we can tell.
+4. **Worker redeployed** (version 3319a1f5) with the retry cap and ntfy shape.
