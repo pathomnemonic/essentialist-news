@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import urllib.request
 import os
 import sys
 from datetime import datetime, timedelta, timezone
@@ -396,6 +397,73 @@ def select_candidates(eligible, feed_domain, limit, floor):
     return [c for c in eligible if c.id in chosen]
 
 
+def coverage_alert_message(report: dict) -> str | None:
+    """The coverage alert (fleet brief, 2026-12-04): when more than a
+    quarter of a run's scored events carry the extractive fallback's
+    deterministic guess instead of a model's judgment, the run can be
+    green while most of its scoring is made up. Returns the alert text
+    when the share is breached, else None. Pure: no I/O, no scoring
+    change."""
+    llm = report.get("scored_llm", 0)
+    extractive = report.get("scored_extractive", 0)
+    total = llm + extractive
+    if total <= 0:
+        return None
+    share = extractive / total
+    if share <= config.COVERAGE_ALERT_THRESHOLD:
+        return None
+    return (
+        f"Coverage alert: {extractive} of {total} scored events "
+        f"({share:.0%}) used the extractive fallback, over the "
+        f"{config.COVERAGE_ALERT_THRESHOLD:.0%} threshold. Most of this "
+        "run's scores are deterministic guesses, not model judgments."
+    )
+
+
+def _post_alert_webhook(hook: str, title: str, message: str) -> None:
+    """One POST down the scheduler legs' alert route. ntfy hosts get a
+    plain-text body with a Title header (an ntfy server renders a JSON
+    body as raw text); other hosts get the JSON {text, content} body
+    the existing senders use."""
+    if "ntfy" in hook:
+        req = urllib.request.Request(
+            hook,
+            data=message.encode("utf-8"),
+            headers={"Title": title, "Content-Type": "text/plain; charset=utf-8"},
+            method="POST",
+        )
+    else:
+        req = urllib.request.Request(
+            hook,
+            data=json.dumps({"text": message, "content": message}).encode("utf-8"),
+            headers={"Content-Type": "application/json"},
+            method="POST",
+        )
+    with urllib.request.urlopen(req, timeout=10):
+        pass
+
+
+def _emit_coverage_alert(message: str) -> None:
+    """Send a coverage alert down every route a run has: the workflow
+    annotation and step summary (the account steps' existing route),
+    plus ALERT_WEBHOOK when configured. Never raises: an alert must
+    not fail the run it describes."""
+    print(f"::warning title=Extractive coverage::{message}")
+    summary = os.environ.get("GITHUB_STEP_SUMMARY")
+    if summary:
+        try:
+            with open(summary, "a", encoding="utf-8") as fh:
+                fh.write(f"### Coverage alert\n{message}\n")
+        except OSError:
+            pass
+    hook = os.environ.get("ALERT_WEBHOOK", "").strip()
+    if hook:
+        try:
+            _post_alert_webhook(hook, "Essentialist coverage alert", message)
+        except Exception:
+            pass  # best effort only, like every other alert in the fleet
+
+
 def run_pipeline(
     *,
     feeds: list[Feed],
@@ -585,6 +653,10 @@ def run_pipeline(
 
     report["scored_llm"] = n_llm
     report["scored_extractive"] = n_extractive
+    coverage = coverage_alert_message(report)
+    if coverage is not None:
+        report["coverage_alert"] = coverage
+        _emit_coverage_alert(coverage)
     report["queued_pending"] = n_pending
     # Held under the language ruling: the loop's own backstop count
     # plus whatever the fallback services held before the loop could
