@@ -1,24 +1,19 @@
 {
  "id": "16d7b36a2b9cde26",
- "headline": "AWS and Anthropic introduce on-premises Claude deployment while model restrictions draw developer scrutiny",
- "consensus_summary": "Amazon Web Services and Anthropic announced that enterprises and governments can run Claude models within AWS environments on-premises, while reports highlight Anthropic's deliberate constraints on model capabilities and developer workflows.",
- "summary_long": "Amazon Web Services and Anthropic have announced that enterprise and government customers can now deploy Anthropic's Claude models on-premises within isolated AWS environments. Concurrently, reports and developer accounts have surfaced regarding Anthropic's intentional restrictions on certain model capabilities and hidden behavioral guardrails during training and inference. While enterprise customers gain secure deployment options, the debate over closed frontier models and the transparency of software guardrails continues to draw scrutiny from the developer community.",
- "simple_summary": "Amazon and Anthropic are now letting big companies run the Claude AI on their own private computer servers. At the same time, developers are raising concerns that Anthropic secretly limits what the AI can do behind the scenes.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets focus on enterprise deployment features while others emphasize developer complaints regarding hidden model limitations."
-  }
- ],
+ "headline": "Anthropic underscores the need for open source AI",
+ "consensus_summary": "Anthropic\u2019s Claude and other LLMs sometimes feel magical in what they enable us to do.",
+ "summary_long": "Anthropic\u2019s Claude and other LLMs sometimes feel magical in what they enable us to do. Unfortunately, Anthropic may be determined to constrain that magic to whatever suits its founders\u2019 politics and preferences, as former Anthropic engineers (and others) are reporting. When Anthropic launched Claude Fable 5 in June, it deliberately made the model worse at some frontier AI development tasks.",
+ "simple_summary": "Anthropic\u2019s Claude and other LLMs sometimes feel magical in what they enable us to do.",
+ "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 5,
  "outlet_count": 5,

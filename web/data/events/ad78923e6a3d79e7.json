@@ -1,19 +1,19 @@
 {
  "id": "ad78923e6a3d79e7",
- "headline": "AWS Generalizes Context Graph Service to Address AI Agent Data Reliability",
- "consensus_summary": "Amazon Web Services has launched AWS Context into general availability, providing organizations with a shared graph mapping data, terms, and rules for AI agents to query. The service connects to existing data repositories and integrates with multiple agent frameworks, inheriting user permissions and tracing answers to source documents. Early deployments at firms including BBVA and 3M reported significant accuracy improvements in specialized query tasks, while AWS bundled storage for eligible first-party databases at no additional charge.",
- "summary_long": "Amazon Web Services has made AWS Context generally available, introducing a shared context graph designed to help enterprise AI agents navigate internal data, terminology, and business rules without relying solely on hand-written prompts or limited context windows. The service maps data where it currently resides, creating a searchable graph accessible via Model Context Protocol (MCP) tools for frameworks such as Amazon Bedrock AgentCore, Claude Code, and third-party catalogs like Snowflake and Databricks. Retrieved results inherit the caller's AWS Identity and Access Management permissions and trace back to verified source documents. Early enterprise testers, including financial and industrial firms, reported substantial gains in task accuracy after adopting the structured graphs. AWS is also offering free storage for graphs tied to eligible first-party database and analytics services, while previewing ontologies and planning code-focused context features for the upcoming year.",
- "simple_summary": "Amazon has released a new tool that helps artificial intelligence agents find and understand company data more accurately. Instead of guessing, the AI checks a shared map of company terms and rules to give correct answers. Companies testing the system reported that their AI made fewer mistakes when using this organized map.",
+ "headline": "AWS Context Goes Generally Available with Free Shared Graphs for Business Agents",
+ "consensus_summary": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization\u2019s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills.",
+ "summary_long": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization\u2019s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills. According to AWS, creating and storing those graphs for eligible first-party database and analytics services carries no additional charge. The service connects to data and documents where they already live.",
+ "simple_summary": "AWS has made AWS Context generally available, a service that builds a shared context graph of how an organization\u2019s data, terms, and rules relate so agents can query that map instead of relying only on hand-written prompts and skills.",
  "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.5,
- "composite": 4.2,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -94,9 +94,9 @@
  "score_history": [
   {
    "at": "2026-12-02T18:14:00+00:00",
-   "scale": 4.0,
-   "permanence": 4.5,
-   "composite": 4.2
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-02T18:14:00+00:00"
