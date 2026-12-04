@@ -1,0 +1,94 @@
+{
+ "id": "16d7b36a2b9cde26",
+ "headline": "AWS and Anthropic introduce on-premises Claude deployment while model restrictions draw developer scrutiny",
+ "consensus_summary": "Amazon Web Services and Anthropic announced that enterprises and governments can run Claude models within AWS environments on-premises, while reports highlight Anthropic's deliberate constraints on model capabilities and developer workflows.",
+ "summary_long": "Amazon Web Services and Anthropic have announced that enterprise and government customers can now deploy Anthropic's Claude models on-premises within isolated AWS environments. Concurrently, reports and developer accounts have surfaced regarding Anthropic's intentional restrictions on certain model capabilities and hidden behavioral guardrails during training and inference. While enterprise customers gain secure deployment options, the debate over closed frontier models and the transparency of software guardrails continues to draw scrutiny from the developer community.",
+ "simple_summary": "Amazon and Anthropic are now letting big companies run the Claude AI on their own private computer servers. At the same time, developers are raising concerns that Anthropic secretly limits what the AI can do behind the scenes.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focus on enterprise deployment features while others emphasize developer complaints regarding hidden model limitations."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 5.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 5,
+ "news_source_count": 5,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "InfoWorld",
+  "The New Stack",
+  "The Register",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Gemini-bekommt-Computer-Use-auf-dem-Mac-Claude-eine-Apple-Watch-App-11539875.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Gemini-App steuert Mac, Claude kommt auf die Apple Watch",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4254187/anthropic-underscores-the-need-for-open-source-ai.html",
+   "title": "Anthropic underscores the need for open source AI",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch",
+   "title": "Anthropic just released the first Claude app for Apple Watch",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/claude-aws-on-prem",
+   "title": "Anthropic\u2019s Claude goes on-prem for the first time, locked in an AWS cage",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+   "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.infoworld.com/article/4254187/anthropic-underscores-the-need-for-open-source-ai.html",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T09:00:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-01T09:00:00+00:00"
+}

@@ -16,6 +16,10 @@ def _http(code, reason="Unauthorized"):
 def test_guarded_main_turns_401_into_loud_noop(capsys, tmp_path, monkeypatch):
     summary = tmp_path / "summary.md"
     monkeypatch.setenv("GITHUB_STEP_SUMMARY", str(summary))
+    # Isolate the skip ledger: without this, _record_skip writes into the
+    # job's real ledger at $RUNNER_TEMP and the end of run account_gate
+    # fails the production run on this test's simulated skip.
+    monkeypatch.setenv("ACCOUNT_STEP_LEDGER", str(tmp_path / "skips.txt"))
 
     def boom(argv):
         raise _http(401)
@@ -27,7 +31,11 @@ def test_guarded_main_turns_401_into_loud_noop(capsys, tmp_path, monkeypatch):
     assert "Personal RSS feeds skipped" in summary.read_text()
 
 
-def test_guarded_main_covers_network_failure(capsys):
+def test_guarded_main_covers_network_failure(capsys, tmp_path, monkeypatch):
+    # Same ledger isolation as the 401 test above: this simulated skip
+    # must land in a throwaway ledger, never the job's real one.
+    monkeypatch.setenv("ACCOUNT_STEP_LEDGER", str(tmp_path / "skips.txt"))
+
     def boom(argv):
         raise urllib.error.URLError("temporary failure in name resolution")
 

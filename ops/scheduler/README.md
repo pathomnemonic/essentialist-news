@@ -31,7 +31,10 @@ one tick is lost, the next tick 3 hours later still lands inside the limit.
 
 Each tick also checks the **last successful run**. If it is older than 7 hours,
 it sends an alert to `ALERT_WEBHOOK`. This catches the case dispatch cannot fix:
-the pipeline running but failing.
+the pipeline running but failing. When the webhook points at an ntfy server the
+alert goes out in ntfy's own shape (from the Worker, a plain-text post with a
+Title header; from the pg_cron leg, ntfy JSON publishing), since ntfy renders a
+generic JSON body as raw text.
 
 A run can now be red because an account step (RSS, digest or push) was
 skipped after the news had already published; the pipeline's last step,

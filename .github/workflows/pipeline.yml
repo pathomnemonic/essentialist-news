@@ -90,6 +90,7 @@ jobs:
           # Free tier keys, created by the owner; see BUILD-LOG.md.
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          ALERT_WEBHOOK: ${{ secrets.ALERT_WEBHOOK }}
         run: python -m pipeline.run --${{ inputs.mode || 'live' }} --out output/site
 
       - name: Check out the published site branch
