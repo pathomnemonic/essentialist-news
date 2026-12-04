@@ -48,3 +48,28 @@ def test_extractive_copy_never_sets_the_score_when_a_judged_copy_exists():
     (m,) = merge_same_story([a, b])
     assert m["summary_kind"] == "llm" and m["composite"] == 6.5
     assert same_story_score(a, b) > 0.45
+
+
+HZ1 = "Several oil tankers were damaged by naval mines in the Strait of Hormuz as regional conflict continues."
+HZ2 = "Naval mines exploded under multiple tankers in the Strait of Hormuz amid regional conflict."
+
+
+def test_same_day_rewording_merges_when_three_names_are_shared():
+    a = ev("a", "Naval Mines Explode Multiple Tankers in the Strait of Hormuz Amid Regional Conflict", HZ1, 5.5, 6.0)
+    b = ev("b", "Multiple Tanker Explosions from Naval Mines Reported in Strait of Hormuz Amid Regional Conflict", HZ2, 6.0, 5.5)
+    assert len(merge_same_story([a, b])) == 1
+
+
+def test_one_shared_name_is_not_enough_to_merge():
+    a = ev("a", "US Congress passes major energy permitting reform bill",
+           "Congress passed a bill that speeds permits for energy and data center projects.", 7, 7)
+    b = ev("b", "US Congress passes legislation to compel broader disclosure of Epstein files",
+           "Congress passed legislation compelling the release of government files on Epstein.", 6, 6)
+    assert len(merge_same_story([a, b])) == 2
+
+
+def test_same_story_loose_bar_accepts_the_rewording():
+    from pipeline.dedupe import same_story
+    a = ev("a", "Naval Mines Explode Multiple Tankers in the Strait of Hormuz Amid Regional Conflict", HZ1, 5.5, 6.0)
+    b = ev("b", "Multiple Tanker Explosions from Naval Mines Reported in Strait of Hormuz Amid Regional Conflict", HZ2, 6.0, 5.5)
+    assert same_story(a, b, loose=True)

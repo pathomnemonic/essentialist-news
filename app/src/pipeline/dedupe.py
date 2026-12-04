@@ -14,6 +14,7 @@ the one remaining doubtful merge in a hand check of the groups.
 
 from __future__ import annotations
 
+import re
 from datetime import datetime
 from statistics import median
 
@@ -21,6 +22,15 @@ from .arcs import EventText, jaccard
 
 SAME_STORY_THRESHOLD = 0.45
 WINDOW_HOURS = 48
+# Same-day rewordings score a little under the main threshold (the Hormuz
+# tanker story at 0.44, three El Nino cards at 0.40 to 0.43). A pair within
+# a day merges at the looser bar only when the headlines also share three
+# capitalised names or numbers, which kept every distinct story apart in a
+# hand check of 23 same-day pairs scoring 0.34 to 0.45.
+SAME_DAY_HOURS = 24
+STRONG_SCORE = 0.6
+SAME_DAY_THRESHOLD = 0.33
+SAME_DAY_SHARED_NAMES = 3
 
 
 def same_story_score(a: dict, b: dict) -> float:
@@ -36,6 +46,39 @@ def same_story_score(a: dict, b: dict) -> float:
         # however alike their summaries read.
         return 0.0
     return 0.45 * ent + 0.35 * kw + 0.2
+
+
+# Headline verbs and wire words that start sentences, not names.
+_GENERIC = frozenset(
+    "passes announces reports releases confirms expands issues says warns approves "
+    "finds legislation proposes introduces hears signs launches faces new first".split()
+)
+
+
+def _names(headline: str) -> set[str]:
+    return {
+        w.lower()
+        for w in re.findall(r"[A-Z][\w'’\-]+|\d[\d,.%]*", headline)
+        if len(w) > 2 and w.lower() not in _GENERIC
+    }
+
+
+def same_story(a: dict, b: dict, loose: bool = True) -> bool:
+    gap = abs((_when(a) - _when(b)).total_seconds())
+    if gap > WINDOW_HOURS * 3600:
+        return False
+    score = same_story_score(a, b)
+    shared = len(_names(a["headline"]) & _names(b["headline"]))
+    if score >= SAME_STORY_THRESHOLD and (shared >= 2 or score >= STRONG_SCORE):
+        # One shared name ("Congress") plus a similar-looking summary joined
+        # a permitting bill to an Epstein disclosure act at 0.45. A weak
+        # match now needs two shared names.
+        return True
+    return loose and (
+        gap <= SAME_DAY_HOURS * 3600
+        and score >= SAME_DAY_THRESHOLD
+        and shared >= SAME_DAY_SHARED_NAMES
+    )
 
 
 def _when(e: dict) -> datetime:
@@ -91,11 +134,11 @@ def merge_same_story(events: list[dict]) -> list[dict]:
     ordered = sorted(events, key=_when)
     groups: list[list[dict]] = []
     for e in ordered:
+        # A copy joins a group when it matches the group's first card at either
+        # bar, or any member at the main bar (a chain of rewordings A~B, B~C).
+        # The looser same-day bar never chains, so it cannot snowball.
         for g in groups:
-            seed = g[0]
-            if abs((_when(e) - _when(seed)).total_seconds()) > WINDOW_HOURS * 3600:
-                continue
-            if same_story_score(seed, e) >= SAME_STORY_THRESHOLD:
+            if same_story(g[0], e) or any(same_story(m, e, loose=False) for m in g):
                 g.append(e)
                 break
         else:
