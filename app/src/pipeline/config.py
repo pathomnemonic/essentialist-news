@@ -137,12 +137,16 @@ LLM_CALLS_PER_DAY_BUDGET = 440
 # a pacing guard, not the quota itself.
 OVERFLOW_CALLS_PER_RUN_BUDGET = 50
 # Probed per run, one tiny request each; only models that answer
-# join the chain. The 2026-12-01 verification run probed
+# join the chain. gemini-3.1-flash-lite leads the list since
+# 2026-12-04: same published free tier as the primary model
+# (500 requests/day), never probed before that date. The
+# 2026-12-01 verification run probed
 # gemini-2.5-flash-lite and gemini-3.5-flash: both unreachable for
 # this project. The wider list costs four extra requests a day and
 # settles the remaining generations (3.8 Flash is reported at only
 # ~20 requests/day, but a bucket is a bucket).
 OVERFLOW_GEMINI_MODELS = [
+    "gemini-3.1-flash-lite",
     "gemini-2.5-flash-lite",
     "gemini-3.5-flash",
     "gemini-3.8-flash",
@@ -160,6 +164,16 @@ GROQ_MODEL = "openai/gpt-oss-120b"
 SINGLE_SOURCE_CEILING = 6.0       # composite cap for one-outlet events
 PRESCORE_CLAMP_MARGIN = 3.0       # composite may exceed pre-score by at most this
 DEFAULT_NOISE_FLOOR = 5.5
+
+# An event no model judged (extractive fallback) must never clear the
+# default bar: its scores are a deterministic guess, and silence beats a
+# made-up score (fleet brief 2026-12-04). One half step under the bar.
+EXTRACTIVE_SCORE_CEILING = DEFAULT_NOISE_FLOOR - 0.5
+
+# Coverage alert threshold (fleet brief 2026-12-04): when the extractive
+# share of a run's scored events exceeds this, the run alerts instead of
+# passing green on mostly guessed scores.
+COVERAGE_ALERT_THRESHOLD = 0.25
 # Widely discussed (owner ruling, 2026-12-02): a story below the
 # default bar can still be the thing everyone is talking about. It
 # earns a place at the end of the feed, never in the scored deck,
