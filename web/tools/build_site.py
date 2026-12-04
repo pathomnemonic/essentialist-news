@@ -304,7 +304,18 @@ def merge_run_into_days(days: dict, feed: dict, run_items_read: int, bar: float)
     for ev in day["events"]:
         by_key[ev.get("primary_link") or ev["id"]] = ev
     for ev in feed["events"]:
-        by_key[ev.get("primary_link") or ev["id"]] = ev
+        key = ev.get("primary_link") or ev["id"]
+        kept = by_key.get(key)
+        # A model's judgment is never overwritten by a later run's
+        # extractive fallback (a rate limited run would otherwise erase
+        # the day's real scores with a deterministic guess).
+        if (
+            kept is not None
+            and kept.get("summary_kind", "llm") == "llm"
+            and ev.get("summary_kind", "llm") == "extractive"
+        ):
+            continue
+        by_key[key] = ev
     merged = sorted(by_key.values(), key=lambda e: (e["event_date"], e["id"]))
     funnel = day.get("funnel") or {"items_read": 0, "bar": bar}
     funnel["items_read"] = int(funnel.get("items_read", 0)) + int(run_items_read)
@@ -332,6 +343,29 @@ def group_by_date(events):
     for ev in events:
         by_date.setdefault(ev["event_date"][:10], []).append(ev)
     return by_date
+
+
+def keep_judged(feed: dict, days: dict) -> int:
+    """Swap this run's extractive events for an earlier run's judged copy.
+
+    The pipeline re-scores every candidate each run. When a run is rate
+    limited it falls back to a deterministic guess for stories a model
+    already judged earlier (same primary_link), which would erase real
+    scores from the published feed, the glance and every alert. Returns
+    how many events were swapped.
+    """
+    judged = {}
+    for day in days.values():
+        for e in day.get("events", []):
+            if e.get("summary_kind", "llm") == "llm" and e.get("primary_link"):
+                judged[e["primary_link"]] = e
+    swapped = 0
+    for i, e in enumerate(feed.get("events", [])):
+        old = judged.get(e.get("primary_link"))
+        if old is not None and e.get("summary_kind") == "extractive":
+            feed["events"][i] = old
+            swapped += 1
+    return swapped
 
 
 def main():
@@ -368,6 +402,10 @@ def main():
     # workflow the base is a separate checkout, but loading first
     # keeps even a same directory base from being erased unread.
     base_days = load_base_days(args.archive_base) if args.archive_base else {}
+    if base_days and not feed.get("fixture"):
+        kept = keep_judged(feed, base_days)
+        if kept:
+            print(f"kept {kept} judged event(s) over this run's extractive fallback")
 
     data_dir = WEB / "data"
     archive_dir = data_dir / "archive"

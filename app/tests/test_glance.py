@@ -195,3 +195,35 @@ def test_live_feed_produces_a_valid_glance():
     g = build_site.glance_payload(feed, build_site.default_bar(), build_site.site_base())
     assert validate(g, SCHEMA) == []
     assert all(s["composite"] >= g["bar"] for s in g["stories"])
+
+
+def test_merge_keeps_judged_event_over_later_extractive():
+    judged = ev(1, 6.5, primary_link="https://x/1")
+    guess = ev(2, 5.0, primary_link="https://x/1", summary_kind="extractive")
+    first = {"generated_at": "2026-12-04T15:00:00+00:00", "events": [judged]}
+    second = {"generated_at": "2026-12-04T19:00:00+00:00", "events": [guess]}
+    days = build_site.merge_run_into_days({}, first, 10, 5.5)
+    days = build_site.merge_run_into_days(days, second, 10, 5.5)
+    (day,) = days.values()
+    assert [e["id"] for e in day["events"]] == ["e1"]
+
+
+def test_merge_still_lets_a_judged_event_replace_an_extractive_one():
+    guess = ev(1, 5.0, primary_link="https://x/1", summary_kind="extractive")
+    judged = ev(2, 6.5, primary_link="https://x/1")
+    days = build_site.merge_run_into_days(
+        {}, {"generated_at": "2026-12-04T15:00:00+00:00", "events": [guess]}, 1, 5.5)
+    days = build_site.merge_run_into_days(
+        days, {"generated_at": "2026-12-04T19:00:00+00:00", "events": [judged]}, 1, 5.5)
+    (day,) = days.values()
+    assert [e["id"] for e in day["events"]] == ["e2"]
+
+
+def test_keep_judged_swaps_extractive_for_earlier_judgment():
+    judged = ev(1, 6.5, primary_link="https://x/1")
+    other = ev(9, 5.0, primary_link="https://x/9", summary_kind="extractive")
+    guess = ev(2, 5.0, primary_link="https://x/1", summary_kind="extractive")
+    days = {"d": {"events": [judged]}}
+    feed = {"events": [guess, other]}
+    assert build_site.keep_judged(feed, days) == 1
+    assert [e["id"] for e in feed["events"]] == ["e1", "e9"]
