@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-04T06:00:00+00:00",
+ "edition": "a152cdbf5739",
+ "bar": 5.5,
+ "score_max": 10,
+ "quiet": false,
+ "stories": [
+  {
+   "id": "00000000000000d4",
+   "headline": "美联储宣布将基准利率下调四分之一个百分点并暗示明年可能进一步放松货币政策",
+   "short": "美联储宣布将基准利率下调四分之一个百分…",
+   "summary": "美联储周三宣布降息，市场随即上涨。",
+   "scale": 7.0,
+   "permanence": 6.5,
+   "composite": 6.8,
+   "domain": "macroeconomics",
+   "domain_label": "Macroeconomics",
+   "outlets": 4,
+   "reports": 4,
+   "differ": false,
+   "event_date": "2026-12-04T03:10:00+00:00"
+  },
+  {
+   "id": "00000000000000e5",
+   "headline": "أعلنت المنظمة انتهاء تفشي المرض في منطقة القرن الأفريقي بعد عامين من الجهود الصحية",
+   "short": "أعلنت المنظمة انتهاء تفشي المرض في…",
+   "summary": "",
+   "scale": 6.0,
+   "permanence": 6.8,
+   "composite": 6.4,
+   "domain": "science-medicine",
+   "domain_label": "Science & Medicine",
+   "outlets": 4,
+   "reports": 4,
+   "differ": false,
+   "event_date": "2026-12-04T03:10:00+00:00"
+  },
+  {
+   "id": "00000000000000f6",
+   "headline": "Scientists confirm the first direct detection of a primordial black hole passing through the inner solar system",
+   "short": "Scientists confirm the first direct…",
+   "summary": "Astronomers observed gravitational lensing consistent with a primordial black hole inside Jupiter's orbit.",
+   "scale": 6.0,
+   "permanence": 6.5,
+   "composite": 6.2,
+   "domain": "science-medicine",
+   "domain_label": "Science & Medicine",
+   "outlets": 4,
+   "reports": 4,
+   "differ": false,
+   "event_date": "2026-12-04T03:10:00+00:00"
+  }
+ ],
+ "story_url": "https://pathomnemonic.github.io/essentialist-news/index.html#story={id}",
+ "hints": {
+  "refresh_minutes": 60,
+  "stale_after_hours": 12,
+  "hide_after_hours": 36
+ }
+}

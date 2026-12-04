@@ -44,7 +44,9 @@ from .tags import regions_for, subtopics_for
 from .extract import fetch_and_extract
 from .feeds import FEEDS, Feed
 from .ingest import dedup_items, default_fetcher, fetch_feed, prefilter
+from .dedupe import merge_same_story
 from .llm import FakeProvider, GeminiProvider, GroqProvider, PendingQueue, ScoringService
+from . import rerank as plateau
 from .score import (
     apply_guards,
     deterministic_pre_score,
@@ -477,6 +479,8 @@ def run_pipeline(
     extra_items: list | None = None,
     extra_feed_domains: dict | None = None,
     extra_report: dict | None = None,
+    known_judged: dict | None = None,
+    rerank=None,
 ) -> dict:
     now = now or datetime.now(timezone.utc)
     arcs = arcs or []
@@ -545,6 +549,22 @@ def run_pipeline(
     # how many the per run limit actually took, so the Scoring
     # page can show both numbers and the gap between them.
     report["candidates_eligible"] = len(eligible)
+    # Stories a model already judged in the last day (same primary
+    # link) are carried over as they were instead of being judged a
+    # second time: it frees the call budget for stories nobody has
+    # judged yet, and a rate limited run can no longer replace a real
+    # judgment with a guess.
+    reused: list[dict] = []
+    if known_judged:
+        fresh = []
+        for c in eligible:
+            old_event = known_judged.get(c.representative.url)
+            if old_event is not None:
+                reused.append(old_event)
+            else:
+                fresh.append(c)
+        eligible = fresh
+    report["reused_judged"] = len(reused)
     candidates = select_candidates(
         eligible,
         feed_domain,
@@ -646,6 +666,12 @@ def run_pipeline(
                 arcs_by_id[arc["arc_id"]], record, result, records_by_id
             )
 
+    seen_ids = {e["id"] for e in events}
+    for old_event in reused:
+        if old_event["id"] not in seen_ids:
+            events.append(old_event)
+            seen_ids.add(old_event["id"])
+
     # Lifecycle statuses are recomputed for every known arc, including
     # arcs that gained nothing this run: silence moves them too.
     for arc in arcs:
@@ -674,6 +700,11 @@ def run_pipeline(
     if overflow_service is not None:
         report["llm_calls_overflow"] = overflow_service.calls_used
     report["events_published"] = len(events)
+    # The plateau pass (rerank.py): once a day, on the last run, under its
+    # own call cap. It is given the final merged events and returns them
+    # with the crowded middle band spread out; its report rides along.
+    if rerank is not None:
+        events, report["plateau_pass"] = rerank(events)
     report["story_arcs"] = len(arcs)
     # The distribution flag ARCHITECTURE §3 rule 2 promises: a run whose
     # scores run wildly hotter than the rubric base rate is named in the
@@ -681,7 +712,13 @@ def run_pipeline(
     note = distribution_note([e["composite"] for e in events])
     report["score_distribution_note"] = note
 
-    events.sort(key=lambda e: (-e["composite"], e["event_date"]))
+    before_merge = len(events)
+    events = merge_same_story(events)
+    report["merged_duplicates"] = before_merge - len(events)
+    report["events_published"] = len(events)
+    # Ties on composite break by how many outlets carried the story (the
+    # score plateau puts many stories at exactly 5.0), then by date.
+    events.sort(key=lambda e: (-e["composite"], -int(e.get("outlet_count") or 0), e["event_date"]))
     # Widely discussed is selected only now, on final composites:
     # arc absorption above can move a headline event's score, and
     # a story the absorption lifted over the bar must not appear.
@@ -846,7 +883,7 @@ def _daily_allowance(now: datetime) -> tuple[int, dict]:
     from zoneinfo import ZoneInfo
 
     today = now.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
-    ledger = {"date": today, "calls": 0, "runs": 0}
+    ledger = {"date": today, "calls": 0, "runs": 0, "reranked": False}
     try:
         saved = json.loads(BUDGET_STATE_FILE.read_text(encoding="utf-8"))
         if saved.get("date") == today:
@@ -854,6 +891,7 @@ def _daily_allowance(now: datetime) -> tuple[int, dict]:
                 "date": today,
                 "calls": int(saved.get("calls", 0)),
                 "runs": int(saved.get("runs", 0)),
+                "reranked": bool(saved.get("reranked", False)),
             }
     except (OSError, ValueError):
         pass
@@ -864,18 +902,52 @@ def _daily_allowance(now: datetime) -> tuple[int, dict]:
         remaining_budget,
         -(-remaining_budget // runs_left),  # ceil
     )
+    if runs_left == 1 and not ledger["reranked"]:
+        # The plateau pass's calls are held back from the last run's own
+        # allowance, so scoring cannot spend them first.
+        allowance = max(0, allowance - plateau.MAX_CALLS_PER_DAY)
     return allowance, ledger
 
 
-def _record_spend(ledger: dict, calls_used: int) -> None:
+def _record_spend(ledger: dict, calls_used: int, reranked: bool = False) -> None:
     ledger = {**ledger, "calls": ledger["calls"] + calls_used,
-              "runs": ledger["runs"] + 1}
+              "runs": ledger["runs"] + 1,
+              "reranked": bool(ledger.get("reranked")) or reranked}
     try:
         BUDGET_STATE_FILE.write_text(
             json.dumps(ledger, indent=1), encoding="utf-8"
         )
     except OSError:
         pass  # the ledger is a budgeting aid, never a reason to fail
+
+
+def load_known_judged(now: datetime, archive_dir: Path | None = None,
+                      max_age_hours: float = 24.0) -> dict:
+    """Model judged events from the published archive, keyed by primary link.
+
+    Only events whose own date is within max_age_hours are reused, so a
+    story that is still developing is judged again within a day.
+    """
+    archive_dir = archive_dir or (APP_DIR.parent / "web" / "data" / "archive")
+    out: dict = {}
+    if not archive_dir.is_dir():
+        return out
+    for path in sorted(archive_dir.glob("2*.json"))[-3:]:
+        try:
+            day = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        for e in day.get("events", []):
+            link = e.get("primary_link")
+            if not link or e.get("summary_kind", "llm") != "llm":
+                continue
+            try:
+                age = (now - datetime.fromisoformat(e["event_date"])).total_seconds() / 3600
+            except (KeyError, ValueError, TypeError):
+                continue
+            if 0 <= age <= max_age_hours:
+                out[link] = e
+    return out
 
 
 def run_live(out_dir: Path) -> dict:
@@ -929,6 +1001,21 @@ def run_live(out_dir: Path) -> dict:
         if overflow_service is not None
         else None
     )
+    # The plateau pass runs once a day, on the day's last run, with the
+    # calls its allowance held back. Its calls join the day's total.
+    pass_state = {"calls": 0, "ran": False}
+    last_run = RUNS_PER_DAY - ledger["runs"] <= 1 and not ledger["reranked"]
+
+    def plateau_pass(events: list[dict]):
+        left = config.LLM_CALLS_PER_DAY_BUDGET - ledger["calls"] - wrapper.calls_used
+        cap = max(0, min(plateau.MAX_CALLS_PER_DAY, left))
+        out, rep = plateau.rerank_band(
+            events, providers, max_calls=cap,
+            at=datetime.now(timezone.utc).isoformat(),
+        )
+        pass_state["calls"], pass_state["ran"] = rep["calls"], rep["calls"] > 0
+        return out, rep
+
     report = run_pipeline(
         feeds=FEEDS,
         fetcher=default_fetcher,
@@ -936,8 +1023,10 @@ def run_live(out_dir: Path) -> dict:
         service=wrapper,
         overflow_service=overflow_wrapper,
         out_dir=Path(out_dir),
+        rerank=plateau_pass if last_run else None,
         extra_items=gdelt_items,
         extra_feed_domains=gdelt_domains,
+        known_judged=load_known_judged(datetime.now(timezone.utc)),
         extra_report={
             "gdelt_items": len(gdelt_items),
             "gdelt_queries_failed": gdelt_failed,
@@ -956,7 +1045,7 @@ def run_live(out_dir: Path) -> dict:
             ),
         },
     )
-    _record_spend(ledger, wrapper.calls_used)
+    _record_spend(ledger, wrapper.calls_used + pass_state["calls"], pass_state["ran"])
     return report
 
 

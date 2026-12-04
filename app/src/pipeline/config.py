@@ -130,7 +130,7 @@ DIFFER_TYPES = ["fact", "framing", "interpretation", "forecast"]
 # tier allowance with margin, because the reported figure is not
 # guaranteed and retries count against it too.
 LLM_CALLS_PER_RUN_BUDGET = 115
-LLM_CALLS_PER_DAY_BUDGET = 440
+LLM_CALLS_PER_DAY_BUDGET = 470
 # Overflow phase budgets: a separate, smaller request budget for the
 # overflow chain (second Gemini model bucket, then Groq). Groq's own
 # binding limit is tokens (200k/day), not requests, so this budget is

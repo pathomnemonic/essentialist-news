@@ -113,6 +113,7 @@ class DigestEvent:
     composite: float
     domains: list[str]
     event_date: datetime
+    outlet_count: int = 0
 
 
 def qualifying_events(
@@ -130,7 +131,7 @@ def qualifying_events(
         if prefs.domains and not (set(event.domains) & set(prefs.domains)):
             continue
         out.append(event)
-    return sorted(out, key=lambda e: (-e.composite, e.event_date))
+    return sorted(out, key=lambda e: (-e.composite, -e.outlet_count, e.event_date))
 
 
 def period_events(
@@ -166,7 +167,7 @@ def closest_events(
         event for event in period_events(events, prefs, since)
         if event.composite < prefs.noise_floor
     ]
-    below.sort(key=lambda e: (-e.composite, e.event_date))
+    below.sort(key=lambda e: (-e.composite, -e.outlet_count, e.event_date))
     return below[:limit]
 
 

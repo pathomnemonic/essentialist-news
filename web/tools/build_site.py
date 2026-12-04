@@ -46,7 +46,9 @@ from this feed alone, grouped by event date, exactly as before.
 """
 import argparse
 import json
+import hashlib
 import re
+import unicodedata
 import shutil
 import sys
 from datetime import datetime
@@ -64,6 +66,187 @@ def default_bar() -> float:
     config = (APP / "src" / "pipeline" / "config.py").read_text()
     m = re.search(r"^DEFAULT_NOISE_FLOOR\s*=\s*([0-9.]+)", config, re.M)
     return float(m.group(1)) if m else 5.5
+
+
+GLANCE_MAX = 3
+GLANCE_SHORT_WIDTH = 40     # display columns: about two wrist lines
+GLANCE_SUMMARY_CHARS = 160  # one plain sentence for the detail screen
+_ABBREV = re.compile(
+    r"(?:\b[A-Z]|\b(?:Mr|Mrs|Ms|Dr|St|No|Inc|Ltd|Co|Corp|vs|etc|Jr|Sr))\.$")
+_TRAILING_STOP = re.compile(
+    r"\s+(?:a|an|the|of|in|on|at|to|for|and|or|but|as|by|with|from|than|that)$",
+    re.I)
+
+
+def site_base() -> str:
+    """The published site's base URL, read from the pipeline's email
+    template (SITE_BASE) so there is one place that names it."""
+    src = (APP / "src" / "pipeline" / "email_template.py").read_text()
+    m = re.search(r'^SITE_BASE\s*=\s*"([^"]+)"', src, re.M)
+    return m.group(1) if m else ""
+
+
+def display_width(text: str) -> int:
+    """Columns the text takes on a watch face: East Asian wide and
+    fullwidth characters count 2, combining marks 0, the rest 1."""
+    width = 0
+    for ch in text:
+        if unicodedata.combining(ch):
+            continue
+        width += 2 if unicodedata.east_asian_width(ch) in ("W", "F") else 1
+    return width
+
+
+def _fit(text: str, limit: int) -> str:
+    """The longest prefix of text within limit columns."""
+    out, width = [], 0
+    for ch in text:
+        w = display_width(ch)
+        if width + w > limit:
+            break
+        out.append(ch)
+        width += w
+    return "".join(out)
+
+
+def short_headline(headline: str, limit: int = GLANCE_SHORT_WIDTH) -> str:
+    """A wrist sized headline: whole if it fits, else cut at the last
+    clause boundary that leaves a meaningful phrase, else at a word,
+    never mid word and never ending on a dangling connective. A cut
+    ends with an ellipsis. This is the deterministic fallback; an
+    AI written watch headline would read better (see watch/SPEC.md)."""
+    text = " ".join((headline or "").split())
+    if display_width(text) <= limit:
+        return text
+    floor = max(12, limit // 2)
+    best = None
+    for sep in (": ", " \u2013 ", " \u2014 ", " - ", "; ", ", ",
+                " as ", " after ", " while ", " amid ", " over ", " with ",
+                " but ", " and ", " to "):
+        i = text.rfind(sep, 0, len(text))
+        while i != -1:
+            left = text[:i].rstrip()
+            left = _TRAILING_STOP.sub("", left)
+            if floor <= display_width(left) <= limit:
+                if best is None or len(left) > len(best):
+                    best = left
+                break
+            i = text.rfind(sep, 0, i)
+    if best:
+        return best
+    room = limit - 1  # one column for the ellipsis
+    cut = _fit(text, room)
+    if " " in cut and len(cut) < len(text) and text[len(cut)] != " ":
+        cut = cut[: cut.rfind(" ")]
+    cut = cut.rstrip(" ,;:-\u2013\u2014")
+    while _TRAILING_STOP.search(cut):
+        cut = _TRAILING_STOP.sub("", cut)
+    return cut + "\u2026"
+
+
+def first_sentence(text: str | None, limit: int = GLANCE_SUMMARY_CHARS) -> str:
+    """The first sentence of a summary, at most limit characters. A
+    sentence that does not fit is cut at a word and ends with an
+    ellipsis."""
+    text = " ".join((text or "").split())
+    if not text:
+        return ""
+    end = len(text)
+    for m in re.finditer(r"[.!?][\"\u201d\u2019)]*\s+(?=[A-Z\"\u201c])", text):
+        if _ABBREV.search(text[: m.start() + 1]):
+            continue
+        end = m.start() + 1
+        break
+    sentence = text[:end].strip()
+    if len(sentence) <= limit:
+        return sentence
+    cut = sentence[: limit - 1]
+    cut = cut[: cut.rfind(" ")] if " " in cut else cut
+    return cut.rstrip(" ,;:-") + "\u2026"
+
+
+def domain_slug(label: str | None) -> str | None:
+    """'AI & Technology' -> 'ai-technology' (the web's --dom-* names)."""
+    if not label:
+        return None
+    return re.sub(r"[^a-z0-9]+", "-", label.lower().replace("&", " ")).strip("-")
+
+
+def glance_payload(feed: dict, bar: float, base: str = "") -> dict:
+    """The watch glance: a tiny, fixed shape for wrist surfaces.
+
+    A watch tile or complication should not parse the whole feed or
+    re-implement the bar, so the pipeline publishes the answer: the
+    few stories (at most GLANCE_MAX) that clear the default bar,
+    strongest first, each already shortened for a wrist. Silence is a
+    valid output: when nothing clears the bar, `stories` is empty and
+    `quiet` is true, and the wrist shows that and nothing else. This
+    file is generic (the default bar); a signed in reader's own bar
+    lives in their account. Contract: watch/glance.schema.json.
+    """
+    events = [
+        e for e in feed.get("events", [])
+        if float(e.get("composite") or 0) >= bar
+    ]
+    events.sort(
+        key=lambda e: (float(e.get("composite") or 0),
+                       int(e.get("outlet_count") or 0),
+                       e.get("event_date") or ""),
+        reverse=True,
+    )
+    stories = []
+    for e in events[:GLANCE_MAX]:
+        label = (e.get("domains") or [None])[0]
+        outlets = e.get("outlet_count", e.get("source_count"))
+        stories.append({
+            "id": str(e["id"]),
+            "headline": " ".join((e.get("headline") or "").split()),
+            # An AI written watch headline (event field watch_headline)
+            # wins when the pipeline provides one and it fits the face;
+            # otherwise the deterministic cut stands in.
+            "short": (
+                " ".join(e["watch_headline"].split())
+                if display_width(" ".join((e.get("watch_headline") or "").split()))
+                   in range(1, GLANCE_SHORT_WIDTH + 1)
+                else short_headline(e.get("headline") or "")
+            ),
+            # Only an AI written summary is shown on a wrist. An
+            # extractive one is the lead of a source page (often site
+            # boilerplate), so it is withheld and the field is empty.
+            "summary": first_sentence(
+                e.get("simple_summary") or e.get("consensus_summary")
+            ) if e.get("summary_kind") == "llm" else "",
+            "scale": e.get("scale"),
+            "permanence": e.get("permanence"),
+            "composite": e.get("composite"),
+            "domain": domain_slug(label),
+            "domain_label": label,
+            "outlets": outlets,
+            "reports": e.get("lineage_count"),
+            "differ": bool(e.get("sources_differ")),
+            "event_date": e.get("event_date"),
+        })
+    edition = hashlib.sha1(
+        "|".join(f"{s['id']}:{s['composite']}" for s in stories).encode()
+    ).hexdigest()[:12]
+    payload = {
+        "schema": 1,
+        "generated_at": feed.get("generated_at"),
+        "edition": edition,
+        "bar": bar,
+        "score_max": 10,
+        "quiet": not stories,
+        "stories": stories,
+        "story_url": base + "index.html#story={id}" if base else None,
+        "hints": {
+            "refresh_minutes": 60,
+            "stale_after_hours": 12,
+            "hide_after_hours": 36,
+        },
+    }
+    if feed.get("fixture"):
+        payload["fixture"] = True
+    return payload
 
 
 def phoenix_date(iso_ts: str) -> str:
@@ -122,7 +305,18 @@ def merge_run_into_days(days: dict, feed: dict, run_items_read: int, bar: float)
     for ev in day["events"]:
         by_key[ev.get("primary_link") or ev["id"]] = ev
     for ev in feed["events"]:
-        by_key[ev.get("primary_link") or ev["id"]] = ev
+        key = ev.get("primary_link") or ev["id"]
+        kept = by_key.get(key)
+        # A model's judgment is never overwritten by a later run's
+        # extractive fallback (a rate limited run would otherwise erase
+        # the day's real scores with a deterministic guess).
+        if (
+            kept is not None
+            and kept.get("summary_kind", "llm") == "llm"
+            and ev.get("summary_kind", "llm") == "extractive"
+        ):
+            continue
+        by_key[key] = ev
     merged = sorted(by_key.values(), key=lambda e: (e["event_date"], e["id"]))
     funnel = day.get("funnel") or {"items_read": 0, "bar": bar}
     funnel["items_read"] = int(funnel.get("items_read", 0)) + int(run_items_read)
@@ -150,6 +344,29 @@ def group_by_date(events):
     for ev in events:
         by_date.setdefault(ev["event_date"][:10], []).append(ev)
     return by_date
+
+
+def keep_judged(feed: dict, days: dict) -> int:
+    """Swap this run's extractive events for an earlier run's judged copy.
+
+    The pipeline re-scores every candidate each run. When a run is rate
+    limited it falls back to a deterministic guess for stories a model
+    already judged earlier (same primary_link), which would erase real
+    scores from the published feed, the glance and every alert. Returns
+    how many events were swapped.
+    """
+    judged = {}
+    for day in days.values():
+        for e in day.get("events", []):
+            if e.get("summary_kind", "llm") == "llm" and e.get("primary_link"):
+                judged[e["primary_link"]] = e
+    swapped = 0
+    for i, e in enumerate(feed.get("events", [])):
+        old = judged.get(e.get("primary_link"))
+        if old is not None and e.get("summary_kind") == "extractive":
+            feed["events"][i] = old
+            swapped += 1
+    return swapped
 
 
 def main():
@@ -186,6 +403,10 @@ def main():
     # workflow the base is a separate checkout, but loading first
     # keeps even a same directory base from being erased unread.
     base_days = load_base_days(args.archive_base) if args.archive_base else {}
+    if base_days and not feed.get("fixture"):
+        kept = keep_judged(feed, base_days)
+        if kept:
+            print(f"kept {kept} judged event(s) over this run's extractive fallback")
 
     data_dir = WEB / "data"
     archive_dir = data_dir / "archive"
@@ -195,6 +416,9 @@ def main():
 
     (data_dir / "feed.json").write_text(
         json.dumps(feed, indent=1, ensure_ascii=False) + "\n")
+    (data_dir / "glance.json").write_text(
+        json.dumps(glance_payload(feed, default_bar(), site_base()),
+                   indent=1, ensure_ascii=False) + "\n")
 
     stats_source = source.parent / "stats.json"
     stats_target = data_dir / "stats.json"
@@ -272,9 +496,20 @@ def main():
         "name": name,
         "short_name": short,
         "description": "Only the news that matters, scored for significance.",
+        "id": ".",
+        "lang": "en",
         "start_url": ".",
         "scope": ".",
         "display": "standalone",
+        "orientation": "portrait",
+        "categories": ["news"],
+        "shortcuts": [
+            {"name": "Saved", "short_name": "Saved",
+             "description": "Stories you kept for later",
+             "url": "saved.html"},
+            {"name": "Digest", "short_name": "Digest",
+             "description": "Your digest settings", "url": "digest.html"},
+        ],
         "background_color": "#edf3fa",
         "theme_color": "#0b1e3f",
         "icons": [

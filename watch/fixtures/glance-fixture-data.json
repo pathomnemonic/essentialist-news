@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-04T06:00:00+00:00",
+ "edition": "c1296f9ccba4",
+ "bar": 5.5,
+ "score_max": 10,
+ "quiet": false,
+ "stories": [
+  {
+   "id": "00000000000000a1",
+   "headline": "Central banks coordinate emergency rate cut as credit markets seize",
+   "short": "Central banks coordinate emergency rate…",
+   "summary": "Five central banks cut rates together on Thursday after credit markets froze.",
+   "scale": 8.5,
+   "permanence": 7.5,
+   "composite": 8.1,
+   "domain": "macroeconomics",
+   "domain_label": "Macroeconomics",
+   "outlets": 11,
+   "reports": 6,
+   "differ": true,
+   "event_date": "2026-12-04T03:10:00+00:00"
+  },
+  {
+   "id": "00000000000000b2",
+   "headline": "WHO declares end to the two-year cholera outbreak across the Horn of Africa",
+   "short": "WHO declares end to the two-year…",
+   "summary": "",
+   "scale": 6.5,
+   "permanence": 7.0,
+   "composite": 6.9,
+   "domain": "science-medicine",
+   "domain_label": "Science & Medicine",
+   "outlets": 5,
+   "reports": 3,
+   "differ": false,
+   "event_date": "2026-12-04T01:40:00+00:00"
+  },
+  {
+   "id": "00000000000000c3",
+   "headline": "Landmark ruling bars governments from compelling decryption of personal devices",
+   "short": "Landmark ruling bars governments…",
+   "summary": "A high court ruled that forcing people to unlock their devices violates the right against self-incrimination.",
+   "scale": 6.0,
+   "permanence": 6.5,
+   "composite": 6.1,
+   "domain": "policy-law",
+   "domain_label": "Policy & Law",
+   "outlets": 7,
+   "reports": 4,
+   "differ": false,
+   "event_date": "2026-12-03T21:20:00+00:00"
+  }
+ ],
+ "story_url": "https://pathomnemonic.github.io/essentialist-news/index.html#story={id}",
+ "hints": {
+  "refresh_minutes": 60,
+  "stale_after_hours": 12,
+  "hide_after_hours": 36
+ },
+ "fixture": true
+}

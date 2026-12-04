@@ -13,6 +13,7 @@ The live site currently shows fixture data: invented stories that demonstrate th
 - `app/` The pipeline. Python. Ingest, clustering, scoring, arc tracking, digest, plus its tests, its fixtures, and `schema.sql` for its database schema.
 - `web/` The reader. Plain HTML, CSS, and vanilla JavaScript, built as a static progressive web app. `web/tools/build_site.py` assembles the site data and the manifest.
 - `ARCHITECTURE.md` The decision record: how the system is shaped and why.
+- `watch-companion-2026-12-04.md` The watch companion decision, the `glance.json` contract, and the fleet's work packages.
 - `VISION.md` The standing product gate. What this app is, and what it will not become.
 
 ## Run it locally
