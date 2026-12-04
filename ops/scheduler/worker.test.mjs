@@ -49,3 +49,20 @@ test("failure streak: retries up to maxRetries, then backs off to the normal gap
   // a success in between resets the streak
   assert.equal(decide([f(1.5), run(3), f(5), f(7), f(9)], now, cfg).dispatch, true);
 });
+
+test("tick alerts an ntfy webhook in ntfy's own shape", async () => {
+  const calls = [];
+  globalThis.fetch = async (url, init = {}) => {
+    calls.push([String(url), init]);
+    if (String(url).includes("/runs")) return new Response(JSON.stringify({ workflow_runs: [run(9)] }), { status: 200 });
+    if (String(url).includes("/dispatches")) return new Response(null, { status: 204 });
+    return new Response("ok", { status: 200 });
+  };
+  await tick({ GITHUB_TOKEN: "t", ALERT_WEBHOOK: "https://ntfy.sh/some-topic" }, now);
+  const alertCall = calls.find(([u]) => u === "https://ntfy.sh/some-topic");
+  assert.ok(alertCall, "alert sent to the ntfy topic URL");
+  const [, init] = alertCall;
+  assert.equal(typeof init.body, "string");
+  assert.match(init.body, /no successful pipeline run/);
+  assert.equal(init.headers.Title, "Essentialist scheduler");
+});
