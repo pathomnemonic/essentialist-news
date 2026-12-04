@@ -409,6 +409,7 @@ def run_pipeline(
     extra_items: list | None = None,
     extra_feed_domains: dict | None = None,
     extra_report: dict | None = None,
+    known_judged: dict | None = None,
 ) -> dict:
     now = now or datetime.now(timezone.utc)
     arcs = arcs or []
@@ -477,6 +478,22 @@ def run_pipeline(
     # how many the per run limit actually took, so the Scoring
     # page can show both numbers and the gap between them.
     report["candidates_eligible"] = len(eligible)
+    # Stories a model already judged in the last day (same primary
+    # link) are carried over as they were instead of being judged a
+    # second time: it frees the call budget for stories nobody has
+    # judged yet, and a rate limited run can no longer replace a real
+    # judgment with a guess.
+    reused: list[dict] = []
+    if known_judged:
+        fresh = []
+        for c in eligible:
+            old_event = known_judged.get(c.representative.url)
+            if old_event is not None:
+                reused.append(old_event)
+            else:
+                fresh.append(c)
+        eligible = fresh
+    report["reused_judged"] = len(reused)
     candidates = select_candidates(
         eligible,
         feed_domain,
@@ -577,6 +594,12 @@ def run_pipeline(
             _absorb_into_arc(
                 arcs_by_id[arc["arc_id"]], record, result, records_by_id
             )
+
+    seen_ids = {e["id"] for e in events}
+    for old_event in reused:
+        if old_event["id"] not in seen_ids:
+            events.append(old_event)
+            seen_ids.add(old_event["id"])
 
     # Lifecycle statuses are recomputed for every known arc, including
     # arcs that gained nothing this run: silence moves them too.
@@ -806,6 +829,35 @@ def _record_spend(ledger: dict, calls_used: int) -> None:
         pass  # the ledger is a budgeting aid, never a reason to fail
 
 
+def load_known_judged(now: datetime, archive_dir: Path | None = None,
+                      max_age_hours: float = 24.0) -> dict:
+    """Model judged events from the published archive, keyed by primary link.
+
+    Only events whose own date is within max_age_hours are reused, so a
+    story that is still developing is judged again within a day.
+    """
+    archive_dir = archive_dir or (APP_DIR.parent / "web" / "data" / "archive")
+    out: dict = {}
+    if not archive_dir.is_dir():
+        return out
+    for path in sorted(archive_dir.glob("2*.json"))[-3:]:
+        try:
+            day = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        for e in day.get("events", []):
+            link = e.get("primary_link")
+            if not link or e.get("summary_kind", "llm") != "llm":
+                continue
+            try:
+                age = (now - datetime.fromisoformat(e["event_date"])).total_seconds() / 3600
+            except (KeyError, ValueError, TypeError):
+                continue
+            if 0 <= age <= max_age_hours:
+                out[link] = e
+    return out
+
+
 def run_live(out_dir: Path) -> dict:
     providers = []
     if os.environ.get("GEMINI_API_KEY"):
@@ -866,6 +918,7 @@ def run_live(out_dir: Path) -> dict:
         out_dir=Path(out_dir),
         extra_items=gdelt_items,
         extra_feed_domains=gdelt_domains,
+        known_judged=load_known_judged(datetime.now(timezone.utc)),
         extra_report={
             "gdelt_items": len(gdelt_items),
             "gdelt_queries_failed": gdelt_failed,
