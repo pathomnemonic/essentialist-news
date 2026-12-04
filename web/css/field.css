@@ -1,0 +1,47 @@
+/* The field view (2026-12-04). Loaded only on the home page; it styles nothing
+ * unless the reader chose Home view "Field", because every selector belongs to
+ * the field's own markup. Colors come from the scheme variables, so every
+ * scheme and both modes work unchanged. */
+.field-view { max-width: 34rem; margin: 0 auto; padding: 0 0.25rem 1rem; }
+.field-kick { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 700; margin: 0.4rem 0 0; }
+.field-title { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; font-size: 1.9rem; letter-spacing: -0.015em; line-height: 1.15; margin: 0.3rem 0 0.3rem; }
+.field-sub { color: var(--muted); margin: 0 0 0.8rem; line-height: 1.45; }
+.field-wrap { position: relative; margin: 0.4rem 0.9rem 2rem 1.4rem; padding: 0.4rem; border-radius: 26px; background: color-mix(in srgb, var(--surface) 80%, transparent); border: 1px solid color-mix(in srgb, var(--border) 70%, transparent); }
+.field-svg { display: block; width: 100%; height: auto; touch-action: none; }
+.field-grid { stroke: var(--border); stroke-width: 0.6; opacity: 0.55; }
+.field-bar { stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 5; opacity: 0.9; }
+.field-axis { fill: var(--muted); font-size: 10px; letter-spacing: 0.04em; }
+.field-dot-faint { fill: var(--muted); opacity: 0.28; }
+.field-hit { cursor: pointer; }
+.field-grip { position: absolute; z-index: 2; min-width: 3.6rem; height: 2.75rem; padding: 0 0.7rem; display: grid; place-items: center; background: var(--accent); color: var(--bg); font-weight: 800; font-size: 0.9rem; border-radius: 999px; box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 22%, transparent), 0 4px 12px rgba(0, 0, 0, 0.35); cursor: grab; touch-action: none; user-select: none; }
+.field-grip:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.field-grip-scale { left: -1.2rem; transform: translateY(-50%); }
+.field-grip-perm { bottom: -1.6rem; transform: translateX(-50%); }
+.field-chips { display: flex; gap: 0.5rem; flex-wrap: wrap; margin: 0 0 0.9rem; }
+.field-reel { --reel-accent: var(--accent); position: relative; padding: 1rem 1.15rem 0.7rem; border-radius: 26px; background: var(--surface); border: 1px solid color-mix(in srgb, var(--reel-accent) 40%, var(--border)); box-shadow: 0 14px 34px -12px rgba(0, 0, 0, 0.45); }
+.field-reel-tag { display: inline-block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; padding: 0.2rem 0.65rem; border-radius: 999px; background: color-mix(in srgb, var(--reel-accent) 16%, transparent); color: var(--reel-accent); }
+.field-reel-headline { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-weight: 600; font-size: 1.28rem; line-height: 1.25; margin: 0.55rem 0 0.4rem; text-wrap: balance; }
+.field-reel-meta { color: var(--muted); font-size: 0.82rem; margin: 0 0 0.5rem; }
+.field-reel-foot { display: flex; align-items: center; gap: 0.4rem; }
+.field-step, .field-open, .field-lower { min-height: 44px; min-width: 44px; border-radius: 999px; border: 1px solid var(--border); background: transparent; color: var(--ink); font: inherit; cursor: pointer; }
+.field-step { font-size: 1.4rem; }
+.field-open, .field-lower { padding: 0 1.1rem; border-color: var(--accent); color: var(--accent-strong, var(--accent)); font-weight: 650; }
+.field-open { margin-left: auto; }
+.field-pager { display: flex; gap: 5px; align-items: center; flex: 1; justify-content: center; }
+.field-pager i { width: 6px; height: 6px; border-radius: 50%; background: var(--border); display: block; }
+.field-pager i.on { width: 18px; border-radius: 999px; background: var(--accent); }
+.field-quiet { text-align: center; margin: 1rem 0; }
+.field-quiet-line { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-size: 1.4rem; margin: 0 0 0.7rem; }
+.field-sheet { position: fixed; inset: 0; z-index: 60; background: color-mix(in srgb, var(--bg) 70%, transparent); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); display: flex; flex-direction: column; justify-content: flex-end; }
+.field-sheet-body { max-height: 88vh; overflow: auto; padding: 0.8rem 0.8rem calc(1rem + env(safe-area-inset-bottom)); }
+.field-sheet-close { align-self: center; min-height: 44px; padding: 0 1.4rem; margin: 0.5rem 0; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--ink); font: inherit; cursor: pointer; }
+.field-coach { position: fixed; inset: 0; z-index: 80; background: rgba(5, 13, 31, 0.62); display: flex; flex-direction: column; justify-content: flex-end; padding: 1rem 1rem calc(6.5rem + env(safe-area-inset-bottom)); }
+.field-coach-card { background: var(--surface); color: var(--ink); border: 1px solid var(--border); border-radius: 28px; padding: 1.2rem 1.25rem 1rem; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5); max-width: 32rem; width: 100%; margin: 0 auto; }
+.field-coach-title { font-family: "Iowan Old Style", Palatino, Georgia, serif; font-size: 1.35rem; margin: 0 0 0.4rem; font-weight: 600; }
+.field-coach-body { margin: 0 0 0.9rem; line-height: 1.5; color: var(--muted); }
+.field-coach-nav { display: flex; align-items: center; gap: 0.6rem; }
+.field-coach-skip { min-height: 44px; padding: 0 0.6rem; background: none; border: 0; color: var(--muted); font: inherit; cursor: pointer; }
+.field-coach-next { min-height: 44px; padding: 0 1.4rem; border-radius: 999px; border: 0; background: var(--accent); color: var(--bg); font: inherit; font-weight: 700; cursor: pointer; }
+.field-coach-target { position: relative; z-index: 90; box-shadow: 0 0 0 3px var(--accent), 0 0 0 9999px rgba(5, 13, 31, 0.0); border-radius: 26px; }
+.field-grip.field-coach-target { border-radius: 999px; }
+@media (prefers-reduced-motion: reduce) { .field-reel, .field-grip { transition: none; } }

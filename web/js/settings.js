@@ -389,6 +389,67 @@
     });
   }
 
+  // Home view (2026-12-04): Cards (the deck, the default) or Field.
+  var HOME_OPTIONS = [
+    { id: "deck", name: "Cards" },
+    { id: "field", name: "Field" }
+  ];
+
+  function renderHomeView() {
+    var host = el("home-view-list");
+    if (!host) return;
+    var current = "deck";
+    try {
+      current = localStorage.getItem(cfg.HOME_VIEW_KEY || "home_view") === "field" ? "field" : "deck";
+    } catch (e) { /* default */ }
+    host.textContent = "";
+    HOME_OPTIONS.forEach(function (option) {
+      var button = document.createElement("button");
+      button.type = "button";
+      button.className = "scheme-option" + (option.id === current ? " is-selected" : "");
+      button.setAttribute("role", "radio");
+      button.setAttribute("aria-checked", option.id === current ? "true" : "false");
+      button.appendChild(document.createTextNode(option.name));
+      button.addEventListener("click", function () {
+        try { localStorage.setItem(cfg.HOME_VIEW_KEY || "home_view", option.id); } catch (e) { /* ignore */ }
+        var note = el("home-view-note");
+        if (note) note.textContent = "Home view: " + option.name + ".";
+        renderHomeView();
+      });
+      host.appendChild(button);
+    });
+    var bars = el("field-bars");
+    if (bars) bars.hidden = current !== "field";
+    if (current !== "field") return;
+    var saved = { scale: 5.5, permanence: 5.5 };
+    try {
+      var raw = JSON.parse(localStorage.getItem(cfg.FIELD_BARS_KEY || "field_bars") || "null");
+      if (raw) { saved.scale = +raw.scale || 5.5; saved.permanence = +raw.permanence || 5.5; }
+    } catch (e) { /* defaults */ }
+    [["field-bar-scale", "scale"], ["field-bar-perm", "permanence"]].forEach(function (pair) {
+      var input = el(pair[0]);
+      var out = el(pair[0] + "-out");
+      if (!input || input.getAttribute("data-wired")) return;
+      input.setAttribute("data-wired", "1");
+      input.value = String(saved[pair[1]]);
+      if (out) out.textContent = Number(input.value).toFixed(1);
+      input.addEventListener("input", function () {
+        saved[pair[1]] = parseFloat(input.value);
+        if (out) out.textContent = saved[pair[1]].toFixed(1);
+        try { localStorage.setItem(cfg.FIELD_BARS_KEY || "field_bars", JSON.stringify(saved)); } catch (e) { /* ignore */ }
+      });
+    });
+    var replay = el("field-tour-replay");
+    if (replay && !replay.getAttribute("data-wired")) {
+      replay.setAttribute("data-wired", "1");
+      replay.addEventListener("click", function () {
+        try { localStorage.removeItem(cfg.FIELD_COACH_KEY || "field_coach_seen"); } catch (e) { /* ignore */ }
+        var note = el("home-view-note");
+        if (note) note.textContent = "The tour will play the next time you open the field.";
+      });
+    }
+  }
+
   var UI_OPTIONS = [
     { id: "refreshed", name: "Refreshed" },
     { id: "classic", name: "Classic" }
@@ -956,6 +1017,7 @@
     initExport();
     renderSchemes();
     renderUiLooks();
+    renderHomeView();
     renderModes();
     if (window.MutationObserver) {
       new MutationObserver(function () { renderSchemes(); renderModes(); })

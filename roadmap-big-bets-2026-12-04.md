@@ -22,3 +22,11 @@ Rules for the fleet: screenshots for every UI claim, no scoring changes without 
 - **Tutorial:** three-step coach, shown once, replayable from Settings.
 - **Arcs:** wait for about 14 days of history, as agreed.
 - **Archive:** hidden behind `ARCHIVE_MIN_DAYS` (14) until it looks full; `?all` previews it.
+
+## Built 2026-12-04: field view, two bars, headline reel, coach (opt-in)
+
+Settings, Home view: **Cards** (default, unchanged) or **Field**. Field is `web/js/field.js` (+ `field-coach.js`, `css/field.css`), hooked in `app.js` `render()` behind one condition; nothing runs unless the reader chose Field. Two bars (Scale, Permanence, default 5.5 each, stored in `field_bars`), two big grips with keyboard arrows, the same bars as Settings sliders, the "A few / A handful / Plenty" chips, a caption reel that cycles every 6.5 s (off under reduced motion, paused while the reader acts), swipe to browse, Read opens the full card in a sheet, a quiet-day state, and a three step coach (replay in Settings). Screenshots: `design/mockups/live/`.
+
+Rollback: Settings, Home view, Cards; or delete the hook in `render()`.
+
+Known: at 5.5 and 5.5 the live feed currently clears about 1 story (the calibration pass has not run yet). The chips and "Lower my bars" cover it meanwhile.

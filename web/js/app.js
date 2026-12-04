@@ -2145,6 +2145,68 @@
     // changes, the page does not move.
   }
 
+  // The field view's pool: everything in the reader's window, domains and
+  // dismissals, at any score; the field's own two bars decide what clears.
+  var FIELD_SCOPE = { "24h": "Last 24 hours", "7d": "This week", "30d": "This month", all: "All time" };
+  function renderField(list, status, criteria) {
+    list.textContent = "";
+    status.textContent = "";
+    var scope = Object.assign({}, criteria, { floorOverride: 0 });
+    var pool = F.filterEvents(state.events, scope).filter(function (ev) {
+      return dismissedIds.indexOf(ev.id) === -1;
+    });
+    if (window.EssentialistAccount) {
+      pool = window.EssentialistAccount.applyFeedFilters(pool);
+    }
+    window.FieldView.mount(list, {
+      pool: pool,
+      scopeLabel: FIELD_SCOPE[state.timeframe] || "",
+      onOpen: openFieldStory,
+    });
+    if (window.FieldCoach && !window.FieldCoach.seen()) {
+      setTimeout(function () { window.FieldCoach.start(); }, 400);
+    }
+  }
+
+  // A story opened from the field: the full card in a sheet over the field.
+  function openFieldStory(ev) {
+    var old = document.querySelector(".field-sheet");
+    if (old) old.remove();
+    var sheet = document.createElement("div");
+    sheet.className = "field-sheet";
+    var body = document.createElement("div");
+    body.className = "field-sheet-body";
+    var arc = ev.story_arc_id ? state.arcs[ev.story_arc_id] : null;
+    var node = C.eventCard(ev, {
+      full: true,
+      onArcClick: openArc,
+      arcStatus: arc ? arc.status : null,
+      now: state.now,
+      read: isRead(ev.id),
+      simple: state.simpleMode,
+      biasIndex: state.biasIndex,
+      onSubjectClick: setSubject,
+      saved: isSaved(ev.id),
+      onSave: function (e) { flashSaveOutcome(node, toggleSave(e, node)); },
+      onShare: shareStoryLink,
+      onDismiss: function (e) { sheet.remove(); dismissStory(e); },
+    });
+    node.setAttribute("data-event-id", ev.id);
+    body.appendChild(node);
+    var close = document.createElement("button");
+    close.type = "button";
+    close.className = "field-sheet-close";
+    close.textContent = "Back to the field";
+    function done() { document.removeEventListener("keydown", onKey); sheet.remove(); }
+    function onKey(e) { if (e.key === "Escape") done(); }
+    close.addEventListener("click", done);
+    document.addEventListener("keydown", onKey);
+    sheet.appendChild(body);
+    sheet.appendChild(close);
+    document.body.appendChild(sheet);
+    close.focus();
+  }
+
   function render() {
     // A rebuild restarts every dwell: the card on screen after
     // the render arms its own timer (renderCardView, watchCards).
@@ -2161,6 +2223,14 @@
     renderSubjectBar();
     updateViewControl();
     var criteria = currentCriteria();
+    // The field view (2026-12-04): a second way to read, off by default.
+    // Home view "Field" (Settings) hands the feed to js/field.js; the
+    // deck, the list and every filter below are untouched when it is off.
+    if (window.FieldView && window.FieldView.homeView() === "field" && !state.subject && !state.poolView) {
+      renderField(list, status, criteria);
+      return;
+    }
+    if (window.FieldView) window.FieldView.unmount();
     // The reveal (iteration 13): the reader's saved bar never
     // moves. When they have asked to see one level below, the
     // view's floor steps down by whole score bands for this
