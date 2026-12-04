@@ -1,13 +1,13 @@
 {
  "id": "16d7b36a2b9cde26",
- "headline": "Anthropic releases Claude for Apple Watch and macOS alongside enterprise on-premises AWS integration",
- "consensus_summary": "Anthropic has expanded the availability of its Claude artificial intelligence assistant across multiple new platforms, launching dedicated applications for the Apple Watch and macOS while introducing an on-premises deployment option for enterprises and governments through Amazon Web Services.",
- "summary_long": "Anthropic has broadened the distribution ecosystem for its Claude artificial intelligence assistant by rolling out new native applications across personal and enterprise computing environments. The company released its first Apple Watch application through an update to the iPhone app, introduced a macOS tool featuring multi-step task execution and live previews, and partnered with Amazon Web Services to let enterprise and government customers run Claude models on-premises within isolated infrastructure. These hardware and deployment expansions occur alongside ongoing debates within the developer community regarding transparency in model training choices and behavioral guardrails.",
- "simple_summary": "Anthropic's Claude artificial intelligence assistant is now available as an app for the Apple Watch and Mac computers. Businesses and governments can also now run Claude directly on their own private computer servers using Amazon Web Services.",
+ "headline": "AWS and Anthropic introduce on-premises Claude deployment while model restrictions draw developer scrutiny",
+ "consensus_summary": "Amazon Web Services and Anthropic announced that enterprises and governments can run Claude models within AWS environments on-premises, while reports highlight Anthropic's deliberate constraints on model capabilities and developer workflows.",
+ "summary_long": "Amazon Web Services and Anthropic have announced that enterprise and government customers can now deploy Anthropic's Claude models on-premises within isolated AWS environments. Concurrently, reports and developer accounts have surfaced regarding Anthropic's intentional restrictions on certain model capabilities and hidden behavioral guardrails during training and inference. While enterprise customers gain secure deployment options, the debate over closed frontier models and the transparency of software guardrails continues to draw scrutiny from the developer community.",
+ "simple_summary": "Amazon and Anthropic are now letting big companies run the Claude AI on their own private computer servers. At the same time, developers are raising concerns that Anthropic secretly limits what the AI can do behind the scenes.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets focus on consumer device integration like the Apple Watch and Mac apps, while others emphasize enterprise security and on-premises deployment constraints."
+   "text": "Some outlets focus on enterprise deployment features while others emphasize developer complaints regarding hidden model limitations."
   }
  ],
  "scale": 5.0,
@@ -33,9 +33,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Artificial Intelligence"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
