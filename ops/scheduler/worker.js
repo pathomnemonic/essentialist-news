@@ -92,8 +92,18 @@ async function gh(env, path, init = {}) {
 async function alert(env, text) {
   console.error(text);
   if (!env.ALERT_WEBHOOK) return;
-  // ntfy.sh, Slack and Discord style endpoints all accept a plain POST;
-  // Slack and Discord want JSON, so send both common keys.
+  // ntfy servers render a JSON body as raw text, so when the webhook
+  // points at one, post the plain-text body ntfy expects, with the
+  // title in its header. Slack and Discord style endpoints want JSON,
+  // so they keep both common keys.
+  if (env.ALERT_WEBHOOK.includes("ntfy")) {
+    await fetch(env.ALERT_WEBHOOK, {
+      method: "POST",
+      headers: { Title: "Essentialist scheduler", "Content-Type": "text/plain; charset=utf-8" },
+      body: text,
+    }).catch((e) => console.error("alert delivery failed", e));
+    return;
+  }
   await fetch(env.ALERT_WEBHOOK, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
