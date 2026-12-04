@@ -1,48 +1,48 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-04T04:13:40.657157+00:00",
+ "generated_at": "2026-12-04T06:52:28.466869+00:00",
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 10480,
+   "raw_items": 10753,
    "events_published": 0,
    "above_bar": 0
   },
   {
    "domain": "Science & Medicine",
-   "raw_items": 3724,
-   "events_published": 1,
+   "raw_items": 3698,
+   "events_published": 0,
    "above_bar": 0
   },
   {
    "domain": "AI & Technology",
-   "raw_items": 4954,
-   "events_published": 3,
+   "raw_items": 4547,
+   "events_published": 2,
    "above_bar": 1
   },
   {
    "domain": "Macroeconomics",
-   "raw_items": 2397,
-   "events_published": 1,
+   "raw_items": 2396,
+   "events_published": 0,
    "above_bar": 0
   },
   {
    "domain": "Climate & Energy",
-   "raw_items": 1851,
-   "events_published": 14,
-   "above_bar": 1
+   "raw_items": 1866,
+   "events_published": 0,
+   "above_bar": 0
   },
   {
    "domain": "Policy & Law",
-   "raw_items": 2144,
-   "events_published": 2,
-   "above_bar": 0
+   "raw_items": 2169,
+   "events_published": 16,
+   "above_bar": 1
   }
  ],
  "totals": {
-  "raw_items": 26054,
-  "events_published": 19,
+  "raw_items": 25929,
+  "events_published": 18,
   "above_bar": 2
  },
  "score_bands": [
@@ -59,12 +59,12 @@
   {
    "min": 2.0,
    "max": 3.0,
-   "count": 0
+   "count": 1
   },
   {
    "min": 3.0,
    "max": 4.0,
-   "count": 5
+   "count": 0
   },
   {
    "min": 4.0,
@@ -74,12 +74,12 @@
   {
    "min": 5.0,
    "max": 6.0,
-   "count": 2
+   "count": 6
   },
   {
    "min": 6.0,
    "max": 7.0,
-   "count": 1
+   "count": 0
   },
   {
    "min": 7.0,
@@ -2381,12 +2381,12 @@
  ],
  "funnel": {
   "feeds_read": 456,
-  "items_read": 26054,
-  "items_after_dedup": 25511,
-  "events_grouped": 20236,
-  "candidates_eligible": 976,
+  "items_read": 25929,
+  "items_after_dedup": 25395,
+  "events_grouped": 20083,
+  "candidates_eligible": 962,
   "candidates_taken": 150,
-  "events_scored": 19,
-  "events_published": 19
+  "events_scored": 18,
+  "events_published": 18
  }
 }
