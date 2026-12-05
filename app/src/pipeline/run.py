@@ -704,7 +704,12 @@ def run_pipeline(
     # own call cap. It is given the final merged events and returns them
     # with the crowded middle band spread out; its report rides along.
     if rerank is not None:
-        events, report["plateau_pass"] = rerank(events)
+        # A fault in the pass must never cost the day's last publish: the
+        # events keep the scores they already have and the report says why.
+        try:
+            events, report["plateau_pass"] = rerank(events)
+        except Exception as exc:  # noqa: BLE001
+            report["plateau_pass"] = {"error": f"{type(exc).__name__}: {exc}"[:200], "calls": 0}
     report["story_arcs"] = len(arcs)
     # The distribution flag ARCHITECTURE §3 rule 2 promises: a run whose
     # scores run wildly hotter than the rubric base rate is named in the
