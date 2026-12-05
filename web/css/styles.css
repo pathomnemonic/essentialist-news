@@ -3276,3 +3276,12 @@ button.score-tile.ideas-num {
 .pool-heading { text-align: center; margin: 0 0 1rem; }
 .pool-heading .feed-group-label { margin-bottom: 0.4rem; }
 .pool-block { margin-top: 0.6rem; }
+
+/* The fullscreen button's soft recurring pulse (Dec 5): two slow breaths of
+ * accent glow, no movement, nothing else on the page changes. */
+@keyframes fs-pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(120, 170, 255, 0); }
+  50% { box-shadow: 0 0 0 7px rgba(120, 170, 255, 0.28); }
+}
+.fs-pulse { animation: fs-pulse-glow 1700ms ease-in-out 2; }
+@media (prefers-reduced-motion: reduce) { .fs-pulse { animation: none; } }

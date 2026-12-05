@@ -448,6 +448,48 @@
     });
     document.addEventListener("fullscreenchange", sync);
     sync();
+    startFsNudge(buttons);
+  }
+
+  // A soft, recurring pulse on the fullscreen button (Dec 5, owner ask):
+  // the one-time raindrop is easy to miss, so while a reader has never
+  // gone fullscreen the button breathes twice, about every 75 seconds,
+  // at most four times a visit. It stops for good once the reader taps
+  // the button or reaches fullscreen by any route; it never runs under
+  // reduced motion, in a hidden tab, or where the browser has no
+  // fullscreen to offer (so no pointing at a button that cannot work).
+  var FS_ENTERED_KEY = "fs_entered";
+  var FS_NUDGE_FIRST_MS = 15000;
+  var FS_NUDGE_EVERY_MS = 75000;
+  var FS_NUDGE_MAX = 4;
+
+  function startFsNudge(buttons) {
+    if (!document.documentElement.requestFullscreen) return;
+    if (fsStore(FS_ENTERED_KEY) === "1" || fsReducedMotion()) return;
+    var shown = 0;
+    var timer = null;
+    function retire() {
+      fsStoreSet(FS_ENTERED_KEY, "1");
+      if (timer) window.clearTimeout(timer);
+      timer = null;
+    }
+    buttons.forEach(function (b) { b.addEventListener("click", retire); });
+    document.addEventListener("fullscreenchange", function () {
+      if (document.fullscreenElement) retire();
+    });
+    function tick() {
+      if (fsStore(FS_ENTERED_KEY) === "1" || document.fullscreenElement) return;
+      if (!document.hidden) {
+        buttons.forEach(function (b) {
+          if (!b.offsetParent) return;
+          b.classList.add("fs-pulse");
+          window.setTimeout(function () { b.classList.remove("fs-pulse"); }, 3400);
+        });
+        shown += 1;
+      }
+      if (shown < FS_NUDGE_MAX) timer = window.setTimeout(tick, FS_NUDGE_EVERY_MS);
+    }
+    timer = window.setTimeout(tick, FS_NUDGE_FIRST_MS);
   }
 
   // --- The information sheet (iteration 23) ------------------------------
