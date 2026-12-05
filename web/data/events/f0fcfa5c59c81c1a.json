@@ -1,18 +1,26 @@
 {
  "id": "f0fcfa5c59c81c1a",
- "headline": "Sweeping permitting overhaul passes Senate, on to House",
- "consensus_summary": "From left, Sens.",
- "summary_long": "From left, Sens. Mike Lee, R-Utah., Shelley Moore Capito, R-W.Va., Martin Heinrich, D-N.M., and Sheldon Whitehouse, D-R.I., hold a news conference on the measure in the Capitol on Sept. 30.",
- "simple_summary": "From left, Sens.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
+ "headline": "US Senate passes major bipartisan energy permitting reform bill",
+ "consensus_summary": "The US Senate voted 62\u201333 to pass the Bipartisan American Affordability and Jobs Act, a major overhaul of federal permitting rules for energy infrastructure. The legislation aims to accelerate approval processes for both renewable energy projects, like wind and solar, and fossil fuel or mining operations. It grants new federal authority over interstate power transmission lines and modifies environmental review standards under several landmark federal laws. The measure now moves to the House of Representatives for consideration.",
+ "summary_long": "The US Senate has approved a sweeping bipartisan bill designed to speed up the federal permitting process for energy and infrastructure projects across the United States. Passing 62\u201333 with support from 31 Democrats, the bill modifies how reviews are conducted under key environmental statutes, including the National Environmental Policy Act and the Clean Water Act. It expands the Federal Energy Regulatory Commission's authority over interstate power transmission lines and includes measures to prevent data center expansions from shifting grid costs onto general ratepayers. Supporters argue the changes are essential to building the infrastructure required for the energy transition, while opposing progressive lawmakers, environmental groups, and Native American tribal organizations warn that it weakens environmental protections and sovereign rights. The bill now advances to the House of Representatives, where its final passage will depend on floor scheduling and lawmaker attendance after the recess.",
+ "simple_summary": "The US Senate voted to pass a bill that makes it faster and easier to build energy projects, including solar, wind, power lines, and oil drilling. The legislation aims to speed up government approvals and help build big power lines across states. It must now pass the House of Representatives before it can become law.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Canary Media highlights the conflict over tribal sovereignty and clean energy trade-offs, while Roll Call focuses on congressional mechanics, amendment stalemates, and House passage prospects."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 3.0,
  "composite": 4.5,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Policy & Law",
   "Climate & Energy"
  ],
  "source_count": 3,
@@ -27,7 +35,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,8 +81,8 @@
  "score_history": [
   {
    "at": "2026-11-19T22:27:55+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
+   "scale": 6.0,
+   "permanence": 3.0,
    "composite": 4.5
   }
  ],

@@ -1,19 +1,19 @@
 {
  "id": "1861bba74b3e9b66",
- "headline": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
- "consensus_summary": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won\u2019t make it to production.",
- "summary_long": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won\u2019t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it. The news lands 10 days after Musk cut AI4.5\u2019s RAM from 32GB to 24GB and said Tesla\u2019s next chip, AI5, is going to Optimus.",
- "simple_summary": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won\u2019t make it to production.",
+ "headline": "Tesla Reportedly Cancels AI4.5 Chip, Complicating Full Self-Driving Hardware Strategy",
+ "consensus_summary": "Tesla has canceled development of its AI4.5 self-driving computer chip due to memory bandwidth bottlenecks encountered after switching to low-power RAM, according to industry reports. The decision leaves Tesla vehicles on the current AI4 hardware for the foreseeable future, as the next-generation AI5 chip is currently prioritized for the Optimus humanoid robot rather than passenger cars. The shift creates additional uncertainty for approximately four million owners of older Hardware 3 (HW3) vehicles, which Chief Executive Elon Musk acknowledged contain hardware limitations that prevent unsupervised self-driving.",
+ "summary_long": "Tesla has canceled its planned AI4.5 computer chip after encountering memory bandwidth limitations during its development, according to reports citing internal sources. Designed as an incremental upgrade over the current AI4 board, AI4.5 aimed to reduce power consumption by transitioning to LPDDR5X memory, but the switch failed to deliver the required data throughput for autonomous driving algorithms. With the higher-performance AI5 chip primarily allocated to the Optimus robotics project and data centers, Tesla's automotive lineup will remain on AI4 hardware longer than anticipated.\n\nThe cancellation directly impacts Tesla's autonomous driving roadmap and existing customers. Musk acknowledged at Tesla's annual shareholder meeting that roughly four million vehicles equipped with older Hardware 3 (HW3) computers possess hardware flaws that restrict effective memory bandwidth, making unsupervised Full Self-Driving unachievable on those systems. While Tesla previously hinted at retrofitting HW3 vehicles with next-generation boards, the cancellation of AI4.5 leaves no immediate hardware upgrade path for older models, leading Musk to suggest offering discounted transfers of self-driving software to new vehicles instead.",
+ "simple_summary": "Tesla has canceled plans for a new computer chip meant to upgrade its cars' self-driving systems. The company will keep using its current computer chip in cars while sending its next powerful chip to its robot project instead. This leaves millions of older Tesla owners without a promised hardware upgrade for full self-driving.",
  "sources_differ": null,
- "scale": 5.0,
+ "scale": 4.0,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 4.5,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -27,7 +27,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -90,9 +92,9 @@
  "score_history": [
   {
    "at": "2026-12-03T16:10:26+00:00",
-   "scale": 5.0,
+   "scale": 4.0,
    "permanence": 5.0,
-   "composite": 5.0
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-03T16:10:26+00:00"
