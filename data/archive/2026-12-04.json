@@ -268,9 +268,7 @@
    "permanence": 4.5,
    "composite": 4.5,
    "pre_score": 4.6,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "extractive",
    "scored_by": "extractive",
    "domains": [
@@ -331,12 +329,6 @@
    "score_history": [
     {
      "at": "2026-11-19T22:27:55+00:00",
-     "scale": 4.5,
-     "permanence": 4.5,
-     "composite": 4.5
-    },
-    {
-     "at": "2026-12-04T21:14:40.353087+00:00",
      "scale": 4.5,
      "permanence": 4.5,
      "composite": 4.5
@@ -12734,14 +12726,14 @@
   },
   {
    "id": "a5fcc43bb214c128",
-   "headline": "Tests Find No Offsite Lead Contamination Following Iowa Military Munitions Detonation",
-   "consensus_summary": "Independent testing by University of Iowa scientists, corroborating initial findings by the U.S. Environmental Protection Agency, detected no airborne lead plume or offsite toxic contamination following the controlled detonation of approximately five tons of degraded munitions at an Army facility in southeastern Iowa. The open-air blast of lead azide had prompted regional alerts, precautionary sheltering, and legal challenges due to concerns over toxic dust spreading across downwind communities. While environmental groups and lawmakers have called for formal inquiries into why alternative disposal methods were not used, air and soil monitoring indicate the anticipated toxic dispersion did not occur.",
-   "summary_long": "Air and soil monitoring conducted by independent researchers at the University of Iowa found no evidence of an airborne lead plume or dangerous dust deposits downwind of a controlled military blast in southeastern Iowa. The findings confirmed earlier assessments by the Environmental Protection Agency. The U.S. Army had detonated roughly 9,600 pounds of unstable, degraded lead azide munitions after arguing that the aging explosives posed an imminent self-detonation risk as temperatures dropped. The plan triggered severe concern across nearby farming communities in Iowa and Illinois, including warnings for residents within 20 miles to remain indoors and a localized evacuation order. Although federal court challenges to halt the blast failed and several lawmakers have demanded an investigation into why non-thermal disposal options were dismissed, post-detonation data show that the feared toxic contamination did not reach surrounding areas.",
-   "simple_summary": "The military exploded a large stockpile of old explosives in Iowa, causing fears that poisonous lead dust would blow into nearby towns. Scientists tested the air and ground after the blast and found no signs of dangerous lead spreading off the site. While neighbors were relieved, some officials still want to know why the explosives had to be blown up outdoors.",
+   "headline": "Independent Tests Confirm Army Munitions Detonation in Iowa Spread No Toxic Lead Dust",
+   "consensus_summary": "Independent testing by University of Iowa researchers confirmed that the U.S. Army's controlled detonation of nearly 10,000 pounds of degraded lead azide explosives in southeastern Iowa did not produce toxic offsite lead contamination. The findings corroborate earlier assessments by the U.S. Environmental Protection Agency, reassuring local communities and regional officials who had expressed grave concerns about potential air and soil contamination.",
+   "summary_long": "Independent researchers from the University of Iowa reported that air and particle samples collected following the detonation of roughly 9,600 pounds of degraded lead azide at an Iowa military facility contained no elevated levels of lead offsite. The controlled explosion took place after military officials concluded the aging munitions posed an imminent risk of spontaneous detonation as temperatures dropped. Environmental groups and lawmakers had initially fought the plan in court and called for investigations, fearing a toxic plume could drift dozens of miles over residential neighborhoods and farmland. Federal emergency management authorities had advised nearby residents to stay indoors during the event. However, post-detonation testing by both state academic researchers and federal environmental regulators verified that no hazardous lead dust escaped the immediate facility grounds.",
+   "simple_summary": "The U.S. Army safely blew up thousands of pounds of old explosives at a plant in Iowa. Local residents were worried toxic lead dust would spread into the air, but tests by scientists showed the surrounding air and land remained clean and safe.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Earlier coverage highlighted the threat of widespread toxic fallout and community alarm, whereas subsequent reporting centered on testing that confirmed no offsite contamination occurred."
+     "text": "The New York Times emphasizes the preceding political controversy and legal challenges leading up to the blast, whereas Inside Climate News and The Guardian focus primarily on the scientific results showing no offsite contamination."
     }
    ],
    "scale": 2.0,
@@ -12768,7 +12760,6 @@
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Legislation",
     "Regulation"
    ],
    "single_source": false,
@@ -13838,16 +13829,11 @@
   },
   {
    "id": "f98548c88e183d74",
-   "headline": "OpenAI Expands Proactive Assistant Feature to Lower-Tier ChatGPT Subscribers and Enterprise Users",
-   "consensus_summary": "OpenAI has expanded access to its proactive assistant tool, known as dots, to ChatGPT Plus subscribers globally and enabled the feature by default across enterprise accounts. Previously restricted primarily to higher-cost tiers, the background assistant can monitor connected services, track prices, flag scheduling conflicts, and execute approved online tasks. The rollout includes integrations with third-party software like Salesforce and Apple CarPlay, alongside privacy controls permitting users to govern data access.",
-   "summary_long": "OpenAI announced a major expansion of its autonomous digital assistant feature, called dots, making it available to subscribers on the standard twenty-dollar monthly Plus plan and turning it on automatically for corporate Enterprise workspaces. First introduced in late 2024 for higher-tier users, the software operates in the background to handle tasks such as tracking budget discrepancies, monitoring price drops, finding sales leads, and drafting communications across connected services. Along with the broader tier availability, OpenAI introduced third-party workflow integrations, including partnerships with enterprise platforms like Salesforce and consumer services such as digital wallets for user-approved purchases. While the company positions the move as bringing proactive personal assistance to a mass audience, the deployment introduces new enterprise-wide data governance and privacy settings to oversee how autonomous agents interact with workplace tools.",
-   "simple_summary": "OpenAI is giving more users access to a smart helper called dots, which works quietly in the background. The tool can watch for lower prices, organize schedules, and help with work tasks. It is now included in standard paid accounts instead of being limited to expensive plans.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Consumer-focused outlets emphasized the significant drop in price required to access the tool, while enterprise coverage centered on organizational controls and default workplace enablement."
-    }
-   ],
+   "headline": "OpenAI Expands Access to Automated Personal Assistant Feature Across Paid ChatGPT Tiers",
+   "consensus_summary": "OpenAI has expanded access to its autonomous assistant feature, known as dots, making it available to ChatGPT Plus subscribers worldwide at twenty dollars per month and enabling it by default for Enterprise accounts. Previously restricted primarily to higher-cost tiers, the background assistant can monitor apps, manage recurring administrative tasks, and interact with external services. The rollout coincides with an expanded partnership with Salesforce to integrate marketing and sales workflows directly into ChatGPT.",
+   "summary_long": "OpenAI has made its proactive assistant tool, named dots, available to ChatGPT Plus subscribers globally and enabled it by default in Enterprise accounts, significantly lowering the cost barrier for users wanting autonomous AI task management. The capability was previously restricted to users on higher-tier plans costing around one hundred dollars monthly. Dots operate across connected services such as email, calendars, and enterprise platforms to track deadlines, monitor price changes, draft communications, and coordinate administrative workflows without requiring step-by-step user prompts. Alongside the tier expansion, OpenAI broadened an integration partnership with Salesforce to allow enterprise teams to connect customer relationship and sales pipeline data directly into automated ChatGPT workflows. Coverage highlights the aggressive push toward autonomous agentic software as major tech firms compete to shift generative AI from passive text chat toward proactive background automation.",
+   "simple_summary": "OpenAI is giving more paying users access to an automatic helper called dots, which was previously only available on very expensive plans. This tool works in the background to handle chores like checking emails, tracking prices, and managing calendars. It is now included in standard paid plans and enterprise accounts.",
+   "sources_differ": null,
    "scale": 4.0,
    "permanence": 3.5,
    "composite": 3.8,
@@ -34675,6 +34661,70 @@
    "event_date": "2026-12-04T04:30:00+00:00"
   },
   {
+   "id": "3902351f5ecbb5c5",
+   "headline": "New South Wales delays electric vehicle road-user charge",
+   "consensus_summary": "The government of New South Wales, Australia, has postponed the introduction of a planned road-user charge for electric vehicle owners by 12 months, pushing the potential implementation date to July 2028. This decision follows a 2023 High Court ruling that invalidated a similar tax in Victoria, citing constitutional limitations on state-level excise taxes. The delay is intended to allow for further public consultation and to provide the state government additional time to coordinate with the federal government on a potential national framework for road-user charging.",
+   "summary_long": "The government of New South Wales has officially delayed its proposed road-user charge for electric vehicles by one year, with a new potential start date of July 2028. This move is designed to provide the state with more time to evaluate recommendations from a recent parliamentary inquiry, which suggested restructuring the tax as a license fee based on vehicle weight and emissions rather than a flat per-kilometer rate. The delay also reflects ongoing uncertainty regarding the legality of state-level EV taxes following a 2023 High Court of Australia ruling that struck down a similar measure in Victoria on the grounds that only the federal government has the authority to impose such excises. State officials have indicated a preference for a national, harmonized scheme, though progress toward such an agreement remains slow. The postponement is expected to save motorists approximately $64 million in the first year of the originally planned rollout.",
+   "simple_summary": "The state of New South Wales in Australia is waiting another year before starting a new tax on electric car drivers. Officials want more time to talk to the public and work with the national government on a better plan. This delay comes after a court ruled that states might not have the legal power to charge these specific road taxes.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 1.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Climate & Energy"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 1,
+   "news_source_count": 4,
+   "news_lineage_count": 1,
+   "analysis_sources": [],
+   "item_count": 1,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Oceania"
+   ],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "camdencourier.com.au",
+    "hardenexpress.com.au",
+    "maitlandmercury.com.au",
+    "redlandcitybulletin.com.au"
+   ],
+   "links": [
+    {
+     "source": "maitlandmercury.com.au",
+     "url": "https://www.maitlandmercury.com.au/story/9403400/one-state-hits-the-brakes-on-electric-vehicle-road-tax",
+     "title": "One state hits the brakes on electric vehicle road tax",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.maitlandmercury.com.au/story/9403400/one-state-hits-the-brakes-on-electric-vehicle-road-tax",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T04:30:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-04T04:30:00+00:00"
+  },
+  {
    "id": "2d47261d7653aa1e",
    "headline": "Hong Kong Court Sentences Three Men to Life Imprisonment for Murder of Model Abby Choi",
    "consensus_summary": "A Hong Kong court has sentenced the former husband and former in-laws of model and influencer Abby Choi to life in prison following their convictions for her murder and the prevention of the lawful burial of her body. The trial concluded nearly four years after police discovered dismembered remains in a suburban home, following disputes over a luxury property.",
@@ -38568,6 +38618,246 @@
    "event_date": "2026-12-04T15:00:00+00:00"
   },
   {
+   "id": "1c16322bc09c3e2f",
+   "headline": "International Maritime Organization delays net-zero shipping framework until 2027",
+   "consensus_summary": "The International Maritime Organization (IMO) has postponed the finalization of its net-zero emissions framework for the global shipping industry until 2027. This decision marks the second delay for the regulatory package, which aims to establish a global pricing mechanism and fuel standards to decarbonize maritime transport. While member states cite the need for further negotiation on economic impacts, climate advocates and industry observers warn that the delay risks undermining the sector's ability to meet long-term climate targets.",
+   "summary_long": "The International Maritime Organization (IMO) has officially deferred the adoption of its comprehensive net-zero emissions framework to 2027. This regulatory package is intended to set global standards for shipping fuels and introduce a carbon pricing mechanism to incentivize the transition away from fossil fuels. The postponement follows intense negotiations among member states, many of whom remain divided over the potential economic burden on developing nations and the specific technical requirements for fuel transition. Industry analysts note that while the IMO has made progress in technical discussions, the lack of a finalized regulatory structure creates uncertainty for shipowners and investors planning long-term fleet renewals. Climate advocacy groups have criticized the move as a dilution of the organization's climate commitments, arguing that the delay pushes necessary action beyond the window required to align with international temperature goals.",
+   "simple_summary": "The global organization that regulates shipping has delayed its plan to reduce pollution from ships until 2027. This plan was supposed to set new rules for cleaner fuels and carbon costs. Because of this delay, it will take longer for the shipping industry to switch to environmentally friendly energy sources.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the 'real progress' made in technical negotiations, while others focus primarily on the risks posed by the delay."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 3.0,
+   "composite": 4.2,
+   "pre_score": 4.8,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Energy Intelligence",
+    "gCaptain",
+    "www.rivieramm.com"
+   ],
+   "links": [
+    {
+     "source": "gCaptain",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNME9GY3BCbmRneHVYcjdzN2ZVaVBKcWVrZG8wWkhZSHhEMWM5VHIyajgwSkdLZktYdUp3RVFvSm9wQ0tDYzNGeTlHNUVKVFJTY2paTDdHOFBaejNDMFlOZHh1LW5yRVJnSldVQXZtS1VCdXRQc0g5SGhlVU5acVppcE9jdk02eDRtUDVUd2JkcXAwZ1FlNTVDbzBsSTE5NzdSOC1tVkp0NVdpdmluTVc0LThR?oc=5",
+     "title": "IMO Pushes Global Shipping Emissions Deal Into 2027 as Net-Zero Framework Remains in Limbo",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "gCaptain",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUmp4aDIzWlFRYVdjaDRFcWhuR3dTZ3dxYklVZjNSbGtIYlZuX1FSYkh2LW9GaXZkZDhyTHdwZm4tQ0FkTThJYU1NM0hRYW00dUtYdk80U0tzcDlfd2ZMUlpRa0RqbWZ0Q25DcGNxR3VGal9ibUlycVgxRTFUMTlaSnhVZjZGRldmaW4yZkJKMDlreG1UTS15V3JNUjUyZFU?oc=5",
+     "title": "Climate Advocates Warn IMO Is Watering Down Landmark Shipping Emissions Deal",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Energy Intelligence",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvR1hWS01MNHZTRWFiZzctUThNVjlNVkhGRFhFM25Tay1ST0VKUUJScHp1MEd2akVITXc4akJHRGYySEIwckhiWEE0QzliSnVHLVFjWjBEVkZGQ0VMZENkT0RmcENVTTZJaERkV3ZaTWt5QQ?oc=5",
+     "title": "IMO Shipping Emissions Deal Faces Further Delay, Dilution",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "www.rivieramm.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORWE4MlRQRjctVE5SbGJWY25yOUdxdHdpV1JVM2ZGaGg2eW95dWtTbG54dVhlM2liaXVuajd2YjRrMVVXV005bkRSMWJRd2VVdTVnM0o1X254VmxaV0J6YnlYR1NtNDc1eGxjeGJSazFFdmNkeTlOX0tjazZrLVdydmdPLTNuNlpna3ZIZFoxd3hlRXJndWpoamI5UzI2V2NRSHZUbkFHa1pZTHBuWng1UmtvT2U4d3N5WHNrQU9QeU5RM3FaNmNQSWJOV1l3MGk1Ti1HZTZHNA?oc=5",
+     "title": "'Real progress' and 'increased risk': IMO postpones net-zero climate framework for a second time",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNME9GY3BCbmRneHVYcjdzN2ZVaVBKcWVrZG8wWkhZSHhEMWM5VHIyajgwSkdLZktYdUp3RVFvSm9wQ0tDYzNGeTlHNUVKVFJTY2paTDdHOFBaejNDMFlOZHh1LW5yRVJnSldVQXZtS1VCdXRQc0g5SGhlVU5acVppcE9jdk02eDRtUDVUd2JkcXAwZ1FlNTVDbzBsSTE5NzdSOC1tVkp0NVdpdmluTVc0LThR?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T17:07:36+00:00",
+     "scale": 5.5,
+     "permanence": 3.0,
+     "composite": 4.2
+    }
+   ],
+   "event_date": "2026-12-04T17:07:36+00:00"
+  },
+  {
+   "id": "2cbf3b0437e4adca",
+   "headline": "U.S. Vice President coordinates with Qatar and UAE on Iran diplomatic channels",
+   "consensus_summary": "Vice President JD Vance held meetings at the White House with senior officials from Qatar and the United Arab Emirates to discuss establishing and maintaining diplomatic communication channels with Iran. While these discussions aim to explore potential off-ramps to regional conflict, no formal negotiations are currently underway between the United States and Iran.",
+   "summary_long": "Vice President JD Vance met with high-ranking representatives from Qatar and the United Arab Emirates at the White House on Thursday to coordinate strategies regarding Iran. The primary objective of these discussions is to facilitate diplomatic communication channels that could serve as potential off-ramps to de-escalate regional tensions. Although these meetings indicate an active effort by the U.S. administration to maintain a line of contact, sources confirm that no substantive negotiations are currently taking place. The involvement of Qatar and the UAE is significant due to their roles as regional intermediaries who maintain diplomatic ties with both Washington and Tehran. This development follows previous, separate efforts by the Vice President to explore diplomatic avenues for managing the ongoing friction between the U.S. and Iran.",
+   "simple_summary": "The U.S. Vice President met with leaders from Qatar and the United Arab Emirates to talk about Iran. They are trying to set up ways to communicate to help prevent a larger war. No actual peace talks are happening right now, but they are keeping the lines of communication open.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Jerusalem Post emphasizes the meeting as a specific effort to find an 'off-ramp' to war, while other outlets frame it more broadly as coordination of diplomatic channels."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 5.1,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Axios",
+    "Iran International",
+    "The Jerusalem Post"
+   ],
+   "links": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+     "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-917145",
+     "title": "Vance meets Qatari, Emirati officials as US explores diplomatic off-ramps to war with Iran",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Iran International",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DcmdJclFESG1qcFdaNkdMaXB2NkJ3ZGhkUGduNnFKaW85Uk9iTllSUkEzWTdwTzMzajVVaWpKVTBqOGRFOS1rRnBBRTJzYTBXLUE?oc=5",
+     "title": "Vance meets UAE, Qatar officials to coordinate Iran diplomacy – Axios",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T18:30:04+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-04T18:30:04+00:00"
+  },
+  {
+   "id": "dde982891635a933",
+   "headline": "Golden Globes to Honor Sylvester Stallone with Cecil B. DeMille Award",
+   "consensus_summary": "The Golden Globe Awards announced that actor and filmmaker Sylvester Stallone will receive the Cecil B. DeMille Award in recognition of his lifetime contributions to the entertainment industry. Stallone, who won a Golden Globe in 2016 for his supporting role in \"Creed\" and was first nominated in 1977 for \"Rocky,\" will be presented with the honorary award during the organization's special \"Golden Eve\" television broadcast ahead of the 84th Golden Globes ceremony.",
+   "summary_long": "The Golden Globes organization has selected Sylvester Stallone as the next recipient of the Cecil B. DeMille Award, an honorary prize established in 1952 to acknowledge outstanding career achievements in film. Stallone will receive the trophy during \"Golden Eve,\" a dedicated primetime program held prior to the main 84th Golden Globe Awards broadcast. Stallone's career spans more than five decades, during which he wrote and starred in landmark franchises including \"Rocky\" and \"Rambo,\" directed and led \"The Expendables\" ensemble films, and more recently starred in the television drama \"Tulsa King.\" The announcement coincides with the 50th anniversary period of the original \"Rocky\" film.",
+   "simple_summary": "Sylvester Stallone will receive a special lifetime achievement award at the Golden Globes. The prize honors his long career starring in and writing famous movie series like Rocky and Rambo. He will accept the trophy during a special television show celebrating his work.",
+   "sources_differ": null,
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 3,
+   "news_source_count": 4,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "ABC Color",
+    "El Universal",
+    "Infobae",
+    "Ámbito"
+   ],
+   "links": [
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/espectaculos/sylvester-stallone-sera-reconocido-su-extensa-trayectoria-los-globos-oro-n6352717",
+     "title": "Sylvester Stallone será reconocido por su extensa trayectoria en los Globos de Oro",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "ABC Color",
+     "url": "https://www.abc.com.py/internacionales/2026/12/04/sylvester-stallone-sera-homenajeado-por-los-globos-de-oro-con-el-premio-cecil-b-demille",
+     "title": "Sylvester Stallone será homenajeado por los Globos de Oro con el premio Cecil B. DeMille",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Universal",
+     "url": "https://www.eluniversal.com.mx/espectaculos/sylvester-stallone-recibira-el-premio-cecil-b-demille-2027-los-globos-de-oro-reconoceran-su-trayectoria-en-el-cine",
+     "title": "Sylvester Stallone recibirá el premio Cecil B. DeMille 2027; los Globos de Oro reconocerán su trayectoria en el cine",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ambito.com/espectaculos/sylvester-stallone-sera-reconocido-su-extensa-trayectoria-los-globos-oro-n6352717",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T18:43:00+00:00",
+     "scale": 1.0,
+     "permanence": 1.0,
+     "composite": 1.0
+    }
+   ],
+   "event_date": "2026-12-04T18:43:00+00:00"
+  },
+  {
    "id": "be4b8ae6949bf1ab",
    "headline": "Washington State Supreme Court asked to review injunction on Initiative 638",
    "consensus_summary": "The Washington State Attorney General and proponents of Initiative 638 have petitioned the state Supreme Court to overturn a lower court's injunction that currently prevents the measure from taking effect. The initiative, which seeks to repeal the state's carbon cap-and-invest program, remains legally paused while the high court considers whether to accept the appeal.",
@@ -38659,11 +38949,12 @@
   "2026-12-04T14:17:10.546590+00:00",
   "2026-12-04T15:16:57.079836+00:00",
   "2026-12-04T20:54:57.700906+00:00",
-  "2026-12-05T00:14:49.176518+00:00"
+  "2026-12-05T00:14:49.176518+00:00",
+  "2026-12-05T03:15:28.306357+00:00"
  ],
  "funnel": {
-  "items_read": 156139,
-  "events_scored": 272,
+  "items_read": 181911,
+  "events_scored": 276,
   "above_bar": 31,
   "bar": 5.5
  }
