@@ -41,3 +41,12 @@ test("barsForCount picks the shared bar nearest the wanted count", () => {
   assert.equal(pick.count, 4);
   assert.deepEqual(V.barsForCount([], 5), { bar: 3, count: 0 });
 });
+
+test("More of the story drops sentences that restate the summary in new words", () => {
+  global.document = { createElement: () => ({}), addEventListener() {} };
+  require("../js/cards.js");
+  const preview = "Major technology companies, including Amazon, Google and Microsoft, joined U.S. national security agencies in issuing a joint statement urging organizations to accelerate their migration to post-quantum cryptography.";
+  const full = "Major technology companies, including Amazon, Google and Microsoft, have joined U.S. national security agencies in issuing an urgent call for organizations to accelerate their migration to post-quantum cryptography. The call follows private discoveries by AI labs about possible weaknesses.";
+  assert.equal(window.Cards.continuationText(preview, full), "The call follows private discoveries by AI labs about possible weaknesses.");
+  assert.equal(window.Cards.continuationText(preview, preview.replace("joined", "have joined")), "");
+});

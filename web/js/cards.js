@@ -694,20 +694,47 @@
     var f = norm(full);
     if (f.indexOf(p) === 0) return f.slice(p.length).trim();
     var sentences = f.match(/[^.!?]+[.!?]+["']?|\S[^.!?]*$/g) || [f];
-    var i = 0;
-    while (
-      i < sentences.length &&
-      p.indexOf(norm(sentences[i])) !== -1
-    ) {
-      i++;
-    }
-    return sentences
-      .slice(i)
+    // The model restates the preview in new words ("joined ... a joint
+    // statement" against "have joined ... an urgent call"), so an exact
+    // match is not enough: a sentence that mostly repeats a preview
+    // sentence's content words is a repeat too (2026-12-05).
+    var previewSentences = (p.match(/[^.!?]+[.!?]+["']?|\S[^.!?]*$/g) || [p]).map(contentWords);
+    var kept = sentences.filter(function (sent) {
+      var n = norm(sent);
+      if (p.indexOf(n) !== -1) return false;
+      var words = contentWords(n);
+      return !previewSentences.some(function (ps) {
+        return mostlyRepeats(words, ps);
+      });
+    });
+    return kept
       .map(function (s) {
         return s.trim();
       })
       .join(" ")
       .trim();
+  }
+
+  var REPEAT_STOP = {
+    the: 1, and: 1, for: 1, with: 1, that: 1, this: 1, from: 1, have: 1, has: 1,
+    had: 1, were: 1, was: 1, been: 1, into: 1, over: 1, also: 1, their: 1,
+    which: 1, will: 1, are: 1, but: 1, its: 1, who: 1, after: 1, amid: 1,
+  };
+  function contentWords(text) {
+    var out = {};
+    (text.toLowerCase().match(/[a-z0-9\u00c0-\u024f]{3,}/g) || []).forEach(function (w) {
+      if (!REPEAT_STOP[w]) out[w] = true;
+    });
+    return out;
+  }
+  // Share of the smaller sentence's content words found in the other.
+  function mostlyRepeats(a, b) {
+    var ak = Object.keys(a), bk = Object.keys(b);
+    var small = ak.length <= bk.length ? ak : bk;
+    var big = ak.length <= bk.length ? b : a;
+    if (small.length < 5) return false;
+    var hit = small.filter(function (w) { return big[w]; }).length;
+    return hit / small.length >= 0.5;
   }
 
   function extendedBlock(ev) {
