@@ -1,19 +1,27 @@
 {
  "id": "532f127fe0f24ffc",
- "headline": "Musk's plan to send a million SpaceX data satellites into space approved",
- "consensus_summary": "- Published US regulators have given SpaceX the go-ahead to launch a million satellites into Earth's orbit to help build data centres in space - the first approval of its kind.",
- "summary_long": "- Published US regulators have given SpaceX the go-ahead to launch a million satellites into Earth's orbit to help build data centres in space - the first approval of its kind. The company, which is owned by Elon Musk, wants to use sunlight to power satellites that will process data for AI and send the results back to Earth. The Federal Communications Commission (FCC) said on Wednesday that the project, known as Starmind, would \"support America's booming super intelligence economy\".",
- "simple_summary": "- Published US regulators have given SpaceX the go-ahead to launch a million satellites into Earth's orbit to help build data centres in space - the first approval of its kind.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "US Regulators Approve SpaceX License for Up to One Million Orbital AI Satellites",
+ "consensus_summary": "The US Federal Communications Commission has granted regulatory approval for SpaceX to deploy up to one million satellites for an orbital computing constellation named Starmind. The network is intended to operate in low-Earth orbit, using solar power to process artificial intelligence workloads and alleviate terrestrial power, land, and water cooling demands. Under the terms of the license, SpaceX must begin deployments no later than November 2033, reach 10 percent deployment by 2035, and complete 50 percent by 2038, though the company plans to launch an initial prototype next year. The authorization has drawn criticism from rival technology firms, environmental attorneys, and astronomical organizations, who warn that expanding satellite traffic by such a magnitude will heighten orbital collision risks and degrade astronomical observation.",
+ "summary_long": "The Federal Communications Commission has authorized SpaceX to build and operate Starmind, a constellation of up to one million satellites designed to serve as space-based data centers for artificial intelligence. By placing computational hardware in low-Earth orbit between 500 and 2,000 kilometers, SpaceX aims to harvest continuous solar energy and bypass terrestrial constraints on power grids, water cooling, and local zoning opposition. The license establishes strict compliance benchmarks: SpaceX must commence deployment by November 2033, deploy 10 percent of the authorized fleet by 2038, and reach half of the total by late 2038, with complete constellation targets extending through 2040. Significant technical hurdles remain before the concept can function at scale, particularly perfecting high-bandwidth optical laser links capable of transferring massive AI datasets between orbital nodes and ground stations. The decision has sparked fierce pushback from the scientific and aerospace communities. The American Astronomical Society warned that hundreds of thousands of reflective satellites would severely undermine ground-based astronomy, while competitors such as Amazon characterized the filing as an unrealistic ambition rather than an operational plan.",
+ "simple_summary": "United States regulators have granted SpaceX permission to launch up to one million new satellites to process artificial intelligence data in space. SpaceX wants to use solar power in orbit to avoid using large amounts of electricity and cooling water on Earth. However, scientists and astronomers warn that so many new satellites could crowd space and block views of the stars.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "SpaceX and regulators present orbital computing as an essential, energy-efficient solution to land and power shortages on Earth, while competitors like Amazon characterize the plan as an impractical ambition."
+  }
+ ],
+ "scale": 4.5,
+ "permanence": 3.0,
+ "composite": 3.8,
  "pre_score": 4.8,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +35,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +80,9 @@
  "score_history": [
   {
    "at": "2026-11-25T16:58:07+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 4.5,
+   "permanence": 3.0,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-11-25T16:58:07+00:00"

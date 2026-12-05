@@ -1,21 +1,24 @@
 {
  "id": "f98548c88e183d74",
- "headline": "Bringing dots to more people in ChatGPT",
- "consensus_summary": "We\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
- "summary_long": "We\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities.",
- "simple_summary": "We\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
- "pre_score": 5.1,
- "score_flags": [
-  "intent_cap"
+ "headline": "OpenAI Expands Proactive \"Dots\" Assistant to Standard Paid Subscriptions",
+ "consensus_summary": "OpenAI has expanded access to its proactive assistant feature, \"dots,\" making it available globally to twenty-dollar monthly ChatGPT Plus subscribers as well as business and enterprise customers. Previously restricted largely to premium tiers, the software agent operates in the background to handle tasks such as tracking bills, scheduling, and researching leads across integrated web services. Alongside broader availability across Europe and North America, the rollout includes default enterprise integration and expanded workplace tool partnerships with companies including Salesforce.",
+ "summary_long": "OpenAI has broadened availability for its proactive software agent system, called \"dots,\" bringing the automated assistant to standard ChatGPT Plus subscribers worldwide. The feature was previously restricted to high-tier plans costing around one hundred dollars per month, but is now bundled into the standard twenty-dollar subscription as well as Business tiers, with default activation for Enterprise accounts across the European Economic Area, the United Kingdom, and Switzerland. Dots run autonomously across connected desktop and web applications, designed to execute tasks like monitoring recurring expenses, rebooking schedules, and automating sales leads through third-party platforms such as Salesforce. While tech industry outlets framed the move primarily around steep price reductions and broader accessibility for software agents, enterprise reporting focused on corporate security, permission guardrails, and automated background data access.",
+ "simple_summary": "OpenAI is making its automated assistant tool, called \"dots,\" available to regular paid ChatGPT users around the world. The tool can work in the background to help with tasks like finding price drops, sending reminders, and organizing files. It used to be limited to more expensive business plans, but it is now included in standard twenty-dollar monthly subscriptions.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Consumer technology outlets led with the price cut making the agent accessible on basic paid plans, whereas enterprise coverage emphasized default administrative activation and corporate data permissions."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 3.5,
+ "permanence": 3.5,
+ "composite": 3.5,
+ "pre_score": 5.1,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -28,7 +31,10 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "Europe",
+  "North America"
+ ],
  "subtopics": [],
  "single_source": false,
  "early_developing": false,
@@ -72,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-02T00:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-02T00:00:00+00:00"
