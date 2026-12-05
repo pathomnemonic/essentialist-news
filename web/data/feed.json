@@ -1,6 +1,6 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-05T03:15:28.306357+00:00",
+ "generated_at": "2026-12-05T07:49:54.882373+00:00",
  "events": [
   {
    "id": "1538cb560156d22a",
@@ -175,15 +175,15 @@
    "event_date": "2026-12-02T07:00:00+00:00"
   },
   {
-   "id": "dfd97df3ec8e6bfc",
-   "headline": "European Commission accuses Meta of failing to prevent AI-driven advertising scams",
-   "consensus_summary": "The European Commission has formally accused Meta of violating the Digital Services Act by failing to adequately protect users on Facebook and Instagram from deceptive advertisements. Regulators allege that the company has not implemented sufficient risk assessments or effective safeguards against financial scams, including AI-generated deepfakes, despite years of warnings. Meta faces potential fines of up to 6% of its global annual turnover if the commission's preliminary findings are upheld following the company's defense.",
-   "summary_long": "The European Commission has initiated a formal enforcement action against Meta, alleging that the company has failed to mitigate the prevalence of fraudulent advertisements on its platforms. Regulators contend that Meta’s current risk management systems are inadequate, leaving millions of users exposed to financial scams, including those utilizing AI-manipulated imagery of public figures. This action is grounded in the Digital Services Act, which mandates that large online platforms take proactive measures to protect users from systemic online harms. While Meta has rejected the allegations, citing its removal of millions of scam accounts and advertisements, the commission argues that the company has failed to learn from past failures. If the investigation concludes that Meta is in breach of the law, the company could be subject to significant financial penalties reaching 6% of its total worldwide annual revenue.",
-   "simple_summary": "European officials say that Meta has not done enough to stop fake and scam advertisements on Facebook and Instagram. These scams often use fake videos of famous people to trick users into losing money. Meta could now face very large fines for failing to keep its users safe.",
+   "id": "f49169a6586a79f5",
+   "headline": "Far-right political parties gain electoral influence across European nations",
+   "consensus_summary": "Recent electoral shifts in Spain and rising polling numbers for right-wing parties in Germany and France signal a broader trend of political realignment across Europe. These parties, including Spain's Vox, Germany's AfD, and France's Rassemblement National, are increasingly advocating for platforms that combine strict immigration controls with significant tax and welfare spending cuts, mirroring elements of American conservative policy.",
+   "summary_long": "Across several European nations, far-right parties are experiencing a surge in electoral success and political influence. In Spain, the conservative People’s Party is moving to form a government with the support of the far-right Vox party, marking a significant shift in the country's political landscape. Simultaneously, polling data indicates that the AfD in Germany and the Rassemblement National in France are gaining substantial public support. These movements are increasingly adopting a policy agenda that emphasizes the restriction of immigration alongside aggressive fiscal reforms, such as tax reductions and the dismantling of government agencies. This shift challenges the traditional European social democratic consensus, which has historically relied on robust, state-funded safety nets. While proponents argue these changes are necessary to address economic stagnation and public debt, critics warn that such policies threaten the continent's postwar social contract and could lead to increased inequality.",
+   "simple_summary": "Political parties on the far right are winning more votes and influence in several European countries. These groups want to change how their governments work by cutting taxes and reducing spending on social programs. They also want to make it much harder for immigrants to enter their countries.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize the potential for massive financial penalties, while others focus on the specific failure of Meta's internal risk assessment processes."
+     "text": "Some outlets emphasize the ideological shift toward American-style conservatism, while others focus on the immediate electoral mechanics and voter dissatisfaction with mainstream parties."
     }
    ],
    "scale": 5.0,
@@ -194,71 +194,85 @@
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "AI & Technology",
+    "Geopolitics",
     "Policy & Law"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 4,
+   "source_count": 5,
+   "outlet_count": 5,
+   "lineage_count": 5,
    "news_source_count": 4,
    "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
+   "analysis_sources": [
+    "EUobserver"
+   ],
+   "item_count": 5,
    "languages": [
     "en"
    ],
    "translated_from": null,
-   "regions": [],
-   "subtopics": [],
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Immigration"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "BleepingComputer",
+    "Al Jazeera",
+    "Balkan Insight",
     "EUobserver",
-    "NYT Business",
-    "The Guardian Technology"
+    "The Economist Europe",
+    "The Guardian Business"
    ],
    "links": [
     {
-     "source": "NYT Business",
-     "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html",
-     "title": "Meta Ordered to Protect Users From A.I. Scams on Instagram and Facebook",
+     "source": "The Guardian Business",
+     "url": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
+     "title": "Make Europe great again: how the rising far right wants to emulate America",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "The Guardian Technology",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
-     "title": "EU accuses Meta of failing to protect users of its sites from scam ads",
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+     "title": "Why Europe is struggling to contain the rise of the far right",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Europe",
+     "url": "https://www.economist.com/europe/2026/12/03/europe-is-moving-right-and-spain-is-the-latest-to-follow",
+     "title": "Europe is moving right, and Spain is the latest to follow",
      "tier": 2,
      "kind": "news"
     },
     {
      "source": "EUobserver",
-     "url": "https://euobserver.com/253372/eu-commission-says-meta-failed-to-learn-from-years-of-scam-ads-on-instagram-and-facebook",
-     "title": "EU Commission says Meta ‘failed to learn’ from years of scam ads on Instagram and Facebook",
+     "url": "https://euobserver.com/253358/how-europes-far-right-rebranded-itself-by-using-tricks-from-the-world-of-marketing",
+     "title": "How Europe’s far-right rebranded itself by using tricks from the world of marketing",
      "tier": 3,
-     "kind": "news"
+     "kind": "analysis"
     },
     {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads",
-     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+     "source": "Balkan Insight",
+     "url": "https://balkaninsight.com/2026/12/04/arte-europe-weekly-spain-veers-right-is-the-eu-on-the-same-road/bi",
+     "title": "ARTE Europe Weekly: Spain Veers Right – Is the EU on the Same Road?",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads",
+   "primary_link": "https://www.theguardian.com/business/2026/dec/03/europe-far-right-analysis",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-03T11:55:00+00:00",
+     "at": "2026-12-03T11:00:49+00:00",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-12-03T11:55:00+00:00"
+   "event_date": "2026-12-03T11:00:49+00:00"
   },
   {
    "id": "a127d2e1ea450ce6",
@@ -393,134 +407,197 @@
    "event_date": "2026-11-25T16:58:07+00:00"
   },
   {
-   "id": "95c9336df94ee5a7",
-   "headline": "Western nations plan stricter measures against Russia's shadow oil fleet",
-   "consensus_summary": "Representatives from 18 Western nations meeting in Paris have agreed to pursue stricter measures against Russia's shadow fleet of aging tankers used to bypass international oil sanctions. The proposed actions, supported by the EU and the UK, aim to target the network supporting these vessels, including ship captains and third-party facilitators, as part of ongoing efforts to curtail Russian war financing.",
-   "summary_long": "Representatives from 18 Western nations convened in Paris to coordinate a stricter enforcement approach against Russia's shadow fleet, a network of hundreds of aging tankers operating under foreign flags to transport more than three-quarters of Moscow's seaborne crude oil. While countries like Germany had previously shown hesitation, the coalition agreed on new measures within forthcoming EU sanctions packages to target the ecosystem enabling these shipments, specifically including the captains of the vessels and potential third-party facilitators. Economists note that while such regulatory steps face enforcement hurdles, they coincide with broader macroeconomic projections of a global oil market oversupply by 2027, which could independently reduce Russian export revenues.",
-   "simple_summary": "Western countries met in Paris to plan tougher rules against the old ships Russia uses to sell its oil abroad. These new rules aim to stop Russia from avoiding international penalties and making money for its war. Officials want to target the captains of these ships and the people who help them sail.",
+   "id": "a5fcc43bb214c128",
+   "headline": "Independent Tests Confirm Army Munitions Detonation in Iowa Spread No Toxic Lead Dust",
+   "consensus_summary": "Independent testing by University of Iowa researchers confirmed that the U.S. Army's controlled detonation of nearly 10,000 pounds of degraded lead azide explosives in southeastern Iowa did not produce toxic offsite lead contamination. The findings corroborate earlier assessments by the U.S. Environmental Protection Agency, reassuring local communities and regional officials who had expressed grave concerns about potential air and soil contamination.",
+   "summary_long": "Independent researchers from the University of Iowa reported that air and particle samples collected following the detonation of roughly 9,600 pounds of degraded lead azide at an Iowa military facility contained no elevated levels of lead offsite. The controlled explosion took place after military officials concluded the aging munitions posed an imminent risk of spontaneous detonation as temperatures dropped. Environmental groups and lawmakers had initially fought the plan in court and called for investigations, fearing a toxic plume could drift dozens of miles over residential neighborhoods and farmland. Federal emergency management authorities had advised nearby residents to stay indoors during the event. However, post-detonation testing by both state academic researchers and federal environmental regulators verified that no hazardous lead dust escaped the immediate facility grounds.",
+   "simple_summary": "The U.S. Army safely blew up thousands of pounds of old explosives at a plant in Iowa. Local residents were worried toxic lead dust would spread into the air, but tests by scientists showed the surrounding air and land remained clean and safe.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize the immediate diplomatic and security consensus reached in Paris, while others focus on long-term oil market forecasts for 2027."
+     "text": "The New York Times emphasizes the preceding political controversy and legal challenges leading up to the blast, whereas Inside Climate News and The Guardian focus primarily on the scientific results showing no offsite contamination."
     }
    ],
-   "scale": 5.0,
-   "permanence": 4.0,
-   "composite": 4.5,
-   "pre_score": 5.8,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 5.0,
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Geopolitics",
-    "Climate & Energy"
+    "Climate & Energy",
+    "Policy & Law"
    ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 8,
-   "news_source_count": 6,
-   "news_lineage_count": 8,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 5,
+   "news_source_count": 3,
+   "news_lineage_count": 5,
    "analysis_sources": [],
-   "item_count": 8,
+   "item_count": 5,
    "languages": [
-    "de"
+    "en"
    ],
-   "translated_from": "de",
-   "regions": [
-    "Europe"
-   ],
+   "translated_from": null,
+   "regions": [],
    "subtopics": [
-    "Conflict",
-    "Fossil Fuels",
-    "Trade"
+    "Regulation"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Der Standard",
-    "Die Zeit",
-    "Frankfurter Allgemeine",
-    "Handelsblatt",
-    "ZDF heute",
-    "tagesschau"
+    "Inside Climate News",
+    "NYT Climate",
+    "The Guardian Environment"
    ],
    "links": [
     {
-     "source": "tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
-     "title": "Kampf gegen Russlands Schattenflotte: Warum die Ölpreise 2027 sinken könnten",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "ZDF heute",
-     "url": "https://www.zdfheute.de/politik/ausland/konferenz-russland-schattenflotte-ukraine-krieg-100.html",
-     "title": "Russlands Schattenflotte stoppen: Was plant der Westen?",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html",
-     "title": "Sanktionen gegen Russische Schattenflotte sollen ausgeweitet werden",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Handelsblatt",
-     "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-westen-will-haertere-gangart-gegen-russlands-schattenflotte/100274977.html",
-     "title": "Ukraine-Krieg: Westen will härtere Gangart gegen Russlands Schattenflotte",
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
+     "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Handelsblatt",
-     "url": "https://www.handelsblatt.com/politik/international/schattenflotte-18-westliche-staaten-wollen-russlands-tanker-gemeinsam-stoppen/100273881.html",
-     "title": "Schattenflotte: „Bedrohung der Sicherheit Europas“: 18 westliche Staaten wollen Russlands Tanker gemeinsam stoppen",
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
+     "title": "Iowa’s Toxic Explosion",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Der Standard",
-     "url": "https://www.derstandard.at/jetzt/livebericht/3000000352556/konferenz-in-paris-westen-will-russlands-schattenflotte-staerker-kontrollieren",
-     "title": "Konferenz in Paris: Westen will Russlands Schattenflotte stärker kontrollieren",
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html",
+     "title": "Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Frankfurter Allgemeine",
-     "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-westen-will-sanktionen-gegen-russische-schattenflotte-ausweiten-faz-110683325.html",
-     "title": "Liveblog Ukrainekrieg: Westen will Sanktionen gegen russische Schattenflotte ausweiten",
+     "source": "The Guardian Environment",
+     "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
+     "title": "Lead azide detonation in Iowa left no toxic dust, independent testing team says",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Die Zeit",
-     "url": "https://www.zeit.de/politik/ausland/2026-12/russische-schattenflotte-eu-sanktionen-russland-schiffe-gxe",
-     "title": "Ukrainekrieg: EU will Sanktionen gegen russische Schattenflotte ausweiten",
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/02122026/no-lead-contamination-after-iowa-detonation",
+     "title": "Iowa Detonation Produced No Offsite Lead Contamination, Independent Researchers Say",
      "tier": 2,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/oelpreis-prognose-2027-russland-schattenflotte-100.html",
+   "primary_link": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-04T05:23:01+00:00",
-     "scale": 5.0,
-     "permanence": 4.0,
-     "composite": 4.5
-    },
-    {
-     "at": "2026-12-04T21:14:40.353087+00:00",
-     "scale": 5.0,
-     "permanence": 4.0,
-     "composite": 4.5
+     "at": "2026-12-01T21:01:43+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
     }
    ],
-   "event_date": "2026-12-04T05:23:01+00:00"
+   "event_date": "2026-12-01T21:01:43+00:00"
+  },
+  {
+   "id": "1861bba74b3e9b66",
+   "headline": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+   "consensus_summary": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production.",
+   "summary_long": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production. According to The Information, which cited two people familiar with the matter yesterday, the board hit memory bandwidth problems and Elon Musk decided to cancel it. The news lands 10 days after Musk cut AI4.5’s RAM from 32GB to 24GB and said Tesla’s next chip, AI5, is going to Optimus.",
+   "simple_summary": "AI4.5, the chip Tesla planned as the successor to AI4 in its cars, won’t make it to production.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 5.3,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 7,
+   "news_source_count": 2,
+   "news_lineage_count": 7,
+   "analysis_sources": [],
+   "item_count": 7,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Electrek",
+    "InsideEVs"
+   ],
+   "links": [
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/03/musk-cybertruck-door-open-shareholder-meeting",
+     "title": "Musk leaves door open to saving Tesla Cybertruck after pushback",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/817725/tesla-cybercab-a-few-sales-this-month",
+     "title": "Tesla Will Sell 'A Few' Cybercabs This Month, Elon Musk Says",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/03/musk-tesla-cybercab-sales-mkbhd-bet-shareholder-meeting",
+     "title": "Musk admits Tesla’s first Cybercab sales are partly to win MKBHD bet",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/04/podcast-elon-musk-makes-tesla-lawyers-nervous-at-shareholders-meeting",
+     "title": "Podcast: Elon Musk makes Tesla lawyers nervous at shareholders’ meeting",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer",
+     "title": "Tesla reportedly kills AI4.5 chip, leaving cars with no next computer",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/03/tesla-hw3-discount-musk-shareholder-meeting-fsd",
+     "title": "Musk promises Tesla HW3 owners a discount, not the self-driving they paid for",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/04/musk-admits-tesla-hw3-chip-defect-millions",
+     "title": "Elon Musk admits millions of Tesla HW3 cars shipped with a defective chip",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://electrek.co/2026/12/03/tesla-ai4-5-chip-cancelled-no-next-car-computer",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T16:10:26+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-03T16:10:26+00:00"
   },
   {
    "id": "f0fcfa5c59c81c1a",
@@ -600,6 +677,88 @@
     }
    ],
    "event_date": "2026-11-19T22:27:55+00:00"
+  },
+  {
+   "id": "bc887b9ad94da237",
+   "headline": "International Court of Justice finds Myanmar responsible for genocide against Rohingya",
+   "consensus_summary": "The International Court of Justice has ruled that Myanmar committed genocide against the Rohingya ethnic minority during its 2017 military crackdown in Rakhine State. In a nine-to-six decision concluding the case brought by The Gambia, the United Nations' top court formally affirmed Myanmar's state responsibility under the 1948 Genocide Convention and ordered it to provide reparations and compensation to victims. The verdict formally refutes Myanmar's longstanding claim that the Rohingya are unauthorized immigrants with no legitimate claim to citizenship or territory. However, because the court lacks an independent enforcement body, practical implementation and the repatriation of more than 1.2 million refugees remain stalled due to opposition from Myanmar's ruling military regime and expected vetoes at the UN Security Council.",
+   "summary_long": "In a landmark decision in The Gambia v. Myanmar, the International Court of Justice determined that Myanmar is legally responsible for committing genocide against the Rohingya population during military 'clearance operations' in 2017. The ruling obligates Myanmar to pay reparations, legally acknowledges the Rohingya as a distinct protected group, and establishes a binding precedent in international humanitarian law. The verdict marks the culmination of proceedings initiated in 2019 following mass violence that forced over 700,000 Rohingya to flee across the border into Bangladesh. Despite the definitive legal judgment, immediate remedies remain deeply constrained on the ground. More than 1.2 million Rohingya remain confined to overcrowded refugee camps in Bangladesh with minimal aid and no formal path to citizenship, while Rakhine State is now largely contested by the military junta and the Arakan Army. Enforcing the court's mandates would require United Nations Security Council action, where Myanmar's allies China and Russia hold veto power. Observers differ on the ruling's near-term diplomatic impact: while legal advocates demand immediate international reparations mechanisms, foreign policy analysts argue the verdict's real test lies in whether regional powers like India, China, and ASEAN shift their diplomatic and trade leverage against the junta.",
+   "simple_summary": "The highest court in the United Nations decided that Myanmar committed genocide against the Rohingya people in 2017. The judges ordered Myanmar to pay damages and recognized the Rohingya as a protected group. However, because the court cannot force countries to obey its orders, more than one million refugees still cannot safely return home.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "Legal advocacy groups predict the ruling will create immediate momentum for victim compensation, whereas regional analysts expect diplomatic resistance from Myanmar's allies to prevent any near-term change on the ground."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 7.0,
+   "composite": 6.2,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia"
+   ],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Atlantic Council",
+    "ICJ",
+    "The Conversation"
+   ],
+   "links": [
+    {
+     "source": "The Conversation",
+     "url": "https://theconversation.com/justice-is-elusive-for-the-rohingya-even-after-the-icjs-landmark-genocide-ruling-against-myanmar-297125",
+     "title": "Justice is elusive for the Rohingya even after the ICJ’s landmark genocide ruling against Myanmar",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/dispatches/the-rohingya-genocide-ruling-faces-a-geopolitical-test",
+     "title": "The Rohingya genocide ruling faces a geopolitical test",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "ICJ",
+     "url": "https://www.icj.org/myanmar-landmark-genocide-judgment-must-lead-to-real-accountability-and-reparations-for-rohingya-victims-and-survivors",
+     "title": "Myanmar: Landmark Genocide Judgment Must Lead to Real Accountability and Reparations for Rohingya Victims and Survivors",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://theconversation.com/justice-is-elusive-for-the-rohingya-even-after-the-icjs-landmark-genocide-ruling-against-myanmar-297125",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-24T16:49:44+00:00",
+     "scale": 5.5,
+     "permanence": 7.0,
+     "composite": 6.2
+    }
+   ],
+   "event_date": "2026-11-24T16:49:44+00:00"
   },
   {
    "id": "c16e9fb53783270e",
@@ -844,6 +1003,165 @@
     }
    ],
    "event_date": "2026-12-03T11:00:00+00:00"
+  },
+  {
+   "id": "c4c1110372975ebc",
+   "headline": "Section 232 explained: Is the US solar sector ready?",
+   "consensus_summary": "America’s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
+   "summary_long": "America’s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
+   "simple_summary": "America’s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Canary Media",
+    "PV Tech"
+   ],
+   "links": [
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
+     "title": "Section 232 explained: Is the US solar sector ready?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/section-232-boost-pv-manufacturing-usa",
+     "title": "Section 232 explained: Will it boost US PV manufacturing?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/us-section-232-solar-explainer",
+     "title": "US solar sector braces for sweeping Section 232 tariffs",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+     "title": "How America’s solar industry is reacting as big new tariffs set in",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T10:37:54+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-02T10:37:54+00:00"
+  },
+  {
+   "id": "f2c25d05fcf55063",
+   "headline": "Oregon Supreme Court upholds key provisions of state gun control measure",
+   "consensus_summary": "The Oregon Supreme Court has issued a ruling upholding the core components of Measure 114, a 2022 voter-approved initiative that mandates permits for firearm purchases and prohibits high-capacity magazines. While the court affirmed the constitutionality of the permit-to-purchase requirement and the magazine capacity limits under the state constitution, it remanded specific questions regarding the implementation of the permit system to lower courts for further review.",
+   "summary_long": "The Oregon Supreme Court has largely validated Measure 114, a significant gun control initiative passed by voters in 2022. The ruling confirms that the state's requirements for a permit-to-purchase system and the ban on magazines capable of holding more than ten rounds do not violate the Oregon Constitution. However, the court did not fully clear the path for immediate enforcement, as it sent the case back to the trial court to address unresolved issues concerning the practical administration of the permit process. This decision follows a lengthy legal battle involving gun rights advocacy groups who challenged the measure on both state and federal constitutional grounds. The ruling establishes a legal precedent for how Oregon balances Second Amendment-style protections with state-level regulatory authority, though the practical timeline for the law's full implementation remains subject to the ongoing lower court proceedings.",
+   "simple_summary": "Oregon's highest court decided that a new state law about gun safety is mostly allowed to move forward. The law requires people to get a permit before buying a gun and limits how many bullets a magazine can hold. Some parts of the law still need to be reviewed by lower courts before they can be fully put into effect.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets vary in emphasis, with some highlighting the court's validation of the law's core intent while others focus on the procedural hurdles that remain for implementation."
+    }
+   ],
+   "scale": 3.5,
+   "permanence": 5.0,
+   "composite": 4.2,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "KVAL",
+    "OPB",
+    "Sportsmen's Alliance"
+   ],
+   "links": [
+    {
+     "source": "OPB",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5",
+     "title": "Oregon Supreme Court upholds most of Measure 114 gun law - Oregon Public Broadcasting",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Sportsmen's Alliance",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzAyMEc4SXQ4NUNJUVE5d0ZaWmxjb2NENVhmd0FJbzhrbjNiXzc4eHQyd1BkdlV0dFQtVkJEa3V1SFpWaXlTNjhvVE5vYmUzRHJENEQ3MUdEZnZiVnBzTEFLRkVUUGZBQzFjZ2p0aVhVYW5HZ3Z6XzF3UFRnT3BLSmhWSldwdlZM?oc=5",
+     "title": "Oregon Supreme Court Issues Mixed Ruling on Measure 114",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "KVAL",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVXFBMDY1ZG85aW5uZWRZRDJNNElVbDVqZmtDSmVlbkhaamlnejFGcmt6U3lLbWRlTm5RV1NfLVZXbEVsdFRWMmFiQ21DeU1TMllkNXIydkVqc2ZHd3ZjNTNaMFJ1R3RyQk9qWXRhNTRfU1FQTFRCR1pCNnJGTHJ5U0pEUXo?oc=5",
+     "title": "Oregon Supreme Court green lights gun restrictions",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T00:54:38+00:00",
+     "scale": 3.5,
+     "permanence": 5.0,
+     "composite": 4.2
+    }
+   ],
+   "event_date": "2026-12-04T00:54:38+00:00"
   },
   {
    "id": "1c16322bc09c3e2f",
@@ -1096,161 +1414,239 @@
    "event_date": "2026-12-02T00:00:00+00:00"
   },
   {
-   "id": "2d47261d7653aa1e",
-   "headline": "Hong Kong Court Sentences Three Men to Life Imprisonment for Murder of Model Abby Choi",
-   "consensus_summary": "A Hong Kong court has sentenced the former husband and former in-laws of model and influencer Abby Choi to life in prison following their convictions for her murder and the prevention of the lawful burial of her body. The trial concluded nearly four years after police discovered dismembered remains in a suburban home, following disputes over a luxury property.",
-   "summary_long": "A Hong Kong court has sentenced the former husband and former in-laws of model and influencer Abby Choi to life in prison following their convictions for her murder and the prevention of the lawful burial of her body. The trial concluded nearly four years after police discovered dismembered remains in a suburban home, following disputes over a luxury property. The high-profile case centered on financial disagreements between the victim and her former husband's family regarding a multi-million-dollar property she had funded. The presiding judge described the crime as butchery, noting that the former father-in-law acted as the primary instigator. While the defendants denied the murder charges and offered conflicting accounts during the ten-week trial, the jury convicted them, bringing a legal resolution to one of the city's most notorious criminal investigations.",
-   "simple_summary": "A court in Hong Kong has sentenced three men to life in prison for murdering a well-known model named Abby Choi. The men were her ex-husband and his father and brother. They killed her because of an argument over money and a valuable home.",
+   "id": "c1ca4a9a3b1be98f",
+   "headline": "Enterprises move to formalize governance for autonomous AI agents",
+   "consensus_summary": "Major technology providers and industry analysts are shifting focus toward the development of 'control planes' and identity management systems to govern autonomous AI agents in production environments. As organizations transition from using AI as a passive assistant to an active operator capable of executing tasks, they are increasingly adopting infrastructure to enforce identity, authorization, audit trails, and human-in-the-loop approval gates to mitigate risks like unauthorized access and runaway execution.",
+   "summary_long": "As AI agents evolve from simple copilots into autonomous operators that can investigate system alerts and execute technical remediations, enterprises are facing a critical governance gap. Industry reports indicate that a significant majority of organizations currently lack the necessary frameworks to monitor or restrict these agents, prompting a move toward centralized 'SRE control planes.' These systems act as a runtime layer between the AI and production infrastructure, enforcing policies such as least-privilege access, transaction limits, and immutable audit logs. Major vendors, including Salesforce, are now rolling out specific infrastructure for agent identity and registration to address these security concerns. This shift represents a transition from relying on simple prompt-based guardrails to implementing deterministic, infrastructure-level controls that treat AI agents as privileged service accounts within a corporate network.",
+   "simple_summary": "Companies are starting to use new security tools to control AI programs that can perform tasks on their own. These tools act like a gatekeeper, checking every action an AI takes to make sure it has permission and is not making mistakes. This helps businesses safely use AI to fix computer problems without risking their data or systems.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets focus on the technical necessity of a new 'control plane' architecture, while others emphasize the specific product rollouts and registration timelines from major vendors like Salesforce."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.9,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Computerworld",
+    "InfoWorld",
+    "TechRepublic"
+   ],
+   "links": [
+    {
+     "source": "InfoWorld",
+     "url": "https://www.infoworld.com/article/4255819/the-missing-sre-control-plane-how-to-govern-ai-agent-actions-in-production.html",
+     "title": "The missing SRE control plane: How to govern AI agent actions in production",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-ai-agent-security-prompt-guardrails",
+     "title": "AI Agent Security: Why Prompt Guardrails Aren’t Enough",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Computerworld",
+     "url": "https://www.computerworld.com/article/4256595/salesforce-rolls-out-agent-identity-and-agent-memory-promising-users-easier-access-to-data-enterprise-wide.html",
+     "title": "Salesforce rolls out Agent Identity and Agent Memory, promising users easier access to data enterprise-wide",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "TechRepublic",
+     "url": "https://www.techrepublic.com/article/news-salesforce-personal-ai-agent-registration",
+     "title": "Salesforce Plans Dec. 8 Rollout for AI Agent Registration",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.infoworld.com/article/4255819/the-missing-sre-control-plane-how-to-govern-ai-agent-actions-in-production.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T09:00:00+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-03T09:00:00+00:00"
+  },
+  {
+   "id": "6f891d4b0afa2fb3",
+   "headline": "The American Bar Association Proved Its Own Irrelevance With Failed Attack On Justice Sullivan",
+   "consensus_summary": "The Volokh Conspiracy Mostly law professors | Sometimes contrarian | Often libertarian | Always independent On December 1, the American Bar Association's Standing Committee on the Federal Judiciary submitted a letter rating Justice James Sullivan as \"Unqualified\" for a position on the Western District of Texas.",
+   "summary_long": "The Volokh Conspiracy Mostly law professors | Sometimes contrarian | Often libertarian | Always independent On December 1, the American Bar Association's Standing Committee on the Federal Judiciary submitted a letter rating Justice James Sullivan as \"Unqualified\" for a position on the Western District of Texas. The letter made a stunning claim: Regrettably, our peer review necessitated our conclusion that the nominee does not meet the Committee's standards regarding judicial temperament. Our Not Qualified rating is not based on professional competence or integrity, and nor is it a conclusion lightly reached.",
+   "simple_summary": "The Volokh Conspiracy Mostly law professors | Sometimes contrarian | Often libertarian | Always independent On December 1, the American Bar Association's Standing Committee on the Federal Judiciary submitted a letter rating Justice James Sullivan as \"Unqualified\" for a position on the Western District of Texas.",
    "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 5.0,
-   "composite": 3.5,
-   "pre_score": 6.5,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BleepingComputer",
+    "Reason",
+    "The Record"
+   ],
+   "links": [
+    {
+     "source": "Reason",
+     "url": "https://reason.com/volokh/2026/12/03/the-american-bar-association-proved-its-own-irrelevance-with-failed-attack-on-justice-sullvan",
+     "title": "The American Bar Association Proved Its Own Irrelevance With Failed Attack On Justice Sullivan",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack",
+     "title": "American Bar Association battles AI-powered cyberattack",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
+     "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://reason.com/volokh/2026/12/03/the-american-bar-association-proved-its-own-irrelevance-with-failed-attack-on-justice-sullvan",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T19:21:57+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-03T19:21:57+00:00"
+  },
+  {
+   "id": "9e4ce4bb6eb2dfc4",
+   "headline": "California Attorney General declines to defend state death penalty in court",
+   "consensus_summary": "California Attorney General Rob Bonta has filed a legal brief stating that the state's capital punishment system is unconstitutional due to systemic racial bias and procedural flaws. By refusing to defend the death penalty in a pending legal challenge, Bonta has effectively aligned his office with Governor Gavin Newsom’s long-standing opposition to the practice, signaling a shift in how the state will handle future capital cases.",
+   "summary_long": "California Attorney General Rob Bonta has formally declared that his office will no longer defend the state's death penalty system in court, citing evidence of racial bias and fundamental constitutional concerns. This move supports Governor Gavin Newsom’s existing moratorium on executions and represents a significant shift in the state's legal posture regarding capital punishment. While the death penalty remains on the books in California, this decision complicates the ability of prosecutors to pursue new death sentences and creates a legal vacuum that the state Supreme Court will likely need to address. The filing follows decades of debate and studies regarding the application of the death penalty in California, which has not seen an execution since 2006 despite having the largest death row population in the United States.",
+   "simple_summary": "California's top lawyer has decided he will no longer defend the state's death penalty in court. He believes the system is unfair and violates the state's constitution. This decision makes it much harder for the state to carry out executions in the future.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether this filing effectively ends the death penalty immediately or if it requires a specific ruling from the state Supreme Court to be fully realized."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "Policy & Law"
    ],
-   "source_count": 12,
-   "outlet_count": 12,
-   "lineage_count": 13,
-   "news_source_count": 12,
-   "news_lineage_count": 13,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 13,
+   "item_count": 3,
    "languages": [
-    "en",
-    "es",
-    "ro"
+    "en"
    ],
    "translated_from": null,
-   "regions": [
-    "Asia"
-   ],
+   "regions": [],
    "subtopics": [
     "Courts"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "ABC News Australia",
-    "BBC Asia",
-    "BBC World",
-    "Digi24",
-    "Hong Kong Free Press",
-    "Malay Mail",
-    "RTÉ News",
-    "Semana",
-    "South China Morning Post",
-    "Taipei Times",
-    "The Express Tribune",
-    "The Guardian World"
+    "Above the Law",
+    "The Hill",
+    "Washington Post National"
    ],
    "links": [
     {
-     "source": "RTÉ News",
-     "url": "https://www.rte.ie/news/world/2026/1204/1601669-abby-choi",
-     "title": "Three sentenced to life for murder of Hong Kong model",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2643895/hong-kong-court-finds-three-guilty-of-models-gruesome-murder",
-     "title": "Hong Kong court finds three guilty of model's gruesome murder",
+     "source": "Washington Post National",
+     "url": "https://www.washingtonpost.com/nation/2026/12/03/calif-ag-says-racial-disparities-make-states-death-penalty-unconstitutional",
+     "title": "California’s death penalty is unconstitutional, state attorney general says",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "BBC Asia",
-     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-     "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
-     "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Malay Mail",
-     "url": "https://www.malaymail.com/news/world/2026/12/04/this-wasnt-just-murder-it-was-butchery-hong-kong-court-convicts-model-influencer-abby-chois-ex-husband-former-in-laws/245935",
-     "title": "‘This wasn’t just murder, it was butchery’: Hong Kong court convicts model-influencer Abby Choi’s ex-husband, former in-laws",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-04/abby-choi-killers-found-guilty/107464492",
-     "title": "Ex-husband and in-laws guilty of killing Hong Kong influencer Abby Choi",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Taipei Times",
-     "url": "https://www.taipeitimes.com/News/world/archives/2026/12/05/2003868940",
-     "title": "Guilty verdict issued in Abby Choi murder case",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-     "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Digi24",
-     "url": "https://www.digi24.ro/stiri/externe/mapamond/verdict-in-cazul-modelului-abby-choi-fostul-sot-tatal-si-fratele-lui-condamnati-pe-viata-pentru-crima-care-a-socat-hong-kong-ul-4064997",
-     "title": "Verdict în cazul modelului Abby Choi. Fostul soț, tatăl și fratele lui, condamnați pe viață pentru crima care a șocat Hong Kong-ul",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Hong Kong Free Press",
-     "url": "https://hongkongfp.com/2026/12/04/breaking-hong-kong-court-finds-ex-husband-former-in-laws-guilty-of-murdering-model-abby-choi",
-     "title": "Hong Kong court finds ex-husband, former in-laws guilty of murdering model Abby Choi",
+     "source": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6258063-bonta-death-penalty-unconstitutional",
+     "title": "California attorney general says death penalty goes against state constitution",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376843/trial-shows-how-sensible-arrangement-between-abby-choi-partner-ex-husband-fell-apart",
-     "title": "Trial shows how ‘sensible arrangement’ between Abby Choi, partner, ex-husband fell apart",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
-     "title": "Tears and cheers after marathon trial that brought Abby Choi’s killers to justice",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/mundo/articulo/este-fue-el-caso-que-estremecio-a-hong-kong-el-crimen-de-abby-choi-llega-a-su-desenlace/202626",
-     "title": "Este fue el caso que estremeció a Hong Kong: el crimen de Abby Choi llega a su desenlace",
+     "source": "Above the Law",
+     "url": "https://abovethelaw.com/2026/12/california-attorney-general-pulls-the-plug-on-death-penalty-defense",
+     "title": "California Attorney General Pulls The Plug On Death Penalty Defense",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.rte.ie/news/world/2026/1204/1601669-abby-choi",
+   "primary_link": "https://www.washingtonpost.com/nation/2026/12/03/calif-ag-says-racial-disparities-make-states-death-penalty-unconstitutional",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-04T04:38:48+00:00",
-     "scale": 2.0,
-     "permanence": 5.0,
-     "composite": 3.5
+     "at": "2026-12-03T21:16:56+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
     }
    ],
-   "event_date": "2026-12-04T04:38:48+00:00"
+   "event_date": "2026-12-03T21:16:56+00:00"
   },
   {
    "id": "44179c4bc64fe8ae",
@@ -1481,26 +1877,104 @@
    "event_date": "2026-12-03T17:11:00+00:00"
   },
   {
-   "id": "2cbf3b0437e4adca",
-   "headline": "U.S. Vice President coordinates with Qatar and UAE on Iran diplomatic channels",
-   "consensus_summary": "Vice President JD Vance held meetings at the White House with senior officials from Qatar and the United Arab Emirates to discuss establishing and maintaining diplomatic communication channels with Iran. While these discussions aim to explore potential off-ramps to regional conflict, no formal negotiations are currently underway between the United States and Iran.",
-   "summary_long": "Vice President JD Vance met with high-ranking representatives from Qatar and the United Arab Emirates at the White House on Thursday to coordinate strategies regarding Iran. The primary objective of these discussions is to facilitate diplomatic communication channels that could serve as potential off-ramps to de-escalate regional tensions. Although these meetings indicate an active effort by the U.S. administration to maintain a line of contact, sources confirm that no substantive negotiations are currently taking place. The involvement of Qatar and the UAE is significant due to their roles as regional intermediaries who maintain diplomatic ties with both Washington and Tehran. This development follows previous, separate efforts by the Vice President to explore diplomatic avenues for managing the ongoing friction between the U.S. and Iran.",
-   "simple_summary": "The U.S. Vice President met with leaders from Qatar and the United Arab Emirates to talk about Iran. They are trying to set up ways to communicate to help prevent a larger war. No actual peace talks are happening right now, but they are keeping the lines of communication open.",
+   "id": "27659053063b6229",
+   "headline": "Grand Theft Auto VI sets record for largest entertainment launch in history",
+   "consensus_summary": "Grand Theft Auto VI has achieved the largest commercial launch in the history of the video game industry, generating $3.79 billion in day-one retail sales and moving 32.5 million units prior to its official release. The title, developed by Rockstar Games, has received widespread critical acclaim, solidifying its status as a dominant cultural and economic force in the interactive entertainment sector.",
+   "summary_long": "Grand Theft Auto VI has officially become the most successful video game launch ever, with day-one retail revenue reaching $3.79 billion and pre-orders totaling 32.5 million copies. This performance follows a thirteen-year development cycle characterized by significant anticipation, leaks, and delays. The game's release is being viewed as a landmark event in the entertainment industry, with analysts noting its role as a primary cultural export that bridges the gap between traditional media and interactive software. The scale of the launch underscores the massive economic footprint of the franchise, which continues to set benchmarks for revenue and consumer engagement within the global gaming market.",
+   "simple_summary": "A new video game called Grand Theft Auto VI has become the biggest launch in history. It made nearly four billion dollars on its first day of sales. Millions of people bought the game before it was even released.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Sources provide varying figures for pre-order revenue and total unit sales, reflecting the difficulty of tracking global retail data in real-time."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Game Developer",
+    "GamesIndustry.biz",
+    "The Economist Britain"
+   ],
+   "links": [
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/britain/2026/11/19/grand-theft-auto-the-real-special-relationship",
+     "title": "Grand Theft Auto: the real special relationship",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "GamesIndustry.biz",
+     "url": "https://www.gamesindustry.biz/grand-theft-auto-6-critical-consensus",
+     "title": "Grand Theft Auto 6 | Critical Consensus",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/grand-theft-auto-vi-is-officially-the-biggest-video-game-launch-ever",
+     "title": "Grand Theft Auto VI is now the biggest video game launch in history",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.economist.com/britain/2026/11/19/grand-theft-auto-the-real-special-relationship",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-18T14:38:20+00:00",
+     "scale": 5.0,
+     "permanence": 2.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-11-18T14:38:20+00:00"
+  },
+  {
+   "id": "3f33df78906db680",
+   "headline": "US Treasury proposes sanctions on United Bank Limited's UAE branches over money laundering concerns",
+   "consensus_summary": "The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has issued a notice of proposed rulemaking to designate the United Arab Emirates branches of Pakistan-based United Bank Limited as a primary money laundering concern. The move, initiated under Section 311 of the USA PATRIOT Act, alleges that the bank's UAE operations have facilitated shadow banking activities linked to Iran, potentially enabling the evasion of international sanctions.",
+   "summary_long": "The U.S. Treasury Department has initiated a formal process to restrict the UAE-based branches of United Bank Limited (UBL) from accessing the U.S. financial system. FinCEN alleges that these specific branches have been utilized to process transactions for entities involved in Iranian shadow banking, effectively bypassing U.S. sanctions. This action, taken under Section 311 of the USA PATRIOT Act, serves as a regulatory warning that could lead to a total prohibition of the bank's ability to maintain correspondent accounts in the United States. The investigation has drawn additional scrutiny to the bank's governance, specifically highlighting the role of board members like Lord Zameer Choudrey. While the proposal is currently in the rulemaking stage, it represents a significant escalation in U.S. efforts to police international financial conduits used by sanctioned regimes.",
+   "simple_summary": "The United States government is planning to block a major bank's branches in the UAE from using American financial services. Officials claim these branches helped move money for Iran, which violates international rules. This is a formal warning that could make it very difficult for the bank to do business internationally.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "The Jerusalem Post emphasizes the meeting as a specific effort to find an 'off-ramp' to war, while other outlets frame it more broadly as coordination of diplomatic channels."
+     "text": "While the Federal Register focuses on the technical regulatory mechanism of the Section 311 designation, the FT and OCCRP emphasize the political and reputational implications for the bank's leadership."
     }
    ],
    "scale": 4.0,
    "permanence": 3.0,
    "composite": 3.5,
-   "pre_score": 5.1,
+   "pre_score": 4.3,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Geopolitics"
+    "Geopolitics",
+    "Policy & Law"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -1514,63 +1988,432 @@
    ],
    "translated_from": null,
    "regions": [
-    "Middle East",
-    "North America"
+    "Asia",
+    "Middle East"
    ],
-   "subtopics": [],
+   "subtopics": [
+    "Trade"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Axios",
-    "Iran International",
-    "The Jerusalem Post"
+    "FT Companies",
+    "Federal Register",
+    "OCCRP"
    ],
    "links": [
     {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
-     "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
+     "source": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
+     "title": "Proposal of Special Measure Regarding United Bank Limited UAE as a Financial Institution Operating Outside of the United States of Primary Money Laundering Concern",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "FT Companies",
+     "url": "https://www.ft.com/content/8c86fe9f-945e-4628-b0e3-126c4e14f4f6?syn-25a6b1a6=1",
+     "title": "Tory lord chairs bank accused of laundering Iranian money through the UAE",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "The Jerusalem Post",
-     "url": "https://www.jpost.com/middle-east/iran-news/article-917145",
-     "title": "Vance meets Qatari, Emirati officials as US explores diplomatic off-ramps to war with Iran",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Iran International",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DcmdJclFESG1qcFdaNkdMaXB2NkJ3ZGhkUGduNnFKaW85Uk9iTllSUkEzWTdwTzMzajVVaWpKVTBqOGRFOS1rRnBBRTJzYTBXLUE?oc=5",
-     "title": "Vance meets UAE, Qatar officials to coordinate Iran diplomacy – Axios",
+     "source": "OCCRP",
+     "url": "https://www.occrp.org/en/news/us-moves-to-cut-off-united-bank-limited-uae-over-iran-shadow-banking",
+     "title": "U.S. Moves to Cut Off United Bank Limited UAE Over Iran Shadow Banking",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war",
+   "primary_link": "https://www.federalregister.gov/documents/2026/12/04/2026-24633/proposal-of-special-measure-regarding-united-bank-limited-uae-as-a-financial-institution-operating",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-04T18:30:04+00:00",
+     "at": "2026-12-03T12:10:00+00:00",
      "scale": 4.0,
      "permanence": 3.0,
      "composite": 3.5
     }
    ],
-   "event_date": "2026-12-04T18:30:04+00:00"
+   "event_date": "2026-12-03T12:10:00+00:00"
   },
   {
-   "id": "be4b8ae6949bf1ab",
-   "headline": "Washington State Supreme Court asked to review injunction on Initiative 638",
-   "consensus_summary": "The Washington State Attorney General and proponents of Initiative 638 have petitioned the state Supreme Court to overturn a lower court's injunction that currently prevents the measure from taking effect. The initiative, which seeks to repeal the state's carbon cap-and-invest program, remains legally paused while the high court considers whether to accept the appeal.",
-   "summary_long": "The Washington State Attorney General and the backers of Initiative 638 have formally requested that the Washington Supreme Court review a lower court's decision to block the implementation of the measure. Initiative 638 aims to repeal the state's existing carbon cap-and-invest program, a central pillar of Washington's climate policy. The current legal status of the initiative is frozen due to an injunction issued by a lower court, which prevents the state from moving forward with the repeal process. By seeking this review, the petitioners are attempting to bypass the current stay and allow the initiative to proceed. The outcome of this appeal will determine whether the state's carbon market remains in operation or is dismantled as intended by the initiative's supporters.",
-   "simple_summary": "Washington state officials and supporters of a new law are asking the state's highest court to let them move forward with a plan to end the state's carbon pollution program. A lower court had previously stopped the plan from starting. The Supreme Court must now decide if it will hear the case and potentially allow the program to be canceled.",
-   "sources_differ": null,
-   "scale": 3.0,
+   "id": "d2695700e666a072",
+   "headline": "DHS Inspector General Finds ICE Shortened Training Protocols During Hiring Surge",
+   "consensus_summary": "A Department of Homeland Security inspector general report has revealed that Immigration and Customs Enforcement (ICE) significantly reduced training requirements for new officers during an aggressive recruitment drive initiated in 2025. The investigation found that thousands of recruits received substantially less in-person instruction, with some experienced law enforcement hires completing virtual training in under two hours. While the agency has since announced a return to previous training standards, the watchdog report highlights concerns regarding the preparedness of over 2,000 officers hired under the expedited protocols.",
+   "summary_long": "A new report from the Department of Homeland Security’s Office of the Inspector General confirms that ICE drastically lowered training standards to meet hiring goals set during a 2025 recruitment surge. The agency reduced in-person training by nearly half for new recruits and implemented a self-paced, virtual program for those with prior law enforcement experience, which some individuals completed in as little as two hours. The watchdog noted that these changes were made without clear rationale or prior analysis, resulting in a workforce where a significant portion of active officers received substantially less preparation than their predecessors. While Secretary Markwayne Mullin announced a return to traditional training standards in June 2026, the report raises questions about the vetting and competency of the thousands of agents hired during the interim period. The findings have prompted calls from lawmakers for further oversight, particularly as the agency faces scrutiny over the conduct of officers hired under these accelerated conditions.",
+   "simple_summary": "A government report found that immigration officers were hired and trained too quickly during a recent recruitment push. Many new agents spent very little time learning how to do their jobs, with some finishing their training in just a few hours. The agency has since promised to go back to longer, more thorough training programs.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether the report serves primarily as a critique of administrative incompetence or as evidence supporting broader political arguments for the abolition of the agency."
+    }
+   ],
+   "scale": 4.0,
    "permanence": 3.0,
-   "composite": 3.0,
-   "pre_score": 4.6,
+   "composite": 3.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Immigration",
+    "Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Mother Jones",
+    "Reason",
+    "The Hill"
+   ],
+   "links": [
+    {
+     "source": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/ice-dhs-oig-inspector-general-report-training-shortened-hours",
+     "title": "Report: ICE Deployed Recruits After a Few Hours of Online Training",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/administration/6258182-thompson-accuses-mullin-lying-congress",
+     "title": "Mullin accused of lying about removing ICE agents with inadequate training",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Reason",
+     "url": "https://reason.com/2026/12/04/ice-cut-training-for-thousands-of-recruits-did-markwayne-mullin-lie-to-congress-about-fixing-that",
+     "title": "ICE Cut Training for Thousands of Recruits. Did Markwayne Mullin Lie To Congress About Fixing That?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.motherjones.com/politics/2026/12/ice-dhs-oig-inspector-general-report-training-shortened-hours",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T19:38:44+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-03T19:38:44+00:00"
+  },
+  {
+   "id": "fd974c1c541b8548",
+   "headline": "Google plans big virtual power plant in energy-strapped PJM grid",
+   "consensus_summary": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers.",
+   "summary_long": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers. The tech giant and the California-based firm Voltus announced Thursday that they are going after a gigawatt of virtual-power-plant capacity in PJM Interconnection, the country’s biggest and most data center–impacted energy market. Virtual power plants are essentially networks of homes and businesses whose energy consumption can be controlled via software.",
+   "simple_summary": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.0,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Canary Media",
+    "Energy-Storage.News"
+   ],
+   "links": [
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/virtual-power-plants/google-plans-big-virtual-power-plant-in-energy-strapped-pjm-grid",
+     "title": "Google plans big virtual power plant in energy-strapped PJM grid",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Energy-Storage.News",
+     "url": "https://www.energy-storage.news/google-and-voltus-expand-pjm-virtual-power-plant-agreement-to-1gw",
+     "title": "Google and Voltus expand PJM virtual power plant agreement to 1GW",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/virtual-power-plants/what-virtual-power-plant-would-you-choose",
+     "title": "What kind of virtual power plant would you choose?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.canarymedia.com/articles/virtual-power-plants/google-plans-big-virtual-power-plant-in-energy-strapped-pjm-grid",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-22T11:30:00+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-10-22T11:30:00+00:00"
+  },
+  {
+   "id": "fd8d6581536d41c1",
+   "headline": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+   "consensus_summary": "Tesla (TSLA) stock gained 15.7% last week, its best week in 18 months, and the SpaceX merger is the reason.",
+   "summary_long": "Tesla (TSLA) stock gained 15.7% last week, its best week in 18 months, and the SpaceX merger is the reason. Shares went from $345.82 at the November 20 close to $400 on Friday. The special committees negotiating an all-stock combination are now reportedly aiming for a deal by year-end or shortly after.",
+   "simple_summary": "Tesla (TSLA) stock gained 15.7% last week, its best week in 18 months, and the SpaceX merger is the reason.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Electrek",
+    "Frankfurter Allgemeine"
+   ],
+   "links": [
+    {
+     "source": "Frankfurter Allgemeine",
+     "url": "https://www.faz.net/aktuell/wall-street-journal/spacex-and-tesla-are-discussing-an-all-stock-merger-201729787.html",
+     "title": "Deals: SpaceX and Tesla Close In on Merger to Consolidate Musk’s Empire",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush",
+     "title": "Tesla (TSLA) jumps 16% as SpaceX merger rushes toward January",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://electrek.co/2026/11/30/tesla-tsla-stock-spacex-merger-january-rush",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-30T09:22:51+00:00",
+     "scale": 3.5,
+     "permanence": 3.5,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-11-30T09:22:51+00:00"
+  },
+  {
+   "id": "6b6a2e7a29599993",
+   "headline": "Countries again delay decision on global fee for shipping emissions - ABC News",
+   "consensus_summary": "Countries again delay decision on global fee for shipping emissions ABC News - Breaking News, Latest News and Videos",
+   "summary_long": "Countries again delay decision on global fee for shipping emissions ABC News - Breaking News, Latest News and Videos",
+   "simple_summary": "Countries again delay decision on global fee for shipping emissions ABC News - Breaking News, Latest News and Videos",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5,
+   "pre_score": 3.5,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Breaking News, Latest News and Videos",
+    "FOX21 News Colorado"
+   ],
+   "links": [
+    {
+     "source": "Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFpJemVmVlRMWTQybi1DZXR6bUpRU29HWEY3aHlFS3dvaEVGY2tqYkhyQmk2VkZVVkpWOGgxT2tRbE9sbWRBb1NSQ0o3RVZQSzN4M0xDWC14b2xBckZFWmJRcmJKbmRQN196V3ktcm5kMkJyNzFndkIwUWQtU0dRUGRWWXBfRm93dFpWMzF4Qlh2d1I1d0RmUUlOUHRfT3o4OUYtSHdn0gGrAUFVX3lxTE9ZblRIRkZyY3I3cHJkdmVtTzBjQld2VndWeGZyQUMyeDZpTXhOVUd3OXNHM1BBY01ySk81aV9qVktZTUFWbFhTcnlwVjFWN1o4c1VfN3ZkeTBxS0xPRTRnRU9FSDk2QmFWX1VpSjY0YUxldTVzd0VlTzlMLUFzOERLTW9tQV85X0FEMjNLTkx1LTZvQUNIRXRGN1pObVFkQ2tIbWJmVzVEcXJvSQ?oc=5",
+     "title": "Countries again delay decision on global fee for shipping emissions - ABC News",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "FOX21 News Colorado",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdXBVVHJMaUpoVGFtRmM5Snl3S3NDal9kakI3ZGd4bk42MngwMS03TjZsYlIweGFaeC1HRXhpb0JoT0toYVFPTkxFTS1GckZIQzk5REg0V19tTVFiTkNtQ010cEJLRVRjc2xINEV5VEFCSllfSGN5Y3VhTzdVT3ZLQzhXLW44UENWa1ZhZ0tic1p3S2tXM0g0NURzaF9YcnhLLVAwVFBYUVY2VjJ6S3E1REpkRGEtLVHSAbwBQVVfeXFMTnpxX3pCbkRndnhkZ2pjT19vMjdOclZ2dVR2VG9SY0FYMnlOVGQwbnZaNjE2X3diQ0JVR3NRRl90UWtnVjdrN1I1Q2FWTGFKY0g5dS10M3ZLSkpxdGNkeEFSR3lYSzFCeDlIZWY5UndWVE9OenJtUG50OUo1dmFKZExvdmhWQ0JzTHd2c1pFWFdYVVl6MWVRUVBIY0JwbXo1UWpCVnhYQXBGQk10QUFTeUs2aE5Tal9VQmxnLUM?oc=5",
+     "title": "Countries again delay decision on global fee for shipping emissions",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSFpJemVmVlRMWTQybi1DZXR6bUpRU29HWEY3aHlFS3dvaEVGY2tqYkhyQmk2VkZVVkpWOGgxT2tRbE9sbWRBb1NSQ0o3RVZQSzN4M0xDWC14b2xBckZFWmJRcmJKbmRQN196V3ktcm5kMkJyNzFndkIwUWQtU0dRUGRWWXBfRm93dFpWMzF4Qlh2d1I1d0RmUUlOUHRfT3o4OUYtSHdn0gGrAUFVX3lxTE9ZblRIRkZyY3I3cHJkdmVtTzBjQld2VndWeGZyQUMyeDZpTXhOVUd3OXNHM1BBY01ySk81aV9qVktZTUFWbFhTcnlwVjFWN1o4c1VfN3ZkeTBxS0xPRTRnRU9FSDk2QmFWX1VpSjY0YUxldTVzd0VlTzlMLUFzOERLTW9tQV85X0FEMjNLTkx1LTZvQUNIRXRGN1pObVFkQ2tIbWJmVzVEcXJvSQ?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T16:05:39+00:00",
+     "scale": 3.5,
+     "permanence": 3.5,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-04T16:05:39+00:00"
+  },
+  {
+   "id": "0a9c97afa5d67642",
+   "headline": "UK electricity grid operator CEO resigns following governance and resilience concerns",
+   "consensus_summary": "Fintan Slye, the chief executive of the National Energy System Operator (Neso), has resigned with immediate effect following government pressure and an investigation into the organization's governance and operational standards. The departure follows revelations that the grid operator provided inaccurate assessments regarding the system's resilience during a summer heatwave, potentially masking the risk of power blackouts. The government has signaled a need for a leadership reset as the operator faces ongoing scrutiny over its management of energy supply alerts and internal workplace culture.",
+   "summary_long": "Fintan Slye has stepped down as the chief executive of the National Energy System Operator (Neso) after eight years, a move prompted by government intervention and an external investigation into the organization's internal governance. The investigation, initiated after whistleblower reports, identified significant cultural and control issues within the operator, though it did not find evidence of a deliberate cover-up regarding grid stability. Energy minister Michael Shanks confirmed that Neso’s previous assessments of the grid's performance during a summer heatwave were flawed, admitting that the system's safety buffers were lower than initially reported. This leadership change occurs as the UK faces increased frequency of emergency power supply alerts and ongoing challenges related to aging network infrastructure. Kayte O’Neill will serve as interim CEO while the board searches for a permanent successor to oversee the public-owned entity's operational improvements.",
+   "simple_summary": "The head of the company that manages electricity for Great Britain has resigned. The government asked for new leadership after finding that the company failed to properly report how close the country came to power outages during the summer. The company is now working to fix its internal management and improve how it handles the nation's power supply.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Guardian emphasizes the 'toxic' nature of the workplace culture, while the FT focuses more heavily on the technical grid strains and infrastructure failures."
+    }
+   ],
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Business",
+    "FT Energy",
+    "The Guardian Energy Industry"
+   ],
+   "links": [
+    {
+     "source": "The Guardian Energy Industry",
+     "url": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
+     "title": "Boss of Great Britain’s grid operator quits amid concern over power blackouts",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "BBC Business",
+     "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+     "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "FT Energy",
+     "url": "https://www.ft.com/content/0d5550fd-5215-46ca-9919-bd34e180c5c9?syn-25a6b1a6=1",
+     "title": "Head of Britain’s electricity system operator forced out after grid strains",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theguardian.com/business/2026/dec/03/neso-grid-operator-fintan-slye-resigns-concern-power-blackouts",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T13:19:34+00:00",
+     "scale": 3.5,
+     "permanence": 3.0,
+     "composite": 3.2
+    }
+   ],
+   "event_date": "2026-12-03T13:19:34+00:00"
+  },
+  {
+   "id": "900448329e263704",
+   "headline": "U.S. Democratic Party shifts strategy on climate policy messaging",
+   "consensus_summary": "The Democratic Party is adopting a less explicit communication strategy regarding climate change initiatives as they prepare for upcoming legislative sessions in Congress and various statehouses. Rather than framing projects under the explicit banner of climate policy, the party is increasingly focusing on infrastructure development, energy demand, and economic growth to advance their environmental goals.",
+   "summary_long": "The Democratic Party is shifting its political messaging, moving away from overt climate-focused rhetoric in favor of a more pragmatic approach that emphasizes infrastructure and energy capacity. This strategic pivot is intended to facilitate the passage of legislation by framing environmental initiatives within the context of broader economic and utility-based benefits. Currently, this shift is manifesting in legislative efforts such as a pending permitting bill in the House, which aims to streamline environmental reviews for a wide range of projects, including both renewable energy systems and fossil fuel infrastructure. By decoupling these projects from explicit climate branding, proponents hope to build broader coalitions among labor unions, business groups, and energy developers to address the nation's rising electricity demand.",
+   "simple_summary": "The Democratic Party is changing how it talks about climate change to help pass new laws. Instead of calling projects 'climate policy,' they are focusing on building new energy and infrastructure to help the economy. This change is meant to make it easier to get support from different groups for new construction projects.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While all reports agree on the shift in messaging, some emphasize the strategic political necessity of the move, while others focus on the specific legislative outcomes like the permitting bill."
+    }
+   ],
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -1578,72 +2421,137 @@
     "Policy & Law",
     "Climate & Energy"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 4,
-   "news_source_count": 4,
-   "news_lineage_count": 4,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "North America"
-   ],
+   "regions": [],
    "subtopics": [
-    "Courts"
+    "Legislation"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "KOMO",
-    "KUOW",
-    "The Seattle Times",
-    "Yakima Herald-Republic"
+    "NYT Climate",
+    "The New York Times"
    ],
    "links": [
     {
-     "source": "Yakima Herald-Republic",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTmUweHZHWVNjRVNka1NLbkhQTTlseC1DeDYtNEFVQzQ4aTRtRVBXTnJxY3A4LXZKSXFTeWMtN1hDVEJaR1d2QU5DZ282OWxpVFZ2b0ozUnpzX0ZNSHgwS3Q1T3Atd0hmTFB6clI5QVotWERHb1dSYXdvNjFqZHdwN0lZS2dzNmwxanNhSmVRVEZSaVZlQnZyMVFSbS1vQXM5WlVJVldfUWZTZDZpXzEzXzN5dUJwdFlFcFpwN1RpcXlNbzVqRTVlbkVOU3VBbHVsM25tM1N4Z3B2VFBNSlVNTTYtcFVRVHpSODNFU2VCRDZ4NmZZYUdj0gH8AUFVX3lxTE1XM1NLMC1zWnhNbV94cGczQkNYU0xvTVU5SlRMLWRta3NyVnN6NWNMVHJZNE52dXdsdHJoNkxEVEZyVHJmeTFrOFVMbVJKUEQzOVl2UkNlVU5ObmpRb0s0NFhaWGltVzJQOGdra1VjT3Fwamh0eVZrUkJBVzJqeUgwdnlHSlViRUFvVjJEUmRYM19mSzJ0RmZNNEI5MXlrSzdQQVhERW5jZGxRMnNhYWpnTHFkY2NLcFNlYnhEQlVWYy1GcjRfbVJpXzBBTGNnUU9TTEZFanBFdXFHbnFDZkVqWVROWGRCY19ra0ZLaEZuSzU4dFZ0RFhBZEUyaw?oc=5",
-     "title": "WA Initiative 638 backers ask state Supreme Court to review injunction",
-     "tier": 3,
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+     "title": "Democrats Put Climate Policy in Stealth Mode",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "The Seattle Times",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUdGVXNPdC04c0NBZlJPVDJsVUZLN21MaE9ET1hVbHRLaVYzeW9PdEVablp4UUEtWWJacDJRcG1rWS11Q1E0dkRRRzNBdmVjbE1mQ21QMzFoUzBHWjBYZTlGZGdtdVhtamtWWS1nc2l2dllaaFZhV3h3WmhCXzJ1Tm5GS25aTDFHaFFCVTByWVJ4M0l3LTNlajRmUU5XWHZQRzNiU041LVpEaWhWbE9xdGpwcmpTbzhMWmpYS2Zrcw?oc=5",
-     "title": "WA Initiative 638 defenders ask state Supreme Court to review injunction",
-     "tier": 3,
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/01/climate/democrats-climate-agenda-congress-states.html",
+     "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "KOMO",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd0VkVEVRbTlZLTdOQkNLTmpwbi1Gb2lSVGxrbWpoQTliZHVZYkdJMWdXOG1CeU5uLWlrLWhtR3lMcWxET09YQ0JCOUVaYV8tbVZ3eEtlNFljVTE5LTZtM251NUg1RjlaR0ptRzNpcW5XRTc4U1RaeWwzQnYxVFV0dURzV0MyQzVEMTdocUhaV2RlUGpUSGxrTVh6ODdOQzRCYnBROTVYQVFydFc3b0NMcUowek80d294MnB2bUxaNERfTzQ0a1hyZnJtTkZrb0VXNk1CYjhlbGpfTWNmMzMyVm9LVlhfckd3XzB6UA?oc=5",
-     "title": "Washington Attorney General seeks State Supreme Court review of I-638 ruling",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "KUOW",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcXZtR3QwTjZ3UUFQOGd0aXNraEhnUlI0aWJwOW5Wbklrd1NCX0o2NEJRUHF4bTA0czJVWVA1aEFqVk1sSUEyZGlDYnlvOWtnVDR1M2JWdzA5cHpOWktOM0E2ejVCaEFHSGd2bHplRFFmR3djQTM5VkstYzRBMjdyWURLMF82U2JDWGh3LU1RSnIxblFnZXJrSm4yUkhYUU1uQ0RKV1FXWnJOdmZFRTdfb2x0STg5TV9fREdBZGdrdXF0RjZpSmpEVg?oc=5",
-     "title": "State AG and conservative legal group ask Washington Supreme Court to overturn ‘pause’ on I-638",
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGNjMmFpbnQ5SHBPVWJBcGVSbDBuTk9SeEROMjBkT2RCTHZ0Wm1XT1dYTjRac1otdDJEbW1ERTZUVXNVTUlOMDRfTHdoRzdCS0t4R0V4ZVlIX3B6UDdwWjExREdWZk1YSUd6cjFaUk50QnQ0UjRzbUFjeGs2N19lektUUk91bVFxUUREOFM4bDhCZw?oc=5",
+     "title": "Democrats Are Quietly Rewriting Their Climate Agenda",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTmUweHZHWVNjRVNka1NLbkhQTTlseC1DeDYtNEFVQzQ4aTRtRVBXTnJxY3A4LXZKSXFTeWMtN1hDVEJaR1d2QU5DZ282OWxpVFZ2b0ozUnpzX0ZNSHgwS3Q1T3Atd0hmTFB6clI5QVotWERHb1dSYXdvNjFqZHdwN0lZS2dzNmwxanNhSmVRVEZSaVZlQnZyMVFSbS1vQXM5WlVJVldfUWZTZDZpXzEzXzN5dUJwdFlFcFpwN1RpcXlNbzVqRTVlbkVOU3VBbHVsM25tM1N4Z3B2VFBNSlVNTTYtcFVRVHpSODNFU2VCRDZ4NmZZYUdj0gH8AUFVX3lxTE1XM1NLMC1zWnhNbV94cGczQkNYU0xvTVU5SlRMLWRta3NyVnN6NWNMVHJZNE52dXdsdHJoNkxEVEZyVHJmeTFrOFVMbVJKUEQzOVl2UkNlVU5ObmpRb0s0NFhaWGltVzJQOGdra1VjT3Fwamh0eVZrUkJBVzJqeUgwdnlHSlViRUFvVjJEUmRYM19mSzJ0RmZNNEI5MXlrSzdQQVhERW5jZGxRMnNhYWpnTHFkY2NLcFNlYnhEQlVWYy1GcjRfbVJpXzBBTGNnUU9TTEZFanBFdXFHbnFDZkVqWVROWGRCY19ra0ZLaEZuSzU4dFZ0RFhBZEUyaw?oc=5",
+   "primary_link": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-04T19:49:00+00:00",
+     "at": "2026-12-01T10:03:15+00:00",
+     "scale": 3.5,
+     "permanence": 3.0,
+     "composite": 3.2
+    }
+   ],
+   "event_date": "2026-12-01T10:03:15+00:00"
+  },
+  {
+   "id": "c56bac4ecf3cf28f",
+   "headline": "Ford expands hands-free driving technology to lower-cost electric vehicle segment",
+   "consensus_summary": "Ford has announced the integration of its advanced hands-free driving assistance system, BlueCruise, into the upcoming Fathom electric pickup truck, which is priced at approximately $30,000. This move marks a strategic shift to bring automated highway driving capabilities to a more accessible price point, following the company's milestone of reaching one billion miles driven using its existing BlueCruise technology.",
+   "summary_long": "Ford is expanding its hands-free driving assistance technology, BlueCruise, to its new, more affordable Fathom electric pickup truck. By targeting a $30,000 price point, the company aims to broaden the consumer base for automated highway driving features, which were previously reserved for higher-end models. This development follows Ford's recent achievement of one billion miles logged by its existing BlueCruise-equipped fleet. The new system is designed to handle highway driving from on-ramp to off-ramp, positioning it as a direct competitor to other advanced driver-assistance systems currently on the market. While the technology represents a significant step in the democratization of driver-assist features, it remains a supplemental tool requiring driver supervision.",
+   "simple_summary": "Ford is adding its hands-free driving system to a new, cheaper electric truck. This technology helps the car steer and stay in its lane on highways. Ford wants to make these helpful driving features available to more people at a lower price.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Sources provide slightly different pricing figures for the Fathom EV, citing $28,350 and $30,000 respectively."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Electrek",
+    "InsideEVs"
+   ],
+   "links": [
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free",
+     "title": "Ford’s BlueCruise Driving Assist System Hits 1 Billion Hands-Free Miles",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise",
+     "title": "Ford's Next-Generation Hands-Free System Could Take On Tesla FSD. It Starts With The Fathom",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/03/ford-hands-free-driving-cheaper-starting-with-30000-fathom-ev-pickup",
+     "title": "Ford wants to make hands-free driving cheaper, starting with the $30,000 Fathom EV pickup",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideevs.com/news/817616/ford-bluecruise-1-billion-miles-hands-free",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T08:38:57+00:00",
      "scale": 3.0,
      "permanence": 3.0,
      "composite": 3.0
     }
    ],
-   "event_date": "2026-12-04T19:49:00+00:00"
+   "event_date": "2026-12-03T08:38:57+00:00"
   },
   {
    "id": "e601e8c65fed99a6",
@@ -1788,6 +2696,327 @@
     }
    ],
    "event_date": "2026-11-30T10:55:00+00:00"
+  },
+  {
+   "id": "a90c2a2162bd0f48",
+   "headline": "General Motors advances battery technology and grid-integrated charging programs",
+   "consensus_summary": "General Motors is developing a new Lithium Manganese-Rich (LMR) battery chemistry scheduled for the 2028 model year, which the company claims will offer higher energy density than current lithium iron phosphate batteries at a comparable cost. Simultaneously, the automaker is expanding its vehicle-to-grid and managed charging initiatives, including a pilot program with Baltimore Gas and Electric that provides financial incentives for customers who allow the utility to schedule their electric vehicle charging.",
+   "summary_long": "General Motors is preparing to launch its LMR battery technology by the 2028 model year, aiming to provide a more energy-dense alternative to current lithium iron phosphate (LFP) options. The company plans to manufacture these cells at its Ultium Cells facility in Tennessee. Beyond hardware, GM is actively integrating its vehicles into the electrical grid through partnerships with utilities like Baltimore Gas and Electric, offering bill credits to owners who participate in managed charging programs. These efforts are part of a broader strategy to improve the value proposition of its electric vehicle lineup and address grid stability concerns. While the company is also utilizing marketing campaigns focused on historical legacy and environmental sustainability to improve its brand image, the core of its current operational focus remains on battery cost-efficiency and grid-service integration.",
+   "simple_summary": "General Motors is working on a new, more powerful type of electric car battery that should be ready by 2028. They are also starting programs that pay car owners to let power companies control when their cars charge. These steps are designed to make electric cars cheaper and easier to use while helping the power grid.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "CleanTechnica emphasizes the company's marketing efforts regarding bees and historical branding, while Electrek focuses specifically on the utility-based financial incentives for EV owners."
+    }
+   ],
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Batteries & Storage"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "Electrek"
+   ],
+   "links": [
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment",
+     "title": "GM Plays The Bee Card To Boost New LMR EV Battery",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/03/this-utility-will-pay-gm-ev-drivers-to-let-it-schedule-their-charging",
+     "title": "This utility will pay GM EV drivers to let it schedule their charging",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/03/more-ev-charging-avoids-grid-stress-gm-gridweave",
+     "title": "What Could Possibly Go Wrong When Everyone Charges Every EV, Everywhere, All At Once?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://cleantechnica.com/2026/12/02/gm-lmr-ev-battery-leafcutter-bees-habitat-conservation-environment",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T05:17:03+00:00",
+     "scale": 2.5,
+     "permanence": 3.0,
+     "composite": 2.8
+    }
+   ],
+   "event_date": "2026-12-02T05:17:03+00:00"
+  },
+  {
+   "id": "feac1419415b895b",
+   "headline": "NASA validates volunteer-led tracking network for deep space missions",
+   "consensus_summary": "NASA has confirmed that a network of volunteer organizations, including academic institutions and commercial entities, successfully tracked the Orion spacecraft during the Artemis II mission. By utilizing diverse ground-based antennas, these groups provided over 500 hours of accurate trajectory data, demonstrating that non-governmental assets can effectively supplement NASA's existing Deep Space Network for future lunar exploration.",
+   "summary_long": "NASA has confirmed that a network of volunteer organizations, including academic institutions and commercial entities, successfully tracked the Orion spacecraft during the Artemis II mission. By utilizing diverse ground-based antennas, these groups provided over 500 hours of accurate trajectory data, demonstrating that non-governmental assets can effectively supplement NASA's existing Deep Space Network for future lunar exploration. The agency analyzed data from 34 volunteer groups, finding that 18 successfully tracked the spacecraft, with 12 maintaining high consistency. This initiative, which builds upon a smaller pilot during Artemis I, suggests that smaller, distributed antennas can provide reliable navigation support for missions beyond low Earth orbit. As NASA moves toward a sustained human presence on the Moon, this 'commercial-first' approach aims to increase tracking flexibility and capacity to meet the growing demands of lunar operations.",
+   "simple_summary": "NASA asked volunteers to help track their spacecraft during a recent trip to the Moon. Many groups, including students and companies, were able to follow the ship accurately using their own equipment. This shows that NASA can use help from outside groups to keep track of future missions to the Moon.",
+   "sources_differ": null,
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine",
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en",
+    "es"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Space"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "La Nación",
+    "NASA Breaking News"
+   ],
+   "links": [
+    {
+     "source": "NASA Breaking News",
+     "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+     "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "La Nación",
+     "url": "https://www.lanacion.com.ar/el-mundo/cristina-koch-y-una-experiencia-en-artemis-ii-veiamos-destellos-azules-cuando-cerrabamos-los-ojos-nid02122026",
+     "title": "Cristina Koch y una experiencia en Artemis II: “Veíamos destellos azules cuando cerrábamos los ojos”",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "La Nación",
+     "url": "https://www.lanacion.com.ar/el-mundo/cristina-koch-recordo-una-experiencia-sorprendente-durante-la-mision-artemis-ii-nid04122026",
+     "title": "Cristina Koch recordó una experiencia sorprendente durante la misión Artemis II",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T15:01:22+00:00",
+     "scale": 2.5,
+     "permanence": 3.0,
+     "composite": 2.8
+    }
+   ],
+   "event_date": "2026-12-04T15:01:22+00:00"
+  },
+  {
+   "id": "58a73643ed0465f2",
+   "headline": "Northern Ireland launches coastal monitoring project to address climate-driven erosion",
+   "consensus_summary": "The Coastal Monitoring and Adaptation Planning (CMAP) project, a €9.6 million initiative, has been launched to track and mitigate the effects of rising sea levels and increased storm activity along the coastlines of Northern Ireland and Ireland. The four-year program utilizes citizen science, where local volunteers collect data and monitor environmental changes to inform future coastal management and protection strategies.",
+   "summary_long": "The CMAP project aims to address the accelerating erosion of Northern Ireland's coastline, a process exacerbated by climate change and the waning of post-glacial land rebound that previously offset sea-level rise. By equipping local communities with tools to measure sand dune changes and habitat health, researchers hope to gather granular data necessary for long-term adaptation planning. The initiative involves multiple stakeholders, including Ulster University and the National Trust, and is funded through the PeacePlus program. This effort is a response to the increasing frequency of severe storms that are visibly altering coastal landscapes and threatening local ecosystems and infrastructure.",
+   "simple_summary": "A new project in Northern Ireland is using local volunteers to help track how rising sea levels and storms are changing the coastline. By collecting data on beaches and dunes, the team hopes to create better plans to protect homes and nature from future damage. This work is necessary because the land is no longer rising to keep up with the sea.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While the BBC focuses on local adaptation and monitoring efforts, The Spectator frames the broader climate discussion around the debate over whether warming temperatures provide net benefits or harms."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 3.0,
+   "composite": 2.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC",
+    "BBC Science",
+    "The Spectator"
+   ],
+   "links": [
+    {
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+     "title": "Meet the people working to save NI's coastline from climate change",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Spectator",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1NkV0RUaFg0UzExTC1nUUhId2d0NDRZeGhoYTl3M1F4Yk44R1FGd2hXYlpWOTFTbjd1dHdONWNkUndUQk90aDVpYU15dVVlc0tkdVpaTlV1bUxzTF9OWGFqcjN3b0JEVDFlSVNzaU1WTkdCYWdTczFyUTFOUENjMlQwQU5ydnYz?oc=5",
+     "title": "Does climate change save more people than it kills?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSMVR2V0lZTkdMLUE5NHoyc0JPLVkwYzZxYUh5RjFKV0h1V2VPUzI5bU1iU0l6S3NhT2pOaUVZSDRxSW9Tb29oX3VEaTZPV29EUU9YNDA4aHllTEE?oc=5",
+     "title": "Climate change: How local people are helping monitor the effects of rising sea levels",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bbc.co.uk/news/articles/cjg462661wxgo?at_medium=RSS&at_campaign=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T11:26:27+00:00",
+     "scale": 2.0,
+     "permanence": 3.0,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-12-03T11:26:27+00:00"
+  },
+  {
+   "id": "ebad02790b3fcdf9",
+   "headline": "Post-COP31 discourse shifts toward non-state climate action",
+   "consensus_summary": "Following the conclusion of the COP31 climate summit, academic and environmental commentators are increasingly arguing that global climate progress can no longer rely solely on unanimous international consensus. The discourse has shifted toward the necessity of decentralized action, emphasizing the role of individual and community-level initiatives to bridge the gap between current emissions trajectories and the 1.5°C warming target established in previous agreements.",
+   "summary_long": "Following the conclusion of the COP31 climate summit, academic and environmental commentators are increasingly arguing that global climate progress can no longer rely solely on unanimous international consensus. The discourse has shifted toward the necessity of decentralized action, emphasizing the role of individual and community-level initiatives to bridge the gap between current emissions trajectories and the 1.5°C warming target established in previous agreements. This shift in perspective follows the 2026 UN Emissions Gap Report, which underscored the persistent failure of global policy frameworks to meet established climate goals. By moving the focus away from the limitations of intergovernmental negotiations, proponents of this view suggest that localized renewable energy adoption and grassroots mobilization may provide a more effective, albeit fragmented, path toward decarbonization.",
+   "simple_summary": "After the recent COP31 climate meeting, experts are saying that waiting for every country to agree on climate rules is taking too long. They suggest that people and local communities should start taking action on their own to reduce pollution. This approach focuses on local projects rather than waiting for big international deals.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether the shift toward individual action is a pragmatic necessity or a secondary supplement to state-level policy."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Climate Policy"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Fortune",
+    "Goshen News",
+    "Mongabay"
+   ],
+   "links": [
+    {
+     "source": "Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOal9lYmFDMFY4Si01WFBjZmowaTA2cEJtSXh6VjZvQ2c0cnNJaldKbnB0MWRfZGVhb0E1YnFzRmQtQS04YzlfWE5CbzhJeWJIWXVkbldZbXBUamJERmFScThCQWdfYnJNUU1DS0t3a0JxNjhLUDU1U3dkVXAxSWE5cTQ2cjljY2ZTQ3A5Q0lVUW9oOWRjRHVFNEU0VFlvOFZERjF2ZU5GSUtqQQ?oc=5",
+     "title": "Columbia Climate School Dean: after COP31, action can’t wait for unanimity",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mongabay",
+     "url": "https://news.mongabay.com/2026/12/after-cop31-what-if-the-most-powerful-climate-action-tool-is-people-commentary",
+     "title": "After COP31, what if the most powerful climate action tool is people? (commentary)",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mongabay",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDZpS29FYUd1YVR4bVRFSXlFRXM4eWhhZzE0TlhqV2tFS1RrX2IxUUZxY014SGZOTHdiQkZBdEpBUkp0cVUzRk40eXZJaHJlSXVocVZUUnNONEp1bGtXQ0YtVHc1dFpiT08yQjFjeTNTcnFKSUhFVnBOUm9mUUlWZ0Y2U2JsdjBQLW5YbjM4LXZDMVRrWG04bXlSVHpRelZEME1kZkNLUkQ5bnZFbS1IVzU2VdIBuAFBVV95cUxNOVdfOVhUWWRQZmJEanA5TGVpTmJfamRTWkVBVDdPN3VVQ2NQSXA0WFdDWXg2dzRURW5adF9uM0Z1YVowSFVYZ3BNN01OWFFXV2RLSnNiVF9QTmdmRnpFRTFwUTQ0Y2tIQ3JBMGE2UUpZWWxFV1Z4QmlIbmRFSE1hLThJVWpVbXlXMDUyeVltS0dyaVJ2TXNlQ2dSaUN6RUpmaGNhWVUxMElxS2VPT1VlaU02VG1DS0p0?oc=5",
+     "title": "After COP31, what if the most powerful climate action tool is people? (commentary) - news",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Goshen News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVmE1NmJfVDdFRmlOQkQ0aDBTajl5ZThJN2hLazVlYnp0bk10RU5vVURzSDUxb1ZFdzlNYkVWZ1owUnR1dTFTY3cyM2t0cDNlMlZYUHRIVUtLWDBYRUR2dTFzTFRpaHBoSmR6RGQ0UGJhaXRrYjk5amNuRHhCWWNrQXlkcTl2dzZPcEUtRk9QTnF1TDhCQUtpaEtEdXg5b3BwYkUxVEVMUXdBOF9sWEFDUXlRVFI0akMtVHc?oc=5",
+     "title": "COP31 Climate Renewables",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOal9lYmFDMFY4Si01WFBjZmowaTA2cEJtSXh6VjZvQ2c0cnNJaldKbnB0MWRfZGVhb0E1YnFzRmQtQS04YzlfWE5CbzhJeWJIWXVkbldZbXBUamJERmFScThCQWdfYnJNUU1DS0t3a0JxNjhLUDU1U3dkVXAxSWE5cTQ2cjljY2ZTQ3A5Q0lVUW9oOWRjRHVFNEU0VFlvOFZERjF2ZU5GSUtqQQ?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-04T15:00:00+00:00",
+     "scale": 3.0,
+     "permanence": 2.0,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-12-04T15:00:00+00:00"
   },
   {
    "id": "ee590084fc807eec",
@@ -1990,557 +3219,91 @@
    "event_date": "2026-12-01T09:04:20+00:00"
   },
   {
-   "id": "0010514b4d3f17e7",
-   "headline": "Explosion at Russian nuclear research center in Sarov kills five workers",
-   "consensus_summary": "An accidental detonation of a conventional propellant charge at the Sarov nuclear research center in Russia has killed five employees. Russian authorities and state atomic corporation Rosatom stated that the incident occurred at a non-nuclear industrial assembly site, that radiation levels remain within normal limits, and that the wider facility continues to operate without posing any danger to the public or the environment.",
-   "summary_long": "Five staff members at the Russian Federal Nuclear Centre in Sarov were killed when a powder charge spontaneously detonated at a conventional ammunition manufacturing facility. Russian officials, including the Emergency Situations Ministry and state nuclear corporation Rosatom, moved quickly to state that the accident occurred at a non-nuclear industrial site completely isolated from fissile materials. Consequently, they confirmed that radiation levels are normal and that there is no wider threat to the public or the environment. The Sarov facility, a historically secretive and closed Soviet-era city established in the 1940s, remains Russia's primary center for nuclear weapons research and development. While regional reporting noted that Ukrainian drone strikes had targeted industrial facilities in the broader Nizhny Novgorod region around the same time, Russian officials did not connect those attacks to the internal accident at the research center. Previous fatal accidents have occurred at the complex, notably a 2019 rocket test explosion that also claimed five scientific lives.",
-   "simple_summary": "Five workers died in an accidental explosion at a weapons research center in Russia. Officials said the accident happened in a part of the facility that does not handle radioactive materials. They also confirmed that radiation levels are normal and the public is safe.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 7.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Science & Medicine",
-    "Geopolitics"
-   ],
-   "source_count": 24,
-   "outlet_count": 24,
-   "lineage_count": 26,
-   "news_source_count": 24,
-   "news_lineage_count": 26,
-   "analysis_sources": [],
-   "item_count": 26,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Europe"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "ABC News Australia",
-    "Al Jazeera",
-    "Anadolu Agency",
-    "BBC World",
-    "CBC Top Stories",
-    "Deutsche Welle",
-    "Euronews",
-    "Financial Times",
-    "Malay Mail",
-    "Meduza (English)",
-    "NYT World",
-    "RTÉ News",
-    "Radio Free Europe/Radio Liberty",
-    "South China Morning Post",
-    "The Express Tribune",
-    "The Guardian World",
-    "The Hindu (International)",
-    "The Japan Times",
-    "The Kathmandu Post",
-    "The Punch",
-    "The Sydney Morning Herald",
-    "Ukrainska Pravda (English)",
-    "Ukrinform",
-    "Washington Post World"
-   ],
-   "links": [
-    {
-     "source": "Anadolu Agency",
-     "url": "https://www.aa.com.tr/en/world/5-employees-killed-in-incident-with-serious-consequences-at-russian-nuclear-center-in-sarov/4147617",
-     "title": "5 employees killed in incident with 'serious consequences' at Russian nuclear center in Sarov",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Radio Free Europe/Radio Liberty",
-     "url": "https://www.rferl.org/a/deadly-incident-nuclear-research-center-sarov-russia/33913260.html",
-     "title": "Five Killed In Incident At Russia's Nuclear Research Center In Sarov",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Ukrinform",
-     "url": "https://www.ukrinform.net/rubric-emergencies/4191651-incident-at-russian-nuclear-centre-in-sarov-reportedly-leaves-dead-and-causes-serious-consequences.html",
-     "title": "Incident at Russian nuclear centre in Sarov reportedly leaves dead and causes serious consequences",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "RTÉ News",
-     "url": "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre",
-     "title": "5 dead after explosion at Russian nuclear research centre",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "NYT World",
-     "url": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-     "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Euronews",
-     "url": "https://www.euronews.com/2026/12/04/five-dead-in-russian-nuclear-centre-incident-with-casualties-among-staff",
-     "title": "Fire kills five at Russia's main nuclear weapons research centre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Meduza (English)",
-     "url": "https://meduza.io/en/news/2026/12/04/nuclear-center-in-sarov-in-russia-s-nizhny-novgorod-region-reports-an-incident-with-serious-consequences",
-     "title": "Nuclear center in Sarov, in Russia’s Nizhny Novgorod region, reports an incident with casualties and ‘serious consequences’",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Meduza (English)",
-     "url": "https://meduza.io/en/news/2026/12/04/five-killed-in-fire-at-russia-s-largest-nuclear-weapons-center",
-     "title": "Five killed in fire at Russia’s largest nuclear weapons center",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Financial Times",
-     "url": "https://www.ft.com/content/6629b2a3-b696-4435-a61c-5ac3d256dca1?syn-25a6b1a6=1",
-     "title": "Explosion at Russia’s secretive nuclear weapons centre kills five",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Sydney Morning Herald",
-     "url": "https://www.smh.com.au/world/europe/five-dead-at-russian-nuclear-facility-20261204-p61k0b.html",
-     "title": "Five dead at Russian nuclear facility",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Kathmandu Post",
-     "url": "https://kathmandupost.com/world/2026/12/04/five-staff-dead-at-russian-nuclear-arms-research-facility-in-unspecified-incident",
-     "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2643897/five-staff-at-russian-nuclear-arms-research-facility-killed-in-unspecified-incident",
-     "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Japan Times",
-     "url": "https://www.japantimes.co.jp/news/2026/12/04/world/russia-nuclear-arms-facility-incident",
-     "title": "Five staff dead at Russian nuclear arms research facility in unspecified incident",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
-     "title": "Explosion at Russian nuclear research center kills 5 employees",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-     "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "CBC Top Stories",
-     "url": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695?cmp=rss",
-     "title": "Emergency at Russia's main nuclear research centre leaves 5 dead",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Hindu (International)",
-     "url": "https://www.thehindu.com/news/international/emergency-at-russias-main-nuclear-research-centre-leaves-five-dead/article71776566.ece",
-     "title": "Emergency at Russia's main nuclear research centre leaves five dead",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Punch",
-     "url": "https://punchng.com/explosion-kills-five-workers-at-russian-nuclear-research-centre",
-     "title": "Explosion kills five workers at Russian nuclear research centre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Guardian World",
-     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-     "title": "Five killed in fire at Russian nuclear research centre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-     "title": "Five killed in explosives accident at Russian nuclear centre, officials say",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-     "title": "What we know about deadly accident at Russian nuclear centre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-04/emergency-incident-at-russian-nuclear-research-centre-in-sarov/107464422",
-     "title": "Five dead in incident at Russian nuclear centre, authorities say",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Malay Mail",
-     "url": "https://www.malaymail.com/news/world/2026/12/04/five-dead-at-russias-secretive-sarov-nuclear-centre-after-munitions-explosion/245990",
-     "title": "Five dead at Russia’s secretive Sarov nuclear centre after munitions explosion",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Washington Post World",
-     "url": "https://www.washingtonpost.com/world/2026/12/04/5-dead-russian-nuclear-facility-incident",
-     "title": "5 killed in ‘spontaneous’ blast at Russian nuclear facility",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ukrainska Pravda (English)",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/04/8066057",
-     "title": "Russian nuclear centre attributes deaths of five employees to \"spontaneous detonation of propellant charge\"",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376893/5-dead-after-fire-russian-nuclear-research-centre",
-     "title": "5 dead after fire at Russian nuclear arms research centre",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.rte.ie/news/2026/1204/1601679-russian-nuclear-centre",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-04T05:27:07+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-04T05:27:07+00:00"
-  },
-  {
-   "id": "01680b740d18b91d",
-   "headline": "Formula 1 season concludes with opening practice sessions in Abu Dhabi",
-   "consensus_summary": "Formula 1 teams and drivers took to the Yas Marina Circuit for the opening practice sessions of the season-ending Abu Dhabi Grand Prix, with Max Verstappen and Lando Norris setting the pace in respective sessions.",
-   "summary_long": "Formula 1 teams and drivers took to the Yas Marina Circuit for the opening practice sessions of the season-ending Abu Dhabi Grand Prix. Max Verstappen posted the fastest lap in the first free practice session for Red Bull ahead of Ferrari's Charles Leclerc, while Lando Norris set the pace in the second session. Several teams utilized the opening sessions to field reserve and rookie drivers ahead of the final race weekend of the 2026 season.",
-   "simple_summary": "Race drivers practiced on the track in Abu Dhabi for the final weekend of the racing season. Different drivers had the fastest times in the practice sessions.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 5.9,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 9,
-   "outlet_count": 9,
-   "lineage_count": 11,
-   "news_source_count": 9,
-   "news_lineage_count": 11,
-   "analysis_sources": [],
-   "item_count": 11,
-   "languages": [
-    "de",
-    "en",
-    "es",
-    "nl",
-    "pt"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "ABC Color",
-    "Der Standard",
-    "Infobae",
-    "La Nación",
-    "La Vanguardia",
-    "Malay Mail",
-    "Metrópoles",
-    "NU.nl",
-    "Ámbito"
-   ],
-   "links": [
-    {
-     "source": "NU.nl",
-     "url": "https://www.nu.nl/formule-1/6418745/verstappen-kan-terugkijken-op-goede-eerste-dag-in-abu-dhabi.html",
-     "title": "Live | Verstappen kan terugkijken op goede eerste dag in Abu Dhabi",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Malay Mail",
-     "url": "https://www.malaymail.com/news/sports/2026/12/04/verstappen-on-top-ahead-of-ferraris-in-opening-abu-dhabi-f1-gp-practice/245988",
-     "title": "Verstappen on top ahead of Ferraris in opening Abu Dhabi F1 GP practice",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/deportes/automovilismo/2026/12/04/norris-marco-el-mejor-tiempo-en-el-segundo-libre-de-abu-dabi",
-     "title": "Norris marcó el mejor tiempo en el segundo libre de Abu Dabi",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/deportes/automovilismo/2026/12/04/norris-por-delante-de-verstappen-y-russell-en-el-segundo-libre-de-abu-dabi",
-     "title": "Norris por delante de Verstappen y Russell en el segundo libre de Abu Dabi",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Der Standard",
-     "url": "https://www.derstandard.at/story/3000000352693/norris-mit-trainingsbestzeit-in-abu-dhabi",
-     "title": "Norris mit Trainingsbestzeit in Abu Dhabi",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/deportes/20261204/11700745/aranes-mari-boya-sera-22-piloto-espanol-debuta-formula-1.html",
-     "title": "El aranés Mari Boya será el 22.º piloto español que debuta en la Fórmula 1",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "La Nación",
-     "url": "https://www.lanacion.com.ar/deportes/colapinto-quedo-15-en-la-primera-practica-libre-del-gran-premio-de-abu-dhabi-la-ultima-fecha-del-nid04122026",
-     "title": "Colapinto quedó 15º en la primera práctica libre del Gran Premio de Abu Dhabi, la última fecha del 2026",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/deportes/franco-colapinto-termino-15-la-primera-practica-del-gp-abu-dhabi-la-formula-1-max-verstappen-fue-el-mas-rapido-n6352469",
-     "title": "Franco Colapinto terminó 15° en la primera práctica del GP de Abu Dhabi de la Fórmula 1: Max Verstappen fue el más rápido",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "La Nación",
-     "url": "https://www.lanacion.com.ar/deportes/automovilismo/franco-colapinto-en-la-formula-1-en-vivo-nid04122026",
-     "title": "Franco Colapinto terminó en el puesto 12 la segunda práctica en Abu Dhabi, tres puestos por detrás de Pierre Gasly",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/deportes/ultima-fecha-formula-1-el-gran-premio-abu-dabi-cronograma-completo-y-como-verlo-vivo-n6351177",
-     "title": "Última fecha de Fórmula 1 en el Gran Premio de Abu Dabi: cronograma completo y cómo verlo en vivo",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/f1-norris-lidera-2o-treino-em-abu-dhabi-bortoleto-e-11o-e-camara-16o",
-     "title": "F1: Norris lidera 2º treino em Abu Dhabi; Bortoleto é 11º e Câmara 16º",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.malaymail.com/news/sports/2026/12/04/verstappen-on-top-ahead-of-ferraris-in-opening-abu-dhabi-f1-gp-practice/245988",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-04T09:13:41+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-04T09:13:41+00:00"
-  },
-  {
-   "id": "3902351f5ecbb5c5",
-   "headline": "New South Wales delays electric vehicle road-user charge",
-   "consensus_summary": "The government of New South Wales, Australia, has postponed the introduction of a planned road-user charge for electric vehicle owners by 12 months, pushing the potential implementation date to July 2028. This decision follows a 2023 High Court ruling that invalidated a similar tax in Victoria, citing constitutional limitations on state-level excise taxes. The delay is intended to allow for further public consultation and to provide the state government additional time to coordinate with the federal government on a potential national framework for road-user charging.",
-   "summary_long": "The government of New South Wales has officially delayed its proposed road-user charge for electric vehicles by one year, with a new potential start date of July 2028. This move is designed to provide the state with more time to evaluate recommendations from a recent parliamentary inquiry, which suggested restructuring the tax as a license fee based on vehicle weight and emissions rather than a flat per-kilometer rate. The delay also reflects ongoing uncertainty regarding the legality of state-level EV taxes following a 2023 High Court of Australia ruling that struck down a similar measure in Victoria on the grounds that only the federal government has the authority to impose such excises. State officials have indicated a preference for a national, harmonized scheme, though progress toward such an agreement remains slow. The postponement is expected to save motorists approximately $64 million in the first year of the originally planned rollout.",
-   "simple_summary": "The state of New South Wales in Australia is waiting another year before starting a new tax on electric car drivers. Officials want more time to talk to the public and work with the national government on a better plan. This delay comes after a court ruled that states might not have the legal power to charge these specific road taxes.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 1.5,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law",
-    "Climate & Energy"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 1,
-   "news_source_count": 4,
-   "news_lineage_count": 1,
-   "analysis_sources": [],
-   "item_count": 1,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Oceania"
-   ],
-   "subtopics": [
-    "Courts"
-   ],
-   "single_source": true,
-   "early_developing": false,
-   "sources": [
-    "camdencourier.com.au",
-    "hardenexpress.com.au",
-    "maitlandmercury.com.au",
-    "redlandcitybulletin.com.au"
-   ],
-   "links": [
-    {
-     "source": "maitlandmercury.com.au",
-     "url": "https://www.maitlandmercury.com.au/story/9403400/one-state-hits-the-brakes-on-electric-vehicle-road-tax",
-     "title": "One state hits the brakes on electric vehicle road tax",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.maitlandmercury.com.au/story/9403400/one-state-hits-the-brakes-on-electric-vehicle-road-tax",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-04T04:30:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-04T04:30:00+00:00"
-  },
-  {
-   "id": "a5fcc43bb214c128",
-   "headline": "Independent Tests Confirm Army Munitions Detonation in Iowa Spread No Toxic Lead Dust",
-   "consensus_summary": "Independent testing by University of Iowa researchers confirmed that the U.S. Army's controlled detonation of nearly 10,000 pounds of degraded lead azide explosives in southeastern Iowa did not produce toxic offsite lead contamination. The findings corroborate earlier assessments by the U.S. Environmental Protection Agency, reassuring local communities and regional officials who had expressed grave concerns about potential air and soil contamination.",
-   "summary_long": "Independent researchers from the University of Iowa reported that air and particle samples collected following the detonation of roughly 9,600 pounds of degraded lead azide at an Iowa military facility contained no elevated levels of lead offsite. The controlled explosion took place after military officials concluded the aging munitions posed an imminent risk of spontaneous detonation as temperatures dropped. Environmental groups and lawmakers had initially fought the plan in court and called for investigations, fearing a toxic plume could drift dozens of miles over residential neighborhoods and farmland. Federal emergency management authorities had advised nearby residents to stay indoors during the event. However, post-detonation testing by both state academic researchers and federal environmental regulators verified that no hazardous lead dust escaped the immediate facility grounds.",
-   "simple_summary": "The U.S. Army safely blew up thousands of pounds of old explosives at a plant in Iowa. Local residents were worried toxic lead dust would spread into the air, but tests by scientists showed the surrounding air and land remained clean and safe.",
+   "id": "afdb20cb3c681e51",
+   "headline": "Anthropic releases theoretical quantum-resistant encryption vulnerability",
+   "consensus_summary": "Anthropic has published a new algorithm capable of breaking specific structured-lattice encryption methods, which are currently used to secure digital communications against future quantum computing threats. While the research demonstrates a mathematical vulnerability, experts and the company itself confirm that the algorithm is currently unusable in practice due to extreme computational requirements that exceed the capabilities of existing hardware.",
+   "summary_long": "Anthropic has released a research paper detailing an algorithm that can theoretically compromise structured-lattice encryption, a cryptographic standard designed to withstand quantum-era attacks. The discovery specifically targets variants of lattice-based methods that were optimized for efficiency, such as those used in modern hybrid security systems. Despite the theoretical breakthrough, the algorithm is currently non-functional for real-world applications because it requires computational power far beyond current or near-future quantum hardware. Cryptography experts and security firms like Cloudflare have emphasized that existing internet security remains unaffected, noting that the algorithm's inefficiency makes it a purely academic concern for the time being. The research has prompted a broader discussion on the long-term security of post-quantum cryptographic standards, with researchers suggesting that the findings will help refine future security upgrades rather than necessitating immediate changes to current protocols.",
+   "simple_summary": "A company called Anthropic found a new way to potentially break the secret codes that keep internet data safe. However, this method is so complicated that no computer in the world is powerful enough to actually use it right now. Your personal information and internet connections remain completely safe.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "The New York Times emphasizes the preceding political controversy and legal challenges leading up to the blast, whereas Inside Climate News and The Guardian focus primarily on the scientific results showing no offsite contamination."
+     "text": "While Nature focuses on the technical implications for lattice-based cryptography, Computerworld emphasizes the public speculation and the duality of AI as both a security threat and a tool."
     }
    ],
    "scale": 2.0,
    "permanence": 2.0,
    "composite": 2.0,
-   "pre_score": 5.0,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Climate & Energy",
-    "Policy & Law"
+    "AI & Technology"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 5,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
    "news_source_count": 3,
-   "news_lineage_count": 5,
-   "analysis_sources": [],
-   "item_count": 5,
+   "news_lineage_count": 3,
+   "analysis_sources": [
+    "EFF"
+   ],
+   "item_count": 4,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [
-    "Regulation"
-   ],
+   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Inside Climate News",
-    "NYT Climate",
-    "The Guardian Environment"
+    "Cloudflare Blog",
+    "Computerworld",
+    "EFF",
+    "Nature News"
    ],
    "links": [
     {
-     "source": "NYT Climate",
-     "url": "https://www.nytimes.com/2026/12/02/climate/lead-contamination-iowa.html",
-     "title": "Independent Scientists Find No Lead Contamination After Iowa Army Blast",
-     "tier": 2,
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03913-3",
+     "title": "Anthropic releases quantum code-breaking algorithm — but the Internet is safe for now",
+     "tier": 1,
      "kind": "news"
     },
     {
-     "source": "NYT Climate",
-     "url": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
-     "title": "Iowa’s Toxic Explosion",
-     "tier": 2,
+     "source": "Cloudflare Blog",
+     "url": "https://blog.cloudflare.com/pq-is-still-safe",
+     "title": "Post-quantum cryptography is still safe",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "NYT Climate",
-     "url": "https://www.nytimes.com/2026/12/01/climate/iowa-lead-azide-army-blast-investigation.html",
-     "title": "Lawmakers Call for Investigation Into Handling of Toxic Explosives in Iowa",
-     "tier": 2,
+     "source": "Computerworld",
+     "url": "https://www.computerworld.com/article/4255820/no-ai-hasnt-broken-imessages-encryption-but-heres-what-it-did-find.html",
+     "title": "No, AI hasn’t broken iMessage’s encryption, but here’s what it did find",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "The Guardian Environment",
-     "url": "https://www.theguardian.com/us-news/2026/dec/02/iowa-lead-detonation-toxicity-testing",
-     "title": "Lead azide detonation in Iowa left no toxic dust, independent testing team says",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Inside Climate News",
-     "url": "https://insideclimatenews.org/news/02122026/no-lead-contamination-after-iowa-detonation",
-     "title": "Iowa Detonation Produced No Offsite Lead Contamination, Independent Researchers Say",
-     "tier": 2,
-     "kind": "news"
+     "source": "EFF",
+     "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+     "title": "What This Week's Cryptography News Means for You",
+     "tier": 3,
+     "kind": "analysis"
     }
    ],
-   "primary_link": "https://www.nytimes.com/2026/11/24/climate/iowas-toxic-explosion.html",
+   "primary_link": "https://www.nature.com/articles/d41586-026-03913-3",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-01T21:01:43+00:00",
+     "at": "2026-12-01T00:00:00+00:00",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-12-01T21:01:43+00:00"
+   "event_date": "2026-12-01T00:00:00+00:00"
   },
   {
    "id": "40f302246aad3d12",
@@ -2620,6 +3383,238 @@
     }
    ],
    "event_date": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "id": "6148a1d7c2bcf0da",
+   "headline": "National Archives recovers original Pearl Harbor attack telegram",
+   "consensus_summary": "The U.S. National Archives has recovered a historic telegram sent on December 7, 1941, which officially notified the War Department of the Japanese attack on Pearl Harbor. The document, which had been slated for private auction, was secured by the agency's Art Recovery Team and will be displayed at the National Archives Museum in Washington, D.C., ahead of the 85th anniversary of the event.",
+   "summary_long": "The U.S. National Archives has successfully recovered a nine-word telegram that served as a critical notification of the attack on Pearl Harbor. Sent by Admiral Husband E. Kimmel to the War Department Signal Center on December 7, 1941, the message confirmed that hostilities had commenced with an air raid. The document was identified by the National Archives' Art Recovery Team while it was being offered for sale at a Maryland auction house. It will be integrated into the permanent holdings of the Adjutant General’s Office and exhibited to the public from December 2026 through early 2027. This recovery provides a tangible link to the start of the United States' involvement in World War II, arriving as the nation prepares to mark the 85th anniversary of the attack.",
+   "simple_summary": "The U.S. government has found a lost telegram from 1941 that announced the attack on Pearl Harbor. The message was found at an auction and will now be kept in the National Archives. It will be shown to the public to help people remember the start of World War II.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Popular Science",
+    "Smithsonian Magazine",
+    "The Hill"
+   ],
+   "links": [
+    {
+     "source": "Popular Science",
+     "url": "https://www.popsci.com/technology/lost-pearl-harbor-telegram-world-war-2",
+     "title": "Telegram announcing WWII attack on Pearl Harbor discovered 85 years later",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/blogs/in-the-know/6258058-pearl-harbor-telegram-recovered",
+     "title": "National Archives recovers Pearl Harbor telegram ahead of 85th attack anniversary",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/smart-news/a-nine-word-telegram-reporting-the-pearl-harbor-attack-has-been-discovered-85-years-after-the-date-which-will-live-in-infamy-180989984",
+     "title": "A Nine-Word Telegram Reporting the Pearl Harbor Attack Has Been Discovered, 85 Years After the 'Date Which Will Live in Infamy'",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.popsci.com/technology/lost-pearl-harbor-telegram-world-war-2",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T12:43:51+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-02T12:43:51+00:00"
+  },
+  {
+   "id": "1ab5009f42c87f6a",
+   "headline": "Physicists propose quantum chromodynamics as explanation for dark energy",
+   "consensus_summary": "Researchers have published a theoretical framework in the Astrophysical Journal suggesting that dark energy, the force driving the universe's accelerated expansion, may originate from the strong nuclear force rather than requiring new, undiscovered particles. By applying quantum chromodynamics—the established theory governing quarks and gluons—to the vacuum of space, the team found that their model aligns with existing observations of Type Ia supernovas and the cosmic microwave background. While the hypothesis offers a potential solution to a major cosmological mystery, it remains a theoretical proposal that requires further testing against future observational data.",
+   "summary_long": "A team of physicists has proposed that dark energy, which accounts for approximately 70% of the universe's energy, may be an emergent property of the strong nuclear force. This theory utilizes quantum chromodynamics (QCD) to describe the energy within the quantum vacuum, suggesting that the vacuum's interaction with gravity could account for cosmic acceleration without the need for ad hoc fields or new particles. The researchers validated their model by comparing it against data from Type Ia supernovas and the cosmic microwave background, finding that it matches current observations as effectively as standard cosmological models. This development is significant because it attempts to bridge the gap between the Standard Model of particle physics and the observed expansion of the universe. However, the research is currently a theoretical framework; the team acknowledges that future observations from next-generation space telescopes will be necessary to test the model's predictions and determine if it accurately describes the history and fate of the cosmos.",
+   "simple_summary": "Scientists have a new idea about why the universe is expanding faster and faster. They think a force that holds atoms together might also be pushing the universe apart. This theory could explain a big mystery in space without needing to invent new types of particles.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the potential for a breakthrough in understanding dark matter, while others focus specifically on the mechanism of dark energy."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Physics"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Discover Magazine",
+    "Space.com",
+    "Universe Today"
+   ],
+   "links": [
+    {
+     "source": "Space.com",
+     "url": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
+     "title": "Dark energy may emerge from the same force that holds the universe together",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Discover Magazine",
+     "url": "https://www.discovermagazine.com/new-hypothesis-claims-dark-energy-may-emerge-from-known-particles-without-new-physics-50062",
+     "title": "New Hypothesis Claims Dark Energy May Emerge from Known Particles, Without New Physics",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Universe Today",
+     "url": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
+     "title": "Searching for the \"Fingerprints\" of Dark Matter in the Universe",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.space.com/astronomy/dark-universe/dark-energy-may-emerge-from-the-same-force-that-holds-the-universe-together",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T20:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-02T20:00:00+00:00"
+  },
+  {
+   "id": "c501c6f207f137de",
+   "headline": "Hull and East Yorkshire Mayor Luke Campbell resigns from Reform UK",
+   "consensus_summary": "Luke Campbell, the elected mayor of Hull and East Yorkshire, has resigned from the Reform UK party, citing persistent media scrutiny and efforts to undermine his leadership. Campbell, who remains under police investigation regarding allegations of misconduct involving inappropriate images, maintains his innocence and has refused to step down from his mayoral position, opting to continue his term as an independent.",
+   "summary_long": "Luke Campbell, the mayor of Hull and East Yorkshire, has officially left the Reform UK party, stating that the move is necessary to better serve his region while navigating what he describes as relentless press intrusion. The resignation follows intense public and political pressure, including calls from local Labour MPs and council leaders for him to step aside while he is the subject of a police investigation into allegations that he shared naked images of himself with a colleague. Campbell has categorically denied these claims, labeling them as meritless and part of a workplace dispute. Despite the loss of party affiliation and ongoing criticism regarding his administration's vision, Campbell insists he will remain in office to focus on his regional agenda, including youth employment initiatives, until his term concludes or the legal process reaches a resolution.",
+   "simple_summary": "The mayor of Hull and East Yorkshire has quit his political party after facing negative media attention. He is currently being investigated by the police for alleged personal misconduct, which he denies. He plans to keep his job as mayor and work as an independent leader.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some reports emphasize the mayor's claim that national politics hindered his work, while others focus primarily on the pressure caused by the ongoing police investigation."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Politics",
+    "BBC UK",
+    "The Guardian World"
+   ],
+   "links": [
+    {
+     "source": "BBC Politics",
+     "url": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss",
+     "title": "Mayor says naked image claims are 'utter nonsense'",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/05/reform-mayor-luke-campbell-quits-party-citing-relentless-press-intrusion",
+     "title": "Reform mayor Luke Campbell quits party citing ‘relentless press intrusion’",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "BBC UK",
+     "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
+     "title": "Mayor Luke Campbell quits Reform UK",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bbc.co.uk/news/articles/cm62pd7108n2o?at_medium=RSS&at_campaign=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T05:59:33+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-03T05:59:33+00:00"
   },
   {
    "id": "860a77e02b97ffcd",
@@ -2774,6 +3769,466 @@
    "event_date": "2026-12-04T14:21:17+00:00"
   },
   {
+   "id": "c00d5216ee01dda0",
+   "headline": "Routine seismic activity recorded across Pacific Ring of Fire nations",
+   "consensus_summary": "On December 4 and 5, 2026, national geological agencies in Peru, Chile, Colombia, Mexico, and the United States reported a series of routine, low-to-moderate magnitude seismic events. These tremors, consistent with the ongoing tectonic activity characteristic of the Pacific Ring of Fire, were monitored by official bodies such as the IGP, CSN, SGC, SSN, and USGS, with no reports of major damage or casualties.",
+   "summary_long": "Geological monitoring agencies across the Americas recorded multiple seismic events on December 4 and 5, 2026, as part of the standard tectonic activity associated with the Pacific Ring of Fire. These tremors, which included localized movements in regions such as Puno, Peru, and various zones in Chile, Mexico, and Colombia, were documented by official institutions including the Instituto Geofísico del Perú and the U.S. Geological Survey. While these events are frequent in these geologically active regions, they serve as a reminder of the constant subduction processes between tectonic plates, such as the Nazca and South American plates. Authorities continue to emphasize that there is no scientific method to predict these earthquakes, and they maintain public safety protocols for earthquake preparedness and emergency response.",
+   "simple_summary": "Several countries along the Pacific coast experienced small earthquakes over the last two days. These events are normal for this part of the world because of how the earth's plates move underground. No major damage was reported, and experts remind people that earthquakes cannot be predicted.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 6.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 14,
+   "news_source_count": 3,
+   "news_lineage_count": 14,
+   "analysis_sources": [],
+   "item_count": 15,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "El Comercio (Perú)",
+    "Gestión",
+    "Infobae"
+   ],
+   "links": [
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-5-y-6-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia",
+     "title": "Temblor en EE.UU. EN VIVO hoy, 5 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Gestión",
+     "url": "https://gestion.pe/mix/respuestas/temblor-en-peru-en-vivo-hoy-3-y-4-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-igp-nnda-nnrt-noticia",
+     "title": "Temblor en Perú EN VIVO hoy, 4 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el IGP",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Gestión",
+     "url": "https://gestion.pe/mix/respuestas/temblor-en-peru-en-vivo-hoy-5-de-noviembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-igp-arequipa-ica-lima-nnda-nnrt-noticia",
+     "title": "Temblor en Perú EN VIVO hoy, 5 de noviembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el IGP",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-3-y-4-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia",
+     "title": "Temblor en Colombia EN VIVO hoy, 4 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SGC",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-3-y-4-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-nnda-nnrt-noticia",
+     "title": "Temblor en Chile EN VIVO hoy, 4 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-5-y-6-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia",
+     "title": "Temblor en Chile EN VIVO hoy, 5 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/hoy-temblor-en-peru-en-vivo-ultimos-sismos-3-y-4-de-diciembre-2026-hora-magnitud-y-epicentro-del-reporte-segun-el-igp-instituto-geofisico-del-peru-lima-junin-callao-lbposting-noticia",
+     "title": "Temblor en Perú hoy, viernes 4 de diciembre: dónde se registró el último sismo y cuál fue su magnitud",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-5-y-6-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-ssn-microsismo-cdmx-nnda-nnrt-noticia",
+     "title": "Temblor en México EN VIVO hoy, 5 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía SSN",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-3-y-4-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-socaire-ollague-lbposting-noticia",
+     "title": "Temblor en Chile hoy, viernes 4 de diciembre: revisa los últimos sismos según el CSN",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-segun-el-funvisis-del-3-al-4-de-diciembre-de-2026-y-ultimos-sismos-proteccion-civil-caracas-la-guaira-lbposting-noticia",
+     "title": "Temblor en Venezuela: reportes de los últimos sismos del viernes 4 de diciembre de 2026",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-epicentro-intensidad-y-magnitud-del-ultimo-sismo-reportado-el-5-y-6-de-diciembre-de-2026-segun-el-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia",
+     "title": "Temblor en Venezuela: últimos sismos reportados este sábado 5 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-del-3-al-4-de-diciembre-de-2026-y-ultimos-sismos-reportados-por-el-ssn-servicio-sismologico-nacional-cdmx-lbposting-noticia",
+     "title": "Temblor en México: reportes de los últimos sismos del viernes 4 de diciembre de 2026",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-segun-el-ssn-del-5-al-6-de-diciembre-de-2026-y-reportes-de-los-ultimos-sismos-servicio-sismologico-nacional-cdmx-lbposting-noticia",
+     "title": "Temblor en México hoy: sigue los reportes de los últimos sismos según el SSN",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-via-el-sgc-del-3-al-4-de-diciembre-de-2026-y-reportes-de-los-ultimos-sismos-servicio-geologico-colombiano-choco-manizales-lbposting-noticia",
+     "title": "Temblor en Colombia: reportes de los últimos sismos del viernes 4 de diciembre de 2026",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/mexico/2026/12/05/temblor-hoy-en-mexico-noticias-actividad-sismica-5-de-diciembre-de-2026",
+     "title": "Temblor hoy en México: noticias actividad sísmica 5 de diciembre de 2026",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://gestion.pe/mix/respuestas/temblor-en-peru-en-vivo-hoy-3-y-4-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-igp-nnda-nnrt-noticia",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-05T00:30:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-05T00:30:00+00:00"
+  },
+  {
+   "id": "6b06bf1a509130fd",
+   "headline": "Speculation grows regarding the political future of British Prime Minister Keir Starmer",
+   "consensus_summary": "The Economist has published a series of articles and editorial commentary questioning the viability of Keir Starmer’s leadership of the British Labour Party, citing perceived failures in governance and suggesting that a leadership transition may be necessary. While the publication is actively tracking potential successors and analyzing the political climate, Starmer remains in office and has indicated an intention to continue his tenure.",
+   "summary_long": "The Economist has intensified its criticism of British Prime Minister Keir Starmer, with recent editorial content explicitly calling for his resignation and analyzing the potential field of candidates who might replace him. These reports characterize his administration as having failed to meet expectations, arguing that the current governance is inadequate for the challenges facing the United Kingdom. Despite this intense media scrutiny and the publication's focus on tracking leadership odds, there is no evidence of a formal party challenge or an imminent resignation. The situation remains a matter of political commentary and speculation rather than a change in the actual structure of the government or the leadership of the Labour Party.",
+   "simple_summary": "British Prime Minister Keir Starmer is facing calls from a major magazine to step down from his job. The magazine says he has not done a good job leading the country. Even though they are talking about who might replace him, he is still the Prime Minister and has not said he will leave.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "The reports differ in tone, ranging from analytical tracking of leadership odds to direct editorial demands for the Prime Minister's resignation."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Economist Britain",
+    "The Economist Leaders"
+   ],
+   "links": [
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/britain/2026/05/12/sir-keir-starmer-is-on-the-way-out",
+     "title": "Sir Keir Starmer is on the way out",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Leaders",
+     "url": "https://www.economist.com/leaders/2026/05/14/sir-keir-starmer-has-failed-abjectly-he-should-go",
+     "title": "Sir Keir Starmer has failed abjectly. He should go",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/interactive/2025-british-politics/leadership-contest",
+     "title": "Who is leading the race to replace Sir Keir Starmer?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/britain/2026/05/12/blighty-newsletter-keir-today-gone-tomorrow",
+     "title": "Blighty newsletter: Keir today, gone tomorrow?",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.economist.com/britain/2026/05/12/sir-keir-starmer-is-on-the-way-out",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-05-12T10:46:48+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-05-12T10:46:48+00:00"
+  },
+  {
+   "id": "2dc9fc728f98c95a",
+   "headline": "Severe winter storm causes widespread flooding in Southern California",
+   "consensus_summary": "A powerful winter storm system has struck Southern California, triggering significant flash flooding, mudslides, and emergency water rescues across the region. The National Weather Service issued urgent warnings as the storm delivered intense, concentrated rainfall, leading to submerged vehicles and evacuations in affected communities.",
+   "summary_long": "A severe winter storm has impacted Southern California, resulting in dangerous flash flooding and mudflows that have disrupted local infrastructure and necessitated emergency rescues. Unlike typical atmospheric river events that feature a clear, predictable moisture path, this system has proven difficult for forecasters to track, leading to localized but intense damage. While the immediate impact involves property damage and the displacement of residents, the event highlights the ongoing vulnerability of the region's infrastructure to extreme weather events. Damage assessments are currently underway as the storm continues to move through the area.",
+   "simple_summary": "A strong winter storm is causing heavy rain and flooding in Southern California. Many streets are underwater, and some people have had to be rescued from their cars. Officials are warning residents to stay safe as the storm continues to cause damage.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Guardian emphasizes the visual impact and human toll through photography, while the New York Times focuses on the meteorological difficulty of predicting the storm's path."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NYT Climate",
+    "The Guardian Environment"
+   ],
+   "links": [
+    {
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+     "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian Environment",
+     "url": "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures",
+     "title": "Flooding, water rescues and torrential rain as storm pummels California – in pictures",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/02/us/la-rain-floods-california-storm.html",
+     "title": "Storm Pummels Southern California With Heavy Rain, Flooding and Mudflows: What to Know",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-01T08:10:05+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-01T08:10:05+00:00"
+  },
+  {
+   "id": "1ad8438bf7c81dba",
+   "headline": "Hawaii's reliance on maritime fuel imports highlights infrastructure constraints",
+   "consensus_summary": "Hawaii's energy infrastructure is characterized by a heavy dependence on maritime logistics, as the state possesses only one oil refinery and lacks inter-island pipelines. The Par Hawaii refinery on Oahu provides a significant portion of the state's gasoline and distillate needs, but it cannot meet total demand, particularly for jet fuel, forcing the state to import refined products from international and domestic sources via tanker.",
+   "summary_long": "Hawaii's energy security is uniquely tied to maritime transport due to its geographic isolation and lack of internal pipeline infrastructure. The state's sole refinery, Par Hawaii, produces roughly 60% of the state's gasoline and nearly all of its distillate, yet it only satisfies about 40% of Hawaii's jet fuel requirements. Because no pipelines connect the islands, all fuel distribution beyond Oahu must be handled by barges, while crude oil and refined product imports arrive via tankers at a single-point mooring system. This logistical configuration makes the state highly sensitive to supply chain disruptions and necessitates consistent imports from international markets like South Korea and Japan to maintain energy stability.",
+   "simple_summary": "Hawaii has only one oil refinery and no pipelines to move fuel between its islands. Because of this, the state must rely on ships to bring in most of its oil and fuel from other countries and states. This makes Hawaii's energy supply very dependent on ocean shipping.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Fossil Fuels",
+    "Trade"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "EIA Today in Energy"
+   ],
+   "links": [
+    {
+     "source": "EIA Today in Energy",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+     "title": "Hawaii imports fuel to supplement its lone oil refinery",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/02/hawaii-imports-fuel-to-supplement-its-lone-oil-refinery",
+     "title": "Hawaii Imports Fuel to Supplement Its Lone Oil Refinery",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-01T14:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-01T14:00:00+00:00"
+  },
+  {
+   "id": "c8bd77c5c4823c20",
+   "headline": "Video game depiction of Florida highlights gap between digital and real-world environmental conditions",
+   "consensus_summary": "The release of Grand Theft Auto VI, set in a fictionalized version of Florida, has prompted critical analysis of how the game's hyper-realistic environment contrasts with the state's actual ecological and socioeconomic challenges. While the game accurately models the state's geography and weather systems, it omits the visible impacts of climate change, such as coral bleaching and the consequences of rapid overdevelopment, which are currently affecting the real-world Everglades and coastal regions.",
+   "summary_long": "The latest installment of the Grand Theft Auto franchise, set in a virtual Florida called 'Leonida,' has drawn significant attention for its high-fidelity recreation of the state's landscape, including its weather patterns and biodiversity. Journalists and environmental experts have used the game's release to contrast its digital environment with the reality of Florida's current climate crisis. While the game features a wide array of native species and realistic storm systems, it presents a sanitized version of the state that lacks the visible signs of environmental degradation, such as bleached coral reefs and the displacement of wildlife due to rising sea levels. Furthermore, the game's narrative touches on socioeconomic themes like housing instability and labor exploitation, which mirror real-world policy shifts in Florida regarding worker protections and environmental regulation. The analysis suggests that while the game succeeds in capturing the aesthetic of the state, it serves as a static snapshot that fails to reflect the ongoing, rapid ecological decline of the actual region.",
+   "simple_summary": "A popular new video game set in Florida looks very realistic, including the plants and animals found there. However, experts point out that the game leaves out real problems like dying coral reefs and the effects of climate change. The game shows what Florida looks like, but it does not show the environmental damage that is happening in the real world today.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Above the Law",
+    "Inside Climate News"
+   ],
+   "links": [
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/02122026/is-grand-theft-autos-florida-accurate",
+     "title": "Is Grand Theft Auto’s Florida Accurate?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Above the Law",
+     "url": "https://abovethelaw.com/2026/12/what-lawyers-can-learn-about-ai-from-grand-theft-auto",
+     "title": "What Lawyers Can Learn About AI From Grand Theft Auto",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Above the Law",
+     "url": "https://abovethelaw.com/2026/12/young-lawyers-stop-trying-to-look-like-lawyers",
+     "title": "Young Lawyers, Stop Trying To Look Like Lawyers",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideclimatenews.org/news/02122026/is-grand-theft-autos-florida-accurate",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T13:30:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-02T13:30:00+00:00"
+  },
+  {
    "id": "ac897551aed6e27c",
    "headline": "The Guardian launches 2026 charity appeal for climate disaster relief",
    "consensus_summary": "The Guardian newspaper has initiated its 2026 annual charity appeal, aiming to raise funds for humanitarian organizations providing emergency aid and resilience support to communities impacted by extreme weather events. The campaign focuses on regions suffering from the effects of climate change, including drought, flooding, and famine, with proceeds directed to Care International UK, the Global Greengrants Fund UK, and the Gumbi Education Fund.",
@@ -2845,6 +4300,72 @@
     }
    ],
    "event_date": "2026-12-04T12:00:52+00:00"
+  },
+  {
+   "id": "463b95733d113658",
+   "headline": "NASA's Curiosity rover continues long-term surface imaging mission",
+   "consensus_summary": "NASA's Curiosity rover has successfully utilized its Mars Descent Imager (MARDI) for over 5,000 Martian days, repurposing the descent camera for continuous surface documentation. Originally designed only for landing, the instrument now captures systematic 'sidewalk' mosaics of the Martian terrain, providing researchers with consistent visual data on geological features like rock layers and mineral veins along the rover's path.",
+   "summary_long": "NASA's Curiosity rover has surpassed 5,000 sols of operation, with its Mars Descent Imager (MARDI) continuing to provide critical scientific data. Although the camera was initially intended only to record the rover's descent into Gale Crater and was not verified for surface operations, the mission team successfully adapted its use for long-term exploration. By capturing images during twilight hours to mitigate lighting challenges and dust interference, the team has created continuous, high-resolution mosaics of the rover's drive path. These images allow scientists to track geological trends, such as the distribution of nodules and fractured terrain, across the Martian surface. This ongoing utility highlights the rover team's ability to innovate and extend the functionality of aging hardware to maximize scientific return.",
+   "simple_summary": "NASA's Curiosity rover on Mars is still using a small camera that was meant only for its landing over 14 years ago. Scientists figured out how to use this camera to take pictures of the ground as the rover drives. These photos help researchers study rocks and the Martian landscape in great detail.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Space"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NASA Breaking News",
+    "NASA Science (.gov)"
+   ],
+   "links": [
+    {
+     "source": "NASA Breaking News",
+     "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+     "title": "Sols 5091-5096: The Little Camera That Could",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "NASA Science (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiMEY3TmhjQW81WHVVSXJFUG9IOXkwNGdPeUNTaE9DXzY5cUZMR2xOemFWa3gyaG9RazZWbEJMNHVwNEo3VWI1WWVsbEhqelR2TmhDS0dlaGUzT01SOGRPRVJURmtidzRqWGJydmtwRmJFc0hoNjN5VnJraGQtUkE?oc=5",
+     "title": "Sols 5091-5096: The Little Camera That Could",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-05T00:20:06+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-05T00:20:06+00:00"
   },
   {
    "id": "dde982891635a933",
