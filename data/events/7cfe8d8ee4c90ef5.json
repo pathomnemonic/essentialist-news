@@ -1,18 +1,26 @@
 {
  "id": "7cfe8d8ee4c90ef5",
- "headline": "The climate case for BAAJA, according to a Biden official",
- "consensus_summary": "On Thursday, President Donald Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA.",
- "summary_long": "On Thursday, President Donald Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA. The law will help speed up the construction of energy infrastructure across the country. It is largely technology neutral, meaning oil pipelines and green energy projects can benefit from it.",
- "simple_summary": "On Thursday, President Donald Trump signed the Bipartisan American Affordability and Jobs Act, or BAAJA.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "United States Enacts Bipartisan Energy Permitting Reform Law",
+ "consensus_summary": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 into law. The legislation is designed to accelerate the construction of US energy infrastructure by streamlining the federal permitting process. Because the law is technology-neutral, its faster approval pathways apply to fossil fuel infrastructure such as oil and gas pipelines as well as renewable energy installations and battery storage projects.",
+ "summary_long": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), establishing significant federal permitting reforms intended to speed up energy infrastructure development across the United States. The law applies broadly across the energy sector, easing regulatory hurdles for both traditional fossil fuel projects and clean energy systems. Supporters on the political left, including some former climate policy officials, argue that faster permitting is essential for scaling up grid-connected renewable energy to meet rising electricity demand. Conversely, environmental critics warn that softening procedural safeguards weakens long-standing legal tools used by conservation groups and Native American tribes to challenge oil and gas projects. Mainstream environmental protections under laws such as the Clean Water Act and Endangered Species Act remain legally intact.",
+ "simple_summary": "A new law in the United States makes it easier and faster to build energy projects. The rules apply to both green energy, like solar and wind, and traditional energy like oil pipelines. Supporters say it will help build power lines faster, while critics worry it reduces environmental checks.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Clean energy outlets emphasize the benefits for battery storage and renewables, whereas political coverage highlights intra-party debates and President Trump's focus on oil pipelines."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 5.0,
+ "composite": 5.5,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Policy & Law",
   "Climate & Energy"
  ],
  "source_count": 3,
@@ -26,8 +34,15 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Batteries & Storage",
+  "Fossil Fuels",
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +85,9 @@
  "score_history": [
   {
    "at": "2026-12-03T23:53:22+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-03T23:53:22+00:00"

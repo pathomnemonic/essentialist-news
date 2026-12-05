@@ -16,7 +16,8 @@
  "pre_score": 7.0,
  "score_flags": [
   "median_of_2_judgments",
-  "median_of_3_judgments"
+  "median_of_3_judgments",
+  "median_of_2_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -29,7 +30,7 @@
  "news_source_count": 33,
  "news_lineage_count": 34,
  "analysis_sources": [],
- "item_count": 53,
+ "item_count": 59,
  "languages": [
   "en",
   "es"
@@ -375,6 +376,13 @@
    "kind": "news"
   },
   {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/weisses-haus-dieser-mann-soll-trump-aus-dem-kommunikations-tief-helfen/100275276.html",
+   "title": "Wei\u00dfes Haus: Dieser Mann soll Trump aus dem Kommunikations-Tief helfen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "The Hill",
    "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary",
    "title": "Trump names Waltz as new White House press secretary",
@@ -436,7 +444,6 @@
  ],
  "event_date": "2026-12-05T03:01:07+00:00",
  "merged_event_ids": [
-  "39e4ab5e0d1b710b",
-  "83b66c8332781c7f"
+  "067fdf2a05d27d92"
  ]
 }

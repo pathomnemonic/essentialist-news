@@ -10,11 +10,12 @@
    "text": "Iranian military command claims the crash was caused by friendly fire from another US jet, while US officials state the cause remains under investigation."
   }
  ],
- "scale": 2.0,
+ "scale": 3.5,
  "permanence": 2.0,
- "composite": 2.0,
+ "composite": 2.8,
  "pre_score": 7.0,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -28,7 +29,7 @@
  "news_source_count": 31,
  "news_lineage_count": 34,
  "analysis_sources": [],
- "item_count": 47,
+ "item_count": 58,
  "languages": [
   "en"
  ],
@@ -119,9 +120,30 @@
    "kind": "news"
   },
   {
-   "source": "El Mundo",
-   "url": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
-   "title": "El misterio del F-16 de EEUU ca\u00eddo en Ormuz: \u00bfderribo, accidente, o 'fuego amigo'?",
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/tres-petroleros-son-atacados-en-el-estrecho-de-ormuz/a-80150199?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Tres petroleros son atacados en el estrecho de Ormuz",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/tres-barcos-cisterna-son-alcanzados-por-proyectiles-cerca-del-estrecho-de-ormuz",
+   "title": "Tres barcos cisterna son alcanzados por proyectiles cerca del estrecho de Ormuz",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/ir\u00e1n-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Ir\u00e1n atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/iran-atribuye-a-fuego-amigo-la-caida-de-avion-militar-estadounidense-en-estrecho-de-ormuz",
+   "title": "Ir\u00e1n atribuye a \u201cfuego amigo\u201d la ca\u00edda de avi\u00f3n militar estadounidense en estrecho de Ormuz",
    "tier": 2,
    "kind": "news"
   },
@@ -147,37 +169,9 @@
    "kind": "news"
   },
   {
-   "source": "El Universal",
-   "url": "https://www.eluniversal.com.mx/mundo/eu-rescata-a-piloto-de-f-16-cerca-del-estrecho-de-ormuz-iran-senala-fuego-amigo-de-aeronave-estadounidense",
-   "title": "EU rescata a piloto de F-16 cerca del estrecho de Ormuz; Ir\u00e1n se\u00f1ala \"fuego amigo\" de aeronave estadounidense",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "La Tercera",
-   "url": "https://www.latercera.com/mundo/noticia/avion-militar-estadounidense-se-estrella-en-el-estrecho-de-ormuz-y-piloto-es-rescatado",
-   "title": "Avi\u00f3n militar estadounidense se estrella en el estrecho de Ormuz y piloto es rescatado",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Deutsche Welle (Espa\u00f1ol)",
-   "url": "https://www.dw.com/es/ir\u00e1n-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-rdf",
-   "title": "Ir\u00e1n atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "La Tercera",
-   "url": "https://www.latercera.com/mundo/noticia/iran-atribuye-a-fuego-amigo-la-caida-de-avion-militar-estadounidense-en-estrecho-de-ormuz",
-   "title": "Ir\u00e1n atribuye a \u201cfuego amigo\u201d la ca\u00edda de avi\u00f3n militar estadounidense en estrecho de Ormuz",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Clar\u00edn",
-   "url": "https://www.clarin.com/mundo/fuego-amigo-iran-apunto-estados-unidos-derribo-caza-f-16-estrecho-ormuz_0_xl6UoTEaYF.html",
-   "title": "\"Fuego amigo\", Ir\u00e1n apunt\u00f3 a Estados Unidos por el derribo de un Caza F-16 sobre estrecho de Ormuz",
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/el-mundo/iran-apunta-a-eeuu-tras-el-choque-del-caza-f-16-en-el-estrecho-de-ormuz-y-dice-que-se-debio-a-fuego-nid05122026",
+   "title": "Ir\u00e1n apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi\u00f3 a fuego amigo",
    "tier": 2,
    "kind": "news"
   },
@@ -189,16 +183,37 @@
    "kind": "news"
   },
   {
-   "source": "La Naci\u00f3n",
-   "url": "https://www.lanacion.com.ar/el-mundo/iran-apunta-a-eeuu-tras-el-choque-del-caza-f-16-en-el-estrecho-de-ormuz-y-dice-que-se-debio-a-fuego-nid05122026",
-   "title": "Ir\u00e1n apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi\u00f3 a fuego amigo",
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/mundo/el-ejercito-eeuu-confirmo-que-el-piloto-del-caza-f-16-derribado-el-estrecho-ormuz-esta-en-buen-estado-n6352946",
+   "title": "El Ej\u00e9rcito de EEUU confirm\u00f3 que el piloto del caza F-16 derribado en el estrecho de Ormuz est\u00e1 \"en buen estado\"",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "Deutsche Welle (Espa\u00f1ol)",
-   "url": "https://www.dw.com/es/tres-petroleros-son-atacados-en-el-estrecho-de-ormuz/a-80150199?maca=spa-rss-sp-all-1122-rdf",
-   "title": "Tres petroleros son atacados en el estrecho de Ormuz",
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/eu-rescata-a-piloto-de-f-16-cerca-del-estrecho-de-ormuz-iran-senala-fuego-amigo-de-aeronave-estadounidense",
+   "title": "EU rescata a piloto de F-16 cerca del estrecho de Ormuz; Ir\u00e1n se\u00f1ala \"fuego amigo\" de aeronave estadounidense",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
+   "title": "El misterio del F-16 de EEUU ca\u00eddo en Ormuz: \u00bfderribo, accidente, o 'fuego amigo'?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/avion-militar-estadounidense-se-estrella-en-el-estrecho-de-ormuz-y-piloto-es-rescatado",
+   "title": "Avi\u00f3n militar estadounidense se estrella en el estrecho de Ormuz y piloto es rescatado",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Clar\u00edn",
+   "url": "https://www.clarin.com/mundo/fuego-amigo-iran-apunto-estados-unidos-derribo-caza-f-16-estrecho-ormuz_0_xl6UoTEaYF.html",
+   "title": "\"Fuego amigo\", Ir\u00e1n apunt\u00f3 a Estados Unidos por el derribo de un Caza F-16 sobre estrecho de Ormuz",
    "tier": 2,
    "kind": "news"
   },
@@ -425,6 +440,6 @@
  ],
  "event_date": "2026-12-04T23:30:33+00:00",
  "merged_event_ids": [
-  "80440adb9acf75a3"
+  "59ece3ac6bbaa94a"
  ]
 }
