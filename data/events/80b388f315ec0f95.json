@@ -10,11 +10,12 @@
    "text": "Iranian military command claims the crash was caused by friendly fire from another US jet, while US officials state the cause remains under investigation."
   }
  ],
- "scale": 3.5,
+ "scale": 4.0,
  "permanence": 2.0,
- "composite": 2.8,
+ "composite": 3.0,
  "pre_score": 7.0,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments",
   "median_of_2_judgments"
  ],
@@ -23,13 +24,13 @@
  "domains": [
   "Geopolitics"
  ],
- "source_count": 41,
- "outlet_count": 41,
+ "source_count": 42,
+ "outlet_count": 42,
  "lineage_count": 34,
  "news_source_count": 31,
  "news_lineage_count": 34,
  "analysis_sources": [],
- "item_count": 58,
+ "item_count": 69,
  "languages": [
   "en"
  ],
@@ -61,6 +62,7 @@
   "France 24",
   "Haaretz",
   "IRNA (English)",
+  "Infobae",
   "La Naci\u00f3n",
   "La Tercera",
   "La Vanguardia",
@@ -162,13 +164,6 @@
    "kind": "news"
   },
   {
-   "source": "Deutsche Welle (Espa\u00f1ol)",
-   "url": "https://www.dw.com/es/eeuu-rescata-a-piloto-de-avi\u00f3n-estrellado-cerca-del-estrecho-de-ormuz/a-80147500?maca=spa-rss-sp-all-1122-rdf",
-   "title": "EEUU rescata a piloto de avi\u00f3n estrellado cerca del estrecho de Ormuz",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "La Naci\u00f3n",
    "url": "https://www.lanacion.com.ar/el-mundo/iran-apunta-a-eeuu-tras-el-choque-del-caza-f-16-en-el-estrecho-de-ormuz-y-dice-que-se-debio-a-fuego-nid05122026",
    "title": "Ir\u00e1n apunta a EE.UU. tras el choque del caza F-16 en el estrecho de Ormuz y dice que se debi\u00f3 a fuego amigo",
@@ -193,6 +188,20 @@
    "source": "El Universal",
    "url": "https://www.eluniversal.com.mx/mundo/eu-rescata-a-piloto-de-f-16-cerca-del-estrecho-de-ormuz-iran-senala-fuego-amigo-de-aeronave-estadounidense",
    "title": "EU rescata a piloto de F-16 cerca del estrecho de Ormuz; Ir\u00e1n se\u00f1ala \"fuego amigo\" de aeronave estadounidense",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/12/05/iran-informa-de-explosiones-en-cinco-petroleros-en-ormuz",
+   "title": "Ir\u00e1n informa de explosiones en cinco petroleros en Ormuz",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/eeuu-rescata-a-piloto-de-avi\u00f3n-estrellado-cerca-del-estrecho-de-ormuz/a-80147500?maca=spa-rss-sp-all-1122-rdf",
+   "title": "EEUU rescata a piloto de avi\u00f3n estrellado cerca del estrecho de Ormuz",
    "tier": 2,
    "kind": "news"
   },
@@ -440,6 +449,6 @@
  ],
  "event_date": "2026-12-04T23:30:33+00:00",
  "merged_event_ids": [
-  "59ece3ac6bbaa94a"
+  "bf46ac2b40e0a429"
  ]
 }

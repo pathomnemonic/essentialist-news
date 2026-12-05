@@ -1,20 +1,26 @@
 {
  "id": "cf37f422bf93e2f6",
- "headline": "Projections indicate U.S. population may contract due to reduced immigration",
- "consensus_summary": "Economic and demographic research indicates that tightened immigration policies are significantly reducing net migration into the United States, which is projected to result in the country's first population contraction in over a century. The deceleration in population growth is also anticipated to slightly reduce overall economic output through diminished labor supply and consumer demand.",
- "summary_long": "Recent economic and demographic analysis reveals that tighter immigration enforcement and policy restrictions are driving a substantial decline in net migration to the United States. Analysts project that this reduction in incoming migrants, combined with lower baseline fertility rates, will cause the total U.S. population to shrink for the first time in more than a century. Economists estimate that the resulting contraction in the labor force will shave fractions of a percentage point off annual gross domestic product growth. While demographic shifts of this nature typically unfold over decades, the abrupt policy-driven curtailment of migration represents an immediate structural shock to an economy long reliant on demographic expansion to support its fiscal systems and labor markets.",
- "simple_summary": "New reports show that stricter immigration rules mean fewer people are moving to the United States. Because of this, the total number of people living in the country might actually go down for the first time in over a hundred years. This slowdown in population growth could also make the national economy grow a little bit slower.",
+ "headline": "Projections Indicate U.S. Population May Contract Due to Immigration Restrictions",
+ "consensus_summary": "Demographic reports indicate that restrictions on immigration are slowing economic growth and may cause the total population of the United States to decline for the first time in over a century.",
+ "summary_long": "Independent economic and demographic analyses project that the United States population could shrink as a direct result of stricter immigration enforcement and reduced net migration. Economists estimate that lower population growth will reduce national GDP growth by approximately 0.2 percentage points within the year. While the immediate demographic shift is small, analysts suggest it marks a historical departure from decades of steady population expansion, carrying potential long-term consequences for economic output, labor markets, and national demographics. The projections synthesize data regarding birth rates, mortality, and shifting migration patterns under current policy frameworks.",
+ "simple_summary": "New reports show that fewer people are moving to the United States. Because of this, the total population of the country might get smaller for the first time in over one hundred years.",
  "sources_differ": [
   {
+   "type": "framing",
+   "text": "Some outlets emphasize the broader cultural and global image implications of the shift, while others focus strictly on the macroeconomic impacts and GDP growth reduction."
+  },
+  {
    "type": "forecast",
-   "text": "Outlets differ on whether the population contraction will be a temporary pause or the beginning of a sustained demographic decline."
+   "text": "Outlets differ on whether the population contraction will be a temporary one-year dip or the beginning of a sustained multi-year trend."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
+ "scale": 5.5,
+ "permanence": 4.5,
  "composite": 5.0,
  "pre_score": 4.9,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -83,6 +89,12 @@
    "at": "2026-12-01T16:55:11+00:00",
    "scale": 5.0,
    "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.5,
+   "permanence": 4.5,
    "composite": 5.0
   }
  ],

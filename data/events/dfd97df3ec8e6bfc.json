@@ -1,20 +1,22 @@
 {
  "id": "dfd97df3ec8e6bfc",
- "headline": "European Union Accuses Meta of Failing to Block A.I. Scam Ads",
- "consensus_summary": "The European Commission has formally accused Meta of violating the Digital Services Act by failing to protect Facebook and Instagram users from deceptive advertisements and financial scams. Following an investigation into millions of fraudulent ads, EU regulators stated that Meta did not adequately assess risks or implement effective countermeasures, leaving users exposed to potential financial losses. Meta has rejected the allegations, maintaining that it actively combats scams and removes fraudulent accounts, but faces potential fines of up to 6% of its global annual turnover if the findings are upheld.",
- "summary_long": "The European Commission has issued preliminary findings against Meta, charging the technology giant with breaches of the Digital Services Act over its handling of scam advertisements on Facebook and Instagram. Regulators concluded that millions of deceptive promotions\u2014including fraudulent investment schemes and deepfake endorsements by public figures\u2014have generated billions of impressions within the European Union, exposing users to significant financial risks. Investigators alleged that Meta's safeguards are easily circumvented and that the company failed to act upon internal knowledge regarding fraudulent content. While Meta strongly defended its anti-fraud efforts, citing millions of removed accounts and advertisements, the company now has the opportunity to respond. If the European Commission confirms the violations, Meta could face penalties reaching up to 6% of its worldwide annual turnover.",
- "simple_summary": "European Union officials say Facebook and Instagram are not doing enough to stop fake ads that steal people's money. The EU warns that Meta could face a huge fine if it does not fix the problem. Meta denies the claim and says it works hard to remove scammers.",
+ "headline": "European Commission Accuses Meta of Failing to Prevent AI Scam Ads",
+ "consensus_summary": "The European Commission has formally accused Meta of violating the Digital Services Act by failing to protect Facebook and Instagram users from deceptive advertising and financial scams driven by artificial intelligence. Following an initial investigation, EU regulators found that millions of fraudulent ads generated billions of impressions, exposing users to severe financial risks. Meta rejected the allegations, stating that the company actively combats scam operations and removes millions of malicious accounts and advertisements.",
+ "summary_long": "The European Commission has issued preliminary findings accusing Meta of breaching the Digital Services Act through inadequate safeguards against fraudulent advertisements on Facebook and Instagram. Regulators state that the company failed to properly assess and mitigate the risks posed by deceptive AI-generated deepfake ads and financial scams, which have generated billions of impressions across the European Union. While Meta strongly defended its safety record\u2014citing the removal of millions of scam accounts and ads over the past year\u2014the company now faces potential fines of up to six percent of its global annual turnover if the findings are upheld. The case highlights ongoing regulatory friction between European authorities and major technology platforms regarding content moderation and user safety enforcement.",
+ "simple_summary": "European Union officials say Meta did not do enough to stop fake ads on Facebook and Instagram that trick people out of money. The EU warns Meta could face a very large fine if it does not fix the problem. Meta says it works hard to take down scammers and protect its users.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the potential financial penalty of up to 6% of global turnover, while others focus primarily on regulatory accusations of repeated safety failures."
+   "text": "Some outlets emphasize the potential financial penalty of up to six percent of global turnover, while others focus on the regulatory accusations regarding systemic failures under the Digital Services Act."
   }
  ],
  "scale": 5.0,
- "permanence": 4.5,
- "composite": 4.8,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -35,7 +37,9 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,8 +84,14 @@
   {
    "at": "2026-12-03T11:55:00+00:00",
    "scale": 5.0,
-   "permanence": 4.5,
-   "composite": 4.8
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-03T11:55:00+00:00"

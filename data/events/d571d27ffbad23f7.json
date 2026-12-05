@@ -1,20 +1,22 @@
 {
  "id": "d571d27ffbad23f7",
- "headline": "Global average temperatures surpass two-degree Celsius threshold for first time",
- "consensus_summary": "Global average temperatures have exceeded two degrees Celsius above preindustrial levels for the first time on record, driven by long-term climate change combined with a strong El Ni\u00f1o cycle. Scientific data shows that November surpassed this threshold with an average anomaly of 2.05 degrees Celsius, following a series of record-breaking monthly and daily temperature highs.",
- "summary_long": "Global average temperatures have exceeded two degrees Celsius above preindustrial levels for the first time in recorded history. Climate data analyzed by the European Union\u2019s Copernicus Climate Change Service shows that November average temperatures reached 2.05 degrees Celsius above preindustrial baselines, shattering previous monthly margins. Individual days within the month peaked even higher, reaching up to 2.3 degrees Celsius above historical norms. While scientists note that a single month above this threshold does not formally breach the long-term multi-decade targets outlined in the Paris Agreement, it serves as a significant milestone in the acceleration of global warming. The extreme heat is attributed to a combination of human-driven greenhouse gas emissions and an exceptionally strong El Ni\u00f1o event, which temporarily amplifies equatorial Pacific ocean temperatures and global air warmth.",
- "simple_summary": "Earth just had its hottest month ever recorded in history. For the first time, average global temperatures stayed more than two degrees Celsius above normal levels for an entire month. Scientists say this extreme heat is caused by climate change and warm ocean cycles.",
+ "headline": "Global average temperatures breach two-degree Celsius threshold for first time",
+ "consensus_summary": "Global average temperatures surpassed two degrees Celsius above preindustrial levels for a sustained period in November, driven by climate change and a strong El Ni\u00f1o cycle. Scientific monitoring confirmed multiple days and an entire monthly average exceeding this critical threshold for the first time in modern record-keeping.",
+ "summary_long": "Global average temperatures exceeded two degrees Celsius above preindustrial levels for the first time on record during November, according to data from the European Union's Copernicus Climate Change Service. Scientists reported that roughly half of November's days surpassed the two-degree mark, culminating in a monthly average of 2.05 degrees Celsius above historical baselines and a peak daily anomaly of 2.3 degrees on November 28. While climate researchers emphasize that a single warm month does not officially breach the long-term averaging criteria of the Paris Agreement, the milestone reflects an acceleration in global warming trends compounded by a powerful El Ni\u00f1o cycle in the equatorial Pacific. Experts warn that current warming trajectories indicate such monthly temperatures will become typical by the late 2040s.",
+ "simple_summary": "Earth's average temperature stayed more than two degrees Celsius above historical levels for a whole month for the first time ever. Scientists say this record-breaking heat is caused by human-driven climate change and a strong natural weather pattern called El Ni\u00f1o.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets focus on localized extreme records like Hong Kong's highest December temperature, while others emphasize the broader global average milestone."
+   "text": "Some outlets emphasize the immediate monthly record, while others focus on the broader multi-year warming trend and consecutive high-temperature streaks."
   }
  ],
- "scale": 7.0,
- "permanence": 7.5,
- "composite": 7.2,
+ "scale": 5.0,
+ "permanence": 5.5,
+ "composite": 5.2,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -77,9 +79,15 @@
  "score_history": [
   {
    "at": "2026-12-03T06:17:10+00:00",
-   "scale": 7.0,
-   "permanence": 7.5,
-   "composite": 7.2
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.0,
+   "permanence": 5.5,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-03T06:17:10+00:00"

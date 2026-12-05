@@ -1,20 +1,22 @@
 {
  "id": "e794e953243ea5f8",
- "headline": "Amazon secures 120-launch contract with Blue Origin for satellite constellation deployment",
- "consensus_summary": "Amazon has finalized a contract with Blue Origin to utilize 120 New Glenn rocket launches to deploy its Project Kuiper satellite broadband constellation. This agreement provides the necessary launch capacity to place thousands of satellites into low Earth orbit, aiming to establish a global internet service network that competes with existing providers like SpaceX's Starlink.",
- "summary_long": "Amazon has officially committed to 120 launches using Blue Origin's New Glenn heavy-lift rocket to support the deployment of its Project Kuiper satellite network. The constellation, which aims to provide high-speed broadband and direct-to-device connectivity, requires thousands of satellites to be placed into low Earth orbit. This contract represents a significant expansion of the partnership between the two companies, both founded by Jeff Bezos, and is intended to address the logistical challenge of building out a global infrastructure network. While the deal provides a clear path for launch capacity, the timeline remains contingent on the successful operational readiness of the New Glenn vehicle, which is currently in its early testing and flight-qualification phase.",
- "simple_summary": "Amazon has hired Blue Origin to launch 120 rockets into space. These rockets will carry thousands of internet satellites to build a global network. This project aims to provide high-speed internet access to people around the world.",
+ "headline": "Amazon Contracts Blue Origin for 120 Rocket Launches to Deploy Satellite Constellation",
+ "consensus_summary": "Amazon has secured a contract with Blue Origin for 120 launches of the New Glenn heavy-lift rocket to support the deployment and maintenance of its Project Kuiper low-Earth orbit broadband constellation. The agreement involves a dedicated launchpad and aims to secure the necessary transport capacity to build out the network.",
+ "summary_long": "Amazon has finalized an agreement with Blue Origin to procure 120 launches utilizing the New Glenn heavy-lift rocket. This massive transport commitment is designed to furnish the orbital delivery capacity required to deploy, expand, and maintain the Project Kuiper low-Earth orbit satellite constellation, which intends to provide global broadband and direct-to-device connectivity. The deal includes arrangements for a dedicated launch facility to streamline the high-frequency launch cadence needed over the coming years. While the agreement secures a crucial pipeline for orbital hardware, the ultimate timeline remains contingent on New Glenn establishing a reliable flight record and operational cadence following its initial development milestones.",
+ "simple_summary": "Amazon has booked 120 rocket flights from Blue Origin to launch internet-beaming satellites into space. These rockets will help Amazon build its new global satellite internet network.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the competitive nature of the deal against Starlink, while others focus on the technical capacity and the operational status of the New Glenn rocket."
+   "text": "Some outlets emphasize the commercial rivalry with SpaceX's Starlink, while others focus on the industrial capacity and technical readiness of the rocket."
   }
  ],
  "scale": 5.5,
- "permanence": 5.0,
- "composite": 5.2,
+ "permanence": 6.0,
+ "composite": 5.8,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -76,9 +78,15 @@
  "score_history": [
   {
    "at": "2026-12-03T15:28:00+00:00",
+   "scale": 5.0,
+   "permanence": 6.5,
+   "composite": 5.8
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
    "scale": 5.5,
-   "permanence": 5.0,
-   "composite": 5.2
+   "permanence": 6.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-03T15:28:00+00:00"

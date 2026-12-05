@@ -1,29 +1,29 @@
 {
  "id": "4e368d454ea76bdd",
- "headline": "European Space Agency releases final comprehensive Milky Way map from Gaia mission",
- "consensus_summary": "The European Space Agency has released its final and most detailed dataset from the retired Gaia space telescope, providing precise measurements of 2.8 billion stars and celestial objects. The comprehensive catalog, compiled from 1.5 trillion observations gathered between 2014 and 2020, includes thousands of candidate exoplanets, a population of failed stars, and dozens of dormant black holes, including the most massive stellar-mass black hole yet discovered in the galaxy.",
- "summary_long": "The European Space Agency has released its final and most detailed dataset from the retired Gaia space telescope, providing precise measurements of 2.8 billion stars and celestial objects. The comprehensive catalog, compiled from 1.5 trillion observations gathered between 2014 and 2020, includes thousands of candidate exoplanets, a population of failed stars, and dozens of dormant black holes, including the most massive stellar-mass black hole yet discovered in the galaxy. Gaia operated from a gravitational vantage point a million miles from Earth, mapping star positions and movements with unprecedented accuracy. Because dormant black holes do not emit high-energy radiation from consumed material, astronomers detected them by observing the gravitational tugs they exerted on visible companion stars. The resulting catalog is expected to serve as a foundational reference for astrophysics for generations.",
- "simple_summary": "A European space telescope has finished its final map of our galaxy, showing the positions of nearly three billion stars. Scientists can use this huge new list of data to find hidden planets and quiet black holes.",
+ "headline": "European Space Agency releases final comprehensive Gaia Milky Way catalog",
+ "consensus_summary": "The European Space Agency has released its final and most detailed data catalog from the retired Gaia space telescope, mapping 2.8 billion stars and celestial objects in the Milky Way based on 1.5 trillion observations.",
+ "summary_long": "The European Space Agency has published the final, comprehensive data catalog from its retired Gaia space telescope, offering an unprecedented look at 2.8 billion stars and other celestial bodies in the Milky Way. Collected between 2014 and 2020 through 1.5 trillion individual observations, the dataset provides astronomers with precise positional and movement data that has already enabled the discovery of thousands of potential exoplanets and dozens of dormant black holes, including a record-breaking 37-solar-mass black hole. Because Gaia completed its operational mission last year, this definitive release represents the culmination of a decade-long cartography project designed to reshape galactic astronomy for generations.",
+ "simple_summary": "Scientists have released the biggest and most detailed map of our galaxy ever made. A special space telescope spent years looking at billions of stars to help researchers find new planets and hidden black holes.",
  "sources_differ": null,
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 6.0,
- "composite": 5.5,
+ "composite": 5.8,
  "pre_score": 5.9,
  "score_flags": [
-  "median_of_2_judgments"
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Science & Medicine"
  ],
- "source_count": 12,
- "outlet_count": 12,
+ "source_count": 8,
+ "outlet_count": 8,
  "lineage_count": 9,
  "news_source_count": 8,
  "news_lineage_count": 9,
  "analysis_sources": [],
- "item_count": 13,
+ "item_count": 9,
  "languages": [
   "en"
  ],
@@ -36,15 +36,11 @@
  "early_developing": false,
  "sources": [
   "BBC Science",
-  "EarthSky",
   "Live Science",
   "Nature News",
-  "Phys.org",
   "Physics World",
-  "Sci.News",
   "Science News",
   "Scientific American",
-  "Smithsonian Magazine",
   "Space.com",
   "The Guardian Science"
  ],
@@ -111,34 +107,6 @@
    "title": "Gaia spacecraft reveals largest-ever map of the Milky Way, charting billions of stars, planets and black holes",
    "tier": 3,
    "kind": "news"
-  },
-  {
-   "source": "EarthSky",
-   "url": "https://earthsky.org/space/gaia-data-release-2-billion-stars-black-holes-planets",
-   "title": "Landmark Gaia data release! New closest black hole to Earth, and much more",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Sci.News",
-   "url": "https://www.sci.news/astronomy/gaias-data-release-4-15240.html",
-   "title": "Gaia\u2019s Biggest Data Release Yet Reveals Thousands of Possible Exoplanets and Record Black Holes",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Smithsonian Magazine",
-   "url": "https://www.smithsonianmag.com/smart-news/european-space-agency-unveils-unprecedented-catalog-of-stars-black-holes-and-potential-exoplanets-spotted-by-its-gaia-spacecraft-180989978",
-   "title": "European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Phys.org",
-   "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html",
-   "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
-   "tier": 3,
-   "kind": "news"
   }
  ],
  "primary_link": "https://www.nature.com/articles/d41586-026-03929-9",
@@ -149,10 +117,13 @@
    "scale": 5.0,
    "permanence": 6.5,
    "composite": 5.8
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.5,
+   "permanence": 6.0,
+   "composite": 5.8
   }
  ],
- "event_date": "2026-12-02T00:00:00+00:00",
- "merged_event_ids": [
-  "c6e66f3c10489476"
- ]
+ "event_date": "2026-12-02T00:00:00+00:00"
 }

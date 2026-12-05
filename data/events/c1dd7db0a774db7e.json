@@ -1,20 +1,22 @@
 {
  "id": "c1dd7db0a774db7e",
- "headline": "Tech Giants and U.S. Agencies Urge Acceleration of Post-Quantum Encryption Amid AI Security Warnings",
- "consensus_summary": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, and SpaceX, joined U.S. cybersecurity agencies in issuing coordinated warnings urging organizations to accelerate their transition to post-quantum cryptography. The advisory followed disclosures regarding artificial intelligence capabilities and cryptographic vulnerabilities, triggering a temporary market sell-off in cryptocurrency holdings and widespread public speculation before government and industry officials clarified that current encryption standards remain functional against an immediate threat.",
- "summary_long": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle, and SpaceX, joined U.S. cybersecurity agencies in issuing coordinated warnings urging organizations to accelerate their transition to post-quantum cryptography. The advisory followed disclosures regarding artificial intelligence capabilities and cryptographic vulnerabilities, triggering a temporary market sell-off in cryptocurrency holdings and widespread public speculation before government and industry officials clarified that current encryption standards remain functional against an immediate threat. The alarm was compounded by vague public statements from prominent tech executives before official guidance from the National Security Agency and other bodies advised organizations handling sensitive information to prioritize upgrading their cryptographic infrastructure. While actual immediate breaches of prevailing encryption standards like RSA and Elliptic Curve cryptography have not occurred, the episode highlighted growing anxiety over the rate at which advanced artificial intelligence models are solving complex mathematical problems, prompting a hurried push across the technology sector to future-proof digital infrastructure.",
- "simple_summary": "Major tech companies and U.S. government agencies are warning organizations to upgrade their online security codes as artificial intelligence gets better at solving complex math. Some executives posted alarming messages online that caused panic and briefly dropped cryptocurrency prices. Officials later clarified that current security systems are not broken yet, but everyone should still upgrade to newer, quantum-proof security as soon as possible.",
+ "headline": "Major tech firms and US agencies urge faster transition to post-quantum encryption following AI security alerts",
+ "consensus_summary": "A coalition of major technology companies, including Amazon, Apple, Google, Microsoft, OpenAI, and Anthropic, joined US cybersecurity agencies in issuing urgent advisories for organizations to accelerate their transition to post-quantum cryptography. The warnings, which triggered a brief cryptocurrency market sell-off and widespread public speculation, stem from recent discoveries regarding artificial intelligence capabilities and their theoretical impact on current encryption standards. While federal agencies clarified that the vulnerabilities do not present an immediate catastrophic threat to everyday communications, they emphasized the necessity of upgrading digital infrastructure to safeguard sensitive data against future advancements.",
+ "summary_long": "A coalition of leading technology companies and United States cybersecurity agencies has issued coordinated warnings urging organizations worldwide to accelerate their transition to post-quantum cryptography. The advisories follow a week of intense public speculation and market volatility\u2014including a temporary drop in cryptocurrency valuations\u2014sparked by vague disclosures and social media commentary from tech executives regarding artificial intelligence capabilities. Although initial rumors suggested that current encryption standards had been imminently broken, subsequent clarifications from firms like Anthropic and federal agencies revealed that while AI models are increasingly capable of solving complex mathematical problems, they do not pose an immediate, widespread threat to prevailing encryption systems such as RSA and Elliptic Curve. Nevertheless, the National Security Agency and major tech platforms stress that the accelerated pace of AI development necessitates an urgent, proactive migration to quantum-safe encryption standards to protect sensitive government and commercial infrastructure over the coming years.",
+ "simple_summary": "Major tech companies and US government agencies are telling organizations to upgrade their online security systems as soon as possible. Recent advances in artificial intelligence have raised concerns that current encryption methods could eventually be cracked. While officials say there is no immediate danger to your everyday internet use, they want everyone to switch to stronger, future-proof security standards now.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasized the immediate market panic and cryptocurrency sell-off, while others focused on the technical urgency of transitioning to post-quantum encryption standards."
+   "text": "Some outlets emphasized the sudden market panic and dramatic social media warnings from tech executives, while others focused on the technical details of the government's cybersecurity guidance."
   }
  ],
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 5.8,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -126,8 +128,14 @@
   {
    "at": "2026-12-03T12:00:00+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-03T12:00:00+00:00"

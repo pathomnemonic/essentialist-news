@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize the temporary abandonment of the traditional 35-hour workweek, while others lead with the preservation of the domestic plants."
   }
  ],
- "scale": 5.0,
+ "scale": 4.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 4.8,
  "pre_score": 5.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -106,6 +108,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 4.5,
+   "permanence": 5.0,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-05T16:40:00+00:00"

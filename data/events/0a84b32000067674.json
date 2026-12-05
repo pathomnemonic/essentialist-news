@@ -1,21 +1,21 @@
 {
  "id": "0a84b32000067674",
  "headline": "Tech Giants and NSA Urge Accelerated Migration to Post-Quantum Cryptography After AI Discoveries",
- "consensus_summary": "Following private disclosures from frontier artificial intelligence laboratories regarding vulnerabilities in certain lattice-based cryptographic systems, the US National Security Agency alongside major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint call for organizations to immediately accelerate their transition to post-quantum cryptography.",
- "summary_long": "Following private disclosures from frontier artificial intelligence laboratories regarding vulnerabilities in certain lattice-based cryptographic systems, the US National Security Agency alongside major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint call for organizations to immediately accelerate their transition to post-quantum cryptography. The advisory was prompted by theoretical mathematical discoveries and code-breaking algorithms developed using AI, which lower confidence in certain structured-lattice encryption variants selected during standardization processes. While cryptographers and independent researchers emphasize that the algorithms currently possess 'galactic' inefficiencies and require quantum computers that do not yet exist\u2014rendering current internet data safe and the threat purely theoretical\u2014the development has forced technology providers to pull forward their long-term security roadmaps and urge a faster migration to robust post-quantum standards.",
- "simple_summary": "Tech companies and the US government are telling organizations to upgrade their internet security faster. Researchers discovered that new artificial intelligence tools could eventually help break some current encryption codes. Even though your data is safe right now because the necessary quantum computers do not exist yet, experts want everyone to start using stronger security systems sooner.",
+ "consensus_summary": "Following private disclosures from artificial intelligence companies regarding new mathematical algorithms, the U.S. National Security Agency and eight major technology corporations issued a joint statement urging organizations to immediately accelerate their transition to post-quantum cryptography. The discoveries, which touch upon structured lattice-based encryption systems, prompted warnings from security officials and industry leaders despite independent cryptographers noting that the underlying attacks remain purely theoretical and currently require nonexistent quantum computers.",
+ "summary_long": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle joined the U.S. National Security Agency in calling for an immediate acceleration of post-quantum cryptography adoption. The coordinated push followed private briefings from frontier AI labs regarding new discoveries that impact certain cryptographic systems in use today. While the disclosures generated widespread speculation and online rumors about broken encryption, independent cryptographers and the AI firms themselves clarified that the new algorithms operate primarily in theory, requiring computational power and quantum hardware capabilities that do not yet exist. Nevertheless, the development has spurred cloud providers and security architects to shorten their timelines for upgrading digital infrastructure against future quantum threats.",
+ "simple_summary": "Tech companies and the US government are telling everyone to update their computer security systems faster. They made this warning after artificial intelligence programs found new mathematical weaknesses in current security methods. Even though the danger is not immediate and needs future computers to actually work, experts want organizations to prepare now.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets framed the announcement as an immediate operational emergency, while others emphasized that the underlying mathematical threat remains strictly theoretical and distant."
+   "text": "Some outlets emphasize the theoretical and distant nature of the cryptographic vulnerability, while others lead with the urgent operational call to arms issued by intelligence agencies."
   }
  ],
- "scale": 7.5,
- "permanence": 3.0,
+ "scale": 5.5,
+ "permanence": 5.0,
  "composite": 5.2,
  "pre_score": 7.0,
  "score_flags": [
-  "intent_cap"
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -223,8 +223,14 @@
  "score_history": [
   {
    "at": "2026-12-01T00:00:00+00:00",
-   "scale": 7.5,
-   "permanence": 3.0,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
    "composite": 5.2
   }
  ],
