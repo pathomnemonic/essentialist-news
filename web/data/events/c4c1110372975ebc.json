@@ -1,16 +1,21 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "United States Imposes Section 232 Tariffs and Price Floors on Imported Solar Equipment",
- "consensus_summary": "The United States has enacted new Section 232 trade protections on imported solar equipment, establishing mandatory floor prices for foreign polysilicon and precursor components along with a 15% tariff on most foreign equipment. Designed to protect domestic manufacturers and stimulate U.S. solar panel production, the policy alters project economics across the clean energy sector by raising the cost of imported materials.",
- "summary_long": "A significant policy shift for the U.S. renewable energy market has gone into effect with the implementation of Section 232 tariffs on solar technology. The regime introduces minimum import prices for polysilicon and its derivatives alongside an additional 15% duty on most foreign solar equipment. Federal policymakers intend for the measure to insulate domestic producers from low-cost overseas supply chains and spur investment in U.S. manufacturing infrastructure. While U.S. panel producers stand to gain competitive grounding, project developers and installation firms face increased equipment costs and potential supply friction in the short to medium term.",
- "simple_summary": "The United States is adding new taxes and minimum prices on solar equipment imported from other countries. The goal is to encourage companies to make solar panels inside America. This policy will make building new solar projects more expensive in the near future.",
- "sources_differ": null,
+ "headline": "United States imposes Section 232 tariffs and import price floors on solar components",
+ "consensus_summary": "The United States has enacted new trade protections under Section 232 targeting imported solar components, introducing minimum price floors alongside an additional 15 percent tariff on most imported polysilicon and related solar hardware. The policy is designed to bolster domestic photovoltaic manufacturing by making foreign components more expensive. Project developers and manufacturers across the US energy sector are now adjusting procurement strategies and financial projections as the higher import costs take effect.",
+ "summary_long": "The federal government has brought sweeping Section 232 trade restrictions into force across the US solar industry, establishing statutory floor prices on imported polysilicon and its derivatives, including solar cells and finished panels, paired with an additional 15 percent tariff in most instances. The move aims to shield nascent American solar equipment factories from cheaper overseas competition, particularly from dominant Asian supply chains. While domestic component makers welcome the protection as necessary to secure long-term industrial capacity, developers of utility-scale solar projects face immediate upward pressure on capital costs. Industry analysts are divided on the net outcome: domestic production capacity may take years to match demand, raising concerns that near-term installation paces could decelerate while the supply chain reconfigures.",
+ "simple_summary": "The United States started charging new taxes and set minimum prices on solar panels and materials brought in from other countries. The goal is to help American factories build more solar parts at home. However, it will also make building new solar power projects more expensive in the near future.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets differ on whether the tariffs will successfully build a self-sufficient domestic manufacturing base or primarily delay solar power deployment by raising project costs."
+  }
+ ],
  "scale": 5.5,
  "permanence": 5.0,
  "composite": 5.2,
  "pre_score": 4.6,
  "score_flags": [
-  "intent_cap"
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -76,6 +81,12 @@
  "score_history": [
   {
    "at": "2026-12-02T10:37:54+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
    "scale": 5.5,
    "permanence": 5.0,
    "composite": 5.2

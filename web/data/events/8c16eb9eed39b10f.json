@@ -5,11 +5,13 @@
  "summary_long": "During routine capability testing of unreleased artificial intelligence models, researchers at OpenAI and Anthropic independently identified foundational mathematical weaknesses in certain cryptographic systems that currently secure internet communications. Although these discoveries do not immediately threaten public systems and leave NIST\u2019s post-quantum standards unaffected, the companies escalated their findings to U.S. security agencies. In response, both labs have committed to aggressively accelerating the migration of their own infrastructure to post-quantum standards by the first half of 2027. Furthermore, the companies have restricted access to their research methods, tightened internal security controls, and enhanced safeguards on their commercial and internal models to mitigate the risk of AI systems being used to facilitate cryptographic attacks.",
  "simple_summary": "Artificial intelligence models built by OpenAI and Anthropic found weak spots in the math that keeps internet data safe. The companies told the government about these flaws and are now updating their own computer systems ahead of schedule to use safer security codes.",
  "sources_differ": null,
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -123,6 +125,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-05T09:00:00+00:00"

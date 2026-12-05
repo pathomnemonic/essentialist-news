@@ -10,6 +10,7 @@
  "composite": 2.0,
  "pre_score": 6.0,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -17,13 +18,13 @@
  "domains": [
   "Policy & Law"
  ],
- "source_count": 15,
- "outlet_count": 15,
+ "source_count": 22,
+ "outlet_count": 22,
  "lineage_count": 10,
  "news_source_count": 8,
  "news_lineage_count": 10,
  "analysis_sources": [],
- "item_count": 19,
+ "item_count": 35,
  "languages": [
   "en",
   "id",
@@ -40,24 +41,38 @@
   "20minutos",
   "ABC Color",
   "Al Jazeera",
+  "Andina",
   "CNA",
   "CNN Indonesia",
   "Clar\u00edn",
   "Cyprus Mail",
+  "El Comercio (Per\u00fa)",
+  "El Heraldo",
+  "El Pa\u00eds",
   "El Universal",
   "Infobae",
+  "La Naci\u00f3n",
+  "La Tercera",
   "La Vanguardia",
   "NU.nl",
   "RT\u00c9 News",
   "Semana",
   "The Punch",
-  "Vanguard (Nigeria)"
+  "Vanguard (Nigeria)",
+  "\u00c1mbito"
  ],
  "links": [
   {
    "source": "RT\u00c9 News",
    "url": "https://www.rte.ie/sport/soccer/2026/1205/1601807-manchester-united-fans-stage-protest-at-carrington",
    "title": "Manchester United v Coventry delayed after protest",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Andina",
+   "url": "https://andina.pe/agencia/noticia-por-fin-gano-manchester-united-pone-fin-a-mala-racha-y-derrota-al-coventry-city-1102732.aspx",
+   "title": "Por fin gan\u00f3: Manchester United pone fin a la mala racha y derrota al Coventry City",
    "tier": 1,
    "kind": "news"
   },
@@ -174,6 +189,83 @@
    "kind": "news"
   },
   {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/deportes/manchester-united-vuelve-al-triunfo-ante-coventry-despues-del-enfrentamiento-con-sus-aficionados",
+   "title": "Manchester United vuelve al triunfo ante Coventry despu\u00e9s del enfrentamiento con sus aficionados",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/deportes/futbol/20261205/11701787/cunha-fernandes-alivian-enfado-manchester-united.html",
+   "title": "Cunha y Fernandes alivian el enfado en el Manchester United",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/tension-en-inglaterra-hinchas-de-manchester-united-bloquean-la-salida-del-bus-de-su-equipo-hacia-old-trafford",
+   "title": "Tensi\u00f3n en Inglaterra: hinchas de Manchester United bloquean la salida del bus de su equipo hacia Old Trafford",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/hay-ninos-llorando-ahi-pochettino-se-baja-del-bus-para-increpar-a-los-hinchas-del-manchester-united",
+   "title": "\u201cHay ni\u00f1os llorando ah\u00ed\u201d: Pochettino se baja del bus para increpar a los hinchas del Manchester United",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/deportes/futbol/2026-12-05/los-hinchas-del-manchester-united-intentan-boicotear-el-partido-de-premier-league.html",
+   "title": "Los hinchas del Manchester United intentan boicotear el partido de Premier League",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/deportes/tension-el-manchester-united-hinchas-encapuchados-bloquearon-la-salida-del-micro-y-el-partido-debio-retrasarse-n6352923",
+   "title": "Tensi\u00f3n en el Manchester United: hinchas encapuchados bloquearon la salida del micro y el partido debi\u00f3 retrasarse",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/deporte-total/futbol-mundial/manchester-united-hinchas-bloquearon-la-salida-del-equipo-en-carrington-y-retrasaron-el-partido-ante-coventry-noticia",
+   "title": "Manchester United: hinchas bloquearon la salida del equipo en Carrington y retrasaron el partido ante Coventry",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/los-hinchas-del-manchester-united-bloquearon-la-salida-del-plantel-y-mauricio-pochettino-intento-nid05122026",
+   "title": "Los hinchas del Manchester United bloquearon la salida del plantel y Mauricio Pochettino intent\u00f3 negociar con ellos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/deportes/2026/12/05/se-caldean-los-animos-entre-la-hinchada-del-manchester-united-y-se-retrasa-el-inicio-del-partido-frente-a-coventry-city",
+   "title": "Se caldean los \u00e1nimos entre la hinchada del Manchester United y se retrasa el inicio del partido frente a Coventry City",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/deportes/futbol/manchester-united-goleo-tras-la-protesta-de-los-hinchas-en-la-previa-y-pochettino-logro-su-primer-nid05122026",
+   "title": "Manchester United gole\u00f3 tras la protesta de los hinchas en la previa y Mauricio Pochettino logr\u00f3 su primer triunfo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/deportes/2026/12/05/en-medio-de-un-tenso-clima-pochettino-consiguio-su-primera-victoria-con-manchester-united-no-es-una-situacion-agradable",
+   "title": "En medio de un tenso clima, Pochettino consigui\u00f3 su primera victoria con Manchester United: \u201cNo es una situaci\u00f3n agradable\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Semana",
    "url": "https://www.semana.com/deportes/articulo/protesta-de-hinchas-del-manchester-united-retrasan-el-partido-contra-el-coventry-city-la-crisis-aumenta/202618",
    "title": "Protesta de hinchas del Manchester United retrasa el partido contra el Coventry City: la crisis aumenta",
@@ -184,6 +276,13 @@
    "source": "20minutos",
    "url": "https://www.20minutos.es/deportes/futbol/se-retrasa-partido-manchester-united-por-las-protestas-los-aficionados_7070202_0.html",
    "title": "Se retrasa el partido del Manchester United por las protestas de los aficionados",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/deportes/articulo/tabla-de-la-premier-league-que-sigue-dejando-al-manchester-united-en-el-descenso-tras-enfrentar-al-coventry/202645",
+   "title": "Tabla de la Premier League que sigue dejando al Manchester United en el descenso tras enfrentar al Coventry",
    "tier": 3,
    "kind": "news"
   }
@@ -200,6 +299,6 @@
  ],
  "event_date": "2026-12-05T11:45:05+00:00",
  "merged_event_ids": [
-  "4517346a152af74c"
+  "f7198b230e13bb40"
  ]
 }

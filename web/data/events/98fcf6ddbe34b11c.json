@@ -1,20 +1,22 @@
 {
  "id": "98fcf6ddbe34b11c",
- "headline": "Canadian Prime Minister Mark Carney abandons 2030 emissions target while advancing fast-track project legislation",
- "consensus_summary": "Canadian Prime Minister Mark Carney has formally announced that Canada will miss its 2030 climate emissions target, shifting away from regulatory bans and consumer levies toward an investment-focused strategy. Simultaneously, the House of Commons narrowly passed Bill C-39, legislation designed to accelerate federal approval timelines for major infrastructure projects to one year.",
- "summary_long": "Canadian Prime Minister Mark Carney announced that Canada will fall short of the 2030 emissions reductions target established under his predecessor, Justin Trudeau, projecting that emissions will drop by roughly 25 percent rather than the previously pledged 45 percent. Abandoning previous regulatory measures and consumer carbon pricing in favor of direct investment in clean energy, Carney framed the shift as a necessary adjustment to an unstable global environment. On the same day, his government secured the passage of Bill C-39 through the House of Commons. The legislation, which now advances to the Senate, institutes a one-year accelerated federal approval review for major national projects and includes provisions addressing federal intervention in labor disputes. While business groups and proponents argue the changes are essential to eliminate bureaucratic gridlock and boost economic growth, environmental organizations, Indigenous communities, opposition parties, and some members of the governing Liberal party have criticized the bill for weakening critical environmental safeguards and labor protections.",
- "simple_summary": "Canada's Prime Minister Mark Carney said the country will miss its climate goals for 2030. He plans to focus on investing in clean energy instead of using strict rules and bans. At the same time, Canada's parliament passed a new bill to speed up approval for large building projects.",
+ "headline": "Canadian Prime Minister Mark Carney abandons 2030 climate targets and advances infrastructure acceleration bill",
+ "consensus_summary": "Canadian Prime Minister Mark Carney has formally announced that Canada will miss its 2030 emissions reduction targets, shifting the nation's strategy from regulatory bans and consumer taxes toward investment-led clean energy incentives. Simultaneously, the House of Commons narrowly passed Bill C-39, a controversial measure designed to fast-track major infrastructure and pipeline projects through accelerated one-year federal approval reviews.",
+ "summary_long": "Canadian Prime Minister Mark Carney announced that the country will abandon the 2030 emissions targets established under his predecessor, Justin Trudeau, admitting that Canada is currently on track for a roughly 25% reduction rather than the pledged 45%. Carney framed the previous goals as unsuited to current global challenges, stating that his administration will prioritize financial investments and incentives for clean energy over regulations and consumer carbon pricing. On the same day, his government advanced Bill C-39 through a whipped House of Commons vote, establishing a one-year federal approval timeline for major projects deemed to be in the national interest. The legislation has drawn strong opposition from environmental groups, Indigenous communities, labor organizations, and opposition parties, who argue the accelerated review process undermines essential safeguards and workers' rights, while business groups support the reduction of regulatory delays.",
+ "simple_summary": "Canada's Prime Minister Mark Carney said the country will miss its climate goals for 2030 and will change its strategy to focus on money and investments instead of rules and bans. At the same time, Canada's parliament passed a new bill to speed up approvals for big building projects like pipelines. Groups representing the environment, workers, and Indigenous peoples strongly disagree with the new bill, saying it removes important protections.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the abandonment of the climate target as a primary policy reversal, while others lead with the simultaneous passage of the fast-track infrastructure bill."
+   "text": "Some outlets emphasize the abandonment of the climate target as the primary news, while others lead with the passage of the fast-tracking infrastructure bill."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 5.5,
+ "composite": 5.5,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -36,6 +38,7 @@
   "North America"
  ],
  "subtopics": [
+  "Fossil Fuels",
   "Legislation"
  ],
  "single_source": false,
@@ -100,6 +103,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-03T16:50:00+00:00"

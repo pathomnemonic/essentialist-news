@@ -1,20 +1,22 @@
 {
  "id": "b31f224c53794e68",
- "headline": "Reserve Bank of India Raises Interest Rates by 50 Basis Points to Curb Inflation",
- "consensus_summary": "The Reserve Bank of India has increased its benchmark repo rate by 50 basis points to 6 percent, surpassing the 25-basis-point increase anticipated by economists. Driven by elevated food and fuel prices, India's retail inflation exceeded the central bank's 6 percent threshold, prompting the institution to adopt an aggressive tightening stance to combat broad-based price pressures.",
- "summary_long": "The Reserve Bank of India increased its benchmark interest rate by an unexpected 50 basis points, bringing the repo rate to 6 percent in response to persistent inflation that has surpassed the central bank's 6 percent target. Governor Sanjay Malhotra noted that inflationary pressures are becoming increasingly entrenched and broad-based, fueled primarily by rising food and fuel costs. Retail inflation reached 6.09 percent in October and has risen for twelve consecutive months, leading economists and central bank forecasts to predict that inflation will remain elevated above 6 percent for the next three quarters. Despite a cooling global economy, India's domestic growth remains robust, expanding at nearly 8 percent in recent quarters, which has provided the central bank with the policy room necessary to aggressively tighten monetary conditions.",
- "simple_summary": "India's central bank raised interest rates by a larger amount than experts expected to control rising prices. This decision comes as food and fuel costs continue to climb, causing inflation to stay above normal limits. Even though the country's economy is growing fast, officials hope higher borrowing costs will slow down the rising cost of living.",
+ "headline": "Reserve Bank of India Raises Interest Rates by 50 Basis Points to 6%",
+ "consensus_summary": "The Reserve Bank of India has increased its benchmark repo rate by 50 basis points to 6 percent, surpassing the 25-basis-point increase anticipated by economists. Central bank officials stated that the adjustment is intended to curb broadening inflationary pressures, particularly driven by food and fuel costs, with retail inflation projected to remain above 6 percent for the next three quarters.",
+ "summary_long": "The Reserve Bank of India raised benchmark interest rates by a higher-than-expected 50 basis points to 6 percent, responding to persistent inflationary pressures that have pushed retail inflation above the bank's 6 percent threshold. RBI Governor Sanjay Malhotra noted that rising food and energy costs have made inflation increasingly entrenched, prompting the central bank to revise its inflation forecasts and signal a continued tight monetary stance. Despite a globally cooling economic climate and strong domestic growth exceeding 7.5 percent in recent quarters, the central bank opted for the aggressive rate hike to prevent inflation from destabilizing the broader economy. Economists suggest this move will likely be followed by further tightening before real interest rates turn positive next year.",
+ "simple_summary": "India's central bank has raised interest rates by a larger amount than experts expected to help slow down rising prices. Officials want to make borrowing more expensive so that the cost of everyday items like food and fuel stops growing so fast. Even though the country's economy is growing quickly, the bank decided it needed to take strict action to protect consumers from high inflation.",
  "sources_differ": [
   {
    "type": "forecast",
-   "text": "Some economists expect the terminal interest rate to reach 6.25 percent with one final hike, while others project inflation to remain above 6 percent for up to nine months."
+   "text": "Some analysts project a terminal rate of 6.25% with one more hike, while others expect inflation to remain elevated across multiple quarters."
   }
  ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -106,6 +108,12 @@
  "score_history": [
   {
    "at": "2026-12-04T04:34:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

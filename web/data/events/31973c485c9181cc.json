@@ -1,15 +1,17 @@
 {
  "id": "31973c485c9181cc",
- "headline": "AWS General Availability of Context Service Aims to Ground AI Agents in Enterprise Data",
- "consensus_summary": "Amazon Web Services has launched AWS Context, a generally available service designed to provide enterprise AI agents with a shared graph mapping organizational data, terms, and rules. The tool integrates with existing data stores and external catalogs such as Snowflake and Databricks, enabling agents to query structured maps rather than relying solely on prompts or extended context windows. Early adopters, including BBVA and 3M, reported significant accuracy improvements in testing.",
- "summary_long": "Amazon Web Services has released AWS Context into general availability, introducing a system built to resolve the common accuracy and hallucination problems faced by enterprise artificial intelligence agents. Instead of relying on traditional prompt engineering or massive context windows, the service constructs a shared graph connecting an organization's data, business terminology, and operational rules where they already reside. Agents query this map using Model Context Protocol tools, with results inheriting standard AWS identity and access permissions and providing verifiable source attribution. Alongside the launch, AWS introduced preview features for importing standardized ontologies and announced upcoming support for software development repositories. Enterprise customers reported substantial gains in task accuracy during initial trials, pointing to structured data mapping as a key requirement for deploying autonomous agents in production environments.",
- "simple_summary": "Amazon has released a new tool that helps business computer programs, known as AI agents, understand company information better. Instead of guessing or getting confused by messy data, the agents use a clear map of the company's rules and facts to find the right answers. Big companies tested the system and found that their computer programs made far fewer mistakes.",
+ "headline": "AWS General Availability of Context Service Aims to Improve AI Agent Accuracy",
+ "consensus_summary": "Amazon Web Services has launched AWS Context for general availability, providing a shared graph service that maps an organization's data, terms, and rules so AI agents can query the information directly rather than relying on prompts and skills. The service connects to existing data sources, integrates with Model Context Protocol tools, and enforces standard access permissions to help ensure traceable answers. Early adopters, including BBVA and 3M, reported accuracy improvements in testing after integrating the mapping service into their workflows.",
+ "summary_long": "Amazon Web Services has made AWS Context generally available, introducing a shared context graph service designed to help AI agents query an organization's data, terms, and rules. Instead of relying solely on hand-written prompts or basic skills, agents can search a structured map of business information and documents connected through standard Model Context Protocol tools. The system inherits existing user permissions and maintains source traceability for generated answers. Early trials at companies like BBVA and 3M demonstrated increased accuracy on specialized tasks. Alongside the general release, AWS introduced preview features for importing standardized ontologies and connecting external data catalogs from providers like Snowflake and Databricks, with additional code-focused context tools planned for next year.",
+ "simple_summary": "Amazon has released a new tool called AWS Context to help artificial intelligence programs find the right information inside companies. Instead of guessing, the AI can look at a map of company data to give more accurate and trustworthy answers. Early tests show this helps businesses use AI tools with fewer mistakes.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 5.8,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -116,9 +118,15 @@
  "score_history": [
   {
    "at": "2026-12-02T18:14:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-05T21:50:18.618404+00:00",
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-02T18:14:00+00:00"
