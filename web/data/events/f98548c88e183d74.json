@@ -1,21 +1,24 @@
 {
  "id": "f98548c88e183d74",
- "headline": "Bringing dots to more people in ChatGPT",
- "consensus_summary": "We\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
- "summary_long": "We\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland. Dots are now available globally on Plus, Pro, Business Standard, and Business Premium plans and are enabled by default on ChatGPT Enterprise. Dots are remarkably capable, proactive personal assistants that can take on ongoing responsibilities.",
- "simple_summary": "We\u2019re bringing dots to ChatGPT Plus worldwide and expanding availability across plans to the European Economic Area (EEA), the UK, and Switzerland.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
- "pre_score": 5.1,
- "score_flags": [
-  "intent_cap"
+ "headline": "OpenAI Expands Proactive Assistant Feature to Lower-Tier ChatGPT Subscribers and Enterprise Users",
+ "consensus_summary": "OpenAI has expanded access to its proactive assistant tool, known as dots, to ChatGPT Plus subscribers globally and enabled the feature by default across enterprise accounts. Previously restricted primarily to higher-cost tiers, the background assistant can monitor connected services, track prices, flag scheduling conflicts, and execute approved online tasks. The rollout includes integrations with third-party software like Salesforce and Apple CarPlay, alongside privacy controls permitting users to govern data access.",
+ "summary_long": "OpenAI announced a major expansion of its autonomous digital assistant feature, called dots, making it available to subscribers on the standard twenty-dollar monthly Plus plan and turning it on automatically for corporate Enterprise workspaces. First introduced in late 2024 for higher-tier users, the software operates in the background to handle tasks such as tracking budget discrepancies, monitoring price drops, finding sales leads, and drafting communications across connected services. Along with the broader tier availability, OpenAI introduced third-party workflow integrations, including partnerships with enterprise platforms like Salesforce and consumer services such as digital wallets for user-approved purchases. While the company positions the move as bringing proactive personal assistance to a mass audience, the deployment introduces new enterprise-wide data governance and privacy settings to oversee how autonomous agents interact with workplace tools.",
+ "simple_summary": "OpenAI is giving more users access to a smart helper called dots, which works quietly in the background. The tool can watch for lower prices, organize schedules, and help with work tasks. It is now included in standard paid accounts instead of being limited to expensive plans.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Consumer-focused outlets emphasized the significant drop in price required to access the tool, while enterprise coverage centered on organizational controls and default workplace enablement."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 4.0,
+ "permanence": 3.5,
+ "composite": 3.8,
+ "pre_score": 5.1,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -72,9 +75,9 @@
  "score_history": [
   {
    "at": "2026-12-02T00:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 4.0,
+   "permanence": 3.5,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-12-02T00:00:00+00:00"

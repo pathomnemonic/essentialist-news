@@ -1,21 +1,25 @@
 {
  "id": "a5fcc43bb214c128",
- "headline": "Iowa\u2019s Toxic Explosion",
- "consensus_summary": "On Wednesday, despite an outcry from local residents, the Army is scheduled to blow up 9,600 pounds of dangerously unstable explosives at a facility in southeastern Iowa.",
- "summary_long": "On Wednesday, despite an outcry from local residents, the Army is scheduled to blow up 9,600 pounds of dangerously unstable explosives at a facility in southeastern Iowa. The blast has the potential to produce a dust cloud containing lead and other compounds that could drift for more than 100 miles. There are no safe levels of lead exposure, and children and pregnant women are particularly vulnerable.",
- "simple_summary": "On Wednesday, despite an outcry from local residents, the Army is scheduled to blow up 9,600 pounds of dangerously unstable explosives at a facility in southeastern Iowa.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
- "pre_score": 5.0,
- "score_flags": [
-  "plateau_reranked"
+ "headline": "Tests Find No Offsite Lead Contamination Following Iowa Military Munitions Detonation",
+ "consensus_summary": "Independent testing by University of Iowa scientists, corroborating initial findings by the U.S. Environmental Protection Agency, detected no airborne lead plume or offsite toxic contamination following the controlled detonation of approximately five tons of degraded munitions at an Army facility in southeastern Iowa. The open-air blast of lead azide had prompted regional alerts, precautionary sheltering, and legal challenges due to concerns over toxic dust spreading across downwind communities. While environmental groups and lawmakers have called for formal inquiries into why alternative disposal methods were not used, air and soil monitoring indicate the anticipated toxic dispersion did not occur.",
+ "summary_long": "Air and soil monitoring conducted by independent researchers at the University of Iowa found no evidence of an airborne lead plume or dangerous dust deposits downwind of a controlled military blast in southeastern Iowa. The findings confirmed earlier assessments by the Environmental Protection Agency. The U.S. Army had detonated roughly 9,600 pounds of unstable, degraded lead azide munitions after arguing that the aging explosives posed an imminent self-detonation risk as temperatures dropped. The plan triggered severe concern across nearby farming communities in Iowa and Illinois, including warnings for residents within 20 miles to remain indoors and a localized evacuation order. Although federal court challenges to halt the blast failed and several lawmakers have demanded an investigation into why non-thermal disposal options were dismissed, post-detonation data show that the feared toxic contamination did not reach surrounding areas.",
+ "simple_summary": "The military exploded a large stockpile of old explosives in Iowa, causing fears that poisonous lead dust would blow into nearby towns. Scientists tested the air and ground after the blast and found no signs of dangerous lead spreading off the site. While neighbors were relieved, some officials still want to know why the explosives had to be blown up outdoors.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Earlier coverage highlighted the threat of widespread toxic fallout and community alarm, whereas subsequent reporting centered on testing that confirmed no offsite contamination occurred."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -29,7 +33,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Legislation",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -79,15 +86,9 @@
  "score_history": [
   {
    "at": "2026-12-01T21:01:43+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
-  },
-  {
-   "at": "2026-12-04T21:14:40.353087+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-01T21:01:43+00:00"
