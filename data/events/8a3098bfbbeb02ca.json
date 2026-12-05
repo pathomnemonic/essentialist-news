@@ -15,20 +15,21 @@
  "composite": 2.0,
  "pre_score": 7.0,
  "score_flags": [
-  "median_of_2_judgments"
+  "median_of_2_judgments",
+  "median_of_3_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Policy & Law"
  ],
- "source_count": 38,
- "outlet_count": 38,
+ "source_count": 45,
+ "outlet_count": 45,
  "lineage_count": 34,
  "news_source_count": 33,
  "news_lineage_count": 34,
  "analysis_sources": [],
- "item_count": 40,
+ "item_count": 53,
  "languages": [
   "en",
   "es"
@@ -50,12 +51,15 @@
   "CNBC Top News",
   "DR Nyheder",
   "Dawn",
+  "Der Standard",
   "Deutsche Welle",
   "Deutsche Welle (Espa\u00f1ol)",
   "El Mundo",
   "El Pa\u00eds",
   "France 24",
+  "Frankfurter Allgemeine",
   "Haaretz",
+  "Handelsblatt",
   "Infobae",
   "La Naci\u00f3n",
   "La Vanguardia",
@@ -65,6 +69,7 @@
   "NPR News",
   "NRK",
   "NYT U.S.",
+  "ORF",
   "Politiken",
   "RT\u00c9 News",
   "South China Morning Post",
@@ -76,7 +81,10 @@
   "The Punch",
   "VG",
   "Washington Post Politics",
-  "elDiario.es"
+  "ZDF heute",
+  "elDiario.es",
+  "tagesschau",
+  "taz"
  ],
  "links": [
   {
@@ -97,6 +105,27 @@
    "source": "DR Nyheder",
    "url": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
    "title": "USA's FN-ambassad\u00f8r bliver ny pressesekret\u00e6r i Det Hvide Hus",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ORF",
+   "url": "https://orf.at/stories/3450159",
+   "title": "Trump macht UNO-Botschafter Waltz zu neuem Pressesprecher",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html",
+   "title": "UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ZDF heute",
+   "url": "https://www.zdfheute.de/politik/ausland/usa-mike-waltz-pressesprecher-weisses-haus-trump-un-100.html",
+   "title": "Mike Waltz wird neuer Pressesprecher des Wei\u00dfen Hauses",
    "tier": 1,
    "kind": "news"
   },
@@ -318,6 +347,34 @@
    "kind": "news"
   },
   {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000352736/wer-ist-der-neue-mann-an-vorderster-front-im-weissen-haus",
+   "title": "Wer ist der neue Mann an vorderster Front im Wei\u00dfen Haus?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/weisses-haus-un-botschafter-waltz-wird-trumps-neuer-pressesprecher/100275288.html",
+   "title": "Wei\u00dfes Haus: UN-Botschafter Waltz wird Trumps neuer Pressesprecher",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/trump-macht-un-botschafter-mike-waltz-zum-neuen-pressesprecher-accg-201747069.html",
+   "title": "UN-Botschafter: Mike Waltz soll neuer Pressesprecher des Wei\u00dfen Hauses werden",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/video/michael-waltz-neuer-pressesprecher-des-weissen-hauses-201747424.html",
+   "title": "WASHINGTON DC: Michael Waltz neuer Pressesprecher des Wei\u00dfen Hauses",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "The Hill",
    "url": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary",
    "title": "Trump names Waltz as new White House press secretary",
@@ -358,6 +415,13 @@
    "title": "Trump nombra secretario de prensa a Mike Waltz, el embajador ante la ONU que protagoniz\u00f3 el esc\u00e1ndalo del 'Signalgate'",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "taz",
+   "url": "https://taz.de/Pressesprecher-im-Weissen-Haus/!6236402",
+   "title": "Pressesprecher im Wei\u00dfen Haus: Mike Waltz wird Trumps neues Sprachrohr",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.rte.ie/news/us/2026/1205/1601782-waltz-press-secretary",
@@ -372,6 +436,7 @@
  ],
  "event_date": "2026-12-05T03:01:07+00:00",
  "merged_event_ids": [
-  "39e4ab5e0d1b710b"
+  "39e4ab5e0d1b710b",
+  "83b66c8332781c7f"
  ]
 }
