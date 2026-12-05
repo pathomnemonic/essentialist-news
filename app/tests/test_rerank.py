@@ -78,3 +78,40 @@ def test_ties_break_by_outlet_count_in_the_digest():
     b = DigestEvent("b", 5.0, [], t, outlet_count=90)
     prefs = UserPreferences(user_id="u", noise_floor=4.0, domains=[])
     assert [e.id for e in qualifying_events([a, b], prefs, None)] == ["b", "a"]
+
+
+def _publish(tmp_path, rerank_fn):
+    import json
+    from test_cluster_cross_language import (
+        NOW, _FEED_DOMAINS, _EnglishStubProvider, _english_item, _german_item, _spanish_items,
+    )
+    from pipeline.llm import PendingQueue, ScoringService
+    from pipeline.run import _ExtractiveFallbackService, run_pipeline
+    service = ScoringService([_EnglishStubProvider()], budget=40, queue=PendingQueue(tmp_path / "pending"),
+                             sleeper=lambda _s: None, min_interval=0)
+    report = run_pipeline(
+        feeds=[], fetcher=lambda u: "", html_fetcher=lambda u: None,
+        service=_ExtractiveFallbackService(service), out_dir=tmp_path / "out",
+        extra_items=_spanish_items() + [_german_item(), _english_item()],
+        extra_feed_domains=_FEED_DOMAINS, now=NOW, rerank=rerank_fn,
+    )
+    feed = json.loads((tmp_path / "out" / "feed.json").read_text(encoding="utf-8"))
+    return report, feed
+
+
+def test_a_crashing_pass_never_blocks_the_publish(tmp_path):
+    def boom(events):
+        raise RuntimeError("model gone")
+    report, feed = _publish(tmp_path, boom)
+    assert feed["events"], "the run still published"
+    assert "RuntimeError" in report["plateau_pass"]["error"] and report["plateau_pass"]["calls"] == 0
+
+
+def test_the_pass_report_rides_in_the_run_report(tmp_path):
+    seen = {}
+    def spy(events):
+        seen["n"] = len(events)
+        return rerank.rerank_band(events, [FakeProvider()], max_calls=8, min_interval=0)
+    report, feed = _publish(tmp_path, spy)
+    assert seen["n"] == len(feed["events"])
+    assert set(report["plateau_pass"]) >= {"band", "calls", "reranked", "plateau_before", "plateau_after"}
