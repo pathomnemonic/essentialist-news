@@ -693,12 +693,12 @@
     var p = norm(preview);
     var f = norm(full);
     if (f.indexOf(p) === 0) return f.slice(p.length).trim();
-    var sentences = f.match(/[^.!?]+[.!?]+["']?|\S[^.!?]*$/g) || [f];
+    var sentences = splitSentences(f);
     // The model restates the preview in new words ("joined ... a joint
     // statement" against "have joined ... an urgent call"), so an exact
     // match is not enough: a sentence that mostly repeats a preview
     // sentence's content words is a repeat too (2026-12-05).
-    var previewSentences = (p.match(/[^.!?]+[.!?]+["']?|\S[^.!?]*$/g) || [p]).map(contentWords);
+    var previewSentences = splitSentences(p).map(contentWords);
     var kept = sentences.filter(function (sent) {
       var n = norm(sent);
       if (p.indexOf(n) !== -1) return false;
@@ -713,6 +713,23 @@
       })
       .join(" ")
       .trim();
+  }
+
+  // A sentence ends at a stop followed by a capital or a quote, but not at an
+  // initial or title ("U.S. Senate", "Mr. Lee") and never inside a number
+  // ("1.79 billion"). Splitting on every full stop cut "U.S." in two.
+  var ABBREV_END = /(?:\b[A-Za-z]\.|\b(?:Mr|Mrs|Ms|Dr|St|Sen|Rep|Gov|Gen|Col|Lt|Sgt|Prof|No|vs|Inc|Ltd|Co|Corp)\.)$/;
+  function splitSentences(text) {
+    var raw = text.split(/(?<=[.!?]["\u201d']?)\s+(?=[A-Z0-9"\u201c\u2018])/);
+    var out = [];
+    raw.forEach(function (piece) {
+      if (out.length && ABBREV_END.test(out[out.length - 1])) {
+        out[out.length - 1] += " " + piece;
+      } else {
+        out.push(piece);
+      }
+    });
+    return out.filter(function (x) { return x.trim(); });
   }
 
   var REPEAT_STOP = {

@@ -50,3 +50,12 @@ test("More of the story drops sentences that restate the summary in new words", 
   assert.equal(window.Cards.continuationText(preview, full), "The call follows private discoveries by AI labs about possible weaknesses.");
   assert.equal(window.Cards.continuationText(preview, preview.replace("joined", "have joined")), "");
 });
+
+test("More of the story never cuts U.S. or a decimal in half", () => {
+  const preview = "The Commission proposed a loan to Ukraine on Thursday.";
+  const full = "The Commission proposed a loan to Ukraine on Thursday. It would give Kyiv 1.79 billion euros under the U.S. backed plan. Analysts in the U.S. Senate disagreed.";
+  assert.equal(
+    window.Cards.continuationText(preview, full),
+    "It would give Kyiv 1.79 billion euros under the U.S. backed plan. Analysts in the U.S. Senate disagreed."
+  );
+});
