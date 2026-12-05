@@ -436,9 +436,24 @@
       input.addEventListener("input", function () {
         saved[pair[1]] = parseFloat(input.value);
         if (out) out.textContent = saved[pair[1]].toFixed(1);
+        // One shared bar without Pro: the Scale slider moves both.
+        if (!canSplitBars()) {
+          saved.permanence = saved.scale = parseFloat(input.value);
+        }
         try { localStorage.setItem(cfg.FIELD_BARS_KEY || "field_bars", JSON.stringify(saved)); } catch (e) { /* ignore */ }
       });
     });
+    // Without Pro the field has one shared bar; the second slider belongs to
+    // Pro, and says so in one line, never with a banner.
+    var split = canSplitBars();
+    var permLabel = document.querySelector('label[for="field-bar-perm"]');
+    var permInput = el("field-bar-perm");
+    var scaleLabel = document.querySelector('label[for="field-bar-scale"]');
+    if (permLabel) permLabel.hidden = !split;
+    if (permInput) permInput.hidden = !split;
+    if (scaleLabel) scaleLabel.firstChild.textContent = split ? "Scale bar: " : "Your bar: ";
+    var proNote = el("field-bars-pro-note");
+    if (proNote) proNote.hidden = split;
     var replay = el("field-tour-replay");
     if (replay && !replay.getAttribute("data-wired")) {
       replay.setAttribute("data-wired", "1");
@@ -448,6 +463,10 @@
         if (note) note.textContent = "The tour will play the next time you open the field.";
       });
     }
+  }
+
+  function canSplitBars() {
+    return !!(window.EssentialistAccount && window.EssentialistAccount.canUse("split-bars"));
   }
 
   var UI_OPTIONS = [
@@ -1031,6 +1050,7 @@
       renderSavedLine();
       renderBars();
       renderUiLooks();
+      renderHomeView();
       renderModes();
       renderSchemes();
       renderTextSizes();

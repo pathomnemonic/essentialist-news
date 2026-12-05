@@ -1,0 +1,16 @@
+/* The Pro page and the arc lock note (2026-12-05). Additive; colors come from the
+ * scheme variables. */
+.plan-grid { display: grid; grid-template-columns: 1fr; gap: 1rem; margin: 1.2rem 0; }
+@media (min-width: 40rem) { .plan-grid { grid-template-columns: 1fr 1fr; } }
+.plan-card { background: var(--surface); border: 1px solid var(--border); border-radius: 26px; padding: 1.2rem 1.25rem 1.3rem; }
+.plan-card-pro { border-color: var(--accent); box-shadow: 0 14px 34px -14px rgba(0, 0, 0, 0.45); }
+.plan-card h2 { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; margin: 0 0 0.2rem; font-size: 1.5rem; }
+.plan-price { font-weight: 700; margin: 0 0 0.6rem; }
+.plan-sub { color: var(--muted); margin: 0 0 0.4rem; }
+.plan-card ul { padding-left: 1.1rem; margin: 0.4rem 0 0; line-height: 1.5; }
+.plan-card li { margin: 0.4rem 0; }
+.plan-cta { display: flex; gap: 0.6rem; flex-wrap: wrap; margin-top: 1rem; }
+.plan-have { margin: 0; font-weight: 650; }
+.arc-locked { margin: 1rem 0; padding: 0.9rem 1rem; border-radius: 20px; background: color-mix(in srgb, var(--accent-soft) 60%, transparent); }
+.arc-locked p { margin: 0 0 0.5rem; line-height: 1.5; }
+.arc-locked-link { display: inline-block; min-height: 44px; line-height: 44px; font-weight: 650; }

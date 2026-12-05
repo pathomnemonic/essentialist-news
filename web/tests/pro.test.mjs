@@ -204,3 +204,58 @@ test("auth return url keeps the app subpath (the Google sign in fix)", () => {
     "http://localhost:5173/account.html"
   );
 });
+
+// --- Monetization (2026-12-05) ------------------------------------------------
+
+import { readFileSync } from "node:fs";
+
+test("every Pro perk on the Pro page is a real gate, and every gate has a perk", () => {
+  const perkGates = P.PLAN.pro.map((p) => p.gate);
+  for (const g of perkGates) assert.ok(P.GATED_FEATURES.includes(g), `${g} is not a gate`);
+  for (const g of P.GATED_FEATURES) assert.ok(perkGates.includes(g), `gate ${g} is missing from the Pro page`);
+});
+
+test("every data-pro-gate in the pages is a known gate", () => {
+  for (const f of ["index", "settings", "digest", "account", "saved"]) {
+    const html = readFileSync(new URL(`../${f}.html`, import.meta.url), "utf8");
+    for (const m of html.matchAll(/data-pro-gate="([^"]+)"/g)) {
+      assert.ok(P.GATED_FEATURES.includes(m[1]), `${f}.html uses unknown gate ${m[1]}`);
+    }
+  }
+});
+
+test("the promise: nothing editorial is a gate", () => {
+  for (const never of ["summary", "score", "reasoning", "sources", "archive", "timeframe", "bar"]) {
+    assert.ok(!P.GATED_FEATURES.includes(never), never);
+  }
+  assert.ok(P.PLAN.never.some((t) => /never locked/.test(t)));
+});
+
+test("a couple of arcs are free: the two most significant, the rest are Pro", () => {
+  const arcs = { a: {}, b: {}, c: {}, d: {} };
+  const day = (n) => `2026-12-0${n}T10:00:00+00:00`;
+  const events = [
+    { story_arc_id: "a", composite: 6.0, event_date: day(1) },
+    { story_arc_id: "a", composite: 5.0, event_date: day(2) },
+    { story_arc_id: "b", composite: 7.5, event_date: day(1) },
+    { story_arc_id: "c", composite: 6.0, event_date: day(3) },
+    { story_arc_id: "d", composite: 4.0, event_date: day(4) },
+    { composite: 9, event_date: day(4) },
+  ];
+  assert.equal(P.FREE_ARC_COUNT, 2);
+  assert.deepEqual(P.freeArcIds(arcs, events), ["b", "c"], "highest score, newest breaks the tie with a");
+  assert.equal(P.canOpenArc(FREE, "b", arcs, events), true);
+  assert.equal(P.canOpenArc(OUT, "c", arcs, events), true);
+  assert.equal(P.canOpenArc(FREE, "a", arcs, events), false);
+  assert.equal(P.canOpenArc(FREE, "d", arcs, events), false);
+  assert.equal(P.canOpenArc(PRO, "d", arcs, events), true);
+  assert.deepEqual(P.freeArcIds({}, []), []);
+});
+
+test("the checkout links ship empty until the owner sets them, and prices are numbers", () => {
+  assert.equal(cfg.CHECKOUT_URL_MONTH, "");
+  assert.equal(cfg.CHECKOUT_URL_YEAR, "");
+  assert.equal(typeof cfg.PRO_PRICE_MONTH, "number");
+  assert.equal(typeof cfg.PRO_PRICE_YEAR, "number");
+  assert.ok(cfg.PRO_PRICE_YEAR < cfg.PRO_PRICE_MONTH * 12, "the year costs less than twelve months");
+});

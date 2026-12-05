@@ -77,6 +77,7 @@ CHECKS = [
                       # name in reader copy.
                       "a digest every week",
                       "Closest to your bar"]),
+    ("/pro.html", ["plan-free-list", "plan-pro-list", "plan-cta"]),
     ("/account.html", ["auth-form", "auth-google", "auth-apple",
                        "account-rss-link", "site-menu",
                        "js/account-page.js"]),
@@ -265,7 +266,7 @@ CHECKS = [
                                # the shared bar wiring (Dec 1).
                                "side_intro_", "updateSideViewControl",
                                "renderList"]),
-    ("/sw.js", ["shell-v54", "no-cache"]),
+    ("/sw.js", ["shell-v55", "no-cache"]),
     ("/sw.js", ["addEventListener"]),
     ("/favicon.svg", ["<svg"]),
     ("/favicon.ico", []),

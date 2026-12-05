@@ -171,6 +171,14 @@
     // The field view (2026-12-04): off by default. Home view is "deck"
     // (today's behavior) or "field"; the two bars and the tour flag are
     // kept on this device.
+    // Pro plan (2026-12-05). Prices are the panel's proposed figures, shown
+    // on the Pro page; the owner confirms them. The checkout links are Stripe
+    // Payment Links the owner creates (docs: monetization-build-2026-12-05.md).
+    // While a link is empty the page says plainly that Pro is not open yet.
+    PRO_PRICE_MONTH: 5,
+    PRO_PRICE_YEAR: 40,
+    CHECKOUT_URL_MONTH: "",
+    CHECKOUT_URL_YEAR: "",
     HOME_VIEW_KEY: "home_view",
     FIELD_BARS_KEY: "field_bars",
     FIELD_COACH_KEY: "field_coach_seen",

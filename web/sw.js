@@ -3,7 +3,7 @@
  * loaded stays readable offline. Data fetches revalidate (no-cache), so
  * the browser's own HTTP cache never serves a stale feed over a fresh
  * one. Bump VERSION when the shell changes. */
-var VERSION = "shell-v54";
+var VERSION = "shell-v55";
 var SHELL = [
   "./",
   "index.html",
@@ -14,12 +14,14 @@ var SHELL = [
   "bias.html",
   "digest.html",
   "account.html",
+  "pro.html",
   "local.html",
   "ideas.html",
   "css/styles.css",
   "css/schemes-extra.css",
   "css/refresh.css",
   "css/field.css",
+  "css/pro.css",
   "css/account.css",
   "js/config.js",
   "js/filters.js",
@@ -44,6 +46,7 @@ var SHELL = [
   "js/share.js",
   "js/account.js",
   "js/account-page.js",
+  "js/pro-page.js",
   "favicon.svg",
   "favicon.ico",
   "assets/logo.svg",

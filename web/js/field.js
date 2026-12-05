@@ -13,7 +13,7 @@
 (function () {
   "use strict";
 
-  var cfg = window.EssentialistConfig || {};
+  var cfg = window.AppConfig || {};
   var F = window.Filters;
   var NS = "http://www.w3.org/2000/svg";
 
@@ -137,6 +137,7 @@
     unmount();
     host.textContent = "";
     var bars = loadBars();
+    if (ctx.splitBars === false) bars = { scale: bars.scale, permanence: bars.scale };
     var sel = 0;
     var holdUntil = 0;
     var root = el("section", "field-view");
@@ -314,7 +315,11 @@
       paintAll();
     }
 
+    // Without Pro the two bars move together: one shared bar. Pro sets them
+    // apart. The reader's bar itself is never locked (VISION.md).
     function setBars(next, persist) {
+      var changed = next.scale !== bars.scale ? "scale" : "permanence";
+      if (ctx.splitBars === false) next = { scale: next[changed], permanence: next[changed] };
       bars = { scale: clampBar(next.scale), permanence: clampBar(next.permanence) };
       sel = 0;
       if (persist) saveBars(bars);
@@ -395,7 +400,11 @@
       }, CYCLE_MS);
     }
 
-    var onStorage = function () { bars = loadBars(); paintAll(); };
+    var onStorage = function () {
+      bars = loadBars();
+      if (ctx.splitBars === false) bars = { scale: bars.scale, permanence: bars.scale };
+      paintAll();
+    };
     window.addEventListener("field-bars-changed", onStorage);
     cleanup = function () { window.removeEventListener("field-bars-changed", onStorage); };
 

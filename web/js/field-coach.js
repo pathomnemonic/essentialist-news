@@ -3,7 +3,7 @@
  * card never traps the reader: Skip is always there, Escape closes it. */
 (function () {
   "use strict";
-  var cfg = window.EssentialistConfig || {};
+  var cfg = window.AppConfig || {};
   var KEY = cfg.FIELD_COACH_KEY || "field_coach_seen";
 
   var STEPS = [

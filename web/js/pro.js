@@ -20,7 +20,7 @@
   // ride on personalization and delivery over the centrally scored
   // events instead. Color schemes joined the gate list the same
   // evening: personalization over the same pass, at no extra cost.
-  var GATED_FEATURES = ["domains", "everything", "digest-domains", "bars", "export", "color-schemes", "personalization", "side-feeds"];
+  var GATED_FEATURES = ["domains", "everything", "digest-domains", "bars", "export", "color-schemes", "personalization", "side-feeds", "split-bars", "arcs"];
 
   // pro: { active:boolean } as get_my_pro() returns it (plus the
   // signed_in flag). Anything not clearly active is free.
@@ -245,8 +245,80 @@
     return String(origin || "") + dir + "account.html";
   }
 
+  // Story arcs (2026-12-05, owner): a couple are free for everyone, the
+  // rest are Pro. The free ones are the most significant arcs right now
+  // (highest score of any story in the arc, newest first on a tie), so
+  // the free taste is the best of the product, not a leftover. The story
+  // cards themselves, their scores and sources are never gated; only the
+  // arc timeline beyond the free ones is.
+  var FREE_ARC_COUNT = 2;
+
+  function freeArcIds(arcs, events, count) {
+    var n = typeof count === "number" ? count : FREE_ARC_COUNT;
+    var best = {};
+    (events || []).forEach(function (ev) {
+      if (!ev.story_arc_id) return;
+      var cur = best[ev.story_arc_id] || { score: -1, at: 0 };
+      var at = Date.parse(ev.event_date) || 0;
+      best[ev.story_arc_id] = {
+        score: Math.max(cur.score, Number(ev.composite) || 0),
+        at: Math.max(cur.at, at),
+      };
+    });
+    var ids = Object.keys(arcs || {}).filter(function (id) {
+      return best[id];
+    });
+    ids.sort(function (a, b) {
+      return best[b].score - best[a].score || best[b].at - best[a].at || (a < b ? -1 : 1);
+    });
+    return ids.slice(0, Math.max(0, n));
+  }
+
+  // Whether this reader may open this arc's timeline.
+  function canOpenArc(pro, arcId, arcs, events) {
+    if (canUse(pro, "arcs")) return true;
+    return freeArcIds(arcs, events).indexOf(arcId) !== -1;
+  }
+
+  // What each plan includes, in one place: the Pro page, the tests and the
+  // gate list all read it, so a promise on the page can never drift from
+  // what the app does. Free is never a trial: it is the whole judgment.
+  var PLAN = {
+    free: [
+      "Every story that clears your bar, with its score and the reasons for it",
+      "Short and long summaries, and every source link",
+      "Your bar, set the way you like (one shared bar for Scale and Permanence)",
+      "The card deck, the list and the Field view",
+      "A day, a week or a month of stories",
+      "The public archive and its search",
+      "The two most significant story arcs, in full",
+      "Light and dark, and the default colors",
+    ],
+    pro: [
+      { gate: "arcs", name: "Every story arc", text: "Follow any story from its first report to its resolution, with what is still unknown and what would settle it." },
+      { gate: "split-bars", name: "Two separate bars", text: "Set Scale and Permanence apart: care more about reach, or about staying power." },
+      { gate: "digest-domains", name: "A digest that fits you", text: "An email or push on your schedule, only for the subjects you pick, never sent empty." },
+      { gate: "domains", name: "Subject filters", text: "Read only the subjects you choose." },
+      { gate: "bars", name: "Saved bars", text: "More than one bar, each with its own subjects: one for work, one for the weekend." },
+      { gate: "personalization", name: "Your front page", text: "Pin subjects, set a bar for each subject, mute outlets and let your reading shape the order." },
+      { gate: "everything", name: "Everything so far", text: "Read back beyond a month." },
+      { gate: "color-schemes", name: "Color schemes", text: "Twelve calm palettes in light and dark." },
+      { gate: "export", name: "Export", text: "Take a story or a week of stories with you as plain text." },
+      { gate: "side-feeds", name: "Local and Ideas", text: "Your own region, and long reads worth the time." },
+    ],
+    never: [
+      "Summaries, scores, reasons and source links are never locked",
+      "No ads, no tracking, no streaks, no notifications to bring you back",
+      "A quiet day stays quiet",
+    ],
+  };
+
   var ProLogic = {
     GATED_FEATURES: GATED_FEATURES,
+    FREE_ARC_COUNT: FREE_ARC_COUNT,
+    freeArcIds: freeArcIds,
+    canOpenArc: canOpenArc,
+    PLAN: PLAN,
     canUse: canUse,
     accountPlan: accountPlan,
     defaultSubfilters: defaultSubfilters,

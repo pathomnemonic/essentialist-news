@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="What Pro includes, and what stays free.">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#edf3fa">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1e3f">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Essentialist News">
+  <meta property="og:title" content="Essentialist News — Pro">
+  <meta property="og:description" content="What Pro includes, and what stays free.">
+  <meta property="og:image" content="assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <title>Pro</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <!-- First paint theme (iteration 18): the reader's theme, scheme,
+       and text size are set on <html> before the stylesheet paints,
+       so the dark default never flashes light and a stored scheme
+       is there from the first frame. chrome.js re-applies the same
+       choices on DOMContentLoaded and owns changing them; the keys
+       and defaults here match config.js and chrome.js exactly
+       (theme dark by default, scheme under color_scheme, text size
+       under text_size, where standard sets no attribute). -->
+  <script>
+    (function () {
+      try {
+        document.documentElement.setAttribute(
+          "data-theme", localStorage.getItem("theme") || "dark");
+        var scheme = localStorage.getItem("color_scheme");
+        if (scheme)
+          document.documentElement.setAttribute("data-scheme", scheme);
+        var size = localStorage.getItem("text_size");
+        if (size === "compact" || size === "large")
+          document.documentElement.setAttribute("data-text-size", size);
+        var layout = localStorage.getItem("essentialist_layout");
+        document.documentElement.setAttribute(
+          "data-layout",
+          ["top", "top-bottom", "bottom"].indexOf(layout) !== -1
+            ? layout : "bottom");
+      } catch (e) { /* storage unavailable: the defaults apply */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/schemes-extra.css">
+  <link rel="stylesheet" href="css/refresh.css">
+  <link rel="stylesheet" href="css/account.css">
+  <link rel="stylesheet" href="css/pro.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/filters.js" defer></script>
+  <script src="js/cards.js" defer></script>
+  <script src="js/pro.js" defer></script>
+  <script src="js/personalize.js" defer></script>
+  <script src="js/supabase.js" defer></script>
+  <script src="js/chrome.js" defer></script>
+  <script src="js/account.js" defer></script>
+  <script src="js/pro-page.js" defer></script>
+  <script src="js/intro.js" defer></script>
+</head>
+<body data-title-suffix="Pro">
+  <a class="skip-link" href="#main">Skip to Pro</a>
+  <header class="site-header">
+    <div class="topbar">
+      <button type="button" class="menu-button" data-menu-toggle
+              aria-expanded="false" aria-controls="site-menu"
+              aria-label="Menu"><svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <p class="brand"><a href="index.html" aria-label="Essentialist News home"><img class="brand-logo brand-logo-light" src="assets/logo.svg" alt="Essentialist News"><img class="brand-logo brand-logo-dark" src="assets/logo-light.svg" alt="Essentialist News"></a></p>
+      <div class="topbar-controls">
+      </div>
+    </div>
+    <nav id="site-menu" class="site-menu" hidden aria-label="Main">
+      <a href="index.html">Feed</a>
+      <a href="local.html">Local <span class="menu-pro-tag">Pro</span></a>
+      <a href="ideas.html">Ideas <span class="menu-pro-tag">Pro</span></a>
+      <a href="archive.html">Archive</a>
+      <a href="about.html">Scoring</a>
+      <a href="settings.html">Settings</a>
+      <a href="saved.html">Saved</a>
+      <a href="digest.html">Digest</a>
+      <a href="account.html" aria-current="page">Account</a>
+      <button type="button" class="site-menu-item" data-intro-open>Introduction</button>
+      <button type="button" class="site-menu-item theme-menu-item" data-theme-toggle aria-pressed="false" aria-label="Dark mode"><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.6A8.6 8.6 0 1 1 10.4 4 6.9 6.9 0 0 0 20 13.6Z"/></svg><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg><span data-theme-label>Dark mode</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <h1 class="page-title">Pro</h1>
+    <p class="lede">The whole judgment is free: every story, its score, the
+      reasons, and every source. Pro is for readers who want the app to fit them.
+      There is no trial, because the free app is the trial.</p>
+
+    <section class="plan-grid" aria-label="Free and Pro">
+      <div class="plan-card" id="plan-free">
+        <h2>Free</h2>
+        <p class="plan-price">$0, always</p>
+        <ul id="plan-free-list"></ul>
+      </div>
+      <div class="plan-card plan-card-pro" id="plan-pro">
+        <h2>Pro</h2>
+        <p class="plan-price" id="plan-price"></p>
+        <p class="plan-sub">Everything in Free, and:</p>
+        <ul id="plan-pro-list"></ul>
+        <div class="plan-cta" id="plan-cta"></div>
+        <p class="settings-note" id="plan-note" role="status"></p>
+      </div>
+    </section>
+
+    <section class="settings-section" aria-label="What never changes">
+      <h2>What never costs anything</h2>
+      <ul id="plan-never-list"></ul>
+    </section>
+
+    <section class="settings-section" aria-label="Questions">
+      <h2>Questions</h2>
+      <h3 class="settings-subhead">Can I cancel?</h3>
+      <p>Any time, from the payment receipt email. Pro stays until the period you paid for ends, then the app
+        returns to Free.</p>
+      <h3 class="settings-subhead">Why is a bar free but two bars Pro?</h3>
+      <p>Your bar is the heart of the app, so it is always yours. Setting Scale and Permanence apart is a finer control,
+        so that part is Pro.</p>
+      <h3 class="settings-subhead">Where does the money go?</h3>
+      <p>To keeping the feeds, the scoring and the archive running, and nothing else.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span data-product-name></span> — no ads, no tracking.
+      Summaries are AI-generated from the linked sources;
+      <a href="about.html">how scoring works</a>.</p>
+  </footer>
+</body>
+</html>

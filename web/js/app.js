@@ -2161,6 +2161,7 @@
     window.FieldView.mount(list, {
       pool: pool,
       scopeLabel: FIELD_SCOPE[state.timeframe] || "",
+      splitBars: !window.EssentialistAccount || window.EssentialistAccount.canUse("split-bars"),
       onOpen: openFieldStory,
     });
     if (window.FieldCoach && !window.FieldCoach.seen()) {
@@ -2614,6 +2615,28 @@
     body.textContent = "";
 
     if (arc.summary) body.appendChild(C.el("p", "arc-summary", arc.summary));
+
+    // Arcs beyond the free ones are Pro (2026-12-05, owner). The reader still
+    // sees what the story is; the timeline, what is unknown and what would
+    // resolve it open with Pro. One quiet note and one link, nothing more.
+    if (
+      window.ProLogic &&
+      window.EssentialistAccount &&
+      !window.EssentialistAccount.canUse("arcs") &&
+      window.ProLogic.freeArcIds(state.arcs, state.events).indexOf(arcId) === -1
+    ) {
+      var lockNote = C.el("div", "arc-locked");
+      lockNote.appendChild(C.el("p", null,
+        "The full timeline of this story is part of Pro. The two most significant arcs are free for everyone."));
+      var proLink = C.el("a", "arc-locked-link", "See what Pro includes");
+      proLink.href = "pro.html";
+      lockNote.appendChild(proLink);
+      body.appendChild(lockNote);
+      drawer.hidden = false;
+      var closeBtn = document.getElementById("arc-close");
+      if (closeBtn) closeBtn.focus();
+      return;
+    }
 
     // The arc's lifecycle status, in one contained block whatever the
     // status is: the status word, its plain sentence, and, for a
