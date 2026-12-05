@@ -1,18 +1,18 @@
 {
  "id": "615b110b218c695c",
- "headline": "Anthropic publishes theoretical weakness in lattice-based encryption",
- "consensus_summary": "AI company Anthropic has released research detailing a theoretical vulnerability in lattice-based encryption, a cryptographic method previously thought secure against quantum computing. Independent researchers and the company emphasize that the attack poses no immediate threat, as it requires a quantum computer with more qubits than atoms in the observable universe and does not affect widely used standards like RSA.",
- "summary_long": "Artificial intelligence company Anthropic has released a research paper outlining a theoretical method to attack lattice-based encryption, a mathematical framework long considered resilient against both classical and quantum attacks. The findings emerged following days of online speculation among cryptographers after an MIT workshop. While the mathematical breakthrough challenges assumptions about advanced cryptography, experts stress that the attack has zero practical utility today. Executing the method would require a quantum computer possessing more than 21,000 qubits, a scale far exceeding physical feasibility. Furthermore, the vulnerability is limited to specific lattice-based schemes rather than standard internet protocols like RSA, and minor adjustments to existing cryptographic designs can mitigate the theoretical risk.",
- "simple_summary": "An artificial intelligence company has found a theoretical trick that could eventually break a very advanced type of computer security code. Experts say you do not need to worry because the trick cannot actually be used in the real world right now.",
+ "headline": "Anthropic publishes theoretical attack on lattice-based encryption",
+ "consensus_summary": "AI developer Anthropic has released research detailing a theoretical method to weaken lattice-based cryptography, a security standard previously considered safe against quantum computing. Independent researchers confirmed the findings pose no immediate danger, as executing the attack would require an impossible quantum computer containing more qubits than there are atoms in the observable universe.",
+ "summary_long": "Artificial intelligence company Anthropic has released a research paper outlining a theoretical attack on lattice-based encryption, a mathematical framework widely viewed as secure against future quantum computers. Following days of online speculation and rumors regarding a cryptographic breakthrough, the company clarified that the findings have no practical consequences for current cybersecurity systems and apply only to specific lattice-based methods rather than standard protocols like RSA. Independent experts verified that the attack is entirely theoretical, noting that its execution would require a quantum computer with over 21,000 qubits\u2014a device requiring more physical matter than exists in the observable universe. While some scientists view the discovery as an encouraging test of cryptographic limits, others warn it highlights growing volatility as AI accelerates mathematical research.",
+ "simple_summary": "An AI company has found a new math trick that could theoretically break a very secure type of computer code. However, experts say the trick cannot be used in real life because it would require a computer bigger than the entire universe. Your online accounts and banking data are completely safe right now.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets highlighted the immediate fears and rumors of broken encryption, while others focused primarily on the theoretical nature of the math paper."
+   "text": "Some outlets emphasized the alarming rumors of broken encryption, while others focused immediately on the harmlessly theoretical nature of the findings."
   }
  ],
- "scale": 3.0,
- "permanence": 2.5,
- "composite": 2.8,
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
  "pre_score": 5.3,
  "score_flags": [],
  "summary_kind": "llm",
@@ -87,9 +87,9 @@
  "score_history": [
   {
    "at": "2026-11-30T20:10:35+00:00",
-   "scale": 3.0,
-   "permanence": 2.5,
-   "composite": 2.8
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-11-30T20:10:35+00:00"
