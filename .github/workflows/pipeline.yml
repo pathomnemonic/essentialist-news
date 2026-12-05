@@ -52,6 +52,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # A run that waited in the concurrency queue still holds its
+      # dispatch time checkout; the run ahead of it may have pushed a
+      # data commit meanwhile, and regenerating from the stale base
+      # makes this run's end of run push unreconcilable (hit
+      # 2026-12-04, run 47425381169). Refresh to current main before
+      # anything reads or generates data.
+      - name: Refresh to current main
+        run: |
+          git fetch origin main
+          git reset --hard origin/main
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
