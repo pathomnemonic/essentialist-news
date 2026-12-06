@@ -1,13 +1,13 @@
 {
  "id": "4a34613b9e785ef6",
- "headline": "Google releases MedGemma 2, an open-source AI model for healthcare developers",
- "consensus_summary": "Google has released MedGemma 2, an open-source artificial intelligence model specifically designed for healthcare applications. Built upon the Gemma 4 architecture, the model is trained to process medical literature, electronic health records, and diagnostic images, while featuring native tool-calling capabilities that allow it to interact with external medical databases and clinical software. The release is intended to serve as a foundation for developers to build specialized clinical tools, though Google emphasizes that the model requires independent validation and is not intended for direct clinical diagnosis or patient management without further modification.",
- "summary_long": "Google has released MedGemma 2, an open-source artificial intelligence model specifically designed for healthcare applications. Built upon the Gemma 4 architecture, the model is trained to process medical literature, electronic health records, and diagnostic images, while featuring native tool-calling capabilities that allow it to interact with external medical databases and clinical software. The release is intended to serve as a foundation for developers to build specialized clinical tools, though Google emphasizes that the model requires independent validation and is not intended for direct clinical diagnosis or patient management without further modification. This release follows the original MedGemma model launched in 2025, which Google reports has been downloaded over 10 million times. By providing an open-source framework, Google aims to enable developers to deploy AI agents on local hospital infrastructure or private clouds, addressing data privacy concerns inherent in clinical settings. The company has also provided a 'cookbook' of coding examples to assist developers in integrating the model into existing medical workflows.",
- "simple_summary": "Google has created a new computer program that helps doctors and researchers use artificial intelligence to study medical records and health information. Developers can use this tool to build their own apps for hospitals, but the program cannot be used to diagnose patients on its own. It is designed to be a helpful assistant that needs to be checked by human experts before it is used in real medical care.",
+ "headline": "Google Releases Open-Source Health AI Model MedGemma 2",
+ "consensus_summary": "Google has released MedGemma 2, an open-source healthcare artificial intelligence model designed to parse electronic health records and biomedical literature. Built on the Gemma 4 architecture, the new model introduces native tool-calling capabilities and is available in two sizes optimized for servers and edge devices.",
+ "summary_long": "Google has released MedGemma 2, an open-source healthcare artificial intelligence model designed to parse electronic health records, diagnostic images, and biomedical literature. Built upon the Gemma 4 architecture, the new iteration introduces native chain-of-thought reasoning and structured function calling, allowing it to act as a reasoning and orchestration backbone for clinical software agents. The model is distributed in two bfloat16 base sizes intended for deployment across various infrastructures, ranging from on-premises hospital servers and private clouds to mobile devices and offline workstations. This release follows the original MedGemma introduced in 2025, which Google states was downloaded over 10 million times and referenced in numerous academic publications.",
+ "simple_summary": "Google made a new computer program to help doctors and health researchers look through medical records and science books. This program can use other tools to find answers and can run on regular hospital computers or phones.",
  "sources_differ": null,
  "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
+ "permanence": 4.5,
+ "composite": 4.2,
  "pre_score": 4.3,
  "score_flags": [],
  "summary_kind": "llm",
@@ -29,8 +29,7 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Artificial Intelligence",
-  "Medicine"
+  "Artificial Intelligence"
  ],
  "single_source": false,
  "early_developing": false,
@@ -69,8 +68,8 @@
   {
    "at": "2026-12-03T17:11:00+00:00",
    "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "permanence": 4.5,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-03T17:11:00+00:00"
