@@ -1,27 +1,31 @@
 {
  "id": "7cfe8d8ee4c90ef5",
- "headline": "Trump signs bipartisan energy permitting reform law to speed US infrastructure",
- "consensus_summary": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act into law, establishing new rules designed to accelerate the federal permitting process for energy infrastructure across the United States. The measure applies across energy sectors, lowering regulatory hurdles for both fossil fuel pipelines and renewable power projects, including battery storage and transmission lines.",
- "summary_long": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 into law, enacting sweeping federal permitting reforms for domestic energy projects. The legislation is designed to speed up approvals for energy construction to address rising electricity demand and grid constraints. Because the statute is technology-neutral, it eases development pathways for both renewable energy infrastructure and fossil fuel ventures, such as oil and gas pipelines. Proponents argue that the reforms are essential to clearing backlogged solar, wind, and transmission projects that require federal permits to connect to the electric grid. Opponents, including some environmental and tribal organizations, contend the law strips away procedural protections historically used to challenge carbon-intensive fossil fuel projects and protect local ecosystems.",
- "simple_summary": "A new law has been signed in the United States to make building energy projects faster and easier. It reduces paperwork and wait times for both green energy like solar power and fossil fuel projects like oil pipelines.",
+ "headline": "President Trump Signs Federal Energy Permitting Reform Law",
+ "consensus_summary": "United States President Donald Trump signed the Bipartisan American Affordability and Jobs Act of 2026 into law, streamlining federal permitting rules for national energy infrastructure. The technology-neutral legislation speeds up regulatory review timelines for both clean energy projects\u2014such as utility-scale renewables and battery storage\u2014and traditional fossil fuel infrastructure, including oil and gas pipelines. The law aims to address rising domestic electricity demand and lower consumer energy costs by reducing procedural delays in federal project approvals.",
+ "summary_long": "President Donald Trump has signed into law the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), establishing comprehensive reforms to the US energy permitting process. The law applies broadly across energy sectors, designed to accelerate infrastructure construction by easing environmental review procedures. Supporter arguments, including those from pragmatist climate policy experts, emphasize that simplifying permitting is essential for building out the electric grid to handle growing power demand and connect stalled renewable energy projects. Conversely, environmental groups and progressive critics argue the measure weakens key legal tools used by conservationists to challenge fossil fuel projects. While the administration immediately highlighted fast-tracked oil pipelines, analysts note that clean energy projects currently account for the majority of queued infrastructure awaiting federal permits, making the law's multi-year implementation critical to its final impact.",
+ "simple_summary": "A new US law makes it much faster to get permission to build energy projects, including solar farms, power lines, and oil pipelines. Supporters say it will help build power grids faster to meet rising electricity needs. Critics worry it makes it harder for environmental groups to block dirty fossil fuel projects.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Energy industry and storage publications emphasize broad multi-sector benefits for renewables and batteries, while environmental coverage centers on internal progressive debates over fossil fuel concessions versus clean energy deployment speed."
+   "type": "interpretation",
+   "text": "Climate policy supporters view the law as a vital step to unblock clean energy grid connections, while environmental opponents see it as a harmful rollback of conservation protections."
+  },
+  {
+   "type": "forecast",
+   "text": "Some analysts predict the law will disproportionately accelerate renewable energy due to current grid queue backlogs, whereas others expect immediate benefits to favor fossil fuel pipelines."
   }
  ],
- "scale": 6.5,
- "permanence": 6.0,
- "composite": 6.2,
+ "scale": 6.0,
+ "permanence": 3.0,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [
-  "plateau_reranked"
+  "intent_cap"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Climate & Energy",
-  "Policy & Law"
+  "Policy & Law",
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -39,7 +43,8 @@
  ],
  "subtopics": [
   "Batteries & Storage",
-  "Renewables"
+  "Fossil Fuels",
+  "Legislation"
  ],
  "single_source": false,
  "early_developing": false,
@@ -83,15 +88,9 @@
  "score_history": [
   {
    "at": "2026-12-03T23:53:22+00:00",
-   "scale": 6.5,
-   "permanence": 5.5,
-   "composite": 6.0
-  },
-  {
-   "at": "2026-12-05T21:50:18.618404+00:00",
-   "scale": 6.5,
-   "permanence": 6.0,
-   "composite": 6.2
+   "scale": 6.0,
+   "permanence": 3.0,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-03T23:53:22+00:00"
