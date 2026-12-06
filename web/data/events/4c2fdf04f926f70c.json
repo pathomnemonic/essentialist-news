@@ -1,24 +1,27 @@
 {
  "id": "4c2fdf04f926f70c",
  "headline": "United States Enacts Comprehensive Energy Permitting Reform Legislation",
- "consensus_summary": "United States President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, enacting what is described as the most sweeping overhaul of federal environmental permitting rules in a generation. The legislation is designed to accelerate the construction timeline for major energy infrastructure projects across the country, encompassing both fossil fuel initiatives and renewable energy facilities, as well as high-voltage transmission lines.",
- "summary_long": "United States President Donald Trump has signed the Bipartisan American Affordability and Jobs Act into law following its passage through both chambers of Congress. The legislation represents a generational rewrite of federal environmental permitting rules aimed at accelerating the deployment of major infrastructure projects. The law facilitates faster development for a wide range of energy initiatives, including fossil fuel extraction, renewable energy installations, and critical high-voltage transmission lines. While the bipartisan measure successfully united diverse factions to clear a longstanding legislative bottleneck, it has drawn severe criticism from environmental organizations and tribal advocates who warn that the expedited review processes will undermine environmental protections and tribal sovereignty.",
- "simple_summary": "The United States government passed a major new law to make it faster and easier to build large energy projects. The rules apply to both clean energy like solar and wind, and traditional fossil fuels like natural gas. While lawmakers say the change is needed to build energy networks more quickly, environmental groups are worried it will weaken protections for nature.",
+ "consensus_summary": "United States President Donald Trump has signed into law the Bipartisan American Affordability and Jobs Act, representing a significant restructuring of federal environmental review and infrastructure permitting rules. Passed by both chambers of Congress, the legislation is designed to accelerate the construction of large-scale energy projects across the country, encompassing both fossil fuel extraction and renewable energy infrastructure such as transmission lines.",
+ "summary_long": "United States President Donald Trump has signed the Bipartisan American Affordability and Jobs Act into law, enacting a generational rewrite of federal environmental and infrastructure permitting rules. The legislation passed both chambers of Congress following extensive lobbying and debate, driven by a broad consensus that sluggish bureaucratic approval processes have been a primary bottleneck for new energy development. The new law is structured to fast-track a wide array of projects, including natural gas fracking, datacenters, utility-scale solar and wind developments, and high-voltage transmission lines. While the measure has drawn support from various energy sectors seeking to clear infrastructural logjams, it has also sparked intense controversy among environmental and tribal advocates who warn that the expedited review timelines will weaken safeguards and undermine local sovereignty.",
+ "simple_summary": "The United States government has passed a major new law to speed up the approval process for building energy projects. The rules apply to both fossil fuels and renewable energy sources like wind and solar power. While supporters say it is needed to build energy infrastructure faster, critics worry it will weaken environmental protections.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Some outlets emphasize the benefits for renewable energy and transmission lines, while others focus primarily on the risks to environmental protections and fossil fuel expansion."
+   "type": "interpretation",
+   "text": "Some outlets emphasize the benefits for renewable energy and transmission lines, while others focus primarily on risks to environmental protections and tribal sovereignty."
   },
   {
    "type": "forecast",
-   "text": "Certain reports question whether the administration will actively seek to thwart clean energy development despite the law, while others view the permitting overhaul as a straightforward boost for infrastructure."
+   "text": "Certain reports question whether the administration will actively hinder clean energy despite the new law, while others view the legislation as a definitive boost for all energy sectors."
   }
  ],
- "scale": 5.0,
+ "scale": 6.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.8,
  "pre_score": 6.5,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap",
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -173,6 +176,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
+   "scale": 6.5,
+   "permanence": 5.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

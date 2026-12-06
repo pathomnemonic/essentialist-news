@@ -1,20 +1,22 @@
 {
  "id": "7ce6d20fb706a003",
- "headline": "Major US Stock Exchanges Shift to Near-Continuous Trading",
- "consensus_summary": "Major US stock exchanges, including the New York Stock Exchange and Nasdaq, have implemented 23-hour-a-day, five-day-a-week trading sessions to accommodate international investors and match the operational hours of crypto and foreign exchange markets.",
- "summary_long": "Five US stock exchanges, spearheaded by Nasdaq and the Intercontinental Exchange's NYSE Arca, have launched extended overnight trading sessions, allowing transactions 23 hours a day, five days a week with a one-hour daily maintenance window. The change is designed to capture global demand, increase liquidity, and provide overseas investors with access to US equities during their local working hours. While retail brokerages have already offered limited overnight trading for some time, the official adoption by major exchanges represents a structural shift toward continuous market availability, though critics warn the extended hours could increase volatility and encourage impulsive trading outside of regular market safeguards.",
- "simple_summary": "Major stock markets in the United States are now staying open almost all day and night for five days a week. This change helps people in other parts of the world buy and sell shares during their normal daytime hours. Some experts worry that trading all the time might lead to rushed decisions and bigger price swings.",
+ "headline": "Major US Stock Exchanges Shift to 23-Hour Weekday Trading",
+ "consensus_summary": "Major US stock exchanges, including the New York Stock Exchange and Nasdaq, have launched 23-hour trading for five days a week to accommodate international investors and compete with alternative platforms. The extended sessions begin this Sunday, operating nearly continuously with a one-hour daily maintenance window while leaving the traditional opening and closing bells intact.",
+ "summary_long": "Major US stock exchanges, including the New York Stock Exchange and Nasdaq, have launched 23-hour trading for five days a week to accommodate international investors and compete with alternative platforms. The extended sessions begin this Sunday, operating nearly continuously with a one-hour daily maintenance window while leaving the traditional opening and closing bells intact. The move follows similar shifts in retail apps and crypto markets, driven by demand from overseas participants trading in different time zones. While exchanges argue the change will increase market liquidity and reduce volatility, market analysts warn that overnight trading carries risks such as thin liquidity and a lack of natural pauses for reflection, drawing historical parallels to extended trading hours during the dot-com bubble.",
+ "simple_summary": "Major stock markets in the United States are staying open for 23 hours a day during the workweek. This change helps people in other parts of the world buy and sell shares more easily during their normal daytime hours. Experts warn that trading for longer hours could lead to rushed decisions and higher risks.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the response to international demand and retail apps, while others focus on comparisons to the 1999 dot-com bubble and risks of thin liquidity."
+   "text": "Some outlets emphasize the competitive pressure from retail apps and cryptocurrency markets, while others focus primarily on international demand and liquidity."
   }
  ],
- "scale": 5.0,
+ "scale": 6.0,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.5,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -95,6 +97,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-04T13:26:00+00:00"

@@ -1,25 +1,21 @@
 {
  "id": "ed0a08af51037ced",
- "headline": "Commercial and government entities advance lunar exploration and resource utilization plans",
- "consensus_summary": "Recent reports from government agencies and space science outlets highlight ongoing technical and diplomatic preparations for lunar exploration, including potential resource extraction, international base planning, and upcoming commercial lander missions.",
- "summary_long": "Multiple reports from space agencies, independent science outlets, and policy trackers outline the continued progression toward sustained human presence and industrial activity on the Moon. These developments encompass discussions on in-situ resource utilization\u2014such as extracting oxygen from lunar regolith\u2014alongside upcoming commercial lander reviews and international framework updates for future lunar bases. While these initiatives span various stages of development from conceptual studies to hardware reviews, they collectively reflect sustained momentum in commercial and national space programs targeting the lunar surface.",
- "simple_summary": "Space agencies and private companies are working on plans to build bases on the Moon and make oxygen from Moon dirt. These projects are still in the planning and testing stages as groups prepare for future space missions.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize long-term economic projections for lunar mining, while others focus on near-term engineering reviews for specific lander hardware."
-  }
- ],
- "scale": 3.0,
- "permanence": 3.5,
- "composite": 3.2,
+ "headline": "Science & Tech Spotlight: Moon Mining",
+ "consensus_summary": "Why This Matters The \u201clunar economy\u201d reportedly could generate more than $300 billion in economic value by 2050.",
+ "summary_long": "Why This Matters The \u201clunar economy\u201d reportedly could generate more than $300 billion in economic value by 2050. Part of that could come from extracting valuable resources, like helium-3. Moon mining might also enable a long-term U.S.",
+ "simple_summary": "Why This Matters The \u201clunar economy\u201d reportedly could generate more than $300 billion in economic value by 2050.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 5.5,
+ "composite": 5.0,
  "pre_score": 5.8,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Science & Medicine",
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -85,9 +81,15 @@
  "score_history": [
   {
    "at": "2026-12-03T12:30:06+00:00",
-   "scale": 3.0,
-   "permanence": 3.5,
-   "composite": 3.2
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
+   "scale": 4.5,
+   "permanence": 5.5,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-03T12:30:06+00:00"

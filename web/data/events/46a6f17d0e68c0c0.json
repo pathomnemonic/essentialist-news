@@ -1,15 +1,17 @@
 {
  "id": "46a6f17d0e68c0c0",
- "headline": "European Space Agency releases final Gaia dataset mapping billions of galactic objects",
- "consensus_summary": "The European Space Agency has published its final and largest data release from the retired Gaia space telescope, providing unprecedented positional measurements for 2.8 billion stars, thousands of potential exoplanets, and dozens of dormant black holes across the Milky Way.",
- "summary_long": "The European Space Agency has published the final, comprehensive dataset from its retired Gaia space telescope, offering astronomers a detailed map of 2.8 billion stars and celestial objects. Operating between 2014 and 2020, Gaia collected 1.5 trillion observations, tracking subtle positional changes over time to reveal hidden structures within the Milky Way. Among the key discoveries in the new catalogue are thousands of candidate exoplanets and dozens of dormant black holes\u2014including a record-breaking stellar-mass black hole weighing 37 solar masses. Because dormant black holes do not emit high-energy radiation from consumed matter, they are normally nearly impossible to detect; Gaia identified them by tracking the gravitational wobble of their companion visible stars. Astronomers anticipate that this massive data release will shape galactic research and inspire fresh scientific discoveries for generations to come.",
- "simple_summary": "A retired European space telescope has shared its biggest map of our galaxy yet. It includes information on nearly three billion stars, thousands of possible new planets, and dozens of hidden black holes. Scientists say this new information will help us understand our galaxy much better for many years.",
+ "headline": "European Space Agency Releases Final and Largest Data Catalogue from Gaia Telescope",
+ "consensus_summary": "The European Space Agency has released its largest and final data catalogue from the retired Gaia space telescope, mapping 2.8 billion stars and celestial objects in the Milky Way through 1.5 trillion observations.",
+ "summary_long": "The European Space Agency has released its largest and final data catalogue from the retired Gaia space telescope, mapping 2.8 billion stars and celestial objects in the Milky Way through 1.5 trillion observations collected between 2014 and 2020. Early analysis of the vast new dataset has already yielded major discoveries, including thousands of potential exoplanets and dozens of dormant black holes, such as a record-breaking stellar-mass black hole weighing 37 times the mass of the Sun. Astronomers worldwide rely on Gaia's unprecedented precision in tracking star positions to study galactic structure and evolution. Although the spacecraft ceased operations in 2025, the extensive data release is expected to drive astronomical research and reshape our understanding of the galaxy for generations.",
+ "simple_summary": "Scientists have released a massive new map of our galaxy using data from a retired space telescope. The map shows billions of stars, thousands of possible new planets, and hidden black holes.",
  "sources_differ": null,
  "scale": 5.0,
  "permanence": 6.5,
  "composite": 5.8,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -120,6 +122,12 @@
  "score_history": [
   {
    "at": "2026-12-02T00:00:00+00:00",
+   "scale": 5.0,
+   "permanence": 6.5,
+   "composite": 5.8
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
    "scale": 5.0,
    "permanence": 6.5,
    "composite": 5.8

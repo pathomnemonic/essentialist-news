@@ -1,19 +1,25 @@
 {
  "id": "06f242dcea37de19",
- "headline": "Deals: M5 MacBook Air still $400 off, OLED iPad mini $100 off, M5 iPad Pro $350 off, Series 12 $100 off, more",
- "consensus_summary": "Black Friday and Cyber Monday might be behind us, but Amazon is still offering the wild $400 price drop on M5 MacBook Air and is still offering select Apple Watch Series 12 models at $100 off.",
- "summary_long": "Black Friday and Cyber Monday might be behind us, but Amazon is still offering the wild $400 price drop on M5 MacBook Air and is still offering select Apple Watch Series 12 models at $100 off. On the iPad side of things, if you\u2019re quick you can score the most affordable 13-inch M5 iPad Pro at $350 off \u2013 matching the lowest price evert \u2013 and the new brand new OLED iPad mini (A20 Pro) at $100 off. From there, we move over to the ongoing all-time low new Beats 360 headphones at $100 off and the super are deal on the official Apple USB-C EarPods at $10.",
- "simple_summary": "Black Friday and Cyber Monday might be behind us, but Amazon is still offering the wild $400 price drop on M5 MacBook Air and is still offering select Apple Watch Series 12 models at $100 off.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Apple faces ongoing legal and supply chain challenges as holiday retail cycle concludes",
+ "consensus_summary": "As the 2026 holiday shopping season winds down, Apple continues to navigate a complex landscape of legal disputes and supply chain adjustments. The U.S. Court of Appeals for the Ninth Circuit recently denied Apple's request for an early appeal in a class-action lawsuit brought by banks and credit unions regarding Apple Pay fees, allowing the litigation to proceed. Simultaneously, the company is managing production delays for upcoming iPhone models attributed to rising memory costs and internal strategic decisions, while Chinese manufacturer BOE has reportedly begun producing OLED displays for iPad Air models without waiting for formal Apple approval.",
+ "summary_long": "Apple is currently contending with several operational and legal hurdles as it transitions into 2027. In the legal sphere, the Ninth Circuit Court of Appeals has rejected Apple's bid to bypass an early appeal in a significant antitrust-related lawsuit concerning Apple Pay fees, meaning the company must continue to defend itself against a collective of financial institutions. On the hardware front, reports indicate that the release of the iPhone 18 and 18e has faced production delays linked to the rising cost of memory components and internal management shifts under CEO John Ternus. Additionally, supply chain dynamics are shifting as BOE has reportedly initiated the production of OLED panels for the iPad Air independently of Apple's standard approval timeline. These developments occur alongside the company's ongoing legal battle with leaker Jon Prosser regarding trade secrets, where both parties are currently disputing the timeline for discovery and trial.",
+ "simple_summary": "Apple is dealing with a few problems as the year ends. A court ruled that a lawsuit against the company over its payment fees can move forward. Meanwhile, the company is facing delays in making its next phones because parts have become more expensive. Also, a supplier in China has started making screens for Apple tablets without waiting for the usual permission.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Sources provide conflicting accounts regarding the discovery process and proposed trial timelines in the trade secrets lawsuit involving Jon Prosser."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
  "pre_score": 6.7,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -28,7 +34,11 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech",
+  "Courts",
+  "Policy & Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -155,9 +165,9 @@
  "score_history": [
   {
    "at": "2026-12-01T16:29:42+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
   }
  ],
  "event_date": "2026-12-01T16:29:42+00:00"

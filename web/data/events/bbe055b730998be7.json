@@ -11,23 +11,26 @@
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 6.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked",
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 9,
- "outlet_count": 9,
+ "source_count": 13,
+ "outlet_count": 13,
  "lineage_count": 13,
  "news_source_count": 9,
  "news_lineage_count": 13,
  "analysis_sources": [],
- "item_count": 14,
+ "item_count": 19,
  "languages": [
   "de"
  ],
@@ -40,11 +43,15 @@
  "early_developing": false,
  "sources": [
   "Der Spiegel",
+  "Deutsche Welle (Portugu\u00eas)",
   "Die Welt",
   "Die Zeit",
   "Frankfurter Allgemeine",
   "Handelsblatt",
+  "Metr\u00f3poles",
   "ORF",
+  "Observador",
+  "RTP Not\u00edcias",
   "S\u00fcddeutsche Zeitung",
   "ZDF heute",
   "tagesschau"
@@ -75,6 +82,13 @@
    "source": "tagesschau",
    "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html",
    "title": "Eisenkot meldet Regierungsbildung in Israel",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "RTP Not\u00edcias",
+   "url": "https://www.rtp.pt/noticias/mundo/eisenkot-anuncia-ter-condicoes-para-formar-novo-governo-de-israel_n1783781",
+   "title": "Eisenkot anuncia ter condi\u00e7\u00f5es para formar novo Governo de Israel",
    "tier": 1,
    "kind": "news"
   },
@@ -147,6 +161,34 @@
    "title": "Israel: Gadi Eisenkot verk\u00fcndet Einigung bei Regierungsbildung in Israel",
    "tier": 2,
    "kind": "news"
+  },
+  {
+   "source": "Observador",
+   "url": "https://observador.pt/2026/12/06/eu-consegui-eisenkot-forma-governo-minoritario-em-israel-e-abre-porta-a-saida-de-netanyahu",
+   "title": "\"Eu consegui\": Eisenkot forma governo em Israel",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Portugu\u00eas)",
+   "url": "https://www.dw.com/pt-br/oposicionista-anuncia-acordo-para-formar-governo-minorit\u00e1rio-em-israel/a-80154110?maca=bra-rss-br-all-1030-rdf",
+   "title": "Oposicionista anuncia acordo para formar governo minorit\u00e1rio em Israel",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Metr\u00f3poles",
+   "url": "https://www.metropoles.com/mundo/rival-de-netanyahu-diz-ter-conseguido-formar-novo-governo-em-israel",
+   "title": "Rival de Netanyahu diz ter conseguido formar novo governo em Israel",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Metr\u00f3poles",
+   "url": "https://www.metropoles.com/mundo/israel-netanyahu-diz-que-eisenkot-vende-ilusoes-ao-anunciar-novo-governo",
+   "title": "Israel: Netanyahu diz que Eisenkot \"vende ilus\u00f5es\" ao anunciar novo governo",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html",
@@ -157,7 +199,16 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
+   "scale": 5.5,
+   "permanence": 6.0,
+   "composite": 5.8
   }
  ],
- "event_date": "2026-12-06T14:21:00+00:00"
+ "event_date": "2026-12-06T14:21:00+00:00",
+ "merged_event_ids": [
+  "84c16a46a0b2acb6"
+ ]
 }

@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize the retirement as an orderly transition on his own terms, while others frame it as a response to progressive pressure and leadership challenges."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 6.0,
+ "composite": 5.8,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -347,6 +349,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
+   "scale": 5.5,
+   "permanence": 6.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-06T09:34:44+00:00"

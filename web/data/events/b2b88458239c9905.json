@@ -10,24 +10,26 @@
    "text": "Some outlets emphasize a historic conservative realignment while others focus on persistent strategic divisions between the two leaders."
   }
  ],
- "scale": 5.0,
+ "scale": 4.0,
  "permanence": 3.0,
- "composite": 4.0,
+ "composite": 3.5,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 20,
- "outlet_count": 20,
+ "source_count": 22,
+ "outlet_count": 22,
  "lineage_count": 23,
  "news_source_count": 20,
  "news_lineage_count": 23,
  "analysis_sources": [],
- "item_count": 23,
+ "item_count": 32,
  "languages": [
   "de",
   "en",
@@ -42,9 +44,11 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "20minutos",
   "ABC Color",
   "Al Jazeera",
   "BBC World",
+  "Deutsche Welle (Espa\u00f1ol)",
   "El Comercio (Per\u00fa)",
   "El Mundo",
   "El Universal",
@@ -219,9 +223,23 @@
    "kind": "news"
   },
   {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/francia-italia-y-espa\u00f1a-podr\u00edan-reformar-la-ue-afirma-marine-le-pen/a-80154107?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Francia, Italia y Espa\u00f1a podr\u00edan reformar la UE, afirma Marine Le Pen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
    "title": "Le Pen meets Meloni in Rome as Europe\u2019s conservatives and far-right weigh their next moves",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/internacional/le-pen-apela-renacimiento-nacional-europeo-incluye-abascal-feijoo_7070410_0.html",
+   "title": "Le Pen apela al \"renacimiento nacional y europeo\" en el que incluye a Abascal y Feij\u00f3o",
    "tier": 3,
    "kind": "news"
   }
@@ -236,5 +254,8 @@
    "composite": 4.0
   }
  ],
- "event_date": "2026-12-06T08:54:00+00:00"
+ "event_date": "2026-12-06T08:54:00+00:00",
+ "merged_event_ids": [
+  "1e91157c140258fc"
+ ]
 }

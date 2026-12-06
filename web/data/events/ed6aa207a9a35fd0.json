@@ -9,7 +9,9 @@
  "permanence": 4.5,
  "composite": 4.5,
  "pre_score": 4.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "extractive",
  "scored_by": "extractive",
  "domains": [
@@ -62,6 +64,12 @@
  "score_history": [
   {
    "at": "2026-12-04T17:19:39+00:00",
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
    "scale": 4.5,
    "permanence": 4.5,
    "composite": 4.5
