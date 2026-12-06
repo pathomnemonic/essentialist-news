@@ -1,13 +1,13 @@
 {
  "id": "4a34613b9e785ef6",
- "headline": "Google Releases Open-Source Health AI Model MedGemma 2",
- "consensus_summary": "Google has released MedGemma 2, an open-source healthcare artificial intelligence model designed to parse electronic health records and biomedical literature. Built on the Gemma 4 architecture, the new model introduces native tool-calling capabilities and is available in two sizes optimized for servers and edge devices.",
- "summary_long": "Google has released MedGemma 2, an open-source healthcare artificial intelligence model designed to parse electronic health records, diagnostic images, and biomedical literature. Built upon the Gemma 4 architecture, the new iteration introduces native chain-of-thought reasoning and structured function calling, allowing it to act as a reasoning and orchestration backbone for clinical software agents. The model is distributed in two bfloat16 base sizes intended for deployment across various infrastructures, ranging from on-premises hospital servers and private clouds to mobile devices and offline workstations. This release follows the original MedGemma introduced in 2025, which Google states was downloaded over 10 million times and referenced in numerous academic publications.",
- "simple_summary": "Google made a new computer program to help doctors and health researchers look through medical records and science books. This program can use other tools to find answers and can run on regular hospital computers or phones.",
+ "headline": "Google Releases MedGemma 2 Open Health AI Model",
+ "consensus_summary": "Google has released MedGemma 2, an open-source artificial intelligence model tailored for healthcare developers to parse electronic health records, medical literature, and diagnostic images. Built on the Gemma 4 architecture, the new model introduces native tool-calling capabilities and chain-of-thought reasoning to support complex clinical workflows and serve as a technical backbone for healthcare applications. Available in multiple sizes for deployment across servers, private clouds, and edge devices, the release follows the widespread adoption of its predecessor, which developers downloaded millions of times.",
+ "summary_long": "Google has released MedGemma 2, an open-source artificial intelligence model designed to help healthcare developers parse electronic health records, medical literature, and diagnostic images. Built on the underlying Gemma 4 architecture, MedGemma 2 introduces native tool-calling and chain-of-thought reasoning capabilities, moving beyond simple question-answering to function as a core reasoning engine for clinical software agents. The model is offered in two sizes optimized for various deployment targets, ranging from on-premises hospital servers and private clouds to mobile devices and offline workstations. This release builds on the original MedGemma model introduced in 2025, which saw tens of thousands of unique users and extensive academic citation. Although Google notes that the model is intended as a foundational starting point requiring rigorous local validation rather than a direct diagnostic tool, the release expands the infrastructure options available to developers building health-tech applications.",
+ "simple_summary": "Google made a new computer brain called MedGemma 2 for people who build health apps. This tool helps developers read patient records and medical studies more easily. Doctors and scientists can run the software on their own computers or secure servers to help build better medical tools.",
  "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.5,
- "composite": 4.2,
+ "scale": 3.0,
+ "permanence": 4.0,
+ "composite": 3.5,
  "pre_score": 4.3,
  "score_flags": [],
  "summary_kind": "llm",
@@ -29,7 +29,8 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Artificial Intelligence"
+  "Artificial Intelligence",
+  "Medicine"
  ],
  "single_source": false,
  "early_developing": false,
@@ -67,9 +68,9 @@
  "score_history": [
   {
    "at": "2026-12-03T17:11:00+00:00",
-   "scale": 4.0,
-   "permanence": 4.5,
-   "composite": 4.2
+   "scale": 3.0,
+   "permanence": 4.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-03T17:11:00+00:00"

@@ -1,21 +1,25 @@
 {
  "id": "839acd610124cde3",
- "headline": "UK business secretary rejects calls for new law to regulate AI",
- "consensus_summary": "The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing.",
- "summary_long": "The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing. Jonathan Reynolds said on Sunday that enacting a new AI law would be counterproductive because it would put British access to cutting-edge technology being developed abroad at risk. His comments came after the head of MI6, Blaise Metreweli, spoke of the \u201cpotentially catastrophic risks\u201d of AI, which she said was spreading war \u201cinto new dimensions\u201d.",
- "simple_summary": "The business secretary has rejected calls for a new law to regulate artificial intelligence after a series of warnings about the pace at which the technology is developing.",
- "sources_differ": null,
+ "headline": "UK Business Secretary Rejects Statutory Regulation for Frontier AI Models",
+ "consensus_summary": "UK Business Secretary Jonathan Reynolds has rejected calls for new legislation to independently test and regulate frontier artificial intelligence models prior to release. Speaking in media interviews, Reynolds argued that mandatory legal restrictions would prove counterproductive by risking British access to advanced AI technologies primarily developed abroad in the United States and China.",
+ "summary_long": "UK Business Secretary Jonathan Reynolds has publicly dismissed proposals for a new statutory framework to regulate artificial intelligence, asserting that such laws would isolate the country from critical technological advancements developed overseas. His remarks follow rising domestic debate over the pace of AI development, including warnings from intelligence officials regarding potential risks and recent capability jumps demonstrated by frontier models. Officials maintain that passing rigid national laws risks cutting off British access to tools crucial for national security and the economy, preferring instead to rely on existing oversight mechanisms and human control. Critics, however, have pressed for statutory bodies and international guardrails to address the rapid evolution of autonomous systems.",
+ "simple_summary": "The UK government has decided not to pass new laws to control advanced artificial intelligence. The business secretary says strict rules might stop British researchers and companies from using powerful new technologies made in other countries. Officials believe current methods are enough to keep the technology safe without slowing it down.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the geopolitical and intelligence warnings preceding the decision, while others focus primarily on the economic and trade rationale for rejecting regulation."
+  }
+ ],
  "scale": 5.0,
  "permanence": 3.0,
  "composite": 4.0,
  "pre_score": 5.0,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -28,8 +32,14 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia",
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Legislation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -37,7 +47,7 @@
   "BBC Business",
   "FT World",
   "The Guardian",
-  "The Guardian World"
+  "The Guardian Technology"
  ],
  "links": [
   {
@@ -48,7 +58,7 @@
    "kind": "news"
   },
   {
-   "source": "The Guardian World",
+   "source": "The Guardian Technology",
    "url": "https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai",
    "title": "UK business secretary rejects calls for new law to regulate AI",
    "tier": 2,
