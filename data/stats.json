@@ -1,49 +1,49 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-06T03:15:05.542656+00:00",
+ "generated_at": "2026-12-06T07:33:37.899695+00:00",
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 10302,
-   "events_published": 13,
-   "above_bar": 2
+   "raw_items": 10326,
+   "events_published": 0,
+   "above_bar": 0
   },
   {
    "domain": "Science & Medicine",
    "raw_items": 3718,
-   "events_published": 8,
+   "events_published": 6,
    "above_bar": 0
   },
   {
    "domain": "AI & Technology",
    "raw_items": 4548,
-   "events_published": 23,
-   "above_bar": 1
+   "events_published": 18,
+   "above_bar": 0
   },
   {
    "domain": "Macroeconomics",
-   "raw_items": 2391,
-   "events_published": 9,
+   "raw_items": 2394,
+   "events_published": 6,
    "above_bar": 1
   },
   {
    "domain": "Climate & Energy",
-   "raw_items": 1841,
-   "events_published": 22,
+   "raw_items": 1851,
+   "events_published": 15,
    "above_bar": 2
   },
   {
    "domain": "Policy & Law",
    "raw_items": 2125,
-   "events_published": 29,
-   "above_bar": 0
+   "events_published": 23,
+   "above_bar": 1
   }
  ],
  "totals": {
-  "raw_items": 24964,
-  "events_published": 74,
-  "above_bar": 3
+  "raw_items": 25165,
+  "events_published": 47,
+  "above_bar": 2
  },
  "score_bands": [
   {
@@ -59,27 +59,27 @@
   {
    "min": 2.0,
    "max": 3.0,
-   "count": 26
+   "count": 19
   },
   {
    "min": 3.0,
    "max": 4.0,
-   "count": 19
+   "count": 9
   },
   {
    "min": 4.0,
    "max": 5.0,
-   "count": 11
+   "count": 10
   },
   {
    "min": 5.0,
    "max": 6.0,
-   "count": 13
+   "count": 6
   },
   {
    "min": 6.0,
    "max": 7.0,
-   "count": 2
+   "count": 0
   },
   {
    "min": 7.0,
@@ -2381,12 +2381,12 @@
  ],
  "funnel": {
   "feeds_read": 456,
-  "items_read": 24964,
-  "items_after_dedup": 24513,
-  "events_grouped": 19622,
-  "candidates_eligible": 891,
+  "items_read": 25165,
+  "items_after_dedup": 24677,
+  "events_grouped": 19685,
+  "candidates_eligible": 903,
   "candidates_taken": 150,
-  "events_scored": 62,
-  "events_published": 74
+  "events_scored": 37,
+  "events_published": 47
  }
 }
