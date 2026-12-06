@@ -1,32 +1,34 @@
 {
  "id": "b5bc364baac971e0",
- "headline": "Manchester United Match Delayed by Fan Protests Over Club Ownership",
- "consensus_summary": "A Premier League football match between Manchester United and Coventry was delayed by 95 minutes after fan protesters blocked the team's transport from the training ground. Supporters gathered to voice ongoing frustration with the club's ownership and management, causing the team bus to be delayed before eventually arriving at the stadium.",
- "summary_long": "Manchester United's Premier League fixture against Coventry at Old Trafford experienced a significant delay on Saturday after supporters blocked the team coach from leaving the Carrington training ground. The demonstration was organized by fans protesting the club's ownership and recent on-field performance, demanding leadership changes. Team officials and the Premier League confirmed the delayed start, which pushed kick-off back by more than an hour and a half while security and police managed the situation. Despite the disruption, the match eventually took place, resulting in a victory for Manchester United.",
- "simple_summary": "Fans of a soccer team blocked the team bus to protest against the club owners. This caused the start of the game to be delayed by over an hour. The game was played later that day.",
+ "headline": "Manchester United Match Delayed Following Fan Protests Over Ownership",
+ "consensus_summary": "Manchester United's Premier League home fixture against Coventry City was delayed by 95 minutes after supporters blockaded the team's training ground to protest club ownership and management. Approximately 100 demonstrators prevented the team bus from leaving the Carrington facility, leading to significant delays before the match ultimately proceeded with a 3-1 victory for Manchester United.",
+ "summary_long": "Manchester United's Premier League fixture against Coventry City was delayed by 95 minutes after supporters blockaded the team's training ground to protest club ownership and management. Approximately 100 demonstrators prevented the team bus from leaving the Carrington facility, trapping players and staff for hours and forcing the Premier League to postpone the 3:00 PM kickoff. The protest reflects growing frustration among fans regarding the club's current ownership under the Glazer family and co-owner Jim Ratcliffe, as well as sporting performance. Despite the disruption, the match eventually proceeded, resulting in a 3-1 victory for Manchester United.",
+ "simple_summary": "Soccer fans in England blocked the team bus of Manchester United to protest against the club owners. This caused the start of the game to be delayed by more than an hour and a half. The game was eventually played, and Manchester United won three to one.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the chaos of the transport blockade while others focus on the team's eventual victory on the pitch."
+   "text": "Some outlets emphasize the chaos and logistical difficulties of the team bus blockade, while others focus on the match result."
   }
  ],
  "scale": 2.0,
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 5.8,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Policy & Law"
  ],
- "source_count": 8,
- "outlet_count": 8,
+ "source_count": 12,
+ "outlet_count": 12,
  "lineage_count": 8,
  "news_source_count": 8,
  "news_lineage_count": 8,
  "analysis_sources": [],
- "item_count": 8,
+ "item_count": 12,
  "languages": [
   "en",
   "es",
@@ -34,18 +36,24 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Civil Rights"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "20minutos",
   "BBC UK",
   "Cyprus Mail",
   "El Heraldo",
+  "El Pa\u00eds",
+  "La Vanguardia",
   "NRK",
   "RT\u00c9 News",
   "Taipei Times",
   "The Express Tribune",
-  "Washington Post World"
+  "Washington Post World",
+  "\u00c1mbito"
  ],
  "links": [
   {
@@ -103,6 +111,34 @@
    "title": "United beat Coventry after bus blocked",
    "tier": 2,
    "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/deportes/tension-el-manchester-united-hinchas-encapuchados-bloquearon-la-salida-del-micro-y-el-partido-debio-retrasarse-n6352923",
+   "title": "Tensi\u00f3n en el Manchester United: hinchas encapuchados bloquearon la salida del micro y el partido debi\u00f3 retrasarse",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/deportes/fc-barcelona/20261206/11702181/pedri-baja-quince-dias-barcelona-manchester-city.html",
+   "title": "Pedri estar\u00e1 dos semanas de baja y se pierde el duelo ante el Manchester City",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/deportes/futbol/2026-12-06/no-para-la-sangria-de-lesiones-en-el-barcelona-pedri-se-pierde-el-partido-contra-el-manchester-city.html",
+   "title": "No para la sangr\u00eda de lesiones en el Barcelona: Pedri se pierde el partido contra el Manchester City",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/deportes/futbol/golpe-para-fc-barcelona-pedri-lesionado-aductor_7070357_0.html",
+   "title": "Golpe para el FC Barcelona: Pedri, lesionado en el aductor",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.rte.ie/sport/soccer/2026/1205/1601807-manchester-united-fans-stage-protest-at-carrington",
@@ -115,5 +151,8 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-05T13:05:59+00:00"
+ "event_date": "2026-12-05T13:05:59+00:00",
+ "merged_event_ids": [
+  "1674fa6b3b207041"
+ ]
 }

@@ -1,20 +1,22 @@
 {
  "id": "0d26ec832a9265de",
- "headline": "AWS Introduces Automated Reasoning Tool to Secure AI Agents",
- "consensus_summary": "Amazon Web Services has launched a preview of AWS Greenlight, a new service designed to enforce deterministic rules on autonomous AI agents using automated reasoning. Operating externally to the agent's reasoning loop, the service translates natural language policies into mathematical logic, checking every tool call against pre-approved boundaries to prevent unintended actions.",
- "summary_long": "Amazon Web Services has introduced a preview of AWS Greenlight, a service utilizing automated reasoning to govern the behavior of autonomous AI agents. By placing policy enforcement outside the agent's internal loop on a deny-by-default basis, the system subjects every tool call to mathematical verification before execution. The tool attempts to solve a critical limitation in generative AI: agents frequently bypass internal guardrails or take unpredictable paths when utilizing software tools. Greenlight analyzes thousands of potential execution sequences to ensure compliance with enterprise policies, functioning across various coding assistants and agent frameworks. However, analysts note that while the system can mathematically prove that rules are followed, it remains dependent on the initial accuracy of the rulebook and the reliability of external tool responses.",
- "simple_summary": "Amazon has made a new tool to help make sure artificial intelligence programs follow safety rules. The system uses math to check what the AI wants to do before it is allowed to take any action. This helps stop the software from making mistakes or doing things it is not supposed to do.",
+ "headline": "AWS Introduces Automated Reasoning Tool to Enforce Governance Rules on AI Agents",
+ "consensus_summary": "Amazon Web Services has announced the preview of AWS Greenlight, a new service designed to govern autonomous AI agents by placing deterministic rule enforcement outside the agent's reasoning loop. The platform uses automated reasoning to verify rules across all potential execution paths before actions are executed, operating on a deny-by-default architecture to prevent agents from bypassing safety constraints.",
+ "summary_long": "Amazon Web Services has introduced AWS Greenlight, a preview service aimed at solving the reliability and security challenges posed by autonomous AI agents. As developers increasingly deploy agents capable of executing complex tool calls, these systems can occasionally bypass internal safeguards or take unpredictable paths. Greenlight addresses this by extracting policy enforcement from the agent's reasoning loop entirely. Utilizing automated reasoning\u2014a mathematical logic discipline AWS has previously deployed in internal security and cryptographic tools like IAM Access Analyzer\u2014the service drafts policies from business documentation and checks them against all possible execution paths before runtime. Operating on a deny-by-default framework, the gateway intercepts every tool call to ensure compliance. While analysts note the architectural novelty of proving compliance rather than relying on probabilistic testing, they caution that the system's effectiveness relies heavily on the accuracy of initial rulebooks and the dependability of external tools.",
+ "simple_summary": "Amazon has made a new tool to help keep artificial intelligence safe when it works on its own. The tool checks all the rules before the AI is allowed to do anything, making sure it cannot break the rules or wander off on its own. This helps companies trust the AI to handle important tasks without making dangerous mistakes.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Some outlets focus on AWS restructuring its broader custom silicon and cloud architecture for agentic AI, while others center on the technical mechanics of the Greenlight enforcement layer."
+   "type": "interpretation",
+   "text": "Some outlets emphasize Greenlight's novelty in enterprise governance, while others focus on the technical challenges of translating messy human business rules into formal mathematical logic."
   }
  ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -107,6 +109,12 @@
  "score_history": [
   {
    "at": "2026-12-03T02:55:18+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

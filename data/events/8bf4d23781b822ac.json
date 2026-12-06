@@ -1,20 +1,22 @@
 {
  "id": "8bf4d23781b822ac",
- "headline": "Hezbollah supporters clash with security forces in Beirut amid government push to disarm",
- "consensus_summary": "Pro-Hezbollah protesters and Lebanese security forces clashed in Beirut and other regions over several days, resulting in more than 110 injuries among military and police personnel. The demonstrations were initiated after the Lebanese government referred a case involving seized Hezbollah explosives to a national security court and advanced efforts to curb the group's weaponry. Hezbollah leadership announced an indefinite campaign of protests to oppose the government's actions, while Lebanese President Joseph Aoun warned against undermining state authority.",
- "summary_long": "Pro-Hezbollah protesters and Lebanese security forces clashed in Beirut and other regions over several days, resulting in more than 110 injuries among military and police personnel. The demonstrations were initiated after the Lebanese government referred a case involving seized Hezbollah explosives to a national security court and advanced efforts to curb the group's weaponry following weakening from recent conflicts. Hezbollah leadership announced an indefinite campaign of protests to oppose the government's actions, with leader Naim Qassem framing the standoff as a fight for the group's survival. Lebanese President Joseph Aoun and Prime Minister Nawaf Salam condemned the violence and warned against undermining state authority, while Hezbollah maintained that its protests would continue using peaceful and political means despite the ongoing street skirmishes.",
- "simple_summary": "People who support the group Hezbollah are holding protests in Lebanon and fighting with police officers. The trouble started because the government wants to take away Hezbollah's weapons and put people on trial for carrying explosives. Leaders in Lebanon are telling everyone to stay calm and stop the violence.",
+ "headline": "Clashes Erupt in Beirut as Hezbollah Protests Government Disarmament Push",
+ "consensus_summary": "Pro-Hezbollah demonstrations in Beirut turned violent over five days, resulting in injuries to over 110 members of the Lebanese security forces and military. The protests were organized in response to the Lebanese government's decision to refer an explosives-smuggling case involving the militant group to a national security court, part of a broader state effort to curb the group's armed presence.",
+ "summary_long": "Pro-Hezbollah demonstrations in Beirut turned violent over five days, resulting in injuries to over 110 members of the Lebanese security forces and military. The protests were organized in response to the Lebanese government's decision to refer an explosives-smuggling case involving the militant group to a national security court, part of a broader state effort to curb the group's armed presence. Hezbollah leader Naim Qassem defended the protests as an existential fight against government and foreign pressure, vowing to continue demonstrations indefinitely while denying an intent to fight the national army. Prime Minister Nawaf Salam condemned the demonstrators' tactics as acts of warfare rather than peaceful assembly, following incidents involving road blockages with burning tires, fireworks, and explosive devices.",
+ "simple_summary": "People who support the group Hezbollah held angry protests in Beirut after the government tried to take away their weapons. The protests turned into violent fights with the police and army, leaving more than 110 security officers hurt. Hezbollah leaders say they will keep protesting, while the prime minister says the group's actions are dangerous and must stop.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Hezbollah leadership attributes the government's crackdown to foreign pressure and hostility, while state officials frame it as a necessary measure against illegal armaments and civil unrest."
+   "type": "framing",
+   "text": "Some outlets frame the protests primarily as a defense of the group's existence against state disarmament, while others emphasize the violent attacks on security forces and the prime minister's condemnation."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 5.5,
+ "composite": 5.5,
  "pre_score": 6.8,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -34,8 +36,7 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Courts",
-  "Elections"
+  "Courts"
  ],
  "single_source": false,
  "early_developing": false,
@@ -167,6 +168,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-06T21:51:31.044962+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-05T14:48:06+00:00"

@@ -1,13 +1,13 @@
 {
  "id": "4a34613b9e785ef6",
- "headline": "Google Releases MedGemma 2 Open Health AI Model",
- "consensus_summary": "Google has released MedGemma 2, an open-source artificial intelligence model tailored for healthcare developers to parse electronic health records, medical literature, and diagnostic images. Built on the Gemma 4 architecture, the new model introduces native tool-calling capabilities and chain-of-thought reasoning to support complex clinical workflows and serve as a technical backbone for healthcare applications. Available in multiple sizes for deployment across servers, private clouds, and edge devices, the release follows the widespread adoption of its predecessor, which developers downloaded millions of times.",
- "summary_long": "Google has released MedGemma 2, an open-source artificial intelligence model designed to help healthcare developers parse electronic health records, medical literature, and diagnostic images. Built on the underlying Gemma 4 architecture, MedGemma 2 introduces native tool-calling and chain-of-thought reasoning capabilities, moving beyond simple question-answering to function as a core reasoning engine for clinical software agents. The model is offered in two sizes optimized for various deployment targets, ranging from on-premises hospital servers and private clouds to mobile devices and offline workstations. This release builds on the original MedGemma model introduced in 2025, which saw tens of thousands of unique users and extensive academic citation. Although Google notes that the model is intended as a foundational starting point requiring rigorous local validation rather than a direct diagnostic tool, the release expands the infrastructure options available to developers building health-tech applications.",
- "simple_summary": "Google made a new computer brain called MedGemma 2 for people who build health apps. This tool helps developers read patient records and medical studies more easily. Doctors and scientists can run the software on their own computers or secure servers to help build better medical tools.",
+ "headline": "Google Releases MedGemma 2 Open Medical AI Model",
+ "consensus_summary": "Google has released MedGemma 2, an open-source healthcare artificial intelligence model designed to help developers build clinical tools and orchestrate medical workflows. Based on the Gemma 4 architecture, the model incorporates native tool-calling capabilities to parse electronic health records, biomedical literature, and diagnostic images across multiple deployment environments.",
+ "summary_long": "Google has announced the general availability of MedGemma 2, its latest open health AI model intended to serve as a technical foundation for developers building clinical applications. Built upon the Gemma 4 architecture, the new iteration moves beyond simple question-answering by introducing native tool-calling and chain-of-thought reasoning, allowing it to integrate with electronic health records, terminology servers, and biomedical databases. The model is available in two base sizes designed for deployment across various infrastructures, ranging from local hospital servers and offline workstations to private cloud environments and Google Cloud's Model Garden. While Google highlights the model's utility in streamlining developer workflows, the company notes that MedGemma 2 is a starting point intended for downstream adaptation rather than direct clinical diagnosis, requiring independent validation and safety checks before real-world medical use.",
+ "simple_summary": "Google has released a new computer program called MedGemma 2 to help healthcare developers build medical tools. The software is open for anyone to use and can read patient records and medical studies to help answer health-related questions. However, the program is only a starting point for developers and cannot be used directly by doctors to diagnose patients.",
  "sources_differ": null,
- "scale": 3.0,
- "permanence": 4.0,
- "composite": 3.5,
+ "scale": 4.0,
+ "permanence": 4.5,
+ "composite": 4.2,
  "pre_score": 4.3,
  "score_flags": [],
  "summary_kind": "llm",
@@ -68,9 +68,9 @@
  "score_history": [
   {
    "at": "2026-12-03T17:11:00+00:00",
-   "scale": 3.0,
-   "permanence": 4.0,
-   "composite": 3.5
+   "scale": 4.0,
+   "permanence": 4.5,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-03T17:11:00+00:00"
