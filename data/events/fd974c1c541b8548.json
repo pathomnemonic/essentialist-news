@@ -1,21 +1,20 @@
 {
  "id": "fd974c1c541b8548",
- "headline": "Google plans big virtual power plant in energy-strapped PJM grid",
- "consensus_summary": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers.",
- "summary_long": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers. The tech giant and the California-based firm Voltus announced Thursday that they are going after a gigawatt of virtual-power-plant capacity in PJM Interconnection, the country\u2019s biggest and most data center\u2013impacted energy market. Virtual power plants are essentially networks of homes and businesses whose energy consumption can be controlled via software.",
- "simple_summary": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers.",
+ "headline": "Google and Voltus expand virtual power plant target to one gigawatt in major US grid region",
+ "consensus_summary": "Google and energy software firm Voltus have expanded a partnership targeting up to one gigawatt of virtual power plant capacity across the PJM Interconnection grid, which serves 67 million people across 13 US states and Washington, D.C. Under the plan, Voltus will pay home and business owners to reduce electricity usage or export battery power during peak demand periods through 2040. The initiative aims to relieve severe grid congestion caused by the rapid expansion of artificial intelligence data centers without relying on new fossil-fueled power plants or transmission construction.",
+ "summary_long": "Google and distributed energy platform Voltus announced an expanded agreement to build up to one gigawatt of virtual power plant (VPP) capacity in the PJM Interconnection region, the largest power market in the United States. The plan builds on a 100-megawatt target announced in mid-2025. Under the arrangement, Voltus secures long-term commitments through 2040 from commercial, industrial, and residential utility customers to curb power consumption or discharge local batteries when grid stress peaks. Google pays for this virtual capacity to offset the growing energy footprint of its regional data centers. The PJM grid has faced steep price increases driven by data center load growth alongside severe delays in connecting new physical generation plants. By aggregating distributed demand response and battery storage, the software-driven model provides grid flexibility without requiring long timelines for traditional infrastructure development.",
+ "simple_summary": "Google needs a massive amount of electricity to run its computer data centers. To avoid causing blackouts or building dirty new power plants, Google is paying a company called Voltus to create a 'virtual power plant.' This network pays everyday homes and businesses to turn down their power use or share battery power whenever electricity demand gets dangerously high.",
  "sources_differ": null,
  "scale": 4.0,
  "permanence": 3.0,
  "composite": 3.5,
  "pre_score": 4.0,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "AI & Technology"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -28,8 +27,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Batteries & Storage"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [

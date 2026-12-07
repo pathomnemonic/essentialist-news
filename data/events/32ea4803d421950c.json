@@ -1,22 +1,20 @@
 {
  "id": "32ea4803d421950c",
- "headline": "NSA and major technology firms issue urgent warning to accelerate transition to post-quantum encryption",
- "consensus_summary": "The US National Security Agency, alongside major technology companies including Microsoft, OpenAI, and Anthropic, has issued coordinated warnings urging organizations globally to accelerate their transition to post-quantum cryptographic standards to counter emerging AI-driven cybersecurity threats. The announcement prompted immediate market reactions, including a temporary decline in cryptocurrency asset prices due to concerns over legacy blockchain security.",
- "summary_long": "Major technology firms and the US National Security Agency have issued synchronized warnings urging organizations worldwide to begin upgrading their encryption systems to quantum-resistant standards. While quantum computers capable of breaking current encryption have not yet materialized, the urgency stems from rapidly advancing artificial intelligence capabilities and the looming threat of adversaries harvesting encrypted data today to decrypt it in the future. Companies such as Microsoft, Anthropic, OpenAI, and Cloudflare publicly backed the directive, signaling a broader industry consensus that foundational cryptographic infrastructure requires modernization. The announcement immediately rippled through financial markets, triggering a sell-off in cryptocurrencies whose underlying protocols rely on standard cryptographic assumptions.",
- "simple_summary": "US security officials and major technology companies are warning that current computer security codes need to be upgraded right away. They say new artificial intelligence tools make older security methods unsafe. Because of this warning, some investors panicked and sold cryptocurrency holdings.",
+ "headline": "NSA and major tech firms issue urgent warnings to accelerate transition to post-quantum encryption",
+ "consensus_summary": "The US National Security Agency alongside major technology companies including Microsoft, OpenAI, Anthropic, and Cloudflare have issued coordinated warnings urging organizations worldwide to immediately accelerate their transition to quantum-safe encryption standards. Citing rapidly evolving risks driven by advances in artificial intelligence, industry leaders and security officials emphasized that current cryptographic foundations face unprecedented vulnerabilities, triggering a sharp sell-off in cryptocurrency markets as investors reacted to potential security threats.",
+ "summary_long": "The US National Security Agency alongside major technology companies including Microsoft, OpenAI, Anthropic, and Cloudflare have issued coordinated warnings urging organizations worldwide to immediately accelerate their transition to quantum-safe encryption standards. Citing rapidly evolving risks driven by advances in artificial intelligence, industry leaders and security officials emphasized that current cryptographic foundations face unprecedented vulnerabilities. The warnings sparked immediate market reactions, including a sharp sell-off in cryptocurrency holdings due to concerns over underlying blockchain security. While the timeline for practical quantum decryption remains debated, the tech sector's unified call marks a significant shift in urgency toward upgrading global cryptographic infrastructure.",
+ "simple_summary": "US security officials and major tech companies are warning that current computer security codes could soon be broken because of fast-growing artificial intelligence. They are telling organizations around the world to start upgrading their security systems right away. This warning caused stock prices for cryptocurrencies to drop as investors worried about digital safety.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "General technology outlets emphasized the technical roadmap toward post-quantum readiness, while financial publications focused heavily on the immediate sell-off in cryptocurrency markets."
+   "text": "Some outlets emphasize the immediate threat to financial assets like cryptocurrencies, while others focus strictly on long-term enterprise cybersecurity infrastructure."
   }
  ],
- "scale": 5.5,
- "permanence": 5.5,
- "composite": 5.5,
+ "scale": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 5.8,
- "score_flags": [
-  "plateau_reranked"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -36,12 +34,13 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
+  "Artificial Intelligence",
   "Regulation"
  ],
  "single_source": false,
  "early_developing": false,
  "sources": [
-  "BBC Business",
+  "BBC Politics",
   "Deutsche Welle",
   "FT Global Economy",
   "Mobile World Live",
@@ -60,7 +59,7 @@
    "kind": "news"
   },
   {
-   "source": "BBC Business",
+   "source": "BBC Politics",
    "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
    "title": "Tech companies issue urgent call for advanced security over AI threat",
    "tier": 2,
@@ -129,14 +128,8 @@
   {
    "at": "2026-12-03T10:53:39+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
-  },
-  {
-   "at": "2026-12-06T21:51:31.044962+00:00",
-   "scale": 5.5,
-   "permanence": 5.5,
-   "composite": 5.5
+   "permanence": 4.5,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-03T10:53:39+00:00"
