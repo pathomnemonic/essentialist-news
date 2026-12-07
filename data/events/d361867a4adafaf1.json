@@ -1,20 +1,19 @@
 {
  "id": "d361867a4adafaf1",
- "headline": "OpenAI and Anthropic report mathematical vulnerabilities in existing internet cryptography",
- "consensus_summary": "Researchers at OpenAI and Anthropic discovered mathematical weaknesses in current internet cryptography while testing unreleased AI models. The companies disclosed the findings to the U.S. government and stated that the flaws do not pose an immediate public threat, while committing to accelerate their own migration to post-quantum cryptographic standards by 2027.",
- "summary_long": "Researchers from OpenAI and Anthropic revealed they independently discovered underlying mathematical weaknesses in the cryptographic systems currently used to secure internet data traffic. The discoveries occurred during testing of unreleased artificial intelligence models, prompting coordinated disclosures to the U.S. government and the National Security Agency. Both companies emphasized that the findings do not constitute an immediate threat, noting that these inherent mathematical limitations have long existed and are distinct from NIST's post-quantum cryptography standards. In response to the findings, the firms announced they are accelerating the migration of their internal and commercial systems to post-quantum standards, moving their completion targets forward to the first half of 2027.",
- "simple_summary": "Two large artificial intelligence companies found hidden math flaws in the security systems that protect internet data. They told the government about these flaws and said there is no immediate danger to the public. Both companies are now upgrading their systems to newer, safer security standards much faster than planned.",
+ "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+ "consensus_summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+ "summary_long": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST\u2019s post-quantum standards and they aren\u2019t an immediate threat to the public.",
+ "simple_summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
  "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 6.0,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 10,
  "outlet_count": 10,

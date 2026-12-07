@@ -1,24 +1,19 @@
 {
  "id": "8fc043453890aa14",
- "headline": "Google introduces data opt-out for AI training and outlines transition to agent-based search",
- "consensus_summary": "Google has launched a new privacy setting allowing users to opt out of having their Search, Maps, and Shopping history used for training generative AI models, while simultaneously announcing a strategic shift to evolve its search engine into a proactive AI agent by 2027.",
- "summary_long": "Google is rolling out a global update to its Search Services History that provides users with granular control over their data, specifically enabling them to prevent their future activity from being utilized to train generative AI models. This privacy-focused change coincides with a broader corporate strategy to transform the Google search engine from a traditional link-retrieval tool into a personalized AI agent capable of performing tasks on behalf of the user. The company also introduced a 'Favorites' feature, allowing users to prioritize specific sources across its AI-driven search, news, and discovery platforms. While the privacy setting is an immediate implementation, the transition to an agent-based search model represents a long-term roadmap for the company's core product.",
- "simple_summary": "Google now lets you stop them from using your search history to train their AI models. At the same time, the company announced plans to change its search engine into an AI assistant that can do tasks for you by 2027. You can also now pick your favorite websites to show up more often in your search results.",
- "sources_differ": [
-  {
-   "type": "forecast",
-   "text": "Outlets differ on the timeline and certainty of Google's transition to an AI agent, with some framing it as a definitive 2027 goal and others as a broader, ongoing strategic evolution."
-  }
- ],
+ "headline": "We're rolling out a new model training control for Search Services History.",
+ "consensus_summary": "We\u2019re introducing a new setting that gives you more granular control over your data.",
+ "summary_long": "We\u2019re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months.",
+ "simple_summary": "We\u2019re introducing a new setting that gives you more granular control over your data.",
+ "sources_differ": null,
  "scale": 5.0,
- "permanence": 4.0,
- "composite": 4.5,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.9,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -76,8 +71,8 @@
   {
    "at": "2026-11-30T15:00:00+00:00",
    "scale": 5.0,
-   "permanence": 4.0,
-   "composite": 4.5
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-11-30T15:00:00+00:00"

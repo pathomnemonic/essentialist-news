@@ -1,21 +1,19 @@
 {
  "id": "6cd09e34d79c54b1",
- "headline": "NVIDIA unveils orbital computing platform for AI-powered satellite constellations",
- "consensus_summary": "NVIDIA has introduced 'Kyber Galaxy,' a space-qualified, high-performance computing platform designed to enable data center-class AI processing directly in orbit. The system, which utilizes the company's Vera Rubin architecture, is intended to be integrated into satellite buses to facilitate real-time geospatial analysis and agentic AI inference. By moving compute capacity to space, the platform aims to bypass the bandwidth and latency limitations of transmitting massive volumes of raw sensor data back to Earth, with early adoption by operators like Planet Labs.",
- "summary_long": "NVIDIA has announced the launch of Kyber Galaxy, a specialized, space-hardened computing platform designed to bring data center-level AI capabilities to orbital environments. The system is engineered to handle massive workloads, such as multisensor fusion and large-model inference, by processing data directly on satellites rather than relying on terrestrial infrastructure. This shift is supported by the 'GeoNeMo' toolkit, which provides AI agents with the necessary geospatial expertise to interpret satellite imagery and radar data in real-time. The hardware is designed to withstand the harsh conditions of space, including radiation and thermal management challenges, while maintaining compatibility with NVIDIA's existing CUDA software ecosystem. By integrating this technology into satellite constellations, companies like SpaceX and Planet Labs aim to accelerate planetary intelligence for applications ranging from disaster response to environmental monitoring, effectively turning satellites into autonomous edge-computing nodes.",
- "simple_summary": "NVIDIA has created a powerful computer designed to work inside satellites in space. This allows satellites to process complex information and run artificial intelligence programs while still in orbit. Instead of sending all their data back to Earth to be analyzed, these satellites can now make decisions and identify changes on the planet much faster.",
+ "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+ "consensus_summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company.",
+ "summary_long": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company. As space-based applications and services expand, growing satellite constellations collect more imagery, radar, and other sensor data. This creates new opportunities for accelerated computing and geospatial AI agents to turn that data into intelligence for environmental monitoring, agriculture, disaster response, and other initiatives to help protect our planet.",
+ "simple_summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.5,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -65,9 +63,9 @@
  "score_history": [
   {
    "at": "2026-12-01T15:38:16+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-01T15:38:16+00:00"

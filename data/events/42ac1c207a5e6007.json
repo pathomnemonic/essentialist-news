@@ -1,24 +1,19 @@
 {
  "id": "42ac1c207a5e6007",
- "headline": "AWS Introduces Greenlight to Formally Verify AI Agent Rules Using Automated Reasoning",
- "consensus_summary": "Amazon Web Services has announced Greenlight, a preview service that uses mathematical automated reasoning to draft, verify, and enforce security and business rules for autonomous AI agents. The tool operates externally from the agent's reasoning loop on a deny-by-default architecture, mathematically proving that an agent cannot execute unauthorized tool calls or bypass defined constraints across possible execution paths.",
- "summary_long": "Amazon Web Services has introduced Greenlight, a new cloud service designed to tackle the permission and security challenges associated with autonomous AI agents. Currently available in preview, Greenlight uses mathematical automated reasoning\u2014a computer science technique AWS has used internally for over a decade in services like IAM Access Analyzer\u2014to analyze policies before they reach an agent. By placing policy enforcement in an external gateway rather than inside the agent's probabilistic reasoning loop, the system aims to prevent agents from circumventing rules or executing unverified tool calls. Developers can use natural language prompts to generate policy rules from company documentation, which are then formally verified against every possible sequence of actions. Industry analysts note that while mathematical proofs offer stronger guarantees than traditional testing or human monitoring, the service's reliability ultimately depends on the accuracy of the underlying business rules and the reliability of external tool integrations.",
- "simple_summary": "Amazon has made a new tool to help companies keep artificial intelligence helpers safe. The tool uses math to check the rules before the AI can take any actions, making sure it cannot break safety limits.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize Greenlight as a major architectural breakthrough for agentic AI governance, while others frame it as an incremental addition to existing policy tools like AWS Cedar."
-  }
- ],
+ "headline": "AWS tackles AI agents\u2019 permission problem with a new mathematical enforcement layer",
+ "consensus_summary": "Today\u2019s AI agents can make tool calls in ways humans never conceived of.",
+ "summary_long": "Today\u2019s AI agents can make tool calls in ways humans never conceived of. But they can also break or disregard rules, making them difficult to trust and prompting developers to add checkpoints that can hamper their potential. AWS aims to tackle this problem with a mathematical enforcement layer it has used and honed internally for more than a decade.",
+ "simple_summary": "Today\u2019s AI agents can make tool calls in ways humans never conceived of.",
+ "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 7,
  "outlet_count": 7,
