@@ -1,25 +1,21 @@
 {
  "id": "532f127fe0f24ffc",
- "headline": "US regulators grant SpaceX approval to deploy orbital data-center constellation",
- "consensus_summary": "The US Federal Communications Commission has authorized SpaceX to deploy up to one million satellites for an orbital computing constellation named Starmind. Designed to power artificial intelligence data processing from low-Earth orbit using solar energy, the license sets deployment milestones requiring launch operations to begin by November 2033, with half the constellation operational by 2038 and completion targeted for 2040. The authorization has drawn criticism from rival technology firms questioning its feasibility, as well as astronomers warning of severe disruption to ground-based scientific observation.",
- "summary_long": "The Federal Communications Commission has formally authorized SpaceX to deploy up to one million satellites for a proposed space-based computing network called Starmind. SpaceX intends to operate these satellites in low-Earth orbit at altitudes between 500 and 2,000 kilometers, using onboard solar power to run artificial intelligence workloads and routing data via the existing Starlink constellation. Under the terms of the license, SpaceX must begin deployment by November 2033, deploy 10 percent of the network by 2035, and reach 50 percent by 2038. The decision comes amid growing terrestrial bottlenecks for data centers, including electricity shortages, heavy water consumption for cooling, and local zoning resistance. However, the plan faces substantial skepticism: competitor Amazon dismissed the scale as unrealistic posturing, independent satellite experts noted that high-bandwidth ground-to-orbit optical communications remain unproven at commercial scale, and astronomical organizations warned that such an unprecedented increase in orbital traffic will severely impair optical astronomy.",
- "simple_summary": "American regulators have given SpaceX permission to launch up to one million satellites to build computer data centers in space. The company wants to use sunlight in orbit to power computers for artificial intelligence. However, the satellites have not been built yet, and scientists worry they will crowd the night sky and block views of the stars.",
+ "headline": "US Regulators Approve SpaceX Plan for Up to One Million Space-Based AI Satellites",
+ "consensus_summary": "The U.S. Federal Communications Commission has authorized SpaceX to launch up to one million satellites for an orbital constellation named Starmind. The project envisions space-based data centers powered by solar energy to process artificial intelligence workloads and bypass terrestrial power, cooling, and land constraints. Under the regulatory terms, SpaceX must begin deployment by November 2033 and meet phased milestones through 2040. The approval has drawn concern from astronomers and environmental groups over sky visibility and space debris, as well as skepticism from industry competitors regarding its technical feasibility.",
+ "summary_long": "The Federal Communications Commission (FCC) has granted approval for SpaceX to deploy up to one million satellites into low-Earth orbit for its proposed Starmind project. Designed to function as orbiting data centers, the constellation aims to capture solar energy in space to process data for artificial intelligence applications, relaying information back to Earth via laser links and existing satellite networks. The project arrives as land-based data centers face increasing public and political opposition due to their immense electricity demands and cooling water usage. However, technical experts question whether high-bandwidth laser communications can yet handle such immense data transfers at scale, while astronomical organizations warn that a constellation fifty times larger than current operational satellite counts would severely impair night-sky research and heighten collision risks in low-Earth orbit.",
+ "simple_summary": "US regulators have given SpaceX permission to launch up to one million satellites to build data centers in space. The company aims to process artificial intelligence data using solar power high above Earth, where energy and space are easier to get. Critics warn the plan could crowd space and make it much harder for astronomers to study the night sky.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Telecommunications industry reports focus on regulatory clearance and scheduled deployment deadlines through 2040, while science outlets lead with the threat of light pollution and interference for ground-based astronomy."
-  },
-  {
    "type": "interpretation",
-   "text": "The FCC and SpaceX present the license as a vital leap forward for energy-efficient computing infrastructure, whereas competitors and engineering observers question whether such massive orbital data transmission is technically or commercially viable."
+   "text": "Outlets highlight differing assessments of the project's practicality, with regulators framing it as a bold infrastructure breakthrough and competitors framing it as a speculative ambition rather than a concrete plan."
   }
  ],
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 5.5,
+ "permanence": 3.0,
+ "composite": 4.2,
  "pre_score": 4.8,
  "score_flags": [
-  "plateau_reranked"
+  "intent_cap"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -84,15 +80,9 @@
  "score_history": [
   {
    "at": "2026-11-25T16:58:07+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
-  },
-  {
-   "at": "2026-12-06T21:51:31.044962+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.5,
+   "permanence": 3.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-11-25T16:58:07+00:00"

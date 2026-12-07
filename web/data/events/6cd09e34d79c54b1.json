@@ -1,0 +1,74 @@
+{
+ "id": "6cd09e34d79c54b1",
+ "headline": "NVIDIA unveils orbital computing platform for AI-powered satellite constellations",
+ "consensus_summary": "NVIDIA has introduced 'Kyber Galaxy,' a space-qualified, high-performance computing platform designed to enable data center-class AI processing directly in orbit. The system, which utilizes the company's Vera Rubin architecture, is intended to be integrated into satellite buses to facilitate real-time geospatial analysis and agentic AI inference. By moving compute capacity to space, the platform aims to bypass the bandwidth and latency limitations of transmitting massive volumes of raw sensor data back to Earth, with early adoption by operators like Planet Labs.",
+ "summary_long": "NVIDIA has announced the launch of Kyber Galaxy, a specialized, space-hardened computing platform designed to bring data center-level AI capabilities to orbital environments. The system is engineered to handle massive workloads, such as multisensor fusion and large-model inference, by processing data directly on satellites rather than relying on terrestrial infrastructure. This shift is supported by the 'GeoNeMo' toolkit, which provides AI agents with the necessary geospatial expertise to interpret satellite imagery and radar data in real-time. The hardware is designed to withstand the harsh conditions of space, including radiation and thermal management challenges, while maintaining compatibility with NVIDIA's existing CUDA software ecosystem. By integrating this technology into satellite constellations, companies like SpaceX and Planet Labs aim to accelerate planetary intelligence for applications ranging from disaster response to environmental monitoring, effectively turning satellites into autonomous edge-computing nodes.",
+ "simple_summary": "NVIDIA has created a powerful computer designed to work inside satellites in space. This allows satellites to process complex information and run artificial intelligence programs while still in orbit. Instead of sending all their data back to Earth to be analyzed, these satellites can now make decisions and identify changes on the planet much faster.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 4.5,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Light Reading",
+  "NVIDIA Developer Blog",
+  "Space.com"
+ ],
+ "links": [
+  {
+   "source": "NVIDIA Developer Blog",
+   "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+   "title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Light Reading",
+   "url": "https://www.lightreading.com/satellite/nvidia-spacex-team-on-space-computing-platform",
+   "title": "Nvidia, SpaceX team on 'Space Computing' platform",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/satellites/the-heart-of-starmind-nvidia-announces-new-computing-platform-for-spacex-ai-satellites",
+   "title": "The heart of Starmind: NVIDIA announces new computing platform for SpaceX AI satellites",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T15:38:16+00:00",
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-01T15:38:16+00:00"
+}
