@@ -1,0 +1,110 @@
+{
+ "id": "fea0c1e9aa1de9d8",
+ "headline": "OpenAI and Anthropic report mathematical weaknesses in internet cryptography",
+ "consensus_summary": "Researchers at OpenAI and Anthropic independently discovered inherent mathematical weaknesses in certain cryptographic systems securing internet data while testing unreleased models. The companies disclosed the findings to the US government and announced they are accelerating the migration of their own infrastructure to post-quantum standards by 2027.",
+ "summary_long": "During internal testing of advanced AI models, researchers at both OpenAI and Anthropic identified underlying mathematical vulnerabilities in cryptographic protocols currently used to protect internet data. The companies stated that these foundational flaws have always existed and do not pose an immediate public threat, nor do they impact NIST's already established post-quantum standards. Following disclosure to the National Security Agency, both firms have committed to speeding up their internal migrations to post-quantum cryptography, moving their target timelines forward to the first half of 2027. Additionally, the companies have restricted access to their specific findings and increased safeguards on their commercial and internal models to prevent them from facilitating potential cryptographic attacks.",
+ "simple_summary": "Two major AI companies found old math flaws in the security systems that protect data on the internet. They told the US government and are working to update their own systems sooner to use newer, safer math.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate threat of AI-driven attacks on encryption, while others stress that the discovered mathematical weaknesses are pre-existing and pose no imminent danger."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 5.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 7,
+ "outlet_count": 7,
+ "lineage_count": 7,
+ "news_source_count": 7,
+ "news_lineage_count": 7,
+ "analysis_sources": [],
+ "item_count": 7,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BBC Technology",
+  "BleepingComputer",
+  "Cointelegraph",
+  "OpenAI News",
+  "RT\u00c9 News",
+  "The Guardian Technology",
+  "The Verge (AI)"
+ ],
+ "links": [
+  {
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "RT\u00c9 News",
+   "url": "https://www.rte.ie/news/2026/1206/1601844-ai-cryptography",
+   "title": "OpenAI, Anthropic working to prevent cryptography attacks",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "title": "OpenAI and Anthropic found \u2018weaknesses\u2019 in internet cryptography",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Technology",
+   "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+   "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Technology",
+   "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+   "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet",
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-05T09:00:00+00:00",
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-05T09:00:00+00:00"
+}

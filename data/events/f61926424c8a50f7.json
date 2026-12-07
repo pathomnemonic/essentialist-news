@@ -1,18 +1,26 @@
 {
  "id": "f61926424c8a50f7",
- "headline": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
- "consensus_summary": "The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying.",
- "summary_long": "The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying.",
- "simple_summary": "The far-reaching bill, the biggest rewrite of environmental laws in a generation, was the target of intense lobbying.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "US Congress passes sweeping environmental permitting reform bill",
+ "consensus_summary": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act, a major legislative package designed to accelerate the approval and construction of large energy and infrastructure projects. The new law overhauls federal environmental review rules to streamline permitting for both fossil fuel developments and renewable energy installations, such as transmission lines and solar arrays, while restricting legal avenues to delay projects.",
+ "summary_long": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act, marking the most significant overhaul of federal environmental permitting rules in decades. The legislation, which cleared both chambers with bipartisan support, is aimed at speeding up the development of a wide range of infrastructure, including power plants, pipelines, and high-voltage transmission lines. Proponents argue that streamlining the review process is essential for meeting surging electricity demand, lowering consumer costs, and expanding clean energy capacity. However, the law has drawn sharp criticism from environmental and tribal advocacy groups, who warn that weakening environmental reviews and restricting legal challenges could harm ecosystems and local communities.",
+ "simple_summary": "The US government passed a new law to make it much faster and easier to build large energy projects like power lines, solar farms, and gas pipelines. Supporters say this will lower energy costs and help the country build needed infrastructure quickly. Critics worry it will weaken important environmental protections and make it harder for local communities to challenge these projects.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Some sources emphasize that the law will unlock rapid renewable energy and transmission expansion, while others predict the administration will use the rules to favor fossil fuel projects over clean energy."
+  }
+ ],
+ "scale": 6.5,
+ "permanence": 6.5,
+ "composite": 6.5,
  "pre_score": 6.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Policy & Law",
   "Climate & Energy"
  ],
  "source_count": 10,
@@ -26,8 +34,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -134,8 +147,14 @@
   {
    "at": "2026-12-01T23:20:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 6.5,
+   "composite": 5.8
+  },
+  {
+   "at": "2026-12-07T22:04:48.774944+00:00",
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"
