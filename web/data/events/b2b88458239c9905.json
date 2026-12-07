@@ -10,11 +10,12 @@
    "text": "Some outlets emphasize a historic conservative realignment while others focus on persistent strategic divisions between the two leaders."
   }
  ],
- "scale": 4.0,
- "permanence": 3.0,
+ "scale": 4.5,
+ "permanence": 2.5,
  "composite": 3.5,
  "pre_score": 7.0,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -23,13 +24,13 @@
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 22,
- "outlet_count": 22,
+ "source_count": 24,
+ "outlet_count": 24,
  "lineage_count": 23,
  "news_source_count": 20,
  "news_lineage_count": 23,
  "analysis_sources": [],
- "item_count": 32,
+ "item_count": 39,
  "languages": [
   "de",
   "en",
@@ -54,9 +55,11 @@
   "El Universal",
   "FT World",
   "France 24",
+  "Gesti\u00f3n",
   "Infobae",
   "La Naci\u00f3n",
   "La Vanguardia",
+  "Observador",
   "Politico Europe",
   "RT\u00c9 News",
   "South China Morning Post",
@@ -230,6 +233,20 @@
    "kind": "news"
   },
   {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/mundo/internacional/francesa-le-pen-plantea-una-alianza-de-francia-italia-y-espana-para-una-gran-reforma-de-la-ue-noticia",
+   "title": "Le Pen plantea una alianza de Francia, Italia y Espa\u00f1a para una \u201cgran reforma\u201d de la UE",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Observador",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-3h-2517",
+   "title": "3h. Marine Le Pen prop\u00f5e alian\u00e7a para reformar UE",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/europe/article/3377040/le-pen-meets-meloni-rome-europes-conservatives-and-far-right-weigh-their-next-moves",
    "title": "Le Pen meets Meloni in Rome as Europe\u2019s conservatives and far-right weigh their next moves",
@@ -256,6 +273,6 @@
  ],
  "event_date": "2026-12-06T08:54:00+00:00",
  "merged_event_ids": [
-  "1e91157c140258fc"
+  "39958026cf0217fa"
  ]
 }

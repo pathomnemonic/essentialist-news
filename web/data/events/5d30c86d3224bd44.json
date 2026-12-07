@@ -1,0 +1,103 @@
+{
+ "id": "5d30c86d3224bd44",
+ "headline": "Anthropic Discovers Theoretical Vulnerability in Lattice-Based Encryption",
+ "consensus_summary": "AI developer Anthropic has published a research paper detailing a theoretical attack method against lattice-based encryption, a cryptographic standard previously considered secure against both classical and quantum computers. Independent experts have confirmed the finding is strictly theoretical and impractical for current real-world application, as executing the attack would require a quantum computer with more qubits than there are atoms in the observable universe.",
+ "summary_long": "Anthropic has released research demonstrating a theoretical vulnerability in lattice-based cryptography, an advanced encryption method designed to protect data against future quantum computing threats. Following days of online speculation and rumors regarding an artificial intelligence breakthrough in cryptography, the company clarified that the findings have no immediate practical implications for current digital security systems and do not affect widely used standards like RSA. Independent cryptographers and computer scientists reviewed the paper and noted that while the mathematics represent a surprising theoretical development, successfully executing the attack would require an unimaginably large quantum computer possessing at least 21,000 qubits. Researchers and industry observers suggest the findings highlight the accelerating capability of AI in mathematical research and underscore the need for cryptographic agility, though they emphasize that banking and other critical systems face no immediate risk.",
+ "simple_summary": "An artificial intelligence company named Anthropic has found a new way to break a strong type of computer code in theory. However, experts say people do not need to worry because the trick cannot actually be used in real life. Doing it would require a computer so huge that it would need more parts than there are atoms in the whole universe.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets initially emphasized speculative rumors of an imminent encryption failure, while others focused immediately on the theoretical nature of the paper."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 2.0,
+ "composite": 2.5,
+ "pre_score": 5.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Science & Medicine"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 5,
+ "news_source_count": 5,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Physics"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BBC",
+  "NPR Science",
+  "NYT Science",
+  "Scientific American",
+  "The Guardian Science"
+ ],
+ "links": [
+  {
+   "source": "NPR Science",
+   "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+   "title": "Anthropic has found a theoretical way to crack advanced encryption",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NYT Science",
+   "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthropic-crack-code.html",
+   "title": "A.I. Hasn\u2019t Cracked Encryption Yet. But It\u2019s Getting Closer.",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption",
+   "title": "Anthropic AI reveals major weakness in encryption that quantum computers can exploit",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Science",
+   "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+   "title": "Did Anthropic just break encryption? \u2013 podcast",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Science",
+   "url": "https://www.theguardian.com/science/video/2026/dec/02/did-anthropic-just-break-encryption-video",
+   "title": "Did Anthropic just break encryption? - video",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wYk0xTEFXWHg5eGNEVjU2dk5IY1FzaVRxa2xxVS1JUXJHT2hxOUJ0SFRpTG5TTU5JclRxV25mMG5Ddm83MGZNbkRnY01TS0dqQjJKYlJQc0paNzA?oc=5",
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-11-30T20:10:35+00:00",
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5
+  }
+ ],
+ "event_date": "2026-11-30T20:10:35+00:00"
+}
