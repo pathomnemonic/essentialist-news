@@ -1,0 +1,101 @@
+{
+ "id": "2cae61237522dda3",
+ "headline": "AWS Introduces Automated Reasoning Tool to Restrict AI Agent Permissions",
+ "consensus_summary": "Amazon Web Services has announced a preview of AWS Greenlight, a service designed to enforce deterministic rules on autonomous AI agents using mathematical automated reasoning. Operating outside the agent's reasoning loop on a deny-by-default basis, the system analyzes potential tool calls and blocks non-compliant actions before execution.",
+ "summary_long": "Amazon Web Services has unveiled a preview of AWS Greenlight, a new cloud infrastructure service designed to tackle the permission and security challenges posed by autonomous AI agents. The tool uses automated reasoning\u2014a mathematical logic discipline\u2014to examine agent rules and behavior paths before execution, operating on a deny-by-default architecture entirely outside the agent's internal reasoning loop. While industry analysts note that external policy enforcement and gateway tools already exist, Greenlight distinguishes itself by running a mathematical solver to evaluate every possible sequence of tool calls for rule violations prior to deployment. The service currently integrates with coding agents and developer environments, though experts caution that its real-world effectiveness remains to be proven as it enters its preview phase.",
+ "simple_summary": "Amazon has built a new tool to help keep artificial intelligence safe when it works on its own. The tool uses math to check the AI's plans before it can take any actions, stopping it from breaking rules or making mistakes.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets frame the release as a foundational shift for sovereign cloud and agentic networking, while others focus specifically on the narrow technical problem of permission enforcement."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 3.0,
+ "composite": 2.8,
+ "pre_score": 5.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 6,
+ "outlet_count": 6,
+ "lineage_count": 6,
+ "news_source_count": 6,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Computerworld",
+  "InfoWorld",
+  "Network World",
+  "SiliconANGLE",
+  "Stratechery",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html",
+   "title": "Evaluating sovereign cloud: A complete overview",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/paas-and-iaas/2026/12/04/partner-content-aws-european-sovereign-cloud-architecture-assurance-and-compliance/5312386",
+   "title": "AWS European Sovereign Cloud: architecture, assurance, and compliance",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/04/aws-reinvents-the-cloud-for-its-newest-customers-ai-agents",
+   "title": "AWS reinvents the cloud for its newest customers: AI agents",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html",
+   "title": "AWS tackles AI agents\u2019 permission problem with a new mathematical enforcement layer",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future",
+   "title": "An Interview With AWS CEO Matt Garman About AWS\u2019s Past and Future",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4256914/aws-reinvents-networking-for-age-of-agentic-ai.html",
+   "title": "AWS re:invents networking for age of agentic AI",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.computerworld.com/article/4256032/aws-tackles-ai-agents-permission-problem-with-a-new-mathematical-enforcement-layer.html",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-03T02:55:18+00:00",
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8
+  }
+ ],
+ "event_date": "2026-12-03T02:55:18+00:00"
+}

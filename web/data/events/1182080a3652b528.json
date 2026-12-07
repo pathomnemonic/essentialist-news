@@ -1,19 +1,31 @@
 {
  "id": "1182080a3652b528",
- "headline": "Spain ousts Europe's leading left-wing voice",
- "consensus_summary": "Spanish voters defeated Prime Minister Pedro S\u00e1nchez on Sunday and set the far right on course to help govern for the first time since Francisco Franco's dictatorship.",
- "summary_long": "Spanish voters defeated Prime Minister Pedro S\u00e1nchez on Sunday and set the far right on course to help govern for the first time since Francisco Franco's dictatorship. Why it matters: For the global left, S\u00e1nchez was proof a progressive, pro-immigration party could win elections and run Europe's fastest-growing major economy. He lost anyway, as firewalls against the far right crumble across the continent.",
- "simple_summary": "Spanish voters defeated Prime Minister Pedro S\u00e1nchez on Sunday and set the far right on course to help govern for the first time since Francisco Franco's dictatorship.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Spain's conservative People's Party wins snap general election, opening potential path for far-right governance",
+ "consensus_summary": "Spain's conservative People's Party, led by Alberto N\u00fa\u00f1ez Feij\u00f3o, won the country's snap general election, ending Prime Minister Pedro S\u00e1nchez's eight-year tenure and creating a possibility for the far-right Vox party to enter national government for the first time since the Franco era.",
+ "summary_long": "Spain's conservative People's Party (PP), led by Alberto N\u00fa\u00f1ez Feij\u00f3o, won the nation's snap general election, bringing an end to Prime Minister Pedro S\u00e1nchez's eight-year run in power. While the PP secured the most seats, the conservative bloc fell short of an absolute majority, leaving the party reliant on negotiations with the far-right Vox party to form a governing coalition. This outcome marks a significant political shift in Spain and opens the door for a far-right party to share power at the national level for the first time since the end of the Francisco Franco dictatorship. Analysts and observers differ on whether a potential right-wing coalition would dramatically alter Spain's international posture or maintain general continuity with Brussels, while also weighing the implications for European politics as right-wing movements gain traction across the continent.",
+ "simple_summary": "Spain held a national election and voted out the current prime minister. The conservative party won the most votes, but they might need help from a far-right party to form a new government. This is the first time the far-right has had a chance to help run the country in decades.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets differ on whether the election primarily signals a domestic rejection of S\u00e1nchez's left-wing coalition or part of a broader European conservative wave."
+  },
+  {
+   "type": "interpretation",
+   "text": "Some analysts project a sharp break in Spanish domestic policy, while others argue that institutional checks will limit drastic changes to foreign and transatlantic relations."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 6.0,
+ "composite": 6.0,
  "pre_score": 6.2,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "Policy & Law"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -31,7 +43,9 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Elections"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -116,6 +130,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-07T22:04:48.774944+00:00",
+   "scale": 6.0,
+   "permanence": 6.0,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-11-29T22:24:13+00:00"
