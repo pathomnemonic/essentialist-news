@@ -14,20 +14,22 @@
  "permanence": 2.0,
  "composite": 3.5,
  "pre_score": 5.7,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "AI & Technology",
   "Macroeconomics"
  ],
- "source_count": 7,
- "outlet_count": 7,
+ "source_count": 12,
+ "outlet_count": 12,
  "lineage_count": 6,
  "news_source_count": 7,
  "news_lineage_count": 6,
  "analysis_sources": [],
- "item_count": 10,
+ "item_count": 15,
  "languages": [
   "en",
   "es"
@@ -42,11 +44,16 @@
  "sources": [
   "ABC Color",
   "CNA",
+  "Der Spiegel",
+  "Der Standard",
+  "Golem.de",
   "Infobae",
   "Malay Mail",
+  "ORF",
   "RT\u00c9 News",
   "The Korea Times",
-  "Yonhap News"
+  "Yonhap News",
+  "tagesschau"
  ],
  "links": [
   {
@@ -92,6 +99,20 @@
    "kind": "news"
   },
   {
+   "source": "ORF",
+   "url": "https://orf.at/stories/3450306",
+   "title": "LG stoppt nach Cyberangriff weltweite Batterieproduktion",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+   "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
    "source": "CNA",
    "url": "https://www.channelnewsasia.com/business/lg-energy-solution-says-it-resumes-operations-seven-plants-after-cyberattack-6610946",
    "title": "LG Energy Solution says it resumes operations at seven plants after cyberattack",
@@ -118,6 +139,27 @@
    "title": "LG Energy Solution suspende su producci\u00f3n a escala global tras detectar un ciberataque",
    "tier": 2,
    "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000352905/lg-stoppt-wegen-cyberangriff-weltweite-batterieproduktion",
+   "title": "LG stoppt wegen Cyberangriff weltweite Batterieproduktion",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Spiegel",
+   "url": "https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion-a-e2b8ee2f-6632-4071-aa71-9326a5167154",
+   "title": "LG stoppt wegen Cyberangriffs weltweit Batterieproduktion",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/cloudsysteme-attackiert-cyberangriff-legt-gesamte-batterieproduktion-von-lg-lahm-2612-216069.html",
+   "title": "Cloudsysteme attackiert: Cyberangriff legt gesamte Batterieproduktion von LG lahm",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://en.yna.co.kr/view/AEN20261207004000320",
@@ -130,5 +172,8 @@
    "composite": 3.5
   }
  ],
- "event_date": "2026-12-07T01:53:53+00:00"
+ "event_date": "2026-12-07T01:53:53+00:00",
+ "merged_event_ids": [
+  "b20f3f4597382917"
+ ]
 }
