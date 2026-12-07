@@ -1,0 +1,76 @@
+{
+ "id": "4a34613b9e785ef6",
+ "headline": "Google Releases MedGemma 2 Open Health AI Model",
+ "consensus_summary": "Google has released MedGemma 2, an open-source artificial intelligence model tailored for healthcare developers, featuring native tool calling and chain-of-thought reasoning to process electronic health records and medical literature.",
+ "summary_long": "Google has announced the general availability of MedGemma 2, an open healthcare AI model built upon the Gemma 4 architecture. Designed as a foundational component for clinical software developers, the model includes native tool calling and grounding capabilities, allowing it to interface with electronic health records, picture archiving systems, and biomedical databases. Available in multiple sizes for server and edge deployment, MedGemma 2 arrives as an update to Google's previous health AI offerings, which have seen millions of downloads within the developer community. While Google provides the model as a technical base for downstream applications, the company notes that the software requires local validation and adaptation before deployment and is not intended to directly diagnose patients or make clinical treatment decisions.",
+ "simple_summary": "Google made a new computer brain tool to help medical researchers and software makers. The tool can read medical records and scientific papers to help build healthcare apps. It is open for developers to use, but doctors still need to check all of its work.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.0,
+ "composite": 4.2,
+ "pre_score": 4.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Science & Medicine"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 3,
+ "news_source_count": 4,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BioPharma Dive",
+  "Google Research Blog",
+  "Healthcare Dive",
+  "SiliconANGLE"
+ ],
+ "links": [
+  {
+   "source": "Google Research Blog",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272",
+   "title": "Google deepens clinical AI push with new open model for developers",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare",
+   "title": "Google unveils MedGemma 2 to power AI agents in healthcare",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-03T17:11:00+00:00",
+   "scale": 4.5,
+   "permanence": 4.0,
+   "composite": 4.2
+  }
+ ],
+ "event_date": "2026-12-03T17:11:00+00:00"
+}

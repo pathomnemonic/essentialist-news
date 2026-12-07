@@ -1,24 +1,19 @@
 {
  "id": "239f6c9f039afe7f",
- "headline": "Microsoft initiates internal overhaul of M365 engineering following major service outage",
- "consensus_summary": "Following a significant 24-hour disruption to Microsoft 365 services in November, Microsoft has launched a 'Code Red' initiative to restructure its engineering and incident response protocols. The company aims to reduce global recovery times for future service failures to one hour, though this target remains an internal goal rather than a contractually binding service-level agreement. The outage, which affected critical tools like Exchange Online and Teams, was attributed to a scalability flaw in Windows that had persisted undetected for several months.",
- "summary_long": "Microsoft has launched a 'Code Red' initiative to overhaul its engineering and incident response practices after a November outage caused widespread disruption to Microsoft 365 services, including Exchange Online and Teams. The company identified the root cause as a scalability flaw in Windows that had gone undetected since July. To prevent future incidents, Microsoft is aiming to reduce global recovery times to one hour, a significant improvement over the five to six days previously required for urgent software fixes. While analysts note that this goal is ambitious and requires better automation and fault isolation, it currently exists only as an internal target rather than a formal update to customer service-level agreements. Consequently, industry experts are advising enterprise clients to seek explicit contractual commitments regarding recovery times and to develop independent business continuity plans that do not rely on Microsoft's own infrastructure during a failure.",
- "simple_summary": "Microsoft is changing how it fixes computer problems after a major technical failure stopped many businesses from working for a full day. The company wants to be able to fix these issues within one hour in the future. However, this is currently just a goal, and customers are being told to prepare their own backup plans in case the system goes down again.",
- "sources_differ": [
-  {
-   "type": "interpretation",
-   "text": "Analysts disagree on whether the outage undermines the business case for cloud consolidation, with some suggesting it highlights the risks of shared infrastructure while others argue moving providers would not eliminate similar architectural vulnerabilities."
-  }
- ],
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "headline": "Microsoft sets one-hour recovery goal after worst-ever M365 outage",
+ "consensus_summary": "Microsoft has ordered an overhaul of its Microsoft 365 engineering and incident response practices after a 24-hour outage disrupted businesses and governments worldwide, setting a target of resolving future service disruptions globally within an hour, Reuters reported.",
+ "summary_long": "Microsoft has ordered an overhaul of its Microsoft 365 engineering and incident response practices after a 24-hour outage disrupted businesses and governments worldwide, setting a target of resolving future service disruptions globally within an hour, Reuters reported. Microsoft attributed the November 12-13 disruption to a scalability flaw in Windows that went undetected for months after its introduction in July, the report said. The outage affected Exchange Online and other Microsoft 365 services, including Teams.",
+ "simple_summary": "Microsoft has ordered an overhaul of its Microsoft 365 engineering and incident response practices after a 24-hour outage disrupted businesses and governments worldwide, setting a target of resolving future service disruptions globally within an hour, Reuters reported.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.5,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -68,9 +63,9 @@
  "score_history": [
   {
    "at": "2026-11-26T10:28:37+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-11-26T10:28:37+00:00"

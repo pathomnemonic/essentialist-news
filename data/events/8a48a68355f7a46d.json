@@ -1,32 +1,34 @@
 {
  "id": "8a48a68355f7a46d",
- "headline": "US F-16 fighter jet downed by friendly fire near Strait of Hormuz",
- "consensus_summary": "A United States Air Force F-16 fighter jet crashed near the Strait of Hormuz following what US military officials confirmed was likely a friendly fire incident during operations in the region. The pilot successfully ejected, was rescued by CENTCOM forces, and is reported to be in good condition. The event occurred amid heightened military activity and tensions involving drone and missile threats in the area.",
- "summary_long": "A United States Air Force F-16 fighter jet crashed near the Strait of Hormuz after being mistakenly targeted by US forces during operations in the region. The US Central Command confirmed that the pilot successfully ejected near the coast of Oman, was safely rescued, and is currently in good condition. While initial statements from US leadership suggested potential mechanical issues or uncertainty surrounding the cause, military investigations and Iranian air defense tracking data subsequently pointed to operational error and mistaken identity by friendly forces as the aircraft operated in a contested environment marked by ongoing drone and missile threats.",
- "simple_summary": "A US military jet crashed near the Middle East after being accidentally shot down by another US plane. The pilot safely parachuted out, was rescued, and is doing well. Officials are investigating how the friendly fire mistake happened.",
+ "headline": "US military confirms friendly fire downed an F-16 near the Strait of Hormuz",
+ "consensus_summary": "The United States military confirmed that an American F-16 fighter jet was mistakenly targeted and shot down by friendly forces near the Strait of Hormuz during regional operations, following initial reports citing an emergency ejection. Iranian military officials attributed the incident to an operational error and mistaken identity by US air defense systems, while the pilot successfully ejected, was rescued, and is reported to be in good condition.",
+ "summary_long": "The United States military has acknowledged that an American F-16 fighter jet operating near the Strait of Hormuz was downed by friendly fire due to misidentification by its own forces. The incident occurred amid heightened tensions and active military engagements in the region, which included drone and missile threats from Iran. While Washington initially reported an emergency ejection of unknown cause, Iranian military authorities stated that air defense data pointed to a friendly fire incident resulting from operational confusion. The pilot successfully ejected, was recovered safely, and remains in good condition, while an official investigation into the exact sequence of errors is underway.",
+ "simple_summary": "An American military airplane crashed near the Middle East because another US military airplane accidentally shot it down by mistake. The pilot was able to jump out safely with a parachute and was rescued. Both American and Iranian officials confirmed that the crash was an accident caused by confusion during military operations.",
  "sources_differ": [
   {
    "type": "fact",
-   "text": "Initial reports from Iranian state-aligned outlets claimed the jet was downed by Iranian air defenses before being retracted, while US sources immediately attributed the crash to an emergency ejection or friendly fire."
+   "text": "Initial reports from Iranian state media falsely claimed the jet was downed by Iranian air defenses before retracting the statement."
   }
  ],
  "scale": 2.0,
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 5.8,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics"
  ],
- "source_count": 9,
- "outlet_count": 9,
+ "source_count": 14,
+ "outlet_count": 14,
  "lineage_count": 10,
  "news_source_count": 9,
  "news_lineage_count": 10,
  "analysis_sources": [],
- "item_count": 10,
+ "item_count": 15,
  "languages": [
   "es"
  ],
@@ -34,23 +36,40 @@
  "regions": [
   "North America"
  ],
- "subtopics": [
-  "Conflict"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
   "ABC Color",
+  "Der Spiegel",
+  "Der Standard",
   "Deutsche Welle (Espa\u00f1ol)",
   "El Comercio (Per\u00fa)",
   "El Mundo",
   "El Pa\u00eds",
   "El Universal",
+  "Handelsblatt",
   "La Jornada",
   "La Tercera",
+  "ORF",
+  "tagesschau",
   "\u00c1mbito"
  ],
  "links": [
+  {
+   "source": "ORF",
+   "url": "https://orf.at/stories/3450297",
+   "title": "USA: Kampfjetabsturz durch eigene Streitkr\u00e4fte",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html",
+   "title": "Nahost: USA offenbar f\u00fcr Absturz von US-Kampfjet verantwortlich",
+   "tier": 1,
+   "kind": "news"
+  },
   {
    "source": "La Tercera",
    "url": "https://www.latercera.com/mundo/noticia/eeuu-confirma-que-un-f-16-se-estrello-en-oriente-medio-tras-un-ataque-por-error-de-otro-avion-estadounidense",
@@ -103,7 +122,7 @@
   {
    "source": "El Mundo",
    "url": "https://www.elmundo.es/internacional/2026/12/06/6b15e1f7e4d4d8b6368b4572.html",
-   "title": "EE.UU. derrib\u00f3 por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
+   "title": "EEUU derrib\u00f3 por error uno de sus propios cazas F-16 cerca del estrecho de Ormuz",
    "tier": 2,
    "kind": "news"
   },
@@ -120,6 +139,27 @@
    "title": "Avi\u00f3n de EU derriba por error un caza F-16 en Medio Oriente; fuerzas armadas confirman rescate del piloto",
    "tier": 2,
    "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000352900/usa-kampfjet-absturz-durch-eigene-streitkr228ften-verursacht",
+   "title": "USA: Kampfjet-Absturz durch eigene Streitkr\u00e4ften verursacht",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Spiegel",
+   "url": "https://www.spiegel.de/ausland/bei-strasse-von-hormus-absturz-von-us-kampfjet-durch-eigene-streitkraefte-verursacht-a-764194bd-728e-46c5-a4c7-749ef629781e",
+   "title": "Iran: Absturz von US-Kampfjet bei Stra\u00dfe von Hormus durch eigene Streitkr\u00e4fte verursacht",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/usa-kampfjet-absturz-durch-eigene-streitkraefte-verursacht/100275553.html",
+   "title": "USA: Kampfjet-Absturz durch eigene Streitkr\u00e4fte verursacht",
+   "tier": 2,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.ambito.com/mundo/iran-responsabilizo-eeuu-el-choque-un-caza-f-16-el-estrecho-ormuz-n6352889",
@@ -132,5 +172,8 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-05T17:20:00+00:00"
+ "event_date": "2026-12-05T17:20:00+00:00",
+ "merged_event_ids": [
+  "dd02b4bb1a772e13"
+ ]
 }
