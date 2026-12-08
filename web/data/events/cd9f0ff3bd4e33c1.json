@@ -1,19 +1,25 @@
 {
  "id": "cd9f0ff3bd4e33c1",
- "headline": "California has already been rocked by El Ni\u00f1o this winter. But the danger is far from over",
- "consensus_summary": "The effects of a historic El Ni\u00f1o are already in full swing in California.",
- "summary_long": "The effects of a historic El Ni\u00f1o are already in full swing in California. Monstrous waves have slammed into beachside homes and record high tides chewed at coastal cliffs, the result of exceptionally warm ocean temperatures that have wreaked havoc in recent weeks. Then a powerful storm dumped 10in of rain in parts of southern California this week, causing major flooding and several debris flows.",
- "simple_summary": "The effects of a historic El Ni\u00f1o are already in full swing in California.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Historic El Ni\u00f1o weather pattern drives severe flooding and coastal erosion in California",
+ "consensus_summary": "A powerful El Ni\u00f1o event is currently impacting California, resulting in record-breaking rainfall, extreme high tides, and significant coastal damage. Meteorological data indicates that ocean temperatures are reaching historic highs, with experts warning that the state faces an increased risk of further severe storms and coastal inundation through the winter months.",
+ "summary_long": "A powerful El Ni\u00f1o event is currently impacting California, resulting in record-breaking rainfall, extreme high tides, and significant coastal damage. Meteorological data indicates that ocean temperatures are reaching historic highs, with experts warning that the state faces an increased risk of further severe storms and coastal inundation through the winter months. This climate phenomenon, driven by warmer-than-average equatorial sea surface temperatures, has already caused record-breaking precipitation in regions like Los Angeles and Death Valley, while simultaneously eroding coastal cliffs and damaging infrastructure. Scientists note that these events serve as a preview of future climate conditions, as rising sea levels and global heating exacerbate the impacts of natural weather cycles. Economists have also projected that the global economic impact of this specific El Ni\u00f1o could reach $7 trillion, citing significant disruptions to consumer spending and infrastructure.",
+ "simple_summary": "A strong weather pattern called El Ni\u00f1o is causing heavy rain and flooding in California. The ocean is warmer than usual, which is making storms stronger and causing waves to damage the coastline. Experts say more bad weather could happen over the next few months.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "While climate reports focus on local weather patterns, economic reports estimate a $7 trillion global cost for the event."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 3.0,
+ "composite": 4.2,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Macroeconomics"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -70,9 +76,9 @@
  "score_history": [
   {
    "at": "2026-12-05T16:00:30+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.5,
+   "permanence": 3.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-05T16:00:30+00:00"
