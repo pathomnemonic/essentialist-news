@@ -1,15 +1,17 @@
 {
  "id": "abf52397625614ed",
- "headline": "European Space Agency Releases Final and Largest Milky Way Map from Gaia Mission",
- "consensus_summary": "The European Space Agency has published the fourth and final major data release from the retired Gaia space observatory, providing detailed observations of 2.8 billion stars, thousands of exoplanets, and dozens of dormant black holes. The dataset, comprising over 400 terabytes collected during the first half of the mission, increases the mapping precision of stellar positions and movements by roughly forty percent compared to previous iterations.",
- "summary_long": "The European Space Agency has published the fourth and final major data release from the retired Gaia space observatory, providing detailed observations of 2.8 billion stars, thousands of exoplanets, and dozens of dormant black holes. The dataset, comprising over 400 terabytes collected during the first half of the mission, increases the mapping precision of stellar positions and movements by roughly forty percent compared to previous iterations. Decommissioned in March 2025 after eleven years of operations, Gaia was designed to chart the structure and kinematics of the Milky Way. This final catalogue delivers the comprehensive positional and velocity data scientists need to study galactic formation, map the invisible halo of dark matter, and identify hidden objects such as dormant black holes through their gravitational influence on nearby stars. Because the data is publicly accessible, it also enables professional and amateur researchers using modern computing tools to continue discovering new astronomical phenomena for years to come.",
- "simple_summary": "Scientists have released the biggest and most detailed map of our galaxy ever made using data from a space telescope that recently finished its mission. The new information includes billions of stars, planets, and hidden black holes, helping researchers understand how the Milky Way works. Anyone with a computer can use this public data to make new discoveries about space.",
+ "headline": "European Space Agency Releases Final and Largest Gaia Star Catalog",
+ "consensus_summary": "The European Space Agency has released its fourth and final data batch from the decommissioned Gaia space observatory, providing the most detailed and comprehensive map of the Milky Way to date. The dataset comprises roughly 400 terabytes of observations\u2014forty times larger than the previous major release\u2014and charts the positions, motions, brightness, and colors of 2.8 billion stars, alongside numerous dormant black holes, exoplanets, and brown dwarfs.",
+ "summary_long": "The European Space Agency has published the fourth and final major data release from the Gaia space observatory, which was officially decommissioned in March 2025 after an 11-year mission. Built to map the Milky Way with unprecedented precision, the spacecraft's final catalog contains observations for 2.8 billion stars, representing roughly a billion more than its predecessor and offering a 40 percent increase in overall data precision. Scientists expect this massive trove of information\u2014totaling over 400 terabytes\u2014to shape astronomical research for generations by enabling deeper studies of galactic structure, stellar evolution, dark matter distribution, and the detection of hidden phenomena such as dormant black holes and distant exoplanets.",
+ "simple_summary": "Scientists have released a giant new map of our galaxy, the Milky Way. It shows the location and movement of nearly three billion stars, plus hidden black holes and planets. Researchers and the public will use this information for years to learn how the galaxy works.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 6.5,
- "composite": 5.8,
+ "scale": 6.5,
+ "permanence": 7.5,
+ "composite": 7.0,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -97,6 +99,12 @@
    "scale": 5.0,
    "permanence": 6.5,
    "composite": 5.8
+  },
+  {
+   "at": "2026-12-08T19:41:04.874870+00:00",
+   "scale": 6.5,
+   "permanence": 7.5,
+   "composite": 7.0
   }
  ],
  "event_date": "2026-12-02T05:05:00+00:00"

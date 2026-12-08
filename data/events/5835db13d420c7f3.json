@@ -1,19 +1,20 @@
 {
  "id": "5835db13d420c7f3",
- "headline": "Meta Introduces On-Device Scam Detection Tool for WhatsApp",
- "consensus_summary": "Meta has begun rolling out an optional feature on WhatsApp called \"Scam Alert,\" designed to flag potentially fraudulent messages from unknown contacts using an on-device machine learning model. The tool preserves end-to-end encryption by running locally on the user's phone, interrupting suspicious chats to provide contextual information such as the sender's location and shared group memberships.",
- "summary_long": "Meta has begun rolling out an optional feature on WhatsApp called \"Scam Alert,\" designed to flag potentially fraudulent messages from unknown contacts using an on-device machine learning model. The tool preserves end-to-end encryption by running locally on the user's phone, interrupting suspicious chats to provide contextual information such as the sender's location and shared group memberships. The feature addresses long-standing criticism regarding scam activity on encrypted platforms where Meta lacks direct visibility into message content. Because the detection model operates entirely on the device, user privacy remains intact while offering protection against common fraudulent patterns.",
- "simple_summary": "WhatsApp now has a new optional feature that warns users when an unknown person sends a suspicious message. The tool checks messages right on your phone so your private chats stay secure.",
+ "headline": "Meta Introduces On-Device Scam Detection for WhatsApp",
+ "consensus_summary": "Meta has rolled out a new optional feature for WhatsApp called \"Scam Alert,\" designed to flag potentially fraudulent messages from unknown contacts using an on-device machine learning model. Operating locally on the user's phone to preserve end-to-end encryption privacy, the tool interrupts suspicious conversations to provide contextual warnings, such as sender location or shared groups, while allowing users to block the account or override the alert.",
+ "summary_long": "Meta has rolled out a new optional feature for WhatsApp called \"Scam Alert,\" designed to flag potentially fraudulent messages from unknown contacts using an on-device machine learning model. Operating locally on the user's phone to preserve end-to-end encryption privacy, the tool interrupts suspicious conversations to provide contextual warnings, such as sender location or shared groups, while allowing users to block the account or override the alert. The feature addresses ongoing criticism regarding digital fraud on encrypted messaging platforms where the company lacks direct visibility into message content. By utilizing client-side analysis trained on known scam patterns and user feedback, Meta aims to mitigate widespread financial and social engineering scams without compromising user privacy. The update is initially launching in English-speaking regions, with plans for broader language expansion over the coming years.",
+ "simple_summary": "WhatsApp now has a new optional safety feature that warns you if a message from someone you do not know might be a scam. The tool runs directly on your phone so your private messages stay safe and hidden. If it spots something suspicious, it pauses the chat and gives you extra details so you can decide whether to block the sender.",
  "sources_differ": null,
- "scale": 2.0,
+ "scale": 5.0,
  "permanence": 2.0,
- "composite": 2.0,
+ "composite": 3.5,
  "pre_score": 5.3,
  "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -96,9 +97,9 @@
  "score_history": [
   {
    "at": "2026-12-07T18:18:01+00:00",
-   "scale": 2.0,
+   "scale": 5.0,
    "permanence": 2.0,
-   "composite": 2.0
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-07T18:18:01+00:00"

@@ -1,21 +1,25 @@
 {
  "id": "35719f5d87199870",
- "headline": "Jensen Huang must go",
- "consensus_summary": "His should not be the only head to roll",
- "summary_long": "His should not be the only head to roll",
- "simple_summary": "His should not be the only head to roll",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
- "pre_score": 5.5,
- "score_flags": [
-  "intent_cap"
+ "headline": "Nvidia CEO Jensen Huang Resigns Following Disclosure of Affair and Security Compromises",
+ "consensus_summary": "Jensen Huang has resigned as CEO of Nvidia following public disclosures regarding a marital affair involving an individual alleged to be a Chinese spy and GPU smuggler. Reports indicate that hundreds of thousands of advanced graphics processing units were illicitly routed to China amidst the compromised security circumstances.",
+ "summary_long": "Jensen Huang has stepped down from his position as chief executive of Nvidia, one of the world's most valuable technology companies, following revelations of a legally compromising personal affair. Investigations and subsequent reporting revealed that the individual involved was an alleged Chinese spy and GPU smuggler, and that hundreds of thousands of restricted processors were illicitly routed into China under the radar of corporate compliance. The departure abruptly ends the tenure of one of Silicon Valley's most prominent founders and forces a sudden leadership transition at the core of the global artificial intelligence hardware supply chain. Outlets differ on whether the primary consequence will be corporate restructuring or a broader regulatory reckoning over technology export controls and founder worship in the tech industry.",
+ "simple_summary": "Jensen Huang, the boss of the big computer chip company Nvidia, has stepped down from his job. He resigned after it was discovered that he had a relationship with a person accused of being a spy who smuggled microchips into China. Now the company has to find a new leader.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets treat the event primarily as a corporate governance failure regarding founder culture, while others focus on the national security implications of smuggled hardware."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 7.0,
+ "permanence": 6.5,
+ "composite": 6.8,
+ "pre_score": 5.5,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Macroeconomics"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -28,8 +32,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -103,9 +111,9 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 7.0,
+   "permanence": 6.5,
+   "composite": 6.8
   }
  ],
  "event_date": "2026-11-11T00:56:40+00:00"

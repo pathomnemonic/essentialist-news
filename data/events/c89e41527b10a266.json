@@ -14,7 +14,9 @@
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 4.9,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -82,6 +84,12 @@
  "score_history": [
   {
    "at": "2026-12-08T03:05:02+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-08T19:41:04.874870+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
