@@ -670,26 +670,28 @@
   },
   {
    "id": "f0fcfa5c59c81c1a",
-   "headline": "US Senate Passes Bipartisan Bill to Overhaul Federal Energy Permitting",
-   "consensus_summary": "The United States Senate voted 62 to 33 to pass a major bipartisan bill aimed at expediting the federal permitting process for energy and infrastructure projects. The legislation revises regulatory review standards under key environmental laws to accelerate construction of solar, wind, power transmission, mining, and fossil fuel projects. Supported by energy industry groups and the White House, the bill now advances to the House of Representatives, where its path to final passage faces timing and procedural hurdles.",
-   "summary_long": "The U.S. Senate approved the Bipartisan American Affordability and Jobs Act in a 62-33 vote, marking significant progress on a long-standing effort to reform the nation's energy permitting system. The bill modifies procedural reviews under major statutes—including the National Environmental Policy Act and Clean Water Act—to reduce delays for building electric transmission lines, renewable energy installations, and traditional energy projects. Supporters argue the changes are necessary to modernize the U.S. power grid and expand energy capacity, while opponents, including several progressive Democrats, environmental organizations, and tribal leaders, contend the measure weakens critical environmental protections and public input. The legislation now moves to the House of Representatives for consideration.",
-   "simple_summary": "The U.S. Senate passed a bill to make it faster and easier to build new energy projects like power lines, solar farms, and oil wells. Supporters say cutting approval times will help build needed infrastructure, but critics worry it reduces environmental safeguards. The bill must now pass the House of Representatives before it can become law.",
+   "headline": "US Senate passes bipartisan bill to overhaul energy permitting rules",
+   "consensus_summary": "The US Senate passed the Bipartisan American Affordability and Jobs Act in a 62–33 vote, advancing a major proposal to streamline federal environmental and regulatory reviews for energy projects. The legislation aims to accelerate approvals across various sectors, including electric transmission lines, solar and wind installations, oil and gas drilling, and hardrock mining. Supported by broad industry coalitions and the White House, the bill now moves to the House of Representatives for consideration.",
+   "summary_long": "In a 62–33 vote, the US Senate approved sweeping legislation designed to shorten review timelines and ease federal permitting for both clean energy and fossil fuel infrastructure. The bill introduces reforms to key environmental laws, gives federal regulators enhanced authority over interstate electric transmission lines, and includes provisions aimed at protecting electricity consumers from infrastructure costs associated with large data centers. The measure brought together a bipartisan majority of senators, though it faced opposition from more than half of the Democratic caucus, environmental organizations, several Native American tribes, and state officials concerned about environmental impacts and sovereign rights. To become law, the legislation must still pass the House of Representatives, where attendance issues and partisan debate over climate policy could affect its path to final enactment.",
+   "simple_summary": "The US Senate voted to pass a bill that speeds up approvals for building energy projects, including solar, wind, oil, gas, and power lines. Supporters say it will make building clean and traditional energy faster, but critics worry about environmental impacts and local rights. The proposed law must still pass the House of Representatives before it can take effect.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Outlets emphasize different aspects of the bill, focusing variously on its boost to renewable energy, benefits to fossil fuels, or impact on tribal sovereignty."
+     "text": "Canary Media emphasizes the debates over tribal sovereignty and renewable energy tradeoffs, whereas Roll Call focuses on the congressional procedures and House legislative prospects."
     }
    ],
-   "scale": 5.0,
-   "permanence": 3.5,
+   "scale": 5.5,
+   "permanence": 3.0,
    "composite": 4.2,
    "pre_score": 4.6,
-   "score_flags": [],
+   "score_flags": [
+    "intent_cap"
+   ],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Policy & Law",
-    "Climate & Energy"
+    "Climate & Energy",
+    "Policy & Law"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -702,10 +704,9 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "North America"
-   ],
+   "regions": [],
    "subtopics": [
+    "Fossil Fuels",
     "Legislation",
     "Renewables"
    ],
@@ -751,8 +752,8 @@
    "score_history": [
     {
      "at": "2026-11-19T22:27:55+00:00",
-     "scale": 5.0,
-     "permanence": 3.5,
+     "scale": 5.5,
+     "permanence": 3.0,
      "composite": 4.2
     }
    ],
@@ -13265,14 +13266,14 @@
   },
   {
    "id": "40f302246aad3d12",
-   "headline": "Researchers identify the biomechanical mechanism behind eggshell fracture resistance",
-   "consensus_summary": "A new biomechanical study has identified the specific structural properties that allow bird eggshells to remain robust against external pressure while remaining fragile enough for a chick to break through from the inside. By analyzing the shell's architecture, researchers have determined how the material's composition facilitates this directional fracture resistance, solving a long-standing biological paradox.",
-   "summary_long": "Researchers have successfully mapped the biomechanical properties of eggshells, explaining the long-standing mystery of how they maintain high external durability while remaining susceptible to internal force. The study reveals that the shell's unique structural arrangement allows it to withstand significant external impacts, such as the weight of an incubating parent, while providing a specific weakness that enables a chick to hatch from within. This discovery provides a deeper understanding of avian development and material science. While the primary focus of the research is biological, the findings contribute to the broader field of structural engineering by demonstrating how material geometry can dictate fracture behavior.",
-   "simple_summary": "Scientists have figured out why eggshells are strong enough to protect a baby bird but weak enough for the bird to break out. They discovered that the shell is built in a special way that makes it tough from the outside but easy to crack from the inside. This helps us understand how nature creates materials that are both safe and easy to open.",
+   "headline": "Researchers uncover the biomechanics explaining how eggshells resist external force yet break from within",
+   "consensus_summary": "Biomechanical researchers have resolved how bird eggshells withstand substantial external pressure while allowing hatching chicks to break through from inside. The findings reveal that microstructural variations and geometric curvature distribute external stress evenly across the outer shell, whereas force applied from the interior concentrates stress locally to trigger micro-fractures.",
+   "summary_long": "Researchers have explained a long-standing physical paradox: how avian eggshells protect developing embryos from external predators and weight while yielding easily to a chick's beak during hatching. Using advanced imaging and structural modeling, scientists demonstrated that asymmetry in the shell's nanostructure and its convex geometry create directional mechanical resistance. Pressure applied to the shell's exterior spreads force evenly across its curved surface to resist cracking, whereas internal force concentrates stress along specific planes, allowing fractures to propagate with minimal effort. The discovery clarifies a core biological adaptation and provides principles that could inform future biomimetic materials and container designs.",
+   "simple_summary": "Scientists solved the mystery of why eggshells are tough from the outside but easy to break from the inside. The secret is the shape and microscopic structure of the shell, which spreads out force from outer bumps while letting small pushes from the inside crack the shell open.",
    "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
+   "scale": 1.5,
+   "permanence": 5.0,
+   "composite": 3.2,
    "pre_score": 4.9,
    "score_flags": [],
    "summary_kind": "llm",
@@ -13335,9 +13336,9 @@
    "score_history": [
     {
      "at": "2026-12-02T00:00:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "scale": 1.5,
+     "permanence": 5.0,
+     "composite": 3.2
     }
    ],
    "event_date": "2026-12-02T00:00:00+00:00"
@@ -13782,19 +13783,19 @@
   },
   {
    "id": "5e14ec37c9fecb52",
-   "headline": "Democrat Jake Johnson Wins Final US House Race in Minnesota Following Recount",
-   "consensus_summary": "A formal recount in Minnesota's 1st Congressional District has confirmed that Democrat Jake Johnson defeated incumbent Republican Representative Brad Finstad. Johnson's victory concludes the final unresolved race of the U.S. House elections, securing a 260th seat for the Democratic caucus.",
-   "summary_long": "A recount in Minnesota's 1st Congressional District confirmed that Democrat Jake Johnson, a high school math teacher, unseated Republican incumbent Representative Brad Finstad. Johnson's campaign relied heavily on youth organizing and student volunteers alongside a platform centered on economic affordability. The victory marks the final race called in the election cycle, bringing the Democratic total in the House of Representatives to 260 seats. Following his confirmed win, Johnson noted the need for his party to maintain focus on working-class economic concerns ahead of future election cycles.",
-   "simple_summary": "A math teacher named Jake Johnson won a seat in the U.S. House of Representatives after a recount confirmed his victory in Minnesota. He defeated the Republican representative who previously held the seat. This victory gives Democrats their 260th seat in the House.",
+   "headline": "Democrat Jake Johnson Wins Minnesota Recount, Completing Final US House Race",
+   "consensus_summary": "A completed recount in Minnesota’s 1st Congressional District confirmed Democrat Jake Johnson as the winner over Republican incumbent Brad Finstad. The result gives House Democrats their 260th seat, officially concluding the final outstanding race of the U.S. House elections.",
+   "summary_long": "A state recount in Minnesota’s 1st Congressional District finalized high school math teacher Jake Johnson’s victory over incumbent Republican Representative Brad Finstad. Johnson’s campaign, heavily driven by young people and students around a platform focused on affordability, brings the Democratic total to 260 seats in the U.S. House of Representatives. Although the Democratic majority in the House had already been established, this recount resolves the last uncalled congressional contest in the nation, setting the full composition of the incoming legislative body.",
+   "simple_summary": "A math teacher named Jake Johnson won a close election for a seat in the U.S. Congress after a vote recount in Minnesota. His win gives Democrats their final seat in the House of Representatives. This outcome finishes the last remaining election result for the new Congress.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Politico emphasizes Johnson's political warnings to Democrats about future election cycles, while The Guardian focuses on the role of high school students in driving his grassroots campaign."
+     "text": "Outlets differ in framing, with some focusing on Johnson's grassroots campaign led by students and others emphasizing the strategic implications for the party's future leadership and 2028 outlook."
     }
    ],
    "scale": 3.5,
-   "permanence": 5.0,
-   "composite": 4.2,
+   "permanence": 4.5,
+   "composite": 4.0,
    "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
@@ -13858,8 +13859,8 @@
     {
      "at": "2026-12-02T10:00:00+00:00",
      "scale": 3.5,
-     "permanence": 5.0,
-     "composite": 4.2
+     "permanence": 4.5,
+     "composite": 4.0
     }
    ],
    "event_date": "2026-12-02T10:00:00+00:00"
@@ -14627,21 +14628,21 @@
    "event_date": "2026-12-02T20:00:00+00:00"
   },
   {
-   "id": "468f2dc860fe090e",
-   "headline": "International Court of Justice Rules Myanmar Committed Genocide Against Rohingya",
-   "consensus_summary": "The International Court of Justice has issued a landmark ruling finding Myanmar guilty of committing genocide against its Rohingya Muslim minority during state-directed military operations in 2016 and 2017. The judgment, following seven years of legal proceedings, marks the first time an international court has held a state accountable for genocide since World War II. The decision also established legal precedents regarding the definition of genocidal intent and the prevention of the crime.",
-   "summary_long": "The International Court of Justice has ruled that Myanmar is guilty of genocide against the Rohingya ethnic minority, concluding a seven-year legal case stemming from the 2016 and 2017 military campaigns that drove hundreds of thousands of Rohingya into Bangladesh and left over 10,000 dead. Fifteen judges participated in the decision, with a majority finding that state actions met the legal threshold for genocide, including the imposition of measures intended to prevent births. While human rights advocates hailed the decision as a historic accountability milestone, the ruling immediately drew sharp criticism and concern from various international commentators and pro-Israel analysts, who debated its potential legal precedent for other pending international genocide cases.",
-   "simple_summary": "A world court has decided that the government of Myanmar committed genocide against the Rohingya people during military attacks years ago. This is the first time the court has found a country guilty of genocide since World War II. The decision brings hope for justice to the many Rohingya refugees who had to flee their homes.",
+   "id": "cad54158be7ce54f",
+   "headline": "International Court of Justice Finds Myanmar Guilty of Genocide Against Rohingya",
+   "consensus_summary": "The International Court of Justice has formally ruled that Myanmar committed genocide against its Rohingya Muslim minority during state-backed military campaigns in 2016 and 2017. The historic decision marks the first time a sovereign state has been found responsible for genocide by the United Nations' highest court since World War II. The tribunal established that genocidal intent can exist alongside other military objectives and affirmed that states have a legal obligation to prevent genocide even before mass destruction is fully realized.",
+   "summary_long": "In a landmark judgment concluding seven years of legal proceedings brought by The Gambia, the International Court of Justice (ICJ) ruled that Myanmar's state forces committed genocide against the Rohingya population. The court found that military operations in 2016 and 2017—which left over 10,000 dead and displaced hundreds of thousands to neighboring Bangladesh—were executed with the intent to destroy the ethnic group in part. The ruling clarifies key international legal doctrines, establishing that genocidal intent need not be the sole motivation for state atrocities and reinforcing the legal enforceability of the duty to prevent genocide. While Rohingya refugees and international rights groups welcomed the ruling as a crucial precedent for global legal accountability, military air attacks by Myanmar's junta have continued in civilian regions. Legal analysts also noted that the ruling creates significant legal jurisprudence that could shape other pending international cases, including South Africa's ongoing genocide case against Israel.",
+   "simple_summary": "The highest court in the world ruled that the military and government of Myanmar committed genocide against the Rohingya minority group. This is the first time since World War II that a country has been officially found guilty of genocide by this court. While victims celebrated the historic ruling, military attacks in the country are still continuing.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets focus primarily on the legal precedent for international justice, while others emphasize the immediate geopolitical reactions and concerns regarding other global conflicts."
+     "text": "Outlets focus on different dimensions of the verdict, with local media emphasizing ongoing junta airstrikes following the decision, legal journals examining the legal doctrine of genocidal intent, and international press highlighting fears among pro-Israel commentators regarding legal precedent."
     }
    ],
-   "scale": 5.0,
-   "permanence": 6.5,
-   "composite": 5.8,
-   "pre_score": 5.5,
+   "scale": 6.5,
+   "permanence": 8.0,
+   "composite": 7.2,
+   "pre_score": 4.3,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -14649,15 +14650,15 @@
     "Policy & Law",
     "Geopolitics"
    ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 7,
-   "news_source_count": 4,
-   "news_lineage_count": 6,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
    "analysis_sources": [
     "Project Syndicate"
    ],
-   "item_count": 7,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -14672,7 +14673,6 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Just Security",
     "Project Syndicate",
     "The Intercept",
     "The Irrawaddy",
@@ -14684,27 +14684,6 @@
      "url": "https://theintercept.com/2026/12/02/israel-gaza-myanmar-rohingya-genocide",
      "title": "Myanmar Was Found Guilty of Genocide. Israel Supporters Are Panicked.",
      "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/166036/collection-gambia-myanmar-icj",
-     "title": "Collection: The Gambia v. Myanmar at the International Court of Justice",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/166607/obligation-prevent-genocide-icj",
-     "title": "The Obligation to Prevent Genocide: Logic and the Law at the ICJ",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Just Security",
-     "url": "https://www.justsecurity.org/166855/genocide-preventing-births-icj-myanmar",
-     "title": "Genocide by Preventing Births: A Legal First in the ICJ’s Myanmar Judgment",
-     "tier": 3,
      "kind": "news"
     },
     {
@@ -14734,9 +14713,9 @@
    "score_history": [
     {
      "at": "2026-12-02T20:01:48+00:00",
-     "scale": 5.0,
-     "permanence": 6.5,
-     "composite": 5.8
+     "scale": 6.5,
+     "permanence": 8.0,
+     "composite": 7.2
     }
    ],
    "event_date": "2026-12-02T20:01:48+00:00"
@@ -18090,6 +18069,78 @@
     }
    ],
    "event_date": "2026-12-03T16:04:24+00:00"
+  },
+  {
+   "id": "8630951e2c3ccf26",
+   "headline": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+   "consensus_summary": "- For Immediate Release: The U.S.",
+   "summary_long": "- For Immediate Release: The U.S. Food and Drug Administration today granted accelerated approval to Velexbru (tirabrutinib) for adults with primary central nervous system lymphoma, making it the first FDA-approved treatment specifically indicated for this rare cancer. Velexbru is an oral therapy for adults who have already received at least one prior treatment regimen, including a high-dose methotrexate-based regimen.",
+   "simple_summary": "- For Immediate Release: The U.S.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "FDA Press Announcements",
+    "MedCity News",
+    "STAT News"
+   ],
+   "links": [
+    {
+     "source": "FDA Press Announcements",
+     "url": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+     "title": "FDA Approval Delivers a New Treatment Option for Adults with Rare Brain Cancer",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "STAT News",
+     "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma",
+     "title": "STAT+: FDA approves first drug for CNS lymphoma",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "MedCity News",
+     "url": "https://medcitynews.com/2026/12/deciphera-ono-brain-cancer-fda-approval-velexbru-tirabrutinib-btk-inhibitor-ophly",
+     "title": "Deciphera, Ono Pharma Drug Becomes First FDA-Approved Therapy for Rare Brain Cancer",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "http://www.fda.gov/news-events/press-announcements/fda-approval-delivers-new-treatment-option-adults-rare-brain-cancer",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T16:11:03+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-03T16:11:03+00:00"
   },
   {
    "id": "4a34613b9e785ef6",
@@ -22927,14 +22978,14 @@
   },
   {
    "id": "25a6e7dff9816b2d",
-   "headline": "ESA releases comprehensive 3D map of the Milky Way",
-   "consensus_summary": "The European Space Agency has published the most detailed three-dimensional map of the Milky Way to date, utilizing 1.5 trillion observations collected by the Gaia space telescope between 2014 and 2020. This dataset provides precise measurements for nearly 2 billion stars and has enabled the identification of thousands of potential exoplanets, millions of binary star systems, and 23 previously undetected dormant black holes, including the closest one to Earth.",
-   "summary_long": "The European Space Agency (ESA) has released a massive, unprecedented 3D survey of the Milky Way, derived from 400 terabytes of data captured by the Gaia space telescope. By tracking the precise movements and brightness of nearly 2 billion stars, astronomers have gained a new tool to reconstruct the history and structure of our galaxy. The release includes the identification of thousands of candidate exoplanets, including systems with multiple suns, and 23 dormant black holes that were previously invisible because they do not emit light. Among these is a record-breaking black hole 37 times the mass of the sun and another located just 650 light-years from Earth. This data serves as a foundational resource for modern astronomy, with further updates expected by 2030 as the mission continues to process its decade-plus of observations.",
-   "simple_summary": "Scientists have created the most detailed 3D map of our galaxy ever made using a space telescope. This map helps researchers find new planets and hidden black holes that were previously impossible to see. It provides a much clearer picture of how stars move and interact in space.",
+   "headline": "European Space Agency Releases Extensive 3D Map of the Milky Way",
+   "consensus_summary": "The European Space Agency has published a major scientific data release from its Gaia space telescope, creating the most detailed three-dimensional map of the Milky Way to date. Compiled from 1.5 trillion observations taken over 66 months, the dataset contains information on nearly 2.8 billion celestial objects, including stars, exoplanets, variable stars, and distant galaxies. Notably, the release identifies 23 dormant black holes—including both the largest dormant black hole recorded in our galaxy and the closest black hole to Earth, located about 650 light-years away.",
+   "summary_long": "The European Space Agency (ESA) has released its most comprehensive dataset yet from the Gaia space telescope, detailing nearly 2.8 billion celestial objects and providing an unprecedented three-dimensional map of the Milky Way and surrounding galaxies. Gathered between July 2014 and January 2020, the 400-terabyte dataset tracks the precise movements, compositions, distances, and brightness of stars across the galaxy. Beyond mapping stellar dynamics, the observations revealed thousands of potential exoplanets, including candidates orbiting binary star systems, as well as 23 dormant black holes detected by observing gravitational wobbles in nearby companion stars. Among these is the closest known black hole to Earth, roughly 650 light-years distant. ESA plans to issue a full operational update by 2030, establishing Gaia's catalog as a primary foundation for global astronomical research for decades to come.",
+   "simple_summary": "Scientists have released the most detailed 3D map ever made of our galaxy, the Milky Way. Using a space telescope named Gaia, they collected information on billions of stars and discovered thousands of possible new planets. They also found 23 quiet black holes, including the closest one to Earth ever detected.",
    "sources_differ": null,
-   "scale": 3.5,
-   "permanence": 6.0,
-   "composite": 4.8,
+   "scale": 4.0,
+   "permanence": 8.0,
+   "composite": 6.0,
    "pre_score": 4.8,
    "score_flags": [],
    "summary_kind": "llm",
@@ -22999,9 +23050,9 @@
    "score_history": [
     {
      "at": "2026-12-04T22:30:33+00:00",
-     "scale": 3.5,
-     "permanence": 6.0,
-     "composite": 4.8
+     "scale": 4.0,
+     "permanence": 8.0,
+     "composite": 6.0
     }
    ],
    "event_date": "2026-12-04T22:30:33+00:00"
@@ -49412,6 +49463,78 @@
    "event_date": "2026-12-07T20:16:28+00:00"
   },
   {
+   "id": "a9def941caf2a3f2",
+   "headline": "Low Back Pain Hits Women Harder Than Men. But Why?",
+   "consensus_summary": "A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.",
+   "summary_long": "A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.",
+   "simple_summary": "A new study examines the unique issues that can lead women to develop back pain, which is the leading cause of disability worldwide.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Medical Xpress",
+    "NYT Well/Health",
+    "The Indian Express"
+   ],
+   "links": [
+    {
+     "source": "The Indian Express",
+     "url": "https://indianexpress.com/article/health-wellness/india-low-back-pain-cases-women-at-higher-risk-lancet-study-10995921",
+     "title": "India accounts for 14% of global low back pain cases, women hardest hit",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "NYT Well/Health",
+     "url": "https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html",
+     "title": "Low Back Pain Hits Women Harder Than Men. But Why?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Medical Xpress",
+     "url": "https://medicalxpress.com/news/2026-12-women-hardest-million-people-worldwide.html",
+     "title": "Women hardest hit as 635 million people worldwide live with low back pain, the world's leading cause of disability",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/07/well/back-pain-disability-women.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-07T23:30:04+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-07T23:30:04+00:00"
+  },
+  {
    "id": "3a52dd8170573d14",
    "headline": "UK bioethics body recommends extending human embryo research limit to 30 days",
    "consensus_summary": "The Nuffield Council on Bioethics has issued a formal recommendation to increase the legal limit for laboratory research on human embryos from 14 days to 30 days. The independent charity argues that this extension would allow scientists to study critical developmental stages, such as the formation of the nervous system and the onset of heart activity, which could provide significant insights into infertility, miscarriage, and congenital diseases. The proposal suggests that such research should be conducted on a case-by-case basis, noting that the current 14-day rule is an arbitrary boundary rather than a definitive moral threshold.",
@@ -49490,12 +49613,13 @@
   "2026-12-07T09:16:24.424628+00:00",
   "2026-12-07T15:14:46.126656+00:00",
   "2026-12-07T21:15:19.886703+00:00",
-  "2026-12-08T02:06:07.328074+00:00"
+  "2026-12-08T02:06:07.328074+00:00",
+  "2026-12-08T02:44:26.634127+00:00"
  ],
  "funnel": {
-  "items_read": 126032,
-  "events_scored": 339,
-  "above_bar": 28,
+  "items_read": 151592,
+  "events_scored": 341,
+  "above_bar": 29,
   "bar": 5.5
  }
 }
