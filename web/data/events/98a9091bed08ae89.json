@@ -1,19 +1,25 @@
 {
  "id": "98a9091bed08ae89",
- "headline": "U.S. Trade Deficit Spikes in October, Defying Trump\u2019s Goals",
- "consensus_summary": "America\u2019s trade deficit \u2014 a measure of the difference between what the United States imports and what it sells abroad \u2014 soared in October from the previous month, despite long-running efforts by the Trump administration to shrink that gap.",
- "summary_long": "America\u2019s trade deficit \u2014 a measure of the difference between what the United States imports and what it sells abroad \u2014 soared in October from the previous month, despite long-running efforts by the Trump administration to shrink that gap. The trade deficit in goods and services rose to $120.3 billion in October, a 15 percent increase from September. It was the largest monthly shortfall since President Trump imposed sweeping tariffs aimed at slowing the flow of imported goods.",
- "simple_summary": "America\u2019s trade deficit \u2014 a measure of the difference between what the United States imports and what it sells abroad \u2014 soared in October from the previous month, despite long-running efforts by the Trump administration to shrink that gap.",
- "sources_differ": null,
+ "headline": "U.S. Trade Deficit Reaches Record High Driven by Artificial Intelligence Infrastructure Imports",
+ "consensus_summary": "The U.S. trade deficit in goods and services increased significantly in October, driven by record imports of computers, semiconductors, and other capital goods necessary for the ongoing artificial intelligence infrastructure buildout. Despite tariffs and policy measures aimed at reducing the trade gap, imports outpaced exports\u2014particularly from East and Southeast Asian manufacturing hubs such as Taiwan\u2014causing the monthly shortfall to widen substantially.",
+ "summary_long": "The United States trade deficit in goods and services surged by 15 percent in October to $120.3 billion, marking the largest monthly shortfall since sweeping tariffs were implemented. While total exports also rose to a new record, they were vastly overshadowed by a 5.8 percent jump in imports, propelled largely by corporate investments in advanced computing hardware and artificial intelligence chips. Much of this hardware originates from East and Southeast Asia, with bilateral deficits expanding notably with tech-manufacturing centers like Taiwan rather than traditional trade partners. Economists note that this capital expenditure boom underscores how domestic demand for AI infrastructure is currently overriding federal efforts to constrain imports through trade restrictions.",
+ "simple_summary": "The United States bought a lot more goods from other countries than it sold abroad in October, making the trade gap bigger than ever. Companies imported record amounts of computer chips and tech equipment to build new artificial intelligence systems. Even though the government tried to use taxes on imports to shrink this gap, the heavy demand for new technology kept pushing imports up.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the failure of specific government tariff policies, while others focus primarily on the private sector's insatiable demand for artificial intelligence hardware."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Macroeconomics",
+  "AI & Technology"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -27,9 +33,12 @@
  ],
  "translated_from": null,
  "regions": [
-  "North America"
+  "Asia"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Trade"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -90,8 +99,8 @@
   {
    "at": "2026-12-08T14:14:25+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-08T14:14:25+00:00"

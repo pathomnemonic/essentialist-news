@@ -1,19 +1,27 @@
 {
  "id": "3980a0995e1d8f45",
- "headline": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
- "consensus_summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption , issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.",
- "summary_long": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption , issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it. Why it matters: The speed at which AI can solve math problems is forcing the government and tech industry to confront a new challenge: How to warn the public without fueling panic or helping adversaries. Driving the news: OpenAI and Anthropic said in a joint statement that researchers at the two companies independently discovered mathematical weaknesses in some of the encryption protecting the internet.",
- "simple_summary": "AI giants OpenAI and Anthropic and the Trump administration sought Saturday to ease fears about the security of the world's encryption , issuing coordinated statements after a week of alarming warnings and speculation about AI's ability to crack it.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "NSA Intervention and Voluntary Lab Freezes Halts AI Cryptography Research Amid Security Concerns",
+ "consensus_summary": "Major artificial intelligence laboratories, including Google, OpenAI, and Anthropic, have halted their cryptography research following private interventions by the U.S. National Security Agency. The discussions, which began months ago and culminated in coordinated public statements alongside a temporary crypto market sell-off, center on fears that advanced AI models could soon threaten standard internet encryption protocols.",
+ "summary_long": "Major artificial intelligence laboratories, including Google, OpenAI, and Anthropic, have frozen all internal cryptography research following private interventions by the U.S. National Security Agency. The behind-the-scenes engagement began months ago as intelligence officials grew concerned that upcoming frontier models might possess the capability to compromise standard internet encryption protocols. The issue burst into public view amid unverified rumors and panic that sparked a temporary multi-billion-dollar drop in cryptocurrency markets, prompting the labs and the Trump administration to issue coordinated statements attempting to calm public anxiety. Concurrently, the NSA is actively weighing new regulations that would require U.S. government-issued security clearances for advanced cryptography work done by private artificial intelligence firms, marking a significant pivot toward state oversight of foundational digital security research.",
+ "simple_summary": "Major AI companies like Google and OpenAI have stopped doing research on digital security codes because the U.S. government asked them to. Intelligence officials are worried that future AI programs might be smart enough to crack the codes that keep the internet safe.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets frame the episode primarily as an instance of AI hype and public overreaction, while others emphasize the concrete regulatory moves by the NSA."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 6.5,
+ "composite": 6.0,
  "pre_score": 5.2,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +35,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -86,8 +97,14 @@
   {
    "at": "2026-12-05T18:50:58+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 6.5,
+   "composite": 5.8
+  },
+  {
+   "at": "2026-12-08T19:41:04.874870+00:00",
+   "scale": 5.5,
+   "permanence": 6.5,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-05T18:50:58+00:00"
