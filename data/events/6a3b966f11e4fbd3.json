@@ -1,0 +1,94 @@
+{
+ "id": "6a3b966f11e4fbd3",
+ "headline": "Cloud Providers Detail Architectures for Scaling Autonomous AI Agents",
+ "consensus_summary": "Industry publications and cloud providers have highlighted operational patterns and infrastructure designs intended to scale autonomous artificial intelligence agents from single-item sandbox tests to large batch workloads. Technical guidance centers on containerizing agent command-line interfaces to run on managed batch-processing services, isolating faults per execution item, and managing model access securely through cloud infrastructure.",
+ "summary_long": "As organizations move from testing experimental artificial intelligence agents to deploying them in production environments, infrastructure engineering has focused on how to run multi-turn agentic workflows reliably at scale. Recent technical documentation and industry event coverage outline methods for wrapping existing agent command-line tools into standard containers. By combining managed batch job queues with container execution engines and secure cloud model endpoints, engineering teams can process thousands of independent work items concurrently. This architectural pattern isolates errors so that a failure in a single task does not corrupt an entire batch, while maintaining individual cost tracking and ledger-based idempotency to avoid redundant processing.",
+ "simple_summary": "Companies are figuring out how to run thousands of artificial intelligence helper tasks at the same time without crashing. By putting each task inside its own digital container, computer systems can keep errors separate and track how much each task costs.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets frame the annual cloud conference around groundbreaking artificial intelligence agent announcements, while others emphasize a lack of genuine enterprise disruption."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 5,
+ "news_source_count": 4,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "AWS Machine Learning Blog",
+  "InfoQ",
+  "InfoWorld",
+  "SiliconANGLE"
+ ],
+ "links": [
+  {
+   "source": "AWS Machine Learning Blog",
+   "url": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock",
+   "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights",
+   "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4257786/genuine-disruption-missing-from-aws-reinvent-2026.html",
+   "title": "Genuine disruption missing from AWS re:Invent 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4257019/aws-should-want-you-to-use-less-aws.html",
+   "title": "AWS should want you to use less AWS",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/07/amazon-reinvent-ai-security-thecubepod",
+   "title": "On theCUBE Pod: AWS goes all-in on AI agents as Nvidia faces mounting scrutiny",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-06T20:07:00+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-06T20:07:00+00:00"
+}

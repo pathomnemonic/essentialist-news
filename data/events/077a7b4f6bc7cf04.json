@@ -1,24 +1,19 @@
 {
  "id": "077a7b4f6bc7cf04",
- "headline": "TeamViewer discloses critical remote code execution vulnerability chain",
- "consensus_summary": "Remote access software provider TeamViewer has urged customers to immediately patch a maximum-severity vulnerability chain affecting its client software. The flaws could allow an attacker to achieve remote code execution on unpatched systems, though the company notes there is currently no indication of active exploitation in the wild. Patches have been released across all supported platforms, and users have been advised to update immediately or temporarily halt services.",
- "summary_long": "Remote access software provider TeamViewer has disclosed a critical vulnerability chain affecting its client software that could allow unauthorized remote code execution on unpatched systems. Multiple security outlets and the company itself have issued warnings urging enterprise customers and individual users to apply patches immediately. While fixed versions are available across all supported platforms and no active exploits have been reported yet, security observers emphasize the narrowing window between vulnerability disclosure and automated exploitation. Organizations relying on the software have been advised to enforce immediate updates or stop the service until patches can be verified.",
- "simple_summary": "A major security flaw was found in the TeamViewer program that people use to access computers from far away. Hackers could use this flaw to take control of unpatched computers over the internet. The company has made a fix and is telling everyone to update their software right away.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the race to patch before active exploits emerge, while others focus on the enterprise-wide risk of remote access tools."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Critical Vulnerability Chain in TeamViewer Clients",
+ "consensus_summary": "1.",
+ "summary_long": "1. Summary A vulnerability chain in TeamViewer clients could allow an attacker to execute code over a network. There is no indication that it has been exploited.",
+ "simple_summary": "1.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -76,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-07T11:35:17+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-07T11:35:17+00:00"
