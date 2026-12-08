@@ -1,0 +1,82 @@
+{
+ "id": "d23427f66282283e",
+ "headline": "TeamViewer urges customers to patch max severity RCE chain",
+ "consensus_summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+ "summary_long": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. Tracked as CVE-2026-125690, this maximum-severity vulnerability affects TeamViewer Remote, TeamViewer Tensor, and TeamViewer ONE, and unauthenticated threat actors can exploit it in low-complexity attacks that don't require user interaction. The company said there are no proof-of-concept exploits targeting this flaw and that it has no evidence it was exploited in the wild before it released security patches.",
+ "simple_summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 3.0,
+ "composite": 3.8,
+ "pre_score": 4.6,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
+ "domains": [
+  "Climate & Energy"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Network World",
+  "TechCrunch",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+   "title": "TeamViewer urges customers to patch max severity RCE chain",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+   "title": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4257759/teamviewers-critical-rce-flaw-could-give-attackers-the-keys-to-the-enterprise-2.html",
+   "title": "TeamViewer\u2019s critical RCE flaw could give attackers the keys to the enterprise",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices",
+   "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users\u2019 devices",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-07T12:21:42+00:00",
+   "scale": 4.5,
+   "permanence": 3.0,
+   "composite": 3.8
+  }
+ ],
+ "event_date": "2026-12-07T12:21:42+00:00"
+}

@@ -1,6 +1,6 @@
 {
  "lane": "ideas",
- "generated_at": "2026-12-08T13:51:57.889031+00:00",
+ "generated_at": "2026-12-08T18:49:58.509005+00:00",
  "items": [
   {
    "id": "ideas-9fdbd749058f",
@@ -23,30 +23,6 @@
      "source": "Astral Codex Ten",
      "url": "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
      "title": "How Could AI Kill All Humans?"
-    }
-   ]
-  },
-  {
-   "id": "ideas-e9d4642a1f7c",
-   "lane": "ideas",
-   "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-   "source": "Simon Willison",
-   "domain": "simonwillison.net",
-   "published_at": "2026-11-28T17:45:40+00:00",
-   "score": 7.0,
-   "permanence": 5.7,
-   "resonance": 4.428,
-   "hn_points": 476,
-   "reach_multiplier": 8.3,
-   "scored_by": "deterministic",
-   "why": "Broke out at 8 times its blog's usual reach, with 476 points on Hacker News",
-   "sources": [
-    {
-     "source": "Simon Willison",
-     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
-     "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
     }
    ]
   },
@@ -99,6 +75,30 @@
    ]
   },
   {
+   "id": "ideas-e9d4642a1f7c",
+   "lane": "ideas",
+   "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster design with Gemini 4 Neon Gemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt: Create an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design It took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search for references) Then: [IMAGE] The text here doesn't fit the pill, fix it And: [IMAGE 2], [IMAGE 3] Also these Here's the full transcript , exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view. The end result is pretty solid: AI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season . Whether or not you like the poster, the key thing about it is that everything is editable . You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually. It's not just SVG I have a well documented fondness for SVG generation, but it's not the only game in town. A model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent. One of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code. Building them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code. In comparison to image models Most AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and OpenAI's ChatGPT Images. These have become competent at editing existing images and preserving details, which means you can iterate on a design over multiple conversation turns without it devolving into a mess. They still have their limitations. They can produce weird glitches which become apparent when you zoom in on the details. They output text shapes directly from the model, which means you don't get the same guaranteed consistency that you would have with a real font-based typography system. They are also inherently flat . You can describe changes you want in text, or draw annotations on an image to describe what you want, but you can't take control of an individual element or layer and directly manipulate it to get exactly what you want. Update : There has been innovation here that I was unaware of when I wrote this article. Ideogram 4.0 for example claims \"bounding-box layout control\" through structured JSON prompting. Images created through generated code solve all of those problems. If you are generating photorealistic images then dedicated image models still have their place. For most of what I care about - explanatory diagrams, editable poster designs, UI components, visualizations, assets for games - code-driven images feel to me like a better bet. I thought Anthropic was at a disadvantage After Nano Banana and ChatGPT Images I thought Anthropic had a serious product gap on their hands. OpenAI and Google both had excellent image generation models as part of their product suites. They even had generative video models - Google still does with Veo and now Omni , OpenAI sunset Sora . The business world still runs on PowerPoint, so if you're selling an enterprise contract having a great image generation model seemed to me like it would be an expected feature for many customers. These days Claude can quite happily churn out visually compelling presentations and website designs, and Claude Design provides a full design system platform. All built around code-driven images! This feels like another variant of the bitter lesson : I was convinced a specialist image model was necessary to serve customers with design problems. It turns out the text-output LLMs just kept getting more capable until they could handle visual design by writing code. Tags: design , svg , ai , openai , generative-ai , llms , anthropic , claude , gemini , text-to-image , coding-agents",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "source": "Simon Willison",
+   "domain": "simonwillison.net",
+   "published_at": "2026-11-28T17:45:40+00:00",
+   "score": 6.0,
+   "permanence": 4.0,
+   "resonance": 4.509,
+   "hn_points": 476,
+   "reach_multiplier": 9.0,
+   "scored_by": "gemini",
+   "why": "Broke out at 9 times its blog's usual reach, with 476 points on Hacker News",
+   "sources": [
+    {
+     "source": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+     "title": "Code-driven AI illustrations are more useful than images from dedicated image models"
+    }
+   ]
+  },
+  {
    "id": "ideas-5d15c90743ae",
    "lane": "ideas",
    "headline": "Why is pop culture dying?",
@@ -119,6 +119,30 @@
      "source": "Works in Progress",
      "url": "https://worksinprogress.co/issue/why-is-pop-culture-dying",
      "title": "Why is pop culture dying?"
+    }
+   ]
+  },
+  {
+   "id": "ideas-076e31594d4c",
+   "lane": "ideas",
+   "headline": "Life has seven secrets but I can only remember one at a time",
+   "summary": "OR: putting the me in lobotomy",
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "source": "Experimental History",
+   "domain": "experimental-history.com",
+   "published_at": "2026-12-08T16:30:26+00:00",
+   "score": 5.6,
+   "permanence": 4.5,
+   "resonance": 3.638,
+   "hn_points": 37,
+   "reach_multiplier": 3.7,
+   "scored_by": "deterministic",
+   "why": "Broke out at 4 times its blog's usual reach, with 37 points on Hacker News",
+   "sources": [
+    {
+     "source": "Experimental History",
+     "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+     "title": "Life has seven secrets but I can only remember one at a time"
     }
    ]
   },
@@ -171,54 +195,6 @@
    ]
   },
   {
-   "id": "ideas-27baba1b165e",
-   "lane": "ideas",
-   "headline": "The coming age of sodium-ion batteries",
-   "summary": "A guest post by Alex Shoer",
-   "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
-   "source": "Noahpinion",
-   "domain": "noahpinion.blog",
-   "published_at": "2026-11-27T19:42:40+00:00",
-   "score": 5.2,
-   "permanence": 6.0,
-   "resonance": 1.946,
-   "hn_points": 3,
-   "reach_multiplier": null,
-   "scored_by": "gemini",
-   "why": "Discussed on Hacker News (3 points)",
-   "sources": [
-    {
-     "source": "Noahpinion",
-     "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
-     "title": "The coming age of sodium-ion batteries"
-    }
-   ]
-  },
-  {
-   "id": "ideas-15ef0d43a765",
-   "lane": "ideas",
-   "headline": "The \u201cProject Of Software\u201d Has Always Been Complete",
-   "summary": "...",
-   "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
-   "source": "Astral Codex Ten",
-   "domain": "astralcodexten.com",
-   "published_at": "2026-12-03T05:32:29+00:00",
-   "score": 4.9,
-   "permanence": 6.0,
-   "resonance": 1.609,
-   "hn_points": 2,
-   "reach_multiplier": null,
-   "scored_by": "gemini",
-   "why": "Discussed on Hacker News (2 points)",
-   "sources": [
-    {
-     "source": "Astral Codex Ten",
-     "url": "https://www.astralcodexten.com/p/the-project-of-software-has-always",
-     "title": "The \u201cProject Of Software\u201d Has Always Been Complete"
-    }
-   ]
-  },
-  {
    "id": "ideas-ebef99856e91",
    "lane": "ideas",
    "headline": "Underrated reasons to be thankful VI",
@@ -243,30 +219,6 @@
    ]
   },
   {
-   "id": "ideas-d1115ee4d0f3",
-   "lane": "ideas",
-   "headline": "Should women be kings?",
-   "summary": "The throne was built for men who rule by force. But women have led differently \u2013 and now we need them to meet today\u2019s crises - by Zachary H Garfield Read on Aeon",
-   "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-   "source": "Aeon",
-   "domain": "aeon.co",
-   "published_at": "2026-12-03T11:00:00+00:00",
-   "score": 4.6,
-   "permanence": 4.5,
-   "resonance": 2.398,
-   "hn_points": 5,
-   "reach_multiplier": 1.0,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (5 points)",
-   "sources": [
-    {
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
-     "title": "Should women be kings?"
-    }
-   ]
-  },
-  {
    "id": "ideas-6e541a5c39de",
    "lane": "ideas",
    "headline": "Pluralistic: New York vs auto-enshittification (25 Nov 2026)",
@@ -287,6 +239,54 @@
      "source": "Pluralistic",
      "url": "https://pluralistic.net/2026/11/25/empire-state-strikes-back",
      "title": "Pluralistic: New York vs auto-enshittification (25 Nov 2026)"
+    }
+   ]
+  },
+  {
+   "id": "ideas-d1115ee4d0f3",
+   "lane": "ideas",
+   "headline": "Should women be kings?",
+   "summary": "The throne was built for men who rule by force. But women have led differently \u2013 and now we need them to meet today\u2019s crises - by Zachary H Garfield Read on Aeon",
+   "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+   "source": "Aeon",
+   "domain": "aeon.co",
+   "published_at": "2026-12-03T11:00:00+00:00",
+   "score": 4.3,
+   "permanence": 4.0,
+   "resonance": 2.398,
+   "hn_points": 5,
+   "reach_multiplier": 1.0,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (5 points)",
+   "sources": [
+    {
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well",
+     "title": "Should women be kings?"
+    }
+   ]
+  },
+  {
+   "id": "ideas-27baba1b165e",
+   "lane": "ideas",
+   "headline": "The coming age of sodium-ion batteries",
+   "summary": "A guest post by Alex Shoer",
+   "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
+   "source": "Noahpinion",
+   "domain": "noahpinion.blog",
+   "published_at": "2026-11-27T19:42:40+00:00",
+   "score": 4.0,
+   "permanence": 4.0,
+   "resonance": 1.946,
+   "hn_points": 3,
+   "reach_multiplier": null,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (3 points)",
+   "sources": [
+    {
+     "source": "Noahpinion",
+     "url": "https://www.noahpinion.blog/p/the-coming-age-of-sodium-ion-batteries",
+     "title": "The coming age of sodium-ion batteries"
     }
    ]
   }
