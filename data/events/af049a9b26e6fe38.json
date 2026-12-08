@@ -1,0 +1,87 @@
+{
+ "id": "af049a9b26e6fe38",
+ "headline": "DoorDash data breach exposes personal information of over 273 million users",
+ "consensus_summary": "A cyberattack on food delivery platform DoorDash has compromised the personal data of more than 273 million individuals, leaking names, phone numbers, email addresses, and physical delivery locations. Security notification service Have I Been Pwned verified the compromised records, noting that the scale of the exposed database exceeds the company's active user count by encompassing historical records. DoorDash stated that hackers utilized AI tools to exploit an unspecified vulnerability, though financial details and credit card numbers remain unaffected.",
+ "summary_long": "A significant data breach at food delivery platform DoorDash has exposed the personal records of over 273 million users, according to multiple security researchers and notification services. The leaked dataset includes names, telephone numbers, email addresses, and physical delivery locations, presenting notable privacy and security risks for affected individuals. Because the volume of leaked records exceeds DoorDash's current active user base, historical accounts from past years are heavily represented in the stolen data. While the company reported that hackers employed AI tools to exploit an unspecified vulnerability, officials confirmed that unauthorized access has been blocked, systems have been patched, and financial payment information was not compromised. This incident marks the second major data security failure for DoorDash, following a 2019 breach that affected approximately five million records.",
+ "simple_summary": "Hackers stole personal information belonging to over 273 million DoorDash users. The stolen data includes names, email addresses, phone numbers, and home addresses where food was delivered. DoorDash says it has fixed the security hole, but no credit card information was taken.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Outlets report slightly varying total figures for the compromised accounts, ranging between 273 million and 274 million."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 4.8,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Engadget",
+  "TechCrunch",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people",
+   "title": "Last week's DoorDash data breach reportedly impacted more than 273 million people",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses",
+   "title": "DoorDash data breach leaks over 273M users\u2019 addresses",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+   "title": "DoorDash data haul tops 273M email addresses",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses",
+   "title": "DoorDash hack allegedly exposed 274 million email addresses",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.engadget.com/2338477/last-weeks-doordash-data-breach-reportedly-impacted-more-than-273-million-people",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-07T14:33:53+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-07T14:33:53+00:00"
+}
