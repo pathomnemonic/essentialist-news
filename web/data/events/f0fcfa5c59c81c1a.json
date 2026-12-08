@@ -1,21 +1,25 @@
 {
  "id": "f0fcfa5c59c81c1a",
- "headline": "Sweeping permitting overhaul passes Senate, on to House",
- "consensus_summary": "From left, Sens.",
- "summary_long": "From left, Sens. Mike Lee, R-Utah., Shelley Moore Capito, R-W.Va., Martin Heinrich, D-N.M., and Sheldon Whitehouse, D-R.I., hold a news conference on the measure in the Capitol on Sept. 30.",
- "simple_summary": "From left, Sens.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 4.5,
- "composite": 4.8,
- "pre_score": 4.6,
- "score_flags": [
-  "plateau_reranked"
+ "headline": "US Senate Passes Major Bipartisan Bill to Speed Energy Infrastructure Approvals",
+ "consensus_summary": "The United States Senate voted 62 to 33 to pass a sweeping bipartisan permitting reform bill designed to accelerate approval processes for major energy and infrastructure projects. The legislation would amend key environmental review frameworks under laws such as the National Environmental Policy Act and the Clean Water Act to shorten review timelines for power lines, renewable energy installations, mining, and oil and gas drilling. Supported by energy trade associations and a coalition of centrist lawmakers, the measure overcame objections from progressive senators, several Native American tribes, and major environmental organizations who warned that it weakens conservation safeguards. The bill now heads to the House of Representatives for consideration.",
+ "summary_long": "In a 62-to-33 vote, the US Senate approved the Bipartisan American Affordability and Jobs Act, a comprehensive overhaul of federal environmental review and permitting rules. The bill addresses long-standing bottlenecks in domestic infrastructure by streamlining approvals under statutes including the National Environmental Policy Act, the Clean Water Act, and the Endangered Species Act. It expands the Federal Energy Regulatory Commission's oversight over interstate electricity transmission lines and offers project sponsors legal protections against abrupt permit revocations. Backed by both fossil fuel and clean energy industry associations, the compromise prompted significant dissent within the Senate's Democratic caucus, with 31 Democrats voting against it alongside two Republicans. Critics, including prominent environmental advocacy groups and tribal organizations, argued that the measure curtails public oversight, bypasses tribal sovereignty, and grants excessive concessions to oil and gas development. Despite attempts to attach floor amendments addressing data center power costs and tribal protections, procedural impasses left the text unchanged before passage. The legislation faces its next test in the House of Representatives, where leadership has signaled support but floor timing remains uncertain.",
+ "simple_summary": "The United States Senate voted to make it faster and easier to build big energy projects, like power lines, solar farms, and oil wells. The new rules would cut down the time spent on environmental reviews. While many lawmakers and energy companies support the change, some environmental and tribal groups worry it will harm nature and weaken community protections.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Energy transition outlets emphasized the bill's boost to solar and wind transmission alongside clashes over tribal rights, whereas political reporting focused primarily on procedural negotiations and House vote prospects."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -28,8 +32,14 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Fossil Fuels",
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -72,15 +82,9 @@
  "score_history": [
   {
    "at": "2026-11-19T22:27:55+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
-  },
-  {
-   "at": "2026-12-08T19:41:04.874870+00:00",
    "scale": 5.0,
-   "permanence": 4.5,
-   "composite": 4.8
+   "permanence": 3.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-11-19T22:27:55+00:00"

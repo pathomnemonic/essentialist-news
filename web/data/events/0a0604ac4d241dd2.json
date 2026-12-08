@@ -1,0 +1,78 @@
+{
+ "id": "0a0604ac4d241dd2",
+ "headline": "Ethereum Foundation warns of security vulnerability in Tornado Cash",
+ "consensus_summary": "The Ethereum Foundation has issued a security advisory regarding the BN254 cryptographic curve used by the Tornado Cash privacy protocol, warning that the implementation is vulnerable to forged proofs. This technical flaw could potentially allow malicious actors to bypass the protocol's privacy protections or facilitate fraudulent transactions. Following the disclosure, the platform has experienced significant capital outflows, with users withdrawing millions of dollars in assets.",
+ "summary_long": "The Ethereum Foundation has identified a critical security vulnerability involving the BN254 cryptographic curve within the Tornado Cash protocol. The flaw, which relates to how the protocol handles cryptographic proofs, could allow an attacker to generate fraudulent proofs, potentially enabling unauthorized withdrawals or the manipulation of the mixer's state. While the Foundation emphasizes that standard Ethereum wallets remain unaffected, the warning has triggered a substantial reaction from the user base. Chainalysis reports that the protocol is currently seeing its largest sustained capital outflows since it was sanctioned by the U.S. Treasury in 2022. Despite these withdrawals, approximately $400 million in assets remains locked within the protocol's smart contracts, highlighting the ongoing tension between the platform's decentralized nature and the risks posed by its underlying cryptographic architecture.",
+ "simple_summary": "The Ethereum Foundation found a security flaw in a tool called Tornado Cash that helps people keep their digital money transactions private. This flaw could let hackers trick the system and steal money. Because of this warning, many people are moving their money out of the system to keep it safe.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Outlets provide varying estimates for the total value of assets remaining in the protocol, with some citing $400 million while others focus on the $44 million outflow figure."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "CoinDesk",
+  "Cointelegraph",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+   "title": "Tornado Cash bleeds $44M after Ethereum\u2019s cryptography warning",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+   "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+   "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-07T16:15:00+00:00",
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
+  }
+ ],
+ "event_date": "2026-12-07T16:15:00+00:00"
+}
