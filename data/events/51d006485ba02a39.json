@@ -1,18 +1,18 @@
 {
  "id": "51d006485ba02a39",
- "headline": "Anthropic AI releases theoretical breakthrough challenging post-quantum lattice-based encryption",
- "consensus_summary": "AI company Anthropic has published a mathematical research paper detailing a theoretical attack against lattice-based encryption, a cryptographic method previously believed to be immune to quantum computing. Independent experts and the company have confirmed the exploit is entirely theoretical and impractical for real-world use, requiring a massive quantum computer with more qubits than atoms in the observable universe. The discovery does not impact current internet security protocols like RSA, and simple modifications can safeguard the affected cryptographic schemes.",
- "summary_long": "AI company Anthropic has published a mathematical research paper detailing a theoretical attack against lattice-based encryption, a cryptographic method previously believed to be immune to quantum computing. Independent experts and the company have confirmed the exploit is entirely theoretical and impractical for real-world use, requiring a massive quantum computer with more qubits than atoms in the observable universe. The discovery does not impact current internet security protocols like RSA, and simple modifications can safeguard the affected cryptographic schemes. The findings emerged following widespread speculation and a workshop at MIT, prompting cryptographers to recommend agile systems and cryptographic diversity. While some experts view the work as a positive stress-test of cryptographic foundations, others warn that rapid advancements in AI mathematics could introduce ongoing volatility to the field of security.",
- "simple_summary": "An AI company named Anthropic found a theoretical math trick that could break a very strong type of computer code. Experts say you do not need to worry because the trick cannot actually be used in real life. Your online data and banking information remain completely safe.",
+ "headline": "Anthropic AI releases theoretical attack on post-quantum lattice-based encryption",
+ "consensus_summary": "AI company Anthropic has published mathematical research detailing a theoretical attack method against lattice-based encryption, a cryptographic standard previously considered safe against quantum computing. Independent experts and the company emphasize that the findings pose no immediate practical risk to modern security systems, as the attack would require a quantum computer with more qubits than there are atoms in the observable universe. The discovery has nonetheless prompted cryptographic researchers to reevaluate post-quantum security assumptions and advocate for agile, hybrid encryption standards.",
+ "summary_long": "Anthropic researchers have developed a theoretical attack strategy targeting lattice-based cryptography, a mathematical framework widely viewed as essential for protecting data against future quantum computers. Following days of industry speculation, the company released papers detailing the breakthrough, which challenges long-held assumptions about the security of multi-dimensional lattice structures. However, independent cryptographers and the company itself stress that the findings are entirely theoretical and have no practical consequences for current infrastructure. Executing the attack would require an unimaginably large quantum computer possessing at least 21,000 qubits, rendering it unfeasible with any foreseeable technology. While standard internet protocols like RSA are unaffected and minor adjustments can harden lattice methods against the vulnerability, the discovery has highlighted the accelerating role of artificial intelligence in mathematical research and sparked calls from researchers for greater cryptographic agility.",
+ "simple_summary": "An artificial intelligence company has found a theoretical math trick that could break a very strong type of computer security code. Experts say there is no danger right now because the trick would need a super-powerful computer that is bigger than the whole universe to actually work. Even though people cannot use it in real life, computer scientists are paying attention because it helps them make future security codes even stronger.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets framed the development as a dramatic breakthrough that challenged cryptography, while others emphasized that the threat is entirely theoretical."
+   "text": "Some outlets framed the news around the initial internet rumors of broken encryption, while others emphasized the theoretical nature and robustness of modern cryptography."
   }
  ],
  "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.9,
  "score_flags": [],
  "summary_kind": "llm",
@@ -87,8 +87,8 @@
   {
    "at": "2026-11-30T20:10:35+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-11-30T20:10:35+00:00"
