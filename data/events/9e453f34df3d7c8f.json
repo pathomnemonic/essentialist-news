@@ -1,0 +1,87 @@
+{
+ "id": "9e453f34df3d7c8f",
+ "headline": "Linux Kernel 7.4 Scheduled for Release with Expanded Architecture Support and Full Rust Transition for Android Binder",
+ "consensus_summary": "The Linux kernel development cycle has reached its sixth release candidate for version 7.4, keeping the software on track for a public release around December 20. The upcoming version introduces initial support for Apple M4 and A18 Pro chips, alongside Google Tensor 5 support and new AMD graphics features. Significantly, the release completely removes Google's legacy C implementation of the Android Binder inter-process communication driver, replacing it entirely with the stable Rust alternative across billions of potential devices.",
+ "summary_long": "The Linux kernel development cycle has reached its sixth release candidate for version 7.4, keeping the software on track for a public release around December 20. The upcoming version introduces initial support for Apple M4 and A18 Pro chips, alongside Google Tensor 5 support and new AMD graphics features. Significantly, the release completely removes Google's legacy C implementation of the Android Binder inter-process communication driver, replacing it entirely with the stable Rust alternative across billions of potential devices. This transition marks a major milestone for systems programming, as a core C-based component is fully supplanted by a memory-safe Rust equivalent. While maintainer Linus Torvalds noted that the current release candidate remains larger than historical averages due to ongoing driver and networking inclusions, he anticipates a standard holiday slowdown for subsequent development cycles.",
+ "simple_summary": "The main software that runs many computers and phones, called Linux, is preparing a new update for December. This update adds basic support for newer computer chips made by Apple and Google. It also completely switches a major part of the Android system from the C programming language to a newer, safer language called Rust.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focus broadly on the routine kernel release schedule and holiday timing, while others highlight specific hardware fixes and programming language milestones."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Android Authority",
+  "Tom's Hardware",
+  "XDA Developers",
+  "ZDNet"
+ ],
+ "links": [
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4",
+   "title": "Linus Torvalds plans to deliver Linux 7.4 for Christmas \u2013 with one request",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-pixel-december-update-wi-fi-fix-3743788",
+   "title": "Poll: Has Google\u2019s December Pixel update fixed your Wi-Fi issues?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
+   "title": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "XDA Developers",
+   "url": "https://www.xda-developers.com/linus-torvalds-had-a-problem-with-the-dell-xps-13s-wi-fi-on-linux-so-he-fixed-it-with-one-line",
+   "title": "Linus Torvalds had a problem with the Dell XPS 13's Wi-Fi on Linux, so he fixed it with one line",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/linux/linus-torvalds-on-linux-kernel-7-4",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-08T05:16:08+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-08T05:16:08+00:00"
+}
