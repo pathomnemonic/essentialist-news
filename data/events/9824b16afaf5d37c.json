@@ -14,19 +14,21 @@
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 6.8,
- "score_flags": [],
+ "score_flags": [
+  "median_of_3_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Policy & Law"
  ],
- "source_count": 13,
- "outlet_count": 13,
+ "source_count": 27,
+ "outlet_count": 27,
  "lineage_count": 13,
  "news_source_count": 13,
  "news_lineage_count": 13,
  "analysis_sources": [],
- "item_count": 13,
+ "item_count": 28,
  "languages": [
   "en",
   "pt"
@@ -37,21 +39,56 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "20minutos",
   "ABC News Australia",
+  "BBC Mundo",
   "BBC World",
   "CBC Top Stories",
   "Cyprus Mail",
+  "Der Standard",
+  "Deutsche Welle (Espa\u00f1ol)",
+  "Die Welt",
+  "El Heraldo",
+  "El Pa\u00eds",
   "France 24",
+  "Frankfurter Allgemeine",
+  "La Vanguardia",
+  "ORF",
   "Observador",
   "RNZ",
+  "RTP Not\u00edcias",
   "RT\u00c9 News",
   "South China Morning Post",
+  "S\u00fcddeutsche Zeitung",
   "The Hindu (International)",
   "The Korea Times",
   "The Punch",
-  "Times of Malta"
+  "Times of Malta",
+  "ZDF heute",
+  "tagesschau"
  ],
  "links": [
+  {
+   "source": "ORF",
+   "url": "https://orf.at/stories/3450570",
+   "title": "Prinzessin Dianas \u201eRevenge Dress\u201c f\u00fcr 5,8 Mio. Dollar versteigert",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ZDF heute",
+   "url": "https://www.zdfheute.de/video/panorama-diana-rachekleid-versteigerung-video-100.html",
+   "title": "Prinzessin Dianas \"Rachekleid\" erzielt Rekordpreis",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/ausland/amerika/diana-rachekleid-versteigerung-100.html",
+   "title": "Kleid von Prinzessin Diana f\u00fcr 7,2 Millionen Dollar versteigert",
+   "tier": 1,
+   "kind": "news"
+  },
   {
    "source": "RNZ",
    "url": "https://www.rnz.co.nz/life/lifestyle/style/princess-diana-s-revenge-dress-sold-at-auction-for-a-staggering-usd13-2-million",
@@ -64,6 +101,48 @@
    "url": "https://www.rte.ie/news/2026/1209/1602364-diana-dress-auction",
    "title": "Diana's 'revenge dress' sold at auction for $5.8m",
    "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "RTP Not\u00edcias",
+   "url": "https://www.rtp.pt/noticias/mundo/vestido-da-vinganca-de-princesa-diana-vendido-por-7-2-milhoes-de-dolares_n1784359",
+   "title": "\"Vestido da Vingan\u00e7a\" de princesa Diana vendido por 7,2 milh\u00f5es de d\u00f3lares",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/kultur/article6b198c71af5121f08bbf034e/kurzes-minikleid-dianas-legendaeres-rachekleid-fuer-5-8-millionen-dollar-versteigert.html",
+   "title": "Dianas legend\u00e4res \u201eRachekleid\u201c f\u00fcr 5,8 Millionen Dollar versteigert",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/kultur/video6b19abbf97dbfc886198d8ae/in-millionenhoehe-dianas-rachekleid-in-new-york-versteigert.html",
+   "title": "Dianas \u201eRachekleid\u201c in New York versteigert",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/gesellschaft/prinzessin-dianas-rachekleid-fuer-7-2-millionen-dollar-versteigert-201761253.html",
+   "title": "Sotheby\u2019s: Prinzessin Dianas \u201eRachekleid\u201c f\u00fcr 7,2 Millionen Dollar versteigert",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "S\u00fcddeutsche Zeitung",
+   "url": "https://www.sueddeutsche.de/panorama/diana-charles-camilla-paris-ehe-london-scheidung-li.3593314",
+   "title": "Britisches K\u00f6nigshaus: Dianas \u201eRachekleid\u201c f\u00fcr 7,2 Millionen Dollar versteigert",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000353246/das-kleid-mit-dem-lady-di-charles-die-show-stahl-wird-versteigert",
+   "title": "Dianas \"Revenge Dress\" brachte bei Auktion Rekordsumme von 7,2 Millionen US-Dollar",
+   "tier": 2,
    "kind": "news"
   },
   {
@@ -137,9 +216,51 @@
    "kind": "news"
   },
   {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/gente/2026-12-09/el-iconico-vestido-de-la-venganza-de-diana-de-gales-se-subasta-por-un-precio-record-de-53-millones-de-euros.html",
+   "title": "El ic\u00f3nico vestido de la venganza de Diana de Gales se subasta por un precio r\u00e9cord de 5,3 millones de euros",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/gente/20261209/11703869/desorbitado-precio-record-alcanzado-vestido-venganza-princesa-diana.html",
+   "title": "El desorbitado precio r\u00e9cord que ha alcanzado el vestido de la venganza de la princesa Diana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/sociedad/2026/12/09/el-vestido-de-la-venganza-de-la-princesa-diana-se-subasto-por-58-millones-de-dolares",
+   "title": "El \u201cvestido de la venganza\u201d de la princesa Diana se subast\u00f3 por 5,8 millones de d\u00f3lares",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/c624l137qypo?at_medium=RSS&at_campaign=rss",
+   "title": "El \"vestido de la venganza\": por qu\u00e9 se llama as\u00ed la ic\u00f3nica prenda que luci\u00f3 la princesa Diana de Gales y que se subast\u00f3 por US$5,8 millones",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/vestido-de-la-princesa-diana-se-vende-en-subasta-por-usd-7-2-millones/a-80184681?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Vestido de la princesa Diana se vende en subasta por USD 7,2 millones",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction",
    "title": "Princess Diana\u2019s iconic \u2018revenge dress\u2019 sells for US$7.2 million at auction",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/theluxonomist/subastas/famoso-vestido-venganza-lady-di-bate-records-se-subasta-por-7-2-millones-dolares_7071019_0.html",
+   "title": "El famoso 'vestido de la venganza' de Lady Di bate r\u00e9cords tras subastarse por esta millonaria cantidad",
    "tier": 3,
    "kind": "news"
   }
@@ -154,5 +275,9 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-09T12:52:11+00:00"
+ "event_date": "2026-12-09T12:52:11+00:00",
+ "merged_event_ids": [
+  "3e75b5a342c09abd",
+  "ca6c037f8ddf572d"
+ ]
 }

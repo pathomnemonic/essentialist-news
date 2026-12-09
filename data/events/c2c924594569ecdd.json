@@ -10,11 +10,13 @@
    "text": "EUobserver emphasizes the potential fragility of the centrist coalition given the broader rightward shift in European politics, whereas German outlets focus more on the procedural milestone of the third term."
   }
  ],
- "scale": 5.0,
+ "scale": 6.0,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.5,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -77,6 +79,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-09T23:47:34.093413+00:00",
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-09T06:01:00+00:00"

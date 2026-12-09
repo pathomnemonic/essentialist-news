@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize the direct competition with Tesla's driver-assistance software, while others focus on the robotaxi partnership with Uber."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.5,
+ "permanence": 4.0,
+ "composite": 4.2,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -103,6 +105,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-09T23:47:34.093413+00:00",
+   "scale": 4.5,
+   "permanence": 4.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-09T14:00:00+00:00"

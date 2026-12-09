@@ -1,20 +1,23 @@
 {
  "id": "52eeb2d6b098a79a",
  "headline": "Tech Giants and NSA Urge Accelerated Migration to Post-Quantum Cryptography Following AI Discoveries",
- "consensus_summary": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, joined the U.S. National Security Agency in calling for an immediate acceleration in adopting NIST's post-quantum cryptography standards. The joint push follows private disclosures from frontier artificial intelligence companies regarding new mathematical discoveries that pose risks to existing cryptographic systems.",
- "summary_long": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, have joined the U.S. National Security Agency in urging organizations to immediately accelerate their transition to National Institute of Standards and Technology post-quantum cryptography standards. The coordinated warnings were prompted by private briefings in which frontier artificial intelligence companies disclosed new discoveries that threaten existing cryptographic frameworks. While security researchers note that underlying lattice problems remain secure against currently feasible attacks\u2014and Cloudflare subsequently moved its internal post-quantum deployment target from 2029 to 2027\u2014the revelations have compressed timelines for securing digital infrastructure against future decryption threats.",
- "simple_summary": "Major tech companies and the US government are warning organizations to update their computer security codes right away. Artificial intelligence companies discovered new ways that could eventually let future computers break current security systems. Because of this, tech firms are speeding up their plans to switch to safer, post-quantum cryptography standards.",
+ "consensus_summary": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, have joined the U.S. National Security Agency in issuing a joint call for organizations to immediately accelerate their transition to NIST post-quantum cryptography standards. The urgent advisory follows private disclosures from frontier artificial intelligence companies regarding new discoveries that threaten existing cryptographic systems.",
+ "summary_long": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, joined the U.S. National Security Agency in issuing a joint call for organizations to immediately accelerate their transition to NIST post-quantum cryptography standards. The urgent advisory followed private disclosures from frontier artificial intelligence companies regarding new discoveries that threaten existing cryptographic systems. While subsequent technical analyses clarified that the fundamental mathematical lattice problems underpinning post-quantum cryptography remain secure against currently feasible attacks, the accelerated pace of AI-driven security research has prompted infrastructure providers like Cloudflare to advance their migration timelines to protect digital communications against future vulnerabilities.",
+ "simple_summary": "Major tech companies and the U.S. government are telling organizations to upgrade their online security right away. Artificial intelligence research has raised new concerns about current encryption methods, prompting companies to speed up their plans for tougher security standards.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Some technical blogs emphasize that current lattice-based encryption remains mathematically secure, while security agencies and news outlets stress immediate operational risks."
+   "type": "framing",
+   "text": "Some outlets emphasize urgent security threats from AI discoveries, while others highlight technical analyses showing current cryptographic math remains secure."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.5,
+ "permanence": 3.0,
+ "composite": 4.8,
  "pre_score": 5.9,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap",
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -128,9 +131,15 @@
  "score_history": [
   {
    "at": "2026-12-01T01:04:14+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 6.5,
+   "permanence": 3.0,
+   "composite": 4.8
+  },
+  {
+   "at": "2026-12-09T23:47:34.093413+00:00",
+   "scale": 6.5,
+   "permanence": 3.0,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-01T01:04:14+00:00"
