@@ -1,0 +1,105 @@
+{
+ "id": "94193286d7bee364",
+ "headline": "Critical Zero-Day Vulnerability in Microsoft IIS Under Active Exploitation",
+ "consensus_summary": "Security researchers and Microsoft have identified and patched a critical zero-day remote code execution vulnerability, designated as NemesIIS, affecting Microsoft Internet Information Services and ASP.NET. The flaw allows unauthenticated attackers to execute arbitrary code via single HTTP requests, and widespread active exploitation has been observed globally shortly after disclosure.",
+ "summary_long": "Microsoft has released emergency patches addressing a severe zero-day vulnerability known as NemesIIS within its Internet Information Services and ASP.NET framework. The flaw enables remote attackers to compromise enterprise applications running on Windows servers using a single unauthenticated HTTP request, bypassing traditional authentication layers. Security firms and incident responders detected active exploitation in the wild within hours of the public disclosure, prompting urgent advisories for system administrators to apply updates immediately to prevent widespread corporate network breaches.",
+ "simple_summary": "A major security flaw has been found in Microsoft's web server software that lets hackers break into computers easily. Companies around the world are rushing to install software updates to protect their networks from active attacks.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 5.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 6,
+ "outlet_count": 6,
+ "lineage_count": 7,
+ "news_source_count": 6,
+ "news_lineage_count": 7,
+ "analysis_sources": [],
+ "item_count": 7,
+ "languages": [
+  "de",
+  "en",
+  "ru"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Dark Reading",
+  "Habr",
+  "The Record",
+  "The Register",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/NemesIIS-und-iis2bleed-Admins-muessen-Microsoft-IIS-patchen-11554135.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "\u201eNemesIIS\u201c und \u201eiis2bleed\u201c: Admins m\u00fcssen Microsoft IIS patchen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks",
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Record",
+   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+   "title": "Defenders warn of \u2018NemesIIS\u2019 as Microsoft breaks another Patch Tuesday record",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Habr",
+   "url": "https://habr.com/ru/companies/F6/articles/1118048",
+   "title": "F6 \u0444\u0438\u043a\u0441\u0438\u0440\u0443\u0435\u0442 \u044d\u043a\u0441\u043f\u043b\u0443\u0430\u0442\u0430\u0446\u0438\u044e \u043a\u0440\u0438\u0442\u0438\u0447\u0435\u0441\u043a\u043e\u0439 \u0443\u044f\u0437\u0432\u0438\u043c\u043e\u0441\u0442\u0438 NemesIIS \u0432 Microsoft IIS \u0438 \u0410SP.NET \u0432 \u0430\u0442\u0430\u043a\u0430\u0445 \u043d\u0430 \u0440\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u0438\u0435 \u043a\u043e\u043c\u043f\u0430\u043d\u0438\u0438",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-08T22:35:06+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-08T22:35:06+00:00"
+}

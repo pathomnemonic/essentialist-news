@@ -1,25 +1,25 @@
 {
  "id": "f0fcfa5c59c81c1a",
- "headline": "US Senate Passes Bipartisan Energy Permitting Reform Bill",
- "consensus_summary": "The U.S. Senate passed a bipartisan permitting reform bill in a 62-33 vote, aiming to accelerate federal approvals for both renewable energy installations and fossil fuel infrastructure. The legislation simplifies environmental, historic, and wildlife reviews to speed up construction of interstate power lines, solar and wind farms, mining, and oil drilling projects. Having cleared the Senate, the measure now moves to the House of Representatives, where its progress depends on overcoming opposition from progressive lawmakers, environmental organizations, and tribal rights advocates.",
- "summary_long": "The U.S. Senate approved the Bipartisan American Affordability and Jobs Act by a vote of 62-33, marking a significant step in a multi-year effort to reform federal permitting for energy infrastructure. The legislation modifies review processes under major laws including the National Environmental Policy Act and the Clean Water Act, aiming to reduce delays for high-voltage electricity transmission lines, wind and solar farms, mining, and oil and gas projects. Supporters, including broad industry coalitions and the White House, argue that existing regulations stall essential grid modernizations and energy developments. Opponents\u2014comprising progressive Democrats, major environmental groups, and Native American tribal representatives\u2014argue that the bill weakens environmental safeguards and undermines tribal sovereignty. The measure passed after a stalemate over proposed amendments, and it now faces an uncertain timeline in the House of Representatives before the current legislative session ends.",
- "simple_summary": "The U.S. Senate voted to pass a bill that makes it faster to get government permission to build power grids, solar panels, wind turbines, and oil wells. Proponents say the changes will build needed energy infrastructure faster, while critics worry it removes key environmental protections. The bill still needs to be passed by the House of Representatives to become law.",
+ "headline": "US Senate passes bipartisan energy permitting reform bill",
+ "consensus_summary": "The United States Senate approved a bipartisan bill in a 62\u201333 vote to overhaul federal permitting rules for both clean energy and fossil fuel infrastructure. The legislation modifies review standards under major environmental and historic preservation statutes to accelerate construction of high-voltage transmission lines, renewable generation, mining, and oil drilling. The measure now moves to the House of Representatives, where it faces a vote after the Thanksgiving recess amid pushback from progressive Democrats, environmental organizations, and tribal groups.",
+ "summary_long": "In a 62\u201333 vote, the United States Senate passed a sprawling bipartisan energy permitting overhaul backed by a coalition of Republicans and moderate Democrats. The measure rewrites federal procedures under several benchmark statutes\u2014including the National Environmental Policy Act, Clean Water Act, and Endangered Species Act\u2014to shorten legal challenges and speed approvals for electric transmission, solar, wind, mining, and oil and gas projects. The bill also grants the Federal Energy Regulatory Commission expanded authority over interstate transmission lines and creates consumer protections intended to shield utility ratepayers from the grid costs of large artificial intelligence data centers. While endorsed by major energy and business trade groups, the bill faces strong objections from tribal nations, leading environmental groups, and progressive lawmakers who argue it weakens environmental safeguards and sidelines local communities. Its fate now depends on the House of Representatives, where leadership has voiced support but floor attendance and party divisions pose potential hurdles.",
+ "simple_summary": "The United States Senate voted to pass a new law that makes it faster and easier to build big energy projects, like power lines, solar farms, and oil wells. The bill still needs to be approved by the House of Representatives and signed by the president before it actually becomes law. While many energy companies support the changes, several environmental and tribal groups worry the plan cuts out important nature protections.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Energy industry sources emphasize the legislation's potential to unblock renewable energy projects, whereas broader news coverage highlights that the bill equally accelerates fossil fuel and mining projects."
+   "text": "PV Tech focuses almost exclusively on how the legislation unlocks solar power capacity, whereas Canary Media and Roll Call frame the bill around contentious compromises between fossil fuel drilling and clean transmission."
   }
  ],
- "scale": 5.5,
- "permanence": 4.0,
- "composite": 4.8,
+ "scale": 4.0,
+ "permanence": 3.0,
+ "composite": 3.5,
  "pre_score": 4.6,
  "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Policy & Law",
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -32,7 +32,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
   "Fossil Fuels",
   "Legislation",
@@ -46,6 +48,13 @@
   "Roll Call"
  ],
  "links": [
+  {
+   "source": "Canary Media",
+   "url": "https://www.canarymedia.com/articles/clean-energy/senate-oks-permitting-bill-that-would-boost-clean-and-dirty-energy",
+   "title": "Senate OKs permitting bill that would boost clean and dirty energy",
+   "tier": 3,
+   "kind": "news"
+  },
   {
    "source": "Roll Call",
    "url": "https://rollcall.com/2026/11/19/sweeping-permitting-overhaul-passes-senate-on-to-house",
@@ -62,13 +71,6 @@
   },
   {
    "source": "Canary Media",
-   "url": "https://www.canarymedia.com/articles/clean-energy/senate-oks-permitting-bill-that-would-boost-clean-and-dirty-energy",
-   "title": "Senate OKs permitting bill that would boost clean and dirty energy",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Canary Media",
    "url": "https://www.canarymedia.com/articles/land-use/tribal-rights-energy-permitting-debate",
    "title": "Why tribal rights have become key to the energy permitting debate",
    "tier": 3,
@@ -80,9 +82,9 @@
  "score_history": [
   {
    "at": "2026-11-19T22:27:55+00:00",
-   "scale": 5.5,
-   "permanence": 4.0,
-   "composite": 4.8
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-11-19T22:27:55+00:00"
