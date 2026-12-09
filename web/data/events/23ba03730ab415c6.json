@@ -1,19 +1,24 @@
 {
  "id": "23ba03730ab415c6",
- "headline": "Valve cancels February 2027 Steam Next Fest because it can't handle the number of game and demo submissions, but stops short of mentioning AI slop",
- "consensus_summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled.",
- "summary_long": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled. Next Fests are events where game developers release demos to promote their upcoming games and solicit player feedback. Valve noted the challenges it's currently facing that prevent it from moving forward with the February Next Fest.",
- "simple_summary": "Valve has announced that Steam Next Fest's upcoming February 2027 edition has been cancelled.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Valve cancels February 2027 Steam Next Fest due to submission backlog",
+ "consensus_summary": "Valve has cancelled the February 2027 edition of Steam Next Fest, a recurring event designed to showcase upcoming game demos, citing an unmanageable surge in game submissions that has overwhelmed its review and onboarding infrastructure. The company stated that the volume of content has caused significant delays for developers and negatively impacted the user experience, necessitating a pause to implement new tools and internal process improvements. While Valve intends to resume the festival in June 2027, the cancellation has prompted competitors like Itch.io to announce alternative events for indie developers.",
+ "summary_long": "Valve has cancelled the February 2027 edition of Steam Next Fest, a recurring event designed to showcase upcoming game demos, citing an unmanageable surge in game submissions that has overwhelmed its review and onboarding infrastructure. The company stated that the volume of content has caused significant delays for developers and negatively impacted the user experience, necessitating a pause to implement new tools and internal process improvements. While Valve intends to resume the festival in June 2027, the cancellation has prompted competitors like Itch.io to announce alternative events for indie developers. The surge in submissions is widely attributed to a rise in low-effort content, including games generated using artificial intelligence, which has exacerbated existing discoverability issues on the platform. Although Valve has not explicitly blamed AI for the cancellation, the company is currently revising its build review processes and increasing staffing to manage the influx of titles. The decision has drawn criticism from some developers who argue that the move unfairly penalizes legitimate creators rather than addressing the root cause of the platform's overcrowding.",
+ "simple_summary": "Valve has cancelled a popular event where game makers show off their new projects because they have received too many games to review. The company needs more time to fix its systems and handle the flood of new submissions. Other platforms are now stepping in to host their own events for these developers.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Some outlets explicitly link the submission surge to AI-generated content, while Valve's official statement focuses broadly on volume and process delays."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -98,9 +103,9 @@
  "score_history": [
   {
    "at": "2026-12-01T09:04:20+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
   }
  ],
  "event_date": "2026-12-01T09:04:20+00:00"
