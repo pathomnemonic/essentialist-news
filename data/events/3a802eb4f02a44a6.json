@@ -1,19 +1,26 @@
 {
  "id": "3a802eb4f02a44a6",
- "headline": "Eli Lilly\u2019s New Obesity Drug Led to More Weight Loss Than Zepbound",
- "consensus_summary": "The much-anticipated new obesity drug retatrutide has already shown a stunning amount of weight loss in trial results published this year.",
- "summary_long": "The much-anticipated new obesity drug retatrutide has already shown a stunning amount of weight loss in trial results published this year. Now, drugmaker Eli Lilly says retatrutide has beat out Zepbound in a head-to-head comparison. A once-weekly injectable, retatrutide is among a new class of weight-loss medications that could shake up the already booming obesity drug market.",
- "simple_summary": "The much-anticipated new obesity drug retatrutide has already shown a stunning amount of weight loss in trial results published this year.",
- "sources_differ": null,
+ "headline": "Eli Lilly's triple-receptor obesity drug retatrutide outperforms Zepbound in clinical trial",
+ "consensus_summary": "Clinical trial results released by Eli Lilly show that its experimental triple-agonist obesity drug, retatrutide, produced greater weight loss than Zepbound over an 18-month period. Participants taking retatrutide lost up to 29 percent of their body weight, though the drug also exhibited a higher rate of gastrointestinal side effects and treatment discontinuation. The company plans to submit the drug for regulatory approval in early 2027.",
+ "summary_long": "Pharmaceutical manufacturer Eli Lilly has published clinical trial results for retatrutide, an investigational once-weekly injection that targets three hormone receptors simultaneously: GIP, GLP-1, and glucagon. In a head-to-head comparison with Zepbound, which targets two receptors, trial participants without type 2 diabetes lost an average of 77 pounds, or 29 percent of their body weight, compared to 62 pounds for those on Zepbound. Among participants with type 2 diabetes, retatrutide users lost an average of 59 pounds against 45 pounds for the Zepbound group. While the efficacy approaches the results of metabolic surgery, retatrutide also caused a higher frequency of adverse effects such as nausea, vomiting, and dysesthesia, resulting in an 8 percent discontinuation rate compared to 4 percent for Zepbound. Eli Lilly intends to seek U.S. Food and Drug Administration approval in early 2027.",
+ "simple_summary": "A new weight-loss medicine made by Eli Lilly helped people lose more weight than current treatments in a large test. The drug works by targeting three different body signals instead of one or two. The company plans to ask government regulators for permission to sell the medicine in 2027.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets differ on whether the drug's upcoming regulatory submission is slated for early 2027 or if broader pivotal studies remain ongoing."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
  "pre_score": 5.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -27,7 +34,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Medicine"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,8 +89,8 @@
   {
    "at": "2026-12-07T11:30:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 3.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-07T11:30:00+00:00"
