@@ -10,12 +10,13 @@
    "text": "Some outlets emphasize the historic rupture of the postwar political firewall, while others focus on the immediate political setback for Chancellor Friedrich Merz."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 3.5,
+ "permanence": 3.5,
+ "composite": 3.5,
  "pre_score": 7.0,
  "score_flags": [
-  "median_of_3_judgments"
+  "median_of_3_judgments",
+  "median_of_2_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -29,7 +30,7 @@
  "news_source_count": 13,
  "news_lineage_count": 18,
  "analysis_sources": [],
- "item_count": 66,
+ "item_count": 71,
  "languages": [
   "es"
  ],
@@ -505,6 +506,27 @@
    "kind": "news"
   },
   {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/politik/article6b182214853f354b68cf36c2/ernennung-zum-finanzstaatssekretaer-cdu-fuehrung-strebt-parteiausschluss-mohrings-an.html",
+   "title": "CDU-F\u00fchrung strebt Parteiausschluss Mohrings an",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Zeit",
+   "url": "https://www.zeit.de/news/2026-12/08/cdu-strebt-parteiausschluss-mohrings-an",
+   "title": "Nach Siegmund-Wahl: CDU strebt Parteiausschluss Mohrings an",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-cdu-will-ex-landeschef-mohring-ausschliessen/100137034.html",
+   "title": "+++ Sachsen-Anhalt +++: CDU will Ex-Landeschef Mohring ausschlie\u00dfen, weil er Staatssekret\u00e4r unter Siegmund wird",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "taz",
    "url": "https://taz.de/Ministerpraesident-in-Sachsen-Anhalt/!6236957",
    "title": "Ministerpr\u00e4sident in Sachsen-Anhalt: Der S\u00fcndenfall",
@@ -545,7 +567,6 @@
  ],
  "event_date": "2026-12-08T09:45:39+00:00",
  "merged_event_ids": [
-  "61fd28076ed23fa4",
-  "d075c1020609fba0"
+  "c7a4f636340cc0c1"
  ]
 }
