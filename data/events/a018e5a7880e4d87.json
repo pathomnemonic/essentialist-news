@@ -1,0 +1,88 @@
+{
+ "id": "a018e5a7880e4d87",
+ "headline": "Major AI Labs Pause Cryptography Research Under NSA Pressure",
+ "consensus_summary": "Leading artificial intelligence developers, including Google, OpenAI, and Anthropic, have halted internal cryptography research following requests from the U.S. National Security Agency. The voluntary freezes, implemented late last year, follow emerging concerns that advanced computational models could expose vulnerabilities in widely used elliptic-curve encryption standards. The agency is advising organizations to transition to larger key sizes, while federal officials consider new security clearance requirements to govern future cryptographic work by private artificial intelligence laboratories.",
+ "summary_long": "Major artificial intelligence laboratories have frozen their advanced cryptography initiatives after intervention from the U.S. National Security Agency. Anthropic paused its cryptographic research in October, followed by Google in November, amid discussions about the potential for frontier artificial intelligence models to weaken standard elliptic-curve cryptography. Most modern digital security relies on 256-bit elliptic curves, but unconfirmed research suggests algorithmic advances could significantly lower the computational cost required to break them. In response, the NSA has urged organizations to transition to larger 384-bit curves, such as P-384, though some independent cryptographers advocate for open alternatives like Ed448 due to lingering suspicions over government-designed parameters. The development has ignited debates within the cybersecurity community over whether the U.S. government will formalize national security classifications and clearance mandates over commercial artificial intelligence research.",
+ "simple_summary": "Top technology companies have stopped their research into digital codes and secret messaging after talking with U.S. intelligence officials. Experts worry that smart computer programs might find ways to crack the digital locks that protect information on the internet. Because of this, the government is asking companies to use much stronger locks while deciding on new security rules.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Technical outlets focus on mathematical debates over specific replacement encryption curves, whereas broader reporting centers on national security oversight and government control of commercial artificial intelligence labs."
+  }
+ ],
+ "scale": 6.5,
+ "permanence": 5.5,
+ "composite": 6.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Geopolitics"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Hacker News",
+  "Marginal Revolution",
+  "Stratechery",
+  "straitstimes.com"
+ ],
+ "links": [
+  {
+   "source": "Marginal Revolution",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html",
+   "title": "The show so far",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Hacker News",
+   "url": "https://www.johndcook.com/blog/2026/12/06/ed448",
+   "title": "Ed448 \u2013 Goldilocks and Elliptic Curve Cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Stratechery",
+   "url": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization",
+   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "straitstimes.com",
+   "url": "https://www.straitstimes.com/world/us-nsa-says-it-is-collaborating-with-ai-firms-to-defend-against-foreign-spies",
+   "title": "NSA backs AI firms in cryptography research row",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.johndcook.com/blog/2026/12/06/ed448",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-06T22:25:11+00:00",
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0
+  }
+ ],
+ "event_date": "2026-12-06T22:25:11+00:00"
+}
