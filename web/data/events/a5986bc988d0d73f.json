@@ -1,19 +1,27 @@
 {
  "id": "a5986bc988d0d73f",
- "headline": "Joint statement on transition to post-quantum cryptography",
- "consensus_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "summary_long": "We strongly support the guidance issued(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
- "simple_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
+ "headline": "Major tech companies and US agencies urge accelerated transition to post-quantum cryptography",
+ "consensus_summary": "Major technology firms including Amazon, Apple, Google, and Microsoft have joined U.S. federal agencies, including the National Security Agency, in issuing urgent calls for organizations to accelerate their migration to post-quantum cryptography standards. The joint warnings follow private disclosures from frontier artificial intelligence companies regarding new mathematical discoveries that pose risks to current encryption systems. While security experts and technical blogs emphasize that existing internet connections and lattice-based post-quantum algorithms remain secure against current attacks, the announcements have prompted infrastructure providers like Cloudflare to advance their migration timelines.",
+ "summary_long": "Major technology firms including Amazon, Apple, Google, and Microsoft have joined U.S. federal agencies, led by the National Security Agency, in issuing urgent calls for organizations to accelerate their migration to post-quantum cryptography standards. The joint warnings follow private disclosures from frontier artificial intelligence companies regarding new mathematical discoveries that pose risks to current encryption systems. While security experts and technical blogs emphasize that existing internet connections and lattice-based post-quantum algorithms remain secure against current attacks, the announcements have prompted infrastructure providers like Cloudflare to advance their migration timelines. The event highlights growing anxiety over the dual-use nature of AI capabilities in accelerating security research, pushing governments and industry leaders to treat post-quantum migration as an immediate necessity rather than a long-term goal.",
+ "simple_summary": "Major technology companies and government agencies are telling the world to update its computer security systems much faster. This comes after new discoveries made using artificial intelligence showed that some current security codes might be at risk. Companies are now rushing to install stronger protections before future computers can break the old ones.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize imminent security threats from AI discoveries, while others stress that existing post-quantum mathematics remains fundamentally safe."
+  }
+ ],
+ "scale": 7.0,
+ "permanence": 3.0,
  "composite": 5.0,
  "pre_score": 6.2,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 9,
  "outlet_count": 9,
@@ -29,7 +37,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -134,8 +145,8 @@
  "score_history": [
   {
    "at": "2026-12-01T01:04:14+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
+   "scale": 7.0,
+   "permanence": 3.0,
    "composite": 5.0
   }
  ],

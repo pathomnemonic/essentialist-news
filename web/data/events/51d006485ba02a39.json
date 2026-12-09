@@ -1,18 +1,18 @@
 {
  "id": "51d006485ba02a39",
- "headline": "Anthropic Discovers Theoretical Vulnerability in Lattice-Based Cryptography",
- "consensus_summary": "AI research company Anthropic has published theoretical findings demonstrating an attack method against lattice-based encryption, a cryptographic standard previously considered safe against quantum computing. Independent experts emphasize that the attack is entirely theoretical and currently impractical, requiring hypothetical quantum hardware with more qubits than atoms in the observable universe. The discovery does not impact standard internet encryption like RSA, and cryptographers note that simple modifications to related lattice methods can defend against the vulnerability.",
- "summary_long": "AI research company Anthropic has released a set of papers revealing a theoretical attack method against lattice-based encryption, a cryptographic approach designed to protect sensitive data against future quantum computers. Following days of online speculation and rumors regarding a major cryptographic breakthrough, Anthropic confirmed the findings while stressing that they have no immediate, practical consequences for current security systems. The vulnerability is restricted to lattice-based methods and does not affect widely used protocols such as RSA. Furthermore, independent cryptographers verified that executing the attack would require a quantum computer with at least 21,000 qubits\u2014a scale requiring more physical resources than exist in the observable universe. While the discovery currently poses no real-world risk and can be mitigated through minor adjustments to cryptographic structures, experts view the finding as a significant theoretical surprise and a marker of artificial intelligence's growing capability to uncover complex mathematical relationships.",
- "simple_summary": "An artificial intelligence company named Anthropic found a theoretical math trick that could break a very strong type of computer security. Experts say you do not need to worry because the trick is impossible to use in the real world right now. Your online data and banking are completely safe.",
+ "headline": "Anthropic AI releases theoretical breakthrough challenging post-quantum lattice-based encryption",
+ "consensus_summary": "AI company Anthropic has published a mathematical research paper detailing a theoretical attack against lattice-based encryption, a cryptographic method previously believed to be immune to quantum computing. Independent experts and the company have confirmed the exploit is entirely theoretical and impractical for real-world use, requiring a massive quantum computer with more qubits than atoms in the observable universe. The discovery does not impact current internet security protocols like RSA, and simple modifications can safeguard the affected cryptographic schemes.",
+ "summary_long": "AI company Anthropic has published a mathematical research paper detailing a theoretical attack against lattice-based encryption, a cryptographic method previously believed to be immune to quantum computing. Independent experts and the company have confirmed the exploit is entirely theoretical and impractical for real-world use, requiring a massive quantum computer with more qubits than atoms in the observable universe. The discovery does not impact current internet security protocols like RSA, and simple modifications can safeguard the affected cryptographic schemes. The findings emerged following widespread speculation and a workshop at MIT, prompting cryptographers to recommend agile systems and cryptographic diversity. While some experts view the work as a positive stress-test of cryptographic foundations, others warn that rapid advancements in AI mathematics could introduce ongoing volatility to the field of security.",
+ "simple_summary": "An AI company named Anthropic found a theoretical math trick that could break a very strong type of computer code. Experts say you do not need to worry because the trick cannot actually be used in real life. Your online data and banking information remain completely safe.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets framed the initial announcements around rumors of a massive cryptographic bombshell, while others emphasized the theoretical and impractical nature of the discovery from the outset."
+   "text": "Some outlets framed the development as a dramatic breakthrough that challenged cryptography, while others emphasized that the threat is entirely theoretical."
   }
  ],
  "scale": 5.0,
- "permanence": 4.5,
- "composite": 4.8,
+ "permanence": 3.0,
+ "composite": 4.0,
  "pre_score": 4.9,
  "score_flags": [],
  "summary_kind": "llm",
@@ -87,8 +87,8 @@
   {
    "at": "2026-11-30T20:10:35+00:00",
    "scale": 5.0,
-   "permanence": 4.5,
-   "composite": 4.8
+   "permanence": 3.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-11-30T20:10:35+00:00"

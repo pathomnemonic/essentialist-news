@@ -1,18 +1,24 @@
 {
  "id": "598e7bcd0edc2d6d",
- "headline": "SpaceX\u2019s Tennessee data center emits far more pollutants than reported, satellite readings show",
- "consensus_summary": "Thousands of satellites now crisscross the night sky; most of them provide high-speed Internet service, but upward of a million more are planned to launch in coming years to act as orbital data centers for artificial intelligence.",
- "summary_long": "Thousands of satellites now crisscross the night sky; most of them provide high-speed Internet service, but upward of a million more are planned to launch in coming years to act as orbital data centers for artificial intelligence. Today, however, most data centers are still on the ground\u2014and scientists are finding new ways to use satellites to monitor their associated air pollution. In a new paper, researchers at the Massachusetts Institute of Technology and the nonprofit Carbon Mapper detail how satellite measurements can track localized sources of nitrogen oxide, an air pollutant that contributes to smog and acid rain, across the continental U.S.",
- "simple_summary": "Thousands of satellites now crisscross the night sky; most of them provide high-speed Internet service, but upward of a million more are planned to launch in coming years to act as orbital data centers for artificial intelligence.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "FCC Approves SpaceX Orbital Data Centers as Researchers Expose Ground Facility Emissions",
+ "consensus_summary": "The U.S. Federal Communications Commission has granted SpaceX a license to deploy one million orbital satellites designed to serve as space-based artificial intelligence data centers, while independent researchers published findings showing that a terrestrial data center linked to the company emits significantly more pollutants than permitted.",
+ "summary_long": "The Federal Communications Commission has approved a major license for SpaceX to launch up to one million satellites intended to function as orbital data centers for artificial intelligence systems, a plan that would vastly increase the number of active objects in Earth's orbit. Concurrently, scientific researchers utilizing satellite monitoring have detailed that a massive terrestrial facility associated with the company in Tennessee and powered in part by off-grid turbines emits nitrogen oxide at levels far exceeding its official permits. The convergence of these developments highlights the escalating environmental and regulatory pressures surrounding the rapid physical expansion of artificial intelligence infrastructure both on Earth and in space. While the orbital data center plan faces legal opposition from critics concerned with collision risks and pollution, the terrestrial findings demonstrate the challenges of tracking the true energy and emissions footprint of modern computing demands.",
+ "simple_summary": "U.S. regulators have approved a plan for SpaceX to launch one million satellites into space to act as giant computers for artificial intelligence. At the same time, scientists used other satellites to discover that a large ground-based computer center tied to the company is releasing much more air pollution than it is allowed to.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focus primarily on the technological and regulatory aspects of the newly approved orbital satellite constellation, while others emphasize the environmental impact of terrestrial facilities."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "AI & Technology",
   "Climate & Energy"
  ],
  "source_count": 4,
@@ -27,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,9 +79,9 @@
  "score_history": [
   {
    "at": "2026-12-07T13:00:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-07T13:00:00+00:00"
