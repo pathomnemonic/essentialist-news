@@ -1,20 +1,22 @@
 {
  "id": "d4da24f86f204ca9",
- "headline": "US Supreme Court Considers Legality of Arizona Voter Registration Restrictions",
- "consensus_summary": "The United States Supreme Court is reviewing Arizona laws that mandate proof of citizenship for voter registration and permit the removal of suspected noncitizens from voter rolls close to federal elections. During oral arguments, the justices examined the balance between state authority to regulate elections and federal registration mandates.",
- "summary_long": "The United States Supreme Court heard oral arguments regarding Arizona laws that introduce stringent voter registration requirements, including mandatory proof of citizenship and provisions allowing the purging of suspected noncitizen names from voter rolls in the weeks leading up to a federal election. The case centers on the extent to which states can enforce registration rules that intersect with federal standards, an issue carrying significant implications for electoral administration nationwide. Justices questioned attorneys representing both sides, probing how upholding or striking down the state rules would impact election procedures and voter access. A formal ruling from the court is expected later in the term, which could alter how states manage voter rolls and registration protocols ahead of future election cycles.",
- "simple_summary": "The Supreme Court is looking at laws from Arizona that make people prove they are citizens before they can vote. The court is trying to decide if states are allowed to remove people from voting lists shortly before an election.",
+ "headline": "US Supreme Court Considers Legality of Arizona Citizenship Verification and Voter Purge Laws",
+ "consensus_summary": "The United States Supreme Court is reviewing Arizona laws that require proof of citizenship for voter registration and permit the removal of suspected noncitizens from voter rolls close to federal elections. During oral arguments, the justices examined the balance between state authority to manage elections and federal voter registration rules under the National Voter Registration Act.",
+ "summary_long": "The United States Supreme Court is reviewing Arizona state laws that mandate documentary proof of citizenship for voter registration and allow for the purging of suspected noncitizens from voter rolls in the weeks leading up to federal elections. Justices heard arguments addressing whether federal law preempts state requirements, a question with significant implications for electoral administration and access. A ruling in favor of the state laws could validate similar measures in other jurisdictions and reshape administrative practices ahead of future national elections.",
+ "simple_summary": "The Supreme Court is deciding if Arizona can force people to show proof of citizenship to vote. The court is also looking at whether the state can remove people from voter lists shortly before an election. The final decision will change how states run voter registration.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the potential national impact on upcoming election cycles while others focus strictly on the constitutional balance of state and federal power."
+   "text": "Some outlets emphasize the potential impact on future elections while others focus strictly on the constitutional balance of state and federal power."
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 6.0,
+ "composite": 5.5,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -89,8 +91,14 @@
   {
    "at": "2026-12-08T10:00:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 6.0,
+   "composite": 5.5
+  },
+  {
+   "at": "2026-12-10T21:48:13.339288+00:00",
+   "scale": 5.0,
+   "permanence": 6.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-08T10:00:00+00:00"

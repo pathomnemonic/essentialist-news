@@ -1,19 +1,24 @@
 {
  "id": "6d33df26436cf693",
- "headline": "Fearsome Velociraptor may actually be 4 different dinosaur species, study suggests",
- "consensus_summary": "The agile and carnivorous Velociraptor, made famous by the movie \"Jurassic Park,\" may actually be four different dinosaur species, a new study finds.",
- "summary_long": "The agile and carnivorous Velociraptor, made famous by the movie \"Jurassic Park,\" may actually be four different dinosaur species, a new study finds. Researchers made the finding by creating a statistical model that compared differences between modern alligator species, and then applying that model to Velociraptor specimens. The model's results revealed that specimens thought to be Velociraptor may actually be from two genera and four species.",
- "simple_summary": "The agile and carnivorous Velociraptor, made famous by the movie \"Jurassic Park,\" may actually be four different dinosaur species, a new study finds.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "New statistical model suggests Velociraptor fossils represent multiple distinct species",
+ "consensus_summary": "A team of paleontologists has developed a statistical tool called PRION to analyze dinosaur skull fossils, leading to the conclusion that specimens previously classified as the single species Velociraptor mongoliensis likely represent four distinct species across two genera. By training the model on modern crocodilian skull variations, researchers identified significant morphological differences in existing fossil records that suggest a higher level of prehistoric biodiversity than previously recognized.",
+ "summary_long": "Researchers have introduced a new analytical method, PRION, to address the subjectivity inherent in classifying dinosaur fossils. By training this statistical model on the skull structures of modern American and Chinese alligators\u2014chosen for their evolutionary proximity to dinosaurs\u2014the team re-examined ten craniums previously attributed to Velociraptor mongoliensis. The results indicate that these fossils likely belong to four separate species, including two new species within the Velociraptor genus and one entirely new genus named Pterolestes. While this finding challenges the long-standing assumption of a single, uniform Velociraptor species, experts note that the validity of the model depends on whether ancient dinosaur growth patterns and variations truly mirror those of modern crocodilians. The researchers suggest this tool could be applied to other controversial fossil classifications to refine our understanding of dinosaur diversity.",
+ "simple_summary": "Scientists used a new computer program to study dinosaur skull bones. They found that what we thought was one type of dinosaur, the Velociraptor, might actually be four different kinds of animals. This new tool helps experts tell the difference between species more accurately than before.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Sources vary on whether the identified species lived at the same time or if the fossil record represents a span of millions of years where the species did not overlap."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 3.0,
+ "composite": 2.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Biology"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-08T17:10:26+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.0,
+   "permanence": 3.0,
+   "composite": 2.5
   }
  ],
  "event_date": "2026-12-08T17:10:26+00:00"
