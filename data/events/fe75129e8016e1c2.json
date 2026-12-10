@@ -1,19 +1,19 @@
 {
  "id": "fe75129e8016e1c2",
- "headline": "Meta launches Muse in S. Korea as competition for AI agents heats up",
- "consensus_summary": "SEOUL, Dec.",
- "summary_long": "SEOUL, Dec. 10 (Yonhap) -- Meta Platforms Inc. officially launched its artificial intelligence (AI) agent, Muse, in South Korea, according to a post from a company executive Thursday.",
- "simple_summary": "SEOUL, Dec.",
+ "headline": "Meta expands its Muse AI agent to South Korea and the European Union",
+ "consensus_summary": "Meta Platforms has officially expanded the availability of its personal AI agent, Muse, to South Korea and the European Union, while simultaneously releasing the Muse Ember 1.1 model to improve coding and task efficiency. Initially launched in the United States in September, Muse is designed to execute multi-step tasks across messaging apps and vehicle interfaces rather than merely answering isolated queries. In South Korea, Meta has partnered with local commerce and travel platforms, positioning the software to compete directly with emerging regional and global AI services.",
+ "summary_long": "Meta Platforms has officially expanded the availability of its personal AI agent, Muse, to South Korea and the European Union, while simultaneously releasing an updated model, Muse Ember 1.1, aimed at improving coding performance and task efficiency at a lower cost. Originally introduced in the United States in September, Muse is engineered to execute multi-step automated tasks\u2014such as coordinating schedules, booking travel, and managing messaging drafts\u2014rather than merely answering isolated queries like traditional chatbots. In South Korea, the rollout is accompanied by local partnerships with e-commerce, fashion, and transport platforms, intensifying the commercial contest against competing agent offerings from OpenAI, Google, and domestic technology firms. The integration into mainstream messaging applications and automotive interfaces marks a broader industry push to embed autonomous software assistants into everyday consumer workflows.",
+ "simple_summary": "Meta has made its digital helper, called Muse, available to people in Europe and South Korea. This helper can do multi-step tasks for you, like planning trips or organizing messages, instead of just answering simple questions. Meta also released a cheaper and faster version of the technology to help developers.",
  "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 6.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -27,7 +27,9 @@
  ],
  "translated_from": null,
  "regions": [
-  "Asia"
+  "Asia",
+  "Europe",
+  "North America"
  ],
  "subtopics": [],
  "single_source": false,
@@ -46,13 +48,6 @@
    "url": "https://en.yna.co.kr/view/AEN20261210011100320",
    "title": "Meta launches Muse in S. Korea as competition for AI agents heats up",
    "tier": 1,
-   "kind": "news"
-  },
-  {
-   "source": "The New Stack",
-   "url": "https://thenewstack.io/muse-ember-price-cut",
-   "title": "Meta\u2019s cheapest AI model just got 30% cheaper",
-   "tier": 3,
    "kind": "news"
   },
   {
@@ -101,6 +96,13 @@
    "source": "Mobile World Live",
    "url": "https://www.mobileworldlive.com/spanish/meta-activa-su-agente-de-ia-muse-en-la-union-europea",
    "title": "Meta activa su agente de IA Muse en la Uni\u00f3n Europea",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/muse-ember-price-cut",
+   "title": "Meta\u2019s cheapest AI model just got 30% cheaper",
    "tier": 3,
    "kind": "news"
   },
