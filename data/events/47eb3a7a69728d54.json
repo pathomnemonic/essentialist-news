@@ -1,0 +1,93 @@
+{
+ "id": "47eb3a7a69728d54",
+ "headline": "Critical Microsoft .NET and IIS Vulnerability Under Active Exploitation Following Patch Release",
+ "consensus_summary": "Security agencies and researchers have issued urgent warnings regarding a critical remote code execution vulnerability, dubbed NemesIIS, affecting Microsoft's Internet Information Services and ASP.NET. Disclosed alongside Microsoft's final Patch Tuesday batch for 2026\u2014which included fixes for over 1,300 flaws\u2014the vulnerability was actively exploited in the wild within hours of publication, prompting advisories that critical government and healthcare infrastructure may require emergency offline mitigation.",
+ "summary_long": "Security agencies and researchers have issued urgent warnings regarding a critical remote code execution vulnerability, dubbed NemesIIS, affecting Microsoft's Internet Information Services and ASP.NET. Disclosed alongside Microsoft's final Patch Tuesday batch for 2026\u2014which included fixes for over 1,300 flaws\u2014the vulnerability was actively exploited in the wild within hours of publication, prompting advisories that critical government and healthcare infrastructure may require emergency offline mitigation. The rapid weaponization of the flaw highlights the persistent risks surrounding foundational enterprise software components, as threat actors quickly reverse-engineer security updates to target unpatched systems across the global technology ecosystem.",
+ "simple_summary": "A major security flaw in popular Microsoft web software was discovered and is already being used in cyberattacks. Security experts warn that government and hospital websites might need to be temporarily shut down to stay safe while system administrators apply the new emergency fix.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the sheer volume of Microsoft's annual patch count, while others focus immediately on the immediate threat posed by the NemesIIS exploit."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 5.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 5,
+ "news_source_count": 4,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Dark Reading",
+  "Stuff",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "Stuff",
+   "url": "https://www.stuff.co.nz/business/361069444/cyber-chiefs-issue-urgent-warning-over-critical-microsoft-fl",
+   "title": "Cyber chiefs issue urgent warning over \u2018critical\u2019 Microsoft flaw",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
+   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+   "title": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+   "title": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks",
+   "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.stuff.co.nz/business/361069444/cyber-chiefs-issue-urgent-warning-over-critical-microsoft-fl",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-08T22:35:06+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-08T22:35:06+00:00"
+}
