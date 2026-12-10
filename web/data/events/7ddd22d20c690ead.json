@@ -1,18 +1,28 @@
 {
  "id": "7ddd22d20c690ead",
- "headline": "New Data Center Demos an Energy-Saving Mode",
- "consensus_summary": "Nvidia and Emerald AI\u2019s facility lowers power use when the grid is strained As power-grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid.",
- "summary_long": "Nvidia and Emerald AI\u2019s facility lowers power use when the grid is strained As power-grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid. When it begins operating in early 2027, this 96-megawatt facility will automatically dial down its electricity use when it receives signals that the grid is strained. And it will do so in a novel way: not by switching to on-site backup power but rather by slowing down, pausing, and delaying its compute workloads.",
- "simple_summary": "Nvidia and Emerald AI\u2019s facility lowers power use when the grid is strained As power-grid operators scramble to meet the skyrocketing electricity needs of AI data centers, one data center is being built the other way around: to meet the needs of the grid.",
- "sources_differ": null,
- "scale": 5.0,
+ "headline": "US Data Center Expansion Faces Escalating Grid Constraints and Policy Backlash",
+ "consensus_summary": "Surging electricity demand from artificial intelligence is colliding with United States power grid limits, prompting new legislative mandates, community pushback, and technical experiments in power management. While construction indices project domestic data center capacity could nearly double by 2028, developers face growing resistance, including voters rejecting 40 out of 41 local data center ballot measures in recent elections. In response to strained regional networks, newly enacted federal legislation requires large facilities to cover more grid-expansion costs, while companies such as Nvidia and Emerald AI are testing flexible facilities designed to temporarily reduce computing workloads during peak electrical demand.",
+ "summary_long": "Rapid deployment of artificial intelligence infrastructure is driving unprecedented electricity consumption across the United States, creating friction among utilities, regulators, and local communities. Despite industry indicators forecasting that domestic data center capacity could double over the next several years, municipal opposition has mounted sharply, resulting in widespread local ballot rejections and regional building moratoriums. At the federal level, the newly passed Bipartisan American Affordability and Jobs Act introduces cost-allocation rules that require high-capacity facilities to shoulder more of the infrastructure expenses necessary to power them. Concurrently, technical trials are underway to mitigate strain on major transmission networks like the PJM grid in Virginia, where data centers already account for a fifth of state electricity usage. A newly announced 96-megawatt collaboration between Nvidia and startup Emerald AI aims to throttle non-urgent computational loads during peak grid hours instead of relying entirely on fossil-fueled backup generators. Whether flexible computing schedules can ease multi-year connection queues without compromising performance remains an unproven pilot strategy.",
+ "simple_summary": "Computer centers that run artificial intelligence need huge amounts of electricity, which is straining power grids across the country. Towns and voters are pushing back against new buildings, and a new law makes tech companies pay more for power upgrades. Some companies are now testing ways to slow down computer tasks during hot days so they use less energy.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Technical coverage highlights software-based power throttling as a solution to grid limits, while business reports emphasize rising political friction and legislative cost burdens."
+  },
+  {
+   "type": "forecast",
+   "text": "Building industry tracking indicates facility construction will nearly double by 2028 regardless of local opposition, whereas municipal analysts suggest persistent ballot pushback will prolong development timelines."
+  }
+ ],
+ "scale": 4.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 4.8,
  "pre_score": 5.1,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "AI & Technology",
   "Climate & Energy"
  ],
  "source_count": 3,
@@ -26,8 +36,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +84,9 @@
  "score_history": [
   {
    "at": "2026-12-07T17:51:55+00:00",
-   "scale": 5.0,
+   "scale": 4.5,
    "permanence": 5.0,
-   "composite": 5.0
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-07T17:51:55+00:00"
