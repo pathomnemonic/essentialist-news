@@ -1,22 +1,20 @@
 {
  "id": "52eeb2d6b098a79a",
- "headline": "Tech Giants and NSA Urge Accelerated Migration to Post-Quantum Cryptography",
- "consensus_summary": "Major technology firms and the U.S. National Security Agency have issued coordinated calls for organizations to immediately accelerate their adoption of post-quantum cryptography standards. The announcements follow private disclosures from frontier artificial intelligence companies regarding new discoveries that threaten existing cryptographic systems. While technical analyses indicate that foundational lattice-based algorithms remain secure against current practical attacks, the findings have prompted infrastructure providers like Cloudflare to advance their migration timelines.",
- "summary_long": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have joined the U.S. National Security Agency in calling for an immediate acceleration toward post-quantum cryptography standards. The coordinated push follows private briefings where frontier AI laboratories disclosed new research findings affecting current cryptographic systems. Although independent security researchers and technical blogs note that the underlying mathematical problems remain secure and that actual exploitation would require non-existent quantum hardware, infrastructure operators are treating the warnings with urgency. In response, firms like Cloudflare have moved their internal deadlines for full post-quantum implementation forward from 2029 to 2027.",
- "simple_summary": "Major technology companies and the U.S. government are telling organizations to update their online security codes right away. This comes after artificial intelligence researchers made new discoveries that could make current security systems vulnerable in the future. Even though experts say standard security math is still safe for now, companies are rushing to upgrade their systems.",
+ "headline": "Tech Giants and NSA Urge Rapid Transition to Post-Quantum Encryption",
+ "consensus_summary": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have joined the U.S. National Security Agency in urging organizations to immediately accelerate their adoption of post-quantum cryptography standards. The coordinated warnings follow private disclosures from frontier artificial intelligence laboratories regarding cryptographic vulnerabilities, prompting infrastructure providers like Cloudflare to accelerate their migration timelines.",
+ "summary_long": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have joined the U.S. National Security Agency in calling for an immediate acceleration in adopting post-quantum cryptography. The joint warnings were prompted by private briefings from frontier artificial intelligence companies, which reported new discoveries regarding vulnerabilities in existing cryptographic systems. While technical analyses from security researchers clarify that current lattice-based post-quantum algorithms and everyday data remain secure against immediate threats, the urgency has led infrastructure providers like Cloudflare to advance their full post-quantum transition timelines from 2029 to 2027.",
+ "simple_summary": "Major technology companies and the U.S. government are warning organizations to update their digital security systems right away. The warning comes after artificial intelligence researchers discovered new ways that could make current security codes easier to break in the future. Because of this, tech companies are speeding up their plans to adopt new, stronger security standards.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some tech outlets emphasize the urgency and potential risks of AI-driven security discoveries, while technical analyses highlight that underlying mathematical problems remain secure against current capabilities."
+   "text": "Some reports emphasize imminent risks from AI discoveries, while security analyses clarify that current post-quantum cryptography algorithms remain mathematically secure."
   }
  ],
  "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 5.9,
- "score_flags": [
-  "intent_cap"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -131,8 +129,8 @@
   {
    "at": "2026-12-01T01:04:14+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-01T01:04:14+00:00"
