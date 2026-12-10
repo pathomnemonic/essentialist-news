@@ -1,0 +1,81 @@
+{
+ "id": "c4a1140832fe41f4",
+ "headline": "Anthropic updates usage policy to restrict AI-assisted cryptographic research",
+ "consensus_summary": "Anthropic has formally updated its acceptable use policy to prohibit the use of its Claude AI models for developing new methods to break widely used cryptographic standards. The company implemented these safeguards after internal testing revealed that its models were capable of identifying vulnerabilities in existing encryption protocols. While the policy restricts research into novel attack vectors, it remains permissible to use the models for implementing standard encryption or identifying bugs in existing code.",
+ "summary_long": "Anthropic has updated its usage policy to explicitly ban the use of its Claude AI models for researching or developing methods to compromise cryptographic systems. This decision follows internal findings where the company's models demonstrated the ability to identify weaknesses in current encryption algorithms and their post-quantum successors. The new restrictions apply to the Claude Opus, Fable, and Mythos model families, preventing users from leveraging the AI to design attacks on secure communication protocols. Anthropic clarified that the policy is not intended to hinder legitimate cybersecurity work, such as implementing encryption or debugging code, though it acknowledged that some non-violative research might be inadvertently blocked as the company refines its safety filters. This move aligns with broader industry efforts, including a recent commitment by major tech firms to support the transition to post-quantum cryptographic standards.",
+ "simple_summary": "Anthropic has updated its rules to stop people from using its AI to find ways to break internet security codes. The company made this change because its AI models were able to spot weaknesses in the systems that keep our private information safe. Users can still use the AI to help build secure systems, but they are no longer allowed to use it to create new ways to hack them.",
+ "sources_differ": null,
+ "scale": 4.0,
+ "permanence": 3.0,
+ "composite": 3.5,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BBC World",
+  "Computerworld",
+  "Mobile World Live",
+  "The Verge (AI)"
+ ],
+ "links": [
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+   "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Mobile World Live",
+   "url": "https://www.mobileworldlive.com/ai-cloud/anthropic-bans-using-claude-to-break-encryption",
+   "title": "Anthropic bans using Claude to break encryption",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4258157/anthropic-updates-usage-policy-to-ban-breaking-of-cryptography.html",
+   "title": "Anthropic updates usage policy to ban breaking of cryptography",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-08T21:31:00+00:00",
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-08T21:31:00+00:00"
+}
