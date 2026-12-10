@@ -15,7 +15,8 @@
  "composite": 2.0,
  "pre_score": 6.8,
  "score_flags": [
-  "median_of_3_judgments"
+  "median_of_3_judgments",
+  "median_of_2_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -28,7 +29,7 @@
  "news_source_count": 13,
  "news_lineage_count": 13,
  "analysis_sources": [],
- "item_count": 28,
+ "item_count": 33,
  "languages": [
   "en",
   "pt"
@@ -111,6 +112,27 @@
    "kind": "news"
   },
   {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/gesellschaft/prinzessin-dianas-rachekleid-fuer-7-2-millionen-dollar-versteigert-201761253.html",
+   "title": "Sotheby\u2019s: Prinzessin Dianas \u201eRachekleid\u201c f\u00fcr 7,2 Millionen Dollar versteigert",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000353246/das-kleid-mit-dem-lady-di-charles-die-show-stahl-wird-versteigert",
+   "title": "Dianas \"Revenge Dress\" brachte bei Auktion Rekordsumme von 7,2 Millionen US-Dollar",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "S\u00fcddeutsche Zeitung",
+   "url": "https://www.sueddeutsche.de/panorama/diana-charles-camilla-ehe-london-scheidung-paris-li.3593314",
+   "title": "Britisches K\u00f6nigshaus: Dianas \u201eRachekleid\u201c f\u00fcr 7,2 Millionen Dollar versteigert",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Die Welt",
    "url": "https://www.welt.de/kultur/article6b198c71af5121f08bbf034e/kurzes-minikleid-dianas-legendaeres-rachekleid-fuer-5-8-millionen-dollar-versteigert.html",
    "title": "Dianas legend\u00e4res \u201eRachekleid\u201c f\u00fcr 5,8 Millionen Dollar versteigert",
@@ -125,23 +147,9 @@
    "kind": "news"
   },
   {
-   "source": "Frankfurter Allgemeine",
-   "url": "https://www.faz.net/aktuell/gesellschaft/prinzessin-dianas-rachekleid-fuer-7-2-millionen-dollar-versteigert-201761253.html",
-   "title": "Sotheby\u2019s: Prinzessin Dianas \u201eRachekleid\u201c f\u00fcr 7,2 Millionen Dollar versteigert",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "S\u00fcddeutsche Zeitung",
    "url": "https://www.sueddeutsche.de/panorama/diana-charles-camilla-paris-ehe-london-scheidung-li.3593314",
    "title": "Britisches K\u00f6nigshaus: Dianas \u201eRachekleid\u201c f\u00fcr 7,2 Millionen Dollar versteigert",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Der Standard",
-   "url": "https://www.derstandard.at/story/3000000353246/das-kleid-mit-dem-lady-di-charles-die-show-stahl-wird-versteigert",
-   "title": "Dianas \"Revenge Dress\" brachte bei Auktion Rekordsumme von 7,2 Millionen US-Dollar",
    "tier": 2,
    "kind": "news"
   },
@@ -277,7 +285,6 @@
  ],
  "event_date": "2026-12-09T12:52:11+00:00",
  "merged_event_ids": [
-  "3e75b5a342c09abd",
-  "ca6c037f8ddf572d"
+  "18b97104510783f8"
  ]
 }
