@@ -170,11 +170,79 @@
    "event_date": "2026-06-23T18:06:26+00:00"
   },
   {
+   "id": "75a45233b4b24a1b",
+   "headline": "Major financing secured for large-scale US battery energy storage projects",
+   "consensus_summary": "Developers Concord New Energy and Flatiron Energy have secured a combined $1.25 billion in financing for utility-scale solar and battery energy storage system (BESS) projects in Texas and Massachusetts, marking a significant capital infusion into the US renewable energy infrastructure sector.",
+   "summary_long": "Concord New Energy has finalized $400 million in financing to support its portfolio of clean energy and digital infrastructure projects in Texas, while Flatiron Energy has closed $850 million for a 1.2GWh battery storage facility in Chelsea, Massachusetts. These investments represent a substantial commitment to expanding grid-scale storage capacity, which is essential for managing the intermittency of renewable energy sources like wind and solar. By providing the capital necessary to move these projects from development to construction, these deals underscore the growing institutional investor appetite for energy storage assets as a critical component of the modernizing US power grid.",
+   "simple_summary": "Two companies have raised over $1 billion to build large batteries and solar power projects in Texas and Massachusetts. These projects will help store electricity so it can be used even when the sun is not shining or the wind is not blowing. This investment helps make the power grid more reliable.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Batteries & Storage",
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Energy-Storage.News",
+    "PV Tech"
+   ],
+   "links": [
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/concord-new-energy-closes-us400-million-financing-for-texas-solar-plus-storage-project",
+     "title": "Concord New Energy closes US$400 million financing for Texas solar-plus-storage project",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Energy-Storage.News",
+     "url": "https://www.energy-storage.news/flatiron-energy-closes-us850-million-financing-for-1-2gwh-massachusetts-bess-project",
+     "title": "Flatiron Energy closes US$850 million financing for 1.2GWh Massachusetts BESS project",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.pv-tech.org/concord-new-energy-closes-us400-million-financing-for-texas-solar-plus-storage-project",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-10-16T09:19:55+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-10-16T09:19:55+00:00"
+  },
+  {
    "id": "fd974c1c541b8548",
-   "headline": "Google expands virtual power plant partnership to secure one gigawatt of grid relief for data centers",
-   "consensus_summary": "Google has expanded its partnership with energy software company Voltus to aggregate one gigawatt of virtual power plant capacity across the PJM Interconnection grid. The arrangement relies on contracted homes and businesses agreeing to curb electricity consumption or discharge battery storage during peak demand periods through 2040. The initiative aims to free up transmission and generation capacity for power-hungry computing facilities without requiring new fossil-fuel peaker plants, though the companies have not yet published deployment schedules or specific site locations.",
-   "summary_long": "Google and distributed energy platform Voltus announced an expanded agreement to assemble one gigawatt of virtual power plant capacity across the mid-Atlantic and Midwestern PJM Interconnection grid, scaling up from an initial 100-megawatt pilot announced in mid-2024. Under the model, Voltus signs multi-year agreements with participating residential and commercial energy users who agree to lower their power consumption or provide on-site battery storage during periods of extreme peak demand, guaranteeing availability through 2040. In return, Google funds these flexibility incentives to create headroom on local networks where its data centers operate. The move comes as rapid data center expansion drives steep increases in capacity costs across PJM, a regional transmission system serving roughly 67 million people that faces severe interconnection delays for new conventional power generators. While Google emphasizes that the program relies entirely on zero-emission demand flexibility rather than backup diesel generation, the companies have yet to disclose the timeline for reaching the full gigawatt target.",
-   "simple_summary": "Google is paying homes and businesses to use less electricity during the busiest hours of the day. A partner company called Voltus will connect these power-saving customers into a network that works like a giant virtual power station. This helps keep the electric grid stable so Google can run its large computer centers without causing power shortages.",
+   "headline": "Google and Voltus expand virtual power plant partnership to one gigawatt across the PJM grid",
+   "consensus_summary": "Google and energy technology firm Voltus have expanded an agreement to assemble one gigawatt of virtual power plant capacity across the PJM Interconnection, the largest regional electric grid in the United States. Under the arrangement, Voltus will recruit residential and commercial energy users to lower electricity demand or supply battery storage during peak periods through long-term contracts extending to 2040. The initiative aims to free up transmission capacity and alleviate strain caused by rapid data center expansion across the Mid-Atlantic and Midwest without constructing new fossil-fueled generation.",
+   "summary_long": "Google and distributed energy management company Voltus have scaled up an existing demand-response collaboration, targeting one gigawatt of flexible capacity in the PJM Interconnection grid. The model, which Voltus calls 'bring your own capacity,' relies on software to coordinate thousands of businesses and households that agree to curtail power use or discharge battery systems when regional demand peaks. In return, Google funds contracted payments extending through 2040, allowing energy users to monetize efficiency and battery investments while Google secures capacity credits to support its expanding data center footprint. PJM, which serves roughly 67 million people across 13 states and Washington, D.C., faces intense pressure from surging power demand alongside severe interconnection backlogs for new utility-scale power plants. While Google has pledged that the capacity will rely entirely on zero-carbon resources rather than diesel backup generators, the companies have not disclosed a formal completion timeline or specific operational milestones for deploying the full gigawatt.",
+   "simple_summary": "Google is teaming up with an energy company named Voltus to create a large virtual power plant. Instead of building new power stations, the system pays homes and businesses to use less power or use batteries during times when the electric grid is crowded. This helps free up electricity so Google can run its power-hungry data centers without causing blackouts.",
    "sources_differ": null,
    "scale": 3.5,
    "permanence": 3.0,
@@ -198,7 +266,9 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [],
+   "regions": [
+    "North America"
+   ],
    "subtopics": [
     "Batteries & Storage"
    ],
@@ -339,6 +409,80 @@
     }
    ],
    "event_date": "2026-11-11T00:56:40+00:00"
+  },
+  {
+   "id": "1f30e56b2d7fbac6",
+   "headline": "The intersection of artificial intelligence and global geopolitical strategy",
+   "consensus_summary": "The rapid advancement of artificial intelligence is increasingly influencing international relations, shifting from a purely commercial sector to a central pillar of national security and geopolitical competition. Governments are now treating AI capabilities as critical infrastructure, leading to intensified efforts to control the supply chains for advanced semiconductors and the computational power required to train large-scale models.",
+   "summary_long": "Artificial intelligence has transitioned from a niche technological development into a primary driver of global geopolitical strategy. Nations are now prioritizing the acquisition of high-end computing hardware and the development of domestic AI capabilities as essential components of state power, mirroring historical competition over energy resources or nuclear technology. This shift is forcing a reconfiguration of international alliances, as countries seek to secure access to the specialized chips and data centers necessary to maintain a competitive edge. The resulting landscape is characterized by increased protectionism, export controls on sensitive technologies, and a race to establish regulatory frameworks that balance innovation with national security concerns. This development marks a departure from the era of globalized tech development, moving toward a fragmented system where AI sovereignty is a key objective for major powers.",
+   "simple_summary": "Artificial intelligence is becoming a major part of how countries compete with each other. Nations are now racing to control the technology and the special computer chips needed to build powerful AI systems. This competition is changing how countries trade and work together, as they view AI as a key part of their national strength.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "The sources differ on whether the current geopolitical friction is a temporary adjustment to a new technology or a permanent shift toward a fragmented, state-led technological order."
+    }
+   ],
+   "scale": 6.0,
+   "permanence": 6.5,
+   "composite": 6.2,
+   "pre_score": 3.2,
+   "score_flags": [
+    "clamped_to_prescore"
+   ],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Economist",
+    "The Economist Climate"
+   ],
+   "links": [
+    {
+     "source": "The Economist Climate",
+     "url": "https://www.economist.com/the-world-ahead/2026/11/18/when-ai-collides-with-geopolitics",
+     "title": "When AI collides with geopolitics",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcTljWHRKMjVNblRWU3I4M2l6bFJQZmt5SV9ZaUFnY0xNLTRmYkRJdFJKcXN4b1V2amF4WjVuelB3OVFwVGZZdG5Cd3I3Z1A5U0RQMHJfaVMxT01Ga0dpWEdleFYwVmJiVHRqS3RGSGdFai1SNTR5TjAzbmZIeGVEUzdCdENJOW1XMzNsN3lIOA?oc=5",
+     "title": "When AI collides with geopolitics",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.economist.com/the-world-ahead/2026/11/18/when-ai-collides-with-geopolitics",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-18T08:00:00+00:00",
+     "scale": 6.0,
+     "permanence": 6.5,
+     "composite": 6.2
+    }
+   ],
+   "event_date": "2026-11-18T08:00:00+00:00"
   },
   {
    "id": "acca6195783d2008",
@@ -614,14 +758,14 @@
   },
   {
    "id": "91897a9324cc5451",
-   "headline": "Jensen Huang's return to Nvidia leadership sparks political and market debate",
-   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia, a move that has been met with enthusiasm from financial markets and Silicon Valley, but has triggered significant pushback from Republican lawmakers in Washington. The transition highlights a growing tension between the tech industry's desire for autonomy and the increasing regulatory scrutiny from federal officials concerned with corporate power and national security.",
-   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has been welcomed by Wall Street and the broader technology sector as a stabilizing force for the AI industry. However, the move has faced vocal opposition from Republican legislators who are concerned about the implications of his leadership style and the company's immense influence over the global AI supply chain. This friction underscores a broader shift in the relationship between Washington and Silicon Valley, where the traditional alignment between conservative policymakers and corporate leaders is fraying. While markets view Huang's return as essential for maintaining Nvidia's competitive edge, critics argue that the company's dominance represents a form of unchecked corporate power that warrants closer federal oversight.",
-   "simple_summary": "Jensen Huang is back in charge of the computer chip company Nvidia. While investors are happy, some politicians in Washington are worried about how much power he and his company have. This shows that the government is starting to pay much closer attention to big tech companies.",
+   "headline": "Political and market tensions rise following Jensen Huang's return to leadership",
+   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition has highlighted a growing divide between the tech industry's approach to corporate governance and the regulatory expectations of federal policymakers, while simultaneously failing to fully alleviate investor anxiety regarding the sustainability of the current artificial intelligence market boom.",
+   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has underscored the deep polarization surrounding the company's influence on the global economy. While Wall Street and Silicon Valley leaders have largely welcomed the move as a stabilizing force for the AI sector, the transition has faced vocal opposition from Republican legislators who are increasingly critical of the company's market dominance and its perceived lack of accountability. This friction reflects a broader tension between the tech industry's culture of impunity and the rising political appetite for stricter oversight of foundational AI infrastructure. Despite the leadership change, market analysts remain divided on whether this move will successfully mitigate the volatility currently plaguing the AI-driven tech sector.",
+   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. While investors are happy, some politicians are worried about how much power the company has. This shows a growing disagreement between tech leaders and the government over how to run big businesses.",
    "sources_differ": [
     {
      "type": "interpretation",
-     "text": "Outlets differ on whether the political pushback is a genuine concern over corporate power or a strategic maneuver within the broader context of AI regulation."
+     "text": "Outlets differ on whether Huang's return is a stabilizing move for the market or a catalyst for further political and economic instability."
     }
    ],
    "scale": 5.0,
@@ -650,6 +794,7 @@
     "North America"
    ],
    "subtopics": [
+    "Artificial Intelligence",
     "Legislation"
    ],
    "single_source": false,
@@ -1701,43 +1846,53 @@
    "event_date": "2026-12-02T08:30:21+00:00"
   },
   {
-   "id": "27dab07f093f870a",
-   "headline": "ESA releases final, high-precision data set from the Gaia mission",
-   "consensus_summary": "The European Space Agency has published the fourth and final major data release from its Gaia space observatory, providing an unprecedented map of 2.8 billion stars and other celestial objects within the Milky Way. This release, which contains 400 terabytes of information collected during the first half of the mission, offers significantly higher precision in measuring stellar movement and brightness than previous tranches. The data is expected to facilitate long-term research into the galaxy's structure, the identification of dormant black holes, and the mapping of dark matter.",
-   "summary_long": "The European Space Agency has published the fourth and final major data release from its Gaia space observatory, providing an unprecedented map of 2.8 billion stars and other celestial objects within the Milky Way. This release, which contains 400 terabytes of information collected during the first half of the mission, offers significantly higher precision in measuring stellar movement and brightness than previous tranches. The data is expected to facilitate long-term research into the galaxy's structure, the identification of dormant black holes, and the mapping of dark matter. Gaia was decommissioned in March 2025 after an 11-year mission, but the vast majority of its collected data remains unanalyzed. Astronomers anticipate that this final release will serve as a foundational resource for decades, enabling both professional researchers and amateur scientists—aided by modern artificial intelligence tools—to uncover new exoplanets and refine our understanding of galactic physics.",
-   "simple_summary": "The European Space Agency has released a massive, final map of our galaxy created by the Gaia space telescope. This map shows the positions and movements of nearly 3 billion stars in great detail. Scientists will use this information for many years to study how our galaxy works and to find hidden objects like black holes.",
+   "id": "be45e258eeb4eaed",
+   "headline": "ESA releases comprehensive fourth data set from the Gaia space observatory",
+   "consensus_summary": "The European Space Agency has published the fourth major data release from its Gaia mission, providing the most detailed map of the Milky Way to date. The release includes observations of 2.8 billion stars and other celestial objects, representing a significant increase in volume and precision compared to previous tranches. Although the Gaia spacecraft was decommissioned in 2025, this data provides a foundational resource for astronomers to study galactic structure, dark matter, and hidden phenomena like dormant black holes.",
+   "summary_long": "The European Space Agency (ESA) has released the fourth official data set from the Gaia space observatory, which concluded its 11-year mission in March 2025. This release contains 400 terabytes of data, covering 2.8 billion stars and offering a 40 percent increase in overall precision compared to the previous release. By tracking the precise movements and brightness of stars, researchers can identify dormant black holes, map the distribution of dark matter, and discover new exoplanets. While the mission has officially ended, the vast majority of the collected data remains unanalyzed, ensuring that this catalog will serve as a primary reference for astrophysical research for decades. The accessibility of this data, combined with modern AI tools, also allows amateur astronomers to contribute to significant scientific discoveries.",
+   "simple_summary": "The European Space Agency has shared a massive new map of our galaxy, the Milky Way. It contains information on nearly three billion stars and helps scientists find hidden black holes and dark matter. Even though the space telescope that collected this information is no longer working, this data will help experts study space for many years to come.",
    "sources_differ": null,
    "scale": 4.0,
    "permanence": 8.0,
    "composite": 6.0,
-   "pre_score": 4.0,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "Science & Medicine"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 3,
+   "item_count": 4,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [],
+   "subtopics": [
+    "Space"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
+    "BBC Science",
     "Live Science",
     "Science News",
     "Scientific American"
    ],
    "links": [
+    {
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/sounds/play/w3ct978p?at_medium=RSS&at_campaign=rss",
+     "title": "BBC Inside Science",
+     "tier": 2,
+     "kind": "news"
+    },
     {
      "source": "Scientific American",
      "url": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery",
@@ -1858,19 +2013,19 @@
   },
   {
    "id": "c4c1110372975ebc",
-   "headline": "United States Enforces New Section 232 Tariffs and Price Floors on Imported Solar Panels",
-   "consensus_summary": "The United States has officially implemented new Section 232 trade protections on solar equipment imports. The rules establish mandatory floor prices for imported polysilicon and precursor materials, along with an additional 15% duty on imported solar components. The policy aims to stimulate domestic US solar manufacturing, though energy developers face higher short-term supply and project costs.",
-   "summary_long": "New trade protections under Section 232 have gone into effect in the United States, marking a significant shift in national solar energy policy. For the first time, federal rules impose a floor price on imported polysilicon and its derivatives, alongside a 15% tariff on incoming solar hardware from most trading partners. Federal policymakers designed the measures to protect domestic suppliers and encourage manufacturers to establish production facilities within the country. However, industry analysts and renewable project developers warn that the increased costs of foreign precursors could elevate overall project expenditure and slow near-term deployment rates while domestic supply chains expand.",
-   "simple_summary": "The United States started charging new taxes on solar panels and materials brought in from other countries. The government wants to encourage companies to build more solar equipment inside America. However, buying solar panels will become more expensive for energy companies in the short term.",
+   "headline": "United States implements Section 232 tariffs and price floors on solar imports",
+   "consensus_summary": "A new trade regime under Section 232 has taken effect in the United States, placing price floors and an additional 15 percent tariff on imported solar equipment, including polysilicon, wafers, cells, and modules. The policy aims to shield domestic manufacturers from lower-cost foreign competitors and incentivize the expansion of American solar manufacturing. Project developers anticipate increased hardware costs and potential delays, while domestic producers expect the protections to make local factories more economically viable.",
+   "summary_long": "The United States has formally implemented trade protections under Section 232 that establish minimum import prices and add tariffs across the solar supply chain, covering raw polysilicon, ingots, wafers, cells, and finished panels. Enacted to strengthen domestic energy supply chains against subsidized international competition, the policy alters project economics across the American renewable energy sector. Clean energy developers warn that the higher component costs and compliance requirements could temporarily slow the deployment of utility-scale solar arrays. Meanwhile, domestic equipment makers welcome the barriers, viewing guaranteed floor prices as essential for recouping investments in new domestic manufacturing facilities.",
+   "simple_summary": "The United States has started charging new taxes and minimum prices on solar panels and materials brought in from other countries. The goal is to help American factories build more solar parts at home. However, it will also make building new solar power projects more expensive in the near future.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "PV Tech focuses primarily on how the policy impacts raw precursor materials like polysilicon and long-term US manufacturing, while Canary Media highlights immediate panel cost increases and broad solar industry reaction."
+     "text": "PV Tech focuses heavily on how the import price floors alter upstream manufacturing economics, whereas Canary Media emphasizes the immediate cost disruptions for downstream project developers."
     }
    ],
-   "scale": 5.5,
+   "scale": 5.0,
    "permanence": 3.0,
-   "composite": 4.2,
+   "composite": 4.0,
    "pre_score": 4.6,
    "score_flags": [
     "intent_cap"
@@ -1939,9 +2094,9 @@
    "score_history": [
     {
      "at": "2026-12-02T10:37:54+00:00",
-     "scale": 5.5,
+     "scale": 5.0,
      "permanence": 3.0,
-     "composite": 4.2
+     "composite": 4.0
     }
    ],
    "event_date": "2026-12-02T10:37:54+00:00"
@@ -2045,6 +2200,82 @@
     }
    ],
    "event_date": "2026-12-02T11:00:00+00:00"
+  },
+  {
+   "id": "e9582d880c54581b",
+   "headline": "Record U.S. Electricity Demand Met by Gas and Renewables as Permitting Reforms Advance",
+   "consensus_summary": "Electricity generation in the United States reached an all-time high during the summer of 2026, driven by unprecedented heat and rising year-round demand from data centers and industrial manufacturing. Both natural gas and renewable energy sources set output records to satisfy the surge in cooling needs. While natural gas maintained a 44 percent share of generation, renewables expanded to 23 percent, led by significant additions in solar and wind capacity, alongside pending federal permitting legislation designed to accelerate energy infrastructure construction.",
+   "summary_long": "During the June to September 2026 period, the contiguous United States endured record-breaking heat that pushed total electrical generation to historic highs. Data from energy authorities shows natural gas generation rose 4 percent to 722 billion kilowatt-hours, while renewable generation climbed 13 percent to 380 billion kilowatt-hours. The persistent demand was driven by extreme air conditioning usage coupled with structural growth in energy-intensive facilities such as data centers and advanced manufacturing plants. Utility-scale solar capacity grew substantially over the previous year, helping offset peak daytime consumption. Meanwhile, federal policy is shifting to ease regulatory reviews for energy projects, which industry analysts expect will further accelerate natural gas pipeline and generation investments. While official forecasts anticipate a slight dip in natural gas generation the following summer assuming milder weather, renewable market share is projected to keep climbing.",
+   "simple_summary": "America used more electricity this summer than ever before because of record-breaking heat waves and new computer data centers. Power companies burned a record amount of natural gas while also producing record amounts of solar and wind energy to keep air conditioners running. New government rules are also making it faster to build energy pipelines and power plants.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Energy data reports emphasize weather extremes and data center demand as the primary drivers of recent generation records, while political coverage highlights newly passed federal permitting legislation accelerating natural gas infrastructure."
+    }
+   ],
+   "scale": 4.5,
+   "permanence": 3.0,
+   "composite": 3.8,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Fossil Fuels",
+    "Legislation",
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Axios",
+    "EIA Today in Energy"
+   ],
+   "links": [
+    {
+     "source": "EIA Today in Energy",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+     "title": "Natural gas generation set summer record as renewables gained market share",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/03/permitting-natural-gas-boom",
+     "title": "Permitting overhaul hastens natural gas boom",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-03T10:15:07+00:00",
+     "scale": 4.5,
+     "permanence": 3.0,
+     "composite": 3.8
+    }
+   ],
+   "event_date": "2026-12-03T10:15:07+00:00"
   },
   {
    "id": "62c5b25ff223d3bd",
@@ -17059,19 +17290,19 @@
   },
   {
    "id": "7ddd22d20c690ead",
-   "headline": "Nvidia and Emerald AI Plan Flexible Data Center Pilot to Ease Power Grid Strain",
-   "consensus_summary": "Nvidia and startup Emerald AI are constructing a 96-megawatt data center in Northern Virginia designed to dynamically adjust its power usage during periods of peak grid demand. Set to open in early 2027, the facility relies on software to pause, delay, or slow non-urgent artificial intelligence workloads when regional utilities signal high electricity strain. The initiative addresses growing concerns over the rapidly rising power requirements of AI infrastructure, which has triggered local construction moratoriums and federal legislation shifting grid upgrade costs onto data center operators.",
-   "summary_long": "To address the massive electricity demands of expanding artificial intelligence infrastructure, Nvidia and startup Emerald AI are building a 96-megawatt demonstration data center in Northern Virginia. Scheduled to begin operating in early 2027, the facility will use software named Conductor to automatically adjust its power draw in response to signals from PJM Interconnection, the local regional grid operator. Rather than switching to fossil-fuel backup generators, the software categorizes computing tasks, throttling or postponing flexible workloads like AI model training while maintaining speed for time-sensitive tasks like live user queries. The project enters development at a critical juncture: US data center electricity usage is projected to nearly triple by 2030, causing grid interconnection delays of up to a decade, local voter rejections of new facilities, and new federal rules requiring developers to absorb more infrastructure costs. If the Virginia trial proves successful at scale, grid operators anticipate energy-flexible data centers could reduce connection wait times and help prevent consumer rate increases.",
-   "simple_summary": "Engineers are building a new computer facility in Virginia that can slow down its work when the power grid gets too crowded. Instead of using full power during peak times, special software will pause non-urgent tasks until electricity demand drops. If this test works, it could help prevent power shortages as big AI systems grow across the nation.",
+   "headline": "US Data Center Expansion Confronts Power Grid Limits and New Regulatory Costs",
+   "consensus_summary": "Rapid construction of artificial intelligence and cloud computing infrastructure across the United States is colliding with electrical grid bottlenecks, widespread local pushback, and new federal cost-sharing requirements. Even as non-residential construction data projects domestic data center capacity could nearly double by 2028, voters rejected developments in 40 out of 41 local ballot measures in the recent midterm elections. Simultaneously, the newly enacted Bipartisan American Affordability and Jobs Act obligates large facilities to absorb more grid-upgrade costs. In response to interconnection wait times reaching up to a decade, tech developers, including Nvidia and Emerald AI, are testing energy-flexible facility designs that dynamically throttle or pause non-urgent computing workloads during peak demand rather than drawing inflexible baseload power.",
+   "summary_long": "The unprecedented buildout of artificial intelligence infrastructure is straining the physical and regulatory limits of the United States electrical grid. National data center power consumption currently represents roughly 5 percent of all electricity generated and is projected to reach up to 17 percent by 2030, creating interconnection queues of up to a decade in critical hubs like northern Virginia. In response, public and institutional resistance is hardening: local voters rejected proposed data center construction in 40 of 41 municipal ballot initiatives during the midterm elections, while federal lawmakers passed the Bipartisan American Affordability and Jobs Act to force developers to shoulder more infrastructure expenses. Despite these headwinds, construction tracking indicates overall capacity remains on track to nearly double by 2028. To adapt, operators are turning to novel load-management engineering; Nvidia and startup Emerald AI are preparing a 96-megawatt pilot facility slated for 2027 that uses software orchestration to pause or slow down batch computing tasks whenever the surrounding grid faces peak demand.",
+   "simple_summary": "Companies are building many new computer warehouses to run artificial intelligence, but there is not enough electricity to power them all. Many towns are voting against new construction, and a new law makes tech firms pay more for power line upgrades. To deal with the power shortage, engineers are testing systems that automatically slow down computers when cities need extra electricity.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Technical coverage focuses on software innovations for energy flexibility, while industry outlets emphasize local voter pushback, labor shortages, and federal cost-sharing mandates."
+     "text": "Tom's Hardware highlights that capacity growth remains aggressive despite moratoriums, whereas Network World focuses on widespread voter rejection and severe staffing bottlenecks."
     }
    ],
-   "scale": 3.5,
-   "permanence": 3.5,
-   "composite": 3.5,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
    "pre_score": 5.1,
    "score_flags": [],
    "summary_kind": "llm",
@@ -17091,7 +17322,9 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [],
+   "regions": [
+    "North America"
+   ],
    "subtopics": [
     "Artificial Intelligence"
    ],
@@ -17137,9 +17370,9 @@
    "score_history": [
     {
      "at": "2026-12-07T17:51:55+00:00",
-     "scale": 3.5,
-     "permanence": 3.5,
-     "composite": 3.5
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
     }
    ],
    "event_date": "2026-12-07T17:51:55+00:00"
@@ -18002,6 +18235,114 @@
     }
    ],
    "event_date": "2026-12-07T22:30:03+00:00"
+  },
+  {
+   "id": "747ce6985c51bcab",
+   "headline": "Nature publishes its annual list of ten individuals who influenced science in 2026",
+   "consensus_summary": "The scientific journal Nature has released its annual 'Nature’s 10' list, highlighting ten individuals who played significant roles in the scientific developments and discourse of 2026. The selection, which is featured across Nature's editorial content and referenced by NASA, serves as a retrospective review of the year's most impactful contributors to research, policy, and scientific communication.",
+   "summary_long": "Nature has officially published its 'Nature’s 10' list for 2026, identifying ten people whose work, leadership, or advocacy shaped the scientific landscape over the past year. This annual feature is intended to recognize those who have informed and inspired the global scientific community. Alongside this list, the publication has released a series of articles reflecting on the year, including discussions on the risks associated with artificial intelligence, strategies for improving universal health coverage in low-income nations, and personal accounts from researchers who transitioned into finance. The list is a curated editorial selection rather than a formal award, serving as a summary of the year's notable scientific narratives.",
+   "simple_summary": "The science magazine Nature has picked ten people who made a big difference in science this year. This list highlights the researchers and leaders who helped change how we understand the world in 2026. It is a yearly tradition that looks back at the most important scientific stories.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 5.8,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 8,
+   "news_source_count": 2,
+   "news_lineage_count": 8,
+   "analysis_sources": [],
+   "item_count": 8,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Public Health"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NASA Science (.gov)",
+    "Nature News"
+   ],
+   "links": [
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03727-3",
+     "title": "Festive wishes from Nature",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03855-w",
+     "title": "Know your Santa Claws from your ski jumps? Take Nature ’s festive science quiz",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03977-1",
+     "title": "AI’s dangers were exposed in 2026 — but they are not inevitable",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03965-5",
+     "title": "How to advance universal health coverage in the poorest countries",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-04027-6",
+     "title": "Daily briefing: Meet the people who shaped science in 2026",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03528-8",
+     "title": "The Patch Man",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03460-x",
+     "title": "Why some scientists leave the lab for finance",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "NASA Science (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazNqQkQ4cXkyblU1clBFUnRERG5pWTY3MGtwYWF5M3haLUJCUGxtSkRPTTBmUGFoZjlyWHBEUEtTS2lFbVl0SkxlWmFfQUNrZUt4RG1pNGxXWE9UalJJMmE3S2NhekNHY1BTVndaZW1BSHhMbUhKYmllcHN3ZnVQSWJzcjZ6OHJOVGVWenM3Y19SUUZGS0I2Y0JwUUxIcnc?oc=5",
+     "title": "Nature’s 10: Ten People Who Shaped Science in 2026",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nature.com/articles/d41586-026-03727-3",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-08T00:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-08T00:00:00+00:00"
   },
   {
    "id": "9d47fb51a5607202",
@@ -21188,6 +21529,81 @@
    "event_date": "2026-12-08T12:00:01+00:00"
   },
   {
+   "id": "3a7cd86430fd0beb",
+   "headline": "Historical Review of Supreme Court Milestones",
+   "consensus_summary": "Recent reporting from Reason and The Volokh Conspiracy has highlighted significant historical dates in the United States Supreme Court, specifically noting the 1902 swearing-in of Justice Oliver Wendell Holmes, the 2015 oral arguments in Fisher v. University of Texas at Austin II, and the 2003 decision in McConnell v. Federal Election Commission.",
+   "summary_long": "The provided reports serve as a retrospective look at key moments in the history of the U.S. Supreme Court. These include the commencement of Justice Oliver Wendell Holmes's tenure on December 8, 1902, the 2015 oral arguments regarding affirmative action in university admissions in Fisher v. University of Texas at Austin II, and the 2003 ruling in McConnell v. Federal Election Commission, which addressed the constitutionality of the Bipartisan Campaign Reform Act. These entries function as historical markers rather than reports on current events or new legal developments. By documenting these past proceedings, the outlets provide context for the evolution of American jurisprudence and the long-term impact of specific judicial appointments and case law.",
+   "simple_summary": "These reports look back at important dates in the history of the United States Supreme Court. They mention when a famous judge started his job and when the court made big decisions about college admissions and election laws. These stories help people remember how the law has changed over time.",
+   "sources_differ": null,
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reason",
+    "The Volokh Conspiracy"
+   ],
+   "links": [
+    {
+     "source": "The Volokh Conspiracy",
+     "url": "https://reason.com/volokh/2026/12/08/today-in-supreme-court-history-december-8-1902-8",
+     "title": "Today in Supreme Court History: December 8, 1902",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Reason",
+     "url": "https://reason.com/volokh/2026/12/09/today-in-supreme-court-history-december-9-2015-8",
+     "title": "Today in Supreme Court History: December 9, 2015",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Reason",
+     "url": "https://reason.com/volokh/2026/12/10/today-in-supreme-court-history-december-10-2003-7",
+     "title": "Today in Supreme Court History: December 10, 2003",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://reason.com/volokh/2026/12/08/today-in-supreme-court-history-december-8-1902-8",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-08T12:00:05+00:00",
+     "scale": 1.0,
+     "permanence": 1.0,
+     "composite": 1.0
+    }
+   ],
+   "event_date": "2026-12-08T12:00:05+00:00"
+  },
+  {
    "id": "653744e406e3e853",
    "headline": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
    "consensus_summary": "Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in the world.",
@@ -21664,6 +22080,93 @@
     }
    ],
    "event_date": "2026-12-08T13:40:54+00:00"
+  },
+  {
+   "id": "5fd7d2ca8ac19328",
+   "headline": "EU designates AWS and Microsoft Azure as gatekeepers under Digital Markets Act",
+   "consensus_summary": "The European Commission has officially classified Amazon Web Services (AWS) and Microsoft Azure as 'gatekeepers' under the Digital Markets Act (DMA), subjecting the cloud infrastructure providers to stringent new regulatory requirements. This designation mandates that both companies must ensure interoperability and facilitate easier vendor switching for their customers within a six-month compliance window. The move marks the first time the EU has applied its landmark competition framework to cloud computing services, aiming to reduce market concentration and prevent vendor lock-in.",
+   "summary_long": "The European Commission has formally designated Amazon Web Services (AWS) and Microsoft Azure as gatekeepers under the Digital Markets Act (DMA), a significant expansion of the regulation's scope into the cloud infrastructure sector. This classification requires both companies to adhere to strict rules designed to curb their market power, specifically by enabling greater interoperability and simplifying the process for clients to migrate data and services to competing providers. The companies have been granted a six-month period to bring their operations into full compliance with these mandates. By targeting these hyperscalers, the EU seeks to address concerns regarding vendor lock-in, which regulators argue stifles competition and innovation in the digital economy. While the DMA has previously focused on search engines, social networks, and operating systems, this decision signals a shift toward regulating the foundational infrastructure that supports the broader digital ecosystem.",
+   "simple_summary": "European regulators have officially labeled Amazon and Microsoft as 'gatekeepers' for their cloud computing services. This means they must now follow new, stricter rules to make it easier for customers to switch to other companies. The goal is to increase competition and prevent these tech giants from controlling too much of the market.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 3.0,
+   "composite": 4.8,
+   "pre_score": 4.6,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Mobile World Live",
+    "The Register",
+    "heise online"
+   ],
+   "links": [
+    {
+     "source": "heise online",
+     "url": "https://www.heise.de/news/EU-Kommission-Amazons-und-Microsofts-Clouddienste-sind-Gatekeeper-11553585.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Cloudriesen unter Aufsicht: AWS und Azure müssen sich öffnen",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Register",
+     "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+     "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/microsoft/aws-microsoft-azure-slapped-with-gatekeeper-rules",
+     "title": "AWS, Microsoft Azure slapped with gatekeeper rules",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/spanish/aws-y-azure-designadas-guardianes-de-acceso-segun-la-ley-de-mercados-digitales",
+     "title": "AWS y Azure, designadas guardianes de acceso según la Ley de Mercados Digitales",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-08T14:00:00+00:00",
+     "scale": 6.5,
+     "permanence": 3.0,
+     "composite": 4.8
+    }
+   ],
+   "event_date": "2026-12-08T14:00:00+00:00"
   },
   {
    "id": "c5a987914376ff31",
@@ -25241,29 +25744,34 @@
    ]
   },
   {
-   "id": "f34c49cc92b15d24",
-   "headline": "Microsoft Releases December Patch Tuesday Update Addressing Active Exploits and System Bugs",
-   "consensus_summary": "Microsoft has rolled out its final Patch Tuesday update of the year, issuing fixes for 1,329 software vulnerabilities, including two actively exploited zero-day flaws affecting Exchange Server and Azure API Management. The monthly release also introduces interface updates to Windows 11 such as a redesigned search function and a modernized Run dialog, alongside technical fixes for boot and SQL Server performance issues tied to previous updates.",
-   "summary_long": "Microsoft has released its December Patch Tuesday security update, addressing 1,329 software vulnerabilities across its ecosystem. Among the patches are fixes for two actively exploited security flaws: a spoofing vulnerability in Microsoft Exchange Server and an administrative authorization flaw in Azure API Management. In addition to security mitigations, the update introduces several feature adjustments for Windows 11, including a revised taskbar search interface, a modern WinUI-based Run dialog, and options for customizing the dedicated Copilot keyboard key. Alongside these additions, the deployment resolves residual system stability issues, such as boot failures and SQL Server performance degradations that arose following previous autumn updates.",
-   "simple_summary": "Microsoft released its final software update of the year to fix over 1,300 security problems, including two that hackers were already using. The update also brings minor visual changes and fixes bugs that caused computers to slow down or fail to start properly.",
-   "sources_differ": null,
-   "scale": 2.0,
+   "id": "db92db128b7eb3ab",
+   "headline": "Microsoft releases December security updates for Windows 11",
+   "consensus_summary": "Microsoft has issued its final security update for 2026, addressing 1,329 vulnerabilities across its software ecosystem, including two flaws that were already being actively exploited. The release also introduces functional updates to Windows 11, such as a redesigned search interface and a modernized Run dialog, while simultaneously causing new technical issues for some users, specifically regarding Bluetooth connectivity and printing functionality.",
+   "summary_long": "Microsoft’s December Patch Tuesday update addresses 1,329 security vulnerabilities, marking one of the largest monthly patch cycles of the year. Among the fixes are patches for two critical flaws that were already under active exploitation: a spoofing vulnerability in Microsoft Exchange Server and an unauthorized access issue within Azure API Management. Beyond security, the update introduces several user-facing features to Windows 11, including a more efficient search tool, a modernized Run dialog, and customizable functionality for the Copilot keyboard key. However, the deployment has not been without friction; users have reported new technical regressions, specifically Bluetooth connectivity failures for hands-free devices and printing errors for documents with complex formatting. These updates are mandatory for supported versions of Windows 11, reflecting Microsoft's ongoing effort to balance rapid feature deployment with the maintenance of a massive, complex software infrastructure.",
+   "simple_summary": "Microsoft released a large update to fix over a thousand security problems in its software. The update also adds new features to Windows 11, like a better search tool. Some users are reporting new bugs with their Bluetooth devices and printers after installing these changes.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "ZDNet focuses on the security and productivity features of the update, while BleepingComputer emphasizes the specific technical regressions and bugs introduced by the patch."
+    }
+   ],
+   "scale": 5.0,
    "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 5.2,
+   "composite": 3.5,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "AI & Technology"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 6,
-   "news_source_count": 4,
-   "news_lineage_count": 6,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 6,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -25275,7 +25783,6 @@
    "sources": [
     "Ars Technica",
     "BleepingComputer",
-    "TechRepublic",
     "ZDNet"
    ],
    "links": [
@@ -25295,29 +25802,15 @@
     },
     {
      "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates",
-     "title": "Microsoft fixes boot issues caused by recent Windows updates",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates",
-     "title": "Microsoft resolves SQL Server issues caused by Windows updates",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "BleepingComputer",
      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates",
      "title": "Microsoft confirms Bluetooth issues after December Windows updates",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "TechRepublic",
-     "url": "https://www.techrepublic.com/article/news-windows-server-2016-end-of-support",
-     "title": "Windows Server 2016 Support Ends Jan. 12: What IT Teams Should Do",
+     "source": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates",
+     "title": "Microsoft fixes printing issues triggered by security updates",
      "tier": 3,
      "kind": "news"
     }
@@ -25327,9 +25820,9 @@
    "score_history": [
     {
      "at": "2026-12-08T19:33:36+00:00",
-     "scale": 2.0,
+     "scale": 5.0,
      "permanence": 2.0,
-     "composite": 2.0
+     "composite": 3.5
     }
    ],
    "event_date": "2026-12-08T19:33:36+00:00"
@@ -30432,6 +30925,72 @@
    ]
   },
   {
+   "id": "a247a412a99b97cc",
+   "headline": "US energy firms expand solar generation capacity",
+   "consensus_summary": "Multiple US energy companies, including Consumers Energy, have announced new solar power projects and portfolio acquisitions, adding hundreds of megawatts of renewable energy capacity to the grid.",
+   "summary_long": "Consumers Energy has officially announced the development of three new solar projects across Michigan, which are expected to generate over 220 MW of electricity. Simultaneously, broader industry activity has seen firms like Vesper and GoodFinch advance their solar portfolios, including the acquisition of a 525 MW distributed solar portfolio. These developments represent a continued trend of utility-scale and distributed solar integration into the American energy mix. While these projects represent significant capital investment and infrastructure growth for the specific regions involved, they function as incremental additions to the existing national energy transition rather than a fundamental shift in energy policy or technology.",
+   "simple_summary": "Energy companies in the United States are building new solar power plants to create more electricity. These projects will add hundreds of megawatts of clean energy to the power grid. This is part of a larger effort to increase the use of solar power across the country.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "PV Tech",
+    "Renewable Energy World"
+   ],
+   "links": [
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/us-round-up-consumers-energy-vesper-goodfinch-advance-solar-portfolio",
+     "title": "US ROUND-UP: Consumers Energy, Vesper and GoodFinch advance solar portfolio",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Renewable Energy World",
+     "url": "https://www.renewableenergyworld.com/solar/community-solar/consumers-energy-takes-an-all-of-the-above-approach-with-three-new-solar-generation-projects",
+     "title": "Consumers Energy takes an ‘all-of-the-above’ approach with three new solar generation projects",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.pv-tech.org/us-round-up-consumers-energy-vesper-goodfinch-advance-solar-portfolio",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-09T10:11:58+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-09T10:11:58+00:00"
+  },
+  {
    "id": "b8b376feccba1451",
    "headline": "Nvidia Restructures Governance and Sales Model Following CEO Security Scrutiny",
    "consensus_summary": "Nvidia has disclosed in regulatory filings that CEO Jensen Huang agreed to an annual base salary of $1 and the forfeiture of $189 million in unvested stock following his brief resignation and reinstatement amid investigations into export control compliance and personal conduct. Testifying before Congress, Huang apologized for security lapses and announced that Nvidia will alter its business model by retaining ownership of advanced AI systems supplied to regional cloud providers to prevent unauthorized diversion to China.",
@@ -30805,21 +31364,21 @@
    "event_date": "2026-12-09T10:15:05+00:00"
   },
   {
-   "id": "dc0f5074af53060f",
-   "headline": "Zelenskyy expresses skepticism over Trump's stance on Ukraine and urges sustained allied support",
-   "consensus_summary": "Ukrainian President Volodymyr Zelenskyy voiced uncertainty regarding Donald Trump's commitment to a Ukrainian victory, warning that Russian President Vladimir Putin intends to prolong the war indefinitely. In recent remarks, Zelenskyy argued that international pressure has disproportionately targeted Kyiv rather than Moscow to force negotiations, while reiterating urgent requests for Western partners to provide additional air defense systems and maintain critical military aid.",
-   "summary_long": "In a series of recent comments to media outlets, Ukrainian President Volodymyr Zelenskyy addressed the shifting political dynamics surrounding Western support, specifically highlighting uncertainty over where former US President Donald Trump stands on the conflict. Zelenskyy expressed concern that Washington might pressure Ukraine into concessions rather than holding Russia accountable, asserting that Vladimir Putin will continue fighting as long as his military retains operational capability. The Ukrainian leadership continues to push Western allies for rapid deliveries of air defense munitions and long-term commitments as domestic political debates in the United States create friction over future assistance packages. While European and American policymakers remain divided over the potential contours of eventual peace negotiations, Kyiv maintains that any cessation of hostilities without strong security guarantees will only allow Moscow to regroup.",
-   "simple_summary": "Ukraine's leader, Volodymyr Zelenskyy, said he is unsure if Donald Trump truly wants Ukraine to win the war. He warned that Russia's leader still plans to keep fighting, and he asked friendly countries to send more defensive weapons.",
+   "id": "cc65a5716bf21c1d",
+   "headline": "President Zelenskyy expresses uncertainty regarding future U.S. support for Ukraine",
+   "consensus_summary": "In a series of interviews, Ukrainian President Volodymyr Zelenskyy has expressed skepticism regarding the potential trajectory of U.S. policy toward the ongoing war, specifically questioning Donald Trump's commitment to a Ukrainian victory. Zelenskyy noted that Vladimir Putin shows no signs of ending the conflict as long as he remains in power, and he criticized the current international approach for placing more pressure on Kyiv to negotiate than on Moscow to withdraw. The Ukrainian leader emphasized the urgent need for continued air defense support while navigating the political uncertainty surrounding the upcoming U.S. election cycle.",
+   "summary_long": "President Volodymyr Zelenskyy has publicly articulated his concerns regarding the stability of U.S. support for Ukraine, particularly in light of the upcoming American presidential election. In recent interviews, he stated that he is unsure of Donald Trump's stance on the conflict, suggesting that the former president may not prioritize a Ukrainian victory. Zelenskyy also highlighted the lack of a clear diplomatic path forward, noting that Vladimir Putin has provided no indication that he intends to cease hostilities. Furthermore, the Ukrainian president expressed frustration with international partners, arguing that there is disproportionate pressure on Kyiv to seek a resolution compared to the pressure applied to Russia. These comments underscore the growing anxiety in Kyiv regarding the potential for a shift in Western policy, as Ukraine continues to face significant military challenges and relies heavily on foreign air defense systems to protect its infrastructure.",
+   "simple_summary": "Ukrainian President Zelenskyy is worried that the United States might change how it helps his country in the war against Russia. He says that Russia shows no sign of stopping the fighting. He is asking for more help to protect his country from air attacks while waiting to see how American politics will affect the war.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Outlets highlighted different aspects of the remarks, with some leading on skepticism toward Trump's intentions while others emphasized comments on Putin's resolve or US legislative initiatives."
+     "text": "Some outlets emphasize the personal friction between Zelenskyy and Trump-aligned figures, while others focus on the broader strategic concern regarding U.S. diplomatic pressure."
     }
    ],
-   "scale": 3.0,
-   "permanence": 2.0,
-   "composite": 2.5,
-   "pre_score": 4.0,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -30827,13 +31386,13 @@
     "Geopolitics",
     "Policy & Law"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 3,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -30842,13 +31401,15 @@
     "Europe"
    ],
    "subtopics": [
-    "Conflict"
+    "Conflict",
+    "Elections"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
     "Defense News",
     "Politico",
+    "Politico Europe",
     "Ukrainska Pravda (English)"
    ],
    "links": [
@@ -30867,6 +31428,13 @@
      "kind": "news"
     },
     {
+     "source": "Politico Europe",
+     "url": "https://www.politico.eu/article/zelenskyy-trump-kushner-putin-relations",
+     "title": "Zelenskyy on losing faith in Trump, arguing with Kushner and resisting Putin",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
      "source": "Defense News",
      "url": "https://www.defensenews.com/global/europe/2026/12/10/zelenskyy-not-sure-where-trump-stands-as-house-democrats-tease-fresh-ukraine-policy",
      "title": "Zelenskyy ‘not sure’ where Trump stands as House Democrats tease ‘fresh’ Ukraine policy",
@@ -30879,9 +31447,9 @@
    "score_history": [
     {
      "at": "2026-12-09T10:45:00+00:00",
-     "scale": 3.0,
-     "permanence": 2.0,
-     "composite": 2.5
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
     }
    ],
    "event_date": "2026-12-09T10:45:00+00:00"
@@ -33496,8 +34064,8 @@
    "id": "7cba9bb5fa977a6c",
    "headline": "Construction begins on first U.S. commercial-scale natural gas plant with integrated carbon capture",
    "consensus_summary": "Low Carbon Infrastructure and I Squared Capital have reached a final investment decision to build Broadwing Energy, a 400-MW natural gas cogeneration facility in Decatur, Illinois, that will feature integrated carbon capture and storage technology. The project, which has secured financing and necessary permits, will supply electricity to Google data centers and industrial steam to an adjacent Archer-Daniels-Midland processing complex. The facility is designed to capture over 90% of its carbon dioxide emissions for permanent underground sequestration, with commercial operations expected to commence in early 2030.",
-   "summary_long": "Low Carbon Infrastructure (LCI) and I Squared Capital have officially moved to the construction phase for the Broadwing Energy project in Decatur, Illinois, following a final investment decision. This 400-MW natural gas-fired cogeneration plant is notable for being the first in the United States to integrate utility-scale power generation with post-combustion carbon capture and permanent geologic storage at a commercial level. The facility will utilize Mitsubishi Heavy Industries' amine-based capture technology to sequester more than 2 million metric tons of CO2 annually into the Mount Simon sandstone formation, a site already utilized for carbon storage from ethanol production. Google has committed to purchasing the majority of the plant's electrical output to power its data centers, while Archer-Daniels-Midland will receive the remaining power and all industrial steam produced. The project represents the culmination of six years of development and engineering, serving as a potential template for future gas-fired carbon capture and storage (CCS) infrastructure as developers seek to balance energy demand with decarbonization goals.",
-   "simple_summary": "A new power plant in Illinois will use natural gas to create electricity and steam, but it will also capture most of its pollution before it reaches the air. The captured carbon will be stored deep underground instead of being released into the atmosphere. This project is a test to see if natural gas plants can become cleaner by using this new technology.",
+   "summary_long": "Low Carbon Infrastructure (LCI) and I Squared Capital have officially moved to the construction phase for the Broadwing Energy project in Decatur, Illinois, following a final investment decision. This 400-MW natural gas-fired cogeneration plant is notable for being the first in the United States to integrate utility-scale power generation with post-combustion carbon capture and permanent geologic storage at a commercial level. The facility will utilize Mitsubishi Heavy Industries' amine-based capture technology to sequester more than 2 million metric tons of CO2 annually into the Mount Simon sandstone formation, a site already utilized for carbon storage from ethanol production. Google has committed to purchasing the majority of the plant's electrical output to power its data centers, while Archer-Daniels-Midland will receive the remaining power and all industrial steam produced. The project represents the culmination of six years of development and engineering, serving as a potential template for future gas-fired carbon capture and storage (CCS) infrastructure as developers seek to balance industrial energy demands with decarbonization goals.",
+   "simple_summary": "A new power plant in Illinois will use natural gas to create electricity and steam while capturing most of its own pollution. The captured carbon will be stored deep underground instead of being released into the air. This project is a test to see if natural gas plants can be made cleaner for the future.",
    "sources_differ": null,
    "scale": 4.5,
    "permanence": 5.0,
@@ -33703,6 +34271,76 @@
     }
    ],
    "event_date": "2026-12-09T14:30:00+00:00"
+  },
+  {
+   "id": "83ed06d75a567233",
+   "headline": "Tesla and SpaceX abandon merger negotiations over valuation disagreements",
+   "consensus_summary": "Independent board committees for Tesla and SpaceX have terminated discussions regarding a potential merger between the two companies. The collapse of the deal stems from an inability to reach a consensus on the fair market valuation of the respective entities, as representatives from each firm reportedly questioned the long-term growth projections and financial justifications provided by the other.",
+   "summary_long": "Independent board committees for Tesla and SpaceX have officially ended negotiations to merge the two companies, citing an inability to agree on a mutually acceptable valuation. The discussions, which had been subject to intense scrutiny due to Elon Musk’s significant controlling interest in both firms, failed because neither side could justify the other's current market capitalization. While Tesla’s valuation is heavily tied to speculative future success in autonomous driving and robotics, SpaceX’s valuation remains equally debated due to its status as a capital-intensive, loss-making operation. The failure to reach an agreement highlights a rare moment of friction within Musk’s corporate empire, where board members—acting under fiduciary duties—refused to accept the high-growth narratives that have historically sustained the companies' stock prices.",
+   "simple_summary": "Tesla and SpaceX considered joining together into one company, but they decided not to move forward. The leaders of both companies could not agree on how much each business was actually worth. Because they could not agree on a fair price, the plan to merge has been canceled.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "CleanTechnica suggests the merger failure reflects a healthy exercise of fiduciary duty by board members, while Electrek emphasizes the market's skepticism toward Tesla's stock performance relative to the broader S&P 500."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "Electrek"
+   ],
+   "links": [
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/09/is-wild-tesla-valuation-the-reason-tesla-spacex-arent-merging-or-spacexs",
+     "title": "Is Tesla’s Sky-High Valuation The Reason Tesla & SpaceX Aren’t Merging? Or Is It SpaceX’s?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock",
+     "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://cleantechnica.com/2026/12/09/is-wild-tesla-valuation-the-reason-tesla-spacex-arent-merging-or-spacexs",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-09T14:55:41+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-09T14:55:41+00:00"
   },
   {
    "id": "ef5e33c95366b344",
@@ -37775,14 +38413,19 @@
   },
   {
    "id": "98623c1d521bf3e3",
-   "headline": "Anthropic Introduces 'Explore' Hub to Share Claude-Generated Tools",
-   "consensus_summary": "Anthropic has launched a new feature called Explore for its Claude AI platform, enabling users on corporate and enterprise plans to share, discover, and reuse custom AI tools created by colleagues. The repository collects user-generated artifacts—such as metrics dashboards, calculators, and simple web applications—into a central hub to reduce duplicate effort within organizations. Anthropic also opened a limited public version of the hub for individual users, subject to regional restrictions in the European Union and the United Kingdom.",
-   "summary_long": "Anthropic has released a feature named Explore that creates a shared directory for AI-built tools, known as artifacts, within its Claude platform. Designed primarily for Claude Teams and Enterprise subscribers, the hub allows employees to publish, pin, and clone interactive dashboards, code projects, and data visualizers created by coworkers, eliminating the need to manually send direct sharing links. Anthropic also launched a public directory featuring artifacts from company employees and third-party creators, though access is restricted in the EU and UK, and enterprise administrators retain the ability to disable the feature. The update signals Anthropic's broader strategy to expand Claude beyond a simple chat assistant into a collaborative enterprise software ecosystem.",
-   "simple_summary": "Anthropic created a new page called Explore for its Claude AI program. It lets coworkers share and reuse helpful tools like calculators and charts made with the AI. This helps people at the same company avoid wasting time building the exact same tool twice.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 3.0,
-   "composite": 2.5,
+   "headline": "Anthropic Launches Explore Hub for Sharing and Reusing Claude Artifacts",
+   "consensus_summary": "Anthropic has introduced Explore, a directory within Claude that allows users to find, share, and reuse mini-apps and tools created with the AI. Designed primarily for paid workplace accounts, the feature lets employees browse dashboards, calculators, and trackers built by colleagues to avoid duplicate work. Anthropic also launched a public gallery of creations, though it is currently restricted in the European Union and the United Kingdom, and the internal tool remains disabled by default for enterprise tiers.",
+   "summary_long": "Anthropic launched a new feature called Explore that serves as a central repository for \"artifacts\"—interactive mini-applications, dashboards, and documents generated inside Claude. The rollout is aimed at enterprise and team accounts, enabling coworkers to publish and adapt existing internal tools rather than prompting the AI to build identical utilities from scratch. Alongside the private team libraries, Anthropic opened a public directory showcasing artifacts created by employees and individual users, although access to this public page is currently withheld in the UK and EU. The update reflects Anthropic's broader push to expand Claude from an individual conversational assistant into an integrated workplace collaboration platform. Administrative controls remain cautious: enterprise accounts have the feature disabled by default, organizations with HIPAA requirements are excluded from the initial rollout, and IT administrators are urged to review security permissions before employees integrate third-party artifacts.",
+   "simple_summary": "Anthropic added a new section called Explore to its Claude AI program. It lets coworkers find and reuse custom mini-apps and tools made by other people at their company so they do not have to build them twice. Some tools are also shared publicly, though the feature is not yet available in every country.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Enterprise-focused outlets emphasize workplace IT security and competition with office suites, while consumer tech outlets highlight the public directory and username registration."
+    }
+   ],
+   "scale": 2.5,
+   "permanence": 3.5,
+   "composite": 3.0,
    "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
@@ -37848,9 +38491,9 @@
    "score_history": [
     {
      "at": "2026-12-09T19:00:00+00:00",
-     "scale": 2.0,
-     "permanence": 3.0,
-     "composite": 2.5
+     "scale": 2.5,
+     "permanence": 3.5,
+     "composite": 3.0
     }
    ],
    "event_date": "2026-12-09T19:00:00+00:00"
@@ -39980,6 +40623,174 @@
     }
    ],
    "event_date": "2026-12-09T22:23:37+00:00"
+  },
+  {
+   "id": "8a772f43f67b8415",
+   "headline": "Wisconsin Republican Party struggles to field competitive Supreme Court candidate",
+   "consensus_summary": "The Wisconsin Republican Party is facing significant difficulty in recruiting a viable candidate for the upcoming state Supreme Court election, with party leadership suggesting they may only field a \"token\" challenger. Currently, Milwaukee Judge Pedro Colón is running effectively unopposed, having secured endorsements from various legal figures and law enforcement associations, including the Milwaukee Deputy Sheriffs’ Association.",
+   "summary_long": "The Wisconsin Republican Party is struggling to mount a competitive challenge for the state Supreme Court, as party chair Howard Marklein recently indicated that the party has failed to recruit a strong candidate for the April election. As a result, the party may settle for a \"token\" candidate rather than a serious contender. Meanwhile, Milwaukee Judge Pedro Colón has emerged as the primary figure in the race, running without significant opposition and garnering support from both judicial colleagues and the Milwaukee Deputy Sheriffs’ Association. This development highlights a potential shift in the state's judicial election landscape, where the lack of a robust Republican challenge could leave the court's ideological balance unchallenged by the party apparatus.",
+   "simple_summary": "The Republican Party in Wisconsin is having trouble finding a candidate to run for a seat on the state's highest court. Because of this, a judge named Pedro Colón is running for the position with almost no competition. He has already received support from police groups and other judges.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets focus on the Republican Party's internal recruitment failures, while others emphasize the consolidation of support behind Judge Colón."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Hill",
+    "Urban Milwaukee",
+    "WKOW",
+    "Wisconsin Law Journal"
+   ],
+   "links": [
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/state-watch/6270086-wisconsin-gop-supreme-court-candidate",
+     "title": "Wisconsin GOP chair says party may only field ‘token’ Supreme Court candidate",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Wisconsin Law Journal",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLVl6V01UbHNQM0VNTVpFd2ZZRVdudE5MWUlFb0dITENXTHpYajZXZ1RIemtzS2hLdmFIclAtS1NFTWUxTTRic1VXZ05ieUQ2TUxzTDAtamt6dzJnSUdWZS1pZnJwOXdIVWkwLUVMT0duSFRtd0hyRURxYk9Ba2VjOUNwREs5cERGeTdQYW5pVlpzNC1Lcnp3ekI5YUdjQQ?oc=5",
+     "title": "Pedro Colón runs unopposed in Wisconsin Supreme Court election",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "WKOW",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNT1BndWx0cnJON08zZVlfMlNOMDh2ZzhpWlppN1hmSk1XLWZZOWpWYmtNdHJZeGVxRU02NzJJak9LMV8tbW9tcVVoM01OMTdUZW5Xa3pKeDZxb2lfTUgtc2ZKeVVHajF6c0xPZzNsbERkYnhIUVZucDRsTGFwZFB6QkJLYjV3aEhvcG1IMlJxZE9QaXJpR0F1cmtBTzN6cXFHUHVxUEFfWGJkdm5udUVweWVMTHpIdjhBR2luTE1LakttRUwxbmstdjM2SGRjQkMzNFNlYndSMldtZUZQNDZJM2RR?oc=5",
+     "title": "Several justices back Milwaukee judge's Wisconsin Supreme Court run",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Urban Milwaukee",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdVIyNzFXX1c1ZHN2WllQa0pBLXlBSzdhLWF2Q0gxY05uNHdCcUo0SVo3eEN0aHhFM0pSWnoyeHNqQ3NpOUFYaDZabkEzelM3UGdJOU1ZWTRLNjlfZTVGYkxQbHdrWmdoNGtGTWlOS3ZQQ290a1dXTS1lenpyRXh0SFNRTDZKbWpOWXJ3cG5tRlpTcWNvNl9Lckk2NFlETG05VDJla29xRjRPRXVYTWl0X0VzMXpDRWdvNjVJQkhicUlOamgyeDZ3bGNJVUV3Zw?oc=5",
+     "title": "Milwaukee Deputy Sheriffs’ Association Endorses Judge Pedro Colón for Wisconsin Supreme Court",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://thehill.com/homenews/state-watch/6270086-wisconsin-gop-supreme-court-candidate",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-09T22:28:07+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-09T22:28:07+00:00"
+  },
+  {
+   "id": "5b08cf49586cf743",
+   "headline": "Federal Reserve maintains independence by raising interest rates despite executive pressure",
+   "consensus_summary": "The U.S. Federal Reserve board voted unanimously to increase interest rates by a quarter point, directly defying private pressure from President Trump to implement rate cuts. Despite repeated attempts by the administration to influence monetary policy through threats and allegations against board members, the central bank proceeded with the hike to address ongoing inflation concerns.",
+   "summary_long": "The U.S. Federal Reserve board voted unanimously to increase interest rates by a quarter point, directly defying private pressure from President Trump to implement rate cuts. Despite repeated attempts by the administration to influence monetary policy through threats and allegations against board members, the central bank proceeded with the hike to address ongoing inflation concerns. The Federal Reserve is designed to operate independently of political cycles to prioritize long-term economic stability over short-term market performance. While the administration has sought to leverage political influence to boost market sentiment, the Fed's decision underscores the institutional resilience of its independence. The move highlights a persistent tension between the executive branch's desire for immediate economic stimulus and the central bank's mandate to manage inflation.",
+   "simple_summary": "The Federal Reserve decided to raise interest rates to help control inflation. This happened even though President Trump privately asked them to lower rates to help the economy. The Fed is designed to make these decisions independently to keep the country's economy stable in the long run.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether the Fed's decision is a sign of institutional strength or if the Fed is currently misidentifying the primary economic targets for its policy."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Central Banks",
+    "Inflation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "FT Global Economy",
+    "Vox",
+    "investorideas.com"
+   ],
+   "links": [
+    {
+     "source": "Vox",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/513853/trump-federal-reserve-rate-hike-inflation",
+     "title": "The Fed ignores Trump",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "FT Global Economy",
+     "url": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
+     "title": "Fed ignores Trump’s demands for deep rate cuts",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "investorideas.com",
+     "url": "https://www.investorideas.com/news/2026/main/12101-fed-ignores-trump-but-its-firing-at-the-wrong-target.asp",
+     "title": "Fed Ignores Trump , but It Firing at the Wrong Target",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.vox.com/the-logoff-newsletter-trump/513853/trump-federal-reserve-rate-hike-inflation",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-09T22:40:00+00:00",
+     "scale": 5.0,
+     "permanence": 2.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-09T22:40:00+00:00"
   },
   {
    "id": "0ba5ed02c8d84e5a",
@@ -44796,6 +45607,79 @@
    "event_date": "2026-12-10T08:12:00+00:00"
   },
   {
+   "id": "69e760680e6ae0f0",
+   "headline": "COP31 climate summit concludes without consensus on finance",
+   "consensus_summary": "The COP31 climate summit has concluded without a formal agreement on climate finance, leaving international efforts to fund global decarbonization and adaptation in a state of uncertainty. The failure to reach a consensus has prompted stakeholders, including international development organizations and religious advocacy groups, to re-evaluate the efficacy of the current multilateral negotiation framework.",
+   "summary_long": "The COP31 climate summit ended without a finalized agreement on climate finance, marking a significant setback for international climate diplomacy. The breakdown in negotiations has created a vacuum regarding how developed nations will support climate mitigation and adaptation in the Global South, a core pillar of previous climate accords. Analysts and observers are now questioning the viability of the current COP process, noting that the inability to secure financial commitments undermines the credibility of future climate pledges. The lack of a clear path forward forces a shift in focus toward alternative funding mechanisms and regional cooperation, as the traditional consensus-based model faces increasing strain from geopolitical and economic divisions.",
+   "simple_summary": "The latest global climate meeting ended without a deal on how to pay for environmental projects. This failure makes it harder for countries to work together on climate change. Experts are now looking for new ways to fund these efforts since the old system is not working.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Global Sisters Report focuses on the moral and humanitarian implications for vulnerable communities, while the Center for Global Development emphasizes the technical and strategic challenges facing EU climate policy."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 3.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Climate Policy",
+    "Diplomacy"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Center for Global Development",
+    "Global Sisters Report"
+   ],
+   "links": [
+    {
+     "source": "Global Sisters Report",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlQzem5KbEpFX3FfaDZZWUM3RlBydjRGaWlGOU1WYzRJVktPQnJoV2RwQk1NM2I1OEhaRWZrcFdWbWhoQlVQajZYQU1xNnF2U1ZDOHhCWi1ydG1KTUJSeVhfS0NpVUt5c1hjUG5DejhiMFhVOXg1N2sxdUI0UUJ6SlpJSTVBYXZxWXRtUV84X1lmNVZreS1ZX2JOYTVFaER5ZXpYNjg5cFN5VXlhckJoRGFINDA?oc=5",
+     "title": "After COP31's breakdown, sisters face harder question about future of climate talks",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Center for Global Development",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mWnZlLXF0aFZJOV92aG1ETnF2NW9HY1RndVFLZjYzVXBLNVRYY2x2cDI1UGxXRDZkLUpPWUlrazZRZDlMbzF0akFPOUgwYjVGN096aDlkeklKWkhnMllqdXFqVHlWQlJyN1hhWUY3Vm1TWjlS?oc=5",
+     "title": "COP31 and Climate Finance: Where Next for the EU?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWlQzem5KbEpFX3FfaDZZWUM3RlBydjRGaWlGOU1WYzRJVktPQnJoV2RwQk1NM2I1OEhaRWZrcFdWbWhoQlVQajZYQU1xNnF2U1ZDOHhCWi1ydG1KTUJSeVhfS0NpVUt5c1hjUG5DejhiMFhVOXg1N2sxdUI0UUJ6SlpJSTVBYXZxWXRtUV84X1lmNVZreS1ZX2JOYTVFaER5ZXpYNjg5cFN5VXlhckJoRGFINDA?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-10T09:04:53+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-10T09:04:53+00:00"
+  },
+  {
    "id": "4030e20407837740",
    "headline": "Time names Anthropic CEO Dario Amodei as Person of the Year for 2026",
    "consensus_summary": "Time magazine has named Dario Amodei, the co-founder and chief executive of Anthropic, as its 2026 Person of the Year, citing his central role in shaping the rapid trajectory and public debate surrounding artificial intelligence.",
@@ -46106,6 +46990,97 @@
     }
    ],
    "event_date": "2026-12-10T10:26:36+00:00"
+  },
+  {
+   "id": "305a71d346ca4d45",
+   "headline": "Consumer technology and media gift guides for the holiday season",
+   "consensus_summary": "Major technology and lifestyle publications have released curated gift guides for the holiday season, focusing on music-related hardware, retro audio equipment, and niche hobbyist accessories. These recommendations span a wide range of price points, from budget-friendly stocking stuffers under $50 to specialized audio components and archival collectibles intended for enthusiasts.",
+   "summary_long": "Technology and lifestyle outlets have published their annual holiday gift guides, emphasizing products tailored to music lovers and tech enthusiasts. The recommendations include a variety of items such as vinyl storage solutions, refurbished retro electronics like the iPod Classic, DIY audio kits, and specialized digital-to-analog converters. These guides are designed to assist consumers in navigating holiday shopping by categorizing products by price, utility, and specific interest groups. While the products vary significantly in function—ranging from high-fidelity audio equipment to simple archival books for concert memorabilia—the collective focus is on providing gift ideas for individuals with specific, often niche, hobbies.",
+   "simple_summary": "Several websites have published lists of gift ideas for the holidays. These lists suggest items for people who love music, such as record players, old-fashioned music players, and special books. The guides help shoppers find gifts that fit different budgets.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets focus exclusively on budget-conscious tech deals, while others emphasize curated, lifestyle-oriented gift selections."
+    }
+   ],
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0,
+   "pre_score": 5.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 5,
+   "news_source_count": 3,
+   "news_lineage_count": 5,
+   "analysis_sources": [],
+   "item_count": 5,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Android Authority",
+    "The Guardian Technology",
+    "Wired"
+   ],
+   "links": [
+    {
+     "source": "Wired",
+     "url": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers",
+     "title": "The 12 Best Gifts for Music Lovers",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian Technology",
+     "url": "https://www.theguardian.com/thefilter-us/2026/dec/10/hard-to-buy-for-christmas-gift-ideas",
+     "title": "Best 10 gift ideas for people who are impossible to shop for – inspired by our own carts",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/tech-gift-deals-under-50-3744775",
+     "title": "The best tech gift deals under $50",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/tech-gift-deals-under-100-3744819",
+     "title": "The best tech gift deals under $100",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/tech-gift-deals-under-200-3745318",
+     "title": "The best tech gift deals under $200",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.wired.com/story/the-12-best-gifts-for-music-lovers",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-10T10:30:00+00:00",
+     "scale": 1.0,
+     "permanence": 1.0,
+     "composite": 1.0
+    }
+   ],
+   "event_date": "2026-12-10T10:30:00+00:00"
   },
   {
    "id": "6ab7bc19c21db837",
@@ -49036,6 +50011,74 @@
    "event_date": "2026-12-10T14:07:35+00:00"
   },
   {
+   "id": "2923bba95bd3e89a",
+   "headline": "UK hospitals face record flu-related admissions as winter pressures mount",
+   "consensus_summary": "England has recorded its highest number of hospital patients with influenza since data collection began in 2021, with 5,793 daily admissions reported for the week ending December 8. This surge, driven primarily by the H1N1 strain, has strained NHS capacity, leading to increased wait times in emergency departments and the return of corridor-based patient care. Health officials note that vaccine effectiveness is currently estimated between 25% and 35%, and the early onset of the flu season is compounding existing challenges with ambulance response times and hospital bed availability.",
+   "summary_long": "England has recorded its highest number of hospital patients with influenza since data collection began in 2021, with 5,793 daily admissions reported for the week ending December 8. This surge, driven primarily by the H1N1 strain, has strained NHS capacity, leading to increased wait times in emergency departments and the return of corridor-based patient care. Health officials note that vaccine effectiveness is currently estimated between 25% and 35%, and the early onset of the flu season is compounding existing challenges with ambulance response times and hospital bed availability. The NHS is currently managing these seasonal pressures alongside a significant number of Covid-19 patients, further limiting bed capacity. Experts from the King's Fund and the Society for Acute Medicine warn that the health service is being stretched beyond its current operational limits, noting that the government's goal to eliminate corridor care is being undermined by the current influx of patients.",
+   "simple_summary": "Hospitals in England are seeing more flu patients than at any time since 2021. This early start to the flu season is making it harder for doctors to see patients quickly, leading to long waits in emergency rooms. Health experts say the current flu vaccine is less effective than usual, which is adding to the pressure on the healthcare system.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 2.0,
+   "composite": 2.8,
+   "pre_score": 3.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 2,
+   "news_source_count": 3,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Health",
+    "belfastlive.co.uk",
+    "cambridge-news.co.uk"
+   ],
+   "links": [
+    {
+     "source": "BBC Health",
+     "url": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+     "title": "Flu cases in hospital hit record high as NHS warns of tough winter",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "cambridge-news.co.uk",
+     "url": "https://www.cambridge-news.co.uk/news/health/nhs-issues-friday-december-11-35037575",
+     "title": "NHS issues Friday , December 11 deadline as flu hits record levels",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bbc.co.uk/news/articles/ck782yeq4nw5o?at_medium=RSS&at_campaign=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-10T14:31:08+00:00",
+     "scale": 3.5,
+     "permanence": 2.0,
+     "composite": 2.8
+    }
+   ],
+   "event_date": "2026-12-10T14:31:08+00:00"
+  },
+  {
    "id": "2f1fdd7f0031ba5f",
    "headline": "Prosecutors Seek 13-Year Prison Sentence for Former Wirecard CEO Markus Braun",
    "consensus_summary": "Following a four-year trial, German prosecutors have requested a 13-year prison sentence for Markus Braun, the former chief executive of failed payment processing firm Wirecard, on charges including commercial gang fraud, embezzlement, and market manipulation.",
@@ -49811,6 +50854,84 @@
     }
    ],
    "event_date": "2026-12-10T16:47:12+00:00"
+  },
+  {
+   "id": "af0d5df87897f070",
+   "headline": "Southern California water district commits to major Colorado River usage cuts",
+   "consensus_summary": "The Metropolitan Water District of Southern California has agreed to reduce its Colorado River water consumption by over 818,000 acre-feet over the next two years, fulfilling the majority of California's required cuts under a federal management plan. This commitment enables the Lower Basin states—California, Arizona, and Nevada—to align with federal water allocation targets through 2025, even as legal disputes continue regarding long-term management of the river beyond 2028.",
+   "summary_long": "The Metropolitan Water District of Southern California (MET) has pledged to leave 818,000 acre-feet of water in the Colorado River over the next two years, a move that accounts for more than 90 percent of California's total required reductions. This decision finalizes the Lower Basin states' compliance with the current federal two-year management plan, which was necessitated by historic drought and chronic overconsumption. While this agreement stabilizes water usage in the short term, regional tensions remain high. The U.S. Department of Justice has moved to dismiss a lawsuit filed by Arizona and Nevada that challenges federal authority over the river's long-term management, arguing that such disputes must be settled by the Supreme Court. The river remains a critical resource for 40 million people, and while this agreement provides a temporary reprieve, no long-term consensus on water rights or usage beyond 2028 has been reached.",
+   "simple_summary": "A major water agency in Southern California has agreed to use much less water from the Colorado River for the next two years. This helps the states that rely on the river follow a new federal plan to save water during a long drought. However, the states are still arguing in court about who gets to use the water in the future.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the cooperative nature of the water cuts, while others focus on the escalating legal conflict between the states and the federal government."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "ABC15 Arizona",
+    "Inside Climate News",
+    "Live Science"
+   ],
+   "links": [
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
+     "title": "Southern California Will Make 90 Percent of Water Cuts State Needs to Meet Colorado River Plan",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Live Science",
+     "url": "https://www.livescience.com/planet-earth/rivers-oceans/the-colorado-river-is-vanishing-can-experts-save-the-wests-water",
+     "title": "The Colorado River is vanishing. Can experts save the West's water?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "ABC15 Arizona",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeldDcmNBaWoxSl9zYjdTNnQ4R0p6MmZzd2EweU5LSUFXcHhhbU1GS2lnWlFoRThVLURMb1FMenBEUGJmYlFpc2dKcklJcEdGTGpkRkNQQXdXeUhJMVdneFdFRW02cnpkczFhdkpocWxDVmNzTHFCYWJjMWpfZ1pyeWhPYk96M0t6X2hVTzdXLTlwZVJnUzZSS3NjWjRYcUdjRFE?oc=5",
+     "title": "Arizona's Colorado River water fight could head to U.S. Supreme Court",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideclimatenews.org/news/10122026/colorado-river-plan-southern-california-water-cuts",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-10T17:00:00+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-10T17:00:00+00:00"
   },
   {
    "id": "33502a37903e6946",
@@ -50656,12 +51777,13 @@
   "2026-12-10T15:13:51.610876+00:00",
   "2026-12-10T16:16:07.856041+00:00",
   "2026-12-10T21:14:27.291320+00:00",
-  "2026-12-10T22:15:38.966378+00:00"
+  "2026-12-10T22:15:38.966378+00:00",
+  "2026-12-10T22:46:41.930363+00:00"
  ],
  "funnel": {
-  "items_read": 128063,
-  "events_scored": 316,
-  "above_bar": 20,
+  "items_read": 153741,
+  "events_scored": 330,
+  "above_bar": 21,
   "bar": 5.5
  }
 }
