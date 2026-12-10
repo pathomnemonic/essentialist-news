@@ -1,13 +1,18 @@
 {
  "id": "98623c1d521bf3e3",
- "headline": "Anthropic Introduces 'Explore' Hub to Share Claude-Generated Tools",
- "consensus_summary": "Anthropic has launched a new feature called Explore for its Claude AI platform, enabling users on corporate and enterprise plans to share, discover, and reuse custom AI tools created by colleagues. The repository collects user-generated artifacts\u2014such as metrics dashboards, calculators, and simple web applications\u2014into a central hub to reduce duplicate effort within organizations. Anthropic also opened a limited public version of the hub for individual users, subject to regional restrictions in the European Union and the United Kingdom.",
- "summary_long": "Anthropic has released a feature named Explore that creates a shared directory for AI-built tools, known as artifacts, within its Claude platform. Designed primarily for Claude Teams and Enterprise subscribers, the hub allows employees to publish, pin, and clone interactive dashboards, code projects, and data visualizers created by coworkers, eliminating the need to manually send direct sharing links. Anthropic also launched a public directory featuring artifacts from company employees and third-party creators, though access is restricted in the EU and UK, and enterprise administrators retain the ability to disable the feature. The update signals Anthropic's broader strategy to expand Claude beyond a simple chat assistant into a collaborative enterprise software ecosystem.",
- "simple_summary": "Anthropic created a new page called Explore for its Claude AI program. It lets coworkers share and reuse helpful tools like calculators and charts made with the AI. This helps people at the same company avoid wasting time building the exact same tool twice.",
- "sources_differ": null,
- "scale": 2.0,
- "permanence": 3.0,
- "composite": 2.5,
+ "headline": "Anthropic Launches Explore Hub for Sharing and Reusing Claude Artifacts",
+ "consensus_summary": "Anthropic has introduced Explore, a directory within Claude that allows users to find, share, and reuse mini-apps and tools created with the AI. Designed primarily for paid workplace accounts, the feature lets employees browse dashboards, calculators, and trackers built by colleagues to avoid duplicate work. Anthropic also launched a public gallery of creations, though it is currently restricted in the European Union and the United Kingdom, and the internal tool remains disabled by default for enterprise tiers.",
+ "summary_long": "Anthropic launched a new feature called Explore that serves as a central repository for \"artifacts\"\u2014interactive mini-applications, dashboards, and documents generated inside Claude. The rollout is aimed at enterprise and team accounts, enabling coworkers to publish and adapt existing internal tools rather than prompting the AI to build identical utilities from scratch. Alongside the private team libraries, Anthropic opened a public directory showcasing artifacts created by employees and individual users, although access to this public page is currently withheld in the UK and EU. The update reflects Anthropic's broader push to expand Claude from an individual conversational assistant into an integrated workplace collaboration platform. Administrative controls remain cautious: enterprise accounts have the feature disabled by default, organizations with HIPAA requirements are excluded from the initial rollout, and IT administrators are urged to review security permissions before employees integrate third-party artifacts.",
+ "simple_summary": "Anthropic added a new section called Explore to its Claude AI program. It lets coworkers find and reuse custom mini-apps and tools made by other people at their company so they do not have to build them twice. Some tools are also shared publicly, though the feature is not yet available in every country.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Enterprise-focused outlets emphasize workplace IT security and competition with office suites, while consumer tech outlets highlight the public directory and username registration."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 3.5,
+ "composite": 3.0,
  "pre_score": 4.6,
  "score_flags": [],
  "summary_kind": "llm",
@@ -73,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-09T19:00:00+00:00",
-   "scale": 2.0,
-   "permanence": 3.0,
-   "composite": 2.5
+   "scale": 2.5,
+   "permanence": 3.5,
+   "composite": 3.0
   }
  ],
  "event_date": "2026-12-09T19:00:00+00:00"
