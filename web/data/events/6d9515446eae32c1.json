@@ -1,0 +1,123 @@
+{
+ "id": "6d9515446eae32c1",
+ "headline": "Federal Reserve raises interest rates despite presidential pressure",
+ "consensus_summary": "The United States Federal Reserve raised interest rates following a late-night appeal and subsequent public criticism from President Donald Trump, who accused central bank officials of attempting to harm the national economy. Despite the president's efforts to influence monetary policy through direct letters and public statements, the independent institution proceeded with the rate increase, highlighting the structural limits of presidential authority over central banking.",
+ "summary_long": "The United States Federal Reserve enacted an interest-rate increase despite direct appeals and intense public criticism from President Donald Trump. Over a weekend prior to the decision, the president reached out to members of the Federal Reserve's Board of Governors urging lower borrowing costs, and subsequently accused the central bank of actively trying to undermine economic growth. The move marked the second rate hike in a three-month period and underscored the enduring institutional independence of the nation's monetary policy authority, as political pressure failed to alter the trajectory of the central bank's decisions. Observers noted that structural safeguards effectively insulate the Federal Reserve from executive interference, limiting the administration's ability to reshape monetary governance despite ongoing public opposition.",
+ "simple_summary": "The Federal Reserve raised interest costs for borrowers even though the President demanded that they lower them. The President publicly criticized the central bank, but officials proceeded with the rate hike anyway because the institution operates independently.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the political conflict and presidential pressure, while others focus primarily on the economic mechanics of the rate hike."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 5.5,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "Macroeconomics",
+  "Policy & Law"
+ ],
+ "source_count": 8,
+ "outlet_count": 8,
+ "lineage_count": 8,
+ "news_source_count": 8,
+ "news_lineage_count": 8,
+ "analysis_sources": [],
+ "item_count": 8,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Central Banks",
+  "Courts"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Axios",
+  "NYT Business",
+  "Politico",
+  "Reuters",
+  "The Hill",
+  "Vox",
+  "Washington Post Politics",
+  "Yahoo Finance"
+ ],
+ "links": [
+  {
+   "source": "Washington Post Politics",
+   "url": "https://www.washingtonpost.com/politics/2026/12/09/trump-berates-fed-governors-ahead-likely-interest-rate-hike",
+   "title": "Trump berates Fed governors ahead of likely interest-rate hike",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/09/trump-fed-warsh-warren-democrats-senate",
+   "title": "How Trump has failed to reshape the Federal Reserve",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT Business",
+   "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+   "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Vox",
+   "url": "https://www.vox.com/today-explained-newsletter/513655/dec-2026-interest-rate-hike",
+   "title": "How the Fed\u2019s interest rate hike affects you",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1h5NjdKbHBqNklCN19DZklKSTFBaUVMQ181MXcyNW9EZGxZei1YdWtMZ1pfRGRST0JIclY5VkVvM1FVQkhzOEMxdjVaTWZYb2tJaUc3UnJwb2ROdU9sVjhqQ3ZXaU9XNy1UaGZsWFB6amZSODV3MVRSX0ZidmpmNUdkUHQ4UVZkVUE0akl0azhldXFYQmc4Y1ZR?oc=5",
+   "title": "Trump Accuses Fed of Trying to \u2018Kill\u2019 US Economy With Rate Hike",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Politico",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREduZkNJc29YNkUxU0RfcHhUblFrWHBVM0t0a3NWVkdCeHFlVzJYa2tpSWRjWkQzNFE1empBRUY2Q25MV1RtUFNlVlVyeDhMTllJTnV5UkZqSHJ4WWhsLVZwOFRLR0NCVGEzSzR1Y2dWUGV5S1JxdUZZNzB3aWxNNzlLYkFNNFdmb08tMTlGYW1xd1BLMjBFY05abTUzUHV5cXJ4NVo1Y1gxdjFpYTBNcFpYZmVHR3M?oc=5",
+   "title": "Trump accuses Fed of \u2018doing everything possible to kill\u2019 the economy",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6270191-trump-slams-fed-rate-hike",
+   "title": "Trump blasts Fed for trying to \u2018kill\u2019 the economy",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcFJ1MTFhZ3ZjeS1QbEwtZktRMWRGMWxXdy1BcGtfQ0ZfLVhPRVYydlQxRWhlWUpQQjU5VVVxY1hncnZRcXVzcUdaSHhvdnhBUk8xZ0oxdHhjb1FxYThXWExKRWE3dnJackZTZlpqaDhUeVhfdXYwWTlENGZKb25GNFBZRUdyYkdSTGZibnFIN0RUcGpsS05mVnFIZWo5aFlGd29fNDZ3S01aLWFlcFVINml3?oc=5",
+   "title": "Fed rate hike exposes Trump's dimming influence over US central bank",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.washingtonpost.com/politics/2026/12/09/trump-berates-fed-governors-ahead-likely-interest-rate-hike",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-09T10:55:49+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-09T10:55:49+00:00"
+}
