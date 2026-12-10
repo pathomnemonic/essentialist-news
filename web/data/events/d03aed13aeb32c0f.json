@@ -1,19 +1,22 @@
 {
  "id": "d03aed13aeb32c0f",
- "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
- "consensus_summary": "NASA has released the first images from the Nancy Grace Roman Space Telescope, and experts say they are already illuminating the universe in eye-popping detail.",
- "summary_long": "NASA has released the first images from the Nancy Grace Roman Space Telescope, and experts say they are already illuminating the universe in eye-popping detail. The images showcase a host of phenomena, from stellar nurseries to the core of the Milky Way Galaxy \u2014 and the telescope's handlers say this is just the start. The Roman Telescope launched from NASA's Kennedy Space Center in Florida on Aug.",
- "simple_summary": "NASA has released the first images from the Nancy Grace Roman Space Telescope, and experts say they are already illuminating the universe in eye-popping detail.",
+ "headline": "NASA Releases First Images from Nancy Grace Roman Space Telescope",
+ "consensus_summary": "NASA has unveiled the initial batch of scientific images captured by the Nancy Grace Roman Space Telescope, marking the official commencement of its deep-space mapping mission. Launched in August and stationed a million miles from Earth, the observatory demonstrated its wide-field imaging capabilities by photographing targets including the Carina Nebula, the Large Magellanic Cloud, and the center of the Milky Way. The telescope is designed to collect data at a rate vastly exceeding previous observatories to aid researchers studying dark energy, dark matter, and exoplanets.",
+ "summary_long": "NASA has published the first operational images from the Nancy Grace Roman Space Telescope, showcasing the observatory's unprecedented field of view and high-resolution capabilities. Captured during its early observation campaign, the initial releases include detailed views of stellar nurseries, nearby galaxies, and millions of stars toward the center of the Milky Way, rendered at scales surpassing previous space telescopes like Hubble and James Webb. Positioned a million miles from Earth, the Roman Space Telescope is engineered to survey wide expanses of the cosmos rapidly, generating terabytes of data daily. Its primary scientific objectives include charting billions of galaxies to measure the effects of dark energy and dark matter, discovering thousands of exoplanets using advanced coronagraph technology, and laying the groundwork for future flagship missions like the Habitable Worlds Observatory.",
+ "simple_summary": "NASA has shared the first photos taken by its new space telescope, named the Nancy Grace Roman Space Telescope. These pictures show distant stars, colorful clouds of space dust, and nearby galaxies in incredible detail. Scientists will use this powerful new telescope to study the hidden forces of the universe and search for planets outside our solar system.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 6.5,
+ "composite": 6.0,
  "pre_score": 7.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine",
+  "AI & Technology"
  ],
  "source_count": 16,
  "outlet_count": 16,
@@ -27,7 +30,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -169,16 +174,16 @@
    "kind": "news"
   },
   {
-   "source": "Live Science",
-   "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
-   "title": "NASA's brand new Roman telescope shows off its 'superpowers' in stunning debut photos of the universe",
+   "source": "Popular Science",
+   "url": "https://www.popsci.com/science/first-images-roman-space-telescope",
+   "title": "NASA unveils Roman Space Telescope\u2019s jaw-dropping first images",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "Popular Science",
-   "url": "https://www.popsci.com/science/first-images-roman-space-telescope",
-   "title": "NASA unveils Roman Space Telescope\u2019s jaw-dropping first images",
+   "source": "Live Science",
+   "url": "https://www.livescience.com/space/astronomy/nancy-grace-roman-telescope-shows-off-its-superpowers-in-stunning-debut-photos-of-the-universe",
+   "title": "NASA's brand new Roman telescope shows off its 'superpowers' in stunning debut photos of the universe",
    "tier": 3,
    "kind": "news"
   },
@@ -224,8 +229,14 @@
   {
    "at": "2026-12-07T11:00:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 6.5,
+   "composite": 5.8
+  },
+  {
+   "at": "2026-12-10T21:48:13.339288+00:00",
+   "scale": 5.5,
+   "permanence": 6.5,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-07T11:00:00+00:00"

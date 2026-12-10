@@ -1,24 +1,27 @@
 {
  "id": "b01d255cc5a7da48",
  "headline": "United States surpasses 300 gigawatts of cumulative solar capacity",
- "consensus_summary": "Data from the Solar Energy Industries Association and Wood Mackenzie shows that cumulative direct-current solar installations in the United States reached 310 gigawatts in the third quarter of 2026, driven by a 10.4-gigawatt addition during the quarter.",
- "summary_long": "Data published by the Solar Energy Industries Association and Wood Mackenzie reveals that cumulative direct-current solar installations in the United States reached 310 gigawatts in the third quarter of 2026. The milestone reflects steady growth in utility-scale deployments, with solar and battery storage together accounting for 76 percent of new power capacity added to the grid over the first nine months of the year. Texas surpassed California to become the leading state for total solar capacity, while residential rooftop installations experienced a slower period. Analysts project that continued demand and recent federal permitting reforms will support further capacity expansion over the next several years.",
- "simple_summary": "The United States now has more than 300 gigawatts of solar power capacity after adding new solar panels this year. Solar power and battery storage made up most of the new energy added to the country's electricity grid. Texas now has more solar power than any other state.",
+ "consensus_summary": "Data from the Solar Energy Industries Association and Wood Mackenzie shows the United States reached 310 gigawatts of cumulative direct-current solar capacity in the third quarter of 2026, driven by utility-scale projects and energy storage additions.",
+ "summary_long": "Official industry figures released in December 2026 reveal that cumulative direct-current solar capacity in the United States has surpassed 300 gigawatts, with solar and battery storage accounting for 76 percent of new grid capacity additions during the first nine months of the year. Texas led all states in new installations, overtaking California in total capacity, while eight states surpassed their entire 2025 installation totals by the end of September. Although residential rooftop solar experienced a slow quarter due to localized regulatory hurdles and high financing costs, utility-scale deployment expanded rapidly. Analysts project that total capacity could double over the next five years, aided by recent federal permitting reforms designed to streamline grid interconnections.",
+ "simple_summary": "The United States now has more than 300 gigawatts of solar power. Large solar farms and battery storage made up most of the new energy added to the power grid this year. Texas installed more solar than any other state.",
  "sources_differ": [
   {
    "type": "forecast",
-   "text": "Wood Mackenzie projects a modest dip in annual solar installations starting in 2029 due to tariffs and expiring tax credits, whereas Rystad Energy forecasts broader global deployment trends for the coming year."
+   "text": "Some industry reports project continued rapid acceleration in capacity, while others anticipate a potential slowdown in annual installations by the end of the decade due to expiring tax credits."
   }
  ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -35,6 +38,7 @@
   "North America"
  ],
  "subtopics": [
+  "Batteries & Storage",
   "Renewables"
  ],
  "single_source": false,
@@ -88,6 +92,12 @@
  "score_history": [
   {
    "at": "2026-12-08T05:01:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-10T21:48:13.339288+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

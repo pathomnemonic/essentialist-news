@@ -6,10 +6,12 @@
  "simple_summary": "US tech company Nvidia said on Monday that it had reinstated Jensen Huang as its CEO \"effective immediately.\" This follows just a matter of days after his resignation after admitting to extramarital affairs, reportedly including a dalliance with a woman who was a Chinese intelligence asset.",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "extractive",
  "scored_by": "extractive",
  "domains": [
@@ -92,6 +94,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-10T21:48:13.339288+00:00",
+   "scale": 5.0,
+   "permanence": 4.5,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-11-23T14:18:00+00:00"

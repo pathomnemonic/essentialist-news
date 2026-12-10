@@ -1,19 +1,27 @@
 {
  "id": "bc9a57881dbf3ea7",
- "headline": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
- "consensus_summary": "The House on Tuesday approved a sprawling and contentious bill that would overhaul environmental laws to make it easier to build big projects in the United States, from gas pipelines and copper mines to subway expansions and long-distance power lines.",
- "summary_long": "The House on Tuesday approved a sprawling and contentious bill that would overhaul environmental laws to make it easier to build big projects in the United States, from gas pipelines and copper mines to subway expansions and long-distance power lines. The bill, which passed by a vote of 249 to 176, would bring about the most drastic revisions to federal permitting rules in decades and could accelerate the development of fossil fuel and renewable energy projects alike. The Senate approved the bill last month, and it now heads to President Trump, who has said he will sign it into law.",
- "simple_summary": "The House on Tuesday approved a sprawling and contentious bill that would overhaul environmental laws to make it easier to build big projects in the United States, from gas pipelines and copper mines to subway expansions and long-distance power lines.",
- "sources_differ": null,
- "scale": 5.0,
+ "headline": "US Congress passes sweeping environmental permitting reform bill",
+ "consensus_summary": "The United States Congress has approved a major bipartisan infrastructure permitting reform package known as the Bipartisan American Affordability and Jobs Act, or BAAJA. The legislation overhauls decades-old environmental review rules to accelerate the development of both fossil fuel and renewable energy projects, as well as transportation and housing infrastructure, while restricting legal challenges from project opponents. Having cleared both the Senate and the House of Representatives, the bill awaits the expected signature of President Donald Trump.",
+ "summary_long": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act, or BAAJA, representing the most substantial revision to federal infrastructure permitting rules in decades. The legislation, which cleared the House after passing the Senate, aims to accelerate the approval process for a wide range of projects including power plants, pipelines, transmission lines, and housing developments. Proponents from business groups, labor unions, and a bipartisan faction of lawmakers argue that streamlining these reviews is necessary to meet surging domestic electricity demand, lower consumer costs, and expand the high-voltage power grid required for renewable energy integration. Conversely, the bill has divided environmental organizations, pitting groups that prioritize rapid transmission line construction against those who object to weakened environmental oversight and restrictions on legal challenges. The legislation now heads to President Donald Trump, who has indicated he will sign it into law.",
+ "simple_summary": "The US Congress has passed a new law to make it much faster and easier to build big energy and construction projects like power lines, pipelines, and solar farms. The rules reduce environmental checks and make it harder for opponents to use lawsuits to delay construction. The bill now goes to President Trump to be signed into law.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the bipartisan collaboration and potential for clean energy expansion, while others highlight the deep divisions among environmentalists and the easing of fossil fuel restrictions."
+  }
+ ],
+ "scale": 8.0,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 6.5,
  "pre_score": 5.3,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -29,7 +37,10 @@
  "regions": [
   "North America"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -96,9 +107,9 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 5.0,
+   "scale": 8.0,
    "permanence": 5.0,
-   "composite": 5.0
+   "composite": 6.5
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

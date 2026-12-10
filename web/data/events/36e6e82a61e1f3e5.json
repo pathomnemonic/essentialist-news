@@ -5,11 +5,13 @@
  "summary_long": "The European Union's Copernicus Climate Change Service confirmed that global average temperatures last month exceeded 2 degrees Celsius above pre-industrial levels for the first time in recorded history. The milestone was reached as November temperatures averaged 2.05C higher than pre-industrial baselines, with daily readings surpassing the 2C threshold on 15 separate days. Scientists attribute the record-breaking warmth to the combination of an underlying human-induced climate warming trend and the peak of a remarkably powerful El Nino cycle in the tropical Pacific Ocean. While researchers emphasize that breaching this monthly threshold does not mean the long-term targets established by the Paris Agreement have officially been permanently exceeded, it provides an unprecedented preview of future global climate conditions.",
  "simple_summary": "Earth's average temperature for November was more than 2 degrees Celsius higher than it was before the industrial era. Scientists say this is the first time a whole month has passed this limit, caused by a mix of long-term climate change and a strong natural weather pattern called El Nino.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.0,
+ "permanence": 5.5,
+ "composite": 5.8,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -108,6 +110,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-10T21:48:13.339288+00:00",
+   "scale": 6.0,
+   "permanence": 5.5,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-10T03:00:01+00:00"

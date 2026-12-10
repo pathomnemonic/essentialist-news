@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize a firm 2029 launch target, while others note that the exact timeline for introduction remains uncertain."
   }
  ],
- "scale": 5.0,
+ "scale": 6.0,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.5,
  "pre_score": 5.8,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -117,6 +119,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-10T21:48:13.339288+00:00",
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-10T04:21:00+00:00"
