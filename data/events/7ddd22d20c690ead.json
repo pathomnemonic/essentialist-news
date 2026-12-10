@@ -1,0 +1,87 @@
+{
+ "id": "7ddd22d20c690ead",
+ "headline": "Nvidia and Emerald AI Plan Flexible Data Center Pilot to Ease Power Grid Strain",
+ "consensus_summary": "Nvidia and startup Emerald AI are constructing a 96-megawatt data center in Northern Virginia designed to dynamically adjust its power usage during periods of peak grid demand. Set to open in early 2027, the facility relies on software to pause, delay, or slow non-urgent artificial intelligence workloads when regional utilities signal high electricity strain. The initiative addresses growing concerns over the rapidly rising power requirements of AI infrastructure, which has triggered local construction moratoriums and federal legislation shifting grid upgrade costs onto data center operators.",
+ "summary_long": "To address the massive electricity demands of expanding artificial intelligence infrastructure, Nvidia and startup Emerald AI are building a 96-megawatt demonstration data center in Northern Virginia. Scheduled to begin operating in early 2027, the facility will use software named Conductor to automatically adjust its power draw in response to signals from PJM Interconnection, the local regional grid operator. Rather than switching to fossil-fuel backup generators, the software categorizes computing tasks, throttling or postponing flexible workloads like AI model training while maintaining speed for time-sensitive tasks like live user queries. The project enters development at a critical juncture: US data center electricity usage is projected to nearly triple by 2030, causing grid interconnection delays of up to a decade, local voter rejections of new facilities, and new federal rules requiring developers to absorb more infrastructure costs. If the Virginia trial proves successful at scale, grid operators anticipate energy-flexible data centers could reduce connection wait times and help prevent consumer rate increases.",
+ "simple_summary": "Engineers are building a new computer facility in Virginia that can slow down its work when the power grid gets too crowded. Instead of using full power during peak times, special software will pause non-urgent tasks until electricity demand drops. If this test works, it could help prevent power shortages as big AI systems grow across the nation.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Technical coverage focuses on software innovations for energy flexibility, while industry outlets emphasize local voter pushback, labor shortages, and federal cost-sharing mandates."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.5,
+ "composite": 3.5,
+ "pre_score": 5.1,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Climate & Energy"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 4,
+ "news_source_count": 3,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "IEEE Spectrum",
+  "Network World",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+   "title": "New Data Center Demos an Energy-Saving Mode",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4258753/how-the-new-jobs-act-will-impact-future-data-center-development.html",
+   "title": "How the new Jobs Act will impact future data center development",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4249321/moratoriums-may-slow-data-center-construction-but-experts-still-predict-a-labor-shortage.html",
+   "title": "Moratoriums may slow data center construction, but experts still predict a labor shortage",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
+   "title": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://spectrum.ieee.org/aurora-energy-flexible-data-center",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-07T17:51:55+00:00",
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-07T17:51:55+00:00"
+}
