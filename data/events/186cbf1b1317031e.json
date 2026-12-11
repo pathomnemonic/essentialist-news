@@ -1,20 +1,22 @@
 {
  "id": "186cbf1b1317031e",
- "headline": "Major cardiology groups overhaul heart disease prevention guidelines to span entire life course",
- "consensus_summary": "Ten leading medical societies, including the American Heart Association and the American College of Cardiology, have released updated clinical guidelines that shift the focus of cardiovascular disease prevention from middle-aged intervention to a lifelong approach beginning before conception. The new recommendations emphasize early screening for children, personalized risk assessment for women based on reproductive history, and the integration of social determinants of health into routine clinical practice to address cardiovascular risks before they manifest as acute events.",
- "summary_long": "Ten leading medical societies, including the American Heart Association and the American College of Cardiology, have released updated clinical guidelines that shift the focus of cardiovascular disease prevention from middle-aged intervention to a lifelong approach beginning before conception. The new recommendations emphasize early screening for children, personalized risk assessment for women based on reproductive history, and the integration of social determinants of health into routine clinical practice to address cardiovascular risks before they manifest as acute events. By moving away from the traditional 'firefighter' model of treating heart attacks after they occur, the guidelines aim to identify and mitigate risk factors\u2014such as hypertension during pregnancy or early-onset atherosclerosis\u2014decades earlier. The guidance also provides specific clinical advice on lifestyle factors, including the risks associated with cannabis and alcohol consumption, and clarifies the limited role of aspirin for primary prevention. This overhaul represents a significant change in medical philosophy, aiming to standardize care across specialties to ensure that cardiovascular health is monitored from childhood through old age.",
- "simple_summary": "Top heart doctors have released new rules that say heart health should be tracked from before birth all the way through old age. Instead of just treating heart problems when they happen in adults, doctors are now encouraged to look for early warning signs in children and pregnant women. This new approach aims to stop heart disease before it starts by focusing on healthy habits and regular checkups throughout a person's entire life.",
+ "headline": "Major cardiology groups update heart disease prevention guidelines to span entire life course",
+ "consensus_summary": "Ten medical societies, led by the American Heart Association and the American College of Cardiology, have released updated clinical guidelines that shift the focus of cardiovascular disease prevention from middle-aged intervention to a lifelong approach beginning before conception. The new recommendations emphasize early screening for children, personalized risk assessment for women based on reproductive history, and the integration of social determinants of health into routine clinical practice.",
+ "summary_long": "Ten medical societies, led by the American Heart Association and the American College of Cardiology, have released updated clinical guidelines that shift the focus of cardiovascular disease prevention from middle-aged intervention to a lifelong approach beginning before conception. The new recommendations emphasize early screening for children, personalized risk assessment for women based on reproductive history, and the integration of social determinants of health into routine clinical practice. By moving away from a 'firefighter' model of treating acute events, the guidelines aim to address atherosclerosis and other risk factors as they manifest in early life. The guidance specifically highlights the long-term cardiovascular implications of pregnancy complications like preeclampsia, the necessity of monitoring blood pressure in children, and the importance of lifestyle factors such as sleep, diet, and the avoidance of substances like cannabis and tobacco. These guidelines represent a significant departure from previous standards that often treated pediatric and adult heart health as separate clinical domains.",
+ "simple_summary": "Leading heart doctors have released new advice saying that heart health care should start before a person is even born. They want doctors to check for heart risks in children and during pregnancy, rather than waiting until people are middle-aged. This new approach aims to prevent heart problems by tracking health habits and risks throughout a person's entire life.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "While all outlets cover the life-course shift, some emphasize the specific warnings regarding cannabis and alcohol, while others focus on the integration of reproductive health markers."
+   "text": "While all outlets focus on the life-course shift, some emphasize the specific inclusion of reproductive health and substance use warnings, while others highlight the integration of pediatric and adult care."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
+ "scale": 5.5,
+ "permanence": 4.5,
  "composite": 5.0,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -72,6 +74,12 @@
    "at": "2026-12-10T19:00:00+00:00",
    "scale": 5.0,
    "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-11T20:47:40.075614+00:00",
+   "scale": 5.5,
+   "permanence": 4.5,
    "composite": 5.0
   }
  ],

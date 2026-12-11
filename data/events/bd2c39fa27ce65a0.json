@@ -1,19 +1,24 @@
 {
  "id": "bd2c39fa27ce65a0",
- "headline": "James Webb Space Telescope reveals how the universe's most hellish worlds are made",
- "consensus_summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions and temperatures.",
- "summary_long": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions and temperatures. How they get there has been a mystery for around three decades since their initial discovery, one that may now be solved, as may be the puzzle of free-floating orphan planets with no stellar parents. New research suggests that giant planets may spend billions of years wandering the Milky Way before falling into orbits bringing them dangerously close to their stars.",
- "simple_summary": "Hot Jupiters are giant planets that orbit extremely close to their host stars, creating hellish conditions and temperatures.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "James Webb Space Telescope observations provide new insights into exoplanet formation and migration",
+ "consensus_summary": "Recent data from the James Webb Space Telescope has provided new evidence regarding the formation and evolution of giant exoplanets, specifically 'hot Jupiters' that orbit very close to their host stars. Researchers have identified chemical signatures suggesting these planets often consume asteroid-like material during their development, and new modeling indicates that the gravitational influence of the Milky Way galaxy itself may drive these giant planets into their extreme, close-in orbits over billions of years. Additionally, the telescope has captured observations of young planets exhibiting stellar-like flaring and potential evidence of the first exomoons orbiting a distant world.",
+ "summary_long": "New findings from the James Webb Space Telescope are reshaping the understanding of how giant gas planets evolve and migrate within their systems. By analyzing the atmospheric composition of seven giant exoplanets, astronomers discovered chemical clues indicating these worlds acquired heavy elements by consuming rocky, asteroid-like bodies. Furthermore, a study published in Nature Astronomy suggests that the gravitational pull of the Milky Way can gradually alter the orbits of distant companion stars, which in turn destabilizes giant planets and forces them into tight, 'hot Jupiter' orbits over billions of years. This mechanism also explains why some planets are ejected from their systems to become rogue, free-floating worlds. Separately, the telescope has observed young planets displaying unexpected flaring activity and identified potential candidates for the first moons ever discovered outside our solar system in the Orion Nebula.",
+ "simple_summary": "Scientists using the James Webb Space Telescope have learned more about how giant planets form and move through space. They found that some planets grow by eating space rocks and that the gravity of our galaxy can slowly push planets into new, strange orbits. They also spotted signs of possible moons orbiting a planet far away from our solar system.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some reports focus on the specific mechanism of galactic gravity driving planetary migration, while others emphasize the discovery of potential exomoons and planetary flaring."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +32,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Biology",
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -77,9 +85,9 @@
  "score_history": [
   {
    "at": "2026-12-08T13:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-08T13:00:00+00:00"

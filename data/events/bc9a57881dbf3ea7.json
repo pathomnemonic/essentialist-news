@@ -1,19 +1,27 @@
 {
  "id": "bc9a57881dbf3ea7",
- "headline": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
- "consensus_summary": "The House on Tuesday approved a sprawling and contentious bill that would overhaul environmental laws to make it easier to build big projects in the United States, from gas pipelines and copper mines to subway expansions and long-distance power lines.",
- "summary_long": "The House on Tuesday approved a sprawling and contentious bill that would overhaul environmental laws to make it easier to build big projects in the United States, from gas pipelines and copper mines to subway expansions and long-distance power lines. The bill, which passed by a vote of 249 to 176, would bring about the most drastic revisions to federal permitting rules in decades and could accelerate the development of fossil fuel and renewable energy projects alike. The Senate approved the bill last month, and it now heads to President Trump, who has said he will sign it into law.",
- "simple_summary": "The House on Tuesday approved a sprawling and contentious bill that would overhaul environmental laws to make it easier to build big projects in the United States, from gas pipelines and copper mines to subway expansions and long-distance power lines.",
- "sources_differ": null,
+ "headline": "US Congress passes sweeping environmental permitting reform bill",
+ "consensus_summary": "The United States Congress has approved a major bipartisan bill to overhaul federal environmental permitting rules, aimed at accelerating infrastructure projects including fossil fuel extraction, renewable energy installations, and high-voltage transmission lines. The legislation, known as the Bipartisan American Affordability and Jobs Act (BAAJA), passed both chambers and awaits signature by President Donald Trump, who has indicated he will sign it into law.",
+ "summary_long": "The United States Congress has passed a sprawling legislative package designed to rewrite federal environmental laws and expedite the approval process for major infrastructure projects nationwide. The bill, designated the Bipartisan American Affordability and Jobs Act (BAAJA), cleared the House of Representatives by a vote of 249 to 176 following Senate approval last month, and now goes to President Donald Trump for his expected signature. The legislation restricts the ability of opponents to challenge infrastructure projects in court and mandates faster federal reviews for initiatives spanning energy generation, transportation, and housing. The measure has divided traditional political and environmental coalitions: while fossil fuel developers, labor unions, and business groups strongly support the changes to spur investment, environmental organizations are sharply split over whether the provisions facilitating renewable energy transmission outweigh the potential damage from eased restrictions on fossil fuel projects.",
+ "simple_summary": "The US Congress passed a new law to make it faster and easier to build big energy projects, roads, and power lines. The bill changes old environmental rules and limits how much people can use the courts to stop construction. The legislation now goes to the president to be signed into law.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the bipartisan cooperation behind the bill, while others highlight the deep divisions it created among environmental groups."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -29,7 +37,10 @@
  "regions": [
   "North America"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -96,6 +107,12 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-11T20:47:40.075614+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

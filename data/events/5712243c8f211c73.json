@@ -1,19 +1,24 @@
 {
  "id": "5712243c8f211c73",
- "headline": "Ensuring Program Integrity for Head Start Programs",
- "consensus_summary": "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs.",
- "summary_long": "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API. Your request has been flagged as potentially automated.",
- "simple_summary": "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "U.S. Administration Proposes Citizenship Verification for Head Start Enrollment",
+ "consensus_summary": "The U.S. Department of Health and Human Services has issued a Notice of Proposed Rulemaking (NPRM) that would require Head Start programs to verify the citizenship or immigration status of children and families seeking enrollment. This proposal coincides with a separate final rule that reduces federal oversight of Head Start programs by delegating more regulatory authority to individual states.",
+ "summary_long": "The U.S. Administration for Children and Families has introduced a proposed rule that would mandate citizenship and immigration status verification for participants in the federally funded Head Start program. This move is intended to restrict program eligibility to U.S. citizens, U.S. nationals, and qualified immigrants. Simultaneously, the agency has finalized a separate rule that rescinds previous federal performance standards, effectively shifting the burden of program oversight and regulatory compliance to state governments. While the final rule on deregulation is currently in effect, the citizenship verification requirement remains a proposal subject to public comment. These changes represent a significant shift in the federal government's approach to early childhood education, moving away from centralized federal standards toward state-level management and stricter eligibility criteria.",
+ "simple_summary": "The U.S. government has proposed a new rule that would require families to prove their citizenship or legal immigration status to enroll in the Head Start program. At the same time, the government has passed a new rule that gives states more control over how these programs are run. These changes mean that federal rules for early childhood education are being reduced and eligibility may become more restricted.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some sources emphasize the administrative deregulation of the program, while others focus specifically on the potential exclusion of immigrant children."
+  }
+ ],
+ "scale": 4.0,
+ "permanence": 3.0,
+ "composite": 3.5,
  "pre_score": 4.9,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -29,7 +34,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Immigration",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,9 +88,9 @@
  "score_history": [
   {
    "at": "2026-12-09T05:05:07+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-09T05:05:07+00:00"

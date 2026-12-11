@@ -1,20 +1,22 @@
 {
  "id": "8725d3c99ff4a93a",
- "headline": "Rivian unveils autonomous D2 rideshare vehicle and expands driver-assistance capabilities",
- "consensus_summary": "Rivian has introduced the D2, a purpose-built autonomous rideshare vehicle developed in partnership with Uber for a planned 2028 deployment, alongside updates to its consumer vehicle lineup and driver-assistance technology.",
- "summary_long": "Rivian held its Autonomy and AI Day, revealing a specialized autonomous vehicle called the D2 designed specifically for driverless Uber fleets and slated to enter service in 2028. The company also detailed its upcoming vehicle developments, including plans to integrate lidar hardware into the R2 platform by early 2027 and the rollout of its Point-to-Point driver-assistance features for consumers. Additionally, Rivian showcased upgrades to its in-vehicle voice assistant capabilities and expanded its software feature set. These announcements highlight the company's broader push into vehicle autonomy and commercial partnerships alongside its core consumer electric vehicle production.",
- "simple_summary": "Rivian announced a new self-driving car made to work with Uber starting in 2028. The company also showed off new computer driving features and smarter assistant technology for its regular SUVs.",
+ "headline": "Rivian expands vehicle lineup and enters autonomous ridesharing market",
+ "consensus_summary": "Rivian has unveiled its new R2 electric midsize SUV alongside the D2, a purpose-built autonomous vehicle developed in partnership with Uber for ridesharing services slated to launch in 2028. During its Autonomy and AI Day, the company also demonstrated its new Point-to-Point driver assistance system and announced upcoming integration of lidar hardware for early 2027.",
+ "summary_long": "Rivian has announced a major expansion of its automotive strategy with the rollout of its second-generation vehicle platform. The R2 midsize SUV represents a crucial push into higher-volume, lower-price territory starting at $44,990, following the success of its luxury R1 models. Alongside the consumer vehicle, Rivian introduced the D2, a specialized variant designed explicitly for driverless Uber operations and scheduled to enter service in 2028. The announcements coincided with a showcase of the company's proprietary autonomy technology, including the imminent release of a Point-to-Point driver assistance feature and plans to incorporate lidar hardware into production vehicles by the first half of 2027.",
+ "simple_summary": "Rivian showed off a new, smaller electric SUV called the R2 that costs less than its older trucks. The company also announced a partnership with Uber to build a self-driving car called the D2 for ride-sharing by 2028. At the same time, Rivian is rolling out new computer-driving features for its regular cars.",
  "sources_differ": [
   {
    "type": "forecast",
-   "text": "Outlets differ on the exact rollout timeline for consumer lidar hardware versus the commercial 2028 Uber deployment."
+   "text": "Outlets differ on whether the D2 rideshare vehicle is planned to debut in 2028 or if testing will begin earlier."
   }
  ],
- "scale": 5.0,
+ "scale": 4.5,
  "permanence": 4.0,
- "composite": 4.5,
+ "composite": 4.2,
  "pre_score": 5.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -105,8 +107,14 @@
   {
    "at": "2026-12-09T14:00:00+00:00",
    "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-11T20:47:40.075614+00:00",
+   "scale": 4.5,
    "permanence": 4.0,
-   "composite": 4.5
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-09T14:00:00+00:00"

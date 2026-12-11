@@ -1,19 +1,27 @@
 {
  "id": "ad4e1d21751627ce",
- "headline": "Joint statement on transition to post-quantum cryptography",
- "consensus_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "summary_long": "We strongly support the guidance issued(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
- "simple_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "sources_differ": null,
- "scale": 5.0,
+ "headline": "Major Technology Firms and NSA Urge Accelerated Migration to Post-Quantum Cryptography",
+ "consensus_summary": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement backing a U.S. government call to accelerate the adoption of NIST post-quantum cryptography standards. The coordinated move follows recent disclosures from frontier AI laboratories regarding cryptographic vulnerabilities, prompting the U.S. National Security Agency to issue an urgent advisory for national security systems to transition immediately.",
+ "summary_long": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement backing a U.S. government call to accelerate the adoption of NIST post-quantum cryptography standards. The coordinated move follows recent disclosures from frontier AI laboratories regarding cryptographic vulnerabilities, prompting the U.S. National Security Agency to issue an urgent advisory for national security systems to transition immediately. Cloudflare responded by moving its internal deadline for full post-quantum implementation forward from 2029 to 2027. While security researchers note that the attacks currently require quantum hardware that does not yet exist and impractical execution times, the acceleration reflects growing industry urgency driven by AI-assisted cryptanalytic research.",
+ "simple_summary": "Major tech companies and the U.S. government are telling organizations to upgrade their data security systems much faster. This comes after new research showed that future quantum computers could eventually break current security codes. Tech companies are now rushing to update their software to keep internet data safe.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate threat to current national security systems, while others stress that existing encrypted data remains safe today."
+  }
+ ],
+ "scale": 6.0,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.5,
  "pre_score": 5.5,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -29,7 +37,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -99,6 +109,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-11T20:47:40.075614+00:00",
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-01T01:04:14+00:00"
