@@ -1,0 +1,118 @@
+{
+ "id": "0e2ac223f9f3ffce",
+ "headline": "Basic Security Flaws in National Immigration Systems Expose Millions of Travel Records",
+ "consensus_summary": "Security researcher Eaton Zveare discovered fundamental vulnerabilities in the passport, visa, and border management systems of six countries\u2014Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia\u2014exposing millions of sensitive travel documents and personal records belonging to international travelers, government officials, and high-profile figures. The flaws, which included missing authentication checks and unauthenticated APIs, allowed unauthorized access to passport numbers, visa applications, and in some instances administrative privileges to approve or deny travel requests. The affected governments have implemented security updates or replaced the compromised platforms following disclosure.",
+ "summary_long": "Security researcher Eaton Zveare has revealed fundamental vulnerabilities in the passport, visa, and immigration platforms of six nations: Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia. The flaws exposed millions of sensitive travel documents and personal records belonging to international travelers, including government officials, European royals, business executives, and prominent tech figures such as OpenAI CEO Sam Altman. The compromised systems suffered from basic oversights, such as missing authentication checks and unauthenticated application programming interfaces, which allowed unauthorized access to sensitive databases and, in certain cases, administrative privileges capable of altering visa statuses or downloading travel records. Evidence indicated that some platforms had already been accessed by unauthorized actors prior to the researcher's disclosure. The affected national authorities have since secured the vulnerable endpoints, replaced legacy systems, or applied software updates.",
+ "simple_summary": "A computer security expert found basic security mistakes in the passport and travel computer systems of six countries. These mistakes allowed unauthorized people to see millions of personal travel records, including information about government leaders and executives. The governments involved have since fixed the computer security problems.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 5.7,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 7,
+ "outlet_count": 7,
+ "lineage_count": 8,
+ "news_source_count": 7,
+ "news_lineage_count": 8,
+ "analysis_sources": [],
+ "item_count": 8,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "Africa",
+  "Asia",
+  "Oceania"
+ ],
+ "subtopics": [
+  "Immigration"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BBC Technology",
+  "Dawn",
+  "Premium Times",
+  "South China Morning Post",
+  "The Guardian World",
+  "The Punch",
+  "Wired"
+ ],
+ "links": [
+  {
+   "source": "Premium Times",
+   "url": "https://www.premiumtimesng.com/foreign/world-foreign/931672-security-flaws-expose-sensitive-immigration-data-in-nigeria-five-other-countries.html",
+   "title": "Security flaws expose sensitive immigration data in Nigeria, five other countries",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Wired",
+   "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems",
+   "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian World",
+   "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+   "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2050547/british-royals-passports-exposed-in-security-breach-of-six-countries-immigration-systems-researcher",
+   "title": "British royals' passports exposed in security breach of six countries' immigration systems: researcher",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Punch",
+   "url": "https://punchng.com/bill-gates-presidents-passports-exposed-via-nigerias-immigration-system-report",
+   "title": "Bill Gates, presidents\u2019 passports exposed via Nigeria\u2019s immigration system \u2014 Report",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Punch",
+   "url": "https://punchng.com/morning-recap-bill-gates-presidents-passports-exposed-13-parties-plan-consensus-presidential-candidate-other-top-stories",
+   "title": "Morning recap: Bill Gates, presidents\u2019 passports exposed, 13 parties plan consensus presidential candidate, other top stories",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Technology",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/news/world/article/3377730/immigration-flaws-6-nations-exposed-passport-data-millions-including-royals",
+   "title": "Royals among millions exposed by immigration flaws across 6 nations, researcher says",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-10T08:00:00+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-10T08:00:00+00:00"
+}

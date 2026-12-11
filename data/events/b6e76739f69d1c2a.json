@@ -1,0 +1,80 @@
+{
+ "id": "b6e76739f69d1c2a",
+ "headline": "Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models",
+ "consensus_summary": "Computer Science > Robotics Title:Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models View PDF HTML (experimental) Abstract:Long-horizon manipulation tasks require a robot to perform a sequence of physical interactions with its environment, typically combining several different skills.",
+ "summary_long": "Computer Science > Robotics Title:Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models View PDF HTML (experimental) Abstract:Long-horizon manipulation tasks require a robot to perform a sequence of physical interactions with its environment, typically combining several different skills. Planning such behaviors efficiently is challenging: given a library of parameterized skills, solutions lie in a vast hybrid space of skill sequences and their parameters, and evaluating each candidate skill's feasibility and effect with a high-fidelity world model such as a physics simulator is computationally expensive. MOSAIC, a recent skill-centric approach, lets the skills guide a non-sequential search toward the regions of this space where they are likely to succeed; however, it pays the full cost of simulation for every parameterized skill it considers.",
+ "simple_summary": "Computer Science > Robotics Title:Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models View PDF HTML (experimental) Abstract:Long-horizon manipulation tasks require a robot to perform a sequence of physical interactions with its environment, typically combining several different skills.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.9,
+ "score_flags": [],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
+ "domains": [
+  "Climate & Energy"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Android Authority",
+  "MacRumors",
+  "TechCrunch",
+  "arXiv cs.AI"
+ ],
+ "links": [
+  {
+   "source": "arXiv cs.AI",
+   "url": "https://arxiv.org/abs/2611.21517",
+   "title": "Lazy-MOSAIC: Accelerating Skill-Centric Manipulation Planning with Learned Skill-Effect World Models",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements",
+   "title": "Google Adds Chat-Based Skill Building to Gemini in Chrome",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-chrome-skills-updates-3745151",
+   "title": "Gemini in Chrome can now use your saved skills automatically",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
+   "title": "Gemini in Chrome can now automatically apply saved AI skills",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://arxiv.org/abs/2611.21517",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-10T18:00:06+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-10T18:00:06+00:00"
+}
