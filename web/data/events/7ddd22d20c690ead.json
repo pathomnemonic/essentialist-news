@@ -1,18 +1,18 @@
 {
  "id": "7ddd22d20c690ead",
- "headline": "US Data Center Expansion Confronts Power Grid Limits and New Regulatory Costs",
- "consensus_summary": "Rapid construction of artificial intelligence and cloud computing infrastructure across the United States is colliding with electrical grid bottlenecks, widespread local pushback, and new federal cost-sharing requirements. Even as non-residential construction data projects domestic data center capacity could nearly double by 2028, voters rejected developments in 40 out of 41 local ballot measures in the recent midterm elections. Simultaneously, the newly enacted Bipartisan American Affordability and Jobs Act obligates large facilities to absorb more grid-upgrade costs. In response to interconnection wait times reaching up to a decade, tech developers, including Nvidia and Emerald AI, are testing energy-flexible facility designs that dynamically throttle or pause non-urgent computing workloads during peak demand rather than drawing inflexible baseload power.",
- "summary_long": "The unprecedented buildout of artificial intelligence infrastructure is straining the physical and regulatory limits of the United States electrical grid. National data center power consumption currently represents roughly 5 percent of all electricity generated and is projected to reach up to 17 percent by 2030, creating interconnection queues of up to a decade in critical hubs like northern Virginia. In response, public and institutional resistance is hardening: local voters rejected proposed data center construction in 40 of 41 municipal ballot initiatives during the midterm elections, while federal lawmakers passed the Bipartisan American Affordability and Jobs Act to force developers to shoulder more infrastructure expenses. Despite these headwinds, construction tracking indicates overall capacity remains on track to nearly double by 2028. To adapt, operators are turning to novel load-management engineering; Nvidia and startup Emerald AI are preparing a 96-megawatt pilot facility slated for 2027 that uses software orchestration to pause or slow down batch computing tasks whenever the surrounding grid faces peak demand.",
- "simple_summary": "Companies are building many new computer warehouses to run artificial intelligence, but there is not enough electricity to power them all. Many towns are voting against new construction, and a new law makes tech firms pay more for power line upgrades. To deal with the power shortage, engineers are testing systems that automatically slow down computers when cities need extra electricity.",
+ "headline": "Surging US data center power demands spark grid pushback, new legislation, and flexible compute pilots",
+ "consensus_summary": "Rapid expansion of artificial intelligence infrastructure is pushing US electricity grids toward capacity limits, triggering policy interventions, local resistance, and technical adaptations. While national non-residential construction data shows data center capacity on track to nearly double by 2028, local voters rejected data center proposals in 40 out of 41 municipal ballot measures during recent elections. In response to mounting strain on utilities, federal lawmakers enacted the Bipartisan American Affordability and Jobs Act to shift more electricity infrastructure costs onto large operators, while developers such as Nvidia and Emerald AI have unveiled a planned 96-megawatt pilot in Virginia designed to voluntarily throttle computing workloads during peak grid demand.",
+ "summary_long": "Electricity consumption from US data centers currently accounts for roughly 5 percent of national power generation and could reach 17 percent by 2030, with regional concentrations like northern Virginia approaching up to half of local electricity demand. This rapid growth has resulted in interconnection queues stretching up to a decade, leading to friction between technology companies, utilities, and local communities. Municipal resistance crystallized in recent elections, where voters rejected 40 out of 41 local ballot initiatives seeking to host new developments. At the federal level, the newly passed Bipartisan American Affordability and Jobs Act aims to force developers to absorb more grid expansion costs. Simultaneously, hardware and software providers are testing technical alternatives to inflexible power draw; Nvidia and startup Emerald AI announced plans for a facility operating in 2027 that dynamically pauses or slows non-critical AI workloads when the power grid is constrained. While some market analyses project that construction momentum will overcome regional bans, industry analysts caution that local opposition, specialized labor shortages, and utility bottlenecks will reshape the speed and structure of AI deployments.",
+ "simple_summary": "Computer centers that power artificial intelligence need massive amounts of electricity, which is straining power grids across the United States. Many towns have voted against building more of these centers, and the government is making companies pay more for the power lines they require. To help solve the problem, tech companies are testing new software that slows down computer tasks during hot days when regular homes need more power.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Tom's Hardware highlights that capacity growth remains aggressive despite moratoriums, whereas Network World focuses on widespread voter rejection and severe staffing bottlenecks."
+   "text": "Tom's Hardware focuses on rapid industry expansion overcoming local restrictions, whereas Network World emphasizes that voter moratoriums and labor constraints pose severe headwinds to project delivery."
   }
  ],
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 4.0,
+ "permanence": 3.5,
+ "composite": 3.8,
  "pre_score": 5.1,
  "score_flags": [],
  "summary_kind": "llm",
@@ -32,9 +32,7 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
+ "regions": [],
  "subtopics": [
   "Artificial Intelligence"
  ],
@@ -80,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-07T17:51:55+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 4.0,
+   "permanence": 3.5,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-12-07T17:51:55+00:00"
