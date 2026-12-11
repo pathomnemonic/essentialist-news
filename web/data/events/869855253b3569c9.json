@@ -1,19 +1,25 @@
 {
  "id": "869855253b3569c9",
- "headline": "What\u2019s a Nobel prize really worth?",
- "consensus_summary": "Thank you for visiting nature.com.",
- "summary_long": "Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer).",
- "simple_summary": "Thank you for visiting nature.com.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+ "consensus_summary": "South African jurist and former UN human rights chief Navanethem 'Navi' Pillay received the 2026 Nobel Peace Prize in Oslo on International Human Rights Day. In her acceptance speech, Pillay criticized recent U.S. sanctions against the International Criminal Court and urged European nations to provide practical support for international judicial institutions.",
+ "summary_long": "South African jurist and former UN human rights chief Navanethem 'Navi' Pillay was awarded the 2026 Nobel Peace Prize at a ceremony in Oslo on International Human Rights Day. In her acceptance speech, Pillay drew upon her experiences living under apartheid to emphasize the possibility of systemic change, while directly criticizing recent U.S. sanctions against the International Criminal Court. Her remarks echoed ongoing tensions surrounding international accountability mechanisms, as the ceremony drew both international recognition and targeted backlash from figures including U.S. President Donald Trump and the Israeli government.",
+ "simple_summary": "A former judge from South Africa named Navi Pillay received the Nobel Peace Prize in Norway. During her speech, she spoke up for human rights and criticized countries that try to punish international courts.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the geopolitical friction around the International Criminal Court, while others focus primarily on Pillay's lifelong human rights career and South African heritage."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
  "pre_score": 7.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "Policy & Law"
  ],
  "source_count": 12,
  "outlet_count": 12,
@@ -28,7 +34,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Courts",
+  "Trade"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -75,13 +84,6 @@
    "kind": "news"
   },
   {
-   "source": "Euronews",
-   "url": "https://www.euronews.com/video/2026/12/11/norway-hundreds-march-by-torchlight-to-honour-nobel-laureate-navi-pillay",
-   "title": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "The Hindu (International)",
    "url": "https://www.thehindu.com/news/international/navi-pillay-receives-nobel-peace-prize-in-norway-says-living-through-apartheid-taught-her-change-is-possible/article71800003.ece",
    "title": "Living through apartheid in South Africa taught me change is possible, says Navi Pillay, as she receives Nobel Peace Prize",
@@ -120,6 +122,13 @@
    "source": "Euronews",
    "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
    "title": "South Africa's Navi Pillay receives 2026 Nobel Peace Prize in Oslo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/11/norway-hundreds-march-by-torchlight-to-honour-nobel-laureate-navi-pillay",
+   "title": "Norway: Hundreds march by torchlight to honour Nobel laureate Navi Pillay",
    "tier": 2,
    "kind": "news"
   },
@@ -171,9 +180,9 @@
  "score_history": [
   {
    "at": "2026-12-10T00:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
   }
  ],
  "event_date": "2026-12-10T00:00:00+00:00"

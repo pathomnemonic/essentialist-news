@@ -1,19 +1,28 @@
 {
  "id": "4b37d538be72cf3a",
- "headline": "Improving Wage Protections for the Temporary and Permanent Employment of Certain Foreign Nationals in the United States",
- "consensus_summary": "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs.",
- "summary_long": "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs. Please visit FederalRegister.gov API documentation or eCFR.gov API documentation to learn more about how to access the API. Your request has been flagged as potentially automated.",
- "simple_summary": "Due to aggressive automated scraping of FederalRegister.gov and eCFR.gov, programmatic access to these sites is limited to access to our extensive developer APIs.",
- "sources_differ": null,
- "scale": 5.0,
+ "headline": "United States Increases Minimum Wage Requirements for Foreign Specialty Work Visas",
+ "consensus_summary": "The United States Department of Labor has issued a final rule raising the minimum wage thresholds for foreign nationals working under H-1B, H-1B1, and E-3 specialty occupation visas, as well as for employment-based green card sponsorships. Set to take effect in February 2027, the regulation alters prevailing wage calculations, directly impacting applicants from countries such as India, which account for the vast majority of approved H-1B petitions.",
+ "summary_long": "The United States Department of Labor has finalized a regulatory update that significantly raises minimum wage benchmarks for temporary and permanent foreign workers in specialty occupations. The new rules apply to H-1B, H-1B1, and E-3 visa holders, alongside the labor certification processes required for EB-2 and EB-3 employment-based green cards. Because applicants from India historically receive nearly 70 percent of approved H-1B petitions, the changes are expected to disproportionately affect Indian technology professionals and the companies that sponsor them. Scheduled to take effect in February 2027, the policy shifts financial compliance standards for employers utilizing international skilled labor pools.",
+ "simple_summary": "The United States government is raising the minimum pay required for foreign workers on certain professional visas, including the H-1B program. Companies will have to pay these workers higher salaries starting in February 2027. This change will mostly affect workers from countries like India who come to the U.S. for technology and specialized jobs.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "While U.S. regulatory notices emphasize the technical wage protection mechanics, international reports focus on the direct financial impact on foreign applicants and specific countries of origin."
+  }
+ ],
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 4.9,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap",
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Policy & Law",
+  "Macroeconomics"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,6 +36,7 @@
  ],
  "translated_from": null,
  "regions": [
+  "Asia",
   "North America"
  ],
  "subtopics": [],
@@ -76,6 +86,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-11T20:47:40.075614+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-11T05:00:00+00:00"
