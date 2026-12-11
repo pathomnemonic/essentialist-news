@@ -1,19 +1,19 @@
 {
  "id": "67a30c4237e07c60",
- "headline": "Annual Geminid Meteor Shower Reaches Peak Activity",
- "consensus_summary": "The Geminid meteor shower reached its annual peak, producing dozens of shooting stars per hour with favorable viewing conditions due to minimal moonlight interference.",
- "summary_long": "The Geminid meteor shower reached its maximum intensity over the weekend, offering stargazers around the world visibility of up to fifty or more meteors per hour. Observers noted that the timing coincided with favorable lunar phases, reducing light pollution and enhancing visibility. Unlike the majority of meteor showers which originate from comets, the Geminids trace their origins to the asteroid 3200 Phaethon, shedding debris that burns brightly upon entering Earth's atmosphere at high speeds.",
- "simple_summary": "A yearly event where many shooting stars fill the night sky has reached its peak. People around the world can look outside at night and see bright streaks of light created by space dust hitting Earth's atmosphere.",
+ "headline": "The upcoming meteor shower that's worth being late to work for",
+ "consensus_summary": "A meteor shower which NASA considers to be one of the most regular and reliable for stargazers is set to peak this weekend.",
+ "summary_long": "A meteor shower which NASA considers to be one of the most regular and reliable for stargazers is set to peak this weekend. The Geminids meteor shower is visible between 4 and 17 December, but will peak on Sunday night with around 150 meteors visible per hour in dark skies. Otago Museum director and astronomer Ian Griffin told Morning Report December is an eventful time in the skies above New Zealand.",
+ "simple_summary": "A meteor shower which NASA considers to be one of the most regular and reliable for stargazers is set to peak this weekend.",
  "sources_differ": null,
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 6.0,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy"
  ],
  "source_count": 10,
  "outlet_count": 10,
@@ -81,6 +81,13 @@
    "kind": "news"
   },
   {
+   "source": "Space.com",
+   "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
+   "title": "The Geminid meteor shower is a cosmic mystery \u2014 and its days may be numbered",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
    "source": "ScienceDaily",
    "url": "https://www.sciencedaily.com/releases/2026/12/261210215139.htm",
    "title": "The year\u2019s strongest meteor shower peaks this weekend with up to 50 shooting stars an hour",
@@ -91,13 +98,6 @@
    "source": "Discover Magazine",
    "url": "https://www.discovermagazine.com/the-geminid-meteor-shower-is-about-to-peak-with-bright-streaks-shed-by-an-asteroid-50090",
    "title": "The Geminid Meteor Shower Is About to Peak With Bright Streaks Shed by an Asteroid",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Space.com",
-   "url": "https://www.space.com/stargazing/meteor-showers/the-geminid-meteor-shower-is-a-cosmic-mystery-and-its-days-may-be-numbered",
-   "title": "The Geminid meteor shower is a cosmic mystery \u2014 and its days may be numbered",
    "tier": 3,
    "kind": "news"
   },
@@ -121,9 +121,9 @@
  "score_history": [
   {
    "at": "2026-12-09T08:00:00+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-09T08:00:00+00:00"
