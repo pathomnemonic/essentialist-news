@@ -1,19 +1,25 @@
 {
  "id": "c6f8e502ff99cf57",
- "headline": "Dems angle for Ukraine aid in shutdown talks",
- "consensus_summary": "They are flexing their muscles in budget negotiations and pushing for substantial new aid for Ukraine as they get ready to take control of Congress.",
- "summary_long": "They are flexing their muscles in budget negotiations and pushing for substantial new aid for Ukraine as they get ready to take control of Congress.",
- "simple_summary": "They are flexing their muscles in budget negotiations and pushing for substantial new aid for Ukraine as they get ready to take control of Congress.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "U.S. government shutdown threat creates uncertainty for military and foreign aid",
+ "consensus_summary": "As a federal government funding deadline approaches on December 11, President Trump has threatened to withdraw U.S. troops from overseas and halt foreign aid, including support for Ukraine, if a budget agreement is not reached. While the administration suggests these actions are necessary consequences of a potential shutdown, the Pentagon has indicated that existing guidance does not mandate such immediate withdrawals or aid cessation, highlighting a conflict between political rhetoric and established operational protocols.",
+ "summary_long": "With a government funding deadline set for December 11, President Trump has signaled that a failure to reach a budget agreement could result in the withdrawal of U.S. military personnel stationed abroad and the suspension of foreign aid programs, specifically targeting assistance to Ukraine. This threat is being used as leverage in ongoing negotiations with Congressional Democrats, who are simultaneously pushing for increased aid packages. However, the Pentagon has clarified that current contingency plans do not automatically trigger the mass withdrawal of troops or the immediate cessation of all foreign assistance in the event of a shutdown. The situation remains fluid as lawmakers attempt to negotiate a short-term funding extension to avoid a lapse in government operations, with the administration's stated intentions clashing with the military's internal guidance on shutdown procedures.",
+ "simple_summary": "The U.S. government is at risk of shutting down if lawmakers cannot agree on a budget by December 11. President Trump has threatened to pull troops home and stop sending aid to other countries if the shutdown happens. The military says they have different plans for how to handle a shutdown, so it is unclear what will actually occur.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Sources differ on whether a shutdown would legally mandate the withdrawal of troops and cessation of aid, with the President asserting it would and the Pentagon's guidance suggesting otherwise."
+  }
+ ],
+ "scale": 4.0,
+ "permanence": 3.0,
+ "composite": 3.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -29,7 +35,9 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Conflict"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -73,9 +81,9 @@
  "score_history": [
   {
    "at": "2026-12-06T19:32:02+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-06T19:32:02+00:00"

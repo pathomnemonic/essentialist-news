@@ -1,18 +1,18 @@
 {
  "id": "ad4e1d21751627ce",
  "headline": "Major Technology Firms and NSA Urge Accelerated Migration to Post-Quantum Cryptography",
- "consensus_summary": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement backing a U.S. government call to accelerate the adoption of National Institute of Standards and Technology post-quantum cryptography standards. The announcement follows new mathematical research and discoveries concerning lattice problems disclosed by frontier AI laboratories, prompting the National Security Agency to advise an immediate shift to protect national security systems.",
- "summary_long": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement backing a U.S. government call to accelerate the adoption of National Institute of Standards and Technology post-quantum cryptography standards. The announcement follows new mathematical research and discoveries concerning lattice problems disclosed by frontier AI laboratories, prompting the National Security Agency to advise an immediate shift to protect national security systems. While the underlying attacks still require quantum computers that do not yet exist and runtimes longer than the age of the universe, the acceleration of AI research has shortened estimated timelines, leading infrastructure providers like Cloudflare to advance their internal migration deadlines.",
- "simple_summary": "Tech companies and the U.S. government are telling people to update their internet security codes much faster than planned. New computer research shows that future quantum computers might break old security systems sooner than expected. Companies are now working on new codes to keep your online data safe.",
+ "consensus_summary": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement backing a U.S. government call to accelerate the adoption of National Institute of Standards and Technology post-quantum cryptography standards. The announcement follows new mathematical research and discoveries concerning lattice problems disclosed by frontier AI laboratories, prompting the National Security Agency to advise an immediate transition for national security systems.",
+ "summary_long": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement backing a U.S. government call to accelerate the adoption of National Institute of Standards and Technology post-quantum cryptography standards. The announcement follows new mathematical research and discoveries concerning lattice problems disclosed by frontier AI laboratories, prompting the National Security Agency to advise an immediate transition for national security systems. While Cloudflare research indicates that current attacks still require nonexistent quantum computers and unfeasibly long runtimes, the urgency driven by AI-accelerated cryptographic research has led infrastructure providers to pull forward their compliance timelines, such as Cloudflare moving its full post-quantum target from 2029 to 2027.",
+ "simple_summary": "Big technology companies and the U.S. government are telling everyone to update their security codes much faster than planned. New computer research shows that future quantum computers could eventually break current security systems. Companies are now working on stronger codes to keep your private data safe.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Some technical blogs emphasize that current data remains mathematically secure, while security agencies focus on the immediate necessity of upgrading infrastructure."
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate risks to national security systems from AI breakthroughs, while others stress that current encrypted data remains safe against existing threats."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 8.0,
+ "permanence": 6.5,
+ "composite": 7.2,
  "pre_score": 5.5,
  "score_flags": [],
  "summary_kind": "llm",
@@ -104,9 +104,9 @@
  "score_history": [
   {
    "at": "2026-12-01T01:04:14+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 8.0,
+   "permanence": 6.5,
+   "composite": 7.2
   }
  ],
  "event_date": "2026-12-01T01:04:14+00:00"
