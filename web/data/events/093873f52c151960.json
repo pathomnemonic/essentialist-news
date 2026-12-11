@@ -1,24 +1,25 @@
 {
  "id": "093873f52c151960",
- "headline": "US House and Senate Lawmakers Introduce Standalone Healthcare Reform Packages",
- "consensus_summary": "Members of the United States Congress have released text for bipartisan healthcare legislation designed to address key industry reforms. The proposals, introduced in both the House and Senate following the exclusion of broader healthcare priorities from a stopgap funding bill, target price transparency, electronic prior authorization, and pharmacy benefit manager operations. Lawmakers are aiming for floor votes on standalone bills as funding deadlines approach.",
- "summary_long": "US lawmakers in both the House of Representatives and the Senate have released legislative text for proposed bipartisan healthcare reform packages. The releases follow the passage of a temporary government funding bill that omitted several previously negotiated healthcare initiatives. The newly proposed measures focus on boosting healthcare price transparency, streamlining the insurance prior authorization process through electronic systems, and reforming how pharmacy benefit managers operate. While the House and Senate packages share broad policy goals, they differ in specific procedural details as leadership prepares the standalone bills for potential chamber votes.",
- "simple_summary": "US lawmakers published plans for new healthcare rules. The proposed bills aim to make medical costs clearer and lower paperwork for doctor visits. Congress will need to vote on the proposals before they can become law.",
+ "headline": "U.S. Congress introduces bipartisan healthcare reform legislation",
+ "consensus_summary": "Lawmakers in the U.S. House and Senate have introduced competing versions of a bipartisan healthcare package aimed at addressing price transparency, electronic prior authorization, and pharmacy benefit manager (PBM) reform. The legislative text was released following the exclusion of these measures from broader stopgap funding bills, with House leadership signaling an intent to bring a standalone version of the package to a vote in the coming week.",
+ "summary_long": "U.S. lawmakers have unveiled the text of a bipartisan healthcare package designed to implement structural changes to the American healthcare system, including mandates for increased price transparency, the modernization of prior authorization processes, and reforms to pharmacy benefit managers. The release follows a period of legislative maneuvering where these provisions were initially omitted from broader government funding stopgaps. While the House and Senate versions share core objectives, the Senate's proposal is currently more comprehensive than the initial House draft. House Republican leadership has indicated that a standalone vote on the package is planned for the near future to ensure these priorities are addressed before the end of the legislative session.",
+ "simple_summary": "Members of the U.S. Congress have introduced new laws to change how healthcare works. These rules aim to make medical prices clearer and simplify the process for getting insurance approval for treatments. Lawmakers plan to vote on these changes soon to help lower costs and improve patient care.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Outlets differ on whether to emphasize the Senate's bill as more comprehensive or the House's upcoming vote schedule."
+   "type": "fact",
+   "text": "Outlets differ on the comprehensiveness of the legislative text, with reports noting the Senate version is more detailed than the initial House proposal."
   }
  ],
- "scale": 3.5,
- "permanence": 2.5,
- "composite": 3.0,
+ "scale": 4.0,
+ "permanence": 3.0,
+ "composite": 3.5,
  "pre_score": 4.6,
  "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Policy & Law"
+  "Policy & Law",
+  "Science & Medicine"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -31,9 +32,7 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
+ "regions": [],
  "subtopics": [
   "Legislation"
  ],
@@ -48,14 +47,7 @@
   {
    "source": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
-   "title": "Congress releases text of bipartisan health package: media reports",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Healthcare Dive",
-   "url": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863",
-   "title": "Senate releases year-end health package",
+   "title": "Lawmakers release text of bipartisan health package: media reports",
    "tier": 3,
    "kind": "news"
   },
@@ -72,6 +64,13 @@
    "title": "House unveils standalone health package, eyes vote next week",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863",
+   "title": "Senate releases year-end health package",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863",
@@ -79,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-09T19:18:06+00:00",
-   "scale": 3.5,
-   "permanence": 2.5,
-   "composite": 3.0
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-09T19:18:06+00:00"
