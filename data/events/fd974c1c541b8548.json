@@ -1,20 +1,21 @@
 {
  "id": "fd974c1c541b8548",
- "headline": "Google and Voltus expand virtual power plant partnership to one gigawatt across the PJM grid",
- "consensus_summary": "Google and energy technology firm Voltus have expanded an agreement to assemble one gigawatt of virtual power plant capacity across the PJM Interconnection, the largest regional electric grid in the United States. Under the arrangement, Voltus will recruit residential and commercial energy users to lower electricity demand or supply battery storage during peak periods through long-term contracts extending to 2040. The initiative aims to free up transmission capacity and alleviate strain caused by rapid data center expansion across the Mid-Atlantic and Midwest without constructing new fossil-fueled generation.",
- "summary_long": "Google and distributed energy management company Voltus have scaled up an existing demand-response collaboration, targeting one gigawatt of flexible capacity in the PJM Interconnection grid. The model, which Voltus calls 'bring your own capacity,' relies on software to coordinate thousands of businesses and households that agree to curtail power use or discharge battery systems when regional demand peaks. In return, Google funds contracted payments extending through 2040, allowing energy users to monetize efficiency and battery investments while Google secures capacity credits to support its expanding data center footprint. PJM, which serves roughly 67 million people across 13 states and Washington, D.C., faces intense pressure from surging power demand alongside severe interconnection backlogs for new utility-scale power plants. While Google has pledged that the capacity will rely entirely on zero-carbon resources rather than diesel backup generators, the companies have not disclosed a formal completion timeline or specific operational milestones for deploying the full gigawatt.",
- "simple_summary": "Google is teaming up with an energy company named Voltus to create a large virtual power plant. Instead of building new power stations, the system pays homes and businesses to use less power or use batteries during times when the electric grid is crowded. This helps free up electricity so Google can run its power-hungry data centers without causing blackouts.",
+ "headline": "Google plans big virtual power plant in energy-strapped PJM grid",
+ "consensus_summary": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers.",
+ "summary_long": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers. The tech giant and the California-based firm Voltus announced Thursday that they are going after a gigawatt of virtual-power-plant capacity in PJM Interconnection, the country\u2019s biggest and most data center\u2013impacted energy market. Virtual power plants are essentially networks of homes and businesses whose energy consumption can be controlled via software.",
+ "simple_summary": "Google just upped the ante on its plans to leverage the energy use of thousands of homes and businesses to free up space on the grid for data centers.",
  "sources_differ": null,
- "scale": 3.5,
+ "scale": 4.0,
  "permanence": 3.0,
- "composite": 3.2,
+ "composite": 3.5,
  "pre_score": 4.0,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Climate & Energy",
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -27,12 +28,8 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
- "subtopics": [
-  "Batteries & Storage"
- ],
+ "regions": [],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -67,9 +64,9 @@
  "score_history": [
   {
    "at": "2026-10-22T11:30:00+00:00",
-   "scale": 3.5,
+   "scale": 4.0,
    "permanence": 3.0,
-   "composite": 3.2
+   "composite": 3.5
   }
  ],
  "event_date": "2026-10-22T11:30:00+00:00"

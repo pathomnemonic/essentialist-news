@@ -1,18 +1,18 @@
 {
  "id": "98623c1d521bf3e3",
- "headline": "Anthropic Launches Explore Hub for Sharing and Reusing Claude Artifacts",
- "consensus_summary": "Anthropic has introduced Explore, a directory within Claude that allows users to find, share, and reuse mini-apps and tools created with the AI. Designed primarily for paid workplace accounts, the feature lets employees browse dashboards, calculators, and trackers built by colleagues to avoid duplicate work. Anthropic also launched a public gallery of creations, though it is currently restricted in the European Union and the United Kingdom, and the internal tool remains disabled by default for enterprise tiers.",
- "summary_long": "Anthropic launched a new feature called Explore that serves as a central repository for \"artifacts\"\u2014interactive mini-applications, dashboards, and documents generated inside Claude. The rollout is aimed at enterprise and team accounts, enabling coworkers to publish and adapt existing internal tools rather than prompting the AI to build identical utilities from scratch. Alongside the private team libraries, Anthropic opened a public directory showcasing artifacts created by employees and individual users, although access to this public page is currently withheld in the UK and EU. The update reflects Anthropic's broader push to expand Claude from an individual conversational assistant into an integrated workplace collaboration platform. Administrative controls remain cautious: enterprise accounts have the feature disabled by default, organizations with HIPAA requirements are excluded from the initial rollout, and IT administrators are urged to review security permissions before employees integrate third-party artifacts.",
- "simple_summary": "Anthropic added a new section called Explore to its Claude AI program. It lets coworkers find and reuse custom mini-apps and tools made by other people at their company so they do not have to build them twice. Some tools are also shared publicly, though the feature is not yet available in every country.",
+ "headline": "Anthropic Introduces Explore Hub for Sharing and Reusing Claude Artifacts",
+ "consensus_summary": "Anthropic has launched Explore, a centralized repository that allows Claude Team and Enterprise users to discover, pin, and reuse interactive artifacts\u2014such as dashboards, trackers, and small applications\u2014built by coworkers. The rollout includes both private internal directories for organizations and a public catalog of user-built tools, though the public hub is currently unavailable in the European Union and the United Kingdom and remains excluded from HIPAA-compliant workspaces.",
+ "summary_long": "Anthropic rolled out a new feature called Explore, creating a shared workspace directory for Claude Team and Enterprise subscribers to access tools and documents created by their colleagues. The system is designed to reduce redundant development within companies by allowing staff to adapt existing interactive elements\u2014such as code, metric dashboards, and calculators\u2014rather than building them from scratch. Alongside the private workplace hubs, Anthropic introduced a public gallery featuring artifacts from external developers and internal staff, though that catalog is not accessible in the European Union or the United Kingdom. IT administrators retain control over visibility, with the tool disabled by default on enterprise tiers to account for data privacy and security checks. The release reflects an ongoing effort by major AI developers to transform standalone conversational assistants into collaborative corporate software platforms.",
+ "simple_summary": "Anthropic added a new feature to its AI assistant Claude that lets coworkers share small programs and dashboards they have created. Instead of everyone building the same tools from scratch, employees can now find and reuse what other team members made. Anthropic also created a public library of these tools, though it is not available in every country.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Enterprise-focused outlets emphasize workplace IT security and competition with office suites, while consumer tech outlets highlight the public directory and username registration."
+   "text": "TechRepublic emphasizes enterprise security precautions and IT administration checks, while other outlets primarily highlight workplace productivity gains."
   }
  ],
  "scale": 2.5,
- "permanence": 3.5,
- "composite": 3.0,
+ "permanence": 3.0,
+ "composite": 2.8,
  "pre_score": 4.6,
  "score_flags": [],
  "summary_kind": "llm",
@@ -79,8 +79,8 @@
   {
    "at": "2026-12-09T19:00:00+00:00",
    "scale": 2.5,
-   "permanence": 3.5,
-   "composite": 3.0
+   "permanence": 3.0,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-09T19:00:00+00:00"
