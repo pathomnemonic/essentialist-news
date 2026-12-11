@@ -1,25 +1,19 @@
 {
  "id": "093873f52c151960",
- "headline": "U.S. Congress introduces bipartisan healthcare reform legislation",
- "consensus_summary": "Lawmakers in the U.S. House and Senate have introduced competing versions of a bipartisan healthcare package aimed at addressing price transparency, electronic prior authorization, and pharmacy benefit manager (PBM) reform. The legislative text was released following the exclusion of these measures from broader stopgap funding bills, with House leadership signaling an intent to bring a standalone version of the package to a vote in the coming week.",
- "summary_long": "U.S. lawmakers have unveiled the text of a bipartisan healthcare package designed to implement structural changes to the American healthcare system, including mandates for increased price transparency, the modernization of prior authorization processes, and reforms to pharmacy benefit managers. The release follows a period of legislative maneuvering where these provisions were initially omitted from broader government funding stopgaps. While the House and Senate versions share core objectives, the Senate's proposal is currently more comprehensive than the initial House draft. House Republican leadership has indicated that a standalone vote on the package is planned for the near future to ensure these priorities are addressed before the end of the legislative session.",
- "simple_summary": "Members of the U.S. Congress have introduced new laws to change how healthcare works. These rules aim to make medical prices clearer and simplify the process for getting insurance approval for treatments. Lawmakers plan to vote on these changes soon to help lower costs and improve patient care.",
- "sources_differ": [
-  {
-   "type": "fact",
-   "text": "Outlets differ on the comprehensiveness of the legislative text, with reports noting the Senate version is more detailed than the initial House proposal."
-  }
- ],
- "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
+ "headline": "Senate releases year-end health package",
+ "consensus_summary": "The Senate\u2019s legislation, which is significantly more fleshed out than the bare-bones bill passed by the House Wednesday afternoon, includes price transparency, prior authorization and PBM reform.",
+ "summary_long": "The Senate\u2019s legislation, which is significantly more fleshed out than the bare-bones bill passed by the House Wednesday afternoon, includes price transparency, prior authorization and PBM reform.",
+ "simple_summary": "The Senate\u2019s legislation, which is significantly more fleshed out than the bare-bones bill passed by the House Wednesday afternoon, includes price transparency, prior authorization and PBM reform.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Policy & Law",
-  "Science & Medicine"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -33,9 +27,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Legislation"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -44,6 +36,13 @@
   "The Hill"
  ],
  "links": [
+  {
+   "source": "Healthcare Dive",
+   "url": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863",
+   "title": "Senate releases year-end health package",
+   "tier": 3,
+   "kind": "news"
+  },
   {
    "source": "Fierce Healthcare",
    "url": "https://www.fiercehealthcare.com/regulatory/how-proposed-senate-house-propose-stopgap-bills-differ-healthcare-funding",
@@ -64,13 +63,6 @@
    "title": "House unveils standalone health package, eyes vote next week",
    "tier": 3,
    "kind": "news"
-  },
-  {
-   "source": "Healthcare Dive",
-   "url": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863",
-   "title": "Senate releases year-end health package",
-   "tier": 3,
-   "kind": "news"
   }
  ],
  "primary_link": "https://www.healthcaredive.com/news/senate-releases-year-end-health-package/876863",
@@ -78,9 +70,9 @@
  "score_history": [
   {
    "at": "2026-12-09T19:18:06+00:00",
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-09T19:18:06+00:00"
