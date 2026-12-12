@@ -1,18 +1,18 @@
 {
  "id": "aa464ced8eafdbbf",
- "headline": "Major tech companies and US intelligence agencies urge accelerated transition to post-quantum cryptography following AI-driven research",
- "consensus_summary": "Major technology firms, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, have issued a joint statement backing U.S. government guidance to accelerate the adoption of NIST post-quantum cryptography standards. The coordinated move follows recent disclosures from frontier AI laboratories regarding cryptographic vulnerabilities, prompting the NSA to issue an immediate advisory for national security systems to transition to new encryption algorithms.",
- "summary_long": "Major technology firms, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, have issued a joint statement backing U.S. government guidance to accelerate the adoption of NIST post-quantum cryptography standards. The coordinated move follows recent disclosures from frontier AI laboratories regarding cryptographic vulnerabilities, prompting the NSA to issue an immediate advisory for national security systems to transition to new encryption algorithms. While infrastructure providers like Cloudflare note that current attacks still require nonexistent quantum hardware and existing encrypted data remains safe for now, the acceleration of AI research has compressed industry timelines, with Cloudflare moving its full post-quantum migration target up to 2027.",
- "simple_summary": "Major technology companies and the U.S. government are telling the world to upgrade computer security codes much faster than planned. New artificial intelligence research has shown that old security methods might become weak sooner than expected. Companies are now rushing to update their systems to keep private data safe.",
+ "headline": "Major tech companies and US intelligence agencies urge accelerated transition to post-quantum cryptography following AI research breakthroughs",
+ "consensus_summary": "Major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement backing a U.S. government call to accelerate the adoption of NIST post-quantum cryptography standards. The announcement followed warnings from the National Security Agency urging immediate migration to protect national security systems, prompted by recent discoveries regarding cryptographic security disclosed by frontier AI companies.",
+ "summary_long": "Major technology companies and the U.S. National Security Agency have called for an immediate acceleration in adopting post-quantum cryptography standards. The coordinated push follows recent discoveries disclosed by frontier AI labs regarding cryptographic security vulnerabilities, prompting major tech firms\u2014including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle\u2014to issue a joint statement supporting NIST's post-quantum encryption standards. While foundational researchers note that practical quantum computers capable of breaking current algorithms do not yet exist, the acceleration of AI-driven cryptanalysis has compressed timelines for migrating digital infrastructure. Cloudflare, as part of the industry response, has moved its internal deadline to be fully post-quantum from 2029 to 2027.",
+ "simple_summary": "Tech companies and the US government are telling everyone to update their security codes much faster than planned. New computer research shows that future computers could break current security sooner than we thought. Companies are now working to upgrade internet security to keep data safe.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some technical blogs emphasize that current data remains entirely secure today, while intelligence advisories frame the shift as an immediate national security necessity."
+   "text": "Cloudflare emphasizes that current data remains mathematically safe from existing computers, while the NSA stresses an immediate operational urgency for national security systems."
   }
  ],
- "scale": 8.0,
- "permanence": 8.0,
- "composite": 8.0,
+ "scale": 7.5,
+ "permanence": 6.5,
+ "composite": 7.0,
  "pre_score": 5.3,
  "score_flags": [],
  "summary_kind": "llm",
@@ -35,7 +35,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -94,9 +96,9 @@
  "score_history": [
   {
    "at": "2026-12-01T01:04:14+00:00",
-   "scale": 8.0,
-   "permanence": 8.0,
-   "composite": 8.0
+   "scale": 7.5,
+   "permanence": 6.5,
+   "composite": 7.0
   }
  ],
  "event_date": "2026-12-01T01:04:14+00:00"

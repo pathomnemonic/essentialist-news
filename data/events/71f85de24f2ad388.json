@@ -1,21 +1,26 @@
 {
  "id": "71f85de24f2ad388",
  "headline": "United States Enacts Comprehensive Federal Permitting Reform Law",
- "consensus_summary": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act, a major federal permitting reform law designed to streamline approvals for energy, infrastructure, and commercial development projects across the United States. The legislation limits environmental review exemptions, imposes strict deadlines on federal agencies, and provides legal protections intended to accelerate construction while reducing opportunities for opponents to stall projects through litigation.",
- "summary_long": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act into law, enacting sweeping changes to the federal permitting process for infrastructure, energy projects, and commercial developments. The legislation addresses long-standing complaints about bureaucratic delays by expanding categorical exemptions from environmental reviews, setting strict statutory deadlines for federal agencies, and restricting the use of preliminary injunctions in legal challenges. Proponents argue the law will facilitate crucial investments in power lines, renewable energy facilities, and domestic energy production. Conversely, environmental law scholars and critics warn that accelerated approvals could bypass essential public safeguards, increase health risks for marginalized rural communities near major developments, and limit the ability of future administrations to reverse permit decisions.",
- "simple_summary": "The United States has passed a new law that makes it much faster and easier to build large energy and construction projects. The rules remove some environmental checks and set strict deadlines for government approval. Supporters say this will lower energy costs and speed up needed power lines, while critics worry it will harm the environment and ignore local concerns.",
+ "consensus_summary": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act, a major federal permitting reform law designed to streamline approvals for energy, infrastructure, and commercial projects across the United States. The legislation expands project exemptions, imposes strict deadlines on federal agencies, limits legal challenges, and introduces 'project certainty' provisions intended to protect approved developments from future reversals.",
+ "summary_long": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act into law, enacting sweeping changes to the federal review process for infrastructure and energy projects. The legislation significantly curtails the ability of opponents to stall developments through environmental lawsuits, expands project exemptions from the National Environmental Policy Act from seven to fifteen categories, and sets rigid statutory deadlines for agency reviews. Proponents argue the law is essential for accelerating the buildout of high-voltage transmission lines, nuclear licensing, and renewable energy installations. Conversely, environmental law scholars and critics warn that the fast-tracked approvals may bypass critical ecological and public health safeguards, particularly impacting vulnerable rural populations. The Trump administration has already invoked the new law in ongoing litigation regarding a Washington, D.C., municipal golf course, signaling the commencement of extensive legal battles over its interpretation and reach.",
+ "simple_summary": "The United States has passed a new law that makes it much faster and easier to build energy and construction projects. The rules remove some environmental checks and make it harder for opponents to stop projects with lawsuits. Supporters say this will help build power lines and energy systems faster, while critics worry it will harm the environment and public health.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize immediate benefits for traditional energy and infrastructure, while others highlight risks to public health and environmental protections."
+   "text": "Outlets emphasize differing priorities, focusing variously on transmission lines, nuclear licensing, virtual power plants, or potential environmental harms."
+  },
+  {
+   "type": "forecast",
+   "text": "Sources diverge on whether the net long-term effect will be beneficial for clean energy or primarily damaging to environmental protections."
   }
  ],
- "scale": 5.5,
+ "scale": 7.5,
  "permanence": 5.0,
- "composite": 5.2,
+ "composite": 6.2,
  "pre_score": 5.0,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -72,16 +77,16 @@
    "kind": "news"
   },
   {
-   "source": "Morgan Lewis",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFBuRmphTXNlTUVYVWxfcXhScFp1Z25nVFVqQXFUelVVcE80QkRwdkpvbV9oNFdUWTlrd1h4U2xZSEZ6SzZpZWlYczZQb3loTV9oekY4WGtiS19DdEhyWDI2U1N4TkstLWtTR09kclZFdTZSem1Md29wR0ptcU56SzBHa2xjbk1iZjF6RkN1YXphaDVSXzBwTWs4VXlndGx5R1BBV1VfN0U?oc=5",
-   "title": "New Federal Permitting Legislation Streamlines Nuclear Licensing",
+   "source": "OilPrice.com",
+   "url": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
+   "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "OilPrice.com",
-   "url": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
-   "title": "Will America's New Permitting Law Actually Lower Your Power Bill?",
+   "source": "Morgan Lewis",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeFBuRmphTXNlTUVYVWxfcXhScFp1Z25nVFVqQXFUelVVcE80QkRwdkpvbV9oNFdUWTlrd1h4U2xZSEZ6SzZpZWlYczZQb3loTV9oekY4WGtiS19DdEhyWDI2U1N4TkstLWtTR09kclZFdTZSem1Md29wR0ptcU56SzBHa2xjbk1iZjF6RkN1YXphaDVSXzBwTWs4VXlndGx5R1BBV1VfN0U?oc=5",
+   "title": "New Federal Permitting Legislation Streamlines Nuclear Licensing",
    "tier": 3,
    "kind": "news"
   }
@@ -91,9 +96,15 @@
  "score_history": [
   {
    "at": "2026-12-10T14:00:00+00:00",
-   "scale": 5.5,
+   "scale": 7.0,
    "permanence": 5.0,
-   "composite": 5.2
+   "composite": 6.0
+  },
+  {
+   "at": "2026-12-12T23:39:30.312676+00:00",
+   "scale": 7.5,
+   "permanence": 5.0,
+   "composite": 6.2
   }
  ],
  "event_date": "2026-12-10T14:00:00+00:00"

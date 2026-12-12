@@ -1,20 +1,22 @@
 {
  "id": "0aa104c04d611aef",
  "headline": "Anthropic releases Claude Duet globally while Europe awaits clearance",
- "consensus_summary": "Artificial intelligence developer Anthropic has officially lifted the waitlist for its proactive workplace agent, Claude Duet, making the software generally available across more than 150 countries for paid subscribers. The autonomous agent integrates with professional tools such as calendars and email to execute routine tasks without prompting, following similar commercial rollouts by industry competitors.",
- "summary_long": "Anthropic has officially transitioned its proactive artificial intelligence agent, Claude Duet, out of its research preview phase and lifted the waitlist for paid tiers including Pro, Max, Ultra, and Team subscriptions. Available now in more than 150 countries, the standalone application is designed to operate autonomously across connected workplace tools like email clients and calendars to execute tasks without requiring direct user prompts. The commercial release arrives amidst a crowded market for workplace automation software, following comparable announcements from major competitors such as OpenAI and Meta Platforms. While the software is immediately accessible in most major regions, regulatory or deployment delays have left European users temporarily waiting for local availability.",
- "simple_summary": "A company named Anthropic has released a new computer helper program in many countries. This program can connect to your email and calendar to do tasks by itself. People who pay for the service can use it now, though users in Europe have to wait a little longer.",
+ "consensus_summary": "Artificial intelligence developer Anthropic has officially ended the research preview phase for its Claude Duet workplace agent, dropping the access waitlist and rolling out the standalone application to subscribers in more than 150 countries. The proactive software, integrated into paid and team subscription tiers, is designed to autonomously monitor connected workplace tools such as email and calendars to execute tasks without direct prompting. While the rollout covers markets including South Korea, reports note that availability in Europe is delayed pending further regional clearance.",
+ "summary_long": "Artificial intelligence developer Anthropic has officially ended the research preview phase for its Claude Duet workplace agent, dropping the access waitlist and rolling out the standalone application to subscribers in more than 150 countries. The proactive software, integrated into paid and team subscription tiers, is designed to autonomously monitor connected workplace tools such as email and calendars to execute routine tasks without direct prompting. While the rollout covers markets including South Korea, reports note that availability in Europe is delayed pending further regional clearance. This commercial expansion follows similar recent agentic product introductions by rival firms like OpenAI and Meta Platforms, reflecting an industry-wide push toward autonomous software assistants that operate continuously across user accounts. The widespread deployment marks a shift from experimental research models toward practical, background workplace integration.",
+ "simple_summary": "A technology company named Anthropic has released a new computer helper program in over 150 countries. This program can check your email and calendar to do tasks for you without waiting to be asked. People in Europe will have to wait a little longer to get it.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "German-language reports emphasize the delayed rollout in Europe, whereas Asian and American coverage focuses on the global availability."
+   "text": "Some outlets emphasize the global availability across 150-plus countries, while others highlight the exclusion of Europe from the initial launch."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.0,
+ "permanence": 4.5,
+ "composite": 5.2,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -33,6 +35,7 @@
  ],
  "translated_from": null,
  "regions": [
+  "Asia",
   "Europe"
  ],
  "subtopics": [
@@ -89,9 +92,15 @@
  "score_history": [
   {
    "at": "2026-12-10T18:39:59+00:00",
-   "scale": 5.0,
+   "scale": 5.5,
    "permanence": 5.0,
-   "composite": 5.0
+   "composite": 5.2
+  },
+  {
+   "at": "2026-12-12T23:39:30.312676+00:00",
+   "scale": 6.0,
+   "permanence": 4.5,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-10T18:39:59+00:00"

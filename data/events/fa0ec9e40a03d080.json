@@ -5,11 +5,13 @@
  "summary_long": "Belgium's federal government has collapsed after Prime Minister Bart de Wever's five-party coalition failed to resolve deep divisions over a severe austerity package. King Philippe accepted the resignation of the prime minister, marking the second time in six weeks that De Wever tendered his resignation over the impasse. The coalition, known as the Arizona coalition due to the colors of its constituent parties, spent eleven hours in a final meeting before admitting defeat on a budget plan aimed at cutting between 10 billion and 13 billion euros to address the nation's high deficit. Disagreements spanned wealth taxes, social security indexation, healthcare copays, and defense spending targets. The government will now operate in a caretaker capacity as political leaders weigh whether to call new elections or attempt to form a new arrangement within the current parliament, a process historically prone to lengthy delays in Belgium's fragmented political system.",
  "simple_summary": "The government of Belgium has fallen because the political parties could not agree on how to cut spending and fix the national budget. The king accepted the prime minister's resignation. The current leaders will stay in charge of daily business until a new solution or election is decided.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 4.0,
+ "composite": 4.8,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -91,6 +93,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-12T23:39:30.312676+00:00",
+   "scale": 5.5,
+   "permanence": 4.0,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-12T14:37:24+00:00"
