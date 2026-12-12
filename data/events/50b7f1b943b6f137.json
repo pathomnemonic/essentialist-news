@@ -10,6 +10,7 @@
  "composite": 2.0,
  "pre_score": 7.0,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -17,13 +18,13 @@
  "domains": [
   "Science & Medicine"
  ],
- "source_count": 25,
- "outlet_count": 25,
+ "source_count": 26,
+ "outlet_count": 26,
  "lineage_count": 20,
  "news_source_count": 20,
  "news_lineage_count": 20,
  "analysis_sources": [],
- "item_count": 28,
+ "item_count": 34,
  "languages": [
   "de",
   "el",
@@ -49,6 +50,7 @@
   "Die Zeit",
   "ERT News",
   "El Comercio (Ecuador)",
+  "El Heraldo",
   "El Nuevo D\u00eda",
   "El Universal",
   "Frankfurter Allgemeine",
@@ -222,6 +224,20 @@
    "kind": "news"
   },
   {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2026/12/12/fallece-a-los-117-anos-la-britanica-ethel-caterham-la-persona-mas-longeva-del-mundo",
+   "title": "Fallece a los 117 a\u00f1os la brit\u00e1nica Ethel Caterham, la persona m\u00e1s longeva del mundo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/lifestyle/el-secreto-mejor-guardado-de-ethel-caterham-la-mujer-que-murio-a-los-117-anos-nid12122026",
+   "title": "El secreto mejor guardado de Ethel Caterham, la mujer que muri\u00f3 a los 117 a\u00f1os",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
    "title": "World\u2019s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
@@ -255,6 +271,6 @@
  ],
  "event_date": "2026-12-11T19:42:33+00:00",
  "merged_event_ids": [
-  "7f0fad06b2122d95"
+  "c273a3f6a77a77ae"
  ]
 }

@@ -1,18 +1,18 @@
 {
  "id": "ef294778510defa3",
- "headline": "GitHub Discloses 4,300 Internal Repositories Breached in Security Review Alongside Infrastructure Migration Updates",
- "consensus_summary": "In a series of operational and security reports, GitHub disclosed that attackers breached approximately 4,300 internal code repositories during a May 2026 security incident. The developer platform also detailed its ongoing migration of core infrastructure to Microsoft Azure, which triggered several temporary service degradations in late 2026 due to regional rate-limiting misconfigurations and database loads. GitHub has since expanded cloud server capacity, updated internal rate limits, and implemented stricter security controls across public workflow features to mitigate ongoing developer risks.",
- "summary_long": "GitHub released post-incident findings and monthly reliability reports covering past security breaches and major cloud infrastructure changes. The platform confirmed that a review into a May 2026 security incident revealed unauthorized access to roughly 4,300 internal code repositories, leading to tightened workflow security rules. Concurrently, GitHub reported on its broad migration to Microsoft Azure capacity. During the transition, misconfigured rate limits and database overloads caused multiple service disruptions in late 2026, temporarily impairing GitHub Actions, pull request updates, and background jobs for developers worldwide. In response, GitHub expanded server cluster capacity, introduced priority-based load shedding, and raised rate-limiting thresholds to improve platform stability during peak traffic.",
- "simple_summary": "GitHub revealed that hackers accessed about 4,300 of its internal code files during a breach earlier in the year. The company also explained that recent website slowdowns happened while moving its data to new cloud servers. GitHub has since added stronger security checks and increased server capacity to fix the issues.",
+ "headline": "GitHub Outlines Infrastructure Migration to Azure Following Brief Operational Outages",
+ "consensus_summary": "GitHub released its monthly reliability update detailing several brief service disruptions during an ongoing infrastructure migration to Microsoft Azure. The outages, lasting between 50 minutes and 3 hours, temporarily degraded GitHub Actions workflows, pull request updates, and integration APIs due to rate-limiting misconfigurations and cloud database dependencies. GitHub reported that approximately 90% of core application traffic now operates on Azure infrastructure following major database relocations, alongside added capacity and failure-isolation tools.",
+ "summary_long": "In its availability report, GitHub detailed the operational challenges and milestones associated with moving its core services to Microsoft Azure. During November and early December 2026, the platform suffered multiple temporary disruptions affecting developer workflows, repository pages, and API-linked services like Copilot and webhooks. The incidents were caused by misconfigured rate limits during cross-region data shifts, backend server overload from repetitive background tasks, and an external outage in Azure Cosmos DB. To mitigate future risks, GitHub expanded its Kubernetes clusters, implemented priority-based load shedding, and completed the migration of key production databases to Azure Central US.",
+ "simple_summary": "GitHub published a report explaining recent short outages that temporarily interrupted software developers' work. The problems happened while GitHub was moving its main computer systems over to Microsoft Azure servers. Most of the transition is now finished, and GitHub put new protections in place to keep the site running smoothly.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Company engineering posts focus primarily on infrastructure scaling and outage mitigation, while external tech outlets highlight the magnitude of the internal repository breach."
+   "text": "Official GitHub updates focus on monthly infrastructure migration and availability metrics, whereas tech news outlets emphasize past security breach disclosures and ongoing workflow vulnerabilities."
   }
  ],
- "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
+ "scale": 3.0,
+ "permanence": 2.0,
+ "composite": 2.5,
  "pre_score": 4.9,
  "score_flags": [],
  "summary_kind": "llm",
@@ -75,9 +75,9 @@
  "score_history": [
   {
    "at": "2026-12-10T01:36:41+00:00",
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5
   }
  ],
  "event_date": "2026-12-10T01:36:41+00:00"
