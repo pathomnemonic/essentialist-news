@@ -1,0 +1,91 @@
+{
+ "id": "221d078237dbf2db",
+ "headline": "Ledger hardware wallet vulnerability exposes Bitcoin Taproot users to fund theft",
+ "consensus_summary": "Hardware wallet manufacturer Ledger has confirmed a security vulnerability in older versions of its Bitcoin application that allowed unauthorized access to funds held in Taproot addresses. The flaw, which was identified by Galaxy Research, has reportedly led to the theft of approximately 1,200 BTC. Ledger has advised users running app versions older than 2.6.0 to move their assets to new addresses, while also expanding its security review to include seven additional cryptocurrency applications.",
+ "summary_long": "Ledger has acknowledged a critical security flaw in its Bitcoin application that left users utilizing Taproot addresses (starting with 'bc1p') vulnerable to theft. The vulnerability, which existed in versions prior to 2.6.0, allowed attackers to drain accounts, with researchers estimating that roughly 1,200 BTC were exposed to potential compromise. While the company maintains that users' secret recovery phrases remain secure, it has urged affected customers to transfer their funds immediately. This incident follows a series of security challenges for the company, including a significant supply chain attack in October that resulted in the theft of $86 million. In response to the current crisis, Ledger has initiated a broader audit of its software ecosystem, identifying seven other applications that require security updates.",
+ "simple_summary": "A security flaw in older versions of Ledger's Bitcoin software allowed hackers to steal money from some users. The company is telling people to update their devices and move their digital money to safer accounts. This is the latest in a series of security problems for the company.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Outlets provide conflicting timelines regarding when the vulnerability was patched, with some reports suggesting it was addressed in November while others focus on the immediate urgency of current user reports."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 5,
+ "news_source_count": 3,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "CoinDesk",
+  "Cointelegraph",
+  "The Verge"
+ ],
+ "links": [
+  {
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "title": "Ledger tells Taproot users to move funds",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
+   "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw",
+   "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+   "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+   "title": "Ledger finds 7 more apps affected by private key vulnerability",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-11T00:11:47+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-11T00:11:47+00:00"
+}

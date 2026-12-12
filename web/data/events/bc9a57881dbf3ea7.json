@@ -1,21 +1,22 @@
 {
  "id": "bc9a57881dbf3ea7",
- "headline": "US Congress passes sweeping environmental permitting reform bill",
- "consensus_summary": "The United States Congress has approved the Bipartisan American Affordability and Jobs Act, a major legislative package designed to accelerate the construction of energy projects, transmission lines, and other large infrastructure by overhauling federal environmental review rules and limiting legal challenges. Having cleared both the Senate and the House of Representatives, the legislation awaits the signature of President Donald Trump, who has expressed support for the measure.",
- "summary_long": "The United States Congress has passed a sprawling and contentious infrastructure package known as the Bipartisan American Affordability and Jobs Act (BAAJA). The legislation represents the most significant overhaul of federal environmental review rules in decades, aiming to accelerate the development of both fossil fuel projects, such as gas pipelines and mines, and renewable installations, including high-voltage transmission lines and solar arrays. Passed by a vote of 249 to 176 in the House after clearing the Senate, the bill requires the federal government to expedite project reviews and restricts the ability of opponents to delay construction through litigation. The measure received broad backing from business groups, labor unions, and a bipartisan group of lawmakers, while drawing mixed reactions from environmental organizations divided over whether the expansion of transmission lines for clean energy outweighs the loosening of environmental safeguards for fossil fuels. The bill now goes to President Trump, who is expected to sign it into law.",
- "simple_summary": "The United States Congress passed a large new law to make it much faster and easier to build big energy projects like power lines, solar farms, and gas pipelines. The rules will limit environmental reviews and make it harder for opponents to stop projects in court. The bill now goes to the president to be signed into law.",
+ "headline": "US Congress passes major energy permitting reform bill",
+ "consensus_summary": "Both chambers of the US Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA), a sweeping energy permitting reform package designed to accelerate the development of both fossil fuel and renewable energy projects. The legislation, which represents one of the largest rewrites of federal environmental review laws in decades, specifically aims to clear bureaucratic hurdles for transmission lines and power generation. The bill now awaits the signature of President Donald Trump, who has praised the measure and is expected to sign it into law.",
+ "summary_long": "Both chambers of the US Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA), a sweeping energy permitting reform package designed to accelerate the development of both fossil fuel and renewable energy projects. The legislation, which represents one of the largest rewrites of federal environmental review laws in decades, specifically aims to clear bureaucratic hurdles for transmission lines and power generation. The bill now awaits the signature of President Donald Trump, who has praised the measure and is expected to sign it into law. For years, energy developers and policymakers from both parties have argued that lengthy approval processes and a lack of high-voltage transmission capacity were the primary bottlenecks preventing the expansion of clean energy and grid reliability. While the bill has garnered rare bipartisan support in Congress, it has created divisions among environmental advocates, some of whom worry the accelerated review processes could weaken environmental protections, while others maintain that streamlining transmission lines is essential for deploying large-scale wind and solar energy.",
+ "simple_summary": "The US Congress has passed a major new law to make it much faster and easier to build energy projects, including power lines, solar farms, and fossil fuel plants. The bill changes old environmental rules that used to slow down construction. It now goes to President Trump, who is expected to sign it.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the bipartisan collaboration and benefits for renewable energy, while others focus on the deep divisions among Democrats and the acceleration of fossil fuels."
+   "text": "Some outlets emphasize the bipartisan cooperation behind the bill, while others focus on the divisions it has caused among traditional environmental allies."
   }
  ],
  "scale": 7.5,
- "permanence": 5.0,
- "composite": 6.2,
+ "permanence": 3.0,
+ "composite": 5.2,
  "pre_score": 5.3,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -34,11 +35,10 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
+ "regions": [],
  "subtopics": [
-  "Legislation"
+  "Legislation",
+  "Renewables"
  ],
  "single_source": false,
  "early_developing": false,
@@ -107,8 +107,14 @@
   {
    "at": "2026-12-01T23:20:00+00:00",
    "scale": 7.5,
-   "permanence": 5.0,
-   "composite": 6.2
+   "permanence": 3.0,
+   "composite": 5.2
+  },
+  {
+   "at": "2026-12-12T23:39:30.312676+00:00",
+   "scale": 7.5,
+   "permanence": 3.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

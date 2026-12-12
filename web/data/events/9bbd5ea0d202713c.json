@@ -1,0 +1,89 @@
+{
+ "id": "9bbd5ea0d202713c",
+ "headline": "Texas Grid Audit Finds Two-Thirds of Proposed Data Centers Lack Confirmed Customers",
+ "consensus_summary": "An audit by Texas grid operator ERCOT has revealed that roughly two-thirds of planned large-load data center projects do not have confirmed end-use customers under contract. Reviewing 429 applications to connect to the state's power network, ERCOT found only 143 had contracted customers, leading officials to disqualify 18 projects and pause approvals on others, including a 400-megawatt facility in Temple, Texas. While speculative requests are common in electricity queues, the findings deflate near-term projections that artificial intelligence demand alone will overwhelm the state's grid.",
+ "summary_long": "An audit conducted by the Electric Reliability Council of Texas (ERCOT) revealed that out of 429 large-load interconnection applications, mostly representing data centers, only 143 have secured an end-use customer under contract. In response to the high proportion of speculative applications, the grid operator disqualified 18 proposed developments and placed others into administrative review, halting connection approvals for sites such as the planned 400-megawatt Stampede data center in Temple. Speculative developers frequently file interconnection requests across multiple regional grids to secure pipeline priority before lining up tenants, creating artificial queues. While ERCOT continues to forecast that overall peak demand could roughly double by 2032 if computing and industrial growth continue, the audit demonstrates that a significant portion of near-term AI infrastructure plans in Texas may never materialize.",
+ "simple_summary": "The organization managing the Texas electric grid checked hundreds of planned computer data centers asking for power. It found that about two out of three projects did not actually have paying customers yet. As a result, officials stopped or delayed several projects that were only guessing they would find users.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the potential doubling of Texas power demand by 2032, while others focus on how the audit exposes speculative 'phantom' projects that may never be built."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
+ "pre_score": 4.6,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "Climate & Energy",
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 4,
+ "news_source_count": 3,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "DataCenterDynamics",
+  "Tom's Hardware",
+  "Utility Dive"
+ ],
+ "links": [
+  {
+   "source": "DataCenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers",
+   "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Utility Dive",
+   "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
+   "title": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
+   "title": "Two-thirds of planned Texas data centers don\u2019t have customers yet as 'phantom' AI projects increase",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/400-megawatt-texas-ai-data-center-pauses-construction-amid-uncertainty-about-electrical-grid-connection-operator-complains-of-unfair-ercot-reclassification-following-governor-abbot-moratorium",
+   "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-11T14:07:04+00:00",
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
+  }
+ ],
+ "event_date": "2026-12-11T14:07:04+00:00"
+}
