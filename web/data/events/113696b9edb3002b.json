@@ -2,26 +2,28 @@
  "id": "113696b9edb3002b",
  "headline": "NASA's Nancy Grace Roman Space Telescope releases first high-resolution images",
  "consensus_summary": "NASA has released the inaugural images from the Nancy Grace Roman Space Telescope, demonstrating its ability to capture wide-field, high-resolution astronomical data with unprecedented efficiency. Among the first targets was the Fornax A galaxy, where the telescope successfully resolved individual stars and complex structural details of an ongoing galactic merger, a task that previously required significantly longer observation times.",
- "summary_long": "NASA's Nancy Grace Roman Space Telescope has officially begun its mission, producing its first set of high-resolution images that showcase its capability to observe large swaths of the sky with extreme detail. A primary highlight is the detailed imaging of the Fornax A galaxy, which reveals the complex history of a multi-billion-year galactic merger. By resolving individual stars within the merging structures, the telescope allows astronomers to perform 'galactic archaeology' to understand how galaxies evolve and grow over time. The telescope is designed to be 'wide, fast, and deep,' enabling it to gather in nine hours of observation data that would have taken other observatories months to collect. This efficiency is expected to generate a massive, long-term data catalogue that will serve as a foundational resource for future astrophysical research.",
- "simple_summary": "NASA has started using its new, powerful space telescope to take pictures of the universe. It can see tiny details in distant galaxies much faster than older telescopes could. These images help scientists learn how galaxies grow and change by crashing into each other.",
+ "summary_long": "NASA's Nancy Grace Roman Space Telescope has successfully transmitted its first set of images, confirming the observatory's capability to perform deep-space surveys at a speed and resolution far exceeding its predecessors. By capturing a composite image of the Fornax A galaxy in just nine hours\u2014a process that would have taken other telescopes months\u2014the Roman telescope has provided astronomers with a detailed view of stellar streams and galactic evolution. The data allows researchers to perform 'galactic archaeology' by identifying individual stars within merger remnants, providing insight into how galaxies grow and change over billions of years. This mission is designed to generate a massive, long-term catalogue of cosmic data that will serve as a foundational resource for future astrophysical research.",
+ "simple_summary": "NASA has started using a powerful new space telescope to take pictures of distant galaxies. This telescope can see tiny details, like individual stars, much faster than older ones. These images help scientists learn how galaxies grow and change over time.",
  "sources_differ": null,
- "scale": 3.5,
- "permanence": 5.0,
- "composite": 4.2,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Science & Medicine"
  ],
- "source_count": 3,
- "outlet_count": 3,
+ "source_count": 6,
+ "outlet_count": 6,
  "lineage_count": 3,
  "news_source_count": 3,
  "news_lineage_count": 3,
  "analysis_sources": [],
- "item_count": 3,
+ "item_count": 8,
  "languages": [
   "en"
  ],
@@ -35,9 +37,47 @@
  "sources": [
   "Discover Magazine",
   "Phys.org",
+  "Science Daily",
+  "ScienceDaily",
+  "Space.com",
   "Universe Today"
  ],
  "links": [
+  {
+   "source": "Space.com",
+   "url": "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made",
+   "title": "Processing a 10-billion-pixel picture: How the Roman Space Telescope's gorgeous images are made",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
+   "title": "NASA\u2019s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Science Daily",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xb1NadUl0TWxFclBmdFlOQ1p0MDBIbHNJbDUtZy1mN1BQa2tTbzJWVVVLWmVLaGNEZVduOXU3UXNPQzBsbEdNWXdoN1ZrZ0xSV2c4RFRkOW9yS0xaYWJ4MTNsdUtGNHpwYWZCV3piSQ?oc=5",
+   "title": "NASA\u2019s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+   "title": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Science Daily",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHc0F4M0ZOX2xQWmdGSzFXelE4VEk5WEdpY2VOSHc5c1dNcDNxb19pdTUzNHp3MVRTbHVLRDRXang0bVo5WFJHTHFpV3k4SXUtWEt1TXVkem9lekhLS3VSMHFDWFZwMFdmTEdpbFZyUQ?oc=5",
+   "title": "NASA\u2019s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+   "tier": 3,
+   "kind": "news"
+  },
   {
    "source": "Discover Magazine",
    "url": "https://www.discovermagazine.com/historic-contact-with-an-isolated-amazonian-tribe-roman-telescope-s-first-images-and-a-common-genetic-mutation-that-may-raise-cancer-risk-50106",
@@ -70,5 +110,8 @@
    "composite": 4.2
   }
  ],
- "event_date": "2026-12-11T17:09:18+00:00"
+ "event_date": "2026-12-11T17:09:18+00:00",
+ "merged_event_ids": [
+  "205491a16b768760"
+ ]
 }

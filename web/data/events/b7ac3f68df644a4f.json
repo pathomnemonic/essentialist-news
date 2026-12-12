@@ -1,19 +1,29 @@
 {
  "id": "b7ac3f68df644a4f",
- "headline": "UK economy stalls in October but overall growth robust",
- "consensus_summary": "- Published The UK economy grew \"robustly\" in the three months to October despite stagnating at the end of the period, according to the latest official figures.",
- "summary_long": "- Published The UK economy grew \"robustly\" in the three months to October despite stagnating at the end of the period, according to the latest official figures. The economy saw zero growth in October when a rise in output in the production and construction sectors was offset by a decline in the dominant services sector, the Office for National Statistics said, external. In the three months to October, which is seen as a less volatile figure, the economy grew by 0.6% compared with the previous three months.",
- "simple_summary": "- Published The UK economy grew \"robustly\" in the three months to October despite stagnating at the end of the period, according to the latest official figures.",
- "sources_differ": null,
+ "headline": "UK Economic Output Stagnates in October Despite Quarterly Growth",
+ "consensus_summary": "Official data shows the UK economy registered zero growth in October as declines in the dominant services sector offset gains in production and construction, though the broader three-month period through October maintained a 0.6% expansion supported by technology sectors.",
+ "summary_long": "The UK economy recorded zero growth in October, falling short of analyst expectations following a 0.2% expansion in September. While production and construction sectors saw modest increases, they were entirely offset by a contraction in the services industry. Despite the monthly stall, the Office for National Statistics reported that the economy grew by 0.6% over the three months leading to October, bolstered heavily by activity in computer programming and artificial intelligence services. Economists remain divided on whether October represents a temporary pause or a sign of broader cooling as households face rising energy costs, higher inflation, and potential interest rate adjustments.",
+ "simple_summary": "The UK economy stopped growing in October because people spent less on services. Even so, the economy still grew a little bit over the last three months, mostly thanks to technology and computer businesses.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Some economists view the October stall as a temporary breather, while others warn it signals a developing loss of momentum."
+  },
+  {
+   "type": "forecast",
+   "text": "Forecasters disagree on whether the stagnation will deter the central bank from implementing further interest rate hikes."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Macroeconomics",
+  "AI & Technology"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -80,8 +90,8 @@
   {
    "at": "2026-12-11T07:01:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-11T07:01:00+00:00"

@@ -10,11 +10,12 @@
    "text": "Some outlets emphasize the waning momentum of the independence movement upon his return, while others focus on his ambition to revive the separatist push."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 6.5,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -29,7 +30,7 @@
  "news_source_count": 9,
  "news_lineage_count": 11,
  "analysis_sources": [],
- "item_count": 20,
+ "item_count": 29,
  "languages": [
   "en"
  ],
@@ -197,6 +198,20 @@
    "kind": "news"
   },
   {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/katalonien-separatistenfuehrer-puigdemont-nach-spanien-zurueckgekehrt/100277275.html",
+   "title": "Katalonien: Separatistenf\u00fchrer Puigdemont nach Spanien zur\u00fcckgekehrt",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/separatistenchef-puigdemont-staatsfeind-nr-eins-zurueck-in-spanien-jubel-und-sorgen/100277273.html",
+   "title": "Separatistenchef Puigdemont: \u201eStaatsfeind Nr. eins\u201c zur\u00fcck in Spanien: Jubel und Sorgen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "taz",
    "url": "https://taz.de/Katalanischer-Unabhaengigkeitsverfechter/!6238054",
    "title": "Katalanischer Unabh\u00e4ngigkeitsverfechter: Puigdemont zur\u00fcck in Spanien",
@@ -216,6 +231,6 @@
  ],
  "event_date": "2026-12-12T06:34:14+00:00",
  "merged_event_ids": [
-  "18fbb1eb61763903"
+  "6c17165d16a16862"
  ]
 }
