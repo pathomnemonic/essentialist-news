@@ -1,0 +1,180 @@
+{
+ "id": "f15dc57c32dc7d85",
+ "headline": "Nvidia CEO Jensen Huang pledges business model overhaul during congressional testimony on China chip smuggling",
+ "consensus_summary": "Following revelations of smuggled artificial intelligence chips reaching China, Nvidia CEO Jensen Huang testified before U.S. lawmakers and pledged a major overhaul of the company's sales and distribution model. Huang announced that Nvidia will stop selling advanced graphics processing units directly to certain regional cloud providers, opting instead to retain ownership of integrated computer systems and implement stricter tracking, physical inspections, and end-user verification to prevent unauthorized diversion.",
+ "summary_long": "Following revelations that its advanced artificial intelligence chips were being smuggled into China in violation of export controls, Nvidia CEO Jensen Huang appeared before the U.S. House Intelligence Committee to outline a sweeping shift in the company's commercial operations. Huang announced that Nvidia will no longer sell standalone graphics processing units to regional cloud providers. Instead, the company will manufacture and lease out integrated computer systems while retaining legal ownership, instituting physical inspections, monitoring workloads, and requiring explicit end-user identification and U.S. export licenses. The testimony comes amid intense political pressure and congressional scrutiny regarding the enforcement of export restrictions on critical technology infrastructure.",
+ "simple_summary": "Nvidia's boss told U.S. lawmakers that his company will change how it sells powerful computer chips to stop them from being smuggled into China. Instead of selling the chips directly, Nvidia will keep ownership of the computer systems and lease them out with strict tracking.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the political pressure and looming congressional committee changes, while others focus strictly on the mechanics of Nvidia's new leasing and tracking policy."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 6.8,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 13,
+ "outlet_count": 13,
+ "lineage_count": 15,
+ "news_source_count": 13,
+ "news_lineage_count": 15,
+ "analysis_sources": [],
+ "item_count": 15,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Chips",
+  "Legislation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Axios",
+  "BBC Technology",
+  "DataCenterDynamics",
+  "Engadget",
+  "NYT U.S.",
+  "Nikkei Asia",
+  "SiliconANGLE",
+  "Taipei Times",
+  "TechCrunch",
+  "The Hindu (International)",
+  "The Register",
+  "The Verge (AI)",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "NYT U.S.",
+   "url": "https://www.nytimes.com/2026/12/11/us/politics/democrats-china-jensen-huang-nvidia.html",
+   "title": "Democrats May Not Keep House Panel That Pressed Jensen Huang on Nvidia and China",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-congress-crafts-chip-bills-while-keeping-up-the-heat-on-nvidia-s-huang",
+   "title": "US Congress crafts chip bills while keeping up the heat on Nvidia's Huang",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure",
+   "title": "Nvidia's Huang unveils chip sales overhaul amid congressional pressure",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Technology",
+   "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+   "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+   "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+   "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Hindu (International)",
+   "url": "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
+   "title": "Nvidia boss pledges overhaul of AI chip sales to stop China diversion",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china",
+   "title": "Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/12/2003869311",
+   "title": "Nvidia ownership plan targets smuggling to China",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
+   "title": "Nvidia won\u2019t sell GPUs to \u2018regional cloud providers\u2019 - will ship entire systems it owns instead",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "DataCenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems",
+   "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+   "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing",
+   "title": "In latest congressional hearing, Jensen Huang pledges Nvidia will tackle chip smuggling",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion",
+   "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-09T10:15:05+00:00",
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-09T10:15:05+00:00"
+}
