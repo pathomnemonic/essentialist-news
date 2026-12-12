@@ -9,19 +9,21 @@
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Science & Medicine"
  ],
- "source_count": 20,
- "outlet_count": 20,
+ "source_count": 25,
+ "outlet_count": 25,
  "lineage_count": 20,
  "news_source_count": 20,
  "news_lineage_count": 20,
  "analysis_sources": [],
- "item_count": 20,
+ "item_count": 28,
  "languages": [
   "de",
   "el",
@@ -39,15 +41,20 @@
  "early_developing": false,
  "sources": [
   "20minutos",
+  "ABC Color",
   "BBC UK",
   "Der Spiegel",
   "Deutsche Welle (Espa\u00f1ol)",
   "Die Welt",
   "Die Zeit",
   "ERT News",
+  "El Comercio (Ecuador)",
+  "El Nuevo D\u00eda",
   "El Universal",
   "Frankfurter Allgemeine",
   "Gesti\u00f3n",
+  "La Naci\u00f3n",
+  "La Vanguardia",
   "Le Devoir",
   "NDTV News",
   "Naftemporiki",
@@ -180,6 +187,41 @@
    "kind": "news"
   },
   {
+   "source": "El Comercio (Ecuador)",
+   "url": "https://www.elcomercio.com/tendencias/ethel-caterham-la-mujer-mas-longeva-del-mundo-murio-a-los-117-anos-2026",
+   "title": "Ethel Caterham, la mujer m\u00e1s longeva del mundo, muri\u00f3 a los 117 a\u00f1os",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/el-mundo/murio-a-los-117-anos-ethel-caterham-la-mujer-mas-longeva-del-mundo-nid12122026",
+   "title": "Muri\u00f3 a los 117 a\u00f1os Ethel Caterham, la mujer m\u00e1s longeva del mundo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/12/muere-con-117-anos-en-inglaterra-la-persona-mas-vieja-del-mundo",
+   "title": "Muere con 117 a\u00f1os en Inglaterra la persona m\u00e1s vieja del mundo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/vida/20261212/11706764/muere-117-anos-persona-mas-vieja-mundo.html",
+   "title": "Muere con 117 a\u00f1os la persona m\u00e1s vieja del mundo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Nuevo D\u00eda",
+   "url": "https://www.elnuevodia.com/noticias/mundo/notas/muere-a-los-117-anos-la-mujer-mas-anciana-del-mundo",
+   "title": "Muere a los 117 a\u00f1os la mujer m\u00e1s anciana del mundo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/europe/article/3377810/worlds-oldest-person-ethel-caterham-dies-117-last-surviving-subject-edward-vii",
    "title": "World\u2019s oldest person Ethel Caterham dies at 117, last surviving subject of Edward VII",
@@ -211,5 +253,8 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-11T19:42:33+00:00"
+ "event_date": "2026-12-11T19:42:33+00:00",
+ "merged_event_ids": [
+  "7f0fad06b2122d95"
+ ]
 }
