@@ -17,13 +17,13 @@
  "domains": [
   "Policy & Law"
  ],
- "source_count": 22,
- "outlet_count": 22,
+ "source_count": 26,
+ "outlet_count": 26,
  "lineage_count": 16,
  "news_source_count": 12,
  "news_lineage_count": 16,
  "analysis_sources": [],
- "item_count": 32,
+ "item_count": 51,
  "languages": [
   "es"
  ],
@@ -37,6 +37,7 @@
  "sources": [
   "20minutos",
   "ABC Color",
+  "ABC News Australia",
   "Al Jazeera",
   "BBC Africa",
   "BBC Mundo",
@@ -50,8 +51,11 @@
   "La Jornada",
   "La Naci\u00f3n",
   "La Vanguardia",
+  "NPR News",
+  "NU.nl",
   "RT\u00c9 News",
   "Semana",
+  "Stuff",
   "The Express Tribune",
   "The Guardian US News",
   "The Sydney Morning Herald",
@@ -68,37 +72,16 @@
   },
   {
    "source": "RT\u00c9 News",
-   "url": "https://www.rte.ie/sport/soccer/2026/1211/1602611-fifa-womens-world-cup-draw-updates",
-   "title": "FIFA Women's World Cup draw recap",
-   "tier": 1,
-   "kind": "news"
-  },
-  {
-   "source": "RT\u00c9 News",
    "url": "https://www.rte.ie/sport/soccer/2026/1210/1602476-2027-fifa-womens-world-cup-draw-all-you-need-to-know",
    "title": "2027 FIFA Women's World Cup draw: All you need to know",
    "tier": 1,
    "kind": "news"
   },
   {
-   "source": "Deutsche Welle",
-   "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
-   "title": "Women's football: Study finds 1 in 5 players unpaid for country",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "The Sydney Morning Herald",
-   "url": "https://www.smh.com.au/sport/soccer/matildas-to-face-reigning-champions-spain-but-world-cup-draw-offers-a-silver-lining-20261212-p61lqx.html",
-   "title": "Matildas to face reigning champions Spain, but World Cup draw offers a silver lining",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "BBC Africa",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss",
-   "title": "Six sides discover Women's World Cup play-off fate",
-   "tier": 2,
+   "source": "RT\u00c9 News",
+   "url": "https://www.rte.ie/sport/soccer/2026/1211/1602611-fifa-womens-world-cup-draw-updates",
+   "title": "FIFA Women's World Cup draw recap",
+   "tier": 1,
    "kind": "news"
   },
   {
@@ -109,16 +92,9 @@
    "kind": "news"
   },
   {
-   "source": "France 24",
-   "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
-   "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "CNA",
-   "url": "https://www.channelnewsasia.com/sport/hosts-brazil-begin-world-cup-campaign-against-new-zealand-6711076",
-   "title": "Hosts Brazil to begin World Cup campaign against New Zealand",
+   "source": "Deutsche Welle",
+   "url": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
+   "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
    "tier": 2,
    "kind": "news"
   },
@@ -130,9 +106,107 @@
    "kind": "news"
   },
   {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
+   "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women\u2019s World Cup opener",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
+   "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Africa",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c6regl995y24o?at_medium=RSS&at_campaign=rss",
+   "title": "Six sides discover Women's World Cup play-off fate",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian US News",
+   "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
+   "title": "Women\u2019s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden \u2013 as it happened",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/sport/brazils-football-fever-sets-stage-2027-womens-world-cup-6711486",
+   "title": "Brazil's football fever sets stage for 2027 Women's World Cup",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "France 24",
+   "url": "https://www.france24.com/en/sport/20261211-2027-women-s-world-cup-frace-to-face-iceland-jamaica-and-cameroon-in-group-stage",
+   "title": "2027 Women's World Cup: Frace to face Iceland, Jamaica and Cameroon in group stage",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214",
+   "title": "Matildas to face champions Spain in tough World Cup opener",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Sydney Morning Herald",
+   "url": "https://www.smh.com.au/sport/soccer/matildas-to-face-reigning-champions-spain-but-world-cup-draw-offers-a-silver-lining-20261212-p61lqx.html",
+   "title": "\u2018The gap isn\u2019t as big as people think\u2019: Matildas coach relishes World Cup opener against Spain",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2026-12-12/matildas-to-face-spain-womens-world-cup-draw/107492262",
+   "title": "Matildas to face reigning champ, but it's no World Cup group of death",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Stuff",
+   "url": "https://www.stuff.co.nz/sport/361066159/football-ferns-face-hosts-brazil-north-korea-playoff-winner-2027-fifa-womens-world-cup",
+   "title": "\u2018A lot of excitement\u2019: Football Ferns land blockbuster opener at 2027 World Cup",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/sport/england-draw-morocco-colombia-and-denmark-in-world-cup-group-wiegman-warns-tough-test-6711356",
+   "title": "England draw Morocco, Colombia and Denmark in World Cup group as Wiegman warns of tough test",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NU.nl",
+   "url": "https://www.nu.nl/voetbal/6419580/wk-loting-oranje-treft-japan-en-ontloopt-wiegman-wachten-op-reacties.html",
+   "title": "Live | WK-loting | Oranje treft Japan en ontloopt Wiegman, wachten op reacties",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NU.nl",
+   "url": "https://www.nu.nl/voetbal/6419583/oranje-treft-japan-op-wk-in-maracana-stiekem-blij-dat-we-sarina-ontlopen.html",
+   "title": "Oranje treft Japan op WK in Maracan\u00e3: 'Stiekem blij dat we Sarina ontlopen'",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Deutsche Welle",
-   "url": "https://www.dw.com/en/fifa-women-s-world-cup-draw-usa-face-sweden-rematch/a-80205098?maca=en-rss-en-all-1573-rdf",
-   "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
+   "url": "https://www.dw.com/en/women-s-football-study-finds-1-in-5-players-unpaid-for-country/a-80188745?maca=en-rss-en-all-1573-rdf",
+   "title": "Women's football: Study finds 1 in 5 players unpaid for country",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/sport/hosts-brazil-begin-world-cup-campaign-against-new-zealand-6711076",
+   "title": "Hosts Brazil to begin World Cup campaign against New Zealand",
    "tier": 2,
    "kind": "news"
   },
@@ -154,20 +228,6 @@
    "source": "Vanguard (Nigeria)",
    "url": "https://www.vanguardngr.com/2026/12/meet-the-4-confirmed-african-teams-at-the-2027-fifa-womens-world-cup",
    "title": "Meet the 4 confirmed African teams at the 2027 FIFA Women\u2019s World Cup",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
-   "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women\u2019s World Cup opener",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "The Guardian US News",
-   "url": "https://www.theguardian.com/football/live/2026/dec/11/womens-world-cup-2027-draw-live-updates",
-   "title": "Women\u2019s World Cup 2027 draw: England handed Denmark test; USA face Ireland and Sweden \u2013 as it happened",
    "tier": 2,
    "kind": "news"
   },
@@ -296,6 +356,6 @@
  ],
  "event_date": "2026-12-11T10:01:00+00:00",
  "merged_event_ids": [
-  "4c25d37801e8a3cb"
+  "f42b5938b6bdcc48"
  ]
 }
