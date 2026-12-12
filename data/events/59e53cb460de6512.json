@@ -1,19 +1,25 @@
 {
  "id": "59e53cb460de6512",
- "headline": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
- "consensus_summary": "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.",
- "summary_long": "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices. The Bureau of Labor Statistics' monthly look at the consumer price index for November is expected to show a headline decline of 0.1%, thanks in large part to an easing in energy prices even as costs for other goods continue to climb. If that's the case, it will be the first negative reading on the CPI since June, when the index tumbled 0.6%, also due to a slide in gasoline and related goods.",
- "simple_summary": "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.",
- "sources_differ": null,
+ "headline": "November Consumer Price Index shows headline decline driven by lower energy costs",
+ "consensus_summary": "The Bureau of Labor Statistics released the November Consumer Price Index report, showing a headline decline of 0.1% largely driven by falling energy prices, while core CPI posted a 0.3% gain.",
+ "summary_long": "The Bureau of Labor Statistics released the Consumer Price Index report for November, indicating a headline decline of 0.1% due to an easing in energy prices, while core CPI posted a 0.3% gain. The mixed reading puts annual headline inflation at 3.7% and core inflation at 2.9%, both remaining above the Federal Reserve's 2% target. The data follows the Federal Open Market Committee's decision to raise its benchmark interest rate by a quarter percentage point. Analysts remain divided on whether sticky core goods and services prices will necessitate additional monetary tightening or if the current rate hiking cycle is nearing its conclusion.",
+ "simple_summary": "A government report shows that prices for everyday items went down a little bit in November because gas got cheaper. However, other costs like rent and services are still going up, meaning overall inflation is still higher than the government wants.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Some analysts believe the softer inflation reading signals the end of the Fed's rate hikes, while traders continue to price in multiple increases."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Macroeconomics",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -27,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Markets"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [

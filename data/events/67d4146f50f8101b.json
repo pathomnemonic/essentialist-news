@@ -1,19 +1,25 @@
 {
  "id": "67d4146f50f8101b",
- "headline": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
- "consensus_summary": "The company says it doesn\u2019t allow \u201cgeneral purpose AI assistants\u201d like Instinct to use its platform.",
- "summary_long": "The company says it doesn\u2019t allow \u201cgeneral purpose AI assistants\u201d like Instinct to use its platform. Meta is blocking a rival AI agent from WhatsApp in most countries, according to its founder, Noah Shinn. \"On December 14, Meta is restricting how personal assistants can use WhatsApp,\" Shinn wrote in a post on X.",
- "simple_summary": "The company says it doesn\u2019t allow \u201cgeneral purpose AI assistants\u201d like Instinct to use its platform.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Meta restricts third-party AI assistants on WhatsApp, prompting platform migration",
+ "consensus_summary": "Meta is blocking third-party general-purpose artificial intelligence assistants, including the agent Instinct, from operating via the WhatsApp Business API in the United States and most other countries, while maintaining availability in select regions like Europe due to regulatory pressures. In response to the restriction, Instinct and other affected startups are accelerating their deployment on alternative channels such as standalone mobile applications, Telegram, and Google Messages via RCS.",
+ "summary_long": "Meta has begun blocking third-party, general-purpose artificial intelligence assistants\u2014such as the viral agent Instinct\u2014from utilizing the WhatsApp Business API across the United States and most international markets. The restriction does not apply in certain jurisdictions, notably Europe, where ongoing antitrust investigations and specific European Commission orders have compelled Meta to permit third-party chatbots on its messaging platform. Similarly, UK antitrust regulators are examining whether Meta's exclusionary policy violates competition laws. In reaction to the ban, affected startups are pivoting their distribution models away from heavy reliance on third-party chat apps, rolling out dedicated standalone mobile applications for Android and iOS, and expanding integrations onto alternative messaging layers like Google Messages and Telegram to retain users and preserve ongoing assistant tasks.",
+ "simple_summary": "Meta is stopping outside artificial intelligence helpers like Instinct from working on WhatsApp in many countries. Because of this, the makers of these AI tools are moving them to their own phone apps and other messaging services so people can keep using them.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the competitive threat to Meta's own AI strategy, while others focus primarily on the regulatory scrutiny facing the platform."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -26,8 +32,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Europe",
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -79,9 +90,9 @@
  "score_history": [
   {
    "at": "2026-12-10T12:46:40+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
   }
  ],
  "event_date": "2026-12-10T12:46:40+00:00"

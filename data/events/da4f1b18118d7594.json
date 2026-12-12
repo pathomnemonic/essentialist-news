@@ -1,19 +1,25 @@
 {
  "id": "da4f1b18118d7594",
- "headline": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
- "consensus_summary": "- Published UK financial services giant Hargreaves Lansdown says an unauthorised third party has obtained some client data, including National Insurance (NI) numbers.",
- "summary_long": "- Published UK financial services giant Hargreaves Lansdown says an unauthorised third party has obtained some client data, including National Insurance (NI) numbers. A spokesperson told the BBC that money and investments were \"safe\". Other personal information of some clients, including names and dates of birth, were accessed.",
- "simple_summary": "- Published UK financial services giant Hargreaves Lansdown says an unauthorised third party has obtained some client data, including National Insurance (NI) numbers.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Investment platform Hargreaves Lansdown suffers cyber-attack exposing client data",
+ "consensus_summary": "UK investment platform Hargreaves Lansdown experienced a cyber-attack in which an unauthorized third party accessed client data, including names, dates of birth, National Insurance numbers, and account holding balances. The company stated that funds and investments remain secure and that no bank account details or passwords were compromised. Affected clients are being contacted and offered credit monitoring services, while the Information Commissioner's Office has been notified.",
+ "summary_long": "UK investment platform Hargreaves Lansdown experienced a cyber-attack in which an unauthorized third party accessed client data, including names, dates of birth, National Insurance numbers, and account holding balances. The company stated that funds and investments remain secure and that no bank account details or passwords were compromised. Affected clients are being contacted and offered credit monitoring services, while the Information Commissioner's Office has been notified. Security experts have warned that the exposed details, such as permanent identifiers like National Insurance numbers and birth dates combined with known investment sizes, create significant risks for targeted phishing and scam attempts against high-value customers. The incident arrives amid broader concerns regarding cybersecurity vulnerabilities across major British financial and governmental institutions.",
+ "simple_summary": "Hackers broke into the computer systems of a large UK investment company and stole personal details like names, birthdays, and account balances. The company says customers' actual money is safe and that passwords were not stolen. People whose information was taken are being warned to watch out for scams.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate risks of targeted scams for high-value investors, while others focus on the broader political context of recurring cyber-attacks on UK institutions."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -33,7 +39,7 @@
  "sources": [
   "BBC Business",
   "BBC Technology",
-  "FT Companies",
+  "FT Markets",
   "The Guardian UK News",
   "The Register"
  ],
@@ -60,7 +66,7 @@
    "kind": "news"
   },
   {
-   "source": "FT Companies",
+   "source": "FT Markets",
    "url": "https://www.ft.com/content/fe7358fe-2bf6-4a9b-9550-ece34196db6c?syn-25a6b1a6=1",
    "title": "\u2018High-value\u2019 Hargreaves Lansdown customers at risk of scams",
    "tier": 2,
@@ -79,9 +85,9 @@
  "score_history": [
   {
    "at": "2026-12-09T17:59:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
   }
  ],
  "event_date": "2026-12-09T17:59:00+00:00"
