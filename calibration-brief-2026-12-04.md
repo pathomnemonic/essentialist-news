@@ -44,3 +44,20 @@ Orion quotes a 440 call day. The code says `LLM_CALLS_PER_DAY_BUDGET = 470` sinc
 ## Not built yet
 
 The prompt change (option 1) waits on Orion's fidelity A/B, as agreed.
+
+## Follow-up, 2026-12-13: what the default bars deliver now
+Method: the latest version of every archived event on origin/main, grouped by event date; both Scale and Permanence at 5.5 or above.
+
+| event date | events | both bars at 5.5+ |
+|---|---|---|
+| Dec 5 | 153 | 4 |
+| Dec 6 | 183 | 5 |
+| Dec 7 | 302 | 7 |
+| Dec 8 | 293 | 7 |
+| Dec 9 | 316 | 9 |
+| Dec 10 | 272 | 5 |
+| Dec 11 | 142 | 3 |
+
+Mean over Dec 5 to 11: **5.7 a day** (range 3 to 9). That is the "about 5 a day" goal at the default bars, from the first plateau pass onward. Dec 12 is partial (1 so far) and is left out. Before the pass the same measure ran 10 to 21 a day (Nov 30 to Dec 4), which came from the earlier, hotter scoring regime, so the two ranges are not a before and after of the pass alone.
+
+Recommendation: leave the default bars at 5.5 and 5.5. Do not lower them to 5.0 and 5.0 (about 60 stories a day at composite 5.0 and above). Re-check after a week of damped re-scoring, if Orion switches it on, since damping will move some stories across the bar. Caveat: this reads the shipped archive, not the run reports, so it counts what readers could see, not what was scored.
