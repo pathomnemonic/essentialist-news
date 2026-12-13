@@ -1,26 +1,18 @@
 {
  "id": "9bbd5ea0d202713c",
- "headline": "Texas Grid Operator Audit Finds Most Proposed Data Centers Lack Confirmed Customers",
- "consensus_summary": "An audit conducted by the Electric Reliability Council of Texas (ERCOT) has revealed that roughly two-thirds of planned large-load data center projects do not have contracted end-use customers. Of 429 large-load applicants seeking grid connections, only 143 have secured clients to use their proposed capacity. As a result of the review, ERCOT disqualified 18 speculative projects, while developers of other facilities, including a 400-megawatt site in Temple, Texas, have paused construction due to interconnection uncertainty despite projections that regional electricity demand could double by 2032.",
- "summary_long": "An audit by the Electric Reliability Council of Texas (ERCOT) has found that approximately two-thirds of planned large-load data center projects across the state are speculative developments lacking signed end-use customers. Only 143 of 429 applicant projects currently have confirmed clients under contract. Following the audit, the grid operator disqualified 18 connection requests, prompting construction pauses on some unapproved facilities, such as the 400-megawatt Stampede data center in Temple. Texas has experienced a massive influx of grid interconnection requests driven by artificial intelligence and cloud computing demand, leading ERCOT to project overall grid load could double by 2032. However, the findings reveal that much of the multi-gigawatt pipeline consists of phantom capacity rather than immediate power needs, allowing regulators and utilities to filter out speculative ventures before committing billions of dollars to new transmission infrastructure.",
- "simple_summary": "The organization that runs the Texas electric grid checked on hundreds of planned computer data centers and found that two-thirds do not have real customers yet. Because these projects were mostly guesses, officials rejected 18 applications and some builders stopped work. This helps the state figure out how much electricity people and businesses will actually need over the coming years.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets focus on the long-term doubling of power demand forecasts, while others emphasize the immediate discovery of speculative 'phantom' projects."
-  }
- ],
- "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
+ "headline": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
+ "consensus_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "summary_long": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "simple_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
   "Climate & Energy"
  ],
  "source_count": 3,
@@ -78,9 +70,9 @@
  "score_history": [
   {
    "at": "2026-12-11T14:07:04+00:00",
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-11T14:07:04+00:00"
