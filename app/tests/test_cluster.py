@@ -343,3 +343,17 @@ def test_cluster_records_the_languages_of_its_items():
     clusters = cluster_items([a, b], reference=REF)
     big = max(clusters, key=lambda c: c.source_count)
     assert big.languages == ["en", "es"]
+
+
+def test_one_outlet_cannot_corroborate_itself():
+    """Several distinct pieces from one outlet are one outlet, so the
+    independent-report count never exceeds the masthead count."""
+    a, b = _rates_pair()
+    from dataclasses import replace
+    b = replace(b, source_name=a.source_name)
+    (cluster,) = [c for c in cluster_items([a, b], reference=REF) if len(c.items) == 2]
+    assert len(cluster.lineage_groups) == 2          # two distinct reports of the text
+    assert cluster.outlet_count == 1
+    assert cluster.lineage_count == 1
+    assert cluster.news_lineage_count == 1
+    assert cluster.single_source is True

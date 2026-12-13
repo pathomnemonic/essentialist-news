@@ -145,8 +145,14 @@ class Cluster:
 
     @property
     def lineage_count(self) -> int:
-        """Independent reports behind the event, wire copies counted once."""
-        return len(self.lineage_groups)
+        """Independent reports behind the event, wire copies counted once.
+
+        Never more than the outlets carrying it (2026-12-13): one outlet
+        publishing several distinct pieces on a story is still one outlet,
+        and a count above the masthead count made 64 of 115 published
+        events claim more corroboration than they had.
+        """
+        return min(len(self.lineage_groups), self.source_count)
 
     @property
     def news_lineage_groups(self) -> list[list[RawItem]]:
@@ -157,7 +163,8 @@ class Cluster:
 
     @property
     def news_lineage_count(self) -> int:
-        return len(self.news_lineage_groups)
+        # Bounded by the outlets that reported it, like lineage_count.
+        return min(len(self.news_lineage_groups), self.news_source_count)
 
     @property
     def single_source(self) -> bool:

@@ -518,8 +518,9 @@ test("the published ratings file: settled entries untouched, provisionals well f
   // 2026-12-03 backfill produced: the 292 settled records that
   // were live before it, plus the held findings it published.
   assert.equal(settled.length + provisional.length, records.length);
-  assert.equal(settled.length, 292);
-  assert.equal(provisional.length, 240);
+  // Settled records are never removed, so 292 is a floor; the
+  // provisional count moves as the held findings are settled or added.
+  assert.ok(settled.length >= 292, `settled fell to ${settled.length}`);
   for (const [key, r] of records) {
     // The label always matches the file's own scale.
     if (r.rating !== "Apolitical") assert.equal(data.scale[String(r.position)], r.rating, key);
