@@ -14,19 +14,21 @@
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "AI & Technology"
  ],
- "source_count": 3,
- "outlet_count": 3,
+ "source_count": 4,
+ "outlet_count": 4,
  "lineage_count": 5,
  "news_source_count": 3,
  "news_lineage_count": 5,
  "analysis_sources": [],
- "item_count": 5,
+ "item_count": 12,
  "languages": [
   "en"
  ],
@@ -38,7 +40,8 @@
  "sources": [
   "9to5Mac",
   "Android Authority",
-  "MacRumors"
+  "MacRumors",
+  "TechRepublic"
  ],
  "links": [
   {
@@ -75,6 +78,55 @@
    "title": "Apple Watch keeps getting smarter with three December app launches",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/11/how-to-watch-a-charlie-brown-christmas-for-free-on-apple-tv-this-weekend",
+   "title": "How to watch \u2018A Charlie Brown Christmas\u2019 for free on Apple TV this weekend",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-xiaomi-watch-6-vs-huawei-watch-air-china-apac",
+   "title": "Xiaomi Watch 6 vs. Huawei Watch Air: What Does Your Money Actually Buy?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/11/apple-watch-air-huawei",
+   "title": "Huawei\u2019s take on an Apple Watch Air looks great until you see the whole thing",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/13/apple-watch-redesign-and-watchos-overhaul-rethink-next-year",
+   "title": "Apple planning multiple Apple Watch redesigns, watchOS \u2018rethink\u2019 in 2027: report",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/13/apple-watch-full-redesign-watchos-28-rumors",
+   "title": "Apple Watch May Receive 'Full Redesign' Alongside 'Major Changes' to watchOS 28 Next Year",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/13/apple-watch-se-3-starting-at-179",
+   "title": "Apple Watch SE 3 Available at Black Friday Pricing, Starting at $179",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/13/beats-360-black-friday-back",
+   "title": "Missed Beats 360 on Black Friday? The $100 Discount Is Back",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://9to5mac.com/2026/12/10/apple-watch-sleep-tracking-features",
@@ -87,5 +139,8 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-10T15:15:00+00:00"
+ "event_date": "2026-12-10T15:15:00+00:00",
+ "merged_event_ids": [
+  "8875eed171d88c83"
+ ]
 }

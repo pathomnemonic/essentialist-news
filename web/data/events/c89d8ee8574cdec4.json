@@ -1,19 +1,21 @@
 {
  "id": "c89d8ee8574cdec4",
- "headline": "Rivian\u2019s Point-to-Point autonomy is shockingly close to Tesla FSD",
- "consensus_summary": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use.",
- "summary_long": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use. Today we learned that Point to Point is here now, and it is really good\u2026 The new Point to Point was on a bunch of Rivian R1 and R2s, and after taking a quick ride in a Rivian equipped with the software, I\u2019m impressed. In terms of its overall driving capability, it performed about as well as Tesla\u2019s Full Self-Driving running on Hardware 3 vehicles.",
- "simple_summary": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use.",
+ "headline": "Rivian Unveils 'Point to Point' Autonomous Driving Feature for Supervised Route Navigation",
+ "consensus_summary": "Electric vehicle manufacturer Rivian announced its new 'Point to Point' driver-assistance software during its 2026 Autonomy & AI Day. Powered by an end-to-end neural network trained on camera and radar data, the software enables vehicles to navigate complete routes while requiring human driver supervision. Rivian plans to begin rolling out the feature to select early-access subscribers, with a broader rollout for 2025 and newer vehicles targeted for mid-2027.",
+ "summary_long": "Rivian demonstrated its next-generation driver-assistance feature, named Point to Point, at its Autonomy & AI Day event. Building on the company's existing Autonomy+ suite, the system handles acceleration, braking, lane centering, and turning through intersections across complete routes, though drivers remain fully responsible for monitoring the vehicle. The software runs on Rivian's Large Driving Model, an end-to-end neural network that uses camera pixels and 360-degree radar data. Rivian plans to start releasing the software to early-access users ahead of a wider vehicle update for model years 2025 and newer, while continuing work on a planned driverless vehicle for rideshare services.",
+ "simple_summary": "Electric car maker Rivian showed off a new feature that lets its cars drive complete routes by controlling steering and speed. Drivers must still watch the road closely and take control when needed. A small group of owners will get to try the software soon, with wider releases planned over the coming years.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
  "pre_score": 5.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -29,7 +31,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -87,9 +91,9 @@
  "score_history": [
   {
    "at": "2026-12-09T16:48:51+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-09T16:48:51+00:00"
