@@ -1,0 +1,160 @@
+{
+ "id": "f8bcd3189a98d578",
+ "headline": "Security Flaws in Developing Nations' Border Systems Expose High-Profile Passport Data",
+ "consensus_summary": "A cybersecurity researcher has revealed that software vulnerabilities in immigration and border management systems across six developing nations exposed millions of travel records, including passport scans and visa applications belonging to international public figures such as Prince Harry, Bill Gates, and Sam Altman. The researcher demonstrated that the flaws allowed unauthorized access during past system updates, prompting investigations by affected governments, though officials maintain that the vulnerabilities have since been patched.",
+ "summary_long": "An independent cybersecurity researcher disclosed that software flaws in the border control and immigration systems of Nigeria, Ethiopia, Fiji, Sri Lanka, Zambia, and Ghana exposed sensitive personal data belonging to millions of international travelers. Among the exposed records were passport scans and visa documents associated with high-profile individuals, including Prince Harry, Meghan Markle, French President Emmanuel Macron, Microsoft co-founder Bill Gates, and OpenAI CEO Sam Altman. The researcher stated that the vulnerabilities, which occurred during previous system updates and maintenance periods, could have allowed unauthorized parties not only to view travel records but potentially to alter immigration system settings and process visa applications. Affected governments and organizations responded by noting that the specific vulnerabilities had been addressed, with US and British authorities clarifying that their own domestic infrastructure was not directly compromised by the foreign system failures.",
+ "simple_summary": "A computer security expert found that weak security in travel computer systems across six countries leaked personal passport and visa information for millions of people, including famous leaders and royals. Officials in the affected countries said the security holes have already been fixed and that local systems were not hacked directly.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Nigerian officials disputed the timing and nature of the security incidents, asserting that no recent breaches occurred while acknowledging previous vulnerabilities."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
+ "pre_score": 6.5,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 12,
+ "outlet_count": 12,
+ "lineage_count": 13,
+ "news_source_count": 12,
+ "news_lineage_count": 13,
+ "analysis_sources": [],
+ "item_count": 13,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Immigration",
+  "Legislation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Ars Technica",
+  "BBC Africa",
+  "BBC Technology",
+  "BBC UK",
+  "Business Insider",
+  "CNBC Top News",
+  "NYT World",
+  "Taipei Times",
+  "The Express Tribune",
+  "The Hill",
+  "The Hindu (International)",
+  "Washington Post World"
+ ],
+ "links": [
+  {
+   "source": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645068/uk-probes-passport-data-breach-after-flaws-expose-harry-and-meghan-records",
+   "title": "UK probes passport data breach after flaws expose Harry and Meghan records",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Technology",
+   "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+   "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC UK",
+   "url": "https://www.bbc.co.uk/news/videos/cr15eyep7l25o?at_medium=RSS&at_campaign=rss",
+   "title": "Who is 'ethical hacker' behind apparent passport details leak?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems",
+   "title": "The passport data of world leaders was exposed by flaws in border systems",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Africa",
+   "url": "https://www.bbc.co.uk/news/articles/crd61e83yzlwo?at_medium=RSS&at_campaign=rss",
+   "title": "Nigeria says AI has blocked millions of cyber-attacks after passport data breach",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Africa",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss",
+   "title": "Nigeria passport data breach - Could your identity be at risk?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Washington Post World",
+   "url": "https://www.washingtonpost.com/world/2026/12/11/uk-investigates-alleged-breach-public-figures-passport-data",
+   "title": "U.K. investigates alleged breach of public figures\u2019 passport data",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/sam-altman-passport-leaked-online-fraud-identity-theft-security-2026-12",
+   "title": "A researcher leaked Sam Altman's passport online. Here\u2019s what to do if someone steals your passport details.",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Hindu (International)",
+   "url": "https://www.thehindu.com/news/international/global-passport-data-breach-exposes-world-leaders-what-you-need-to-know-harry-megan-modi-cybersecurity-breach/article71806970.ece",
+   "title": "Who was affected in the global passport data breach? Data of PM Modi, Macron, and Sam Altman among those exposed",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
+   "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/world/archives/2026/12/13/2003869398",
+   "title": "Altman, world leaders named in passport data leak",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
+   "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/administration/6275008-rubio-launches-digital-passports",
+   "title": "Digital passport applications go live ahead of schedule",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://tribune.com.pk/story/2645068/uk-probes-passport-data-breach-after-flaws-expose-harry-and-meghan-records",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-11T04:59:13+00:00",
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
+  }
+ ],
+ "event_date": "2026-12-11T04:59:13+00:00"
+}

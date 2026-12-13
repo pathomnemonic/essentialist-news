@@ -1,18 +1,18 @@
 {
  "id": "9bbd5ea0d202713c",
- "headline": "Texas Grid Audit Finds Two-Thirds of Proposed Data Centers Lack Confirmed Customers",
- "consensus_summary": "An audit by Texas grid operator ERCOT has revealed that roughly two-thirds of planned large-load data center projects do not have confirmed end-use customers under contract. Reviewing 429 applications to connect to the state's power network, ERCOT found only 143 had contracted customers, leading officials to disqualify 18 projects and pause approvals on others, including a 400-megawatt facility in Temple, Texas. While speculative requests are common in electricity queues, the findings deflate near-term projections that artificial intelligence demand alone will overwhelm the state's grid.",
- "summary_long": "An audit conducted by the Electric Reliability Council of Texas (ERCOT) revealed that out of 429 large-load interconnection applications, mostly representing data centers, only 143 have secured an end-use customer under contract. In response to the high proportion of speculative applications, the grid operator disqualified 18 proposed developments and placed others into administrative review, halting connection approvals for sites such as the planned 400-megawatt Stampede data center in Temple. Speculative developers frequently file interconnection requests across multiple regional grids to secure pipeline priority before lining up tenants, creating artificial queues. While ERCOT continues to forecast that overall peak demand could roughly double by 2032 if computing and industrial growth continue, the audit demonstrates that a significant portion of near-term AI infrastructure plans in Texas may never materialize.",
- "simple_summary": "The organization managing the Texas electric grid checked hundreds of planned computer data centers asking for power. It found that about two out of three projects did not actually have paying customers yet. As a result, officials stopped or delayed several projects that were only guessing they would find users.",
+ "headline": "Texas Grid Operator Audit Finds Most Proposed Data Centers Lack Confirmed Customers",
+ "consensus_summary": "An audit conducted by the Electric Reliability Council of Texas (ERCOT) has revealed that roughly two-thirds of planned large-load data center projects do not have contracted end-use customers. Of 429 large-load applicants seeking grid connections, only 143 have secured clients to use their proposed capacity. As a result of the review, ERCOT disqualified 18 speculative projects, while developers of other facilities, including a 400-megawatt site in Temple, Texas, have paused construction due to interconnection uncertainty despite projections that regional electricity demand could double by 2032.",
+ "summary_long": "An audit by the Electric Reliability Council of Texas (ERCOT) has found that approximately two-thirds of planned large-load data center projects across the state are speculative developments lacking signed end-use customers. Only 143 of 429 applicant projects currently have confirmed clients under contract. Following the audit, the grid operator disqualified 18 connection requests, prompting construction pauses on some unapproved facilities, such as the 400-megawatt Stampede data center in Temple. Texas has experienced a massive influx of grid interconnection requests driven by artificial intelligence and cloud computing demand, leading ERCOT to project overall grid load could double by 2032. However, the findings reveal that much of the multi-gigawatt pipeline consists of phantom capacity rather than immediate power needs, allowing regulators and utilities to filter out speculative ventures before committing billions of dollars to new transmission infrastructure.",
+ "simple_summary": "The organization that runs the Texas electric grid checked on hundreds of planned computer data centers and found that two-thirds do not have real customers yet. Because these projects were mostly guesses, officials rejected 18 applications and some builders stopped work. This helps the state figure out how much electricity people and businesses will actually need over the coming years.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the potential doubling of Texas power demand by 2032, while others focus on how the audit exposes speculative 'phantom' projects that may never be built."
+   "text": "Some outlets focus on the long-term doubling of power demand forecasts, while others emphasize the immediate discovery of speculative 'phantom' projects."
   }
  ],
- "scale": 3.5,
+ "scale": 4.0,
  "permanence": 3.0,
- "composite": 3.2,
+ "composite": 3.5,
  "pre_score": 4.6,
  "score_flags": [
   "intent_cap"
@@ -20,8 +20,8 @@
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Climate & Energy",
-  "AI & Technology"
+  "AI & Technology",
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -35,9 +35,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Artificial Intelligence"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-11T14:07:04+00:00",
-   "scale": 3.5,
+   "scale": 4.0,
    "permanence": 3.0,
-   "composite": 3.2
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-11T14:07:04+00:00"
