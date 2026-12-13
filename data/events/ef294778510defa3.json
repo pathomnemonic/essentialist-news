@@ -1,24 +1,19 @@
 {
  "id": "ef294778510defa3",
- "headline": "GitHub Discloses Infrastructure Migration Disruptions and Security Breach Details",
- "consensus_summary": "GitHub published its availability report detailing multiple service disruptions during its infrastructure migration to Microsoft Azure, alongside security updates concerning past breaches. In late 2026, the platform experienced several brief service degradations affecting GitHub Actions, repository access, and background workflows, primarily caused by internal rate-limit misconfigurations and regional database timeouts during cloud database shifts. Separately, security updates confirmed that a prior incident in May 2026 involved unauthorized access to approximately 4,300 internal code repositories.",
- "summary_long": "GitHub released technical post-mortems detailing service disruptions and security updates as it transitions its underlying infrastructure to Microsoft Azure. The platform experienced short outages and performance degradation across GitHub Actions, webhooks, Copilot, and repository views due to misconfigured internal rate limits and background database overloads during high-traffic migrations. To address these vulnerabilities, GitHub expanded cluster node capacity, adjusted load-balancing rules, and introduced priority-based load shedding to maintain service stability during traffic spikes. Concurrently, security disclosures confirmed that a May 2026 breach allowed attackers access to roughly 4,300 internal repositories. While GitHub has since patched workflow loopholes and updated developer permissions, security analysts note that public code repository workflows remain an ongoing target for automated exploits.",
- "simple_summary": "GitHub shared details about recent technical outages and past security issues on its platform. Moving its storage systems to new cloud servers caused temporary slowdowns and failed jobs for developers. GitHub also confirmed it has fixed the technical causes of the outages and tightened security after past hacker attacks accessed thousands of internal files.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "GitHub's availability post focuses on successful database migrations and capacity expansion, while cybersecurity news outlets highlight persistent workflow security risks and the 4,300 compromised internal repositories."
-  }
- ],
- "scale": 3.5,
- "permanence": 2.0,
- "composite": 2.8,
+ "headline": "GitHub availability report: November 2026",
+ "consensus_summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.",
+ "summary_long": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. We continue to share monthly updates on the work behind GitHub's availability and reliability. The short version of November: Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region.",
+ "simple_summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.9,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -32,9 +27,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Cybersecurity"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -77,9 +70,9 @@
  "score_history": [
   {
    "at": "2026-12-10T01:36:41+00:00",
-   "scale": 3.5,
-   "permanence": 2.0,
-   "composite": 2.8
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-10T01:36:41+00:00"
