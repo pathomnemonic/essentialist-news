@@ -1,0 +1,160 @@
+{
+ "id": "5de0b7e7940f9d72",
+ "headline": "Nvidia Files Delayed Financial Report and Warns of Potential Fines Over China Chip Exports",
+ "consensus_summary": "Nvidia filed its delayed quarterly financial report, revealing potential fines related to investigations into unauthorized chip shipments to China and announcing that returning CEO Jensen Huang has reduced his annual base salary to $1 with no bonuses until 2028. During a closed-door congressional hearing, Huang also outlined a proposed operational shift in which Nvidia will retain ownership of advanced AI systems supplied to regional cloud providers rather than selling standalone graphics processing units.",
+ "summary_long": "Nvidia has submitted its delayed quarterly financial report to the U.S. Securities and Exchange Commission, acknowledging that the company faces potential fines and penalties from ongoing investigations into whether its AI chips were illegally smuggled into China through third-party channels. Alongside the filing, Nvidia confirmed that CEO Jensen Huang\u2014who recently returned to lead the company following brokered intervention\u2014has agreed to cut his base salary to $1 per year and forgo bonuses until 2028. Testifying before the House Intelligence Committee, Huang detailed a forthcoming strategy to curb unauthorized diversion by leasing integrated computer systems directly to regional cloud providers instead of selling standalone graphics processing units, allowing Nvidia to retain ownership and monitor workloads. The regulatory pressure and the new structural approach mark a significant pivot for the world's most valuable AI hardware manufacturer as it navigates heightened geopolitical scrutiny.",
+ "simple_summary": "Nvidia filed a late financial report and warned that it might face fines because some of its computer chips were illegally sent to China. To help the company through this trouble, its CEO Jensen Huang cut his salary down to $1 a year. Nvidia also said it will stop selling loose chips to certain cloud companies and will instead rent out complete systems to keep track of where they go.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some financial outlets focus primarily on the stock market impact and executive compensation changes, while tech and policy reports emphasize the congressional testimony and supply chain shifts."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 6.5,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 9,
+ "outlet_count": 9,
+ "lineage_count": 13,
+ "news_source_count": 9,
+ "news_lineage_count": 13,
+ "analysis_sources": [],
+ "item_count": 13,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [
+  "Chips"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Axios",
+  "BBC Business",
+  "CNBC Top News",
+  "DataCenterDynamics",
+  "NYT Business",
+  "SiliconANGLE",
+  "Stuff",
+  "The Register",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/09/nvidia-10q-earnings-filing-delayed",
+   "title": "Nvidia just filed its delayed quarterly financial report",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Stuff",
+   "url": "https://www.stuff.co.nz/business/361069463/nvidia-says-it-may-owe-large-fines-related-taiwan-deliver",
+   "title": "Nvidia cuts Jensen Huang\u2019s salary to $1 a year",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss",
+   "title": "What Jensen Huang's $1 Nvidia salary actually means",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Business",
+   "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+   "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+   "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT Business",
+   "url": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
+   "title": "Nvidia\u2019s Stock Erases Gains Since Jensen Huang\u2019s Return",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+   "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+   "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/10/jensen-huang-pledges-to-tackle-chip-smuggling-in-latest-congressional-hearing",
+   "title": "In latest congressional hearing, Jensen Huang pledges Nvidia will tackle chip smuggling",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
+   "title": "Nvidia won\u2019t sell GPUs to \u2018regional cloud providers\u2019 - will ship entire systems it owns instead",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "DataCenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems",
+   "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+   "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-09T10:15:05+00:00",
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-09T10:15:05+00:00"
+}
