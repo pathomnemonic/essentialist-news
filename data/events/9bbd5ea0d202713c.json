@@ -1,19 +1,27 @@
 {
  "id": "9bbd5ea0d202713c",
- "headline": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
- "consensus_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
- "summary_long": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
- "simple_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Texas Grid Audit Reveals Two-Thirds of Planned Data Centers Lack Signed Customers",
+ "consensus_summary": "An audit conducted by the Electric Reliability Council of Texas (ERCOT) revealed that roughly two-thirds of planned large-scale data center projects in the state lack contracted end-use customers. Of the 429 large-load applicants seeking connection to the state's power grid, only 143 have confirmed tenants, indicating that much of the surge in anticipated electricity demand is speculative. As a result of the review, ERCOT disqualified 18 proposed projects and reassessed grid connection readiness, prompting developers of at least one major 400-megawatt facility to pause construction amid interconnection uncertainty.",
+ "summary_long": "A formal audit by Texas grid operator ERCOT has found that the majority of proposed data centers seeking electrical interconnection are speculative ventures without confirmed tenants. Out of 429 large-load interconnection requests reviewed, only 143 applicants have secured binding agreements with end-use customers. The findings challenge earlier projections that artificial intelligence and data center growth would swiftly double Texas electricity demand by 2032, revealing that much of the interconnection queue consists of prospective developers attempting to reserve scarce grid capacity in advance. Following the review, ERCOT removed 18 projects from consideration and tightened requirements for remaining applications. The heightened scrutiny has already caused practical fallout, including the construction halt of a planned 400-megawatt facility in Temple, Texas, as developers face stricter validation standards before receiving utility approvals.",
+ "simple_summary": "Texas checked the power requests for hundreds of planned computer data centers and found that most do not have real customers yet. Because many developers were just reserving spots in line, the grid operator canceled some projects and slowed others down. This helps the state better understand how much electricity it will actually need to build in the coming years.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Energy industry reporting emphasizes speculative pressure on the electrical grid, while technology outlets focus on paused construction and the rise of 'phantom' artificial intelligence projects."
+  }
+ ],
+ "scale": 4.0,
+ "permanence": 3.0,
+ "composite": 3.5,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -70,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-11T14:07:04+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-11T14:07:04+00:00"

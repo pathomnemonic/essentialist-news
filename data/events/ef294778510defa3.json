@@ -1,19 +1,19 @@
 {
  "id": "ef294778510defa3",
- "headline": "GitHub availability report: November 2026",
- "consensus_summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.",
- "summary_long": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. We continue to share monthly updates on the work behind GitHub's availability and reliability. The short version of November: Now, github.com runs mostly on independently scalable Azure capacity and has started serving traffic from a second Azure region.",
- "simple_summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.",
+ "headline": "GitHub Discloses Breach of 4,300 Internal Repositories Following Security Review",
+ "consensus_summary": "GitHub has completed its post-incident review of a cyberattack that occurred earlier in the year, disclosing that unauthorized actors accessed roughly 4,300 internal code repositories. The platform reported that it identified the root cause and implemented architectural and workflow changes to prevent similar incursions. Alongside the security post-mortem, GitHub published details on its ongoing infrastructure migration to Microsoft Azure, which aims to improve system resiliency following multiple service degradations tied to database shifts and traffic load limits.",
+ "summary_long": "GitHub disclosed that attackers breached approximately 4,300 internal repositories during a previously reported security incident, concluding a months-long investigation into the breach's scope and root cause. The platform stated that it has applied defensive updates to internal systems and tightened repository workflow security to reduce exploitation risks. Simultaneously, GitHub detailed significant ongoing backend changes, including moving nearly all core MySQL databases and application traffic to Microsoft Azure to enhance platform availability. While these architectural shifts are intended to isolate failures and expand capacity, the company noted that recent transitions triggered brief workflow disruptions and rate-limiting outages across dependent services like GitHub Actions.",
+ "simple_summary": "GitHub finished looking into a hacking attack from earlier this year and found that intruders looked at 4,300 private internal code folders. The company fixed the issue and tightened its security settings to keep systems safe. At the same time, GitHub is moving more of its computing systems to the cloud to make the service more reliable.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
  "pre_score": 4.9,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +27,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +72,9 @@
  "score_history": [
   {
    "at": "2026-12-10T01:36:41+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
   }
  ],
  "event_date": "2026-12-10T01:36:41+00:00"

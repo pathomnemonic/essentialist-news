@@ -1,0 +1,103 @@
+{
+ "id": "aa464ced8eafdbbf",
+ "headline": "Major tech companies and US intelligence agencies urge rapid shift to post-quantum cryptography following AI research",
+ "consensus_summary": "Major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement supporting U.S. government guidance to accelerate the transition to NIST post-quantum cryptography standards. The coordinated move follows recent disclosures by frontier AI labs regarding vulnerabilities in current cryptographic systems under future computational capabilities, prompting the NSA to issue an immediate transition advisory for national security systems.",
+ "summary_long": "Major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a joint statement supporting U.S. government guidance to accelerate the transition to NIST post-quantum cryptography standards. The coordinated move follows recent disclosures by frontier AI labs regarding vulnerabilities in current cryptographic systems under future computational capabilities, prompting the NSA to issue an immediate transition advisory for national security systems. While technical analyses suggest that existing encrypted data remains secure against current physical capabilities and that alternative algorithms are already available, the developments have forced infrastructure providers to drastically shorten their migration timelines. Cloudflare, for example, advanced its deadline for full post-quantum readiness from 2029 to 2027. This industry-wide alignment represents a significant acceleration of security protocols driven by breakthroughs in AI-assisted cryptography research.",
+ "simple_summary": "Major tech companies and the US government are telling everyone to quickly update their digital security. New research aided by artificial intelligence shows that older encryption codes might not be safe enough in the future. Companies are now rushing to switch to new, stronger security standards much earlier than planned.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate threat to national security systems from AI breakthroughs, while others focus on the cooperative industry-wide migration timeline."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 6.5,
+ "composite": 7.0,
+ "pre_score": 5.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 6,
+ "news_source_count": 4,
+ "news_lineage_count": 5,
+ "analysis_sources": [
+  "EFF"
+ ],
+ "item_count": 6,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Cloudflare Blog",
+  "EFF",
+  "Network World",
+  "OpenAI News",
+  "Schneier on Security"
+ ],
+ "links": [
+  {
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/pq-is-still-safe",
+   "title": "Post-quantum cryptography is still safe",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/project-quantum-leap",
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "title": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4256431/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs-2.html",
+   "title": "NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "EFF",
+   "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "title": "What This Week's Cryptography News Means for You",
+   "tier": 3,
+   "kind": "analysis"
+  }
+ ],
+ "primary_link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-01T01:04:14+00:00",
+   "scale": 7.5,
+   "permanence": 6.5,
+   "composite": 7.0
+  }
+ ],
+ "event_date": "2026-12-01T01:04:14+00:00"
+}
