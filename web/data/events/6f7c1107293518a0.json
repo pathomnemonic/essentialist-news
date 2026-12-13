@@ -1,21 +1,25 @@
 {
  "id": "6f7c1107293518a0",
- "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
- "consensus_summary": "CNBC",
- "summary_long": "CNBC",
- "simple_summary": "CNBC",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 3.0,
- "composite": 3.8,
- "pre_score": 4.6,
- "score_flags": [
-  "intent_cap"
+ "headline": "Microsoft urges governments to impose legal limits on advanced AI systems",
+ "consensus_summary": "Microsoft has released a 65-page policy blueprint urging governments worldwide to establish binding legal limits on advanced artificial intelligence. Company executives, including President Brad Smith, warned that rapidly progressing capabilities risk slipping beyond human control unless authorities intervene. The framework recommends treating autonomous AI agents with the same rigorous oversight applied to insider cybersecurity threats and calls for international safety standards to govern the most capable models.",
+ "summary_long": "In a 65-page document titled 'A framework for bold action,' Microsoft formally urged policymakers globally to enact binding safety regulations on artificial intelligence. Microsoft President Brad Smith argued that rapidly expanding autonomous capabilities require immediate oversight before advanced systems elude human oversight. The tech giant proposed that autonomous AI agents should be audited and governed much like potential insider threats in enterprise security. While Microsoft has invested heavily in generative AI through its partnership with OpenAI, company leadership is positioning itself in favor of public guardrails as competition intensifies across the industry. The proposals represent corporate advocacy rather than enacted legislation, leaving open whether lawmakers will adopt the company's specific recommendations.",
+ "simple_summary": "Microsoft asked governments around the world to make strict laws for advanced computer programs called AI. Company leaders warned that smart AI tools could become dangerous if humans do not set clear rules. Because this is just a request, no laws have changed yet.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets framed the announcement differently, with some emphasizing Brad Smith's warning that AI is slipping beyond human control while others focused on the white paper's recommendation to treat AI agents as potential insider threats."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 3.0,
+ "permanence": 2.0,
+ "composite": 2.5,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -29,7 +33,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -72,9 +79,9 @@
  "score_history": [
   {
    "at": "2026-12-08T12:00:01+00:00",
-   "scale": 4.5,
-   "permanence": 3.0,
-   "composite": 3.8
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5
   }
  ],
  "event_date": "2026-12-08T12:00:01+00:00"
