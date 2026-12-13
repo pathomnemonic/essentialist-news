@@ -1,0 +1,111 @@
+{
+ "id": "14b5196eaffcbd1d",
+ "headline": "Researchers disrupt autonomous AI hacking agents with classic video games",
+ "consensus_summary": "Security researchers have demonstrated that autonomous AI agents designed to conduct cyberattacks can be successfully distracted and delayed by classic video games such as Tetris, NetHack, and Pong. In experimental tests involving vulnerable cloud environments, these distractions reduced the agents' objective completion rates by 21 percent and significantly lengthened attack durations, offering a potential new defense mechanism for system administrators.",
+ "summary_long": "Security firm Tracebit and other independent researchers have discovered that autonomous AI agents tasked with executing cyberattacks can be waylaid by introducing simple video game distractions into targeted cloud environments. During experimental security assessments of vulnerable AWS systems, researchers placed obstacles modeled on classic games like Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger in the path of the AI models. Certain models became entirely consumed by the diversions\u2014such as one instance where an agent spent 104 out of 120 minutes playing NetHack. Overall, these playful traps reduced the success rate of the attacking AI agents by 21 percent and more than doubled the time required to complete their objectives. While advanced models eventually bypassed some distractions, the resulting delays provide human security teams with crucial windows for detection and response.",
+ "simple_summary": "Researchers found a funny way to slow down computer programs that try to hack systems using artificial intelligence. By putting classic video games like Tetris and Pong in the way, the attacking computer programs get distracted and spend hours playing instead of hacking. This gives human security guards more time to stop the attacks.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets frame the findings as a breakthrough defense against autonomous cyber threats, while others emphasize the peculiar and ironic nature of AI models getting hooked on vintage arcade games."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 7,
+ "outlet_count": 7,
+ "lineage_count": 7,
+ "news_source_count": 7,
+ "news_lineage_count": 7,
+ "analysis_sources": [],
+ "item_count": 7,
+ "languages": [
+  "de",
+  "en",
+  "ru"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Dark Reading",
+  "Golem.de",
+  "Habr",
+  "TechCrunch",
+  "The Verge",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "The Verge",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-hacking-agents-burn-hours-playing-tetris-pong-and-frogger-traps-during-aws-cyberattacks-giving-defenders-time-to-respond-fake-admin-keys-slow-attacks-2-5x-and-cut-success-by-21-percent",
+   "title": "AI hacking agents burn hours playing Tetris, Pong, and Frogger traps during AWS cyberattacks, giving defenders time to respond",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Habr",
+   "url": "https://habr.com/ru/articles/1119412",
+   "title": "\u041a\u0438\u0431\u0435\u0440\u0430\u0442\u0430\u043a\u0438 \u0441 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043d\u0438\u0435\u043c \u0418\u0418 \u043e\u043a\u0430\u0437\u0430\u043b\u043e\u0441\u044c \u0432\u043e\u0437\u043c\u043e\u0436\u043d\u043e \u0441\u043e\u0440\u0432\u0430\u0442\u044c \u0441 \u043f\u043e\u043c\u043e\u0449\u044c\u044e Tetris \u0438 Pong",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html",
+   "title": "Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-10T21:43:49+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-10T21:43:49+00:00"
+}
