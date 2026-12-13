@@ -1,17 +1,20 @@
 {
  "id": "c89d8ee8574cdec4",
- "headline": "Rivian Unveils 'Point to Point' Autonomous Driving Feature for Supervised Route Navigation",
- "consensus_summary": "Electric vehicle manufacturer Rivian announced its new 'Point to Point' driver-assistance software during its 2026 Autonomy & AI Day. Powered by an end-to-end neural network trained on camera and radar data, the software enables vehicles to navigate complete routes while requiring human driver supervision. Rivian plans to begin rolling out the feature to select early-access subscribers, with a broader rollout for 2025 and newer vehicles targeted for mid-2027.",
- "summary_long": "Rivian demonstrated its next-generation driver-assistance feature, named Point to Point, at its Autonomy & AI Day event. Building on the company's existing Autonomy+ suite, the system handles acceleration, braking, lane centering, and turning through intersections across complete routes, though drivers remain fully responsible for monitoring the vehicle. The software runs on Rivian's Large Driving Model, an end-to-end neural network that uses camera pixels and 360-degree radar data. Rivian plans to start releasing the software to early-access users ahead of a wider vehicle update for model years 2025 and newer, while continuing work on a planned driverless vehicle for rideshare services.",
- "simple_summary": "Electric car maker Rivian showed off a new feature that lets its cars drive complete routes by controlling steering and speed. Drivers must still watch the road closely and take control when needed. A small group of owners will get to try the software soon, with wider releases planned over the coming years.",
- "sources_differ": null,
- "scale": 3.5,
- "permanence": 3.0,
- "composite": 3.2,
- "pre_score": 5.0,
- "score_flags": [
-  "intent_cap"
+ "headline": "Rivian Unveils Supervised 'Point to Point' Driving Assistant to Rival Tesla",
+ "consensus_summary": "Electric vehicle manufacturer Rivian revealed its supervised \"Point to Point\" driver-assistance software during its Autonomy and AI Day. Built on an end-to-end neural network trained on camera and radar data, the system can steer, accelerate, and navigate intersections across an entire trip, though drivers must remain alert and legally responsible for the vehicle. Rivian announced that the feature will roll out initially to a select group of early-access subscribers before reaching newer production vehicles.",
+ "summary_long": "Rivian introduced its \"Point to Point\" driver-assistance platform at its Autonomy and AI Day, positioning the technology as a direct competitor to Tesla's Full Self-Driving. The software utilizes a proprietary Large Driving Model trained on visual and radar data to handle both highway driving and complex city navigation from departure to destination. Because the system operates under Level 2 driver supervision, human operators must continuously monitor the road and intervene when necessary. Initial distribution begins with a limited cohort of early-access subscribers, with wider software deployment planned for 2025 and newer R1 and R2 vehicles alongside ongoing development of an autonomous platform for commercial rideshare use.",
+ "simple_summary": "Rivian showed off new software that can steer, stop, and drive its electric cars from start to finish using cameras and radar. A human driver still has to pay attention and take over if necessary. Only a small group of test drivers will receive the update first.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Electrek emphasizes the mechanical smoothness and interface refinement compared to Tesla, while InsideEVs leads with the lower monthly subscription cost."
+  }
  ],
+ "scale": 2.5,
+ "permanence": 3.0,
+ "composite": 2.8,
+ "pre_score": 5.0,
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -91,9 +94,9 @@
  "score_history": [
   {
    "at": "2026-12-09T16:48:51+00:00",
-   "scale": 3.5,
+   "scale": 2.5,
    "permanence": 3.0,
-   "composite": 3.2
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-09T16:48:51+00:00"

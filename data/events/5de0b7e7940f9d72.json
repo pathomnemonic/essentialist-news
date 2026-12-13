@@ -1,27 +1,27 @@
 {
  "id": "5de0b7e7940f9d72",
- "headline": "Nvidia Files Delayed Financial Report and Warns of Potential Fines Over China Chip Exports",
- "consensus_summary": "Nvidia filed its delayed quarterly financial report, revealing potential fines related to investigations into unauthorized chip shipments to China and announcing that returning CEO Jensen Huang has reduced his annual base salary to $1 with no bonuses until 2028. During a closed-door congressional hearing, Huang also outlined a proposed operational shift in which Nvidia will retain ownership of advanced AI systems supplied to regional cloud providers rather than selling standalone graphics processing units.",
- "summary_long": "Nvidia has submitted its delayed quarterly financial report to the U.S. Securities and Exchange Commission, acknowledging that the company faces potential fines and penalties from ongoing investigations into whether its AI chips were illegally smuggled into China through third-party channels. Alongside the filing, Nvidia confirmed that CEO Jensen Huang\u2014who recently returned to lead the company following brokered intervention\u2014has agreed to cut his base salary to $1 per year and forgo bonuses until 2028. Testifying before the House Intelligence Committee, Huang detailed a forthcoming strategy to curb unauthorized diversion by leasing integrated computer systems directly to regional cloud providers instead of selling standalone graphics processing units, allowing Nvidia to retain ownership and monitor workloads. The regulatory pressure and the new structural approach mark a significant pivot for the world's most valuable AI hardware manufacturer as it navigates heightened geopolitical scrutiny.",
- "simple_summary": "Nvidia filed a late financial report and warned that it might face fines because some of its computer chips were illegally sent to China. To help the company through this trouble, its CEO Jensen Huang cut his salary down to $1 a year. Nvidia also said it will stop selling loose chips to certain cloud companies and will instead rent out complete systems to keep track of where they go.",
+ "headline": "Nvidia Files Delayed Financial Report and CEO Jensen Huang Cuts Salary to One Dollar Amid Smuggling Investigations",
+ "consensus_summary": "Nvidia has filed its delayed quarterly financial report, disclosing that the company faces potential large fines and penalties arising from ongoing investigations into the alleged smuggling of its advanced AI chips to China via Taiwan. Concurrently, reinstated CEO Jensen Huang has reduced his annual base salary to one dollar and agreed to forgo bonuses until 2028. During a closed-door congressional hearing, Huang also outlined a new operational strategy in which Nvidia will retain ownership of advanced AI systems supplied to regional cloud providers rather than selling the hardware directly, aiming to prevent illicit diversion.",
+ "summary_long": "Nvidia has submitted its delayed quarterly financial report, revealing significant regulatory and financial risks tied to investigations into whether its AI chips were improperly shipped to China. In response to the crisis, CEO Jensen Huang, who recently returned to lead the company, has had his annual base salary cut to one dollar with no bonuses scheduled until 2028. The disclosures have increased scrutiny on the circumstances of Huang's reinstatement and prompted lawmakers to question company leadership regarding export control compliance. To mitigate the risk of unauthorized resale, Huang announced during a closed-door congressional hearing that Nvidia plans to alter its distribution model by leasing integrated computer systems and retaining ownership of hardware supplied to regional cloud providers, introducing tighter surveillance on workloads and users.",
+ "simple_summary": "Nvidia filed its late financial report and warned that it might face large fines for shipping chips to China. The company's chief executive, Jensen Huang, lowered his yearly pay to one dollar. To fix the problem, Nvidia announced it will stop selling advanced chips directly to some cloud providers and will lease the equipment instead to keep track of where the hardware goes.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some financial outlets focus primarily on the stock market impact and executive compensation changes, while tech and policy reports emphasize the congressional testimony and supply chain shifts."
+   "text": "Some outlets emphasize the leadership shakeup and executive compensation changes, while others focus primarily on regulatory risks and export controls."
   }
  ],
- "scale": 5.0,
- "permanence": 3.0,
+ "scale": 4.5,
+ "permanence": 3.5,
  "composite": 4.0,
  "pre_score": 6.5,
  "score_flags": [
-  "intent_cap"
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "AI & Technology",
-  "Policy & Law"
+  "Macroeconomics"
  ],
  "source_count": 9,
  "outlet_count": 9,
@@ -37,9 +37,7 @@
  "regions": [
   "Asia"
  ],
- "subtopics": [
-  "Chips"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -152,7 +150,13 @@
   {
    "at": "2026-12-09T10:15:05+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 4.5,
+   "permanence": 3.5,
    "composite": 4.0
   }
  ],

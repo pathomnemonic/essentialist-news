@@ -1,20 +1,21 @@
 {
  "id": "62ec2d2527167268",
- "headline": "CDC Adopts Standardized Definition for Measles Deaths, Aligning With State Counts",
- "consensus_summary": "The Centers for Disease Control and Prevention has updated its national tally of U.S. measles deaths to 17, matching the figures reported by state health departments following the adoption of a standardized case definition by the Council of State and Territorial Epidemiologists.",
- "summary_long": "The Centers for Disease Control and Prevention has revised its official tally of U.S. measles-associated deaths to 17, resolving a discrepancy with state health departments by adopting a formal, standardized definition established by the Council of State and Territorial Epidemiologists. Previously, federal reporting diverged from state counts after the agency temporarily shifted to relying strictly on processing death certificates following political disputes over individual cases. The newly adopted definition requires either a positive test or epidemiological contact coupled with symptom onset, with death occurring within thirty days of acute illness or from documented complications. This standard aligns U.S. reporting closely with World Health Organization guidelines, providing public health officials with a unified framework for tracking the ongoing measles resurgence.",
- "simple_summary": "Health officials have agreed on a single rule for counting deaths caused by measles. Because of this agreement, the national death total now matches the numbers reported by individual states.",
+ "headline": "What Counts As a Measles Death?",
+ "consensus_summary": "After the US attained measles elimination status in 2000, deaths related to the highly transmissible disease plummeted.",
+ "summary_long": "After the US attained measles elimination status in 2000, deaths related to the highly transmissible disease plummeted. There were just three in the quarter-century that followed. But as vaccination began to decline, measles made a return.",
+ "simple_summary": "After the US attained measles elimination status in 2000, deaths related to the highly transmissible disease plummeted.",
  "sources_differ": null,
- "scale": 3.0,
- "permanence": 4.0,
+ "scale": 3.5,
+ "permanence": 3.5,
  "composite": 3.5,
  "pre_score": 5.3,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Science & Medicine",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -28,9 +29,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Medicine"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -97,8 +96,14 @@
  "score_history": [
   {
    "at": "2026-12-11T17:23:37+00:00",
-   "scale": 3.0,
-   "permanence": 4.0,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 3.5,
+   "permanence": 3.5,
    "composite": 3.5
   }
  ],

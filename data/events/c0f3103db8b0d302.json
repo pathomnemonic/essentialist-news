@@ -1,19 +1,25 @@
 {
  "id": "c0f3103db8b0d302",
- "headline": "There has never been a scandal like the Jensen Huang affair",
- "consensus_summary": "A journey through the annals of corporate crises",
- "summary_long": "A journey through the annals of corporate crises",
- "simple_summary": "A journey through the annals of corporate crises",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Nvidia CEO Jensen Huang departs following espionage and sanctions scandal",
+ "consensus_summary": "Jensen Huang has stepped down as CEO of Nvidia amid revelations regarding an affair with an alleged Chinese spy and GPU smuggler. The scandal, which has also drawn scrutiny toward United States Commerce Secretary Howard Lutnick and involves the unauthorized transfer of hundreds of thousands of advanced GPUs to China, marks a profound leadership crisis for the semiconductor giant.",
+ "summary_long": "Jensen Huang has left his position as chief executive of Nvidia following a major scandal involving an alleged Chinese intelligence operative and GPU smuggler. Reports indicate that hundreds of thousands of high-performance graphics processing units were smuggled into China despite export controls, drawing the attention of federal officials and implicating Commerce Secretary Howard Lutnick. Because Nvidia has historically been anchored heavily around Huang's singular leadership and visionary persona, his sudden departure forces the company into an unprecedented transition at a critical juncture for the global technology industry.",
+ "simple_summary": "The head of the giant computer chip company Nvidia has stepped down after a major scandal involving secrets and smuggled chips sent to China. This sudden change leaves the company without its long-time leader and raises big questions about how technology is shared around the world.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the personal misconduct and espionage aspects, while others focus on the systemic vulnerabilities of Silicon Valley's founder-centric culture."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 7.0,
+ "composite": 7.2,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Macroeconomics"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -26,8 +32,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia",
+  "North America"
+ ],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -100,9 +111,9 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 7.0,
+   "composite": 7.2
   }
  ],
  "event_date": "2026-11-11T00:56:40+00:00"

@@ -1,15 +1,22 @@
 {
  "id": "1b71072e8f3ed611",
  "headline": "Researchers in Ethiopia discover earliest known evidence of elephant butchery by ancient hominins",
- "consensus_summary": "Archaeologists have uncovered a 2.6-million-year-old site in Ethiopia containing the fossilized remains of a large elephant alongside hundreds of stone tools and clear cut marks, providing the oldest direct evidence of early human ancestors exploiting massive carcasses while competing with ancient carnivores.",
- "summary_long": "A team of researchers working in Ethiopia has documented a 2.6-million-year-old archaeological site featuring the remains of an enormous elephant surrounded by stone tools and characteristic butchery cut marks. The discovery offers a remarkably detailed snapshot of early hominin behavior, showing that human ancestors transported raw materials to the carcass site, knapped tools on the spot, and used them to harvest meat while fending off competitors such as prehistoric hyenas and crocodiles. This find represents the earliest known instance of elephant butchery in the archaeological record, shedding light on the dietary strategies and cognitive capabilities of our early relatives.",
- "simple_summary": "Scientists in Ethiopia found stone tools and elephant bones that are 2.6 million years old. The bones have cut marks on them, showing that early human ancestors butchered the giant animal for food.",
- "sources_differ": null,
- "scale": 2.0,
+ "consensus_summary": "Researchers have uncovered a 2.6-million-year-old archaeological site in Ethiopia containing the fossilized bones of a massive elephant alongside hundreds of stone tools. The bones bear distinct cut marks and were found in association with evidence of competition with prehistoric carnivores such as hyenas and crocodiles, marking the oldest known instance of hominins exploiting large pachyderms.",
+ "summary_long": "An international team of researchers has identified a 2.6-million-year-old site in Ethiopia that preserves the oldest known evidence of early human ancestors butchering a giant elephant. The excavation revealed elephant skeletal remains marked by stone tool cuts, surrounded by hundreds of deliberately transported and knapped stones. These findings offer an unprecedented snapshot of early hominin behavioral ecology, demonstrating that human relatives were transporting materials to carcasses and actively competing with apex predators like prehistoric hyenas and crocodiles for high-yield food sources. While popular accounts differ slightly on whether the event represents active hunting or opportunistic scavenging of an 11-ton animal, the underlying archaeological data consistently point to sophisticated meat-processing strategies at the dawn of the Paleolithic.",
+ "simple_summary": "Scientists in Ethiopia found ancient stone tools next to giant elephant bones that are 2.6 million years old. The bones have cut marks on them, showing that early human ancestors butchered the large animal for food. This discovery helps us understand how our earliest relatives survived and competed with dangerous animals long ago.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets frame the discovery as an active elephant hunt, while others describe it as scavenging from a dead carcass."
+  }
+ ],
+ "scale": 3.0,
  "permanence": 8.0,
- "composite": 5.0,
+ "composite": 5.5,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -122,6 +129,12 @@
    "scale": 2.0,
    "permanence": 8.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 3.0,
+   "permanence": 8.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-09T00:00:00+00:00"

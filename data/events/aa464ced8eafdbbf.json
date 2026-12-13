@@ -1,19 +1,28 @@
 {
  "id": "aa464ced8eafdbbf",
- "headline": "Joint statement on transition to post-quantum cryptography",
- "consensus_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "summary_long": "We strongly support the guidance issued(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
- "simple_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Major tech companies and US intelligence accelerate transition to post-quantum cryptography following AI research",
+ "consensus_summary": "Major technology firms including Amazon, Apple, Google, Microsoft, and OpenAI have issued a joint statement backing the U.S. government's call for accelerated adoption of NIST post-quantum cryptography standards. The coordinated move follows recent disclosures by frontier AI labs regarding cryptographic vulnerabilities, prompting the NSA to urge immediate migration to protect national security and commercial infrastructure.",
+ "summary_long": "Major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle have issued a coordinated joint statement supporting U.S. government guidance to accelerate the migration to NIST post-quantum cryptography standards. This industry-wide alignment was triggered by recent mathematical discoveries and cryptographic breakthroughs from frontier AI labs, which revealed vulnerabilities in existing systems and prompted the National Security Agency to issue an urgent advisory for national security infrastructure. Cloudflare responded by moving its internal deadline for full post-quantum implementation from 2029 to 2027. While independent security researchers note that practical quantum computers capable of exploiting these vulnerabilities do not yet exist, the acceleration marks a structural shift in how rapidly foundational internet security protocols must be upgraded to guard against future decryption capabilities.",
+ "simple_summary": "Major tech companies and the US government are telling everyone to update their internet security systems much faster than planned. New artificial intelligence research showed that current security codes might not be safe from future super-computers. Companies are now rushing to install new protective codes before those powerful computers can be built.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the proactive industry alignment, while others focus on the urgency and warnings driven by intelligence agencies."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 3.0,
+ "composite": 4.5,
  "pre_score": 5.3,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap",
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -88,9 +97,15 @@
  "score_history": [
   {
    "at": "2026-12-01T01:04:14+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 3.0,
+   "composite": 5.2
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 6.0,
+   "permanence": 3.0,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-01T01:04:14+00:00"

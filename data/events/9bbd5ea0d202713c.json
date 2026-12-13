@@ -1,26 +1,20 @@
 {
  "id": "9bbd5ea0d202713c",
- "headline": "Texas Grid Audit Reveals Two-Thirds of Proposed Data Centers Lack Confirmed Customers",
- "consensus_summary": "An audit by the Electric Reliability Council of Texas (ERCOT) revealed that nearly two-thirds of proposed data center projects seeking grid connections lack signed end-use customers. Out of 429 large-load applications, only 143 were found to have secured actual clients, highlighting a wave of speculative planning driven by enthusiasm for artificial intelligence infrastructure. Following the review, ERCOT disqualified 18 proposed projects and paused grid connection approvals for several others, including a 400-megawatt facility in Temple, Texas. The audit indicates that long-term projections for state power demand were heavily inflated by phantom proposals.",
- "summary_long": "An audit conducted by Texas power grid operator ERCOT found that roughly 67% of large-scale data center proposals seeking grid connections do not have committed end-use customers. Out of 429 large load applications reviewed, only 143 confirmed an active customer contract. The findings demonstrate that a major portion of the recent surge in projected electricity demand in Texas stems from speculative developers hoping to secure power access before finding tenants for AI and computing facilities. In response to the audit's findings, ERCOT disqualified 18 proposals and placed others on hold pending further review, temporarily halting projects such as the 400-megawatt Stampede data center in Temple, Texas. The cleanup of the interconnection queue aims to provide a more accurate forecast of actual grid needs and prevent speculative applicants from blocking viable energy projects.",
- "simple_summary": "Texas power grid managers checked on plans for new data centers and found that most of them do not have real customers yet. Out of over 400 planned projects, only about one-third have secured companies to actually use the facilities. As a result, the grid operator canceled or paused several projects to get a realistic picture of how much electricity the state will really need.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Energy publications focused on the implications for overall power demand forecasting, while technology outlets highlighted specific paused construction projects and phantom AI developments."
-  }
- ],
- "scale": 3.5,
- "permanence": 3.0,
- "composite": 3.2,
+ "headline": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
+ "consensus_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "summary_long": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "simple_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [
-  "intent_cap"
+  "plateau_reranked"
  ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
   "Climate & Energy"
  ],
  "source_count": 3,
@@ -35,9 +29,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Artificial Intelligence"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,9 +72,15 @@
  "score_history": [
   {
    "at": "2026-12-11T14:07:04+00:00",
-   "scale": 3.5,
-   "permanence": 3.0,
-   "composite": 3.2
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-11T14:07:04+00:00"

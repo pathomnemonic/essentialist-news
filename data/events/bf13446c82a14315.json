@@ -1,18 +1,18 @@
 {
  "id": "bf13446c82a14315",
- "headline": "U.S. Consumer Price Index Rises 3.7% in November as Energy Costs Ease",
- "consensus_summary": "U.S. consumer prices fell slightly in November, driven by lower gasoline prices, bringing the annual inflation rate to 3.7 percent. While energy relief helped household purchasing power, core services and food costs continued to show upward pressure, complicating the broader inflation trend.",
- "summary_long": "Official data released by the Labor Department show that the U.S. Consumer Price Index ticked down in November as sinking oil and gasoline prices provided temporary relief to consumers following months of elevated living costs. Despite the dip in headline figures, underlying inflation metrics revealed persistent pressures, with core services and food prices registering notable increases. Financial analysts and central bank observers noted that the mixed report points to sticky inflationary dynamics that could influence future monetary policy decisions, keeping interest rate trajectories under scrutiny as broader price increases remain widespread across the economy.",
- "simple_summary": "The cost of living in the United States stayed mostly steady in November with an annual inflation rate of 3.7 percent. Falling gas prices made driving cheaper for a short time, but food and other everyday expenses continued to go up.",
+ "headline": "US Consumer Price Index Eases in November as Gasoline Prices Fall",
+ "consensus_summary": "US consumer prices declined slightly in November, driven primarily by falling gasoline prices, though core inflation indicators showed continued resilience across certain sectors like housing and services.",
+ "summary_long": "Official data released in November shows that US consumer prices dipped as a result of receding energy costs, offering temporary relief to household budgets after a prolonged period of elevated living expenses. Despite the headline easing from lower gasoline prices, underlying metrics indicate that broader price pressures remain persistent, with core services and housing costs continuing to climb. Financial analysts and central bank observers note that these mixed signals complicate the future trajectory of monetary policy, as policymakers weigh the cooling effects of energy against sticky domestic price components.",
+ "simple_summary": "Prices for everyday things in the US went down a little bit in November because gasoline became cheaper. Even though gas costs less now, other things like housing and food are still getting more expensive.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize consumer relief from falling gas prices, while others highlight persistent risks in core services and food inflation."
+   "text": "Some outlets emphasize consumer relief from falling gas prices, while others highlight persistent core inflation and warning signs for future rate hikes."
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 6.6,
  "score_flags": [],
  "summary_kind": "llm",
@@ -33,6 +33,7 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
+  "Housing",
   "Inflation",
   "Markets"
  ],
@@ -90,16 +91,16 @@
    "kind": "news"
   },
   {
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZllmNTFTbE0xYmFNRFNEUWVfZ2ZMU2UyVnBNYTAzTk5FSFk1RGtFc0JFaGQ4VFpVaEh4YnFpRExoU0hLSEdXUUFuVWd0UG9WZjBoSUFWUjVlbFR3NzlDcmxEMnI4cUlSdEFheHlsM1Mtc2dHMUpabVdpUnJYRzNUTWdQQdIBiAFBVV95cUxQYUpBdUxlZlNmQnk0UUZRNFNRZksyNktXSWpVaGlMZjFWUWxYSncxUVhxdFdSUk8tYTgyTDBjZ0J2QVRVSmI1d0l6bGg1Y2pnV1o4RVVadVZzUXZDeThnbUY2ZHU0NTRmSkdjYWFfZFVZdjVLaWVwR2p0VndfbDJBT1RnYUtKLTZR?oc=5",
-   "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
+   "source": "Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
+   "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying'",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdEtqd3FSc2dIOWVLaVl6TmdldnJHNEs3andwUnVNbE5qenR6Wm1MR1BLLU0zZmF2b3pVbFB6TkVDR0tRcXlKX2xITFdNa01SVVN1eE9sc0xiNVFmVld5eno3LS1JY19oS0txa011ZVpySGJOQm0yRnEwdlB1MmUxTDZUaHAxdGp6dElYTHc4cnNmT2FuUWthVmE3Qy1lR0lTYnBkUDVLeVVNSVAxdVU3WTh0T2NNY0p5TGpSQUF3Y01STXVRN2xFZmRBdkdjdw?oc=5",
-   "title": "November CPI report: Gas got cheaper but inflation trend still looks 'worrying'",
+   "source": "CNBC",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZllmNTFTbE0xYmFNRFNEUWVfZ2ZMU2UyVnBNYTAzTk5FSFk1RGtFc0JFaGQ4VFpVaEh4YnFpRExoU0hLSEdXUUFuVWd0UG9WZjBoSUFWUjVlbFR3NzlDcmxEMnI4cUlSdEFheHlsM1Mtc2dHMUpabVdpUnJYRzNUTWdQQdIBiAFBVV95cUxQYUpBdUxlZlNmQnk0UUZRNFNRZksyNktXSWpVaGlMZjFWUWxYSncxUVhxdFdSUk8tYTgyTDBjZ0J2QVRVSmI1d0l6bGg1Y2pnV1o4RVVadVZzUXZDeThnbUY2ZHU0NTRmSkdjYWFfZFVZdjVLaWVwR2p0VndfbDJBT1RnYUtKLTZR?oc=5",
+   "title": "Here's the inflation breakdown for November 2026 \u2014 in one chart",
    "tier": 3,
    "kind": "news"
   },
@@ -159,8 +160,8 @@
   {
    "at": "2026-12-10T08:00:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-10T08:00:00+00:00"

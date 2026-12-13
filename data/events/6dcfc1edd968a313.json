@@ -1,13 +1,18 @@
 {
  "id": "6dcfc1edd968a313",
- "headline": "OpenAI releases GPT-6.3 Astra with native multimodal and long-horizon capabilities",
- "consensus_summary": "OpenAI has officially launched GPT-6.3 Astra, its new flagship artificial intelligence model, which introduces native processing of audio and video alongside a persistent operating mode capable of executing tasks continuously for over a day. The model demonstrates improved performance on programming, engineering, and financial analysis benchmarks compared to prior iterations and competing systems from rival laboratories.",
- "summary_long": "OpenAI has officially launched GPT-6.3 Astra, its new flagship artificial intelligence model, which introduces native processing of audio and video alongside a persistent operating mode capable of executing tasks continuously for over a day. The model demonstrates improved performance on programming, engineering, and financial analysis benchmarks compared to prior iterations and competing systems from rival laboratories. By eliminating the need to convert audio and video into intermediate transcripts or static frames before analysis, the system captures subtle auditory tones and visual movements directly. Additionally, the new persistent mode allows the software to operate autonomously for hours or days to resolve complex research or coding problems, marking a step forward in autonomous digital agents. Coverage across major technology publications highlights these architectural updates and benchmark achievements, positioning the release as a key competitive milestone in the ongoing development of foundational models.",
- "simple_summary": "A company called OpenAI has released a new computer brain named GPT-6.3 Astra. This new version can watch videos and listen to sounds directly instead of just reading text. It can also work on hard math and computer problems by itself for an entire day.",
- "sources_differ": null,
+ "headline": "OpenAI Releases GPT-6.3 Astra with Native Multimodal Processing and Extended Reasoning",
+ "consensus_summary": "OpenAI has officially launched GPT-6.3 Astra, its new flagship artificial intelligence model designed to process native audio, video, and text inputs without relying on intermediate transcription tools. The model introduces a persistent mode allowing it to operate autonomously on complex engineering and mathematical tasks for extended periods, up to a full day. Across industry benchmarks, GPT-6.3 Astra demonstrates performance gains in coding, financial modeling, and visual design compared to its predecessor and competing models.",
+ "summary_long": "OpenAI has rolled out GPT-6.3 Astra as its latest flagship AI model, marking a shift toward native multimodal processing. Unlike previous versions that required tools to convert speech and video into transcripts or still frames before analysis, the new model processes audio and video directly as tokens, allowing it to capture subtle changes in tone, motion, and temporal alignment. Additionally, the release introduces a persistent mode that grants the model the ability to work independently on open-ended problems for over twenty-four hours, improving performance on complex mathematical research and code generation tasks. The model is immediately rolling out to ChatGPT users and API developers, positioned to compete directly against advanced offerings from firms like Anthropic and Google.",
+ "simple_summary": "OpenAI has released a new computer brain called GPT-6.3 Astra. This new version can listen to sounds and watch videos directly instead of needing them turned into text first. It can also work on hard computer and math problems by itself for a whole day.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the competitive pressure from Anthropic, while others focus purely on technical capabilities and benchmark scores."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
  "pre_score": 6.0,
  "score_flags": [],
  "summary_kind": "llm",
@@ -123,8 +128,8 @@
   {
    "at": "2026-12-11T19:00:00+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 3.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-11T19:00:00+00:00"
