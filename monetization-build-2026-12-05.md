@@ -26,11 +26,12 @@ The perk list lives in one place, `ProLogic.PLAN` in `web/js/pro.js`. The Pro pa
 - In a browser: the Pro page renders at phone width; the signed-out CTA with links shows "Sign in to upgrade"; arcs 1 and 2 open in full and arcs 3 and 4 show the lock note (fixture feed).
 - Found and fixed while checking: three files read `window.EssentialistConfig`, which does not exist (the global is `AppConfig`), so the Pro page would have shown undefined prices.
 
+- Added 2026-12-13, in a browser: free readers' two grips move together (4 and 4) and Settings shows one "Your bar" slider with the Pro note; with Pro simulated they move apart (4 and 5.5).
+
 ## Not verified
 - The SQL migration: syntax-checked only, no Postgres here.
 - The Stripe flow and the webhook function end to end (needs real Stripe and Supabase).
 - Signed-in CTA buttons and Pro-user state in a browser.
-- Free-tier linked bars (grips moving together, one slider in Settings) in a browser; covered only by logic.
 
 ## Caveats
 - Stripe fees are not zero.
