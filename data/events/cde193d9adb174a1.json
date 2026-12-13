@@ -1,25 +1,19 @@
 {
  "id": "cde193d9adb174a1",
- "headline": "Car bombing in central Kyiv kills a Ukrainian brigadier general and three others",
- "consensus_summary": "A car explosion on a street in central Kyiv killed four people, including a Ukrainian brigadier general and two other senior military officers. Ukrainian authorities are investigating the blast as a terrorist act and a targeted sabotage operation within the capital.",
- "summary_long": "A car bomb detonated on a busy street in central Kyiv, destroying two vehicles and killing four people. Among the dead were three high-ranking Ukrainian military officers, including Brigadier General Serhiy Sirchenko. While initial local official statements noted the blast occurred during a broader period of air attacks and initially sought to separate the incident from aerial strikes, subsequent reporting confirmed the event as a targeted vehicle bombing directed at military leadership. The attack represents a rare and deep security breach inside the capital, raising questions about renewed sabotage tactics and internal vulnerabilities.",
- "simple_summary": "A car bomb exploded in the center of Kyiv and killed four people. Three of the people who died were top military officers in the Ukrainian army. Police are investigating the attack as an act of terror.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some early reports emphasized the timing relative to air raids, while others focused immediately on the targeted nature of the car bombing."
-  }
- ],
- "scale": 3.0,
- "permanence": 3.0,
- "composite": 3.0,
+ "headline": "Ukrainian Military Officers Among The Dead After Explosion In Kyiv",
+ "consensus_summary": "A blast on a busy street in Kyiv on December 11 set two cars on fire and left four people dead, according to Ukrainian officials.",
+ "summary_long": "A blast on a busy street in Kyiv on December 11 set two cars on fire and left four people dead, according to Ukrainian officials. Three high-ranking military officers, including a brigadier general, were among the victims.",
+ "simple_summary": "A blast on a busy street in Kyiv on December 11 set two cars on fire and left four people dead, according to Ukrainian officials.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 6.5,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Geopolitics",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 10,
  "outlet_count": 10,
@@ -94,16 +88,16 @@
    "kind": "news"
   },
   {
-   "source": "The Kathmandu Post",
-   "url": "https://kathmandupost.com/world/2026/12/12/kyiv-car-bomb-kills-general-25-people-dead-in-insane-bus-strikes",
-   "title": "Kyiv car bomb kills general, 25 people dead in \u2018insane\u2019 bus strikes",
+   "source": "Politico Europe",
+   "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast",
+   "title": "Ukrainian general among 4 dead in central Kyiv car blast",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "Politico Europe",
-   "url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast",
-   "title": "Ukrainian general among 4 dead in central Kyiv car blast",
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/world/2026/12/12/kyiv-car-bomb-kills-general-25-people-dead-in-insane-bus-strikes",
+   "title": "Kyiv car bomb kills general, 25 people dead in \u2018insane\u2019 bus strikes",
    "tier": 2,
    "kind": "news"
   },
@@ -148,9 +142,9 @@
  "score_history": [
   {
    "at": "2026-12-11T09:47:54+00:00",
-   "scale": 3.0,
-   "permanence": 3.0,
-   "composite": 3.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-11T09:47:54+00:00"
