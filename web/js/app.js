@@ -575,6 +575,25 @@
   // iteration 13, and in the hidden text for assistive readers.
   var filterOpen = false;
 
+  // While the Field is the front page the Filters sheet's single bar and
+  // count chips would set a number the Field does not read, so they step
+  // aside for one plain line pointing at the Field's own grips (Dec 13).
+  function syncFieldBarRow(on) {
+    var slider = document.getElementById("min-score");
+    var row = slider && slider.closest(".filter-row");
+    if (!row) return;
+    var note = document.getElementById("field-bar-note");
+    if (!note) {
+      note = document.createElement("p");
+      note.id = "field-bar-note";
+      note.className = "filter-note";
+      note.textContent = "The Field is your front page, so your bar is the two grips on it. Drag them, or set them in Settings.";
+      row.parentNode.insertBefore(note, row);
+    }
+    note.hidden = !on;
+    row.hidden = on;
+  }
+
   function updateFilterControl() {
     var toggle = document.getElementById("filter-toggle");
     var text = document.getElementById("filter-toggle-text");
@@ -2245,7 +2264,9 @@
     // The field view (2026-12-04): a second way to read, off by default.
     // Home view "Field" (Settings) hands the feed to js/field.js; the
     // deck, the list and every filter below are untouched when it is off.
-    if (window.FieldView && window.FieldView.homeView() === "field" && !state.subject && !state.poolView) {
+    var fieldOn = !!(window.FieldView && window.FieldView.homeView() === "field" && !state.subject && !state.poolView);
+    syncFieldBarRow(fieldOn);
+    if (fieldOn) {
       renderField(list, status, criteria);
       return;
     }
