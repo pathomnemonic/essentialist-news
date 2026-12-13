@@ -1,19 +1,20 @@
 {
  "id": "ff86df7de9dadbaf",
- "headline": "The passport data of world leaders was exposed by flaws in border systems",
- "consensus_summary": "Vulnerabilities in the passport, visa, and immigration systems of six countries\u2014Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia\u2014had flaws that would have allowed an attacker to access vast troves of sensitive traveler data and, in some cases, even gain the ability to accept or deny visa requests or extend visa durations.",
- "summary_long": "Vulnerabilities in the passport, visa, and immigration systems of six countries\u2014Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia\u2014had flaws that would have allowed an attacker to access vast troves of sensitive traveler data and, in some cases, even gain the ability to accept or deny visa requests or extend visa durations. The findings will be presented today by independent researcher Eaton Zveare at the Black Hat Europe security conference in London. The exposures affect millions of people from around the world, including high-profile officials from numerous governments, prominent members of royal families, celebrities, and top business, tech, and financial sector executives.",
- "simple_summary": "Vulnerabilities in the passport, visa, and immigration systems of six countries\u2014Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia\u2014had flaws that would have allowed an attacker to access vast troves of sensitive traveler data and, in some cases, even gain the ability to accept or deny visa requests or extend visa durations.",
+ "headline": "Border control system vulnerabilities in six nations expose millions of traveler records",
+ "consensus_summary": "A cybersecurity researcher discovered systemic vulnerabilities in the immigration and visa portals of Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia that exposed sensitive passport and travel data for millions of individuals. The affected records included high-profile political figures, international royalty, and technology executives such as OpenAI CEO Sam Altman. The researcher demonstrated that basic authentication oversights allowed unauthorized access to travel documents and, in some cases, the ability to modify visa statuses before the affected systems were secured.",
+ "summary_long": "A cybersecurity researcher has revealed that foundational software and API flaws in the border control systems of six developing nations\u2014Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia\u2014left millions of traveler records exposed to the open internet. The vulnerability allowed unauthorized viewing of passport scans, biometric data, and travel logs belonging to high-profile figures including world leaders, European officials, and tech executives like Sam Altman. While the affected systems have since been secured by the respective governments, the researcher noted that the simplicity of the oversight\u2014missing authentication checks\u2014suggests foreign intelligence services likely exploited the same vectors prior to public disclosure. The incident highlights ongoing cybersecurity vulnerabilities in critical state digital infrastructure, though U.S. authorities confirmed that domestic systems remained unaffected.",
+ "simple_summary": "Security flaws in computer systems used for travel and visas in six countries left private passport information for millions of people exposed online. The leaked records included travel details for political leaders, royals, and business executives from around the world. Experts say the security holes were simple mistakes that have now been fixed.",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 6.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 10,
  "outlet_count": 10,
@@ -31,7 +32,9 @@
   "Asia",
   "Oceania"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Immigration"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -124,8 +127,8 @@
   {
    "at": "2026-12-11T11:00:59+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-11T11:00:59+00:00"
