@@ -476,6 +476,27 @@ def _move_toward(old: float, new: float) -> float:
     return snap_half((old + new) / 2)
 
 
+def blend_rescore(
+    prior_scale: float,
+    prior_permanence: float,
+    new_scale: float,
+    new_permanence: float,
+    weight_prior: float,
+) -> tuple[float, float, float]:
+    """Blend a fresh judgment with the stored score of the same story.
+
+    Symmetric on purpose: re-scoring noise runs up and down about
+    equally (46 up, 49 down in 95 big moves over 13 run pairs), so an
+    asymmetric step would only bias noise downward. Each axis becomes
+    weight_prior of the stored value plus the rest of the new one,
+    snapped to half points. Returns (scale, permanence, composite).
+    """
+    w = min(max(float(weight_prior), 0.0), 1.0)
+    scale = snap_half(w * prior_scale + (1 - w) * new_scale)
+    permanence = snap_half(w * prior_permanence + (1 - w) * new_permanence)
+    return scale, permanence, composite(scale, permanence)
+
+
 def rescore_on_development(
     scale: float, permanence: float, dev_scale: float, dev_permanence: float
 ) -> tuple[float, float, float]:

@@ -217,6 +217,22 @@ ARC_LLM_MIN_CONFIDENCE = 0.6
 ARC_DEVELOPING_WINDOW_HOURS = 48  # a consequential event this recent: developing
 ARC_STALLED_AFTER_DAYS = 7        # a full quiet week with no event: stalled
 ARC_FADED_AFTER_DAYS = 21         # three quiet weeks, never resolved: faded
+# Damped re-scoring (2026-12-13). A story picked up again in a later run was
+# re-judged from scratch and the new score replaced the old: across 13 run
+# pairs, 95 of 175 re-processed stories moved 1.0 or more on an axis, evenly
+# up and down (46 and 49), which is noise, not news. With the switch on, a
+# re-judged cluster that shares a link with an archived event from the last
+# RESCORE_LOOKBACK_DAYS days is blended with that event's stored score
+# (weight RESCORE_WEIGHT_PRIOR on the stored score), and the history gains an
+# entry instead of starting over. When reporting has really grown (the
+# cluster holds RESCORE_GROWTH_LINEAGES more independent news lineages than
+# the stored event) the stored score weighs RESCORE_WEIGHT_PRIOR_GROWN, so a
+# true development still moves a score. Off until Orion's drift gate passes.
+RESCORE_DAMPING_ENABLED = False
+RESCORE_WEIGHT_PRIOR = 0.7
+RESCORE_WEIGHT_PRIOR_GROWN = 0.5
+RESCORE_GROWTH_LINEAGES = 2
+RESCORE_LOOKBACK_DAYS = 7
 SCORE_HISTORY_LIMIT = 12          # score entries kept per headline event
 
 # --- Digests --------------------------------------------------------------------

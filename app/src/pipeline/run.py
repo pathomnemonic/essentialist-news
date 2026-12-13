@@ -49,6 +49,7 @@ from .llm import FakeProvider, GeminiProvider, GroqProvider, PendingQueue, Scori
 from . import rerank as plateau
 from .score import (
     apply_guards,
+    blend_rescore,
     deterministic_pre_score,
     distribution_note,
     extractive_result,
@@ -61,7 +62,8 @@ APP_DIR = Path(__file__).resolve().parents[2]
 FIXTURES_DIR = APP_DIR / "fixtures"
 
 
-def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
+def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags,
+                  history=None):
     rep = cluster.representative
     domains = result.get("domains") or ([feed_domain] if feed_domain else [])
     return {
@@ -140,7 +142,7 @@ def _event_record(cluster, result, scored_by, feed_domain, arc_id, flags):
         ],
         "primary_link": rep.url,
         "story_arc_id": arc_id,
-        "score_history": record_score(
+        "score_history": history if history is not None else record_score(
             [], cluster.event_dt.isoformat(),
             result["scale"], result["permanence"], result["composite"],
         ),
@@ -480,6 +482,7 @@ def run_pipeline(
     extra_feed_domains: dict | None = None,
     extra_report: dict | None = None,
     known_judged: dict | None = None,
+    prior_events: dict | None = None,
     rerank=None,
 ) -> dict:
     now = now or datetime.now(timezone.utc)
@@ -589,7 +592,7 @@ def run_pipeline(
     arcs_by_id = {a.id: a for a in arcs}
     events = []
     records_by_id: dict[str, dict] = {}
-    n_llm = n_extractive = n_pending = n_held_language = 0
+    n_llm = n_extractive = n_pending = n_held_language = n_damped = 0
     payloads = []
     for cluster in candidates:
         rep = cluster.representative
@@ -641,12 +644,29 @@ def run_pipeline(
             n_extractive += 1
         else:
             n_llm += 1
+        # Damped re-scoring: blend with the stored score of the same
+        # story when the switch is on (see config.RESCORE_*). Model
+        # judgments only; the guards below still bound the blend.
+        prior_history = None
+        if (
+            prior_events
+            and config.RESCORE_DAMPING_ENABLED
+            and provider_name != "extractive"
+        ):
+            result, prior_history = _damp_with_prior(
+                result, cluster, prior_events, now
+            )
+            if prior_history is not None:
+                n_damped += 1
         # The scoring guards bound corroboration by independent news
         # reports (lineages), not mastheads: wire copies add no
         # verification, and neither do analysis pieces.
         result, _flags = apply_guards(
             result, cluster.news_lineage_count, prescores[cluster.id]
         )
+        if prior_history is not None and "rescore_blended" not in result["score_flags"]:
+            # apply_guards rebuilds the flag list; keep the blend's mark.
+            result["score_flags"] = list(result["score_flags"]) + ["rescore_blended"]
         arc = match_event(
             EventText(result["headline"], result["consensus_summary"]),
             cluster.event_dt,
@@ -658,6 +678,7 @@ def run_pipeline(
             cluster, result, provider_name,
             feed_domain.get(rep.source_feed), arc["arc_id"],
             coverage_flags(cluster, result["composite"], now),
+            history=_extend_history(prior_history, now, result),
         )
         events.append(record)
         records_by_id[record["id"]] = record
@@ -678,6 +699,7 @@ def run_pipeline(
         update_arc_status(arc, now)
 
     report["scored_llm"] = n_llm
+    report["rescore_damped"] = n_damped
     report["scored_extractive"] = n_extractive
     coverage = coverage_alert_message(report)
     if coverage is not None:
@@ -926,6 +948,101 @@ def _record_spend(ledger: dict, calls_used: int, reranked: bool = False) -> None
         pass  # the ledger is a budgeting aid, never a reason to fail
 
 
+def _damp_with_prior(result: dict, cluster, prior_events: dict, now) -> tuple:
+    """Blend a fresh model judgment with the archived event it continues.
+
+    Returns (result, prior_history); prior_history is None when no prior
+    event shares a link, and the result is then untouched. When several
+    prior events match, the one sharing the most links wins and the
+    newest breaks ties.
+    """
+    shared: dict[str, int] = {}
+    best = {}
+    for item in cluster.items:
+        prior = prior_events.get(item.url)
+        if prior is None:
+            continue
+        shared[prior["id"]] = shared.get(prior["id"], 0) + 1
+        best[prior["id"]] = prior
+    if not best:
+        return result, None
+    prior = max(
+        best.values(),
+        key=lambda e: (shared[e["id"]], e.get("event_date") or ""),
+    )
+    grown = (
+        cluster.news_lineage_count
+        >= int(prior.get("news_lineage_count") or 0) + config.RESCORE_GROWTH_LINEAGES
+    )
+    weight = (
+        config.RESCORE_WEIGHT_PRIOR_GROWN if grown else config.RESCORE_WEIGHT_PRIOR
+    )
+    scale, permanence, comp = blend_rescore(
+        float(prior["scale"]), float(prior["permanence"]),
+        float(result["scale"]), float(result["permanence"]), weight,
+    )
+    out = dict(result)
+    out.update(scale=scale, permanence=permanence, composite=comp)
+    out["score_flags"] = list(out.get("score_flags", [])) + ["rescore_blended"]
+    history = list(prior.get("score_history") or [])
+    if not history:
+        history = record_score(
+            [], prior.get("event_date") or now.isoformat(),
+            float(prior["scale"]), float(prior["permanence"]),
+            float(prior["composite"]),
+        )
+    return out, history
+
+
+def _extend_history(prior_history, now, result):
+    """The history to publish: the prior one plus this run's entry, or None
+    (the caller then starts a fresh history, as before)."""
+    if prior_history is None:
+        return None
+    return record_score(
+        prior_history, now.isoformat(),
+        result["scale"], result["permanence"], result["composite"],
+    )
+
+
+def load_prior_events(now: datetime, archive_dir: Path | None = None,
+                      days: float | None = None) -> dict:
+    """Model judged archived events from the last days, keyed by EVERY link.
+
+    Used by damped re-scoring to recognise a story picked up again even
+    when a different article became its representative link. Newest event
+    wins when two share a link.
+    """
+    days = config.RESCORE_LOOKBACK_DAYS if days is None else days
+    archive_dir = archive_dir or (APP_DIR.parent / "web" / "data" / "archive")
+    out: dict = {}
+    if not archive_dir.is_dir():
+        return out
+    keep = max(1, int(days) + 1)
+    for path in sorted(archive_dir.glob("2*.json"))[-keep:]:
+        try:
+            day = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        for e in day.get("events", []):
+            if e.get("summary_kind", "llm") != "llm" or "id" not in e:
+                continue
+            try:
+                age = (now - datetime.fromisoformat(e["event_date"])).total_seconds() / 86400
+            except (KeyError, ValueError, TypeError):
+                continue
+            if not 0 <= age <= days:
+                continue
+            urls = {e.get("primary_link")} | {l.get("url") for l in e.get("links", [])}
+            for url in urls:
+                if not url:
+                    continue
+                old = out.get(url)
+                if old is None or (e.get("event_date") or "") >= (old.get("event_date") or ""):
+                    out[url] = e
+    return out
+
+
 def load_known_judged(now: datetime, archive_dir: Path | None = None,
                       max_age_hours: float = 24.0) -> dict:
     """Model judged events from the published archive, keyed by primary link.
@@ -1032,6 +1149,10 @@ def run_live(out_dir: Path) -> dict:
         extra_items=gdelt_items,
         extra_feed_domains=gdelt_domains,
         known_judged=load_known_judged(datetime.now(timezone.utc)),
+        prior_events=(
+            load_prior_events(datetime.now(timezone.utc))
+            if config.RESCORE_DAMPING_ENABLED else None
+        ),
         extra_report={
             "gdelt_items": len(gdelt_items),
             "gdelt_queries_failed": gdelt_failed,
