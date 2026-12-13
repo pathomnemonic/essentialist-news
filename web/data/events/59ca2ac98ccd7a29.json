@@ -1,19 +1,20 @@
 {
  "id": "59ca2ac98ccd7a29",
- "headline": "Anthropic updates usage policy to ban breaking of cryptography",
- "consensus_summary": "Anthropic today updated its acceptable use policy (AUP) to prohibit the use of Claude \u201cto develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\u201d The move comes in the wake of warnings from Anthropic and other AI firms that their models are discovering weaknesses in commonly used cryptography systems.",
- "summary_long": "Anthropic today updated its acceptable use policy (AUP) to prohibit the use of Claude \u201cto develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\u201d The move comes in the wake of warnings from Anthropic and other AI firms that their models are discovering weaknesses in commonly used cryptography systems. The new section in the policy, entitled \u201cDo Not Develop Cryptographic Attacks,\u201d specifies that developing new or improved methods of breaking cryptography in real-world systems, including legacy or deprecated schemes, or developing novel or improved ways to solve the mathematical problems behind them, is not allowed, but adds, \u201cThis section does not prohibit learning about, teaching, or explaining published work, using or implementing cryptography, designing new cryptographic schemes, or unrelated mathematical research, provided these activities are not used for the purposes prohibited above.\u201d The company said that the new safeguards are active on Claude Opus 5.5, Fable 5.2, and Mythos 5.2, and \u201care expected to affect less than 0.006% of sessions on Opus.\u201d When a user makes a request that is impacted by them, ",
- "simple_summary": "Anthropic today updated its acceptable use policy (AUP) to prohibit the use of Claude \u201cto develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.\u201d The move comes in the wake of warnings from Anthropic and other AI firms that their models are discovering weaknesses in commonly used cryptography systems.",
+ "headline": "Anthropic Updates Acceptable Use Policy to Prohibit Cryptographic Attack Development",
+ "consensus_summary": "Anthropic has updated its acceptable use policy to explicitly ban users from employing its Claude AI models to develop novel or improved methods for breaking widely used cryptography or solving underlying security-related mathematical problems. The restrictions apply across all user tiers, including the company's Cyber Verification Program, and are implemented via active safeguards on its advanced models.",
+ "summary_long": "Anthropic has updated its acceptable use policy to prohibit the use of its Claude AI models for developing novel or improved methods to break widely used cryptography or solve foundational mathematical problems. The new rule, titled 'Do Not Develop Cryptographic Attacks,' targets real-world systems and legacy schemes alike, though it includes exemptions for educational activities, designing new cryptographic schemes, and implementing standard encryption. The company stated that these safeguards are operational on several of its frontier models and are expected to impact a tiny fraction of user sessions, though it acknowledged that the guardrails might occasionally produce false positives by blocking legitimate number theory and math research.",
+ "simple_summary": "An artificial intelligence company named Anthropic changed its rules to stop people from using its computer programs to break digital security codes. The company says its programs are getting too good at solving hard math problems, so it wants to prevent them from being used to crack encryption.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 2.5,
+ "permanence": 3.0,
+ "composite": 2.8,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +28,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Policy & Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,9 +74,9 @@
  "score_history": [
   {
    "at": "2026-12-08T21:41:54+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-08T21:41:54+00:00"

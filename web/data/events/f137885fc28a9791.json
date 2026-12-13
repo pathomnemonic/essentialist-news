@@ -10,11 +10,13 @@
    "text": "While central banks view the rate hikes as a necessary tool for stability, some market analysts argue the move is a policy mistake that risks unnecessary economic damage."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.5,
+ "permanence": 5.5,
+ "composite": 6.0,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -82,6 +84,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-13T08:29:00+00:00"

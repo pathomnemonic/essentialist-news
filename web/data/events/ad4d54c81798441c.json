@@ -9,7 +9,9 @@
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -21,7 +23,7 @@
  "news_source_count": 14,
  "news_lineage_count": 18,
  "analysis_sources": [],
- "item_count": 18,
+ "item_count": 25,
  "languages": [
   "de",
   "en",
@@ -75,6 +77,13 @@
    "source": "Andina",
    "url": "https://andina.pe/agencia/noticia-bayern-munich-continua-su-caida-dura-derrota-ante-hoffenheim-video-1103610.aspx",
    "title": "Bayern M\u00fanich contin\u00faa su ca\u00edda con dura derrota ante el Hoffenheim [video]",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "RTP Not\u00edcias",
+   "url": "https://www.rtp.pt/noticias/futebol-internacional/bayer-leverkusen-vence-werder-bremen-e-sobe-a-segundo-na-liga-alema_d1785257",
+   "title": "Bayer Leverkusen vence Werder Bremen e sobe a segundo na Liga alem\u00e3",
    "tier": 1,
    "kind": "news"
   },
@@ -156,6 +165,34 @@
    "kind": "news"
   },
   {
+   "source": "Die Zeit",
+   "url": "https://www.zeit.de/news/2026-12/13/bayern-patzer-genutzt-leverkusen-springt-auf-platz-zwei",
+   "title": "3:0-Sieg bei Werder Bremen: Bayern-Patzer genutzt: Leverkusen springt auf Platz zwei",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/bayer-leverkusen-schlaegt-werder-bremen-und-distanziert-bayern-muenchen-201720360.html",
+   "title": "3:0 in Bremen: Leverkusen nutzt die Gunst des Spieltags",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/sport/fussball/bundesliga/article6b1efb0bd86eb1fbaaa197d1/fc-bayern-leverkusen-schiesst-die-muenchener-auf-platz-vier.html",
+   "title": "Leverkusen schie\u00dft den FC Bayern auf Platz vier",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Spiegel",
+   "url": "https://www.spiegel.de/sport/fussball/bundesliga-bayer-leverkusen-siegt-in-bremen-und-schnuppert-an-tabellenspitze-a-4abc946b-9dd2-4c20-b40d-d54ffd9b9902",
+   "title": "Bundesliga: Bayer Leverkusen siegt in Bremen und schnuppert an Tabellenspitze",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Semana",
    "url": "https://www.semana.com/deportes/articulo/baja-que-preocupa-en-bayern-munich-de-luis-diaz-figura-queda-fuera-por-dolores-en-el-pie/202618",
    "title": "Baja que preocupa en Bayern M\u00fanich de Luis D\u00edaz: figura queda fuera por dolores en el pie",
@@ -187,5 +224,8 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-13T15:58:40+00:00"
+ "event_date": "2026-12-13T15:58:40+00:00",
+ "merged_event_ids": [
+  "f5b9ea581a37f01e"
+ ]
 }

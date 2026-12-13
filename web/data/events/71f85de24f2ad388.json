@@ -1,21 +1,22 @@
 {
  "id": "71f85de24f2ad388",
- "headline": "United States Enacts Comprehensive Federal Permitting Reform Law",
- "consensus_summary": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act, a major federal permitting reform law designed to streamline the approval process for energy and infrastructure projects across the United States. The legislation imposes stricter deadlines on federal agencies, expands categorical exemptions under the National Environmental Policy Act, and introduces project certainty provisions intended to protect approved developments from future legal challenges.",
- "summary_long": "President Donald Trump has signed the Bipartisan American Affordability and Jobs Act, enacting a major federal permitting reform law designed to accelerate energy and infrastructure projects across the United States. The legislation overhauls the regulatory review process by imposing strict deadlines on federal agencies, expanding categorical exemptions from the National Environmental Policy Act to cover 15 distinct categories, and limiting the ability of opponents to halt projects through preliminary injunctions. Proponents argue the law will lower energy costs and speed up the deployment of critical transmission lines necessary for wind, solar, and nuclear power. At the same time, environmental law scholars and critics warn that expedited reviews could fast-track controversial projects, weaken environmental protections for nearby communities, and shield administration-favored developments from future challenges. The administration has already begun citing the new statute in ongoing litigation, while legal analysts expect years of court battles to define the full scope and application of the law's provisions.",
- "simple_summary": "The United States has a new law that makes it much faster and easier for companies to get government approval to build energy projects like power lines and pipelines. Supporters say this will lower energy bills and help build clean energy faster, but critics worry it will weaken environmental protections and harm local communities.",
+ "headline": "United States Enacts Sweeping Federal Permitting Reform Law",
+ "consensus_summary": "The United States has enacted the Bipartisan American Affordability and Jobs Act, a major permitting reform law designed to streamline approvals for infrastructure projects including transmission lines, pipelines, and energy facilities. The legislation limits legal challenges, expands categorical exemptions from environmental reviews, and establishes strict deadlines for federal agencies.",
+ "summary_long": "The United States has enacted the Bipartisan American Affordability and Jobs Act, a major permitting reform law designed to streamline federal approvals for infrastructure projects around the country. The legislation limits the ability of opponents to stop projects through lawsuits, expands categories of projects exempt from environmental review under the National Environmental Policy Act, and imposes hard deadlines on federal agencies to prevent delays. Proponents argue the changes will accelerate the buildout of high-voltage transmission lines, nuclear licensing, and clean energy infrastructure, while critics warn the fast-tracked reviews could harm local environments and weaken public accountability.",
+ "simple_summary": "The United States passed a new law to make it faster and easier to build big energy projects like power lines and pipelines. The law sets strict time limits for government approvals and makes it harder for people to use lawsuits to stop these projects.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the immediate acceleration of traditional energy infrastructure and nuclear licensing, while others highlight the long-term impact on transmission lines for renewable energy and the associated environmental risks."
+   "text": "Some outlets focus on the immediate acceleration of fossil fuel projects and legal disputes, while others emphasize the long-term benefits for clean energy and grid transmission."
   }
  ],
- "scale": 5.0,
+ "scale": 6.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.8,
  "pre_score": 5.0,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -94,6 +95,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 6.5,
+   "permanence": 5.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-10T14:00:00+00:00"

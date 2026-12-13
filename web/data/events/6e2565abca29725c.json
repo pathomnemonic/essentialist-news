@@ -1,13 +1,18 @@
 {
  "id": "6e2565abca29725c",
  "headline": "Aviation payment processor cyberattack compromises data of hundreds of thousands of European airline passengers",
- "consensus_summary": "A cybersecurity breach at third-party payment service provider APEXX has compromised the personal information of more than 500,000 Ryanair passengers, alongside impacts on customers of other European carriers including Jet2, Virgin Atlantic, and Wizz Air. The exposed data includes names, contact details, and booking references, though companies report that primary financial and payment card information remains unaffected.",
- "summary_long": "A cyberattack targeting third-party aviation payment processor APEXX has resulted in data breaches across multiple European airlines, most notably exposing the personal details of approximately 500,000 Ryanair customers as well as tens of thousands of passengers flying with Jet2, Virgin Atlantic, and Wizz Air. The compromised information comprises customer names, contact details, and booking reference numbers, while the airlines have confirmed that direct payment card data was not accessed during the incident. Carriers have begun notifying affected individuals and suspending payment processing operations with the compromised provider while cybersecurity authorities investigate the extent of the vulnerabilities.",
- "simple_summary": "A computer attack on a company that handles airline payments exposed the personal information of hundreds of thousands of travelers in Europe. The stolen data includes names and flight booking details, but companies say credit card numbers were not taken. The affected airlines are now working to notify the passengers whose information was accessed.",
- "sources_differ": null,
- "scale": 3.5,
+ "consensus_summary": "A cybersecurity incident at third-party payment processor APEXX has exposed the personal information of hundreds of thousands of passengers across multiple European airlines, including Ryanair, Jet2, and Virgin Atlantic. The compromised data includes names, contact details, and booking reference numbers, though companies report that primary financial and payment card information remains unaffected. Affected carriers have suspended payment processing ties with the vendor, notified relevant data protection authorities, and begun alerting impacted customers.",
+ "summary_long": "A cyberattack targeting the aviation payment service provider APEXX has compromised the personal data of more than 575,000 passengers across several major European airlines. Carriers including Ryanair, Jet2, and Virgin Atlantic confirmed that customer names, contact details, and booking reference numbers were accessed during the breach, while emphasizing that core payment card data and internal airline IT systems were untouched. In response, affected airlines halted payment processing services through APEXX, engaged data protection regulators, and issued direct warnings to customers regarding potential phishing risks. The incident highlights the systemic vulnerabilities inherent in reliance on centralized third-party vendors across the modern aviation and travel sectors.",
+ "simple_summary": "A computer attack on a company that handles airline payments has leaked personal information like names and booking numbers for hundreds of thousands of airline passengers in Europe. The affected airlines say that credit card numbers were not stolen, but they have stopped using the payment company and are warning passengers to watch out for scams.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Outlets report varying aggregate totals of affected passengers, ranging from 500,000 at Ryanair alone to over 575,000 across multiple carriers."
+  }
+ ],
+ "scale": 2.0,
  "permanence": 2.0,
- "composite": 2.8,
+ "composite": 2.0,
  "pre_score": 5.6,
  "score_flags": [],
  "summary_kind": "llm",
@@ -97,9 +102,9 @@
  "score_history": [
   {
    "at": "2026-12-11T18:34:56+00:00",
-   "scale": 3.5,
+   "scale": 2.0,
    "permanence": 2.0,
-   "composite": 2.8
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-11T18:34:56+00:00"

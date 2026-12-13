@@ -5,11 +5,13 @@
  "summary_long": "SEOUL, Dec. 11 (Yonhap) -- Anthropic, the developer behind artificial intelligence (AI) Claude, launched an AI agent in South Korea on Friday, the company said. The U.S.",
  "simple_summary": "SEOUL, Dec.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "extractive",
  "scored_by": "extractive",
  "domains": [
@@ -85,6 +87,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-10T18:39:59+00:00"

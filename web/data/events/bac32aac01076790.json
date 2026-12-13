@@ -1,19 +1,24 @@
 {
  "id": "bac32aac01076790",
- "headline": "Apple may already have an App Store for AI",
- "consensus_summary": "The traditionally slow-news holiday season seems to have begun.",
- "summary_long": "The traditionally slow-news holiday season seems to have begun. Emerging to fill that gap is a story claiming that Apple has \u201cthought about\u201d offering an App Store for AI. What makes me question this narrative is that, to some extent, Apple already does.",
- "simple_summary": "The traditionally slow-news holiday season seems to have begun.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Commentary and reports highlight Apple's evolving approach to artificial intelligence integration and platform architecture",
+ "consensus_summary": "Recent industry analysis and reporting examine Apple's strategic position in artificial intelligence, focusing on how the company's existing App Intents architecture and privacy frameworks might accommodate emerging AI agent technologies. Commentators note that while competitors push for rapid agentic AI integration, Apple faces strategic choices regarding its software ecosystem, privacy moats, and developer relationships.",
+ "summary_long": "Recent commentary and analysis examine Apple's strategic posture regarding artificial intelligence, focusing on reports that the company is considering ways to integrate AI agents into its software ecosystem while maintaining its existing App Store model. Observers point out that Apple already possesses foundational infrastructure for third-party AI integration through its App Intents architecture, which allows developers to expose app functionality to Siri. However, internal debates reportedly persist over how far to push agent-based systems without compromising user privacy, system stability, or the traditional developer ecosystem. As competitors prepare to launch new AI-driven hardware and software products, industry analysts expect intensifying pressure on Apple's platform strategy and its distinct emphasis on data privacy.",
+ "simple_summary": "Tech experts are discussing how Apple might add artificial intelligence to its iPhones and computers. While other companies want to change how apps work using AI agents, Apple must decide how to do this while keeping user data private and safe.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets frame Apple as lagging behind competitors in AI integration, while others argue it is quietly building functional capabilities through existing developer tools."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -85,9 +92,9 @@
  "score_history": [
   {
    "at": "2026-12-07T16:47:08+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-07T16:47:08+00:00"

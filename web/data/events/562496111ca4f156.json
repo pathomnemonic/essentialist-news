@@ -10,11 +10,13 @@
    "text": "Outlets place varying emphasis on whether the announcement marks the completion of a long-awaited deployment vow or a fresh escalation in strategic rhetoric."
   }
  ],
- "scale": 5.0,
+ "scale": 6.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.8,
  "pre_score": 5.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -99,6 +101,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 6.5,
+   "permanence": 5.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-13T08:57:30+00:00"

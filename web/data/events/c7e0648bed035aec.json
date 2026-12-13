@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize broad economic spillover concerns while others focus strictly on individual official remarks about inflation persistence."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.0,
+ "permanence": 3.5,
+ "composite": 3.8,
  "pre_score": 5.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -119,6 +121,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 4.0,
+   "permanence": 3.5,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-12-13T14:00:00+00:00"

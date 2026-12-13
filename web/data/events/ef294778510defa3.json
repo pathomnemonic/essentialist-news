@@ -1,17 +1,17 @@
 {
  "id": "ef294778510defa3",
- "headline": "GitHub discloses 4,300 internal repositories breached in May cyber incident alongside cloud migration updates",
- "consensus_summary": "GitHub has published final findings from its investigation into a May 2026 security incident, confirming that unauthorized actors breached approximately 4,300 internal code repositories. Concurrently, the software hosting platform released operational reports detailing its ongoing transition of primary database and application infrastructure to Microsoft Azure. The updates documented several temporary service disruptions in late 2026 caused by misconfigured internal rate limits and database overloads during regional traffic shifts, alongside new technical safeguards deployed to stabilize developer workflows.",
- "summary_long": "GitHub released operational and security disclosures detailing the conclusion of a breach investigation alongside major infrastructure updates. In its final review of a May 2026 cyber incident, the platform confirmed that attackers gained unauthorized access to roughly 4,300 internal repositories containing corporate code. Separately, GitHub detailed its ongoing multi-month migration from legacy data centers to Microsoft Azure cloud infrastructure, which now processes approximately 90% of core application traffic. This transition triggered multiple brief operational outages in late 2026 that disrupted GitHub Actions, pull requests, and webhooks due to improperly scaled rate-limiting counters and cascading server retries. GitHub reported that it has since expanded server node capacities, adjusted retry protocols, and introduced priority-based load shedding to maintain platform stability.",
- "simple_summary": "GitHub revealed that hackers managed to look at 4,300 of its private internal code files during a security breach earlier in the year. The platform also explained that recent website slowdowns occurred while moving its systems onto Microsoft cloud servers. Engineers have patched the issues causing the delays and added new limits to keep software services running reliably.",
+ "headline": "GitHub Details Breach of 4,300 Internal Code Repositories and Tightens Workflow Controls",
+ "consensus_summary": "GitHub concluded its formal investigation into a security breach originating earlier in the year, disclosing that unauthorized actors gained access to approximately 4,300 internal code repositories. The service provider confirmed the root cause and outlined remediation measures, including tighter security guardrails on automated development workflows to prevent similar credential and repository exposures. Concurrently, the platform reported progress on moving its primary database architecture into Microsoft Azure regions to enhance fault isolation and availability.",
+ "summary_long": "In an official post-mortem, GitHub confirmed that a breach initially detected in May compromised roughly 4,300 internal software repositories. While the intrusion exposed internal code and configurations, GitHub stated that it resolved the entry vector and reviewed the affected systems to verify that no broader customer infrastructure was subverted. In response, the platform introduced stricter controls over public repository development workflows, closing a frequently abused mechanism while continuing architectural overhauls to isolate critical components. The company also disclosed ongoing stability updates, including migrating core databases into Azure cloud regions to handle rising traffic loads and reduce cascading system disruptions.",
+ "simple_summary": "GitHub announced that hackers managed to look inside about 4,300 of its private coding files earlier this year. The company fixed the security weakness and added new rules to better protect how code is built and saved. It also moved more of its computer systems to new data centers to prevent future slowdowns.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Official company updates emphasize infrastructure improvements and reliability milestones, whereas cybersecurity news outlets focus on the scope of the internal repository breach."
+   "text": "GitHub emphasized its investigative findings and infrastructure improvements, whereas independent cybersecurity outlets focused on the sheer number of compromised internal repositories and unresolved workflow vulnerabilities."
   }
  ],
- "scale": 4.0,
- "permanence": 3.0,
+ "scale": 3.5,
+ "permanence": 3.5,
  "composite": 3.5,
  "pre_score": 4.9,
  "score_flags": [],
@@ -32,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -75,8 +77,8 @@
  "score_history": [
   {
    "at": "2026-12-10T01:36:41+00:00",
-   "scale": 4.0,
-   "permanence": 3.0,
+   "scale": 3.5,
+   "permanence": 3.5,
    "composite": 3.5
   }
  ],

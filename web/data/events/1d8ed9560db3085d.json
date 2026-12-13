@@ -1,19 +1,27 @@
 {
  "id": "1d8ed9560db3085d",
- "headline": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
- "consensus_summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records \u2014 and why the price has gone up another $17 billion.",
- "summary_long": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records \u2014 and why the price has gone up another $17 billion. AILSA CHANG, HOST: OK, a billionaire tech founder was subpoenaed to testify before a House hearing today, and not the one you're probably thinking of, I bet. It was Larry Ellison of Oracle, who faced a pretty agitated House Committee on Veterans' Affairs.",
- "simple_summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records \u2014 and why the price has gone up another $17 billion.",
- "sources_differ": null,
+ "headline": "Oracle Executives Face Congressional Scrutiny Over VA Health Records Contract Expansion",
+ "consensus_summary": "Oracle Chairman Larry Ellison testified before a House Veterans' Affairs Committee hearing regarding the ballooning costs of a no-bid federal contract to modernize electronic health records for the Department of Veterans Affairs. Lawmakers from both parties questioned the project's cost increase from an initial $10 billion to $27 billion, as well as potential data access issues related to veterans' health records.",
+ "summary_long": "Oracle Chairman Larry Ellison faced rigorous questioning during a House Veterans' Affairs Committee hearing concerning his company's massive federal contract to modernize the Department of Veterans Affairs' electronic health records. Lawmakers from both political parties expressed frustration over the project's escalating costs, which have risen from an initial $10 billion to $27 billion. During the hearing, members probed the history of the contract\u2014originally awarded to Cerner before Oracle's acquisition\u2014and questioned Ellison regarding potential plans to utilize patient data for artificial intelligence training. While Ellison defended the company's progress and maintained that the system would eventually meet its schedule, members threatened increased oversight and accused the firm of exploiting the federal procurement process.",
+ "simple_summary": "Lawmakers in the US Congress questioned billionaire tech executive Larry Ellison about a massive government contract to update health records for military veterans. Members of Congress from both political parties are upset because the project's cost has grown from $10 billion to $27 billion. Lawmakers also raised concerns about how the company plans to handle private medical data belonging to millions of veterans.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the political controversy surrounding campaign donations and alleged fraud, while others focus primarily on technical explanations for hospital discrepancies."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 5.1,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Policy & Law",
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +35,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Legislation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -74,6 +84,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 5.0,
+   "permanence": 4.5,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-10T23:03:20+00:00"

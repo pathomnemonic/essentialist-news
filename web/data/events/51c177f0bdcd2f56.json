@@ -1,19 +1,24 @@
 {
  "id": "51c177f0bdcd2f56",
- "headline": "Can humans have babies on Mars? Why science isn't ready yet",
- "consensus_summary": "A child is born on Mars.",
- "summary_long": "A child is born on Mars. She grows up under a rust-colored sky, her bones shaped by about one-third of Earth's gravity, her lungs accustomed to pressurized air inside a habitat. At 18, she boards a rocket to Earth, where gravity is nearly three times stronger than anything she has known, and her body may not be able to cope.",
- "simple_summary": "A child is born on Mars.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "NASA Decommissions Mars Odyssey After 25 Years of Operation",
+ "consensus_summary": "NASA has officially terminated the Mars Odyssey mission after a quarter-century of continuous operation following a hardware malfunction and subsequent fuel supply exhaustion. Launched in 2001, the spacecraft served as the longest-running active mission in Martian orbit, providing critical data on the planet's surface composition, radiation environment, and weather before a reaction wheel failure forced ground controllers to issue final shutdown commands.",
+ "summary_long": "NASA has officially terminated the Mars Odyssey mission after a quarter-century of continuous operation at the Red Planet. The spacecraft, which launched in 2001 and held the record as NASA's longest-running Mars mission, was forced into a shutdown following a hardware malfunction in its reaction wheels that required controllers to rely on fuel-hungry thrusters. With propellant reserves depleted, engineers transmitted final commands to decommission the veteran orbiter. Throughout its 25 years in service, Mars Odyssey mapped Martian minerals, monitored radiation levels, and acted as a vital communications relay for surface rovers, marking the conclusion of a foundational era in robotic planetary exploration.",
+ "simple_summary": "NASA has turned off its oldest Mars spacecraft after it explored the red planet for 25 years. The orbiter broke down and ran out of fuel, forcing scientists to end its historic mission. The spacecraft helped map Mars and sent messages back to Earth from surface rovers for a quarter of a century.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the technical failure of the reaction wheels, while others focus primarily on the historical milestone of the 25-year mission duration."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 4.0,
+ "composite": 3.5,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -79,9 +86,9 @@
  "score_history": [
   {
    "at": "2026-12-09T13:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 3.0,
+   "permanence": 4.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-09T13:00:00+00:00"

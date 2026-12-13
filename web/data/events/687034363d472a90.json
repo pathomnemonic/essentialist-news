@@ -5,11 +5,13 @@
  "summary_long": "Researchers at the University of Miami Miller School of Medicine have reported successful outcomes from a phase 2 clinical trial involving a four-drug immunotherapy combination for patients with multiple myeloma. The study found that this short-course treatment effectively cleared detectable cancer cells in 92% of participants. Supporting evidence from broader clinical monitoring of the DARZALEX FASPRO quadruplet regimen shows that 81% of patients remain progression-free after six years. Multiple myeloma is a cancer of plasma cells that has historically been difficult to treat, often leading to relapse. These findings represent a meaningful advancement in therapeutic protocols, potentially shifting the standard of care toward more effective, durable remission strategies for patients battling this malignancy.",
  "simple_summary": "Doctors tested a new combination of four medicines to treat a type of blood cancer called multiple myeloma. The treatment successfully removed all signs of the cancer in almost all of the patients in the study. This new method helps patients live longer without their cancer coming back.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 6.5,
+ "composite": 6.0,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -75,6 +77,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-13T22:09:42.850318+00:00",
+   "scale": 5.5,
+   "permanence": 6.5,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-12T22:00:04+00:00"
