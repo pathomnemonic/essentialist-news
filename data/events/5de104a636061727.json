@@ -1,0 +1,88 @@
+{
+ "id": "5de104a636061727",
+ "headline": "Data Breach at EVE Online Developer Exposes Player Real-World Identities",
+ "consensus_summary": "Video game developer Fenris Creations confirmed that a data breach compromised internal systems for EVE Online and EVE Vanguard, exposing player account details that link in-game characters to real-world identities. The incident occurred after an internal credential was inadvertently exposed, allowing unauthorized access between December 5 and December 9. While passwords and payment data were not compromised, the leaked information includes email addresses, usernames, character names, and in some cases, full names and dates of birth.",
+ "summary_long": "Icelandic game developer Fenris Creations, formerly known as CCP Games, suffered a data breach affecting players of its massively multiplayer online game EVE Online and the spin-off EVE Vanguard. The breach was initiated when an internal login credential was exposed on a company website, enabling a threat actor to access player account data over a four-day period in early December before the vulnerability was patched. For affected accounts, the stolen records expose email addresses, usernames, and character names, with certain files containing real names and dates of birth. Because EVE Online relies heavily on covert in-game espionage, secondary characters, and hidden alliances, the revelation that characters can be linked directly to real-world identities poses significant concerns for player privacy and long-standing ingame operations. Fenris has notified data protection authorities in Iceland and the UK, urged users to update credentials and enable two-factor authentication, and launched an internal security review, though the total number of affected players has not been disclosed.",
+ "simple_summary": "Hackers gained access to a gaming company's computer system and stole information that connects players' video game characters to their real names and email addresses. The company fixed the security problem a few days later. Passwords and credit card details were not stolen, but players are worried because secret identities are an important part of the game.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets place varying emphasis on whether the exposed data threatens in-game assets or primarily real-world privacy."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Eurogamer",
+  "GamesIndustry.biz",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/EVE-Online-Unbekannte-greifen-mit-internem-Token-Kontodaten-ab-11559257.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "EVE Online: Unbekannte greifen mit internem Token Kontodaten ab",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Eurogamer",
+   "url": "https://www.eurogamer.net/eve-online-data-breach-fenris-creations-character-names",
+   "title": "Eve Online data breach exposes players' character names and, for some, \"the name of the person behind them\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "GamesIndustry.biz",
+   "url": "https://www.gamesindustry.biz/eve-online-hit-with-data-breach-users-email-addresses-usernames-and-character-names-exposed",
+   "title": "EVE Online hit with data breach, users' email addresses, usernames, and character names exposed",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-12T17:50:56+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-12T17:50:56+00:00"
+}
