@@ -5,11 +5,13 @@
  "summary_long": "Italy has struck a deal with the US to build the first home for humans on the moon \u2013 a move the Italian prime minister, Giorgia Meloni, hailed as a \u201csignificant achievement\u201d. The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build a permanent base on the moon by 2032 as part of an expansion of its Artemis programme. Nasa recently launched a callout for the next generation of astronauts who could one day live and work on the moon.",
  "simple_summary": "Italy has struck a deal with the US to build the first home for humans on the moon \u2013 a move the Italian prime minister, Giorgia Meloni, hailed as a \u201csignificant achievement\u201d.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
+ "scale": 4.0,
+ "permanence": 5.0,
  "composite": 4.5,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "extractive",
  "scored_by": "extractive",
  "domains": [
@@ -74,6 +76,12 @@
    "at": "2026-12-09T17:07:20+00:00",
    "scale": 4.5,
    "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-14T18:49:16.062049+00:00",
+   "scale": 4.0,
+   "permanence": 5.0,
    "composite": 4.5
   }
  ],

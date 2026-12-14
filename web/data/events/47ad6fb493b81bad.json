@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize the corporate restructuring and portfolio streamlining, while others focus on the broader implications for the UK's energy strategy and future oil production."
   }
  ],
- "scale": 5.0,
+ "scale": 4.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 4.8,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -106,6 +108,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-14T18:49:16.062049+00:00",
+   "scale": 4.5,
+   "permanence": 5.0,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-14T00:10:14+00:00"

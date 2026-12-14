@@ -10,11 +10,13 @@
    "text": "Sources differ on whether the incoming government will fundamentally alter Spain's relationship with the European Union or merely adjust domestic policy priorities."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 6.0,
+ "composite": 5.8,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -77,6 +79,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-14T18:49:16.062049+00:00",
+   "scale": 5.5,
+   "permanence": 6.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-11-30T15:37:25+00:00"

@@ -1,17 +1,24 @@
 {
  "id": "cf11b493acf4aedd",
- "headline": "Global fossil fuel emissions are finally falling, but there\u2019s a catch",
- "consensus_summary": "Date: December 13, 2026 - Source: University of Exeter - Summary: Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher.",
- "summary_long": "Date: December 13, 2026 - Source: University of Exeter - Summary: Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turning point. - Share: Global carbon dioxide emissions from fossil fuels are expected to fall by 0.4% in 2026, according to the latest research from the Global Carbon Project.",
- "simple_summary": "Date: December 13, 2026 - Source: University of Exeter - Summary: Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Global Carbon Budget report projects first decline in fossil fuel emissions driven partly by energy shocks",
+ "consensus_summary": "Research from the Global Carbon Project projects that worldwide carbon dioxide emissions from fossil fuels will decrease by 0.4% to reach 38.2 billion metric tons in 2026. While the rapid expansion of renewable energy and electric vehicles is meeting two-thirds of growing global energy demand, the projected fossil fuel decline is also influenced by short-term supply disruptions related to conflict in the Middle East. However, rising emissions from land-use changes, including deforestation and peat fires exacerbated by an El Ni\u00f1o cycle, are expected to push total carbon dioxide emissions to a record 43.3 billion metric tons.",
+ "summary_long": "The 2026 Global Carbon Budget report indicates a projected 0.4% decline in global fossil fuel carbon dioxide emissions, bringing the annual total to 38.2 billion metric tons. Researchers attribute the drop to the accelerating deployment of solar, wind, and electric vehicle technologies alongside short-term energy market disruptions tied to conflict in Iran that reduced oil and aviation emissions. Despite these shifts, emissions from coal are projected to rise, and increased land-use emissions\u2014driven by deforestation and El Ni\u00f1o-related peat fires in Southeast Asia\u2014are expected to elevate total global emissions to 43.3 billion metric tons. Scientists note that the remaining carbon budget for limiting warming to 1.5\u00b0C has shrunk to 150 billion metric tons, which would be exhausted in under four years at current rates. While major economies like China, the European Union, and the United States project declining fossil emissions, countries such as India anticipate continued increases, highlighting an ongoing tension between rapid clean energy adoption and rising absolute energy demand.",
+ "simple_summary": "Scientists report that carbon pollution from burning coal, oil, and gas will drop slightly this year because of more renewable energy and energy market disruptions. Even with this drop, total global carbon pollution will still reach a record high because of forest fires and clearing trees. Researchers warn that humanity is running out of room to emit carbon before global temperatures rise too high.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the milestone of falling fossil fuel emissions, while others focus on overall carbon totals reaching new record highs."
+  }
+ ],
+ "scale": 6.5,
+ "permanence": 6.5,
+ "composite": 6.5,
  "pre_score": 5.2,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
   "Climate & Energy"
  ],
@@ -26,8 +33,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Middle East"
+ ],
+ "subtopics": [
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -89,6 +100,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-14T18:49:16.062049+00:00",
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5
   }
  ],
  "event_date": "2026-12-13T13:10:55+00:00"

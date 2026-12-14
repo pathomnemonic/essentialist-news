@@ -1,20 +1,27 @@
 {
  "id": "f40779579c096ba9",
- "headline": "Investigation reveals Kremlin-backed A7 network moved $10 billion in Tether to bypass sanctions",
- "consensus_summary": "An investigative report by the Financial Times has revealed that A7, a Russian payment network established to circumvent Western trade restrictions, utilized more than $10 billion in Tether's USDT stablecoin over a six-month period in 2025. The network enabled Russian enterprises to facilitate import payments while evading international sanctions.",
- "summary_long": "An investigative report published by the Financial Times details how a Kremlin-backed payment network named A7 processed over $10 billion using Tether's USDT stablecoin during the first half of 2025. The scheme was specifically engineered to allow Russian businesses to settle payments for international imports without triggering Western sanctions designed to restrict the country's financial transactions. By leveraging digital assets, the network demonstrates the evolving methods utilized by sanctioned entities to maintain cross-border trade flows despite aggressive international oversight.",
- "simple_summary": "A secret Russian payment network used ten billion dollars in digital money over six months to buy goods from other countries. This network was set up to get around rules and punishments put in place by Western nations.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Investigations Reveal Kremlin-Backed Fintech Channeled Billions in Tether to Evade Sanctions",
+ "consensus_summary": "An investigative report has revealed that a Russian payment network named A7, established to circumvent Western restrictions, utilized Tether's USDT stablecoin to process over $10 billion in transactions for Russian imports during a six-month period in 2025.",
+ "summary_long": "Financial Times investigations have uncovered that A7, a Kremlin-backed financial technology network designed to bypass international economic restrictions, handled more than $10 billion in transactions using Tether's USDT stablecoin over the course of six months. The network enabled Russian entities to facilitate import payments, demonstrating the growing reliance on digital assets to circumvent traditional banking blockades. This activity highlights the ongoing challenges regulators face in enforcing sanctions within decentralized cryptocurrency ecosystems.",
+ "simple_summary": "A Russian payment network created to avoid international sanctions used digital money called Tether to move more than 10 billion dollars in just six months. This system helped Russian businesses pay for imports even though trade restrictions were in place. Investigators uncovered how these digital coins are being used to get around banking rules.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Crypto-focused outlets emphasize the specific stablecoin and volume details, while mainstream financial press highlights the geopolitical evasion aspect."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 5.5,
+ "composite": 5.8,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Geopolitics",
-  "Macroeconomics"
+  "Macroeconomics",
+  "Geopolitics"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -75,9 +82,15 @@
  "score_history": [
   {
    "at": "2026-12-13T05:00:09+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-14T18:49:16.062049+00:00",
+   "scale": 6.0,
+   "permanence": 5.5,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-13T05:00:09+00:00"
