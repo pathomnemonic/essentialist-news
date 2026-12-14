@@ -1,15 +1,17 @@
 {
  "id": "c89d8ee8574cdec4",
- "headline": "Rivian Unveils Point-to-Point Driver Assistance Software at Autonomy Event",
- "consensus_summary": "At its Autonomy & AI Day, electric vehicle manufacturer Rivian demonstrated its new 'Point to Point' driver-assistance system, part of its Autonomy+ suite. Powered by an end-to-end neural network called the Large Driving Model, the software utilizes cameras and 360-degree radar to navigate routes under human supervision. Rivian announced that the system will begin rolling out to select Early Access Program subscribers next week, with broader distribution to 2025 and newer vehicles planned through 2027.",
- "summary_long": "Rivian showcased its latest autonomous driving progress during its Autonomy & AI Day, introducing a supervised navigation feature called Point to Point. Built on Rivian's Large Driving Model, the software processes sensor data from high-resolution cameras and radar to handle acceleration, steering, traffic lights, and turns along a set route. Unlike fully autonomous driverless systems, Point to Point requires constant human oversight. Initial deployment begins next week for early-access testing, with full customer rollout targeted for 2027 on second-generation R1 and R2 models. The company also highlighted its broader autonomy roadmap, including ongoing development of a purpose-built driverless vehicle with Uber scheduled for 2028.",
- "simple_summary": "Electric car company Rivian showed off new software that can steer, accelerate, and stop a car along a route. A human driver still has to pay attention and stay in control at all times. A small group of testing customers will get the feature first, before a wider release over the next few years.",
+ "headline": "Rivian Unveils Point-to-Point Supervised Autonomous Driving Software",
+ "consensus_summary": "At its Autonomy & AI Day, electric vehicle maker Rivian demonstrated a new driver-assistance system called Point to Point, an upgrade to its Autonomy+ suite. The software utilizes end-to-end neural networks trained on fleet driving data along with camera and radar sensors to navigate complete street routes, including turns and traffic lights, while remaining under driver supervision. Rivian plans to begin rolling out the feature to select early-access users next week, with broader distribution to 2025 and newer R1 and R2 vehicles targeted for mid-2027.",
+ "summary_long": "Rivian introduced its latest autonomous driving capabilities at its 2026 Autonomy & AI Day, featuring a system named Point to Point designed to handle full route navigation from origin to destination. Unlike basic lane-keeping tools, the software manages acceleration, steering, traffic signals, and intersections across local streets and highways. The technology relies on Rivian's Large Driving Model (LDM), an end-to-end neural network trained on real-world camera and 360-degree radar inputs rather than hand-coded rules. Although the system requires drivers to remain attentive and responsible for vehicle control, initial test drives indicated performance approaching established driver-assist offerings like Tesla's Full Self-Driving. Rivian expects to launch an early access rollout to select customers next week, followed by a wider software release for 2025 and newer R1 and R2 vehicles in mid-2027 as it prepares for a planned robotaxi partnership with Uber in 2028.",
+ "simple_summary": "Rivian showed off new software that can steer, accelerate, and navigate cars through street intersections and traffic lights. The system still requires human drivers to watch the road and take over if needed. A small group of car owners will get to try the feature next week, with wider releases planned for mid-2027.",
  "sources_differ": null,
  "scale": 3.0,
- "permanence": 3.5,
- "composite": 3.2,
+ "permanence": 3.0,
+ "composite": 3.0,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -90,8 +92,8 @@
   {
    "at": "2026-12-09T16:48:51+00:00",
    "scale": 3.0,
-   "permanence": 3.5,
-   "composite": 3.2
+   "permanence": 3.0,
+   "composite": 3.0
   }
  ],
  "event_date": "2026-12-09T16:48:51+00:00"
