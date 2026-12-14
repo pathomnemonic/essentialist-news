@@ -1,19 +1,25 @@
 {
  "id": "aa464ced8eafdbbf",
- "headline": "Joint statement on transition to post-quantum cryptography",
- "consensus_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "summary_long": "We strongly support the guidance issued(opens in a new window) by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible.",
- "simple_summary": "We strongly support the guidance issued(opens in a new window) by the U.S.",
- "sources_differ": null,
- "scale": 5.0,
+ "headline": "Major Technology Firms and NSA Urge Accelerated Migration to Post-Quantum Cryptography Following AI Research Breakthroughs",
+ "consensus_summary": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, have joined the U.S. National Security Agency in backing an immediate transition to NIST's post-quantum cryptography standards. The coordinated push follows recent discoveries by frontier artificial intelligence laboratories concerning cryptographic security systems, prompting infrastructure providers like Cloudflare to accelerate their post-quantum adoption timelines.",
+ "summary_long": "Major technology companies, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle, have issued a joint statement supporting U.S. government guidance to accelerate the adoption of National Institute of Standards and Technology post-quantum cryptography standards. The announcement coincides with urgent warnings from the U.S. National Security Agency advising immediate migration for national security systems. The urgency was triggered by recent mathematical discoveries from frontier artificial intelligence laboratories regarding existing cryptographic systems, which led infrastructure providers like Cloudflare to move their target dates for complete post-quantum implementation up to 2027. While research into lattice problems suggests that attacks still require non-existent quantum computers with impractically long runtimes, the acceleration reflects growing industry consensus that AI-driven capabilities require a faster timeline to preempt future cryptographic vulnerabilities.",
+ "simple_summary": "Major technology companies and the U.S. government are telling organizations to upgrade their computer security codes much faster than planned. Artificial intelligence research has shown that current encryption methods could be at risk sooner than expected once powerful quantum computers are built.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the joint industry statement and corporate commitments, while others focus primarily on the NSA's urgent directives and national security implications."
+  }
+ ],
+ "scale": 8.0,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 6.5,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -29,7 +35,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -88,9 +97,9 @@
  "score_history": [
   {
    "at": "2026-12-01T01:04:14+00:00",
-   "scale": 5.0,
+   "scale": 8.0,
    "permanence": 5.0,
-   "composite": 5.0
+   "composite": 6.5
   }
  ],
  "event_date": "2026-12-01T01:04:14+00:00"
