@@ -1,19 +1,25 @@
 {
  "id": "c0f3103db8b0d302",
- "headline": "There has never been a scandal like the Jensen Huang affair",
- "consensus_summary": "A journey through the annals of corporate crises",
- "summary_long": "A journey through the annals of corporate crises",
- "simple_summary": "A journey through the annals of corporate crises",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Nvidia CEO Jensen Huang Resigns Amid Scandal Involving Alleged Chinese Spy and GPU Smuggling",
+ "consensus_summary": "Jensen Huang has stepped down as CEO of Nvidia following revelations of an affair with an individual alleged to be a Chinese spy and GPU smuggler. The scandal has drawn in senior U.S. political figures, including Commerce Secretary Howard Lutnick, amid reports that hundreds of thousands of restricted graphics processing units were illicitly routed to China.",
+ "summary_long": "Jensen Huang has abruptly left his position as chief executive of Nvidia in the wake of a corporate and geopolitical crisis centered on his personal conduct. Reports indicate the affair involved an individual alleged to be a Chinese spy and GPU smuggler, drawing scrutiny from federal authorities and ensnaring members of Donald Trump\u2019s cabinet, notably Commerce Secretary Howard Lutnick. The fallout has exposed severe vulnerabilities in export-control enforcement, highlighted by allegations that roughly 240,000 advanced GPUs were smuggled past trade restrictions into China. As Nvidia scrambles to navigate leadership succession, the event marks a dramatic inflection point for Silicon Valley's foundational cult of the founder and forces a hard reassessment of corporate governance and national security compliance in the semiconductor sector.",
+ "simple_summary": "The head of the giant computer chip company Nvidia has quit after a major personal scandal. Reports say he had a relationship with a person accused of spying for China and smuggling restricted computer chips. The event has raised big questions about national security and how tech companies are run.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets frame the crisis primarily as a failure of Silicon Valley's founder-centric corporate governance, while others emphasize the geopolitical and national security implications of smuggled hardware."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 6.5,
+ "composite": 7.0,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Macroeconomics"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -26,8 +32,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -100,9 +110,9 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 6.5,
+   "composite": 7.0
   }
  ],
  "event_date": "2026-11-11T00:56:40+00:00"

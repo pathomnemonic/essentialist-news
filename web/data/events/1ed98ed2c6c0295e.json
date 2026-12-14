@@ -1,24 +1,19 @@
 {
  "id": "1ed98ed2c6c0295e",
- "headline": "Financial markets await upcoming central bank interest rate decisions and G20 summit talks",
- "consensus_summary": "Global financial markets are seeing rising stock futures as investors prepare for a busy week featuring upcoming interest rate decisions from major central banks, corporate earnings reports, and discussions at the G20 summit.",
- "summary_long": "Stock futures in the United States and international markets rose as investors positioned themselves for a heavy economic calendar. The upcoming week includes critical interest rate determinations from central banks, major technology earnings reports, and the G20 summit of world leaders. Market participants are closely watching these events to gauge the direction of monetary policy and global economic growth.",
- "simple_summary": "Stock markets are going up while investors wait for important news. Banks will soon decide on interest rates, and leaders are meeting for the G20 summit.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize upcoming cryptocurrency network upgrades alongside traditional macroeconomic events."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
- "pre_score": 4.6,
+ "headline": "US Stock Futures Advance Ahead of Oracle Earnings, Central Bank Decisions and G20 Summit: Dow Jones, S&P, Nasdaq, Wall Street",
+ "consensus_summary": "Yahoo Finance",
+ "summary_long": "Yahoo Finance",
+ "simple_summary": "Yahoo Finance",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.8,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Macroeconomics"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -32,9 +27,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Central Banks"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -44,20 +37,6 @@
   "Yahoo Finance UK"
  ],
  "links": [
-  {
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5",
-   "title": "U.S. Futures Rise Ahead of Busy Week For Central Bank Rate Decisions",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
-   "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
-   "tier": 3,
-   "kind": "news"
-  },
   {
    "source": "Yahoo Finance",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGtGcDZLcEhYMXY3MU9rdWJPLXZpNjBrY0Z3VU1IcG54Y0w0R3Z5cUhhMkhLNVVjcmJWVklmdWpaU21YTFM1OG53Q0t2Y0Z0LXRaVXF4aDFHVnZhcFFMYkNQamtGaEZ1eDA2NU44N092M0pmYlhvNnpEZHpVaDJ4bUhpV0JGV2NaZmVTZk9HbEIxY2hCbDVFT3MwNA?oc=5",
@@ -71,17 +50,31 @@
    "title": "Wall Street Futures Climb as Investors Prepare for Technology Earnings, Rate Decisions and G20 Talks: Dow Jones, S&P, Nasdaq",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/14/ethereum-s-glamsterdam-test-central-bank-rate-decisions-crypto-week-ahead",
+   "title": "Ethereum's Glamsterdam test, central bank rate decisions: Crypto Week Ahead",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5",
+   "title": "U.S. Futures Rise Ahead of Busy Week for Central Bank Rate Decisions",
+   "tier": 3,
+   "kind": "news"
   }
  ],
- "primary_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5",
+ "primary_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGtGcDZLcEhYMXY3MU9rdWJPLXZpNjBrY0Z3VU1IcG54Y0w0R3Z5cUhhMkhLNVVjcmJWVklmdWpaU21YTFM1OG53Q0t2Y0Z0LXRaVXF4aDFHVnZhcFFMYkNQamtGaEZ1eDA2NU44N092M0pmYlhvNnpEZHpVaDJ4bUhpV0JGV2NaZmVTZk9HbEIxY2hCbDVFT3MwNA?oc=5",
  "story_arc_id": null,
  "score_history": [
   {
-   "at": "2026-12-14T09:28:00+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "at": "2026-12-14T09:54:42+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
- "event_date": "2026-12-14T09:28:00+00:00"
+ "event_date": "2026-12-14T09:54:42+00:00"
 }

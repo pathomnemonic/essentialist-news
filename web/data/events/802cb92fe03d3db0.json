@@ -1,24 +1,18 @@
 {
  "id": "802cb92fe03d3db0",
- "headline": "Multiple Oil Tankers Damaged by Explosions in the Strait of Hormuz",
- "consensus_summary": "Iranian state media and the Islamic Revolutionary Guard Corps Navy reported that multiple oil tankers suffered explosions and fires after striking naval mines in the Strait of Hormuz. While Iranian authorities asserted that the vessels were operating in restricted areas without proper authorization, international monitoring and Western military commands disputed aspects of the account, leaving the exact cause and scope of the incidents unverified by independent sources.",
- "summary_long": "Iranian naval authorities announced that several oil tankers sustained severe damage from underwater mines while navigating the Strait of Hormuz, an essential global chokepoint for petroleum transport. According to statements from the Islamic Revolutionary Guard Corps and regular Iranian naval forces, the affected vessels were targeted after entering prohibited waters or attempting to bypass regional regulations, reportedly despite the presence of external naval escorts. International reporting outlets and military commands, including the United States Central Command, offered conflicting accounts or disputed the narrative that naval mines were responsible for the explosions. Because the physical damage occurred in a highly sensitive geopolitical corridor, the incident highlights ongoing security vulnerabilities and navigation risks for commercial shipping in the Persian Gulf.",
- "simple_summary": "Several large oil ships caught fire after explosions happened in a major shipping lane near Iran. Iranian officials said the ships hit hidden underwater explosives, while other countries questioned how the damage actually occurred.",
- "sources_differ": [
-  {
-   "type": "fact",
-   "text": "Iranian state media reports that multiple tankers struck naval mines, whereas U.S. and international monitoring sources dispute that mines caused the explosions."
-  }
- ],
+ "headline": "IRGC Navy reports explosion at fifth tanker in Hormuz Sunday",
+ "consensus_summary": "The Public Relations office of the Islamic Revolutionary Guard Corps (IRGC) Navy announced on Sunday afternoon, \"Over the past few hours, two \"violating\" oil tankers in the waters of the Strait of Hormuz have suffered severe explosions and caught fire after striking naval mines.\" \"One of the tankers was struck by a naval mine north of Ghanem Island, while the other was hit east of the Strait of Ho",
+ "summary_long": "The Public Relations office of the Islamic Revolutionary Guard Corps (IRGC) Navy announced on Sunday afternoon, \"Over the past few hours, two \"violating\" oil tankers in the waters of the Strait of Hormuz have suffered severe explosions and caught fire after striking naval mines.\" \"One of the tankers was struck by a naval mine north of Ghanem Island, while the other was hit east of the Strait of Hormuz, resulting in explosions and fires on board,\" the statement added. \"With these two incidents, the total number of \"violating\" oil tankers that have suffered explosions and fires after striking naval mines in the Strait of Hormuz since early this morning has reached five,\" the IRGC Navy added. The forces also warned the tankers not to try to enter the unauthorized area to transit Hormuz under the command of the US naval smugglers (CENTCOM).",
+ "simple_summary": "The Public Relations office of the Islamic Revolutionary Guard Corps (IRGC) Navy announced on Sunday afternoon, \"Over the past few hours, two \"violating\" oil tankers in the waters of the Strait of Hormuz have suffered severe explosions and caught fire after striking naval mines.\" \"One of the tankers was struck by a naval mine north of Ghanem Island, while the other was hit east of the Strait of Ho",
+ "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 7.0,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Geopolitics",
   "Climate & Energy"
  ],
  "source_count": 10,
@@ -122,13 +116,6 @@
    "kind": "news"
   },
   {
-   "source": "NDTV News",
-   "url": "https://www.ndtv.com/world-news/four-tankers-catch-fire-in-strait-of-hormuz-iran-blames-naval-mines-12461929",
-   "title": "Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "CNBC Top News",
    "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
    "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
@@ -146,6 +133,13 @@
    "source": "France 24",
    "url": "https://www.france24.com/en/video/20261214-iran-says-oil-tankers-hit-naval-mines-in-strait-of-hormuz",
    "title": "Iran says oil tankers hit naval mines in Strait of Hormuz",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NDTV News",
+   "url": "https://www.ndtv.com/world-news/four-tankers-catch-fire-in-strait-of-hormuz-iran-blames-naval-mines-12461929",
+   "title": "Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines",
    "tier": 2,
    "kind": "news"
   },
