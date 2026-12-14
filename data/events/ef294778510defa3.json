@@ -1,18 +1,13 @@
 {
  "id": "ef294778510defa3",
- "headline": "GitHub Details Breach of 4,300 Internal Code Repositories and Tightens Workflow Controls",
- "consensus_summary": "GitHub concluded its formal investigation into a security breach originating earlier in the year, disclosing that unauthorized actors gained access to approximately 4,300 internal code repositories. The service provider confirmed the root cause and outlined remediation measures, including tighter security guardrails on automated development workflows to prevent similar credential and repository exposures. Concurrently, the platform reported progress on moving its primary database architecture into Microsoft Azure regions to enhance fault isolation and availability.",
- "summary_long": "In an official post-mortem, GitHub confirmed that a breach initially detected in May compromised roughly 4,300 internal software repositories. While the intrusion exposed internal code and configurations, GitHub stated that it resolved the entry vector and reviewed the affected systems to verify that no broader customer infrastructure was subverted. In response, the platform introduced stricter controls over public repository development workflows, closing a frequently abused mechanism while continuing architectural overhauls to isolate critical components. The company also disclosed ongoing stability updates, including migrating core databases into Azure cloud regions to handle rising traffic loads and reduce cascading system disruptions.",
- "simple_summary": "GitHub announced that hackers managed to look inside about 4,300 of its private coding files earlier this year. The company fixed the security weakness and added new rules to better protect how code is built and saved. It also moved more of its computer systems to new data centers to prevent future slowdowns.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "GitHub emphasized its investigative findings and infrastructure improvements, whereas independent cybersecurity outlets focused on the sheer number of compromised internal repositories and unresolved workflow vulnerabilities."
-  }
- ],
+ "headline": "GitHub Details Infrastructure Migration to Azure Alongside Outage and Security Disclosures",
+ "consensus_summary": "GitHub disclosed progress on migrating its core application traffic and production databases to Microsoft Azure, while reporting details on several service disruptions linked to the transition. The engineering updates explain that configuration errors, internal rate-limiting issues, and a regional cloud database outage briefly degraded GitHub Actions, repository pages, and background workflows. Separately, the platform concluded its review of a security breach involving thousands of internal code repositories, introducing tighter controls to secure public development workflows.",
+ "summary_long": "GitHub released operational updates outlining a major ongoing shift of its global infrastructure onto Microsoft Azure capacity. The platform has migrated most of its core MySQL databases and application traffic to primary Azure regions to improve scaling and isolation capabilities. However, during the transition, misconfigured rate limits, flawed background jobs, and a regional Azure Cosmos DB outage led to multiple performance degradations that delayed or failed GitHub Actions runs and pull request updates. Engineers resolved the issues by adjusting rate limits, provisioning additional node capacity, and adding controls to pause heavy background tasks. In addition to performance reports, GitHub finalized its investigation into a prior security incident that compromised internal repositories, prompting new restrictions on public workflow execution to limit future exploit risks.",
+ "simple_summary": "GitHub is moving most of its website and databases to Microsoft's cloud servers so it can handle more traffic. During the move, some technical bugs caused temporary slowdowns and broken features for people using the site. GitHub fixed those glitches and also tightened security after finishing an investigation into a past hacking incident.",
+ "sources_differ": null,
  "scale": 3.5,
- "permanence": 3.5,
- "composite": 3.5,
+ "permanence": 2.5,
+ "composite": 3.0,
  "pre_score": 4.9,
  "score_flags": [],
  "summary_kind": "llm",
@@ -78,8 +73,8 @@
   {
    "at": "2026-12-10T01:36:41+00:00",
    "scale": 3.5,
-   "permanence": 3.5,
-   "composite": 3.5
+   "permanence": 2.5,
+   "composite": 3.0
   }
  ],
  "event_date": "2026-12-10T01:36:41+00:00"
