@@ -1,26 +1,18 @@
 {
  "id": "9bbd5ea0d202713c",
- "headline": "Texas Grid Operator Audit Rejects Speculative Data Center Connection Requests",
- "consensus_summary": "An audit by the Electric Reliability Council of Texas (ERCOT) revealed that nearly two-thirds of planned large-scale data center projects in the state lack contracted end-use customers. In response to the prevalence of speculative filings, the grid operator disqualified 18 proposed projects and paused connection requests for others, including a planned 400-megawatt facility in Temple, Texas. ERCOT initiated the review to clear phantom applications from its grid queue as it manages projections indicating state electricity demand could double by 2032.",
- "summary_long": "An audit conducted by the Electric Reliability Council of Texas (ERCOT) found that only 143 out of 429 large load data center interconnection applicants have secured confirmed end-use customers. The findings highlight a growing trend of speculative data center filings as developers rush to reserve power capacity for prospective artificial intelligence workloads. To safeguard grid planning, ERCOT disqualified 18 proposed projects from its queue and put others on hold, halting active construction on facilities like the 400-megawatt Stampede data center. The intervention comes as Texas faces projections that its total power demand could double by 2032, primarily driven by computational infrastructure. By auditing the interconnect pipeline, grid managers intend to ensure transmission upgrades are allocated to viable facilities rather than paper projects.",
- "simple_summary": "The organization that manages the Texas power grid checked hundreds of applications for new data centers and discovered that most did not have real customers lined up. To protect the state's electricity supply, the grid operator disqualified 18 speculative projects and paused construction on others. This effort helps ensure that power lines and generators are built for facilities that will actually be used.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the broader economic issue of speculative 'phantom' AI projects, whereas others focus on the immediate construction halts faced by specific data centers."
-  }
- ],
- "scale": 3.5,
- "permanence": 3.0,
- "composite": 3.2,
+ "headline": "Most data centers planned in Texas \u2018have no end-use customer under contract\u2019",
+ "consensus_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "summary_long": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "simple_summary": "The Texas grid operator\u2019s much-anticipated audit of data center projects paints a picture of a speculative buildout that will largely depend on grid-supplied power.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
   "Climate & Energy"
  ],
  "source_count": 3,
@@ -78,9 +70,9 @@
  "score_history": [
   {
    "at": "2026-12-11T14:07:04+00:00",
-   "scale": 3.5,
-   "permanence": 3.0,
-   "composite": 3.2
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-11T14:07:04+00:00"
