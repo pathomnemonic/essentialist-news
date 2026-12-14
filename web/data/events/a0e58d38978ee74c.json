@@ -1,24 +1,19 @@
 {
  "id": "a0e58d38978ee74c",
- "headline": "Germany's SPD begins leadership transition following internal disputes",
- "consensus_summary": "The executive committee of Germany's Social Democratic Party has nominated Manuela Schwesig to lead the party and given her the mandate to propose a co-chair, as the party navigates a leadership transition amid internal factional maneuvering.",
- "summary_long": "The executive committee of Germany's Social Democratic Party has formally nominated Manuela Schwesig to take over the party leadership, granting her the autonomy to select her own co-chair candidate. The leadership search, triggered by internal friction, has sparked debates among various party factions over potential co-leadership pairings, including figures such as former federal minister Hubertus Heil and Leipzig Mayor Burkhard Jung. This transition takes place against a backdrop of wider political pressures and impending regional electoral contests for the governing party.",
- "simple_summary": "The leaders of Germany's Social Democratic Party have chosen Manuela Schwesig to be their new head. She is now looking for a partner to help her run the party while members debate who is best suited for the job.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets focus primarily on the technicalities of the leadership selection process, while others frame the transition as a severe internal power struggle that threatens the stability of the governing coalition."
-  }
- ],
- "scale": 3.0,
- "permanence": 3.0,
- "composite": 3.0,
+ "headline": "Die AfD regiert und die \u00c4ra Schwesig beginnt. Mit Rasmus Buchsteiner",
+ "consensus_summary": "Ein roter Machtkampf auf offener B\u00fchne: Manuela Schwesig greift nach dem SPD-Vorsitz, doch der Platz an ihrer Seite wird zum R\u00e4nkespiel.",
+ "summary_long": "Ein roter Machtkampf auf offener B\u00fchne: Manuela Schwesig greift nach dem SPD-Vorsitz, doch der Platz an ihrer Seite wird zum R\u00e4nkespiel. W\u00e4hrend Lars Klingbeil parteiintern bereits abgeschrieben scheint, bringt sich Hubertus Heil als Favorit in Stellung. Wer \u00fcberlebt das nieders\u00e4chsische Duell um die Parteispitze?",
+ "simple_summary": "Ein roter Machtkampf auf offener B\u00fchne: Manuela Schwesig greift nach dem SPD-Vorsitz, doch der Platz an ihrer Seite wird zum R\u00e4nkespiel.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 6.8,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 8,
  "outlet_count": 8,
@@ -32,9 +27,7 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "Europe"
- ],
+ "regions": [],
  "subtopics": [],
  "single_source": false,
  "early_developing": false,
@@ -50,16 +43,16 @@
  ],
  "links": [
   {
-   "source": "ZDF heute",
-   "url": "https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html",
-   "title": "Suche nach Doppelspitze: Die SPD im Winterblues",
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
+   "title": "SPD-Pr\u00e4sidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
    "tier": 1,
    "kind": "news"
   },
   {
-   "source": "tagesschau",
-   "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-suche-100.html",
-   "title": "SPD-Pr\u00e4sidium: Schwesig darf ihren Co-Chef selbst vorschlagen",
+   "source": "ZDF heute",
+   "url": "https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html",
+   "title": "Suche nach Doppelspitze: Die SPD im Winterblues",
    "tier": 1,
    "kind": "news"
   },
@@ -99,16 +92,16 @@
    "kind": "news"
   },
   {
-   "source": "S\u00fcddeutsche Zeitung",
-   "url": "https://www.sueddeutsche.de/politik/schwesig-heil-spd-jung-lauterbach-parteitag-bovenschulte-vorsitz-doppelspitze-li.3594843",
-   "title": "Suche nach neuer F\u00fchrung: SPD-Vorsitz: Um Manuela Schwesig herum ist alles im Fluss",
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/deutschland/fuehrungswechsel-bei-der-spd-spd-praesidium-will-schwesig-und-gibt-ihr-freie-hand/100277387.html",
+   "title": "F\u00fchrungswechsel bei der SPD: SPD-Pr\u00e4sidium will Schwesig - und gibt ihr freie Hand",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "Handelsblatt",
-   "url": "https://www.handelsblatt.com/politik/deutschland/fuehrungswechsel-bei-der-spd-spd-praesidium-will-schwesig-und-gibt-ihr-freie-hand/100277387.html",
-   "title": "F\u00fchrungswechsel bei der SPD: SPD-Pr\u00e4sidium will Schwesig - und gibt ihr freie Hand",
+   "source": "S\u00fcddeutsche Zeitung",
+   "url": "https://www.sueddeutsche.de/politik/schwesig-heil-spd-jung-lauterbach-parteitag-bovenschulte-vorsitz-doppelspitze-li.3594843",
+   "title": "Suche nach neuer F\u00fchrung: SPD-Vorsitz: Um Manuela Schwesig herum ist alles im Fluss",
    "tier": 2,
    "kind": "news"
   },
@@ -160,9 +153,9 @@
  "score_history": [
   {
    "at": "2026-12-12T11:59:49+00:00",
-   "scale": 3.0,
-   "permanence": 3.0,
-   "composite": 3.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-12T11:59:49+00:00"
