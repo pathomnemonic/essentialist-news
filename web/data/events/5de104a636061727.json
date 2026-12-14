@@ -1,24 +1,19 @@
 {
  "id": "5de104a636061727",
- "headline": "Data Breach at EVE Online Developer Exposes Player Real-World Identities",
- "consensus_summary": "Video game developer Fenris Creations confirmed that a data breach compromised internal systems for EVE Online and EVE Vanguard, exposing player account details that link in-game characters to real-world identities. The incident occurred after an internal credential was inadvertently exposed, allowing unauthorized access between December 5 and December 9. While passwords and payment data were not compromised, the leaked information includes email addresses, usernames, character names, and in some cases, full names and dates of birth.",
- "summary_long": "Icelandic game developer Fenris Creations, formerly known as CCP Games, suffered a data breach affecting players of its massively multiplayer online game EVE Online and the spin-off EVE Vanguard. The breach was initiated when an internal login credential was exposed on a company website, enabling a threat actor to access player account data over a four-day period in early December before the vulnerability was patched. For affected accounts, the stolen records expose email addresses, usernames, and character names, with certain files containing real names and dates of birth. Because EVE Online relies heavily on covert in-game espionage, secondary characters, and hidden alliances, the revelation that characters can be linked directly to real-world identities poses significant concerns for player privacy and long-standing ingame operations. Fenris has notified data protection authorities in Iceland and the UK, urged users to update credentials and enable two-factor authentication, and launched an internal security review, though the total number of affected players has not been disclosed.",
- "simple_summary": "Hackers gained access to a gaming company's computer system and stole information that connects players' video game characters to their real names and email addresses. The company fixed the security problem a few days later. Passwords and credit card details were not stolen, but players are worried because secret identities are an important part of the game.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Outlets place varying emphasis on whether the exposed data threatens in-game assets or primarily real-world privacy."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "EVE Online data breach exposes players' real-world identities",
+ "consensus_summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
+ "summary_long": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. Fenris Creations, formerly known as CCP Games, is the developer of EVE Online, a massively multiplayer online role-playing game (MMORPG) set in a vast, persistent science fiction universe. The game features a player-driven economy and political landscape, where players form corporations and alliances, wage wars, control territory, and engage in espionage and infiltration of rival organizations.",
+ "simple_summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -33,9 +28,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Cybersecurity"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -79,9 +72,9 @@
  "score_history": [
   {
    "at": "2026-12-12T17:50:56+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-12T17:50:56+00:00"
