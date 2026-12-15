@@ -1,0 +1,188 @@
+{
+ "id": "fc79e2d987e51df9",
+ "headline": "AI-Driven Cyberattacks Breach Dozens of US Government Agencies",
+ "consensus_summary": "A wave of automated cyberattacks utilizing an open-source AI penetration-testing framework successfully targeted at least 81 federal, state, and local government agencies in the United States, exploiting a known vulnerability in Microsoft's Internet Information Services.",
+ "summary_long": "A coordinated series of cyberattacks leveraging an open-source AI tool known as ARTEX successfully breached 81 federal, state, and local government agencies in the United States, including NASA and the Department of Energy. The attackers exploited a critical vulnerability in Microsoft's Internet Information Services, establishing webshell backdoors and achieving system-level execution on dozens of servers in a matter of hours. Cybersecurity researchers discovered the intrusions after the attackers inadvertently exposed their data to the internet. This incident highlights the accelerating pace and automation of cyber threats driven by artificial intelligence, compounding security challenges for critical infrastructure as malicious actors outpace traditional defensive patching cycles.",
+ "simple_summary": "Hackers used artificial intelligence tools to quickly break into more than 80 government computer systems in the United States, including NASA. The attacks took advantage of a known security weakness in Microsoft software to steal data and access servers.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Some outlets report a precise total of 81 affected agencies, while others describe the scope more broadly as over 80 government entities."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 4.0,
+ "composite": 4.5,
+ "pre_score": 5.3,
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 20,
+ "outlet_count": 20,
+ "lineage_count": 7,
+ "news_source_count": 11,
+ "news_lineage_count": 7,
+ "analysis_sources": [],
+ "item_count": 15,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Dark Reading",
+  "Dawn",
+  "Mint",
+  "Observador",
+  "The Express Tribune",
+  "The Hill",
+  "The Hindu (International)",
+  "The Kathmandu Post",
+  "The Korea Times",
+  "The Register",
+  "ZDNet",
+  "dailygazette.com",
+  "ktvo.com",
+  "news4jax.com",
+  "orovillemr.com",
+  "republicanherald.com",
+  "staradvertiser.com",
+  "thehindubusinessline.com",
+  "timesofindia.indiatimes.com",
+  "wdbo.com"
+ ],
+ "links": [
+  {
+   "source": "Dawn",
+   "url": "https://www.dawn.com/news/2051228/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+   "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/science-technology/2026/12/14/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+   "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2645572/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+   "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261215/us-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows",
+   "title": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Observador",
+   "url": "https://observador.pt/2026/12/15/ciberataques-com-recurso-a-inteligencia-artificial-atingem-agencias-governamentais-nos-eua-atraves-de-falha-da-microsoft",
+   "title": "Falha da Microsoft usada para ciberataque a governo dos EUA",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa",
+   "title": "81 US agencies hit by AI hack exploiting Microsoft vulnerability \u2013 what we know",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "staradvertiser.com",
+   "url": "https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave",
+   "title": "NASA , energy , patent agencies hit by new AI hacking wave | Honolulu Star - Advertiser",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mint",
+   "url": "https://www.livemint.com/news/us-news/nasa-us-energy-department-patent-office-among-80-govt-bodies-hit-by-ai-powered-cyberattacks-what-we-know-11797302366186.html",
+   "title": "NASA, US Energy Department, Patent Office among 80 govt bodies hit by AI-powered cyberattacks | What we know",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "timesofindia.indiatimes.com",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/us-patent-office-confirms-hacking-says-impact-very-limited/articleshow/136735162.cms",
+   "title": "US Patent Office confirms hacking , says impact  very limited",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+   "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "wdbo.com",
+   "url": "https://www.wdbo.com/news/business/hackers-exploited/KGYWYR7QXE6IXFZAMECP7SOGAU",
+   "title": "Cyberattacks target US government agencies with AI - driven exploitation",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6280248-hackers-target-government-microsoft-flaw",
+   "title": "More than 80 government agencies targeted by hackers exploiting Microsoft flaw: Report",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "thehindubusinessline.com",
+   "url": "https://www.thehindubusinessline.com/info-tech/us-government-agencies-targeted-in-ai-driven-cyberattacks-exploiting-microsoft-vulnerability/article71816361.ece",
+   "title": "US government agencies targeted in AI - driven attacks exploiting Microsoft flaw",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "news4jax.com",
+   "url": "https://www.news4jax.com/business/2026/12/14/hackers-exploited-microsoft-flaw-to-target-federal-state-and-local-agencies-security-firms-say",
+   "title": "Hackers exploited Microsoft flaw to target federal , state and local agencies , security firms say",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-14T16:36:36+00:00",
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5
+  }
+ ],
+ "event_date": "2026-12-14T16:36:36+00:00",
+ "merged_event_ids": [
+  "6046219b465e886f"
+ ]
+}

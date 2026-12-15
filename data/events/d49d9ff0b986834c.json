@@ -1,0 +1,87 @@
+{
+ "id": "d49d9ff0b986834c",
+ "headline": "Microsoft issues emergency patches for Windows 11 and server software",
+ "consensus_summary": "Microsoft has released out-of-band emergency updates to resolve critical bugs introduced by its December 2026 security patches, specifically addressing Bluetooth hands-free calling failures and system startup crashes. Simultaneously, the company has issued final reminders regarding the upcoming end-of-support for Windows Server 2016 and Windows 10 LTSC 2021, while reporting a record-high volume of vulnerabilities addressed in its latest monthly security cycle.",
+ "summary_long": "Microsoft has deployed emergency out-of-band updates to rectify technical regressions caused by the December 2026 Patch Tuesday cycle. These fixes address a Bluetooth Hands-Free Profile bug that disabled calling features for many Windows 11 users, as well as startup failures affecting devices that installed specific recent hotpatches. These technical issues occurred alongside a massive security release that patched over 1,500 vulnerabilities, including one actively exploited flaw in Outlook on the web. Furthermore, Microsoft is finalizing the sunsetting of Windows Server 2016 and Windows 10 LTSC 2021, which will cease receiving standard security updates next month. While paid extended support options remain available for these legacy systems, the company is actively pushing administrators to migrate to newer versions to avoid security risks.",
+ "simple_summary": "Microsoft released emergency software updates to fix problems that broke Bluetooth calling and caused computers to crash. These issues were caused by a recent security update. The company also reminded businesses that older versions of Windows will stop receiving free security help next month.",
+ "sources_differ": null,
+ "scale": 3.0,
+ "permanence": 2.0,
+ "composite": 2.5,
+ "pre_score": 5.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 5,
+ "news_source_count": 3,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Computerworld",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues",
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month",
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/software/2026/12/14/windows-server-2016-win-10-ltsc-2021-reach-end-of-support-next-month-says-microsoft/5316490",
+   "title": "Windows Server 2016, Win 10 LTSC 2021 reach end of support next month, says Microsoft",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4260390/december-2026-patch-tuesday-1513-cves-1-exploited-1-on-cisas-list.html",
+   "title": "December 2026 Patch Tuesday: 1,513 CVEs, 1 exploited, 1 on CISA\u2019s list",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-14T08:44:29+00:00",
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5
+  }
+ ],
+ "event_date": "2026-12-14T08:44:29+00:00"
+}
