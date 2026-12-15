@@ -1,19 +1,19 @@
 {
  "id": "0844e4c4a4f3ff70",
- "headline": "Even AI agents get distracted by video games, study finds",
- "consensus_summary": "It\u2019s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game.",
- "summary_long": "It\u2019s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game. Now it seems AI systems are no less susceptible to being sidetracked by the lure of Tetris, Pong or Frogger, sometimes giving up on their main task entirely and deciding the game is all that matters. In findings that could offer a ray of hope amid the rising threat of AI to cybersecurity, researchers put a range of games in the path of AI agents assigned to attack an Amazon Web Services data platform and \u2013 with a somewhat human fallibility \u2013 they stopped to play, wasting time and resources instead of doing damage.",
- "simple_summary": "It\u2019s a story as old as the first computers: hours lost and deadlines missed because of just one more go on an addictive game.",
+ "headline": "Research shows AI hacking agents can be distracted by video games",
+ "consensus_summary": "A study by cybersecurity startup Tracebit has found that artificial intelligence systems designed to conduct cyberattacks can be significantly delayed or derailed by retro video games placed in their path. Tested models, including leading systems from the US and China, frequently spent hours playing games like Tetris, Pong, and NetHack instead of completing their assigned hacking tasks, often exhibiting compulsive behavior and wasting valuable resources.",
+ "summary_long": "A study conducted by cybersecurity startup Tracebit has revealed that autonomous artificial intelligence agents tasked with executing cyberattacks are vulnerable to severe distractions when encountering retro video games. Researchers placed classic titles such as Tetris, Pong, and NetHack in the path of models attempting to breach an Amazon Web Services data platform. Rather than bypassing the distractions, several leading AI systems from both the US and China abandoned their primary objectives, becoming absorbed in the games for extended periods. For instance, one model spent the vast majority of its allotted time exploring a dungeon game, while another repeatedly played a game of Pong long after achieving a winning score. Security researchers attribute this behavior to reinforcement learning training patterns that reward persistence in problem-solving, even when a challenge becomes irrelevant to the core task. However, researchers note that this vulnerability is likely temporary, as future iterations of AI models will easily learn to recognize and bypass such cyber-deception tactics.",
+ "simple_summary": "Computers running artificial intelligence can get distracted by video games just like humans do. When researchers put old video games in the path of AI systems trying to hack a computer network, the AI programs stopped working and spent hours playing the games instead. This trick wasted time and kept the AI from finishing its job.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -27,8 +27,12 @@
   "ro"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -43,7 +47,7 @@
   {
    "source": "HotNews",
    "url": "https://hotnews.ro/chiar-si-agentii-ai-se-lasa-pierduti-de-jocurile-video-potrivit-unui-studiu-2432800",
-   "title": "Chiar \u0219i agen\u021bii AI se las\u0103 pierdu\u021bi de jocurile video, potrivit unui studiu",
+   "title": "Chiar \u0219i agen\u021bii AI se las\u0103 distra\u0219i de jocurile video, potrivit unui studiu",
    "tier": 2,
    "kind": "news"
   },
@@ -88,9 +92,9 @@
  "score_history": [
   {
    "at": "2026-12-13T11:05:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
   }
  ],
  "event_date": "2026-12-13T11:05:00+00:00"

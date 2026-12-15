@@ -1,0 +1,145 @@
+{
+ "id": "b024d7d09f5c6815",
+ "headline": "Microsoft Cloud Outage Causes Global Disruptions and Airline Cancellations",
+ "consensus_summary": "A software failure in Microsoft's Azure cloud computing platform caused widespread service disruptions across Europe and India, resulting in hundreds of flight cancellations for IndiGo and impacting other major cloud-dependent platforms.",
+ "summary_long": "A software fault within Microsoft's Azure cloud computing platform triggered an 11-hour service disruption that impacted major enterprise tools and consumer applications globally. The technical failure, which Microsoft confirmed was not the result of a cyberattack, forced India's largest airline, IndiGo, to cancel more than 280 flights and stranded passengers across multiple airports during the busy holiday travel season. The incident also temporarily affected Microsoft 365 productivity suites in Europe and caused brief disruptions to Meta's platform services. While services were restored by Monday afternoon, the outage exposed ongoing vulnerabilities in enterprise cloud redundancy and incident response mechanisms.",
+ "simple_summary": "A computer problem at Microsoft made many online services stop working for several hours. This caused a big airline in India to cancel hundreds of flights and left many travelers stuck at airports. Microsoft fixed the problem later that day and said it was an accident, not a computer attack.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Outlets report varying figures for IndiGo cancellations, ranging from 250 to nearly 300 flights."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 5.9,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 12,
+ "outlet_count": 12,
+ "lineage_count": 11,
+ "news_source_count": 12,
+ "news_lineage_count": 11,
+ "analysis_sources": [],
+ "item_count": 11,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "Asia",
+  "Europe"
+ ],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Ars Technica",
+  "BBC Asia",
+  "Computerworld",
+  "InfoQ",
+  "InfoWorld",
+  "NYT World",
+  "Network World",
+  "TechCrunch",
+  "The Guardian Technology",
+  "The Hindu (International)",
+  "The Register",
+  "Washington Post World"
+ ],
+ "links": [
+  {
+   "source": "Ars Technica",
+   "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage",
+   "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Washington Post World",
+   "url": "https://www.washingtonpost.com/business/2026/12/14/microsoft-outage-affects-flights-india",
+   "title": "Microsoft outage sparks hundreds of flight cancellations",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+   "title": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Asia",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+   "title": "India's biggest airline cancels more than 200 flights after Microsoft outage",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Hindu (International)",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
+   "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Hindu (International)",
+   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-restores-services-after-azure-outage-that-grounded-over-250-indigo-flights/article71813079.ece",
+   "title": "Microsoft restores services after Azure outage that grounded over 250 IndiGo flights",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Technology",
+   "url": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+   "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267",
+   "title": "Microsoft's latest outage is mostly over",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4260337/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short.html",
+   "title": "Azure outage hits MongoDB, Snowflake, and others as cloud redundancy falls short",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams",
+   "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/microsoft-outage-resilience",
+   "title": "Microsoft 365 Outage Exposes Weaknesses in Cloud Resilience and Incident Response",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-13T22:22:10+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-13T22:22:10+00:00"
+}

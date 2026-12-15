@@ -1,28 +1,19 @@
 {
  "id": "5ce373d2b69520b5",
- "headline": "Massive Explosions at Serbian Defense Plant Kill at Least 14 and Displace Thousands",
- "consensus_summary": "A series of catastrophic explosions at a military explosives factory in Baric, southwest of Belgrade, resulted in at least 14 deaths, over 1,700 injuries, and widespread destruction to more than 2,000 surrounding buildings. The disaster prompted three days of national mourning in Serbia, emergency assistance offers from the United Nations, and ongoing investigations by prosecutors to determine whether the blasts were accidental or caused by sabotage.",
- "summary_long": "A catastrophic series of blasts leveled a military explosives factory in the town of Baric, located southwest of Belgrade, killing at least 14 people and injuring over 1,700. The explosions caused severe structural damage to more than 2,000 surrounding homes and buildings, leaving thousands displaced and forcing emergency crews to navigate sporadic secondary detonations and hazardous conditions. In response to the disaster, the Serbian government declared three days of national mourning, while international bodies including the United Nations offered emergency assistance and urged a thorough investigation. Serbian prosecutors and defense officials have launched a criminal inquiry into the cause of the disaster, explicitly stating that sabotage and potential state-sponsored involvement are being evaluated alongside accidental possibilities.",
- "simple_summary": "A huge explosion at a military factory near Belgrade in Serbia has killed at least 14 people and hurt more than 1,700 others. The blast also damaged or destroyed thousands of nearby homes, leaving many people without a place to live. Officials are investigating what caused the disaster.",
- "sources_differ": [
-  {
-   "type": "fact",
-   "text": "Outlets report varying early figures for the total number of injured, ranging from hundreds to over 1,700 people."
-  },
-  {
-   "type": "interpretation",
-   "text": "While local prosecutors investigate potential accidental causes, European officials have urged probes into possible state-sponsored sabotage or terrorism."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Deadly Blast Levels Serbian Defense Facility",
+ "consensus_summary": "A blast ripped through an explosives factory southwest of Belgrade, officials said, with at least one firefighter killed and hundreds of people injured.",
+ "summary_long": "A blast ripped through an explosives factory southwest of Belgrade, officials said, with at least one firefighter killed and hundreds of people injured.",
+ "simple_summary": "A blast ripped through an explosives factory southwest of Belgrade, officials said, with at least one firefighter killed and hundreds of people injured.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 7.0,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 12,
  "outlet_count": 12,
@@ -55,6 +46,13 @@
  ],
  "links": [
   {
+   "source": "Radio Free Europe/Radio Liberty",
+   "url": "https://www.rferl.org/a/serbia-defense-factory-explosion-fire/33918422.html",
+   "title": "Deadly Blast Levels Serbian Defense Facility",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
    "source": "IRNA (English)",
    "url": "https://en.irna.ir/news/86349872/Iran-expresses-sympathy-with-Serbia-over-deadly-explosion",
    "title": "Iran expresses sympathy with Serbia over deadly explosion",
@@ -65,13 +63,6 @@
    "source": "Mehr News",
    "url": "https://en.mehrnews.com/news/250130/Ghalibaf-sympathizes-with-Serbia-after-deadly-factory-blast",
    "title": "Ghalibaf sympathizes with Serbia after deadly factory blast",
-   "tier": 1,
-   "kind": "news"
-  },
-  {
-   "source": "Radio Free Europe/Radio Liberty",
-   "url": "https://www.rferl.org/a/serbia-defense-factory-explosion-fire/33918422.html",
-   "title": "Deadly Blast Levels Serbian Defense Facility",
    "tier": 1,
    "kind": "news"
   },
@@ -193,9 +184,9 @@
  "score_history": [
   {
    "at": "2026-12-12T10:53:37+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-12T10:53:37+00:00"
