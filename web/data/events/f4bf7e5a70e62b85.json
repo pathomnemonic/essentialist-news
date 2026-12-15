@@ -1,21 +1,25 @@
 {
  "id": "f4bf7e5a70e62b85",
- "headline": "India's biggest airline cancels more than 200 flights after Microsoft outage",
- "consensus_summary": "- Published More than 280 flights operated by India's largest airline IndiGo have been cancelled after an outage affected Microsoft's cloud computing platform, Azure.",
- "summary_long": "- Published More than 280 flights operated by India's largest airline IndiGo have been cancelled after an outage affected Microsoft's cloud computing platform, Azure. Passengers across India have been affected with those in capital Delhi and financial hub Mumbai being the worst hit. The disruption comes during the busy year-end holiday season which sees high traffic.",
- "simple_summary": "- Published More than 280 flights operated by India's largest airline IndiGo have been cancelled after an outage affected Microsoft's cloud computing platform, Azure.",
- "sources_differ": null,
- "scale": 3.5,
- "permanence": 3.5,
- "composite": 3.5,
- "pre_score": 6.2,
- "score_flags": [
-  "plateau_reranked"
+ "headline": "Microsoft cloud outage grounds hundreds of flights and disrupts digital services globally",
+ "consensus_summary": "A software fault in Microsoft's Azure cloud computing platform caused a significant global outage that disrupted business operations, web services, and regional airline schedules. In India, the disruption forced the country's largest carrier, IndiGo, to cancel more than 280 flights, stranding passengers during a busy travel period before systems were restored later in the day.",
+ "summary_long": "A software fault within Microsoft's Azure cloud computing platform triggered a widespread service disruption that affected businesses, enterprise applications, and regional transport networks globally. The technical failure, which Microsoft confirmed was not the result of a cyberattack, knocked out key cloud services and led to secondary outages affecting platforms such as MongoDB, Snowflake, and various Meta tools. The most visible impact occurred in India, where the country's dominant domestic carrier, IndiGo, was forced to cancel over 280 flights after its automated reservation and scheduling systems failed. Airports in Delhi, Mumbai, and other major hubs experienced severe congestion and passenger delays before normal operations resumed later in the day. Industry analysts noted that the incident highlighted vulnerabilities in enterprise cloud redundancy, as software dependencies across multiple regions exposed limits in how modern digital infrastructure handles regional failures.",
+ "simple_summary": "A computer error in Microsoft's cloud system caused problems for websites and businesses around the world. In India, the country's biggest airline had to cancel over 280 flights because its ticket and booking systems stopped working. The company fixed the issue later in the day, but many travelers were left waiting at airports.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the localized impact on Indian aviation, while others focus broadly on enterprise cloud resilience and multi-region software failures."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 5.0,
+ "permanence": 2.5,
+ "composite": 3.8,
+ "pre_score": 6.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Macroeconomics"
  ],
  "source_count": 13,
  "outlet_count": 13,
@@ -148,14 +152,8 @@
   {
    "at": "2026-12-13T22:22:10+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
-  },
-  {
-   "at": "2026-12-15T21:50:56.306373+00:00",
-   "scale": 3.5,
-   "permanence": 3.5,
-   "composite": 3.5
+   "permanence": 2.5,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-12-13T22:22:10+00:00"
