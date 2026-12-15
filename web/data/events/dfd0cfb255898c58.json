@@ -1,19 +1,25 @@
 {
  "id": "dfd0cfb255898c58",
- "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
- "consensus_summary": "Despite a decline in oil prices and expectations that they have further to fall, respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring.",
- "summary_long": "Despite a decline in oil prices and expectations that they have further to fall, respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring. The reason: Most of the 29 respondents, who include fund managers, analysts and economists, are convinced that the inflation problem facing Kevin Warsh and his Fed colleagues is broader than just energy. \"This is the time for Chair Warsh to show he is serious about inflation,\" said Joel Naroff, president of Naroff Economics.",
- "simple_summary": "Despite a decline in oil prices and expectations that they have further to fall, respondents to the CNBC Fed Survey still see the Federal Reserve hiking at the December meeting and once more by the spring.",
- "sources_differ": null,
+ "headline": "Federal Reserve raises interest rates amid persistent inflation and political pressure",
+ "consensus_summary": "The U.S. Federal Reserve raised its benchmark interest rate by a quarter percentage point and signaled expectations for additional hikes, pushing forward with efforts to curb inflation despite resistance from the White House.",
+ "summary_long": "The U.S. Federal Reserve voted to raise its target interest rate by a quarter percentage point to a range of 4% to 4.25%, marking the second rate increase of the year. Central bank officials pointed to broad, persistent inflationary pressures extending beyond energy costs to justify the move, and indicated that most leaders anticipate at least two more rate hikes in the coming year. The decision proceeded in defiance of public demands from President Trump for lower borrowing costs. Financial analysts surveyed ahead of the meeting noted that while energy prices are expected to decline, core inflation remains a primary concern for policymakers attempting to cool economic growth without triggering a recession.",
+ "simple_summary": "The group that controls money in the United States raised interest rates to try to slow down rising prices. They did this even though the President wanted them to lower rates instead. Officials say they might need to raise rates even more next year.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the political friction between the central bank and the White House, while others focus primarily on economic survey data regarding inflation persistence."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.9,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Macroeconomics",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -28,7 +34,8 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Fossil Fuels"
+  "Central Banks",
+  "Inflation"
  ],
  "single_source": false,
  "early_developing": false,
@@ -41,6 +48,13 @@
  "links": [
   {
    "source": "CNBC Economy",
+   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Economy",
    "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
    "title": "Peterson: Why this could be the last boring Fed meeting",
    "tier": 2,
@@ -50,13 +64,6 @@
    "source": "CNBC Economy",
    "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
    "title": "Here is what changed in the new Fed statement",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "CNBC Economy",
-   "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-   "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
    "tier": 2,
    "kind": "news"
   },

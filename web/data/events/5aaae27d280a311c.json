@@ -14,20 +14,22 @@
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 6.8,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 11,
- "outlet_count": 11,
+ "source_count": 12,
+ "outlet_count": 12,
  "lineage_count": 15,
  "news_source_count": 11,
  "news_lineage_count": 15,
  "analysis_sources": [],
- "item_count": 15,
+ "item_count": 21,
  "languages": [
   "en",
   "es"
@@ -43,6 +45,7 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "ABC Color",
   "BBC Mundo",
   "Deutsche Welle",
   "El Comercio (Ecuador)",
@@ -127,6 +130,34 @@
    "kind": "news"
   },
   {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/15/de-la-espriella-urge-a-diplomaticos-cubanos-a-salir-de-colombia-antes-de-las-18-hora-local",
+   "title": "De la Espriella urge a diplom\u00e1ticos cubanos a salir de Colombia antes de las 18 hora local",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/de-la-espriella-urge-a-diplomaticos-de-cuba-a-salir-de-colombia-antes-de-las-6-de-la-tarde-mi-gobierno-no-se-deja-amenazar-de-nadie",
+   "title": "De la Espriella urge a diplom\u00e1ticos de Cuba a salir de Colombia antes de las 6 de la tarde; \"mi gobierno no se deja amenazar de nadie\"",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2026/12/15/abelardo-de-la-espriella-lanzo-ultimatum-a-embajador-de-cuba-para-que-salga-de-colombia-antes-de-lo-previsto-mi-gobierno-no-se-deja-amenazar-de-nadie",
+   "title": "Abelardo de la Espriella lanz\u00f3 ultim\u00e1tum a embajador de Cuba para que salga de Colombia antes de lo previsto: \u201cMi gobierno no se deja amenazar de nadie\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-respondio-al-embajador-de-cuba-y-le-dio-plazo-para-abandonar-colombia-mi-gobierno-no-se-deja-amenazar-por-nadie-3609459",
+   "title": "Presidente Abelardo De La Espriella respondi\u00f3 al embajador de Cuba y le dio plazo para abandonar Colombia: 'Mi gobierno no se deja amenazar por nadie'",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Semana",
    "url": "https://www.semana.com/politica/articulo/abelardo-de-la-espriella-en-alocucion-anuncio-que-rompio-relaciones-diplomaticas-con-cuba-y-nicaragua/202644",
    "title": "Abelardo De La Espriella en alocuci\u00f3n anunci\u00f3 que rompi\u00f3 relaciones diplom\u00e1ticas con Cuba y Nicaragua",
@@ -160,6 +191,13 @@
    "title": "Mar\u00eda Fernanda Cabal reaccion\u00f3 a decisi\u00f3n del presidente De La Espriella tras romper relaciones con Cuba y Nicaragua",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/politica/articulo/de-la-espriella-respondio-al-patria-o-muerte-de-embajador-de-cuba-tiene-hasta-las-6-de-la-tarde-para-abandonar-colombia/202619",
+   "title": "De La Espriella respondi\u00f3 al \u201cpatria o muerte\u201d del embajador de Cuba: \u201cTiene hasta las 6 de la tarde para abandonar Colombia\u201d",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.thehindu.com/news/international/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-president/article71816367.ece",
@@ -172,5 +210,8 @@
    "composite": 5.0
   }
  ],
- "event_date": "2026-12-15T01:04:44+00:00"
+ "event_date": "2026-12-15T01:04:44+00:00",
+ "merged_event_ids": [
+  "ac26330e3c233414"
+ ]
 }

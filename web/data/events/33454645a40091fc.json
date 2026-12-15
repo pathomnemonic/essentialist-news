@@ -15,7 +15,8 @@
  "composite": 4.0,
  "pre_score": 5.5,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "median_of_2_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -23,15 +24,15 @@
   "Policy & Law",
   "Geopolitics"
  ],
- "source_count": 6,
- "outlet_count": 6,
+ "source_count": 12,
+ "outlet_count": 12,
  "lineage_count": 7,
  "news_source_count": 5,
  "news_lineage_count": 6,
  "analysis_sources": [
   "The Korea Times"
  ],
- "item_count": 7,
+ "item_count": 13,
  "languages": [
   "en"
  ],
@@ -47,8 +48,14 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "20minutos",
   "Deutsche Welle",
+  "Deutsche Welle (Espa\u00f1ol)",
+  "El Comercio (Per\u00fa)",
+  "El Pa\u00eds",
+  "El Universal",
   "France 24",
+  "La Vanguardia",
   "Politico Europe",
   "RT\u00c9 News",
   "The Guardian World",
@@ -103,6 +110,48 @@
    "title": "Where does the AfD go next?",
    "tier": 2,
    "kind": "analysis"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/internacional/20261215/11709020/gobierno-afd-remigracion-sajonia-anhalt-siegmund-alemania-ultraderecha.html",
+   "title": "El Gobierno de la AfD en Sajonia-Anhalt arranca sus planes para la \u201cremigraci\u00f3n\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/gobierno-ultraderechista-en-sajonia-anhalt-anuncia-oficina-para-la-remigracion-promete-una-deportacion-masiva-desde-el-primer-minuto",
+   "title": "Gobierno ultraderechista en Sajonia-Anhalt anuncia oficina para la remigraci\u00f3n; promete una deportaci\u00f3n masiva \"desde el primer minuto\"",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigraci\u00f3n-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Alemania: AfD anuncia oficina de \"remigraci\u00f3n\" en Sajonia-Anhalt",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
+   "title": "La extrema derecha alemana crear\u00e1 una oficina para la remigraci\u00f3n en Sajonia-Anhalt",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/europa/la-extrema-derecha-alemana-lanza-su-ofensiva-a-favor-de-la-remigracion-en-sajonia-anhalt-ultimas-noticia",
+   "title": "La extrema derecha alemana lanza su ofensiva a favor de la \u201cremigraci\u00f3n\u201d en Sajonia-Anhalt",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/internacional/primer-gobierno-afd-alemania-exhibe-su-hoja-ruta-oficina-remigracion-deportaciones-aulas-divididas_7073774_0.html",
+   "title": "El primer Gobierno de AfD exhibe su hoja de ruta: aulas divididas, una oficina de remigraci\u00f3n y deportaciones",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.rte.ie/news/2026/1215/1602973-germany-afd",
@@ -115,5 +164,8 @@
    "composite": 4.0
   }
  ],
- "event_date": "2026-12-15T09:11:00+00:00"
+ "event_date": "2026-12-15T09:11:00+00:00",
+ "merged_event_ids": [
+  "ed0e6e1658e199b4"
+ ]
 }
