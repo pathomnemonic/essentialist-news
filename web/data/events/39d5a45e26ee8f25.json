@@ -1,0 +1,82 @@
+{
+ "id": "39d5a45e26ee8f25",
+ "headline": "Cloudflare optimizes DNS infrastructure as major providers exit Belgian market",
+ "consensus_summary": "Cloudflare has implemented a new targeted DNS build system that significantly reduces memory usage and latency, while simultaneously joining Cisco in withdrawing DNS services from Belgium due to local court-ordered website blocking requirements.",
+ "summary_long": "Cloudflare has deployed a new 'Zone Builder' architecture that allows for targeted updates to DNS settings rather than requiring full zone rebuilds. By identifying specific metadata changes and utilizing a unified scheduler, the company reduced peak memory consumption by 85% and significantly lowered latency for DNS updates. Concurrently, Cloudflare and Cisco have announced the cessation of their DNS services in Belgium. This decision follows a Belgian court ruling that mandated the blocking of copyright-infringing websites, a requirement both companies have opted to avoid by exiting the market entirely rather than complying with the censorship order. The technical improvements at Cloudflare represent a shift toward more efficient, granular infrastructure management, while the Belgian exit highlights the growing tension between global internet service providers and national regulatory mandates regarding content filtering.",
+ "simple_summary": "Cloudflare updated its systems to make internet address updates faster and more efficient. At the same time, both Cloudflare and Cisco decided to stop offering their services in Belgium. They left because a local court ordered them to block access to certain websites, which the companies refused to do.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Technical outlets focus on the memory efficiency gains of the new DNS architecture, while general network news emphasizes the geopolitical implications of the Belgian market exit."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 3,
+ "news_source_count": 4,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Courts"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Computerworld",
+  "Golem.de",
+  "InfoQ",
+  "Network World"
+ ],
+ "links": [
+  {
+   "source": "InfoQ",
+   "url": "https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds",
+   "title": "Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4260724/cisco-and-cloudflares-exit-from-belgium-exposes-the-fragility-of-dns-dependencies.html",
+   "title": "Cisco and Cloudflare\u2019s exit from Belgium exposes the fragility of DNS dependencies",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/dns-sperren-auch-cisco-zieht-opendns-lieber-aus-belgien-ab-2612-216377.html",
+   "title": "DNS-Sperren: Auch Cisco zieht OpenDNS lieber aus Belgien ab",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-14T20:53:00+00:00",
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
+  }
+ ],
+ "event_date": "2026-12-14T20:53:00+00:00"
+}
