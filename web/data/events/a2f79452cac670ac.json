@@ -1,19 +1,25 @@
 {
  "id": "a2f79452cac670ac",
- "headline": "US space, energy and patent agencies hit by new AI hacking wave, data shows",
- "consensus_summary": "Hack took advantage of a recently revealed vulnerability in Microsoft's Internet Information Services software A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in \u200cMicrosoft software, according to data reviewed by Reuters.",
- "summary_long": "Hack took advantage of a recently revealed vulnerability in Microsoft's Internet Information Services software A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in \u200cMicrosoft software, according to data reviewed by Reuters. Reuters could not immediately ascertain the severity of the intrusions, whose victims are reported here for the first time. The hack took advantage of a recently revealed vulnerability in Microsoft's widely used Internet Information Services software, or IIS, which runs websites and other online services.",
- "simple_summary": "Hack took advantage of a recently revealed vulnerability in Microsoft's Internet Information Services software A fresh wave of AI-powered hacks has hit the US space agency NASA, the Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, following the disclosure of a weakness in \u200cMicrosoft software, according to data reviewed by Reuters.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "AI-Driven Cyberattacks Target Dozens of US Government Agencies",
+ "consensus_summary": "Hackers leveraging open-source artificial intelligence tools exploited a newly disclosed vulnerability in Microsoft's Internet Information Services software to compromise roughly 80 federal, state, and local government agencies in the United States, including NASA, the Department of Energy, and the Patent Office. Security researchers discovered the intrusions after the attackers inadvertently exposed their operational data and logs online. The campaign highlighted how automated tools can dramatically accelerate the speed and scale of cyberattacks against widely deployed software.",
+ "summary_long": "Hackers employing artificial intelligence tools successfully compromised approximately 80 federal, state, and local government agencies across the United States, including high-profile targets such as NASA, the Department of Energy, and the Patent Office. The cyberattacks exploited a recently disclosed vulnerability in Microsoft's Internet Information Services software, a platform widely used to run websites and online services. Cybersecurity firms discovered the breadth of the campaign after the intruders accidentally exposed their own operational logs and data to the open internet. Security experts noted that the integration of automated AI frameworks allowed the attackers to operate up to one hundred times faster than traditional methods, raising serious concerns regarding the vulnerability of critical digital infrastructure to automated exploitation at scale. While affected agencies stated that the immediate impact was contained and active remediation measures were deployed, the incident underscores mounting vulnerabilities as threat actors increasingly harness automation.",
+ "simple_summary": "Hackers used artificial intelligence tools to break into computer systems at about 80 government offices in the United States, including NASA and the Department of Energy. They did this by taking advantage of a known security weakness in a popular Microsoft software program. Security experts found out about the attacks because the hackers accidentally left their work logs open on the internet.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the specific government agencies affected, while others focus primarily on the broader implications of AI accelerating cyberattacks."
+  }
+ ],
+ "scale": 4.5,
+ "permanence": 3.0,
+ "composite": 3.8,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -26,8 +32,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -87,9 +97,9 @@
  "score_history": [
   {
    "at": "2026-12-14T12:40:50+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 4.5,
+   "permanence": 3.0,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-12-14T12:40:50+00:00"

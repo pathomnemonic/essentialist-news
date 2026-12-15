@@ -1,19 +1,27 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "Section 232 explained: Is the US solar sector ready?",
- "consensus_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "summary_long": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "simple_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "United States Imposes New Import Tariffs and Price Floors on Solar Components",
+ "consensus_summary": "The United States has enacted sweeping trade measures under Section 232, establishing the country's first baseline price floors for imported polysilicon and related solar materials alongside a 15% tariff on most solar imports. The policy aims to protect and expand domestic manufacturing by making foreign supply chains more expensive. The rules directly alter project economics for solar developers across the U.S. energy sector.",
+ "summary_long": "A new trade regime under Section 232 has officially taken effect in the United States, placing structural import price controls and additional duties on solar components. The rules set minimum import prices for foreign polysilicon\u2014a critical raw material in solar panels\u2014and impose a supplemental 15% tariff on most foreign-made panels and precursor materials. Designed to incentivize domestic manufacturing capacity and curb dependence on foreign supply chains, the policy offers long-term protection for U.S. factory investments. However, project developers face immediate cost increases and supply chain adjustments for utility-scale and commercial installations, balancing trade protectionism against the speed of the national clean energy transition.",
+ "simple_summary": "The U.S. government has started charging new taxes and setting minimum prices on imported solar panel parts. The goal is to encourage companies to build more solar equipment inside the United States. In the short term, this will make installing solar power more expensive for domestic energy projects.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "PV Tech focuses on technical supply chain mechanics and manufacturing readiness, whereas Canary Media emphasizes broad market reactions and immediate cost pressures on project developers."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -26,7 +34,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
   "Renewables"
  ],
@@ -71,9 +81,9 @@
  "score_history": [
   {
    "at": "2026-12-02T10:37:54+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-02T10:37:54+00:00"
