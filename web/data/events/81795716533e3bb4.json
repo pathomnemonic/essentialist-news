@@ -1,18 +1,18 @@
 {
  "id": "81795716533e3bb4",
  "headline": "United States Signs Trade Agreements with Vietnam and India",
- "consensus_summary": "The United States has signed bilateral trade agreements with Vietnam and India aimed at lowering tariffs on American exports and boosting commerce in agriculture, defense, aerospace, and industrial goods. The deals follow extensive tariff pressures and negotiations, including Vietnamese tariff reductions to stave off higher U.S. levies, and an interim framework with India targeting bilateral trade of $500 billion by 2030.",
- "summary_long": "The United States has formally signed trade agreements with both Vietnam and India, marking a significant recalibration of economic relations in South and Southeast Asia. The pacts, finalized during international meetings, involve Vietnam agreeing to sharply cut tariffs on U.S. industrial goods to avoid steep threatened levies, alongside commercial components such as aircraft procurements. Simultaneously, India and the U.S. finalized an interim agreement designed to double bilateral trade volume by the end of the decade. These pacts alter the operating environment for manufacturing supply chains that have increasingly shifted toward South and Southeast Asia over the past decade, though the agreements also attracted scrutiny regarding concurrent real estate developments involving the U.S. leadership in the region.",
- "simple_summary": "The United States has signed new trade agreements with Vietnam and India. These deals will lower taxes on American goods sold in those countries and encourage more business between them. The agreements aim to boost manufacturing, farming, and trade over the coming years.",
+ "consensus_summary": "The United States has signed bilateral trade agreements with Vietnam and India on the sidelines of the G20 summit, aiming to lower tariffs, boost American exports in agriculture, defense, and aerospace, and target expanded bilateral trade volumes.",
+ "summary_long": "The United States and Vietnam have signed a trade agreement designed to eliminate nearly all tariffs on U.S. goods entering Vietnam, following months of trade tensions and threats of steep tariffs by Washington over supply chain concerns and trade imbalances. Concurrently, the U.S. and India finalized an interim trade agreement aimed at doubling bilateral trade to $500 billion by 2030. The agreements include significant commercial commitments, such as multi-billion dollar purchases of Boeing aircraft by Vietnamese carriers. The developments follow intensive lobbying and diplomatic efforts by Vietnamese officials, occurring alongside scrutiny regarding concurrent real estate and business developments.",
+ "simple_summary": "The United States has signed new trade deals with Vietnam and India. These agreements are designed to lower taxes on American goods sold in those countries and increase business between the nations.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the defensive nature of Vietnam's concessions against tariff threats, while others focus on broader regional trade targets."
+   "text": "Some outlets emphasize the geopolitical and tariff pressure context, while others highlight specific commercial deals like Boeing aircraft purchases."
   }
  ],
  "scale": 7.0,
- "permanence": 5.5,
- "composite": 6.2,
+ "permanence": 5.0,
+ "composite": 6.0,
  "pre_score": 5.9,
  "score_flags": [
   "median_of_2_judgments"
@@ -20,8 +20,8 @@
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Macroeconomics",
-  "Geopolitics"
+  "Geopolitics",
+  "Macroeconomics"
  ],
  "source_count": 12,
  "outlet_count": 12,
@@ -39,16 +39,17 @@
   "North America"
  ],
  "subtopics": [
+  "Diplomacy",
   "Trade"
  ],
  "single_source": false,
  "early_developing": false,
  "sources": [
-  "BBC Asia",
   "BBC Business",
-  "CNBC Top News",
   "Daily Maverick",
-  "Mint",
+  "Hindustan Times",
+  "NDTV",
+  "NDTV News",
   "NYT World",
   "Nikkei Asia",
   "The Hill",
@@ -122,23 +123,30 @@
    "kind": "news"
   },
   {
-   "source": "CNBC Top News",
-   "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-   "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+   "source": "The Hindu (International)",
+   "url": "https://www.thehindu.com/news/national/major-step-towards-realising-full-potential-of-india-us-partnership-us-envoy-on-trade-deal-announcement/article71817703.ece",
+   "title": "Major step towards realising full potential of India-U.S. partnership: U.S. envoy on trade deal announcement",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister",
-   "title": "$500bn US trade deal to meet India's 'needs,' not burden it: minister",
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/world-news/india-eu-set-to-sign-the-mother-of-all-trade-pacts-101797361293897.html",
+   "title": "India, EU set to sign \u2018the mother\u2019 of all trade pacts",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "BBC Asia",
-   "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
-   "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+   "source": "NDTV News",
+   "url": "https://www.ndtv.com/world-news/india-eu-trade-deal-how-india-eu-trade-and-technology-council-is-driving-bigger-strategic-partnership-12471371",
+   "title": "How India-EU Trade And Technology Council Is Driving Bigger Strategic Partnership",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/india-us-chart-new-trade-paradigm-101797381930374.html",
+   "title": "India, US chart new trade paradigm",
    "tier": 2,
    "kind": "news"
   },
@@ -157,23 +165,16 @@
    "kind": "news"
   },
   {
-   "source": "Mint",
-   "url": "https://www.livemint.com/news/india/indiaus-trade-deal-which-farm-products-are-protected-and-which-indian-exports-get-better-us-market-access-11797330911355.html",
-   "title": "India-US trade deal: Which dairy, farm products are protected and which Indian exports get better US market access?",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Mint",
-   "url": "https://www.livemint.com/news/world/india-draws-red-lines-on-farm-and-dairy-products-in-us-trade-deal-what-is-protected-and-what-do-indian-farmers-gain-11797355898138.html",
-   "title": "India draws red lines on farm and dairy products in US trade deal: What is protected and what do Indian farmers gain?",
+   "source": "NDTV",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNUtjWXVTOFdqMWhiNU55YUhhZWFpTWVmaHMzRzJsczRJY2xacnBsUW1oN3hRMDdrendabEEzc2dPU1UzTWVHcTNEbm56cFBiajVtWTl0V2NXMVpVd0VnT1RiWmpRWkZUS0Q3Y3EyUzRWTGRwdVQ3enhsNzRyb0xOLTNzaE8xMkdXYTYwZXFTOW45bW1USnNtMnhLV2tBbnpKY0hNTFNoQWc3eGhvVV8wX0dEOHpBdV8wbTQzemNKeEVZZ3d1OXA2ZEhGbmJGcFVfMzRBUXlJUGdDd9IB4gFBVV95cUxPY0hXSElpbkhvSXFnNkdMWGRHR1RHOXRkZ0lhS1JqX2Z6eUVWX2VzRnV0cF9PbDlERlJFRnA4UGtxRjdBNFRuVWxjWEtqZ2xyV284Wkc3YjhJd0NXVE9pZjdYSXJUMGt4dTZFZE5NZmJLQUJrS0RUZkpyNFFrbjBwSFF3SExQUzNiMmNkWUk2T1Z3VFJacVhaYzZlazZHcElyeC1GY0VEODIyRkF6Y082bUhwNThqLXg2THd2UUZicGRpUEFqcWNialBlYjhJbkRBby16bEVsZlloX3NTS3lZMS1B?oc=5",
+   "title": "How India-EU Trade And Technology Council Is Driving Bigger Strategic Partnership",
    "tier": 3,
    "kind": "news"
   },
   {
    "source": "The Hindu",
-   "url": "https://www.thehindu.com/news/national/india-sees-focus-on-tech-energy-in-us-ties-after-concluding-trade-deal-talks/article71820991.ece",
-   "title": "India sees focus on tech, energy in U.S. ties after concluding trade deal talks",
+   "url": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
+   "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
    "tier": 3,
    "kind": "news"
   }
@@ -190,6 +191,6 @@
  ],
  "event_date": "2026-12-14T15:54:59+00:00",
  "merged_event_ids": [
-  "4e788249a81dd06f"
+  "ba90426a474c8089"
  ]
 }
