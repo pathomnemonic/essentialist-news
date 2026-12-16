@@ -1,0 +1,99 @@
+{
+ "id": "49e260e46912b238",
+ "headline": "Microsoft Investigates Widely Reported Installation Failures for December 2026 Windows 11 Update",
+ "consensus_summary": "Microsoft is investigating an installation failure affecting users attempting to install the December 2026 Windows 11 update. The issue, which triggers error code 0x800f081f indicating missing source files, has impacted users across official forums and community platforms who are currently advised to pause system updates while a patch is developed.",
+ "summary_long": "Microsoft has acknowledged and is actively investigating widespread installation failures affecting users attempting to apply the December 2026 Windows 11 update. Affected systems encounter error code 0x800f081f, signaling that the operating system cannot locate required installation source files. While Microsoft initially attributed the problem primarily to systems that had previously installed the October preview release, user forum reports indicate that systems running the standard official release are also failing to update. As no official patch or workaround has yet been released by Microsoft, impacted users are recommended to pause their automated Windows updates until a resolution becomes available.",
+ "simple_summary": "Some people using Windows 11 are having trouble installing the latest December update. Their computers show an error message and stop the update process. Microsoft is looking into the problem, and users are told to wait until a fix is ready.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Microsoft states the installation error is limited to PCs running the October preview, but user forums report it affecting standard release installations as well."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 6,
+ "news_source_count": 4,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Computerworld",
+  "TechRepublic",
+  "The Register",
+  "ZDNet"
+ ],
+ "links": [
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview",
+   "title": "If your latest Windows 11 update failed, here\u2019s why \u2013 and what to do next",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-windows-11-search-vs-powertoys",
+   "title": "Windows 11\u2019s New Search Is Rolling Out \u2014 Do You Still Need PowerToys?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4260390/december-2026-patch-tuesday-1513-cves-1-exploited-1-on-cisas-list.html",
+   "title": "December 2026 Patch Tuesday: 1,513 CVEs, 1 exploited, 1 on CISA\u2019s list",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/microsoft-office-2024-windows-11-pro-bundle",
+   "title": "Own Windows 11 Pro and Microsoft Office 2024 for just $44",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-windows-11-december-2026-security-update-failure",
+   "title": "Windows 11 December Update Won\u2019t Install? Microsoft Is Investigating",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/os-platforms/2026/12/14/users-report-december-windows-11-update-falling-at-the-final-hurdle/5316324",
+   "title": "Users report December Windows 11 update falling at the final hurdle",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/tech/latest-windows-update-fail-error-code-october-preview",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-14T13:04:34+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-14T13:04:34+00:00"
+}

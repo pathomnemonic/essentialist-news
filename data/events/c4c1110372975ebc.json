@@ -1,19 +1,22 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "Section 232 explained: Is the US solar sector ready?",
- "consensus_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "summary_long": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "simple_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
+ "headline": "United States Imposes Section 232 Tariffs and Import Price Floors on Solar Supply Chain",
+ "consensus_summary": "New federal trade protections under Section 232 have gone into effect in the United States, establishing price floors and additional tariffs on imported solar equipment. The rules apply to imported solar panels and key precursors, including polysilicon, in an effort to incentivize domestic clean energy manufacturing. Industry analysts note that while the measure aims to build out local supply chains, it will significantly alter project economics and near-term costs for domestic solar developers reliant on foreign components.",
+ "summary_long": "The United States government has enacted broad Section 232 tariffs targeting foreign-made solar energy equipment, marking a major policy shift for the domestic energy market. The new trade framework establishes price floors for imported polysilicon and related precursor materials while imposing an additional 15% tariff on most imported solar panels. Federal officials designed the regime to shield emerging American solar factories from lower-cost foreign competition and establish an independent supply chain. However, solar developers and industry groups warn that increased material costs will alter project economics and potentially slow deployment timelines in the short term, as domestic production capacity is still scaling up to meet demand.",
+ "simple_summary": "The U.S. government has put new taxes and minimum prices on solar panels and materials brought in from other countries. The goal is to encourage companies to make more solar technology inside the United States. In the short term, this will make building new solar projects more expensive.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 5.5,
+ "permanence": 3.0,
+ "composite": 4.2,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -26,7 +29,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
   "Renewables"
  ],
@@ -71,9 +76,9 @@
  "score_history": [
   {
    "at": "2026-12-02T10:37:54+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.5,
+   "permanence": 3.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-02T10:37:54+00:00"
