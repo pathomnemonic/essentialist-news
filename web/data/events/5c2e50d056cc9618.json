@@ -1,19 +1,26 @@
 {
  "id": "5c2e50d056cc9618",
- "headline": "Rivian\u2019s Point-to-Point autonomy is shockingly close to Tesla FSD",
- "consensus_summary": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use.",
- "summary_long": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use. Today we learned that Point to Point is here now, and it is really good\u2026 The new Point to Point was on a bunch of Rivian R1 and R2s, and after taking a quick ride in a Rivian equipped with the software, I\u2019m impressed. In terms of its overall driving capability, it performed about as well as Tesla\u2019s Full Self-Driving running on Hardware 3 vehicles.",
- "simple_summary": "Rivian has been talking about its autonomy ambitions for years, but at its 2026 Autonomy & AI Day, the company finally showed how those ambitions are translating into something that customers can actually use.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Rivian Unveils Point-to-Point Driver Assistance and Outlines Driverless Vehicle Plans with Uber",
+ "consensus_summary": "Electric vehicle manufacturer Rivian introduced a driver-assistance feature called Point to Point as part of its Autonomy+ system. The software uses an end-to-end neural network trained on camera and radar data to navigate entire driving routes, managing acceleration, steering, and turn maneuvers while keeping the human driver fully responsible for supervision. Rivian plans to begin rolling out the software to early-access program members, with wider deployment expected in mid-2027. The company also presented plans for D2, a purpose-built driverless rideshare vehicle intended to enter service with Uber in 2028.",
+ "summary_long": "During its Autonomy and AI Day, Rivian showcased its next-generation driver-assistance technology, known as Point to Point, alongside longer-term autonomous vehicle initiatives. The software relies on Rivian's proprietary Large Driving Model, which processes continuous data from vehicle sensors to handle urban and highway driving routes from start to finish. Although the system performs complete driving maneuvers, it remains a supervised system requiring driver attention and intervention. Rivian stated that software rollout will begin for select subscribers, followed by a broader release to qualifying vehicles in 2027. To support its driverless ambitions, Rivian also announced a collaboration with Uber to launch a specialized autonomous vehicle called the D2 in 2028, combining camera, radar, and planned lidar hardware.",
+ "simple_summary": "Electric car company Rivian showed off new software that can drive a car along a route while a human watches to make sure it is safe. The feature will start reaching some Rivian drivers soon, with more cars getting it in the coming years. Rivian also announced plans to build fully self-driving taxicabs for Uber by 2028.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets varied in emphasis, with some focusing on direct driving performance comparisons against Tesla's Full Self-Driving system while others highlighted the future rideshare business partnership with Uber."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +34,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +79,9 @@
  "score_history": [
   {
    "at": "2026-12-09T16:48:51+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-09T16:48:51+00:00"
