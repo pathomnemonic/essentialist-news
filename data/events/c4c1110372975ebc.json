@@ -1,20 +1,26 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "Section 232 explained: Is the US solar sector ready?",
- "consensus_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "summary_long": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "simple_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "United States Imposes Sweeping Section 232 Tariffs and Price Floors on Solar Imports",
+ "consensus_summary": "New federal trade protections under Section 232 have taken effect across the United States solar industry, establishing mandatory import price floors for polysilicon and its derivatives alongside additional duties typically reaching 15 percent. The policy aims to spur domestic solar manufacturing by shielding American factories from lower-priced foreign equipment. The move directly reshapes project economics for American clean-energy developers, who face higher near-term capital costs and supply constraints while domestic production lines ramp up.",
+ "summary_long": "The United States has formally implemented trade measures under Section 232 that establish the nation's first statutory price floors on imported polysilicon, solar wafers, cells, and finished panels, accompanied by additional tariffs averaging around 15 percent. Designed to counter persistent global oversupply\u2014principally from Asian producers\u2014and stimulate long-term domestic industrial capacity, the policy forces a structural realignment across the renewable power sector. While domestic panel and cell manufacturers gain substantial price shielding, utility-scale developers and installers anticipate rising procurement expenses and near-term project delays as supply chains adapt. Analysts and industry participants remain divided over whether domestic manufacturing capacity can expand quickly enough to absorb the market demand without substantially slowing the broader pace of American solar deployment.",
+ "simple_summary": "The United States government has started charging new taxes and setting minimum prices on solar energy equipment imported from other countries. The goal is to encourage companies to build solar panels inside the United States instead of buying them from abroad. This will protect local factories, but it will also make building new solar energy projects more expensive in the short term.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets highlight differing outlooks on whether the import barriers will successfully accelerate local factory construction or primarily slow down renewable power installations through higher equipment costs."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 3.0,
+ "composite": 4.2,
  "pre_score": 4.6,
  "score_flags": [
-  "plateau_reranked"
+  "intent_cap"
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Macroeconomics",
   "Climate & Energy"
  ],
  "source_count": 2,
@@ -28,9 +34,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
-  "Renewables"
+  "Renewables",
+  "Trade"
  ],
  "single_source": false,
  "early_developing": false,
@@ -73,15 +82,9 @@
  "score_history": [
   {
    "at": "2026-12-02T10:37:54+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
-  },
-  {
-   "at": "2026-12-16T20:48:45.682253+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.5,
+   "permanence": 3.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-02T10:37:54+00:00"
