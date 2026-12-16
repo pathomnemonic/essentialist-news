@@ -1,19 +1,25 @@
 {
  "id": "b6dba993bd48b635",
- "headline": "How \u2018FSB Centre 16\u2019 has escalated Russian cyber-attacks against the UK",
- "consensus_summary": "It has become one of Russia\u2019s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver.",
- "summary_long": "It has become one of Russia\u2019s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver. In such a \u201chot\u201d conflict, the destruction comes from missiles and drones, leaving populations stressed and demoralised. But in the cooler \u201cgrey zone\u201d conflict that many analysts believe Russia is now waging against the west, it deploys more furtive cyber-attacks that intimidate and spread anxiety even when thwarted.",
- "simple_summary": "It has become one of Russia\u2019s bleakest tactics in its war with Ukraine: knocking out power stations so its enemies shiver.",
- "sources_differ": null,
+ "headline": "UK Formally Blames Russian Intelligence for Summer Cyber-Attack on Energy Infrastructure",
+ "consensus_summary": "The British government has publicly accused Russian security services of orchestrating a cyber-attack against the UK energy sector earlier this year. Officials identified the responsible group as FSB Centre 16, marking the first time London has officially attributed an infrastructure-targeting cyber operation to Moscow, though the incident caused no disruption to actual energy supplies.",
+ "summary_long": "The British government has officially attributed a summer cyber-attack against the UK energy infrastructure to FSB Centre 16, an arm of Russia's Federal Security Service. While the incident did not disrupt energy supplies or cause physical damage, officials stated the operation was designed to test critical defenses and generate public anxiety amidst ongoing hybrid tensions. This formal attribution coincides with broader warnings from intelligence officials regarding an escalation in sub-threshold grey-zone warfare, including recent disruptions affecting political parties, scientific bodies, and digital public services. Independent experts note that while attribution in cyberspace remains complex and often serves diplomatic posturing, the public disclosure reflects growing pressure within Whitehall to adopt a more robust posture against state-backed digital intrusions.",
+ "simple_summary": "The British government says Russian hackers tried to break into the UK's energy system this summer. The attack did not cause any damage or turn off the lights, but officials are speaking out because they are worried about growing digital attacks from foreign countries.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Some analysts view the official public attribution primarily as geopolitical posturing to justify hardening national cyber defenses, rather than a direct response to a major operational disruption."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "AI & Technology"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -38,11 +44,11 @@
   "NYT World",
   "The Guardian Business",
   "The Guardian Energy Industry",
-  "The Guardian Technology"
+  "The Guardian Politics"
  ],
  "links": [
   {
-   "source": "The Guardian Technology",
+   "source": "The Guardian Politics",
    "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
    "title": "How \u2018FSB Centre 16\u2019 has escalated Russian cyber-attacks against the UK",
    "tier": 2,
@@ -97,8 +103,8 @@
   {
    "at": "2026-12-14T07:41:12+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 3.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-14T07:41:12+00:00"

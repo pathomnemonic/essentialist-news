@@ -5,11 +5,13 @@
  "summary_long": "Two major offshore wind energy projects have reached the operational milestone of delivering electricity to their respective national grids. In the United States, the Sunrise Wind farm off the coast of Long Island has begun supplying power to the New York grid, following a federal court ruling that allowed construction to proceed despite previous administrative attempts to halt the project. The facility, which utilizes high-voltage direct current technology to minimize transmission losses, is expected to power approximately 600,000 homes once fully completed in 2027. Simultaneously, the East Anglia THREE offshore wind farm in the UK has commenced power exports, with 85 of its 1.4-gigawatt capacity now online. These developments represent significant additions to regional renewable energy infrastructure, transitioning both projects from the construction phase to active utility service.",
  "simple_summary": "Two large wind farms in the ocean have started sending electricity to homes in New York and the United Kingdom. These projects use giant turbines to turn wind into clean power for the electrical grid. Both wind farms are still finishing construction but are already helping to provide energy to millions of people.",
  "sources_differ": null,
- "scale": 4.0,
+ "scale": 4.5,
  "permanence": 5.0,
- "composite": 4.5,
+ "composite": 4.8,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -75,6 +77,12 @@
    "scale": 4.0,
    "permanence": 5.0,
    "composite": 4.5
+  },
+  {
+   "at": "2026-12-16T20:48:45.682253+00:00",
+   "scale": 4.5,
+   "permanence": 5.0,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-14T22:39:27+00:00"

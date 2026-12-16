@@ -5,11 +5,13 @@
  "summary_long": "Nvidia has released Nemotron 3.5 Decision, an open-weight model optimized for the specific judgment calls required by AI agents, such as determining if a prompt is malicious or selecting the appropriate tool for a task. By focusing on classification rather than text generation, the model provides a faster, more efficient alternative to using large language models for routine decision-making. It operates in two modes\u2014fast and accurate\u2014allowing developers to balance speed against the depth of analysis required for complex inputs. The model is available for fine-tuning and deployment across major cloud platforms and local infrastructure. This release addresses a growing bottleneck in agentic systems, where the overhead of using large models for simple binary or categorical choices increases latency and operational costs. Major enterprise partners have already integrated the model into security and workflow automation, demonstrating significant performance gains over general-purpose reasoning models.",
  "simple_summary": "Nvidia has created a new, smaller AI model that is built to make quick decisions instead of writing long answers. It helps other AI programs decide things like whether a message is safe or which tool to use next. This makes AI agents faster and cheaper to run for businesses.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.5,
+ "permanence": 4.0,
+ "composite": 4.2,
  "pre_score": 4.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -66,6 +68,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-16T20:48:45.682253+00:00",
+   "scale": 4.5,
+   "permanence": 4.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-15T16:00:00+00:00"
