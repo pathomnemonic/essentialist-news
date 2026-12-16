@@ -1,0 +1,78 @@
+{
+ "id": "0b84594d8d2f9d9b",
+ "headline": "Firmware bug causes performance failure in older Micron enterprise SSDs",
+ "consensus_summary": "A firmware defect in several Micron 5X00 series enterprise SSDs causes a severe performance drop to 1 MB/s once the drives reach 65,535 hours of operation. The issue stems from a 16-bit counter that overflows, triggering excessive debug logging that consumes controller resources. Dell has issued guidance for its PowerEdge server customers, providing firmware updates for some models while development continues for others.",
+ "summary_long": "A firmware bug affecting Micron 5100, 5200, 5300, and 5400 series SATA SSDs causes the drives to throttle to near-unusable speeds after 65,535 hours of continuous use. This threshold, equivalent to approximately 7.5 years of operation, causes the drive's internal 16-bit counter to overflow, leading the firmware to generate constant debug logs that overwhelm the controller. Dell has confirmed the issue in its PowerEdge server hardware and is currently providing firmware patches for the 5100 and 5200 models, with fixes for the 5300 and 5400 series still in development. Because these drives are typically used in 24/7 server environments, many units are approaching or have already surpassed this operational limit, necessitating urgent updates to prevent significant system performance degradation.",
+ "simple_summary": "Certain older computer storage drives made by Micron will suddenly slow down to a crawl after running for about seven and a half years. This happens because of a small error in the software that runs the drives, which causes them to get overwhelmed by internal logs. Companies using these drives in their servers must install a software update to fix the problem.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the technical nature of the counter overflow, while others focus on the practical difficulty of obtaining fixes from the manufacturer."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Golem.de",
+  "Tom's Hardware",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Fehlerhafte-Firmware-Aeltere-Micron-SSDs-quittieren-ohne-Update-den-Dienst-11560356.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Fehlerhafte Firmware: \u00c4ltere Micron-SSDs quittieren ohne Update den Dienst",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/firmware-bug-leistung-einiger-micron-ssds-bricht-nach-65-535-betriebsstunden-ein-2612-216447.html",
+   "title": "Firmware-Bug: Leistung einiger Micron-SSDs bricht nach 65.535 Betriebsstunden ein",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+   "title": "Micron 5X00 SSDs throttle to 1 MB/s after 65,535 hours due to a 16-bit counter bug",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.tomshardware.com/pc-components/ssds/micron-5x00-ssds-throttle-to-1-mb-s-after-65-535-hours-due-to-a-16-bit-counter-bug-continuous-debug-logging-clogs-controller-resources",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-14T16:32:00+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-14T16:32:00+00:00"
+}
