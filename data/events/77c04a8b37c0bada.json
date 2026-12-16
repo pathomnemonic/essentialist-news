@@ -1,0 +1,79 @@
+{
+ "id": "77c04a8b37c0bada",
+ "headline": "Automated worm exploits critical Microsoft .NET vulnerability",
+ "consensus_summary": "Security researchers have identified a self-spreading malware strain, dubbed NemesIIS Autohunt, that automates the exploitation of a critical vulnerability in Microsoft's .NET Framework. The flaw, tracked as CVE-2026-142748, allows unauthenticated remote code execution on servers running ASP.NET and has been under active exploitation since its disclosure on December 8. The worm scans for vulnerable hosts across 74 countries, deploying various payloads including web shells and cryptominers, while security firms warn that patching alone is insufficient if a server has already been compromised.",
+ "summary_long": "Security researchers have identified a self-spreading malware strain, dubbed NemesIIS Autohunt, that automates the exploitation of a critical vulnerability in Microsoft's .NET Framework. The flaw, tracked as CVE-2026-142748, allows unauthenticated remote code execution on servers running ASP.NET and has been under active exploitation since its disclosure on December 8. The worm scans for vulnerable hosts across 74 countries, deploying various payloads including web shells and cryptominers, while security firms warn that patching alone is insufficient if a server has already been compromised. The vulnerability is considered exceptionally severe due to its low barrier to entry and the fact that it affects foundational Windows services like SharePoint and Exchange. While Microsoft released emergency patches on December 10, the emergence of automated worm-like behavior significantly increases the risk to organizations that have not yet secured their infrastructure or rotated their ASP.NET machine keys. Security experts emphasize that because the exploit allows code to run within trusted processes, it is difficult for standard security software to detect, necessitating a thorough forensic review of any server exposed to the internet during the vulnerability window.",
+ "simple_summary": "Hackers are using a new computer program that automatically finds and breaks into vulnerable web servers around the world. This program takes advantage of a serious security flaw in Microsoft software that was discovered earlier this month. Experts warn that simply updating the software is not enough if the server was already hacked, as the attackers may have left hidden tools behind to keep control.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Sources differ on the specific capabilities and identity of the final malware payloads deployed by the worm."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 4.0,
+ "composite": 4.8,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Dark Reading",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Dark Reading",
+   "url": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
+   "title": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-15T08:55:30+00:00",
+   "scale": 5.5,
+   "permanence": 4.0,
+   "composite": 4.8
+  }
+ ],
+ "event_date": "2026-12-15T08:55:30+00:00"
+}
