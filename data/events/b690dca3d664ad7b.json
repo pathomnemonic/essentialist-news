@@ -1,19 +1,25 @@
 {
  "id": "b690dca3d664ad7b",
- "headline": "Press release - Sakharov Prize 2026: press conference on Tuesday at 11.15",
- "consensus_summary": "European Parliament Vice-President Sophie Wilm\u00e8s will hold a press conference with representatives of the 2026 Sakharov Prize laureates on 15 December at 11.15 CET in Strasbourg.",
- "summary_long": "European Parliament Vice-President Sophie Wilm\u00e8s will hold a press conference with representatives of the 2026 Sakharov Prize laureates on 15 December at 11.15 CET in Strasbourg.",
- "simple_summary": "European Parliament Vice-President Sophie Wilm\u00e8s will hold a press conference with representatives of the 2026 Sakharov Prize laureates on 15 December at 11.15 CET in Strasbourg.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "European Parliament Awards Sakharov Prize to the International Criminal Court",
+ "consensus_summary": "The European Parliament has awarded its 2026 Sakharov Prize for Freedom of Thought to the International Criminal Court in a formal ceremony in Strasbourg. Representatives of the court accepted the prize while calling on the European Union to provide concrete protection against American economic sanctions currently targeting the institution.",
+ "summary_long": "The European Parliament presented its annual Sakharov Prize for Freedom of Thought to the International Criminal Court, honoring the body for its ongoing role in international accountability. During the acceptance events, ICC officials used the platform to press European Union leaders for practical assistance against escalating pressure and banking sanctions imposed by the United States administration. While the prize itself is a symbolic gesture of political and institutional support from European lawmakers, it highlights the growing friction between the court and major global powers that reject its jurisdiction over non-member states.",
+ "simple_summary": "The European Parliament gave an important human rights prize to the International Criminal Court. Leaders of the court accepted the award and asked the European Union for help against money punishments from the United States.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the political symbolism of the award against U.S. pressure, while others focus primarily on the court's urgent plea for financial and legal protection."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.5,
+ "composite": 3.5,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -26,8 +32,14 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Europe"
+ ],
+ "subtopics": [
+  "Courts",
+  "Legislation",
+  "Trade"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -78,9 +90,9 @@
  "score_history": [
   {
    "at": "2026-12-14T17:06:24+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-14T17:06:24+00:00"

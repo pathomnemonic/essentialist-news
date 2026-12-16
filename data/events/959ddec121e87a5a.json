@@ -1,21 +1,25 @@
 {
  "id": "959ddec121e87a5a",
- "headline": "Eisenkot's incoming government vows major break from Netanyahu's policies",
- "consensus_summary": "Israel's incoming government led by Gadi Eisenkot is pledging major shifts in foreign policy and national security \u2014 from its approach to Iran and the occupied West Bank to Israel's relations with the U.S.",
- "summary_long": "Israel's incoming government led by Gadi Eisenkot is pledging major shifts in foreign policy and national security \u2014 from its approach to Iran and the occupied West Bank to Israel's relations with the U.S. and the rest of the world. Why it matters: The ouster of Prime Minister Benjamin Netanyahu, expected Thursday, offers Israel a chance to move away from policies that have ostracized the country internationally.",
- "simple_summary": "Israel's incoming government led by Gadi Eisenkot is pledging major shifts in foreign policy and national security \u2014 from its approach to Iran and the occupied West Bank to Israel's relations with the U.S.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
- "pre_score": 7.0,
- "score_flags": [
-  "intent_cap"
+ "headline": "Gadi Eisenkot is sworn in as Israel's prime minister, ending Netanyahu's tenure",
+ "consensus_summary": "Former military chief of staff Gadi Eisenkot has been sworn in as Israel's prime minister, leading a diverse coalition that ends Benjamin Netanyahu's long-running tenure in power. Eisenkot took the oath of office following contentious parliamentary negotiations and immediately pledged to steer the country toward domestic healing and policy shifts in national security.",
+ "summary_long": "Former military chief of staff Gadi Eisenkot has officially assumed the office of Israel's prime minister, succeeding Benjamin Netanyahu after weeks of difficult parliamentary negotiations. Eisenkot, a political newcomer and former Army general, takes power at the head of a diverse coalition explicitly formed to unseat Netanyahu. In his inaugural address, Eisenkot vowed to pursue domestic healing amidst deep national divisions and signaled potential shifts in foreign policy, national security, and international relations. The transition has already drawn international attention, including an invitation from U.S. President Donald Trump for a White House meeting, as regional and global observers assess how the new administration will approach ongoing conflicts and foreign alliances.",
+ "simple_summary": "Israel has a new prime minister named Gadi Eisenkot. He used to be the head of the military and is now leading the government after replacing Benjamin Netanyahu. The new leader has promised to bring the country together and change how it handles security and foreign relations.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Some outlets emphasize a potential reset in regional diplomacy and relations with the U.S., while others question whether the new government can achieve its stated goals in Gaza."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 6.5,
+ "permanence": 6.0,
+ "composite": 6.2,
+ "pre_score": 7.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "Policy & Law"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -92,16 +96,16 @@
    "kind": "news"
   },
   {
-   "source": "Axios",
-   "url": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
-   "title": "Trump on Netanyahu's departure: \"It was time\"",
+   "source": "BBC Middle East",
+   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "BBC Middle East",
-   "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-   "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/11/trump-netanyahu-eisenkot-israel-international-standing",
+   "title": "Trump on Netanyahu's departure: \"It was time\"",
    "tier": 2,
    "kind": "news"
   },
@@ -153,9 +157,9 @@
  "score_history": [
   {
    "at": "2026-12-10T10:15:05+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 6.5,
+   "permanence": 6.0,
+   "composite": 6.2
   }
  ],
  "event_date": "2026-12-10T10:15:05+00:00"
