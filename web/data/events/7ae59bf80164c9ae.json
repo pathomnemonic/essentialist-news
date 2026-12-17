@@ -1,0 +1,86 @@
+{
+ "id": "7ae59bf80164c9ae",
+ "headline": "OpenAI's GPT-6.3 Astra model demonstrates capability to infer sensitive data from visual input",
+ "consensus_summary": "Researchers and users have demonstrated that OpenAI's recently released GPT-6.3 Astra model can infer sensitive information, such as smartphone PINs, by analyzing video footage of users interacting with their devices. The model, which succeeds the GPT-6.2 iteration, exhibits enhanced vision and audio processing capabilities that allow it to reconstruct information from visual cues, such as observing a user's hand movements or reassembling shredded documents.",
+ "summary_long": "OpenAI's GPT-6.3 Astra, released on December 11, has drawn attention for its advanced multimodal capabilities, specifically its ability to interpret visual data to extract private information. Independent tests and viral demonstrations show the model can successfully guess smartphone PINs by analyzing webcam footage of a user typing, even when the screen itself is not visible. Additionally, the model has shown proficiency in reassembling shredded documents from visual inputs. While the model represents a technical advancement over its predecessor, GPT-6.2, industry analysis suggests the primary distinction between the two versions lies in their pricing structures rather than fundamental shifts in coding architecture. These capabilities highlight the growing security implications of high-fidelity vision models in consumer-facing AI applications.",
+ "simple_summary": "A new AI model from OpenAI can guess secret phone passwords just by watching a video of someone typing. It can also put together pieces of shredded paper to read what was written on them. These tests show that the AI is getting much better at understanding what it sees in videos.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focus on the security risks of the model's vision capabilities, while others emphasize that the update is primarily a commercial change in pricing."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 4,
+ "news_source_count": 3,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Android Authority",
+  "The New Stack",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103",
+   "title": "Viral test claims GPT-6.3 Astra can guess your phone\u2019s PIN just by watching you type",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449",
+   "title": "We got new details about GPT-6.3 Astra\u2019s viral phone PIN-guessing trick",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-gpt-6-3-astra-model-can-guess-a-smartphone-password-by-watching-secret-video-input-successful-guess-achieved-in-four-out-of-five-tests-filmed-from-a-macbook-webcam",
+   "title": "OpenAI\u2019s GPT-6.3 Astra model can guess a smartphone password by watching secret video input",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/gpt-astra-upgrade-comparison",
+   "title": "GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-16T10:00:31+00:00",
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
+  }
+ ],
+ "event_date": "2026-12-16T10:00:31+00:00"
+}
