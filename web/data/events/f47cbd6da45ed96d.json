@@ -1,18 +1,18 @@
 {
  "id": "f47cbd6da45ed96d",
- "headline": "Google releases Lyria 4 music generation model with enhanced editing capabilities",
- "consensus_summary": "Google has launched Lyria 4, an updated artificial intelligence model designed for music generation that allows users to plan song structures, integrate audio samples, and perform iterative edits on specific elements like vocals or instrumentation. The model aims to improve creative control by enabling users to modify individual tracks without regenerating an entire composition, while incorporating filters intended to prevent the duplication of copyrighted material.",
- "summary_long": "Google has released Lyria 4, the latest iteration of its generative music AI, which introduces features for more granular control over the creative process. Unlike previous versions, Lyria 4 is designed to map out the structure of a song\u2014including beats, verses, and instrumentation\u2014before generating audio. Users can upload their own vocal or instrumental samples to guide the output and perform targeted edits to specific parts of a track, such as changing lyrics or replacing drum loops, without needing to regenerate the entire file. The model also includes safety filters to prevent the direct imitation of specific artists or the reproduction of copyrighted content. This release represents Google's ongoing effort to position its generative AI tools as practical assistants for music production rather than just novelty generators.",
- "simple_summary": "Google has released a new computer program that helps people create music. It lets users plan out a song and change specific parts, like the singing or the drums, without having to start over. The tool also includes safety features to help avoid copying other people's copyrighted work.",
+ "headline": "Google Releases Lyria 4 Music Generation Model with Stem Editing and Song Planning",
+ "consensus_summary": "Google has launched Lyria 4, the newest iteration of its artificial intelligence music-generation system developed by DeepMind. The model creates tracks up to five minutes long and introduces structural song planning, mapping out arrangements, verses, and beats before rendering audio. It also adds granular editing tools, allowing musicians and creators to upload reference audio, isolate or replace specific stems such as vocals or drum loops, and translate or modify lyrics without needing to regenerate the entire composition.",
+ "summary_long": "Google DeepMind has introduced Lyria 4, an updated generative AI music model designed to offer finer creative control for audio production. Unlike earlier generation systems that produced monolithic audio files that were difficult to edit when flaws occurred, Lyria 4 plans song architecture\u2014including verse progression, instrumentation, and style\u2014before generating sound. Users can supply external audio clips like drum loops or vocal samples to steer output, edit specific tracks independently, and revise lyrics while preserving the underlying music. The release comes amid broad skepticism across the traditional music industry regarding generative audio, prompting Google to include safeguards against direct artist mimicry and copyright duplication. While Google presents the tool as a studio assistant for musicians, commercial reception and adoption within professional workflows remain to be seen.",
+ "simple_summary": "Google released a new computer program called Lyria 4 that can make full songs up to five minutes long. Instead of making the whole song at once, it plans out the parts first, like the beats and words. It also lets people change just one part, like fixing the singing or drums, without ruining the rest of the song.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the model's ability to plan songs before generation, while others focus on its utility as a studio assistant for iterative editing."
+   "text": "Tech commentary outlets emphasize the persistent industry skepticism toward AI-generated music, whereas product-focused reports highlight the technical advancements in studio editing controls."
   }
  ],
- "scale": 3.0,
+ "scale": 3.5,
  "permanence": 3.0,
- "composite": 3.0,
+ "composite": 3.2,
  "pre_score": 4.6,
  "score_flags": [],
  "summary_kind": "llm",
@@ -79,9 +79,9 @@
  "score_history": [
   {
    "at": "2026-12-15T18:00:31+00:00",
-   "scale": 3.0,
+   "scale": 3.5,
    "permanence": 3.0,
-   "composite": 3.0
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-15T18:00:31+00:00"

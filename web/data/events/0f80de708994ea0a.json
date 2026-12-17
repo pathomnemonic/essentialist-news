@@ -1,9 +1,9 @@
 {
  "id": "0f80de708994ea0a",
  "headline": "Critical VMware vCenter authentication bypass vulnerability under active exploitation",
- "consensus_summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added a critical authentication bypass vulnerability in VMware vCenter Server to its Known Exploited Vulnerabilities catalog. Ransomware groups are actively leveraging this flaw, identified as CVE-2026-123903, to gain unauthorized access to SSO directories and execute arbitrary commands, enabling rapid deployment of ransomware following initial network intrusion.",
- "summary_long": "CISA has issued an urgent warning regarding the active exploitation of a critical authentication bypass vulnerability in VMware vCenter Server. The flaw, tracked as CVE-2026-123903, allows attackers to bypass authentication mechanisms, hijack Single Sign-On (SSO) directories, and execute arbitrary commands on affected systems. Cybersecurity researchers have observed ransomware gangs utilizing this vulnerability to gain a foothold in corporate networks, with some groups capable of deploying ransomware within one minute of the initial breach. This development highlights a significant escalation in the speed and efficiency of attacks targeting foundational enterprise infrastructure software.",
- "simple_summary": "Hackers are using a serious security flaw in VMware software to break into company computer systems. Once inside, they can quickly lock up files and demand money through ransomware attacks. Government security experts have warned businesses to take immediate action to protect their networks.",
+ "consensus_summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added a critical authentication bypass vulnerability in VMware vCenter Server to its Known Exploited Vulnerabilities catalog. Ransomware groups are actively leveraging this flaw, identified as CVE-2026-123903, to gain unauthorized access to SSO directories and execute arbitrary commands, enabling rapid deployment of ransomware within compromised networks.",
+ "summary_long": "CISA has issued an urgent warning regarding the active exploitation of a critical authentication bypass vulnerability in VMware vCenter Server. By exploiting this flaw, attackers can bypass standard authentication protocols to gain administrative access to the Single Sign-On (SSO) directory, allowing them to steal sensitive credentials and execute arbitrary commands. Cybersecurity researchers have observed ransomware gangs utilizing this vulnerability to move from initial intrusion to full-scale ransomware deployment in under one minute. The inclusion of this bug in CISA's Known Exploited Vulnerabilities list mandates that federal agencies and organizations prioritize patching to mitigate the risk of widespread data theft and system encryption.",
+ "simple_summary": "Hackers are using a serious security flaw in VMware software to break into company computer systems. Once inside, they can quickly steal private information or lock up files with ransomware. Security officials are warning businesses to update their software immediately to stop these attacks.",
  "sources_differ": [
   {
    "type": "fact",
@@ -11,8 +11,8 @@
   }
  ],
  "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 4.6,
  "score_flags": [],
  "summary_kind": "llm",
@@ -80,8 +80,8 @@
   {
    "at": "2026-12-15T22:21:04+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-15T22:21:04+00:00"
