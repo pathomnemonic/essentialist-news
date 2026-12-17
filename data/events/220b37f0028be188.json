@@ -1,0 +1,97 @@
+{
+ "id": "220b37f0028be188",
+ "headline": "Spanish tax authority suffers mass unauthorized access to taxpayer names and ID numbers",
+ "consensus_summary": "Spain's tax agency, the Agencia Tributaria, experienced a security breach in early December where unauthorized actors used stolen credentials from social collaborators to perform mass lookups of taxpayer names and identity numbers through a specific electronic form. The agency stated that financial statements, bank accounts, and passwords were not exposed, but warned that the leaked names and tax identification numbers could be leveraged by criminals to conduct targeted phishing scams.",
+ "summary_long": "Between December 4 and December 9, hackers exploited stolen valid electronic certificates belonging to social collaborators to access an electronic form within Spain's tax agency portal, allowing them to perform mass lookups matching tax identification numbers with taxpayer names and surnames. While the breach compromised neither tax returns, bank accounts, nor passwords, and the stolen data alone is insufficient to complete official transactions, authorities warn the information is valuable for rendering phishing communications more convincing. The tax agency responded by blocking the compromised access points and closing the vulnerable form. This incident coincides with a broader wave of digital intrusions affecting Spanish corporate entities, including a security breach reported by accommodation platform Booking via a third-party identity verification provider.",
+ "simple_summary": "Hackers broke into the computer system of Spain's tax office and stole the names and ID numbers of taxpayers. The thieves did not get bank accounts, passwords, or tax money records. Officials warned that criminals might use these stolen names to trick people into believing fake emails or text messages.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the vulnerability of state tax databases, while others focus primarily on the risk of subsequent phishing scams."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
+ "pre_score": 5.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "Policy & Law"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 5,
+ "news_source_count": 5,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "es"
+ ],
+ "translated_from": "es",
+ "regions": [
+  "Europe"
+ ],
+ "subtopics": [
+  "Regulation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "20minutos",
+  "ABC Color",
+  "El Mundo",
+  "El Pa\u00eds",
+  "La Vanguardia"
+ ],
+ "links": [
+  {
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html",
+   "title": "La Agencia Tributaria se suma a las v\u00edctimas de los ciberataques al identificar un acceso no autorizado a datos de contribuyentes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+   "title": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/17/agencia-tributaria-espanola-sufrio-en-su-web-consultas-masivas-no-autorizadas-de-datos",
+   "title": "Agencia Tributaria espa\u00f1ola sufri\u00f3 en su web \"consultas masivas no autorizadas\" de datos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20261217/11711240/agencia-tributaria-sufrio-hackeo-nombres-apellidos-partir-nif-robados.html",
+   "title": "La Agencia Tributaria sufri\u00f3 un hackeo de nombres y apellidos a partir de NIF robados",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/hackeo-agencia-tributaria-roban-forma-masiva-nombres-apellidos-contribuyentes_7074979_0.html",
+   "title": "'Hackeo' a la Agencia Tributaria: roban de forma \"masiva\" nombres y apellidos de contribuyentes",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.lavanguardia.com/economia/20261217/11711240/agencia-tributaria-sufrio-hackeo-nombres-apellidos-partir-nif-robados.html",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-17T16:26:02+00:00",
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
+  }
+ ],
+ "event_date": "2026-12-17T16:26:02+00:00"
+}
