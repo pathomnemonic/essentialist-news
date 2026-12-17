@@ -1,20 +1,23 @@
 {
  "id": "e5deca776974d02a",
- "headline": "US Congress Passes Major Energy Permitting Reform Bill",
- "consensus_summary": "Both chambers of the U.S. Congress have passed the Bipartisan American Affordability and Jobs Act, sending a sweeping energy permitting reform bill to President Donald Trump's desk. The legislation alters key federal environmental review processes to accelerate the construction of large-scale infrastructure projects. Its primary goal is to resolve grid bottlenecks by simplifying approvals for high-voltage power lines needed for clean energy, but it also stream-lines permitting for fossil-fuel power plants, pipelines, and data centers. The measure passed with bipartisan support shortly before leadership transitions in Congress.",
- "summary_long": "The U.S. House of Representatives and Senate have approved the Bipartisan American Affordability and Jobs Act (BAAJA), delivering a major reform of national infrastructure permitting rules to President Donald Trump for his signature. The legislation modifies bedrock environmental regulations\u2014including the National Environmental Policy Act, the Clean Water Act, and the Endangered Species Act\u2014to shorten review timelines and limit permit revocations. Clean energy advocates and industry groups support the bill's provisions for high-voltage electricity transmission lines, which are widely seen as the primary bottleneck preventing new wind and solar projects from connecting to the national grid. However, the bill has divided the environmental movement. Opponents argue that loosening review standards creates permanent loopholes for new fossil-fuel infrastructure, while supporters contend the policy trade-offs are necessary to enable rapid decarbonization. Implementation will depend on subsequent rulemakings by federal regulatory agencies once the bill is signed into law.",
- "simple_summary": "The U.S. Congress passed a major new law designed to speed up approvals for building energy projects. The law makes it much easier to build the long power lines needed for renewable energy, but it also eases rules for oil and gas projects. President Trump is expected to sign the bill into law.",
+ "headline": "US Congress passes major bipartisan energy permitting reform legislation",
+ "consensus_summary": "Both chambers of Congress have approved the Bipartisan American Affordability and Jobs Act (BAAJA), a major energy permitting reform package designed to accelerate infrastructure development across the United States. The legislation passed the House with bipartisan support and is expected to be signed into law by President Donald Trump.",
+ "summary_long": "Both chambers of the US Congress have approved the Bipartisan American Affordability and Jobs Act (BAAJA), a sweeping legislative package designed to accelerate infrastructure development by reforming federal permitting processes. The bill passed the House with a 249-176 vote following earlier approval in the Senate, and President Donald Trump is expected to sign it into law. BAAJA aims to clear roadblocks for high-voltage power transmission lines, which are considered crucial for expanding renewable energy capacity, while simultaneously modifying bedrock environmental statutes such as the National Environmental Policy Act to expedite fossil-fuel projects and data centers. The legislation has divided the environmental community; while major clean-energy advocates and climate-hawk lawmakers argue that the transmission provisions and overall streamlining will yield a net benefit for decarbonization, other prominent environmental groups warn that the concessions to fossil fuels and rollbacks of environmental protections will increase greenhouse gas emissions.",
+ "simple_summary": "The US Congress has passed a new law to make it faster and easier to build energy projects like power lines, oil pipelines, and power plants. The bill aims to help build green energy faster, but it also changes environmental rules to help fossil fuels. The president is expected to sign the bill into law soon.",
  "sources_differ": [
   {
-   "type": "forecast",
-   "text": "Independent modeling groups disagree on whether the law will ultimately reduce net U.S. greenhouse gas emissions or increase them."
+   "type": "interpretation",
+   "text": "Outlets disagree on whether the net climate impact of the permitting reforms will reduce overall greenhouse gas emissions or increase them."
   }
  ],
- "scale": 6.0,
+ "scale": 7.0,
  "permanence": 5.0,
- "composite": 5.5,
+ "composite": 6.0,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap",
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -32,7 +35,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
   "Legislation"
  ],
@@ -86,9 +91,15 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 6.0,
+   "scale": 7.0,
    "permanence": 5.0,
-   "composite": 5.5
+   "composite": 6.0
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
+   "scale": 7.0,
+   "permanence": 5.0,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

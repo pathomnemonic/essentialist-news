@@ -15,7 +15,8 @@
  "composite": 4.8,
  "pre_score": 4.6,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -84,6 +85,12 @@
  "score_history": [
   {
    "at": "2026-12-16T23:32:43+00:00",
+   "scale": 6.5,
+   "permanence": 3.0,
+   "composite": 4.8
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
    "scale": 6.5,
    "permanence": 3.0,
    "composite": 4.8

@@ -1,25 +1,27 @@
 {
  "id": "9443bfcb6ab78c4d",
- "headline": "UK Accuses Russian Intelligence of Cyber-Attack on National Energy Sector",
- "consensus_summary": "The United Kingdom has publicly attributed a June cyber-attack targeting its energy infrastructure to Centre 16, a hacking unit within Russia's Federal Security Service. According to British officials, the intrusion was thwarted before causing any disruption to the power supply or compromising nuclear facilities. The incident marks the first recorded attempt by a foreign state to target the UK's energy grid directly. The British government announced plans to impose sanctions on the Russian intelligence unit in response.",
- "summary_long": "The United Kingdom government has formally accused Russia's Federal Security Service of launching a cyber-attack against the British energy sector in June. Security officials confirmed that while the intrusion attempt probed critical infrastructure, it failed to breach core defenses, leaving national power supplies fully operational and unaffected. UK authorities confirmed that nuclear systems were not targeted. The targeted unit, Centre 16, was previously implicated by European allies in a cyber-attack on Poland's energy grid. The formal public attribution underscores growing concerns among NATO countries regarding state-sponsored hybrid warfare and infrastructure probing tied to geopolitical tensions over Ukraine. The Russian government categorically denied the allegations, characterizing them as groundless.",
- "simple_summary": "The UK government said Russian state hackers tried to break into Britain's power system in June. Security defenses stopped the attack, so no electricity was lost and no damage occurred. Britain plans to place sanctions on the Russian intelligence group responsible.",
+ "headline": "UK Attributes Energy Sector Cyber-Attack to Russian Intelligence",
+ "consensus_summary": "The British government has publicly accused Russia's FSB intelligence service of launching a cyber-attack against the UK's energy infrastructure in June, marking the first time state-sponsored Russian hackers have directly targeted British critical infrastructure rather than seeking general disruption. While the attack failed to compromise energy supplies, Prime Minister Andy Burnham announced plans to place sanctions on FSB Centre 16 in response. The Kremlin has dismissed the accusations as groundless, while British defense officials warned of an anticipated rise in sub-threshold hybrid warfare by Russia against NATO states.",
+ "summary_long": "The British government has publicly attributed a cyber-attack against the UK energy sector in June to the Russian FSB intelligence agency, specifically pointing to the unit known as Centre 16. Prime Minister Andy Burnham announced that the UK will impose sanctions on the unit, describing the incident as the first known instance of the Russian state directly targeting British critical infrastructure. Although the attack did not breach energy supplies or affect nuclear facilities, it follows similar operations attributed to the same group against Poland. The attribution comes amid a broader wave of digital breaches affecting various British state institutions and private companies. Meanwhile, the Kremlin has denied the allegations, calling them groundless. British military leadership has warned that such hybrid threats and sub-threshold activities against NATO allies are likely to increase as geopolitical tensions persist.",
+ "simple_summary": "The British government says Russian hackers tried to attack the UK's energy systems earlier this year. Officials state that no energy supplies were harmed, but the UK plans to punish Russia with new sanctions. Russia denies that it had anything to do with the cyber-attack.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Official UK sources frame the announcement as a necessary public response to state-sponsored threats, while cyber experts cited in reporting suggest public attribution also serves deliberate geopolitical positioning."
+   "type": "framing",
+   "text": "The Guardian emphasizes the broader context of multiple recent cyber-attacks on UK infrastructure, whereas the Financial Times focuses more narrowly on the geopolitical and hybrid warfare implications of the energy grid breach."
   }
  ],
- "scale": 4.5,
+ "scale": 5.0,
  "permanence": 3.0,
- "composite": 3.8,
+ "composite": 4.0,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -88,9 +90,9 @@
  "score_history": [
   {
    "at": "2026-12-14T08:05:06+00:00",
-   "scale": 4.5,
+   "scale": 5.0,
    "permanence": 3.0,
-   "composite": 3.8
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-14T08:05:06+00:00"
