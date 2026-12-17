@@ -1,19 +1,20 @@
 {
  "id": "f2cfdbeff2e4b8b9",
- "headline": "Data protection pleas as hoarding calls hosed down",
- "consensus_summary": "Australians are being urged to protect themselves and buy only what they need heading into the Christmas season.",
- "summary_long": "Australians are being urged to protect themselves and buy only what they need heading into the Christmas season. \"Do not hoard\" was the key message from Cyber Security Minister Tony Burke, in stark contrast with the New Zealand government urging its citizens to stockpile three days' worth of essentials. \"We saw what happened with fuel,'' Mr Burke told reporters in Canberra on Thursday.",
- "simple_summary": "Australians are being urged to protect themselves and buy only what they need heading into the Christmas season.",
+ "headline": "Australian Corporations and Government Services Hit by Wave of Cyberattacks",
+ "consensus_summary": "A coordinated wave of cyberattacks over a two-week period has compromised major Australian companies, including Woolworths, Origin Energy, Australia Post, and National Australia Bank, alongside various government departments and the Australian Federal Police's online community crime reporting services. Woolworths secured a state Supreme Court injunction to block the dissemination of stolen customer data on the dark web, though legal experts note such measures have limited efficacy against foreign cybercriminals. The Australian Signals Directorate also warned of critical unpatched vulnerabilities in Cisco systems.",
+ "summary_long": "A wave of severe cyberattacks has struck more than a dozen major Australian corporations and government entities over the past fortnight, exposing sensitive data and disrupting essential operations. Affected organizations include Woolworths, Origin Energy, Australia Post, Bunnings, National Australia Bank, and several government authorities, leading the Australian Federal Police to temporarily suspend its online crime reporting services in the ACT. Woolworths responded by obtaining a New South Wales Supreme Court injunction to prevent the publication or transmission of stolen customer data. However, legal experts have cautioned that while the injunction provides a sound legal basis to target intermediaries and publishers, it is unlikely to deter the anonymous hackers operating on the dark web. Meanwhile, the Australian Signals Directorate has warned of ongoing vulnerabilities in unpatched Cisco systems, while officials urge citizens to avoid panic-buying and focus on basic cybersecurity hygiene such as passphrases and multi-factor authentication.",
+ "simple_summary": "Hackers have broken into computer systems at many large companies and government offices in Australia. This has stolen personal information and forced some online services to shut down temporarily. The government is telling people to use strong passwords and avoid panic buying while experts try to fix the security flaws.",
  "sources_differ": null,
- "scale": 1.5,
- "permanence": 1.5,
- "composite": 1.5,
+ "scale": 3.0,
+ "permanence": 2.5,
+ "composite": 2.8,
  "pre_score": 1.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -26,8 +27,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Oceania"
+ ],
+ "subtopics": [
+  "Courts"
+ ],
  "single_source": true,
  "early_developing": false,
  "sources": [
@@ -53,9 +58,9 @@
  "score_history": [
   {
    "at": "2026-12-17T10:00:00+00:00",
-   "scale": 1.5,
-   "permanence": 1.5,
-   "composite": 1.5
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-17T10:00:00+00:00"

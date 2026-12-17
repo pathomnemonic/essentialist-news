@@ -1,19 +1,24 @@
 {
  "id": "b866a6a8afd895af",
- "headline": "Meet Skydive",
- "consensus_summary": "Use your computer at the speed of thought.",
- "summary_long": "Use your computer at the speed of thought. Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10\u00d7 faster than ChatGPT\u2019s existing computer use capabilities.",
- "simple_summary": "Use your computer at the speed of thought.",
- "sources_differ": null,
+ "headline": "OpenAI releases desktop computer-use agent Skydive for macOS",
+ "consensus_summary": "OpenAI has launched Skydive, a desktop application feature for macOS that enables users to control their computers via voice or text commands. The system streams a live desktop feed and audio directly into the underlying model, allowing the AI to execute multi-step workflows, click through applications, and annotate screens at speeds significantly faster than previous conversational interfaces. The tool is currently rolling out to paid subscribers outside the European Economic Area, the UK, and Switzerland.",
+ "summary_long": "OpenAI has introduced Skydive, a new desktop application feature for macOS designed to let users interact with their operating systems entirely through natural language and voice commands. Rather than relying on static screenshots in a slow request-response loop, Skydive processes a continuous video feed and real-time audio streams, allowing the AI to navigate interfaces, click buttons, and complete tasks across desktop applications at high speed. The system represents a shift from text-based chatbots toward active software agents capable of executing complex workflows. While early testers have praised the interface for its responsiveness and speed, industry analysts note that the high computational costs, potential security vulnerabilities, and privacy implications regarding screen monitoring present substantial hurdles for widespread business adoption.",
+ "simple_summary": "A new computer program lets people control their Apple computers just by talking to them. The artificial intelligence can look at the screen and click on buttons to finish tasks much faster than a human could. This new tool is currently available for people who pay for premium versions of ChatGPT.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize Skydive as a breakthrough productivity leap, while others focus primarily on its privacy risks and high operational costs."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.9,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 8,
  "outlet_count": 8,
