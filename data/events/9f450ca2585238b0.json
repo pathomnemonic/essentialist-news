@@ -1,21 +1,19 @@
 {
  "id": "9f450ca2585238b0",
- "headline": "Astronomers discover galaxy with near-pristine gas from the early universe",
- "consensus_summary": "Using the Gemini South telescope and its GHOST instrument, astronomers have identified a distant galaxy containing gas with a carbon-to-hydrogen ratio 11,000 times lower than that of the Sun. This composition, consisting almost entirely of primordial hydrogen and helium forged during the Big Bang, provides an unprecedented window into the conditions of the early universe and the formation mechanisms of first-generation stars.",
- "summary_long": "Astronomers analyzing spectroscopic absorption signatures in front of a bright background quasar have discovered a galaxy whose gas reservoir is the most chemically pristine ever observed. Designated UMP-DLA-1, the galaxy exhibits metal concentrations four times lower than any previously recorded system, with a carbon-to-hydrogen ratio 11,000 times below solar levels. Because collapsing gas clouds normally use carbon and oxygen ions to dissipate heat and form smaller stars, this extreme deficiency prevents the efficient creation of solar-mass stars. Consequently, the discovery confirms theoretical models predicting a top-heavy initial mass function dominated by massive, short-lived early stars. This finding offers researchers a direct view of the chemical yields produced by the universe's earliest stellar generations before heavier elements became widespread.",
- "simple_summary": "Scientists have found a very distant galaxy made almost entirely of the hydrogen and helium gases created at the very beginning of the universe. Because it lacks heavier chemical elements, it gives researchers a rare look at how the universe's very first stars were formed billions of years ago.",
+ "headline": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
+ "consensus_summary": "Abstract Excitation of carbon and oxygen ions is the primary mechanism by which collapsing gas clouds dissipate heat to form new stars.",
+ "summary_long": "Abstract Excitation of carbon and oxygen ions is the primary mechanism by which collapsing gas clouds dissipate heat to form new stars. At early cosmic times, in galaxies with chemically pristine gas, many stars are expected to have masses far larger than the mass of our Sun owing to the deficit in these elements1,2. We searched for ultra-metal-poor galaxies using their spectroscopic absorption signatures in front of bright background quasars, using the new Gemini High-resolution Optical Spectrograph (GHOST)3,4.",
+ "simple_summary": "Abstract Excitation of carbon and oxygen ions is the primary mechanism by which collapsing gas clouds dissipate heat to form new stars.",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 6.5,
- "composite": 5.8,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 6.0,
- "score_flags": [
-  "plateau_reranked"
- ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy"
  ],
  "source_count": 8,
  "outlet_count": 8,
@@ -29,9 +27,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Space"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -107,15 +103,9 @@
  "score_history": [
   {
    "at": "2026-12-16T00:00:00+00:00",
-   "scale": 4.5,
-   "permanence": 6.5,
-   "composite": 5.5
-  },
-  {
-   "at": "2026-12-17T22:47:37.717739+00:00",
    "scale": 5.0,
-   "permanence": 6.5,
-   "composite": 5.8
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-16T00:00:00+00:00"
