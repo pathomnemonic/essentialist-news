@@ -1,48 +1,48 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-17T05:54:06.779779+00:00",
+ "generated_at": "2026-12-17T06:25:48.743159+00:00",
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 10460,
-   "events_published": 6,
+   "raw_items": 10450,
+   "events_published": 5,
    "above_bar": 0
   },
   {
    "domain": "Science & Medicine",
    "raw_items": 3706,
-   "events_published": 15,
+   "events_published": 14,
    "above_bar": 1
   },
   {
    "domain": "AI & Technology",
    "raw_items": 4588,
-   "events_published": 20,
+   "events_published": 21,
    "above_bar": 1
   },
   {
    "domain": "Macroeconomics",
    "raw_items": 2407,
-   "events_published": 8,
+   "events_published": 7,
    "above_bar": 0
   },
   {
    "domain": "Climate & Energy",
-   "raw_items": 1851,
-   "events_published": 18,
+   "raw_items": 1852,
+   "events_published": 12,
    "above_bar": 0
   },
   {
    "domain": "Policy & Law",
-   "raw_items": 2104,
+   "raw_items": 2152,
    "events_published": 26,
    "above_bar": 0
   }
  ],
  "totals": {
-  "raw_items": 25642,
-  "events_published": 67,
+  "raw_items": 25358,
+  "events_published": 60,
   "above_bar": 1
  },
  "score_bands": [
@@ -59,17 +59,17 @@
   {
    "min": 2.0,
    "max": 3.0,
-   "count": 21
+   "count": 23
   },
   {
    "min": 3.0,
    "max": 4.0,
-   "count": 15
+   "count": 9
   },
   {
    "min": 4.0,
    "max": 5.0,
-   "count": 15
+   "count": 12
   },
   {
    "min": 5.0,
@@ -2381,12 +2381,12 @@
  ],
  "funnel": {
   "feeds_read": 456,
-  "items_read": 25642,
-  "items_after_dedup": 25106,
-  "events_grouped": 19896,
-  "candidates_eligible": 994,
+  "items_read": 25358,
+  "items_after_dedup": 24913,
+  "events_grouped": 19844,
+  "candidates_eligible": 972,
   "candidates_taken": 150,
-  "events_scored": 44,
-  "events_published": 67
+  "events_scored": 34,
+  "events_published": 60
  }
 }
