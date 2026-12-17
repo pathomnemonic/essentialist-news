@@ -10,11 +10,13 @@
    "text": "Financial analysts are divided on whether this rate increase will be the last of the current cycle or if another hike will follow in March."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.5,
+ "permanence": 5.5,
+ "composite": 6.0,
  "pre_score": 7.0,
  "score_flags": [
+  "median_of_2_judgments",
+  "plateau_reranked",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -22,13 +24,13 @@
  "domains": [
   "Macroeconomics"
  ],
- "source_count": 28,
- "outlet_count": 28,
+ "source_count": 30,
+ "outlet_count": 30,
  "lineage_count": 28,
  "news_source_count": 22,
  "news_lineage_count": 28,
  "analysis_sources": [],
- "item_count": 36,
+ "item_count": 45,
  "languages": [
   "en"
  ],
@@ -51,9 +53,11 @@
   "DW.com",
   "Der Standard",
   "Deutsche Welle",
+  "Die Welt",
   "FT Global Economy",
   "Financial Times",
   "Frankfurter Allgemeine",
+  "Handelsblatt",
   "Le Monde.fr",
   "Le Temps",
   "Middle East Eye",
@@ -175,6 +179,20 @@
    "source": "Frankfurter Allgemeine",
    "url": "https://www.faz.net/podcasts/f-a-z-podcast-fruehdenker/andreas-scheuer-urteil-im-strafprozess-gegen-den-ex-minister-soll-heute-fallen-faz-fruehdenker-201782975.html",
    "title": "F.A.Z. Fr\u00fchdenker: Welche Strafe droht dem ehemaligen Verkehrsminister?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/finanzen/plus6b23f0fc551c32674851f81e/scalable-trade-republic-oder-ing-das-sind-die-attraktivsten-zins-angebote.html",
+   "title": "Die R\u00fcckkehr der hohen Zinsen \u2013 das sind die 14 attraktivsten Angebote",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-legt-die-ezb-im-maerz-nach-auf-diese-acht-faktoren-kommt-es-an/100277855.html",
+   "title": "Geldpolitik: Legt die EZB im M\u00e4rz nach? Auf diese acht Faktoren kommt es an",
    "tier": 2,
    "kind": "news"
   },
@@ -334,10 +352,16 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
+   "scale": 6.5,
+   "permanence": 5.5,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-17T00:16:20+00:00",
  "merged_event_ids": [
-  "0e2e4a818c6b37d1"
+  "4a0c2a0ab08f9f88"
  ]
 }

@@ -5,14 +5,16 @@
  "summary_long": "The European Commission has levied a record \u20ac1.91 billion fine against TikTok, marking the largest penalty issued to date under the Digital Services Act. Regulators concluded that the platform neglected the serious risks that its addictive design elements\u2014specifically infinite scrolling, default video autoplay, and excessive push notifications\u2014pose to the well-being of its approximately 189 million users across the 27 European Union member states, with a particular emphasis on minors and vulnerable adults. Alongside the fine, the Commission issued binding orders requiring TikTok to disable infinite scroll and default autoplay functions. TikTok must settle the financial penalty within three months and has until late May 2027 to submit and execute the measures necessary to address the violations. The company has publicly stated its disagreement with the findings and intends to challenge the decision in court.",
  "simple_summary": "The European Union has fined the video app TikTok nearly two billion euros for making its app too addictive for young people. Regulators told the company to turn off features like infinite scrolling and automatic video playing. TikTok disagrees with the decision and plans to fight it.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 4.5,
- "composite": 4.8,
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 7.0,
  "score_flags": [
   "intent_cap",
   "median_of_2_judgments",
-  "median_of_2_judgments"
+  "median_of_2_judgments",
+  "plateau_reranked",
+  "median_of_4_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -20,13 +22,13 @@
   "Policy & Law",
   "AI & Technology"
  ],
- "source_count": 38,
- "outlet_count": 38,
+ "source_count": 45,
+ "outlet_count": 45,
  "lineage_count": 16,
  "news_source_count": 16,
  "news_lineage_count": 16,
  "analysis_sources": [],
- "item_count": 50,
+ "item_count": 69,
  "languages": [
   "en"
  ],
@@ -41,12 +43,15 @@
  "early_developing": false,
  "sources": [
   "20minutos",
+  "ABC Color",
+  "BBC Russian",
   "BBC World",
   "CNA",
   "CNBC Top News",
   "Cyprus Mail",
   "Der Spiegel",
   "Der Standard",
+  "Deutsche Welle (Deutsch)",
   "Deutsche Welle (Espa\u00f1ol)",
   "Die Welt",
   "Die Zeit",
@@ -64,7 +69,9 @@
   "Handelsblatt",
   "Investing.com",
   "La Vanguardia",
+  "Lianhe Zaobao",
   "Malay Mail",
+  "Meduza",
   "NYT Business",
   "ORF",
   "Politico Europe",
@@ -72,7 +79,9 @@
   "Stuff",
   "S\u00fcddeutsche Zeitung",
   "Tech Policy Press",
+  "The Asahi Shimbun",
   "Times of Malta",
+  "To Vima",
   "Vanguard (Nigeria)",
   "ZDF heute",
   "heise online",
@@ -126,6 +135,13 @@
    "source": "RT\u00c9 News",
    "url": "https://www.rte.ie/news/europe/2026/1217/1603233-tiktok-fine",
    "title": "TikTok fined \u20ac1.91bn by EU over harmful, addictive design",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ORF",
+   "url": "https://orf.at/stories/3451316",
+   "title": "EU verh\u00e4ngt Rekordstrafe gegen TikTok",
    "tier": 1,
    "kind": "news"
   },
@@ -382,6 +398,62 @@
    "kind": "news"
   },
   {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/ciencia/2026/12/17/bruselas-impone-a-tiktok-multa-record-de-1910-millones-de-euros-por-su-diseno-adictivo",
+   "title": "Bruselas impone a TikTok multa r\u00e9cord de 1.910 millones de euros por su dise\u00f1o adictivo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Asahi Shimbun",
+   "url": "http://www.asahi.com/articles/ASVDK3GXNVDKUHBI001M.html",
+   "title": "EU\u3001TikTok\u306b3310\u5104\u5186\u5236\u88c1\u91d1 \u300c\u672a\u6210\u5e74\u306e\u5fc3\u8eab\u306b\u60aa\u5f71\u97ff\u300d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000354809/eu-verlangt-umbau-von-tiktok-und-verhaengt-19-milliarden-euro-strafe",
+   "title": "Suchtgefahr durch App-Design: EU brummt TikTok Milliardenstrafe auf",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Deutsch)",
+   "url": "https://www.dw.com/de/eu-verh\u00e4ngt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-rdf",
+   "title": "EU verh\u00e4ngt Milliardenstrafe gegen Tiktok",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/warum-tiktok-fast-zwei-milliarden-euro-zahlen-soll-201784329.html",
+   "title": "Versto\u00df gegen EU-Gesetz: Warum TikTok fast zwei Milliarden Euro zahlen soll",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Suchtfaktor-Videofeed-EU-verhaengt-Milliardenstrafe-gegen-TikTok-11564348.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "DSA-Rekordstrafe: TikTok muss Algorithmus und Design \u00e4ndern",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Spiegel",
+   "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-mautprozess-gegen-andreas-scheuer-eu-sanktion-fuer-tiktok-schlagzeuger-fluch-a-55a9f448-4b2b-4774-9b14-b14a15d49399",
+   "title": "News des Tages: Mautprozess gegen Andreas Scheuer, EU-Sanktion f\u00fcr TikTok, Schlagzeuger-Fluch",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Spiegel",
+   "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4",
+   "title": "Ihr Kind h\u00e4ngt am Smartphone wie ein Zombie? Jetzt muss TikTok eine Miliardenstrafe daf\u00fcr zahlen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Golem.de",
    "url": "https://www.golem.de/news/gemini-fuer-kinder-google-zahlt-1-milliarde-us-dollar-rekordstrafe-2612-216479.html",
    "title": "Gemini f\ufffdr Kinder: Google zahlt 1 Milliarde US-Dollar Rekordstrafe",
@@ -429,6 +501,20 @@
    "title": "Multa r\u00e9cord de Bruselas a Tiktok por su dise\u00f1o adictivo: \"La 'app' funciona como una tragaperras\"",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "taz",
+   "url": "https://taz.de/Hoechste-EU-Strafe-gegen-einen-Digitalkonzern-jemals-Deshalb-muss-TikTok-bezahlen/!6239388",
+   "title": "Historische Summe: EU-Milliardenstrafe gegen Tiktok",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "taz",
+   "url": "https://taz.de/Strafe-fuer-Tiktok/!6239360",
+   "title": "Strafe f\u00fcr Tiktok: \u00c4nderungen nur scheibchenweise",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873",
@@ -439,10 +525,18 @@
    "scale": 5.0,
    "permanence": 3.0,
    "composite": 4.0
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
+   "scale": 6.0,
+   "permanence": 3.0,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-17T10:50:47+00:00",
  "merged_event_ids": [
-  "88a7a268f25f3731"
+  "005688c81059a23d",
+  "a9914050a7fdf8ba",
+  "f54e4ba12da30be5"
  ]
 }

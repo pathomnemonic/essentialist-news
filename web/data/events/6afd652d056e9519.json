@@ -10,11 +10,13 @@
    "text": "Outlets report slightly differing total values, ranging from roughly 4.2 billion to 4.3 billion euros."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 6.5,
- "composite": 5.8,
+ "composite": 6.0,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -101,6 +103,12 @@
    "scale": 5.0,
    "permanence": 6.5,
    "composite": 5.8
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
+   "scale": 5.5,
+   "permanence": 6.5,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-17T15:04:47+00:00"

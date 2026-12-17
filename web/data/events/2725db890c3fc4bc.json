@@ -10,11 +10,13 @@
    "text": "Outlets differ on whether this exit signals a broader decline for the North Sea or merely a transition to more specialized, smaller operators."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.0,
+ "permanence": 5.5,
+ "composite": 5.8,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -95,6 +97,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
+   "scale": 6.0,
+   "permanence": 5.5,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-14T00:10:14+00:00"

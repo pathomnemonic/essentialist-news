@@ -10,12 +10,13 @@
    "text": "Some outlets emphasize the immediate blow to her 2028 presidential ambitions, while others focus on the broader institutional struggle between rival political dynasties."
   }
  ],
- "scale": 5.0,
- "permanence": 6.5,
- "composite": 5.8,
+ "scale": 6.0,
+ "permanence": 7.0,
+ "composite": 6.5,
  "pre_score": 7.0,
  "score_flags": [
-  "median_of_2_judgments"
+  "median_of_2_judgments",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -338,6 +339,12 @@
    "at": "2026-12-16T23:02:05+00:00",
    "scale": 5.0,
    "permanence": 8.0,
+   "composite": 6.5
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
+   "scale": 6.0,
+   "permanence": 7.0,
    "composite": 6.5
   }
  ],

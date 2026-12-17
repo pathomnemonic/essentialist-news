@@ -5,11 +5,13 @@
  "summary_long": "The European Union has formally approved its 22nd package of sanctions against Russia, extending existing restrictions through December 2029 while targeting additional entities, individuals, and economic sectors. The new measures broaden restrictions on Russia's military and industrial supply chains, add dozens of vessels to the shadow fleet blacklist, and ban maritime services for certain oil and liquefied natural gas tankers. Additionally, the package includes measures aimed at tightening enforcement against sanctions evasion through digital assets, notably by restricting transactions involving specific crypto platforms and payment networks in Central Asia. The decision follows ongoing diplomatic efforts to limit Moscow's revenue generation for its military campaign in Ukraine, with European leaders emphasizing tighter enforcement mechanisms to close loopholes used by intermediaries.",
  "simple_summary": "The European Union has passed a new set of penalties against Russia to restrict its economy and military funding. The measures add more ships to a blacklist and block certain digital currency transactions used to bypass existing trade restrictions.",
  "sources_differ": null,
- "scale": 5.0,
+ "scale": 6.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.8,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -111,6 +113,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-17T22:47:37.717739+00:00",
+   "scale": 6.5,
+   "permanence": 5.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-17T08:28:44+00:00"
