@@ -6,8 +6,8 @@
  "simple_summary": "The European Union has fined the video app TikTok nearly two billion euros for making its app too addictive for young people. Regulators told the company to turn off features like infinite scrolling and automatic video playing. TikTok disagrees with the decision and plans to fight it.",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 6.0,
- "composite": 5.5,
+ "permanence": 5.5,
+ "composite": 5.2,
  "pre_score": 7.0,
  "score_flags": [
   "intent_cap",
@@ -15,6 +15,7 @@
   "median_of_2_judgments",
   "plateau_reranked",
   "median_of_4_judgments",
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -23,13 +24,13 @@
   "Policy & Law",
   "AI & Technology"
  ],
- "source_count": 45,
- "outlet_count": 45,
+ "source_count": 47,
+ "outlet_count": 47,
  "lineage_count": 16,
  "news_source_count": 16,
  "news_lineage_count": 16,
  "analysis_sources": [],
- "item_count": 82,
+ "item_count": 88,
  "languages": [
   "en"
  ],
@@ -45,6 +46,7 @@
  "sources": [
   "20minutos",
   "ABC Color",
+  "ANSA",
   "BBC Russian",
   "BBC World",
   "CNA",
@@ -73,6 +75,7 @@
   "Lianhe Zaobao",
   "Malay Mail",
   "Meduza",
+  "Mobile World Live",
   "NYT Business",
   "ORF",
   "Politico Europe",
@@ -90,6 +93,13 @@
   "taz"
  ],
  "links": [
+  {
+   "source": "ANSA",
+   "url": "https://www.ansa.it/sito/notizie/economia/aziende/2026/12/17/maximulta-ue-da-19-miliardi-a-tik-tok-la-piattaforma-fa-ricorso-decisione-politica_889b1460-2ce4-47e4-89dd-22fe631a7726.html",
+   "title": "Scroll infinito e design compulsivo, maxi multa Ue a TikTok",
+   "tier": 1,
+   "kind": "news"
+  },
   {
    "source": "ZDF heute",
    "url": "https://www.zdfheute.de/wirtschaft/unternehmen/google-ki-schulen-strafe-100.html",
@@ -145,6 +155,34 @@
    "title": "EU verh\u00e4ngt Rekordstrafe gegen TikTok",
    "tier": 1,
    "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/union-europea-multa-a-tiktok-con-2-mil-mdd-por-diseno-adictivo-exige-eliminar-scroll-infinito-y-funciones-que-enganchan-a-usuarios",
+   "title": "Uni\u00f3n Europea multa a TikTok con 2 mil mdd por dise\u00f1o adictivo; exige eliminar scroll infinito y funciones de enganche",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
+   "title": "Bruselas multa a TikTok con 1.900 millones por ignorar los da\u00f1os del dise\u00f1o adictivo de su \u2018app\u2019: \u201cFunciona como una tragaperras\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/mundo/internacional/ue-impone-a-tiktok-multa-record-de-us-2100-millones-por-su-diseno-adictivo-noticia",
+   "title": "UE impone a TikTok multa r\u00e9cord de US$ 2,100 millones por su dise\u00f1o adictivo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/opinion/2026-12-18/multa-a-una-plataforma-adictiva.html",
+   "title": "Multa a una plataforma adictiva",
+   "tier": 2,
+   "kind": "analysis"
   },
   {
    "source": "Frankfurter Allgemeine",
@@ -371,30 +409,9 @@
    "kind": "news"
   },
   {
-   "source": "Gesti\u00f3n",
-   "url": "https://gestion.pe/mundo/internacional/ue-impone-a-tiktok-multa-record-de-us-2100-millones-por-su-diseno-adictivo-noticia",
-   "title": "UE impone a TikTok multa r\u00e9cord de US$ 2,100 millones por su dise\u00f1o adictivo",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "El Comercio (Per\u00fa)",
    "url": "https://elcomercio.pe/mundo/europa/europa-impone-a-tiktok-multa-record-de-1910-millones-de-euros-por-su-diseno-adictivo-ultimas-noticia",
    "title": "Europa impone a TikTok multa r\u00e9cord de 1.910 millones de euros por su dise\u00f1o adictivo",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "El Pa\u00eds",
-   "url": "https://elpais.com/tecnologia/2026-12-17/bruselas-multa-a-tiktok-con-1900-millones-por-ignorar-el-diseno-adictivo-de-su-app-funciona-como-una-tragaperras.html",
-   "title": "Bruselas multa a TikTok con 1.900 millones por ignorar los da\u00f1os del dise\u00f1o adictivo de su \u2018app\u2019: \u201cFunciona como una tragaperras\u201d",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "El Universal",
-   "url": "https://www.eluniversal.com.mx/mundo/union-europea-multa-a-tiktok-con-2-mil-mdd-por-diseno-adictivo-exige-eliminar-scroll-infinito-y-funciones-que-enganchan-a-usuarios",
-   "title": "Uni\u00f3n Europea multa a TikTok con 2 mil mdd por dise\u00f1o adictivo; exige eliminar scroll infinito y funciones que enganchan a usuarios",
    "tier": 2,
    "kind": "news"
   },
@@ -452,6 +469,13 @@
    "url": "https://www.spiegel.de/netzwelt/apps/ein-hinweis-auf-die-bildschirmzeit-den-man-mit-einem-klick-wegwischen-kann-duerfte-kaum-ausreichen-a-048ad6ed-d3f3-44de-98d4-b5f9aa26f0d4",
    "title": "Ihr Kind h\u00e4ngt am Smartphone wie ein Zombie? Jetzt muss TikTok eine Miliardenstrafe daf\u00fcr zahlen",
    "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Mobile World Live",
+   "url": "https://www.mobileworldlive.com/spanish/la-comision-europea-multa-a-tiktok-con-casi-2-000-millones-de-euros",
+   "title": "La Comisi\u00f3n Europea multa a TikTok con casi 2.000 millones de euros",
+   "tier": 3,
    "kind": "news"
   },
   {
@@ -536,6 +560,6 @@
  ],
  "event_date": "2026-12-17T10:50:47+00:00",
  "merged_event_ids": [
-  "4a5c51aaafadd817"
+  "d3c6e08632888b1d"
  ]
 }
