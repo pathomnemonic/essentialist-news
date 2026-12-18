@@ -1,19 +1,21 @@
 {
  "id": "723960012e025df2",
- "headline": "Nearly pristine gas in a galaxy one billion years after the Big Bang",
- "consensus_summary": "Abstract Excitation of carbon and oxygen ions is the primary mechanism by which collapsing gas clouds dissipate heat to form new stars.",
- "summary_long": "Abstract Excitation of carbon and oxygen ions is the primary mechanism by which collapsing gas clouds dissipate heat to form new stars. At early cosmic times, in galaxies with chemically pristine gas, many stars are expected to have masses far larger than the mass of our Sun owing to the deficit in these elements1,2. We searched for ultra-metal-poor galaxies using their spectroscopic absorption signatures in front of bright background quasars, using the new Gemini High-resolution Optical Spectrograph (GHOST)3,4.",
- "simple_summary": "Abstract Excitation of carbon and oxygen ions is the primary mechanism by which collapsing gas clouds dissipate heat to form new stars.",
+ "headline": "Astronomers discover exceptionally pristine early galaxy using GHOST spectrograph",
+ "consensus_summary": "Astronomers utilizing the Gemini South telescope and its GHOST instrument have identified a galaxy, designated UMP-DLA-1, containing gas composed almost entirely of hydrogen and helium formed during the Big Bang. With a carbon-to-hydrogen ratio 11,000 times lower than that of the Sun, the galaxy exhibits the lowest metallicity ever recorded, offering unprecedented insight into the chemical composition and star formation processes of the early universe.",
+ "summary_long": "Researchers operating the Gemini High-resolution Optical Spectrograph have discovered an ultra-metal-poor galaxy located approximately one billion years after the Big Bang. Spectroscopic absorption signatures in front of a bright background quasar revealed neutral hydrogen gas with a metallicity level four times lower than any previously observed reservoir. Because the gas lacks sufficient carbon and oxygen ions to efficiently dissipate heat through cooling mechanisms, collapsing gas clouds in the galaxy were forced to form extremely massive stars. This environment provides astronomers with a direct empirical window into the nature of first-generation stellar populations and the chemical yields that preceded modern stellar evolution.",
+ "simple_summary": "Scientists have found a very old and simple galaxy made almost entirely of hydrogen and helium from the beginning of the universe. Because it lacks heavier elements like carbon and oxygen, the stars that formed there had to be giant. This discovery helps researchers understand how the very first stars in the universe were born.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 2.5,
+ "permanence": 8.0,
+ "composite": 5.2,
  "pre_score": 5.8,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -27,7 +29,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -95,9 +99,15 @@
  "score_history": [
   {
    "at": "2026-12-16T00:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
+   "scale": 2.0,
+   "permanence": 8.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-18T21:56:13.691709+00:00",
+   "scale": 2.5,
+   "permanence": 8.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-16T00:00:00+00:00"

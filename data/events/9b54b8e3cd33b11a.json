@@ -6,10 +6,12 @@
  "simple_summary": "- Published Andy Burnham has said he will call out Vladimir Putin and not walk out of meetings at the G20 summit attended remotely by Russia's president, having \"thought carefully about this\".",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 3.5,
+ "composite": 4.2,
  "pre_score": 4.9,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "extractive",
  "scored_by": "extractive",
  "domains": [
@@ -75,6 +77,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-18T21:56:13.691709+00:00",
+   "scale": 5.0,
+   "permanence": 3.5,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-14T09:15:49+00:00"
