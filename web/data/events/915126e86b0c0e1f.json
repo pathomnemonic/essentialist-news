@@ -1,24 +1,25 @@
 {
  "id": "915126e86b0c0e1f",
- "headline": "Waymo Releases Expanded Fleet Safety Data as Tesla Seeks California Robotaxi Permits",
- "consensus_summary": "Waymo has published an updated safety dataset covering more than 339 million miles of autonomous vehicle driving across multiple U.S. cities, asserting that its technology prevents over two injury-causing crashes daily compared to human driver baselines. The disclosure coincides with Tesla filing for driverless vehicle testing permits in California and growing industry scrutiny comparing collision rates across autonomous operators.",
- "summary_long": "Waymo released its most extensive safety report to date, incorporating operational data from six additional U.S. metropolitan areas including Dallas, Houston, Miami, Nashville, Orlando, and San Antonio. The company claims its driverless system significantly outperforms human drivers in preventing injury crashes over 339 million total miles driven. Simultaneously, Tesla has applied for driverless testing permits in California, signaling an intention to expand its robotaxi efforts into Waymo's primary operating territory. Recent industry comparisons indicate that when standardizing crash definitions across both fleets, Tesla's and Waymo's injury crash rates per million miles are roughly equivalent, although Waymo has accumulated a vastly larger volume of fully driverless miles.",
- "simple_summary": "Waymo shared new data showing its self-driving cars cause fewer injuries than human drivers over 339 million miles. At the same time, Tesla applied for permits to test its own driverless cars in California. Analysts are now comparing safety records between the two rival companies.",
+ "headline": "Waymo and Tesla Advance Autonomous Vehicle Operations as Safety Data Comes Under Scrutiny",
+ "consensus_summary": "Waymo has released updated safety metrics spanning 339 million operational miles across several major U.S. cities, reporting a significant reduction in injury-causing crashes compared to human drivers. Meanwhile, Tesla has formally applied for a permit to test driverless vehicles on public roads in California, signaling plans to launch autonomous ride-hailing in Waymo's main market. Industry comparisons show that when evaluated using identical reporting standards, both companies record similar injury crash rates of roughly 0.63 to 0.64 per million miles, though Waymo's commercial dataset is vastly larger.",
+ "summary_long": "Waymo expanded its public Safety Impact Data Hub to include performance figures from operational fleets in cities such as Dallas, Houston, Miami, and San Francisco. The company asserts its autonomous driver prevents more than two injury crashes per day compared to average human driver baselines over 339 million miles. At the same time, Tesla filed for a driverless testing permit with California regulators, moving closer to testing autonomous rides in the state. Media analysis of both fleets highlights nuanced differences in safety reporting: while Tesla publicizes zero injuries for its driverless robotaxi operations, applying Waymo's stricter accounting criteria counts two injury incidents, bringing Tesla's rate per million miles nearly even with Waymo's. Additionally, Waymo announced a promotional partnership with the San Francisco 49ers as it seeks to expand passenger adoption in northern California.",
+ "simple_summary": "Waymo shared new data showing its self-driving cars cause fewer crashes than human drivers across millions of test miles. Meanwhile, Tesla asked California for permission to start testing its own driverless cars in the state. Analyses show that both companies have similar crash rates per mile when measured using the same rules.",
  "sources_differ": [
   {
    "type": "interpretation",
-   "text": "Outlets differ on Tesla's safety performance, with one highlighting Tesla's claim of zero injuries while another notes that applying Waymo's reporting standards reveals a comparable crash rate."
+   "text": "Tesla reports zero injuries for its robotaxi fleet, while third-party analysis using Waymo's counting rules identifies two injury incidents, placing both companies at nearly identical crash rates per mile."
   }
  ],
- "scale": 3.5,
- "permanence": 3.0,
- "composite": 3.2,
+ "scale": 3.0,
+ "permanence": 2.5,
+ "composite": 2.8,
  "pre_score": 4.6,
  "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -75,9 +76,9 @@
  "score_history": [
   {
    "at": "2026-12-16T18:58:31+00:00",
-   "scale": 3.5,
-   "permanence": 3.0,
-   "composite": 3.2
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-16T18:58:31+00:00"

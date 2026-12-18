@@ -1,19 +1,24 @@
 {
  "id": "eefae68f0380a08b",
- "headline": "Meet Skydive",
- "consensus_summary": "Use your computer at the speed of thought.",
- "summary_long": "Use your computer at the speed of thought. Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10\u00d7 faster than ChatGPT\u2019s existing computer use capabilities.",
- "simple_summary": "Use your computer at the speed of thought.",
- "sources_differ": null,
+ "headline": "OpenAI releases Skydive, a real-time computer-control agent for macOS",
+ "consensus_summary": "OpenAI has launched Skydive, a new desktop interface for macOS that allows users to operate computer applications using voice commands and natural language in real time. The software processes live video feeds of the user's desktop alongside audio streams to execute tasks significantly faster than previous AI computer-use iterations. Available initially to ChatGPT Pro and Business users outside Europe, the tool integrates safety safeguards and real-time privacy measures while raising operational cost and security considerations.",
+ "summary_long": "OpenAI has rolled out Skydive, a voice-driven computer-control agent integrated into the ChatGPT desktop application for macOS. The tool turns spoken or typed instructions into real-time actions by streaming a continuous video feed of the desktop directly to the underlying model, bypassing the slower screenshot-and-response loops of earlier iterations. Designed to accelerate workflows across various desktop applications, Skydive operates at speeds substantially higher than standard human interaction or previous AI capabilities. While analysts and early testers highlight its potential to transform computing interfaces and task execution, the release has also surfaced industry concerns regarding data privacy, security risks, and the computational costs required for widespread business adoption.",
+ "simple_summary": "OpenAI made a new tool for Mac computers that lets you control your apps just by talking to it. The computer listens to your voice and watches the screen to do work much faster than before. People are excited about how it helps us use computers, but some are worried about privacy and safety.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the breakthrough in computing speed and user experience, while others focus primarily on enterprise privacy and cost concerns."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Policy & Law"
+  "AI & Technology"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -26,7 +31,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "Europe"
+ ],
  "subtopics": [],
  "single_source": false,
  "early_developing": false,
