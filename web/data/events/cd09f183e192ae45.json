@@ -1,17 +1,26 @@
 {
  "id": "cd09f183e192ae45",
- "headline": "Mudslide kills at least 19 in Peruvian Andes",
- "consensus_summary": "A mudslide in the Peruvian Andes buried several hillside homes, killing at least 19 people and displacing dozens of families, authorities have said.",
- "summary_long": "A mudslide in the Peruvian Andes buried several hillside homes, killing at least 19 people and displacing dozens of families, authorities have said. More than a dozen people were still missing after the torrent of mud and rocks swept through the Ascension district of the city of Huancavelica on Wednesday night, Peruvian officials said. \"So far, 19 people have been recovered dead, and 13 are missing,\" Deputy Defence Minister Edwin Zegarra said at the end of last night's search.",
- "simple_summary": "A mudslide in the Peruvian Andes buried several hillside homes, killing at least 19 people and displacing dozens of families, authorities have said.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Mudslide in Peruvian Andes Kills at Least Nineteen",
+ "consensus_summary": "A destructive mudslide struck the Ascension district of Huancavelica in the Peruvian Andes, destroying dozens of homes and resulting in at least 19 deaths. Emergency response teams, including police and firefighters, have been deployed to search for more than a dozen missing individuals and assist displaced families following the torrential slide of mud and rocks triggered by heavy rains.",
+ "summary_long": "A devastating mudslide struck the Ascension district of the city of Huancavelica in the Peruvian Andes, burying numerous hillside homes under a heavy torrent of mud and rocks and leaving at least 19 people dead. More than a dozen residents remain missing as rescue workers utilize basic tools and manual labor to sift through unstable debris in hazardous conditions. Local authorities report that dozens of homes were destroyed or severely damaged when a water channel breached following heavy seasonal rains. President Keiko Fujimori announced the mobilization of emergency teams and humanitarian aid to support the affected population, while rescue operations continue to face severe obstacles due to precarious terrain and a lack of adequate lighting.",
+ "simple_summary": "A large wall of mud and rocks crashed down a mountainside in Peru, destroying many homes and killing at least nineteen people. Rescue workers are using shovels to look for people who are still missing after heavy rains caused the disaster.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "While most reports cite a death toll of 19, BBC Science initially reported at least 13 deaths."
+  },
+  {
+   "type": "interpretation",
+   "text": "BBC Science explicitly attributes the rainfall driving the landslip to El Ni\u00f1o, whereas other reports note broader seasonal rains without specifying the climate phenomenon's direct role."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
   "Climate & Energy"
  ],
@@ -81,9 +90,9 @@
  "score_history": [
   {
    "at": "2026-12-17T20:51:07+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-17T20:51:07+00:00"

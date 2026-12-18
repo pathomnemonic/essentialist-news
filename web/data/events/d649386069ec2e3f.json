@@ -1,19 +1,25 @@
 {
  "id": "d649386069ec2e3f",
- "headline": "UK government scraps low-emissions hydrogen target",
- "consensus_summary": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was \u2018misaligned\u2019",
- "summary_long": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was \u2018misaligned\u2019",
- "simple_summary": "Energy department says goal set by Boris Johnson in 2022 to produce 10GW of low-carbon hydrogen by 2030 was \u2018misaligned\u2019",
- "sources_differ": null,
+ "headline": "UK Scraps 2030 Low-Carbon Hydrogen Production Target",
+ "consensus_summary": "The UK government has abandoned its official goal to generate 10 gigawatts of low-carbon hydrogen by 2030, stating that the target established in 2022 was misaligned with economic and technological realities. The revision comes alongside broader shifts across Europe, where governments and industrial developers are narrowing hydrogen's focus toward heavy industry and maritime transport while pulling back from applications like road freight and land transport infrastructure.",
+ "summary_long": "The British government has officially discarded its target to produce 10 gigawatts of low-carbon hydrogen by 2030, a goal originally set in 2022 under former Prime Minister Boris Johnson. Official statements framed the decision as a necessary recalibration to focus resources on achievable reindustrialization and targeted decarbonization in industrial heartlands rather than chasing broad production quotas. The move reflects a wider European reassessment of hydrogen's commercial viability: for example, state-backed entities in Norway have recently halted funding for hydrogen truck refueling infrastructure after projects failed to materialize, redirecting subsidies toward maritime transport. Industry analysts note that while hydrogen remains central to long-term plans for steelmaking, shipping, and heavy industrial processes, its high production costs and distribution hurdles have led governments to retreat from short-term transport and home-heating targets.",
+ "simple_summary": "The UK government has cancelled its goal to produce large amounts of hydrogen fuel by 2030. Officials said the old plan was not realistic, matching a wider trend across Europe where governments are cutting back on hydrogen plans for cars and trucks to focus on heavy industry.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Official statements frame the policy shift as a refreshed, clear vision for industrial jobs, whereas financial media highlights the scrap of previously promised climate targets."
+  }
+ ],
  "scale": 4.0,
  "permanence": 4.0,
  "composite": 4.0,
  "pre_score": 4.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -26,7 +32,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "Europe"
+ ],
  "subtopics": [],
  "single_source": false,
  "early_developing": false,
