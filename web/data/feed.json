@@ -1,7 +1,103 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-18T04:15:27.844205+00:00",
+ "generated_at": "2026-12-18T05:25:45.082841+00:00",
  "events": [
+  {
+   "id": "6669cb4192688d41",
+   "headline": "Nvidia CEO Jensen Huang linked to illicit GPU shipments to China",
+   "consensus_summary": "Nvidia CEO Jensen Huang is facing scrutiny following reports of a personal relationship with an individual alleged to be a Chinese intelligence operative involved in the illegal smuggling of approximately 240,000 high-end AI processors into China. The situation has drawn the attention of U.S. government officials, including Commerce Secretary Howard Lutnick, amid concerns regarding the circumvention of national security export controls on advanced semiconductor technology.",
+   "summary_long": "Reports have emerged detailing a personal relationship between Nvidia CEO Jensen Huang and an alleged Chinese spy who reportedly facilitated the smuggling of 240,000 Nvidia GPUs into China, bypassing strict U.S. export restrictions. The scandal has escalated to the highest levels of the U.S. government, with reports indicating that President Trump was briefed on the matter but did not take immediate action. The incident has triggered a crisis for Nvidia, raising questions about the company's internal oversight, the security of its supply chain, and the potential for long-term damage to its relationship with the U.S. government. While the scandal involves personal conduct, the primary concern for regulators and industry analysts is the breach of national security protocols and the erosion of the 'founder-led' corporate culture that has defined Silicon Valley's recent growth.",
+   "simple_summary": "The head of the computer chip company Nvidia is in trouble after reports linked him to a person accused of spying for China. This person allegedly helped smuggle thousands of powerful Nvidia chips into China, breaking U.S. laws meant to keep this technology safe. The U.S. government is now investigating how these chips were moved and what the company knew about it.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether the scandal is primarily a personal failure of leadership or a systemic indictment of Silicon Valley's unchecked founder culture."
+    }
+   ],
+   "scale": 7.0,
+   "permanence": 6.5,
+   "composite": 6.8,
+   "pre_score": 5.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 5,
+   "news_source_count": 3,
+   "news_lineage_count": 5,
+   "analysis_sources": [],
+   "item_count": 5,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia"
+   ],
+   "subtopics": [
+    "Chips"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Platformer",
+    "The Economist Business",
+    "The Economist United States"
+   ],
+   "links": [
+    {
+     "source": "The Economist Business",
+     "url": "https://www.economist.com/business/2026/11/11/there-has-never-been-a-scandal-like-the-jensen-huang-affair",
+     "title": "There has never been a scandal like the Jensen Huang affair",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist United States",
+     "url": "https://www.economist.com/united-states/2026/11/13/the-jensen-huang-scandal-reaches-donald-trumps-cabinet",
+     "title": "The Jensen Huang scandal reaches Donald Trump’s cabinet",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Business",
+     "url": "https://www.economist.com/business/2026/11/12/jensen-huangs-recklessness-leaves-nvidia-with-no-good-options",
+     "title": "Jensen Huang’s recklessness leaves Nvidia with no good options",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Platformer",
+     "url": "https://www.platformer.news/following-jensen-huangs-affair-with-an-alleged-chinese-spy-and-gpu-smuggler",
+     "title": "Following: Jensen Huang’s affair with an alleged Chinese spy and GPU smuggler",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Platformer",
+     "url": "https://www.platformer.news/jensen-huang-resigns-founder-cult-accountability",
+     "title": "Jensen Huang and the end of the ‘lol nothing matters’ era of American politics",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.economist.com/business/2026/11/11/there-has-never-been-a-scandal-like-the-jensen-huang-affair",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-11T00:56:40+00:00",
+     "scale": 7.0,
+     "permanence": 6.5,
+     "composite": 6.8
+    }
+   ],
+   "event_date": "2026-11-11T00:56:40+00:00"
+  },
   {
    "id": "9f337da100340497",
    "headline": "Researchers release comprehensive neuronal connectivity map of the mouse brain",
@@ -197,6 +293,77 @@
     }
    ],
    "event_date": "2026-12-17T15:04:47+00:00"
+  },
+  {
+   "id": "085c752821a70a32",
+   "headline": "Canada officially declares the Eskimo curlew extinct",
+   "consensus_summary": "The Canadian government has formally classified the Eskimo curlew as extinct, marking the first time in over a century that a bird species has been officially removed from the country's list of living wildlife. Once numbering in the millions, the shorebird was decimated by overhunting and habitat loss during the 19th and early 20th centuries, with the last confirmed sighting occurring more than 60 years ago.",
+   "summary_long": "Canadian authorities have officially declared the Eskimo curlew extinct, acknowledging that the species has not been seen in over six decades. This shorebird, which historically migrated between the Arctic and Argentina in massive flocks, was once one of the most abundant birds in the Americas before commercial hunting and the destruction of its prairie habitats led to a rapid population collapse. While the species had been considered critically endangered for years, this formal designation serves as a final recognition of its disappearance. The loss of the Eskimo curlew highlights the long-term consequences of unchecked environmental exploitation and serves as a stark case study for modern conservation efforts aimed at preventing similar outcomes for other vulnerable species.",
+   "simple_summary": "Canada has officially declared that the Eskimo curlew bird is extinct. This bird used to fly in huge groups across the Americas, but it disappeared because of too much hunting and the loss of its natural home. It is the first time in over 100 years that a bird has been officially declared gone forever in Canada.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "One source emphasizes the historical context of Canadian bird conservation, while the other focuses on the broader ecological lessons regarding species protection."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 10.0,
+   "composite": 6.0,
+   "pre_score": 3.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Discover Magazine",
+    "NYT Climate"
+   ],
+   "links": [
+    {
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
+     "title": "Canada Declares a Bird Extinct, Over 60 Years After Its Last Sighting",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Discover Magazine",
+     "url": "https://www.discovermagazine.com/eskimo-curlew-is-now-declared-globally-extinct-a-first-for-canadian-birds-in-over-a-century-50135",
+     "title": "Eskimo Curlew Is Now Declared Globally Extinct, a First for Canadian Birds in Over a Century",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/15/climate/eskimo-curlew-bird-extinct-canada.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T01:19:58+00:00",
+     "scale": 2.0,
+     "permanence": 10.0,
+     "composite": 6.0
+    }
+   ],
+   "event_date": "2026-12-16T01:19:58+00:00"
   },
   {
    "id": "679ab3ef05fd7029",
@@ -853,6 +1020,77 @@
    "event_date": "2026-12-16T00:00:00+00:00"
   },
   {
+   "id": "22e6e0b562e8c502",
+   "headline": "New forecast predicts catastrophic coral bleaching across major global reef systems",
+   "consensus_summary": "A new analysis from the Climate Risk Lab and the Barcelona Supercomputing Center projects that 77% of coral reefs in the Indian Ocean, the Great Barrier Reef, and the Coral Triangle face severe bleaching risks between December 2026 and May 2027. Researchers attribute this surge in heat stress primarily to human-caused climate change, noting that the likelihood of such bleaching events has increased ninefold for the Great Barrier Reef compared to a pre-industrial climate baseline.",
+   "summary_long": "A new predictive analysis warns of a catastrophic mass coral bleaching event expected to unfold over the next six months. By utilizing satellite observations and climate modeling, researchers determined that nearly 80% of reefs in key tropical regions are at severe risk of bleaching, a process where corals expel the algae essential for their survival due to prolonged heat stress. The study employs attribution analysis to isolate the impact of anthropogenic warming, concluding that human-induced climate change is the primary driver of this increased risk, significantly outweighing the temporary influence of the current El Niño cycle. While the methodology for temperature forecasting has undergone peer review, the specific model used to translate these temperatures into bleaching predictions has not yet been independently verified. Experts note that while the findings align with existing evidence of reef degradation, the reliance on a single climate model introduces potential uncertainties in the forecast.",
+   "simple_summary": "Scientists predict that most of the world's coral reefs will suffer severe damage from heat over the next six months. This happens because the ocean is getting too warm, mostly due to human-caused climate change. When the water stays hot for too long, corals lose the tiny plants they need to survive and may die.",
+   "sources_differ": null,
+   "scale": 6.5,
+   "permanence": 5.0,
+   "composite": 5.8,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Carbon Brief",
+    "The Guardian Climate Crisis"
+   ],
+   "links": [
+    {
+     "source": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+     "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian Climate Crisis",
+     "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+     "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Carbon Brief",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZjhabXdLcGtNQ1VEM0Nua2FMaWhNYThEcDJxcTlWS3lmcGItM3FKQS1hYmVLNUI1RmR0Rml6dldPWGI0VjhhYngtcHZTVWZBRHJuaFYwVGxKTWFfdEJUaWZOVVBBT3k1Wl96ejJVM29TV3dmbFhZLUJVR2xSb3ZNQ3NHcnVyUzBzekVHdFhjMFc2ZXllMlBPZ1ZNMEZ0alhyUlc5bEVKcG4xc1JD?oc=5",
+     "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T23:01:00+00:00",
+     "scale": 6.5,
+     "permanence": 5.0,
+     "composite": 5.8
+    }
+   ],
+   "event_date": "2026-12-16T23:01:00+00:00"
+  },
+  {
    "id": "e7b8f602ebf4fccd",
    "headline": "European Union fines TikTok €1.91 billion under Digital Services Act over addictive design features",
    "consensus_summary": "The European Commission has imposed a record €1.91 billion fine on TikTok for violating the Digital Services Act by failing to properly assess and mitigate the risks posed by its addictive design features, such as infinite scroll, autoplay, and excessive push notifications, to its roughly 189 million users in the bloc, particularly minors. In addition to the financial penalty, regulators ordered the company to disable infinite scrolling and default video autoplay, giving TikTok three months to pay and until late May 2027 to implement the required operational changes. TikTok strongly disagreed with the decision and announced plans to appeal.",
@@ -1394,94 +1632,6 @@
    ]
   },
   {
-   "id": "c4c1110372975ebc",
-   "headline": "United States Imposes Sweeping Section 232 Tariffs and Floor Prices on Solar Imports",
-   "consensus_summary": "The United States has enacted a major new trade regime under Section 232, establishing import price floors and an additional tariff of around 15 percent on foreign solar panels, polysilicon, and related components. Taking effect to bolster domestic clean energy manufacturing, the measure significantly alters project economics across the American solar industry by raising baseline equipment costs and encouraging domestic supply chain investment.",
-   "summary_long": "A new trade policy enforcing Section 232 protections on the American solar market has officially taken effect, introducing the country's first price floors on imports of polysilicon, solar cells, and finished modules alongside a typical 15 percent tariff. The rules aim to protect and accelerate the development of domestic solar manufacturing by leveling price competition against cheaper foreign imports, particularly from Asia. While domestic manufacturers welcome the protection, project developers and installation companies face increased capital costs and potential delays as procurement strategies adjust to the higher price regime. The policy represents a major pivot in American clean energy industrial strategy, shifting emphasis from lowest-cost deployment to domestic supply chain resilience.",
-   "simple_summary": "The United States has placed new taxes and minimum prices on imported solar panels and materials. This rule is designed to encourage companies to make solar equipment inside the country. However, it will also make building new solar energy projects more expensive in the near term.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "PV Tech emphasizes the long-term readiness and manufacturing boost for domestic producers, while Canary Media focuses more immediately on the cost disruptions and anxiety among project developers."
-    }
-   ],
-   "scale": 5.5,
-   "permanence": 5.0,
-   "composite": 5.2,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Climate & Energy",
-    "Policy & Law"
-   ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 4,
-   "news_source_count": 2,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "North America"
-   ],
-   "subtopics": [
-    "Renewables"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Canary Media",
-    "PV Tech"
-   ],
-   "links": [
-    {
-     "source": "PV Tech",
-     "url": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
-     "title": "Section 232 explained: Is the US solar sector ready?",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "PV Tech",
-     "url": "https://www.pv-tech.org/section-232-boost-pv-manufacturing-usa",
-     "title": "Section 232 explained: Will it boost US PV manufacturing?",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "PV Tech",
-     "url": "https://www.pv-tech.org/us-section-232-solar-explainer",
-     "title": "US solar sector braces for sweeping Section 232 tariffs",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Canary Media",
-     "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
-     "title": "How America’s solar industry is reacting as big new tariffs set in",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-02T10:37:54+00:00",
-     "scale": 5.5,
-     "permanence": 5.0,
-     "composite": 5.2
-    }
-   ],
-   "event_date": "2026-12-02T10:37:54+00:00"
-  },
-  {
    "id": "4affcb293445567c",
    "headline": "International Criminal Court unseals arrest warrants for two senior Venezuelan security officials",
    "consensus_summary": "The International Criminal Court has unsealed arrest warrants for two high-ranking Venezuelan military figures, General Iván Rafael Hernández Dala and Colonel Alexander Enrique Granko Arteaga, on charges of crimes against humanity. The warrants allege that the officials oversaw systematic abuses including torture, rape, and political persecution during the administration of former President Nicolás Maduro as part of a state-led effort to suppress the political opposition. Although both men have previously held prominent security roles, the international tribunal's public action marks a formal step in addressing alleged atrocities committed in the country.",
@@ -1956,6 +2106,96 @@
    "event_date": "2026-11-24T12:37:32+00:00"
   },
   {
+   "id": "9b54b8e3cd33b11a",
+   "headline": "Putin Addresses G20 Leaders Remotely as Diplomacy Around Ukraine War Continues",
+   "consensus_summary": "Russian President Vladimir Putin addressed world leaders at the G20 summit in Miami via video link, defending Russia's actions in Ukraine and criticizing Western sanctions. UK Prime Minister Andy Burnham stated he would remain in the meeting to directly challenge Putin and demand an immediate ceasefire rather than staged walkouts. Concurrently, US President Donald Trump announced that Putin agreed to extend a holiday ceasefire with Ukraine across late December and early January, though global leaders remain divided on the prospects for lasting diplomatic progress.",
+   "summary_long": "During the G20 summit in Miami, Russian President Vladimir Putin participated remotely via video conference, delivering remarks that justified the war in Ukraine and blamed Western economic sanctions for global instability. UK Prime Minister Andy Burnham rejected calls for a summit boycott, opting instead to remain present to confront the Russian leader directly and advocate for an immediate cessation of hostilities as well as the reallocation of frozen Russian financial assets to support Ukraine. Ukrainian President Volodymyr Zelensky was not invited to the gathering, drawing concern from several European allies despite host expectations of diplomatic decorum. Separately, US President Donald Trump reported that Russia had agreed to a temporary extension of a holiday ceasefire covering late December through early January. While the announcement offers a brief lull in combat, commentators and diplomats disagree on whether the exchange reflects genuine movement toward peace negotiations or merely routine diplomatic maneuvering.",
+   "simple_summary": "World leaders met at the G20 summit, where Russian President Vladimir Putin spoke by video to defend his war in Ukraine. UK Prime Minister Andy Burnham said he would stay in the meeting to challenge Putin's claims directly and call for peace. Meanwhile, US President Donald Trump announced a brief extension to a temporary holiday ceasefire in Ukraine.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Axios highlights US President Trump's announcement of an extended holiday ceasefire as progress, whereas the Atlantic Council interprets Putin's G20 address as proof of no interest in peace negotiations."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 2.5,
+   "composite": 4.0,
+   "pre_score": 4.9,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Conflict",
+    "Diplomacy",
+    "Trade"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Atlantic Council",
+    "Axios",
+    "BBC Politics"
+   ],
+   "links": [
+    {
+     "source": "BBC Politics",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+     "title": "Burnham says he will call out Putin if he joins G20 via video",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "BBC Politics",
+     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
+     "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace",
+     "title": "Putin just confirmed at G20 that he has no interest whatsoever in peace",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T09:15:49+00:00",
+     "scale": 5.5,
+     "permanence": 2.5,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-14T09:15:49+00:00"
+  },
+  {
    "id": "c8b01de76ff71b45",
    "headline": "Clinical trial finds Tamiflu may increase mortality in critically ill flu patients",
    "consensus_summary": "A large-scale international randomized trial has determined that the antiviral drug oseltamivir, commonly known as Tamiflu, provides no clinical benefit to patients critically ill with influenza and may actually increase the risk of death. The study, conducted across 139 centers, compared outcomes for patients receiving the drug against those who did not, finding a higher mortality rate among the treated group after 90 days. These findings challenge the long-standing medical practice of administering the drug to the most severe cases, a protocol currently supported by the World Health Organization's essential medicines list.",
@@ -2036,92 +2276,6 @@
     }
    ],
    "event_date": "2026-12-16T23:30:00+00:00"
-  },
-  {
-   "id": "09a9d5b509910241",
-   "headline": "UK Met Office confirms 2026 as the country's warmest year on record",
-   "consensus_summary": "The UK Met Office has announced that 2026 is set to be the warmest year in the country's history since records began in 1884, with an average mean temperature projected to reach at least 10.25C. This marks the second consecutive year that a new temperature record has been set, driven primarily by human-induced climate change rather than natural weather patterns like El Niño. The data indicates a significant increase in the frequency of extreme heat events, particularly in southern England, where the number of days exceeding 30C has quadrupled over the last decade.",
-   "summary_long": "The UK Met Office has confirmed that 2026 will be the warmest year on record for the United Kingdom, surpassing the previous record set in 2025. With a projected mean temperature of 10.25C, the year has seen an unprecedented number of days above 30C, particularly in the south of England. Scientists attribute this trend directly to human-caused climate change, noting that all ten of the UK's warmest years have occurred since 2006. The report highlights that the climate of the 20th century is no longer the baseline, as the country faces more frequent heatwaves and extreme weather. While global temperatures are also reaching new highs, the Met Office warns that the warming trend is expected to continue, with 2027 potentially seeing even higher temperatures due to the influence of El Niño.",
-   "simple_summary": "The UK has had its hottest year since records started in 1884. Scientists say this is happening because of climate change caused by human activity. This means the country is seeing more heatwaves and hotter weather than in the past.",
-   "sources_differ": null,
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
-   "pre_score": 5.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Climate & Energy"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 5,
-   "news_source_count": 3,
-   "news_lineage_count": 5,
-   "analysis_sources": [],
-   "item_count": 5,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "BBC Science",
-    "The Guardian Environment",
-    "aol.co.uk"
-   ],
-   "links": [
-    {
-     "source": "The Guardian Environment",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-     "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-     "title": "2026 expected to be UK's warmest year on record, Met Office says",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Science",
-     "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-     "title": "Why it matters that 2026 will become UK's warmest year on record",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
-     "title": "2026 will be UK's hottest year on record",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "aol.co.uk",
-     "url": "https://www.aol.co.uk/articles/met-office-says-2026-uk-084738000.html",
-     "title": "Met Office says 2026 will be the united kingdom hottest year on record",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T00:01:58+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    }
-   ],
-   "event_date": "2026-12-17T00:01:58+00:00"
   },
   {
    "id": "dcf5722e69c5d4cd",
@@ -2278,6 +2432,88 @@
    "event_date": "2026-12-17T22:22:42+00:00"
   },
   {
+   "id": "acca6195783d2008",
+   "headline": "US Senate passes bipartisan energy infrastructure permitting reform",
+   "consensus_summary": "The United States Senate has approved the Bipartisan American Affordability and Jobs Act, a legislative package designed to streamline the permitting process for both renewable and fossil fuel energy infrastructure projects. The bill passed with a 62-33 vote, reflecting a bipartisan effort to accelerate the construction of energy facilities by reducing regulatory hurdles.",
+   "summary_long": "The United States Senate has passed the Bipartisan American Affordability and Jobs Act, a significant legislative move aimed at accelerating the development of energy infrastructure. By streamlining the permitting process, the bill seeks to reduce the time and complexity required to bring both clean energy projects, such as solar and wind, and traditional fossil fuel infrastructure online. The 62-33 vote highlights a rare bipartisan consensus on the need to modernize energy deployment, though the legislation has faced scrutiny regarding its potential impact on tribal sovereignty and environmental protections. Proponents argue the reform is essential for meeting national energy goals and unlocking gigawatts of new capacity, while critics remain concerned about the balance between rapid infrastructure expansion and the rights of affected communities.",
+   "simple_summary": "The U.S. Senate passed a new law to make it faster and easier to build energy projects like solar farms and power plants. This law changes the rules for getting government permission to start construction. Supporters hope this will help build new energy sources more quickly, though some people are worried about how it might affect tribal lands and the environment.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Canary Media emphasizes the tension regarding tribal sovereignty and the broader climate debate, while PV Tech focuses on the potential for the bill to unlock solar energy capacity."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Legislation",
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Canary Media",
+    "PV Tech"
+   ],
+   "links": [
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/clean-energy/senate-oks-permitting-bill-that-would-boost-clean-and-dirty-energy",
+     "title": "Senate OKs permitting bill that would boost clean and dirty energy",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/senate-permitting-reform-bill-energy-industry-backing-baaja",
+     "title": "Senate passes BAAJA permitting reform bill backed by energy industry",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/land-use/tribal-rights-energy-permitting-debate",
+     "title": "Why tribal rights have become key to the energy permitting debate",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.pv-tech.org/senate-permitting-reform-bill-energy-industry-backing-baaja",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-20T11:44:08+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-20T11:44:08+00:00"
+  },
+  {
    "id": "e171a9b86a04a2ef",
    "headline": "BMW accelerates electric vehicle rollout with 100,000 Neue Klasse units produced",
    "consensus_summary": "BMW has manufactured its first 100,000 iX3 electric vehicles, marking the quickest production ramp-up in the German automaker's history. The company is simultaneously preparing to expand its Neue Klasse architecture across additional segments, with an upcoming iX4 coupe-style crossover nearing delivery and testing underway for a redesigned, entry-level iX1 compact sport utility vehicle slated for late 2027.",
@@ -2364,132 +2600,82 @@
    "event_date": "2026-12-14T17:43:43+00:00"
   },
   {
-   "id": "e993590157799883",
-   "headline": "European Parliament ratifies trade agreements with Indonesia and South Korea",
-   "consensus_summary": "The European Parliament has formally approved new trade and investment agreements with Indonesia and a digital trade pact with South Korea, marking a strategic effort to diversify supply chains and reduce economic reliance on China. Simultaneously, the Parliament awarded its 2026 Sakharov Prize to the International Criminal Court, signaling institutional support for the body amidst ongoing international political pressure.",
-   "summary_long": "The European Parliament has finalized the approval of significant trade agreements with Indonesia and South Korea, aiming to bolster European economic competitiveness and reduce dependency on Chinese markets. These legislative actions are part of a broader 'One Europe, One Market' roadmap intended to strengthen the EU's internal and external economic resilience by 2027. In a separate but concurrent move, the Parliament presented the 2026 Sakharov Prize for freedom of thought to the International Criminal Court (ICC). This recognition serves as a symbolic endorsement of the ICC's mandate, occurring at a time when the court faces significant diplomatic friction from the United States administration. While the trade deals represent concrete shifts in economic policy, the Parliament also initiated discussions on 'Made in Europe' regulations, which remain in the proposal stage.",
-   "simple_summary": "The European Union has signed new trade deals with Indonesia and South Korea to help its economy and rely less on China. At the same time, the EU gave a major human rights award to the International Criminal Court. These moves show the EU is trying to change how it trades and who it supports on the world stage.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "While the European Parliament press releases focus on the technical and economic aspects of the trade deals, Deutsche Welle highlights the political tension between the ICC and the Trump administration regarding the Sakharov Prize."
-    }
-   ],
+   "id": "6b45f48dfd301b28",
+   "headline": "UK Met Office confirms 2026 as the nation's warmest year on record",
+   "consensus_summary": "The UK Met Office has officially designated 2026 as the warmest year since national record-keeping began in 1884, with an average mean temperature projected to reach 10.25C. This milestone marks the second consecutive year of record-breaking heat, with scientists attributing the trend primarily to human-induced climate change rather than natural variability.",
+   "summary_long": "The UK Met Office has confirmed that 2026 will be the warmest year in the country's history, surpassing the previous record set in 2025. Data indicates that the average mean temperature for the year is expected to hit 10.25C, continuing a trend where all of the UK's ten warmest years have occurred within the last two decades. Scientists noted that while El Niño had a negligible impact on the UK specifically, the broader global climate is entering a period of unprecedented heat, with 2027 expected to be even warmer. The report highlights that the frequency of days exceeding 30C in London has quadrupled since the late 20th century, signaling a permanent shift away from the climate patterns observed throughout the 1900s.",
+   "simple_summary": "The UK just had its hottest year since records started in 1884. Scientists say this is happening because of human-caused climate change, which is making hot weather much more likely. This is the second year in a row that the UK has broken its heat record.",
+   "sources_differ": null,
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0,
-   "pre_score": 6.0,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Geopolitics",
-    "Macroeconomics"
+    "Climate & Energy"
    ],
    "source_count": 2,
    "outlet_count": 2,
-   "lineage_count": 10,
+   "lineage_count": 4,
    "news_source_count": 2,
-   "news_lineage_count": 10,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 10,
+   "item_count": 4,
    "languages": [
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "Asia"
-   ],
+   "regions": [],
    "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Deutsche Welle",
-    "European Parliament Press"
+    "BBC Science",
+    "The Guardian Environment"
    ],
    "links": [
     {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49385",
-     "title": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
-     "tier": 1,
+     "source": "The Guardian Environment",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+     "title": "2026 likely to have been UK’s hottest year on record, Met Office says",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49327",
-     "title": "Press release - 2026 Sakharov Prize honours the International Criminal Court and its officials",
-     "tier": 1,
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+     "title": "2026 expected to be UK's warmest year on record, Met Office says",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438",
-     "title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
-     "tier": 1,
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+     "title": "Why it matters that 2026 will become UK's warmest year on record",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322",
-     "title": "Press release - EP TODAY",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49323",
-     "title": "Press release - EP TODAY",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324",
-     "title": "Press release - EP TODAY",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335",
-     "title": "Press release - More trade with Indonesia, less dependence on China",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337",
-     "title": "Press release - From online shopping to cloud services: EU and South Korea cut digital barriers",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430",
-     "title": "Press release - Made in Europe: MEPs ready to start negotiations",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
-     "title": "International Criminal Court receives EU's Sakharov Prize",
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+     "title": "2026 will be UK's hottest year on record",
      "tier": 2,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322",
+   "primary_link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-15T07:33:00+00:00",
+     "at": "2026-12-17T00:01:58+00:00",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-12-15T07:33:00+00:00"
+   "event_date": "2026-12-17T00:01:58+00:00"
   },
   {
    "id": "6bf41c31306bbc0f",
@@ -2573,207 +2759,255 @@
    "event_date": "2026-12-17T05:00:00+00:00"
   },
   {
-   "id": "dfdd5e359afed132",
-   "headline": "US Commerce Secretary Signals Impending Charges Against Executive Linked to Nvidia Chip Diversion",
-   "consensus_summary": "United States Commerce Secretary Howard Lutnick announced during Senate testimony that Alice Huang, a former executive at Megaspeed linked to Nvidia CEO Jensen Huang, is expected to face federal criminal charges soon for allegedly funneling restricted artificial intelligence chips to China. The disclosure occurred during a contentious congressional hearing examining export control enforcement and the adequacy of regulatory oversight regarding advanced semiconductor shipments.",
-   "summary_long": "United States Commerce Secretary Howard Lutnick told senators during a delayed confirmation and oversight hearing that federal prosecutors are preparing to file criminal charges against Alice Huang, a former executive at tech firm Megaspeed. Investigators allege that Huang, who also maintained a personal relationship with Nvidia CEO Jensen Huang, facilitated the unauthorized diversion of advanced artificial intelligence semiconductors to China in violation of United States export controls. The announcement drew intense bipartisan scrutiny from lawmakers questioning the Commerce Department's enforcement mechanisms and export compliance tracking. While Lutnick defended the agency's handling of the matter and deflected some responsibility to the Treasury Department and the Office of the U.S. Trade Representative, the unfolding scandal has intensified political pressure on the administration to tighten restrictions on high-performance computing hardware critical to geopolitical competition.",
-   "simple_summary": "A United States government official says a businesswoman will soon face criminal charges for illegally sending advanced computer chips to China. Lawmakers are questioning officials about how the microchips were diverted despite strict trade rules.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize the impending criminal indictment of the individual, while others focus primarily on the bipartisan criticism directed at the Commerce Secretary's oversight."
-    }
-   ],
-   "scale": 5.0,
+   "id": "eb6ea1b6dc20cedc",
+   "headline": "Rivian’s R2 just got $6,000 cheaper – and more range",
+   "consensus_summary": "Rivian started inviting reservation holders to order the $51,990 R2 Premium today.",
+   "summary_long": "Rivian started inviting reservation holders to order the $51,990 R2 Premium today. And here’s a nice perk of opting for the cheaper of the two R2s – you can drive farther on a charge. Up until now, the only R2 you could order was the $57,990 dual-motor, all-wheel drive Performance.",
+   "simple_summary": "Rivian started inviting reservation holders to order the $51,990 R2 Premium today.",
+   "sources_differ": null,
+   "scale": 4.5,
    "permanence": 4.5,
-   "composite": 4.8,
-   "pre_score": 5.5,
-   "score_flags": [
-    "plateau_reranked"
-   ],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
+   "composite": 4.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
    "domains": [
-    "Geopolitics",
-    "AI & Technology"
+    "Climate & Energy"
    ],
-   "source_count": 8,
-   "outlet_count": 8,
-   "lineage_count": 8,
-   "news_source_count": 8,
-   "news_lineage_count": 8,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 8,
+   "item_count": 4,
    "languages": [
-    "es"
+    "en"
    ],
-   "translated_from": "es",
-   "regions": [
-    "Asia",
-    "North America"
-   ],
-   "subtopics": [
-    "Artificial Intelligence",
-    "Chips"
-   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "20minutos",
-    "El Comercio (Perú)",
-    "El Nuevo Día",
-    "El País",
-    "El Universal",
-    "La Nación",
-    "La Vanguardia",
-    "Ámbito"
+    "CleanTechnica",
+    "Electrek",
+    "Electric Vehicles",
+    "InsideEVs"
    ],
    "links": [
     {
-     "source": "El Nuevo Día",
-     "url": "https://www.elnuevodia.com/noticias/gobierno/notas/alice-huang-la-supuesta-espia-china-vinculada-al-ceo-de-nvidia-enfrentara-cargos-en-estados-unidos",
-     "title": "Alice Huang, la supuesta espía china vinculada al CEO de Nvidia, enfrentará cargos en Estados Unidos",
-     "tier": 2,
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range",
+     "title": "Rivian’s R2 just got $6,000 cheaper – and more range",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "El Universal",
-     "url": "https://www.eluniversal.com.mx/mundo/caso-nvidia-alice-huang-podria-ser-imputada-pronto-afirma-secretario-de-comercio-lutnick-declara-en-senado-por-exportacion-de-chips",
-     "title": "Caso Nvidia: Alice Huang podría ser imputada pronto, afirma secretario de Comercio; Lutnick declara en Senado por exportación de chips",
-     "tier": 2,
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/features/818964/2027-rivian-r2-editors-choice",
+     "title": "The Rivian R2 Is One Of The Best All-Around Electric SUVs. That's Why It's An Editors' Choice",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "La Vanguardia",
-     "url": "https://www.lavanguardia.com/economia/20261217/11711212/secretario-comercio-trump-cree-amante-fundador-nvidia-sera-imputada-pronto.html",
-     "title": "El secretario de Comercio de Trump cree que la amante del fundador de Nvidia será imputada “muy pronto”",
-     "tier": 2,
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/17/rivian-releases-r2-premium-for-52000",
+     "title": "Rivian Releases R2 Premium for $52,000",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "El País",
-     "url": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
-     "title": "El secretario de Comercio de Estados Unidos anuncia que Alice Huang, la amante del jefe de Nvidia, “será imputada muy pronto”",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/mundo/eeuu/howard-lutnick-secretario-de-comercio-de-estados-unidos-cree-que-alice-huang-sera-imputada-muy-pronto-nvidia-ultimas-noticia",
-     "title": "Secretario de Comercio de Estados Unidos cree que Alice Huang será imputada “muy pronto”",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/mundo/cuestionan-al-secretario-comercio-donald-trump-el-presunto-desvio-chips-nvidia-china-n6357019",
-     "title": "Cuestionan al secretario de comercio de Donald Trump por el presunto desvío de chips de Nvidia hacia China",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "La Nación",
-     "url": "https://www.lanacion.com.ar/estados-unidos/el-gobierno-de-trump-anticipa-que-imputara-a-la-empresaria-china-senalada-como-espia-y-amante-del-nid17122026",
-     "title": "El gobierno de Trump anticipa que imputará a la empresaria china señalada como espía y amante del CEO de Nvidia",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "20minutos",
-     "url": "https://www.20minutos.es/internacional/eeuu-espera-imputar-muy-pronto-exdirectiva-megaspeed-vinculada-jensen-huang-acusada-espiar-para-china_7074927_0.html",
-     "title": "EEUU espera imputar \"muy pronto\" a la exdirectiva vinculada a Jensen Huang y acusada de espionaje",
+     "source": "Electric Vehicles",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZUNQaUoxa0tKOVgzeThXYU90TWNkU05zcWlQR2lOMzQ0RVdmaGVUV1pzeWgtYU5SZnBBN3h0d1FOZUMzbHZQY0dwQXJHY1NLQzFwQVZOdDBnbnhfYVAxaTN6eWRvZlcxaDJ6eDhPU3doXzNjTk96VVdIbVYxeDh3UGZDUklSMEVlcDF5MVRaenVfRmdFa1hwRXFxZw?oc=5",
+     "title": "Rivian R2 to Get YouTube, Climate Hold in Q1 2027, Exec Says",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://elpais.com/us/2026-12-17/el-secretario-de-comercio-de-estados-unidos-anuncia-que-alice-huang-la-amante-del-jefe-de-nvidia-sera-imputada-muy-pronto.html",
+   "primary_link": "https://electrek.co/2026/12/15/rivians-r2-just-got-6000-cheaper-and-more-range",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T14:41:47+00:00",
-     "scale": 5.0,
+     "at": "2026-12-15T21:25:56+00:00",
+     "scale": 4.5,
      "permanence": 4.5,
-     "composite": 4.8
-    },
-    {
-     "at": "2026-12-17T22:47:37.717739+00:00",
-     "scale": 5.0,
-     "permanence": 4.5,
-     "composite": 4.8
+     "composite": 4.5
     }
    ],
-   "event_date": "2026-12-17T14:41:47+00:00"
+   "event_date": "2026-12-15T21:25:56+00:00"
   },
   {
-   "id": "e5609ed17fe24056",
-   "headline": "EU Lawmaker Highlights India–EU Trade Pact as Framework to Address Regulatory Friction",
-   "consensus_summary": "A senior European Parliament trade spokesperson, Mika Aaltola, praised the advancement of a free trade agreement between India and the European Union, characterizing the pact as a vital mechanism for establishing mutual trust and navigating regulatory disputes. Speaking on the negotiations, Aaltola acknowledged Indian negotiators as tough counterparts while noting that the agreement establishes guardrails to manage frictions such as the EU's Carbon Border Adjustment Mechanism and rising protectionist pressures. However, key components of the broader bilateral framework, notably a parallel investment protection agreement, continue to face final-stage negotiations over differing legal systems.",
-   "summary_long": "European People's Party trade spokesperson Mika Aaltola welcomed the progression of the India–EU Free Trade Agreement, calling it an essential foundation for deeper economic cooperation amid global trade volatility and tariff uncertainties. While the trade deal aims to substantially reduce tariffs across goods and services, unresolved issues remain, particularly Indian exporter concerns regarding the EU's carbon border taxes and ongoing disputes surrounding an accompanying bilateral investment protection pact. Aaltola emphasized that while Europe's security climate has intensified domestic industrial protection policies, the agreed trade framework legally binds both sides to prevent arbitrary trade barriers. Broader economic ties between India and individual European partners, including Finland, were highlighted in sectors such as renewable energy, high technology, and defense, though full implementation of the economic partnership depends on resolving pending investment protections and navigating legislative ratification.",
-   "simple_summary": "European and Indian leaders are moving forward with a major trade agreement to make it easier to buy and sell goods between them. A European lawmaker said the deal will help both sides work out disagreements over taxes and environmental rules. Some related rules about protecting business investments still need to be finished.",
+   "id": "e4853e7c13c31f5e",
+   "headline": "Block to pay $964 million to settle federal money laundering charges",
+   "consensus_summary": "Financial technology firm Block, the parent company of Cash App, has agreed to pay a $964 million penalty to resolve a federal investigation into systemic failures in its anti-money laundering and Bank Secrecy Act compliance programs. The company admitted to willfully neglecting to implement adequate safeguards between 2019 and 2023, allowing the platform to be used for illicit transactions, including those related to child exploitation and criminal activity involving Bitcoin.",
+   "summary_long": "Block has reached a $964 million settlement with the U.S. Department of Justice to resolve allegations that it failed to maintain effective anti-money laundering (AML) protocols for its Cash App service. Federal prosecutors determined that the company knowingly ignored risks associated with its platform, specifically regarding Bitcoin transactions and the processing of payments for criminal enterprises. By admitting to these violations, Block acknowledges that its compliance infrastructure was insufficient to prevent the facilitation of illegal activities over a four-year period. This settlement marks a significant regulatory enforcement action against a major fintech player, highlighting the increasing pressure on digital payment platforms to adhere to the same rigorous oversight standards as traditional banking institutions. The penalty serves as a formal conclusion to the government's investigation into the company's internal control failures.",
+   "simple_summary": "The company that owns Cash App has agreed to pay nearly one billion dollars in fines. The government found that the company did not do enough to stop criminals from using its app to move money illegally. The company admitted that it failed to follow important safety rules for several years.",
    "sources_differ": null,
-   "scale": 5.5,
-   "permanence": 3.5,
+   "scale": 5.0,
+   "permanence": 4.0,
    "composite": 4.5,
-   "pre_score": 1.5,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "pre_score": 4.6,
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Macroeconomics",
-    "Geopolitics"
+    "Policy & Law",
+    "Macroeconomics"
    ],
    "source_count": 4,
    "outlet_count": 4,
-   "lineage_count": 1,
+   "lineage_count": 4,
    "news_source_count": 4,
-   "news_lineage_count": 1,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 1,
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CoinDesk",
+    "Cointelegraph",
+    "FT Companies",
+    "PYMNTS"
+   ],
+   "links": [
+    {
+     "source": "FT Companies",
+     "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+     "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+     "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PYMNTS",
+     "url": "https://www.pymnts.com/legal/aml/2026/justice-department-fines-block-964-million-for-cash-app-compliance-failures",
+     "title": "Justice Department Fines Block $964 Million for Cash App Compliance Failures",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+     "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T21:47:02+00:00",
+     "scale": 5.0,
+     "permanence": 4.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-17T21:47:02+00:00"
+  },
+  {
+   "id": "c4c1110372975ebc",
+   "headline": "United States Imposes Sweeping Section 232 Tariffs and Floor Prices on Solar Imports",
+   "consensus_summary": "The United States has enacted a major new trade regime under Section 232, establishing import price floors and an additional tariff of around 15 percent on foreign solar panels, polysilicon, and related components. Taking effect to bolster domestic clean energy manufacturing, the measure significantly alters project economics across the American solar industry by raising baseline equipment costs and encouraging domestic supply chain investment.",
+   "summary_long": "A new trade policy enforcing Section 232 protections on the American solar market has officially taken effect, introducing the country's first price floors on imports of polysilicon, solar cells, and finished modules alongside a typical 15 percent tariff. The rules aim to protect and accelerate the development of domestic solar manufacturing by leveling price competition against cheaper foreign imports, particularly from Asia. While domestic manufacturers welcome the protection, project developers and installation companies face increased capital costs and potential delays as procurement strategies adjust to the higher price regime. The policy represents a major pivot in American clean energy industrial strategy, shifting emphasis from lowest-cost deployment to domestic supply chain resilience.",
+   "simple_summary": "The United States has placed new taxes and minimum prices on imported solar panels and materials. This rule is designed to encourage companies to make solar equipment inside the country. However, it will also make building new solar energy projects more expensive in the near term.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "PV Tech emphasizes the long-term readiness and manufacturing boost for domestic producers, while Canary Media focuses more immediately on the cost disruptions and anxiety among project developers."
+    }
+   ],
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [
-    "Asia",
-    "Europe"
+    "North America"
    ],
-   "subtopics": [],
-   "single_source": true,
+   "subtopics": [
+    "Renewables"
+   ],
+   "single_source": false,
    "early_developing": false,
    "sources": [
-    "argentinastar.com",
-    "brazilsun.com",
-    "londonmercury.com",
-    "nigeriasun.com"
+    "Canary Media",
+    "PV Tech"
    ],
    "links": [
     {
-     "source": "nigeriasun.com",
-     "url": "http://www.nigeriasun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
-     "title": "Indians are tough negotiators : European Parliament Member Mika Aaltola says India - EU FTA builds foundation for trust",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
+     "title": "Section 232 explained: Is the US solar sector ready?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/section-232-boost-pv-manufacturing-usa",
+     "title": "Section 232 explained: Will it boost US PV manufacturing?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/us-section-232-solar-explainer",
+     "title": "US solar sector braces for sweeping Section 232 tariffs",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+     "title": "How America’s solar industry is reacting as big new tariffs set in",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "http://www.nigeriasun.com/news/279508950/indians-are-tough-negotiators-european-parliament-member-mika-aaltola-says-india-eu-fta-builds-foundation-for-trust",
+   "primary_link": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T10:00:00+00:00",
+     "at": "2026-12-02T10:37:54+00:00",
      "scale": 5.5,
-     "permanence": 3.5,
-     "composite": 4.5
-    },
-    {
-     "at": "2026-12-17T22:47:37.717739+00:00",
-     "scale": 5.5,
-     "permanence": 3.5,
-     "composite": 4.5
+     "permanence": 5.0,
+     "composite": 5.2
     }
    ],
-   "event_date": "2026-12-17T10:00:00+00:00"
+   "event_date": "2026-12-02T10:37:54+00:00"
   },
   {
    "id": "3dcb2238e25f2f06",
@@ -2847,86 +3081,6 @@
     }
    ],
    "event_date": "2026-12-15T05:15:00+00:00"
-  },
-  {
-   "id": "d649386069ec2e3f",
-   "headline": "UK abandons 2030 hydrogen production target amid broader European policy shifts",
-   "consensus_summary": "The UK government has formally scrapped its target to produce 10 gigawatts of low-carbon hydrogen by 2030, calling the original goal misaligned with current economic and technological realities. The decision forms part of a policy reset aimed at focusing hydrogen support on heavy industry and regional manufacturing rather than broad energy supply. The move coincides with similar recalibrations across northern Europe, such as Norway halting state funding for hydrogen truck refueling stations following project cancellations.",
-   "summary_long": "The UK government has officially dropped the 2030 target set under Boris Johnson's administration to generate 10 gigawatts of low-carbon hydrogen energy. Department officials stated the initial milestone was out of step with practical market development, prompting a revised strategy that targets decarbonization within core industrial clusters instead of widespread adoption. This adjustment reflects a wider European pattern of refining hydrogen priorities: in Norway, government funding for heavy-truck hydrogen filling stations has ceased after commercial partners withdrew from awards, leading authorities to shift remaining resources toward maritime transport where battery electrification remains less feasible.",
-   "simple_summary": "The UK government has canceled its goal to produce a large amount of low-carbon hydrogen gas by 2030, stating the original plan was no longer realistic. European countries are adjusting their plans to use hydrogen mainly for heavy industries and ships rather than everyday road transport.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": " financial reporting highlighted the retreat from original production targets, whereas industry press emphasized the update as a strategic realignment for manufacturing regions."
-    }
-   ],
-   "scale": 4.0,
-   "permanence": 4.5,
-   "composite": 4.2,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Climate & Energy",
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Europe"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "CleanTechnica",
-    "FT Energy",
-    "Hydrogen Central"
-   ],
-   "links": [
-    {
-     "source": "FT Energy",
-     "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
-     "title": "UK government scraps low-emissions hydrogen target",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Hydrogen Central",
-     "url": "https://hydrogen-central.com/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
-     "title": "Government sets out new clear vision for UK’s hydrogen industry",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "CleanTechnica",
-     "url": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships",
-     "title": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships.",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-15T14:01:14+00:00",
-     "scale": 4.0,
-     "permanence": 4.5,
-     "composite": 4.2
-    }
-   ],
-   "event_date": "2026-12-15T14:01:14+00:00"
   },
   {
    "id": "5d6d8636c815b8ba",
@@ -3601,96 +3755,6 @@
    "event_date": "2026-12-12T12:54:50+00:00"
   },
   {
-   "id": "9b54b8e3cd33b11a",
-   "headline": "Putin Addresses G20 Leaders Remotely as Diplomacy Around Ukraine War Continues",
-   "consensus_summary": "Russian President Vladimir Putin addressed world leaders at the G20 summit in Miami via video link, defending Russia's actions in Ukraine and criticizing Western sanctions. UK Prime Minister Andy Burnham stated he would remain in the meeting to directly challenge Putin and demand an immediate ceasefire rather than staged walkouts. Concurrently, US President Donald Trump announced that Putin agreed to extend a holiday ceasefire with Ukraine across late December and early January, though global leaders remain divided on the prospects for lasting diplomatic progress.",
-   "summary_long": "During the G20 summit in Miami, Russian President Vladimir Putin participated remotely via video conference, delivering remarks that justified the war in Ukraine and blamed Western economic sanctions for global instability. UK Prime Minister Andy Burnham rejected calls for a summit boycott, opting instead to remain present to confront the Russian leader directly and advocate for an immediate cessation of hostilities as well as the reallocation of frozen Russian financial assets to support Ukraine. Ukrainian President Volodymyr Zelensky was not invited to the gathering, drawing concern from several European allies despite host expectations of diplomatic decorum. Separately, US President Donald Trump reported that Russia had agreed to a temporary extension of a holiday ceasefire covering late December through early January. While the announcement offers a brief lull in combat, commentators and diplomats disagree on whether the exchange reflects genuine movement toward peace negotiations or merely routine diplomatic maneuvering.",
-   "simple_summary": "World leaders met at the G20 summit, where Russian President Vladimir Putin spoke by video to defend his war in Ukraine. UK Prime Minister Andy Burnham said he would stay in the meeting to challenge Putin's claims directly and call for peace. Meanwhile, US President Donald Trump announced a brief extension to a temporary holiday ceasefire in Ukraine.",
-   "sources_differ": [
-    {
-     "type": "interpretation",
-     "text": "Axios highlights US President Trump's announcement of an extended holiday ceasefire as progress, whereas the Atlantic Council interprets Putin's G20 address as proof of no interest in peace negotiations."
-    }
-   ],
-   "scale": 5.5,
-   "permanence": 2.5,
-   "composite": 4.0,
-   "pre_score": 4.9,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 4,
-   "news_source_count": 3,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Europe"
-   ],
-   "subtopics": [
-    "Conflict",
-    "Diplomacy",
-    "Trade"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Atlantic Council",
-    "Axios",
-    "BBC Politics"
-   ],
-   "links": [
-    {
-     "source": "BBC Politics",
-     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-     "title": "Burnham says he will call out Putin if he joins G20 via video",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Politics",
-     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-     "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/14/ukraine-war-ceasefire-putin-zelensky-trump",
-     "title": "Trump: Putin agrees to extend holiday ceasefire with Ukraine",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Atlantic Council",
-     "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-just-confirmed-at-g20-that-he-has-no-interest-whatsoever-in-peace",
-     "title": "Putin just confirmed at G20 that he has no interest whatsoever in peace",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-14T09:15:49+00:00",
-     "scale": 5.5,
-     "permanence": 2.5,
-     "composite": 4.0
-    }
-   ],
-   "event_date": "2026-12-14T09:15:49+00:00"
-  },
-  {
    "id": "59b81a0d4959e59b",
    "headline": "US Department of Commerce initiates national security investigation into battery imports",
    "consensus_summary": "The U.S. Department of Commerce has formally launched a Section 232 investigation to assess whether the current volume and nature of battery and battery component imports threaten national security. As part of this process, the agency is soliciting public comments to inform its findings, while simultaneously releasing guidance for domestic manufacturers regarding onshoring plans for polysilicon production.",
@@ -3774,29 +3838,27 @@
    "event_date": "2026-12-14T12:00:12+00:00"
   },
   {
-   "id": "36ff3043568dcc02",
-   "headline": "ExxonMobil and partners approve $14 billion Papua LNG project",
-   "consensus_summary": "ExxonMobil, TotalEnergies, and Santos have reached a Final Investment Decision (FID) to proceed with the $14 billion Papua LNG project in Papua New Guinea. The development aims to produce six million metric tons of liquefied natural gas annually, incorporating carbon capture technology into its operations.",
-   "summary_long": "ExxonMobil, TotalEnergies, and Santos have officially committed to the $14 billion Papua LNG project in Papua New Guinea, marking a significant expansion of the nation's energy export capacity. The project is designed to produce six million metric tons of liquefied natural gas (LNG) per year, with the developers emphasizing the inclusion of carbon capture technology as part of the infrastructure. This decision represents a major capital commitment by the consortium to bolster regional energy security, particularly as global markets seek alternatives to traditional supply chains amid ongoing geopolitical instability in the Middle East. The project will leverage existing infrastructure in the region to facilitate the processing and export of gas to Asian markets.",
-   "simple_summary": "ExxonMobil and its partners have decided to spend $14 billion to build a new natural gas project in Papua New Guinea. This project will produce gas to be shipped to other countries and will include technology to capture carbon emissions. It is a large investment meant to help provide energy to the Asian market.",
+   "id": "d649386069ec2e3f",
+   "headline": "UK abandons 2030 hydrogen production target amid broader European policy shifts",
+   "consensus_summary": "The UK government has formally scrapped its target to produce 10 gigawatts of low-carbon hydrogen by 2030, calling the original goal misaligned with current economic and technological realities. The decision forms part of a policy reset aimed at focusing hydrogen support on heavy industry and regional manufacturing rather than broad energy supply. The move coincides with similar recalibrations across northern Europe, such as Norway halting state funding for hydrogen truck refueling stations following project cancellations.",
+   "summary_long": "The UK government has officially dropped the 2030 target set under Boris Johnson's administration to generate 10 gigawatts of low-carbon hydrogen energy. Department officials stated the initial milestone was out of step with practical market development, prompting a revised strategy that targets decarbonization within core industrial clusters instead of widespread adoption. This adjustment reflects a wider European pattern of refining hydrogen priorities: in Norway, government funding for heavy-truck hydrogen filling stations has ceased after commercial partners withdrew from awards, leading authorities to shift remaining resources toward maritime transport where battery electrification remains less feasible.",
+   "simple_summary": "The UK government has canceled its goal to produce a large amount of low-carbon hydrogen gas by 2030, stating the original plan was no longer realistic. European countries are adjusting their plans to use hydrogen mainly for heavy industries and ships rather than everyday road transport.",
    "sources_differ": [
     {
-     "type": "fact",
-     "text": "Reports vary slightly on the total project cost, citing figures between $13.85 billion and $14.5 billion."
+     "type": "framing",
+     "text": " financial reporting highlighted the retreat from original production targets, whereas industry press emphasized the update as a strategic realignment for manufacturing regions."
     }
    ],
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0,
+   "scale": 4.0,
+   "permanence": 4.5,
+   "composite": 4.2,
    "pre_score": 4.0,
-   "score_flags": [
-    "intent_cap"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "Climate & Energy",
-    "Macroeconomics"
+    "Policy & Law"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -3810,52 +3872,204 @@
    ],
    "translated_from": null,
    "regions": [
-    "Oceania"
+    "Europe"
    ],
-   "subtopics": [
-    "Fossil Fuels"
-   ],
+   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Carbon Herald",
-    "Nikkei Asia",
-    "Rigzone"
+    "CleanTechnica",
+    "FT Energy",
+    "Hydrogen Central"
    ],
    "links": [
     {
-     "source": "Nikkei Asia",
-     "url": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
-     "title": "Energy giants greenlight $14bn Papua New Guinea LNG project",
+     "source": "FT Energy",
+     "url": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
+     "title": "UK government scraps low-emissions hydrogen target",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Rigzone",
-     "url": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article?rss=true",
-     "title": "Papua LNG Reaches FID",
+     "source": "Hydrogen Central",
+     "url": "https://hydrogen-central.com/government-sets-out-new-clear-vision-for-uks-hydrogen-industry",
+     "title": "Government sets out new clear vision for UK’s hydrogen industry",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "Carbon Herald",
-     "url": "https://carbonherald.com/exxonmobil-invests-14-5-billion-in-papua-lng-project-featuring-carbon-capture-technology",
-     "title": "ExxonMobil Invests $14.5 Billion In Papua LNG Project Featuring Carbon Capture Technology",
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/16/norway-hydrogen-truck-stations-enova-ships",
+     "title": "Norway Stopped Funding Hydrogen Truck Stations. It Is Still Backing Hydrogen Ships.",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
+   "primary_link": "https://www.ft.com/content/9de985f7-928a-463c-b9b4-49e2168f38da?syn-25a6b1a6=1",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T13:42:09+00:00",
+     "at": "2026-12-15T14:01:14+00:00",
+     "scale": 4.0,
+     "permanence": 4.5,
+     "composite": 4.2
+    }
+   ],
+   "event_date": "2026-12-15T14:01:14+00:00"
+  },
+  {
+   "id": "26da809b8cbe8d12",
+   "headline": "Avengers: Doomsday Is a Disaster of Cataclysmic Proportions",
+   "consensus_summary": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.",
+   "summary_long": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily. Eighteen years, and it’s come to this. If the Marvel Cinematic Universe were a person, brought into the world with the release of Iron Man in 2008, it would be finishing up its first semester of college, taking its first tentative steps into adulthood.",
+   "simple_summary": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Der Spiegel",
+    "Slate",
+    "heise online"
+   ],
+   "links": [
+    {
+     "source": "heise online",
+     "url": "https://www.heise.de/meinung/Avengers-Doomsday-Das-allerletzte-Aufgebot-11562297.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "„Avengers: Doomsday“: Seelenloser Slop",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Slate",
+     "url": "https://slate.com/culture/2026/12/doomsday-avengers-movie-reviews-marvel-robert-downey-jr-doctor-doom.html?via=rss",
+     "title": "Avengers: Doomsday Is a Disaster of Cataclysmic Proportions",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Der Spiegel",
+     "url": "https://www.spiegel.de/kultur/kino/avengers-doomsday-diese-marvel-filme-sollten-sie-vor-dem-kinobesuch-sehen-a-4ce8b30c-19bb-46e3-b41a-855010129ee6",
+     "title": "»Avengers: Doomsday«: Diese Marvel-Filme sollten Sie vor dem Kinobesuch sehen",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://slate.com/culture/2026/12/doomsday-avengers-movie-reviews-marvel-robert-downey-jr-doctor-doom.html?via=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T05:01:00+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-16T05:01:00+00:00"
+  },
+  {
+   "id": "f34c4704f97a257f",
+   "headline": "European Parliament adopts position on revised vehicle CO2 emission standards",
+   "consensus_summary": "The European Parliament has formally adopted its negotiating position regarding updated CO2 emission targets for new cars and vans, as well as new mandates for corporate vehicle fleets. This legislative step establishes the Parliament's stance ahead of upcoming negotiations with EU member state governments. The adopted position includes compromises that have drawn criticism from environmental advocacy groups, who argue the revised standards are weaker than previous proposals and may delay the transition to affordable electric vehicles by allowing certain combustion-engine vehicles to be classified under cleaner categories.",
+   "summary_long": "The European Parliament has finalized its internal position on a legislative package aimed at accelerating the adoption of zero- and low-emission vehicles, specifically targeting corporate fleets and setting broader CO2 emission standards for new light-duty vehicles. This move serves as the Parliament's opening bid for trilogue negotiations with the Council of the European Union, where the final legal text will be hammered out. While the policy is intended to push the automotive industry toward decarbonization, the adopted version has been characterized by industry observers and environmental groups as a dilution of earlier, more stringent climate goals. Critics, including Transport & Environment, contend that the inclusion of loopholes—such as counting specific combustion-engine vehicles as zero-emission—will slow the market penetration of electric vehicles and hinder the affordability of green transport options for consumers. The legislation remains in the proposal and negotiation phase, meaning the final impact on the European automotive market depends on the outcome of the forthcoming inter-institutional talks.",
+   "simple_summary": "The European Parliament has voted on new rules for car emissions and corporate vehicle fleets. These rules are meant to encourage the use of cleaner, electric cars across Europe. However, some groups are worried that the new plan is too weak and might keep gas-powered cars on the road for longer than expected.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The European Parliament press releases emphasize the legislative progress and incentives for clean vehicles, while CleanTechnica focuses on the weakening of standards and the potential negative impact on electric vehicle adoption."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "European Parliament Press"
+   ],
+   "links": [
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328",
+     "title": "Press release - Revised CO2 emission targets and more incentives for cleaner cars",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329",
+     "title": "Press release - Corporate cars and vans: increasing the share of clean vehicles",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/15/european-parliament-backs-weaker-car-co2-rules-making-consumers-wait-longer-for-more-affordable-electric-cars",
+     "title": "European Parliament Backs Weaker Car CO2 Rules, Making Consumers Wait Longer For More Affordable Electric Cars",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-15T12:33:24+00:00",
      "scale": 5.0,
      "permanence": 3.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-12-17T13:42:09+00:00"
+   "event_date": "2026-12-15T12:33:24+00:00"
   },
   {
    "id": "7803a03f721ce836",
@@ -3969,153 +4183,176 @@
    "event_date": "2026-12-17T15:02:40+00:00"
   },
   {
-   "id": "6b2d9e771ffe9348",
-   "headline": "India and European Union Sign Landmark Free Trade Agreement",
-   "consensus_summary": "India and the European Union have officially signed a comprehensive Free Trade Agreement (FTA) following nearly two decades of negotiations. The pact aims to double bilateral trade within five years and covers a combined market of approximately 1.92 billion people, representing roughly one-quarter of the global economy. The agreement is designed to liberalize trade for over 96 percent of EU exports to India, while fostering deeper cooperation in technology, maritime security, climate action, and defense.",
-   "summary_long": "India and the European Union have officially signed a comprehensive Free Trade Agreement (FTA) following nearly two decades of negotiations. The pact aims to double bilateral trade within five years and covers a combined market of approximately 1.92 billion people, representing roughly one-quarter of the global economy. The agreement is designed to liberalize trade for over 96 percent of EU exports to India, while fostering deeper cooperation in technology, maritime security, climate action, and defense. The signing took place in Brussels during a series of high-level meetings between Indian Prime Minister Narendra Modi and European leadership, including European Commission President Ursula von der Leyen and European Council President Antonio Costa. The deal is expected to save EU exporters approximately 4 billion euros annually in duties. This agreement follows a week of significant trade activity for India, which also included the finalization of a Comprehensive Economic Partnership Agreement with Canada and an interim trade agreement with the United States.",
-   "simple_summary": "India and the European Union have signed a major deal to make trading goods between them easier and cheaper. This agreement, which took nearly twenty years to negotiate, connects two of the world's largest economies. It is expected to help businesses grow and increase cooperation between the two regions on technology and security.",
-   "sources_differ": null,
-   "scale": 4.5,
-   "permanence": 3.0,
-   "composite": 3.8,
-   "pre_score": 1.5,
-   "score_flags": [
-    "single_source_ceiling",
-    "clamped_to_prescore",
-    "intent_cap"
-   ],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Macroeconomics"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 1,
-   "news_source_count": 4,
-   "news_lineage_count": 1,
-   "analysis_sources": [],
-   "item_count": 1,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Asia",
-    "Europe"
-   ],
-   "subtopics": [
-    "Trade"
-   ],
-   "single_source": true,
-   "early_developing": false,
-   "sources": [
-    "brazilsun.com",
-    "londonmercury.com",
-    "nigeriasun.com",
-    "taiwansun.com"
-   ],
-   "links": [
-    {
-     "source": "nigeriasun.com",
-     "url": "http://www.nigeriasun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
-     "title": "PM Modi hails",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "http://www.nigeriasun.com/news/279508954/pm-modi-hails-amazing-conversations-with-european-leaders-after-landmark-india-eu-fta-signing",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T10:00:00+00:00",
-     "scale": 4.5,
-     "permanence": 3.0,
-     "composite": 3.8
-    }
-   ],
-   "event_date": "2026-12-17T10:00:00+00:00"
-  },
-  {
-   "id": "7bc7378a8055d0fb",
-   "headline": "Renewable energy firms secure significant capital and expansion deals",
-   "consensus_summary": "Two major renewable energy transactions were announced this week: Alcazar Energy successfully raised $365 million for a new infrastructure fund focused on renewable projects, while Enlight Renewable Energy entered into a definitive agreement to acquire a 90% stake in the German developer EEF for approximately €374 million.",
-   "summary_long": "Alcazar Energy has finalized a $365 million capital raise for its latest infrastructure fund, which is earmarked for the development of renewable energy projects. Simultaneously, the Israeli-based firm Enlight Renewable Energy has moved to expand its European footprint by acquiring a 90% interest in the German renewable energy platform EEF for up to €374 million. These developments reflect a broader trend of institutional capital flowing into the European and emerging market renewable sectors as firms seek to scale capacity to meet decarbonization targets. While Alcazar's funding focuses on new infrastructure development, Enlight's acquisition strategy emphasizes the consolidation of existing development pipelines to accelerate market entry. Both moves underscore the ongoing shift toward private-sector-led expansion in the renewable energy landscape.",
-   "simple_summary": "Two companies have made big moves to grow their renewable energy businesses. One company raised $365 million to build new clean energy projects, while another company spent nearly $400 million to buy a German energy developer. These deals show that businesses are continuing to invest heavily in wind and solar power.",
+   "id": "34ca0227d2b4be6e",
+   "headline": "US Lawmakers Reintroduce $2 Trillion Federal Clean Energy Investment Bills",
+   "consensus_summary": "Democratic lawmakers, led by Senator Elizabeth Warren and Representatives Jared Huffman and Robert Garcia, have reintroduced the Buy Green Act and the Build Green Act. Together, the two proposals call for $2 trillion in federal spending over ten years to purchase renewable energy products, electrify public transit, and modernize infrastructure. The legislation aims to leverage the federal government's purchasing power to drive demand for domestic clean energy manufacturing, though any potential passage would face opposition and a likely veto from President Donald Trump.",
+   "summary_long": "Senator Elizabeth Warren and congressional colleagues have reintroduced two major climate bills proposing a combined $2 trillion in federal clean energy spending over the next decade. The Buy Green Act directs $1.5 trillion toward purchasing renewable energy, electric vehicles, and building retrofits for federal, state, and local governments. The Build Green Act proposes $500 billion to electrify public transit networks and upgrade transportation infrastructure. Both bills mandate that at least 40 percent of allocated funds target vulnerable communities disproportionately affected by pollution. While Democrats hold majorities in the incoming Congress, the proposals represent a direct reversal of the Trump administration's energy policies, making a presidential veto highly likely if passed.",
+   "simple_summary": "Some American lawmakers introduced new proposals to spend $2 trillion on clean energy over ten years. The plan would help the government buy electric vehicles, solar power, and cleaner buses. However, the plan faces tough political opposition and may not become law.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "While ESG-focused outlets highlight the capital raise for infrastructure, financial news outlets emphasize the stock market reaction to the acquisition."
+     "text": "Vox highlighted Senator Warren's focus on technology and artificial intelligence oversight, whereas Inside Climate News focused on her $2 trillion green investment legislation."
     }
    ],
-   "scale": 3.5,
-   "permanence": 4.0,
-   "composite": 3.8,
-   "pre_score": 4.2,
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Climate & Energy",
-    "Macroeconomics"
+    "Policy & Law",
+    "Climate & Energy"
    ],
    "source_count": 3,
    "outlet_count": 3,
-   "lineage_count": 3,
+   "lineage_count": 4,
    "news_source_count": 3,
-   "news_lineage_count": 3,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 3,
+   "item_count": 4,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
    "subtopics": [
+    "Legislation",
     "Renewables"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "ESG Today",
-    "Nasdaq",
-    "Seeking Alpha"
+    "Inside Climate News",
+    "Mother Jones",
+    "Vox"
    ],
    "links": [
     {
-     "source": "ESG Today",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUElJR2VGYVpIdEd2a2hFZFROY0pFNVFPVGNvRnpYMjNzWFlvZ1BJU1gyMUJWZXVtVDFXTXlSTXRva2pGQ2lSSTZlNktKcFFxdlJpai04STlwOVBDT3RuUm1NeVplWlhYV3lNREJyNFp3U09wSnVKVVdNLTRoX05rWUliTUlvTDFnNnpFMEpGa0hrcENxdFZWdlVJMHpVUGlhTDVJbmlQaw?oc=5",
-     "title": "Alcazar Energy Raises $365 Million for New Renewable Energy Infrastructure Fund",
-     "tier": 3,
+     "source": "Vox",
+     "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
+     "title": "Elizabeth Warren knows how the AI boom will turn out. It’s not good.",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSmZWdzhTdlhwU2N5OHFTSjN0ODJJS0ltZHdTWXk2VmtJWXc2Y3MtRnpOTmgxemVKVjJ4MklDSVZNcmJLLVpvTHM2OHNuRlc0SU9CUUlBeVhyTG9ZNnkzSXR2NDFFa0U2MDNZZFVPa2ZqM0pRYUQzNWZ2Nmg4Q29BM09iZkdIUjRNUkpkUWxhMmh4Q25pWmY4ZjhvV1dqRE1tZDhFTERkQUM0bG1yenF2SkpmTWVGQQ?oc=5",
-     "title": "Enlight Renewable Energy Ltd Announces Agreement to Acquire 90% of German Renewable Energy Platform EEF for Up to €374 Million",
-     "tier": 3,
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
+     "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRFdIUlN4OTF5U2FBNTVFTHdpd1RIWG1reTZ1NXVnODRvZURUb21UT0xBQXpFSVdWa2RJdllmdkx3YUc5eHVhdEU1NnlQU0xHWmRxbVR1cFJORXQ3elJDb2h3YmNPeFJqVGlNa2EtTHhzT01KU09BY0VjX1N0ZzVOb040SzY1WFNkcmVEbnFzTHpUekVWT2IxbWl5c2JPZEgzdXloV0EzRURMS3dLQjg2bEhoOVNlRzVIdGt3c2w3Yw?oc=5",
-     "title": "Enlight Renewable Energy climbs 8% amid agreement to acquire German developer (ENLT)",
+     "source": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/sen-elizabeth-warren-2-trillion-buy-green-build-bill-proposals",
+     "title": "Sen. Elizabeth Warren Revives $2 Trillion “Buy Green” and “Build Green” Proposals",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Inside Climate News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenYxX2ZKM1M2U3pTMTBOS1QteEg4UV9hR2N0aWxWSlE1aVRKcjI4XzdjaDRRbWhid2NFMzkycWRzdVJpMVMwUktXYzVHelRwa1ZwVGhiYTZKeklKbzhiSGtva256b2VuMjNNcGFKVFhFblAtc3N5WlcyQm9ELWZYMDlNb2c?oc=5",
+     "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUElJR2VGYVpIdEd2a2hFZFROY0pFNVFPVGNvRnpYMjNzWFlvZ1BJU1gyMUJWZXVtVDFXTXlSTXRva2pGQ2lSSTZlNktKcFFxdlJpai04STlwOVBDT3RuUm1NeVplWlhYV3lNREJyNFp3U09wSnVKVVdNLTRoX05rWUliTUlvTDFnNnpFMEpGa0hrcENxdFZWdlVJMHpVUGlhTDVJbmlQaw?oc=5",
+   "primary_link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T12:04:11+00:00",
-     "scale": 3.5,
-     "permanence": 4.0,
-     "composite": 3.8
+     "at": "2026-12-16T10:00:00+00:00",
+     "scale": 3.0,
+     "permanence": 2.5,
+     "composite": 2.8
     }
    ],
-   "event_date": "2026-12-17T12:04:11+00:00"
+   "event_date": "2026-12-16T10:00:00+00:00"
+  },
+  {
+   "id": "915126e86b0c0e1f",
+   "headline": "Waymo Expands Safety Record Data as Tesla Seeks California Robotaxi Testing Permit",
+   "consensus_summary": "Waymo released updated safety statistics covering 339 million miles across multiple U.S. cities, reporting a significant reduction in injury crashes compared to human driver baselines. At the same time, Tesla applied for a permit to test driverless vehicles in California, bringing its autonomous ride-hailing efforts into direct competition with Waymo's established operating regions. Industry analysis of crash data indicates that when evaluating safety incidents using consistent criteria, both companies display comparable injury rates per million miles driven.",
+   "summary_long": "Waymo published an updated safety dataset encompassing 339 million operational miles across major U.S. metropolitan areas, including newly added data from cities in Texas, Florida, and Tennessee. The company reported preventing over two injury-causing crashes per day relative to human driving averages. Concurrently, Tesla filed for a driverless vehicle testing permit with California regulators, seeking to expand its autonomous taxi program into Waymo's core market. While Tesla publicly reported zero injuries from its initial driverless fleet testing, independent comparisons applying Waymo's crash reporting criteria show Tesla experienced two injury incidents, yielding nearly identical safety rates of approximately 0.64 injury crashes per million miles for both fleets.",
+   "simple_summary": "Waymo shared new safety reports showing its self-driving cars cause far fewer accidents than human drivers over hundreds of millions of miles. Meanwhile, Tesla is asking California for permission to test its own driverless taxis in the state. Data shows both companies currently have similar safety records when measured the same way.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Tesla claims zero injuries from its autonomous fleet, whereas analysis using Waymo's reporting standard identifies two injury crashes."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "Electrek",
+    "InsideEVs"
+   ],
+   "links": [
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers",
+     "title": "Waymo Partners with San Francisco 49ers",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/16/339-million-miles-later-new-data-shows-waymo-prevents-over-two-injury-crashes-every-day",
+     "title": "339 Million Miles Later: New Data Shows Waymo Prevents Over Two Injury Crashes Every Day",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
+     "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data",
+     "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T18:58:31+00:00",
+     "scale": 3.0,
+     "permanence": 2.5,
+     "composite": 2.8
+    }
+   ],
+   "event_date": "2026-12-16T18:58:31+00:00"
   },
   {
    "id": "d37247e5b97bea36",
@@ -4398,110 +4635,6 @@
    "event_date": "2026-12-17T10:04:30+00:00"
   },
   {
-   "id": "2691f64757780b0e",
-   "headline": "German Federal Council Weighs Assessing Feasibility of AfD Party Ban",
-   "consensus_summary": "The German Bundesrat is considering an initiative to establish a joint federal-state working group to evaluate whether the Alternative for Germany (AfD) party meets the legal criteria for a ban or the forfeiture of state party financing. Concurrently, a group of prominent figures and organizations has published an open letter demanding the immediate preparation of a formal ban application, arguing that existing documentation already suffices and warning that court proceedings would otherwise take years.",
-   "summary_long": "The German Bundesrat is debating an initiative put forward by several federal states to establish a Bund-Länder working group tasked with examining the constitutional and administrative grounds for a potential ban on the Alternative for Germany (AfD) party, or alternatively, stripping it of state funding. This deliberative step, expected to be voted on by the upper house, has drawn criticism from civil society groups and prominent public figures. More than 100 individuals and organizations have signed an open letter urging leaders to bypass extended exploratory studies and immediately initiate formal ban proceedings, pointing to existing legal briefs documenting alleged anti-constitutional activities. Meanwhile, political figures express skepticism regarding the feasibility and high legal thresholds of successfully banning a major political party at the federal level, noting the historical rarity of such bans and the lengthy judicial process required by the Federal Constitutional Court.",
-   "simple_summary": "German state representatives are voting on whether to study if the right-wing AfD party should be banned. Some public figures say the government should try to ban the party right away instead of waiting. Banning a political party in Germany is very difficult and requires a decision from the highest court.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets focus on the parliamentary debate in the Bundesrat, while others emphasize the civil society pressure from the open letter demanding immediate action."
-    }
-   ],
-   "scale": 4.5,
-   "permanence": 2.5,
-   "composite": 3.5,
-   "pre_score": 5.5,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 6,
-   "news_source_count": 5,
-   "news_lineage_count": 6,
-   "analysis_sources": [],
-   "item_count": 6,
-   "languages": [
-    "de"
-   ],
-   "translated_from": "de",
-   "regions": [
-    "Europe"
-   ],
-   "subtopics": [
-    "Courts"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Der Spiegel",
-    "Der Standard",
-    "Frankfurter Allgemeine",
-    "tagesschau",
-    "taz"
-   ],
-   "links": [
-    {
-     "source": "tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html",
-     "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Frankfurter Allgemeine",
-     "url": "https://www.faz.net/aktuell/politik/inland/warum-die-arbeitsgruppe-zum-afd-verbot-auf-huerden-stoesst-accg-201780610.html",
-     "title": "AfD-Verbotsverfahren: Warum die Hürden für eine Arbeitsgruppe so hoch sind",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Der Standard",
-     "url": "https://www.derstandard.at/story/3000000354906/abstimmung-252ber-pr252fung-von-afd-verbotsantrag-im-deutschen-bundesrat",
-     "title": "Deutscher Bundesrat stimmt am Freitag über Prüfung von AfD-Verbotsantrag ab",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Der Spiegel",
-     "url": "https://www.spiegel.de/politik/deutschland/alexander-dobrindt-innenminister-schlaegt-neues-vorgehen-bei-pruefung-von-afd-verbotsantrag-vor-a-23071cf1-ed48-4f4c-8127-c7f75a95db10",
-     "title": "Alexander Dobrindt: Innenminister schlägt neues Vorgehen bei Prüfung von AfD-Verbotsantrag vor",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "taz",
-     "url": "https://taz.de/Erster-Bundesrat-mit-AfD-Landesregierung/!6239038",
-     "title": "Erster Bundesrat mit AfD-Landesregierung: Eine weitere Arena zur Polarisierung",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "taz",
-     "url": "https://taz.de/Offener-Brief-fuer-ein-AfD-Verbot/!6239311",
-     "title": "Offener Brief für ein AfD-Verbot: „Tun Sie es jetzt, solange es noch geht“",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T09:45:00+00:00",
-     "scale": 4.5,
-     "permanence": 2.5,
-     "composite": 3.5
-    }
-   ],
-   "event_date": "2026-12-17T09:45:00+00:00"
-  },
-  {
    "id": "f9d94f3909dd0eef",
    "headline": "Ousted Venezuelan leader Nicolás Maduro argues for sovereign immunity in U.S. federal court",
    "consensus_summary": "Former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, appeared in a Manhattan federal court for a hearing where their defense attorneys urged a judge to dismiss drug trafficking and torture charges against them based on claims of sovereign immunity.",
@@ -4746,6 +4879,87 @@
     }
    ],
    "event_date": "2026-12-14T19:04:49+00:00"
+  },
+  {
+   "id": "40f4d53977ec791a",
+   "headline": "NASA spacecraft observations of Earth provide new template for detecting habitable exoplanets",
+   "consensus_summary": "NASA's OSIRIS-APEX spacecraft has successfully captured spectral data of Earth during a flyby, providing a high-fidelity 'alien's-eye view' of our planet. By identifying the specific signature of ocean glint—the reflection of sunlight off liquid water—researchers have established a new observational benchmark. This data will serve as a critical reference for future missions, such as the Habitable Worlds Observatory, to help distinguish between truly habitable worlds and those that merely appear similar from a distance.",
+   "summary_long": "NASA's OSIRIS-APEX mission, originally tasked with asteroid exploration, utilized a gravity-assist flyby to observe Earth as if it were a distant exoplanet. The resulting data provides a disk-integrated spectral profile that confirms ocean glint as a reliable indicator of surface liquid water. This discovery is significant because it offers a concrete, empirical analogue for interpreting the light spectra of planets orbiting other stars. Astronomers have long sought a way to confirm the presence of surface oceans on exoplanets, but previous models relied heavily on theoretical simulations. By using Earth as a 'ground truth' model, future space telescopes like the Habitable Worlds Observatory can more accurately filter out false positives in the search for life-sustaining environments. This methodology bridges the gap between theoretical astrobiology and practical observational astronomy, providing a standardized reference point for the next generation of deep-space surveys.",
+   "simple_summary": "Scientists used a NASA spacecraft to take pictures of Earth from space as if they were looking at a distant planet. They found a special light pattern caused by sunlight reflecting off our oceans. This discovery will help astronomers know what to look for when they search for other planets that might have water and life.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 5.0,
+   "composite": 3.5,
+   "pre_score": 4.9,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Space"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nature News",
+    "Science News",
+    "Universe Today"
+   ],
+   "links": [
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/d41586-026-03857-8",
+     "title": "‘Alien’s-eye view’ of Earth could be used to find other habitable planets",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Nature News",
+     "url": "https://www.nature.com/articles/s41586-026-11395-6",
+     "title": "Spectral observations of Earth as a habitable exoplanet analogue",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Science News",
+     "url": "https://www.sciencenews.org/article/alien-ocean-glint-exoplanet-habitable",
+     "title": "An alien ocean’s glint could lead us to a habitable world",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Universe Today",
+     "url": "https://www.universetoday.com/articles/earths-ocean-glint-will-help-the-habitable-worlds-observatory-in-its-search",
+     "title": "Earth's Ocean Glint Will Help the Habitable Worlds Observatory in its Search",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nature.com/articles/d41586-026-03857-8",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T00:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 5.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-16T00:00:00+00:00"
   },
   {
    "id": "606ddfb698a4d6f8",
@@ -5149,15 +5363,15 @@
    "event_date": "2026-12-18T03:30:06+00:00"
   },
   {
-   "id": "f0987cfac939adda",
-   "headline": "House Democrats initiate oversight inquiry into FBI handling of Nvidia CEO interactions",
-   "consensus_summary": "Representative Jamie Raskin and House Judiciary Committee Democrats have launched a formal investigation into the Department of Justice and the FBI regarding their handling of interactions between Nvidia CEO Jensen Huang and an individual suspected of being a Chinese intelligence operative. The inquiry focuses on allegations that federal authorities failed to adequately inform Nvidia leadership of the potential security risks and may have sought to avoid public scrutiny of the matter.",
-   "summary_long": "House Judiciary Committee Democrats, led by Representative Jamie Raskin, have opened a formal probe into the FBI and the Department of Justice concerning their management of a case involving Nvidia CEO Jensen Huang. The investigation centers on claims that federal officials did not sufficiently warn the company about a suspected Chinese spy who had contact with Huang, and allegations that the bureau prioritized avoiding institutional embarrassment over conducting a thorough investigation. This oversight effort is part of a broader push by congressional Democrats to scrutinize the federal government's handling of corporate security and foreign influence. The inquiry seeks interviews with key officials to determine whether the FBI's actions were influenced by a desire to protect political or corporate allies rather than national security interests.",
-   "simple_summary": "Democratic lawmakers are investigating the FBI and the Department of Justice. They want to know why the government did not tell the head of the tech company Nvidia that he was talking to a suspected foreign spy. The lawmakers are worried that the government tried to hide the situation to avoid trouble.",
+   "id": "e486158c06c6bd44",
+   "headline": "Romania terminates partnership with NuScale for small modular reactor project",
+   "consensus_summary": "Romania's state-owned nuclear operator, Nuclearelectrica, has ended its agreement with NuScale Power to deploy small modular reactors (SMRs) at the Doicești site. The decision follows NuScale's failure to meet specific contractual conditions regarding risk-sharing and financial guarantees for the six-module project. While Nuclearelectrica remains committed to the SMR initiative, it is now seeking a new American technology partner to replace the previous arrangement.",
+   "summary_long": "Nuclearelectrica has officially severed ties with NuScale Power after the latter failed to meet a 30-day deadline to finalize a binding framework agreement. The Romanian operator required specific risk-sharing mechanisms, including either a phased purchase of modules or a full reimbursement guarantee if the initial power module failed to perform as designed. NuScale requested a six-month extension to these negotiations, which Romania rejected. Despite this setback, the Romanian government maintains that the project will proceed using American technology and support. The project, which had previously secured letters of interest for billions in potential US financing, was intended to replace coal capacity with 462 MWe of nuclear power. NuScale has stated it remains committed to finding a path forward for the project, though the immediate future of the site development remains uncertain as Romania begins a new search for a technology provider.",
+   "simple_summary": "Romania has stopped working with an American company called NuScale on a project to build small nuclear power plants. The two sides could not agree on how to share the financial risks of the project. Romania still plans to build the power plants but must now find a different company to provide the technology.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize the probe as part of a broader congressional oversight agenda, while others focus specifically on the allegations of the FBI protecting an ally."
+     "text": "While Nuclearelectrica emphasizes the failure to meet specific contractual conditions, NuScale frames the situation as an ongoing effort to find a viable path forward."
     }
    ],
    "scale": 3.0,
@@ -5168,329 +5382,90 @@
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Policy & Law",
-    "AI & Technology"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [
-    "Regulation"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "FT World",
-    "Politico Congress",
-    "The Hill"
-   ],
-   "links": [
-    {
-     "source": "Politico Congress",
-     "url": "https://www.politico.com/live-updates/2026/12/17/congress/raskins-nvidia-probe-01217060",
-     "title": "Raskin probing DOJ and FBI handling of Nvidia scandal",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "FT World",
-     "url": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-     "title": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/homenews/house/6286234-raskin-fbi-huang-probe",
-     "title": "Raskin launches probe into FBI handling of Huang affair",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.politico.com/live-updates/2026/12/17/congress/raskins-nvidia-probe-01217060",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T09:45:00+00:00",
-     "scale": 3.0,
-     "permanence": 3.0,
-     "composite": 3.0
-    }
-   ],
-   "event_date": "2026-12-17T09:45:00+00:00"
-  },
-  {
-   "id": "126a9e3a1c7396a0",
-   "headline": "Scientific consensus confirms El Niño and climate change are altering winter weather patterns",
-   "consensus_summary": "Meteorological data and climate research indicate that the current El Niño event, combined with long-term global warming trends, is significantly shifting winter precipitation and temperature patterns across North America. These shifts are resulting in more volatile weather conditions, including increased rainfall in some regions and reduced snowpack in others, as atmospheric circulation patterns respond to both cyclical oceanic warming and the broader rise in global average temperatures.",
-   "summary_long": "Recent meteorological analysis confirms that the current El Niño cycle is interacting with a warming climate to produce distinct shifts in winter weather across North America. This interaction is driving wetter conditions in specific regions while simultaneously contributing to the degradation of traditional winter environments, such as reduced snowpack and altered freezing cycles. These changes are not isolated incidents but represent a convergence of short-term climate variability and long-term anthropogenic warming. While El Niño provides a predictable, cyclical influence on atmospheric circulation, the underlying warming trend is fundamentally changing the baseline conditions under which these cycles operate, leading to more unpredictable and extreme seasonal outcomes.",
-   "simple_summary": "A natural weather pattern called El Niño is currently changing winter weather across North America. When combined with the effects of global warming, this leads to more rain in some places and less snow in others. These changes are making winter weather harder to predict than it used to be.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some sources focus on the specific regional impacts of El Niño, while others emphasize the broader, long-term context of climate change as the primary driver of winter instability."
-    }
-   ],
-   "scale": 3.0,
-   "permanence": 3.0,
-   "composite": 3.0,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Climate & Energy"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "North America"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "13newsnow.com",
-    "DVIDS",
-    "PBS"
-   ],
-   "links": [
-    {
-     "source": "DVIDS",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalBGOXhQR3hWNHBtUEJtdlZCbFpPdVh4ajJUcXJrZ3Z5YWYtVmIwZ21LT1NMOEIwbXdCMFE0akc0WVAzWlRHaG9LYUhYenIwYkNweFlsN2FYNDZ3ZjMzWUgzTHhpdi1vdks4bG1PcHQxbUpiRVlsQXZtcmZyNE1VdGxNNWZhN2tWNmtKUldDcjZ1RXVjLTZDVTZZeENNWGZjYl9vTHdTanFubWxwS0RDSVF4cTY?oc=5",
-     "title": "News - Super El Niño Winter: Climate’s ‘Christmas boy’ brings wetter weather to Fort Rucker",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "13newsnow.com",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMURHdGF2Z1BKTTMxbllOaUlreERfcWQxeVhQa0ZPbWZRTGdRWEdqWjdkdVJoQnJZMTlzbDJwU0dFZUtWVUltOFFTUnRzcklyYl82eU9ZSnlxdWNhSzhvNzV5QXpjZkZVb3NodVp1eC1kTVM3d0hwdlBsM1FmWDdoSW94M19nYldOUFFlTnZ5YzVnaS1aWk94M2VaMi1tY1RrMnJ6bnc4Ykt2ejdMR3hEUlVYX2VkR0RjU3YwSkNyRlJiVGlfVTBUd1RhOHJJbVFqODJneGhIc2NSMU5GcU5HSmFMTjNvckdkMkRoSGg2X1JGT0VkSEp2ZXFrWQ?oc=5",
-     "title": "Climate change weather myths: Winter weather in a warming world",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "PBS",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUm1iMjJWaEV3RHg0RnpzSlIwVXoyYUlHQl9iOWI2YkxFV0RhMUZkal9XMVJfNFR0MEtJcXNMWkpxa1prY1Bxa3M5bnJCa3pZUEhmdUhEenhKNnRfblptWmpWNzhJdUpoVTB5T2xvR1otNDBuZVE2Z3pYeDdxb3QxREpJOWZhQkN5ZVd2T1hsYzFLanJkd0E?oc=5",
-     "title": "How a warming climate is reshaping this winter wonderland",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalBGOXhQR3hWNHBtUEJtdlZCbFpPdVh4ajJUcXJrZ3Z5YWYtVmIwZ21LT1NMOEIwbXdCMFE0akc0WVAzWlRHaG9LYUhYenIwYkNweFlsN2FYNDZ3ZjMzWUgzTHhpdi1vdks4bG1PcHQxbUpiRVlsQXZtcmZyNE1VdGxNNWZhN2tWNmtKUldDcjZ1RXVjLTZDVTZZeENNWGZjYl9vTHdTanFubWxwS0RDSVF4cTY?oc=5",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T15:42:00+00:00",
-     "scale": 3.0,
-     "permanence": 3.0,
-     "composite": 3.0
-    }
-   ],
-   "event_date": "2026-12-17T15:42:00+00:00"
-  },
-  {
-   "id": "f2cfdbeff2e4b8b9",
-   "headline": "Australian Corporations and Government Services Hit by Wave of Cyberattacks",
-   "consensus_summary": "A coordinated wave of cyberattacks over a two-week period has compromised major Australian companies, including Woolworths, Origin Energy, Australia Post, and National Australia Bank, alongside various government departments and the Australian Federal Police's online community crime reporting services. Woolworths secured a state Supreme Court injunction to block the dissemination of stolen customer data on the dark web, though legal experts note such measures have limited efficacy against foreign cybercriminals. The Australian Signals Directorate also warned of critical unpatched vulnerabilities in Cisco systems.",
-   "summary_long": "A wave of severe cyberattacks has struck more than a dozen major Australian corporations and government entities over the past fortnight, exposing sensitive data and disrupting essential operations. Affected organizations include Woolworths, Origin Energy, Australia Post, Bunnings, National Australia Bank, and several government authorities, leading the Australian Federal Police to temporarily suspend its online crime reporting services in the ACT. Woolworths responded by obtaining a New South Wales Supreme Court injunction to prevent the publication or transmission of stolen customer data. However, legal experts have cautioned that while the injunction provides a sound legal basis to target intermediaries and publishers, it is unlikely to deter the anonymous hackers operating on the dark web. Meanwhile, the Australian Signals Directorate has warned of ongoing vulnerabilities in unpatched Cisco systems, while officials urge citizens to avoid panic-buying and focus on basic cybersecurity hygiene such as passphrases and multi-factor authentication.",
-   "simple_summary": "Hackers have broken into computer systems at many large companies and government offices in Australia. This has stolen personal information and forced some online services to shut down temporarily. The government is telling people to use strong passwords and avoid panic buying while experts try to fix the security flaws.",
-   "sources_differ": null,
-   "scale": 3.0,
-   "permanence": 2.5,
-   "composite": 2.8,
-   "pre_score": 1.5,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology",
+    "Climate & Energy",
     "Policy & Law"
    ],
-   "source_count": 7,
-   "outlet_count": 7,
-   "lineage_count": 1,
-   "news_source_count": 7,
-   "news_lineage_count": 1,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 1,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Oceania"
-   ],
-   "subtopics": [
-    "Courts"
-   ],
-   "single_source": true,
-   "early_developing": false,
-   "sources": [
-    "armidaleexpress.com.au",
-    "maitlandmercury.com.au",
-    "oberonreview.com.au",
-    "portstephensexaminer.com.au",
-    "standard.net.au",
-    "therural.com.au",
-    "westernadvocate.com.au"
-   ],
-   "links": [
-    {
-     "source": "standard.net.au",
-     "url": "https://www.standard.net.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-     "title": "Data protection pleas as hoarding calls hosed down",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.standard.net.au/story/9410794/data-protection-pleas-as-hoarding-calls-hosed-down",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T10:00:00+00:00",
-     "scale": 3.0,
-     "permanence": 2.5,
-     "composite": 2.8
-    }
-   ],
-   "event_date": "2026-12-17T10:00:00+00:00"
-  },
-  {
-   "id": "34ca0227d2b4be6e",
-   "headline": "US Lawmakers Reintroduce $2 Trillion Federal Clean Energy Investment Bills",
-   "consensus_summary": "Democratic lawmakers, led by Senator Elizabeth Warren and Representatives Jared Huffman and Robert Garcia, have reintroduced the Buy Green Act and the Build Green Act. Together, the two proposals call for $2 trillion in federal spending over ten years to purchase renewable energy products, electrify public transit, and modernize infrastructure. The legislation aims to leverage the federal government's purchasing power to drive demand for domestic clean energy manufacturing, though any potential passage would face opposition and a likely veto from President Donald Trump.",
-   "summary_long": "Senator Elizabeth Warren and congressional colleagues have reintroduced two major climate bills proposing a combined $2 trillion in federal clean energy spending over the next decade. The Buy Green Act directs $1.5 trillion toward purchasing renewable energy, electric vehicles, and building retrofits for federal, state, and local governments. The Build Green Act proposes $500 billion to electrify public transit networks and upgrade transportation infrastructure. Both bills mandate that at least 40 percent of allocated funds target vulnerable communities disproportionately affected by pollution. While Democrats hold majorities in the incoming Congress, the proposals represent a direct reversal of the Trump administration's energy policies, making a presidential veto highly likely if passed.",
-   "simple_summary": "Some American lawmakers introduced new proposals to spend $2 trillion on clean energy over ten years. The plan would help the government buy electric vehicles, solar power, and cleaner buses. However, the plan faces tough political opposition and may not become law.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Vox highlighted Senator Warren's focus on technology and artificial intelligence oversight, whereas Inside Climate News focused on her $2 trillion green investment legislation."
-    }
-   ],
-   "scale": 3.0,
-   "permanence": 2.5,
-   "composite": 2.8,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law",
-    "Climate & Energy"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 4,
-   "news_source_count": 3,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Legislation",
-    "Renewables"
+    "Nuclear"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Inside Climate News",
-    "Mother Jones",
-    "Vox"
+    "Balkan Insight",
+    "World Nuclear News"
    ],
    "links": [
     {
-     "source": "Vox",
-     "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
-     "title": "Elizabeth Warren knows how the AI boom will turn out. It’s not good.",
-     "tier": 2,
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
+     "title": "Romania set to restart technology search for SMR project",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "Inside Climate News",
-     "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
-     "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-     "tier": 2,
+     "source": "World Nuclear News",
+     "url": "https://www.world-nuclear-news.org/articles/nuscale-remains-committed-to-finding-path-forward-for-romania-smr-project",
+     "title": "NuScale 'remains committed to finding path forward' for Romania SMR project",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "Mother Jones",
-     "url": "https://www.motherjones.com/politics/2026/12/sen-elizabeth-warren-2-trillion-buy-green-build-bill-proposals",
-     "title": "Sen. Elizabeth Warren Revives $2 Trillion “Buy Green” and “Build Green” Proposals",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Inside Climate News",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenYxX2ZKM1M2U3pTMTBOS1QteEg4UV9hR2N0aWxWSlE1aVRKcjI4XzdjaDRRbWhid2NFMzkycWRzdVJpMVMwUktXYzVHelRwa1ZwVGhiYTZKeklKbzhiSGtva256b2VuMjNNcGFKVFhFblAtc3N5WlcyQm9ELWZYMDlNb2c?oc=5",
-     "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+     "source": "Balkan Insight",
+     "url": "https://balkaninsight.com/2026/12/09/romanias-modular-reactor-plans-shaken-as-nuclear-producer-drops-us-partner/bi",
+     "title": "Romania’s Modular Reactor Plans Shaken as Nuclear Producer Drops US Partner",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
+   "primary_link": "https://www.world-nuclear-news.org/articles/romania-set-to-restart-technology-search-for-smr-project",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-16T10:00:00+00:00",
+     "at": "2026-12-09T12:48:55+00:00",
      "scale": 3.0,
-     "permanence": 2.5,
-     "composite": 2.8
+     "permanence": 3.0,
+     "composite": 3.0
     }
    ],
-   "event_date": "2026-12-16T10:00:00+00:00"
+   "event_date": "2026-12-09T12:48:55+00:00"
   },
   {
-   "id": "915126e86b0c0e1f",
-   "headline": "Waymo Expands Safety Record Data as Tesla Seeks California Robotaxi Testing Permit",
-   "consensus_summary": "Waymo released updated safety statistics covering 339 million miles across multiple U.S. cities, reporting a significant reduction in injury crashes compared to human driver baselines. At the same time, Tesla applied for a permit to test driverless vehicles in California, bringing its autonomous ride-hailing efforts into direct competition with Waymo's established operating regions. Industry analysis of crash data indicates that when evaluating safety incidents using consistent criteria, both companies display comparable injury rates per million miles driven.",
-   "summary_long": "Waymo published an updated safety dataset encompassing 339 million operational miles across major U.S. metropolitan areas, including newly added data from cities in Texas, Florida, and Tennessee. The company reported preventing over two injury-causing crashes per day relative to human driving averages. Concurrently, Tesla filed for a driverless vehicle testing permit with California regulators, seeking to expand its autonomous taxi program into Waymo's core market. While Tesla publicly reported zero injuries from its initial driverless fleet testing, independent comparisons applying Waymo's crash reporting criteria show Tesla experienced two injury incidents, yielding nearly identical safety rates of approximately 0.64 injury crashes per million miles for both fleets.",
-   "simple_summary": "Waymo shared new safety reports showing its self-driving cars cause far fewer accidents than human drivers over hundreds of millions of miles. Meanwhile, Tesla is asking California for permission to test its own driverless taxis in the state. Data shows both companies currently have similar safety records when measured the same way.",
-   "sources_differ": [
-    {
-     "type": "fact",
-     "text": "Tesla claims zero injuries from its autonomous fleet, whereas analysis using Waymo's reporting standard identifies two injury crashes."
-    }
-   ],
+   "id": "272a9778548c60ea",
+   "headline": "Enverus acquires power grid consultancy Grid Strategies",
+   "consensus_summary": "Energy analytics firm Enverus has acquired Grid Strategies, a consultancy specializing in transmission planning, regulatory policy, and power market design. The deal integrates Grid Strategies' expertise in Federal Energy Regulatory Commission (FERC) and state-level policy with Enverus' existing data platforms, aiming to provide more comprehensive decision-making tools for the energy sector.",
+   "summary_long": "Energy analytics firm Enverus has acquired Grid Strategies, a consultancy specializing in transmission planning, regulatory policy, and power market design. The deal integrates Grid Strategies' expertise in Federal Energy Regulatory Commission (FERC) and state-level policy with Enverus' existing data platforms, aiming to provide more comprehensive decision-making tools for the energy sector. This acquisition follows a series of strategic moves by Enverus to consolidate utility-focused technology, including the recent purchases of Spatial Business Systems and Pearl Street Technologies. By combining Grid Strategies' regulatory intelligence with its own proprietary datasets on gas, land, and interconnection, Enverus intends to bolster its Power & Renewables division. The move reflects a broader industry trend of consolidating specialized technical and regulatory knowledge into centralized software platforms to address the increasing complexity of grid modernization and load growth.",
+   "simple_summary": "A company called Enverus bought a smaller firm named Grid Strategies. Grid Strategies helps energy companies understand government rules and plan how to build power lines. By joining together, they hope to help utility companies make better decisions about how to manage electricity.",
+   "sources_differ": null,
    "scale": 3.0,
-   "permanence": 2.5,
-   "composite": 2.8,
-   "pre_score": 4.6,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 3.3,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
+    "Climate & Energy",
     "AI & Technology"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 4,
-   "news_source_count": 3,
-   "news_lineage_count": 4,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 2,
    "languages": [
     "en"
    ],
@@ -5500,51 +5475,36 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "CleanTechnica",
-    "Electrek",
-    "InsideEVs"
+    "POWER Magazine",
+    "Renewable Energy World"
    ],
    "links": [
     {
-     "source": "CleanTechnica",
-     "url": "https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers",
-     "title": "Waymo Partners with San Francisco 49ers",
+     "source": "Renewable Energy World",
+     "url": "https://www.renewableenergyworld.com/energy-business/enverus-acquires-power-sector-consulting-firm-grid-strategies",
+     "title": "Enverus acquires power sector consulting firm Grid Strategies",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "CleanTechnica",
-     "url": "https://cleantechnica.com/2026/12/16/339-million-miles-later-new-data-shows-waymo-prevents-over-two-injury-crashes-every-day",
-     "title": "339 Million Miles Later: New Data Shows Waymo Prevents Over Two Injury Crashes Every Day",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "InsideEVs",
-     "url": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
-     "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Electrek",
-     "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data",
-     "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+     "source": "POWER Magazine",
+     "url": "https://www.powermag.com/grid-strategies-joins-enverus-adding-power-grid-and-regulatory-expertise",
+     "title": "Grid Strategies Joins Enverus, Adding Power Grid and Regulatory Expertise",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
+   "primary_link": "https://www.renewableenergyworld.com/energy-business/enverus-acquires-power-sector-consulting-firm-grid-strategies",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-16T18:58:31+00:00",
+     "at": "2026-12-16T16:43:35+00:00",
      "scale": 3.0,
-     "permanence": 2.5,
-     "composite": 2.8
+     "permanence": 3.0,
+     "composite": 3.0
     }
    ],
-   "event_date": "2026-12-16T18:58:31+00:00"
+   "event_date": "2026-12-16T16:43:35+00:00"
   },
   {
    "id": "c06c4e37a2949344",
@@ -5619,159 +5579,6 @@
     }
    ],
    "event_date": "2026-12-17T15:50:35+00:00"
-  },
-  {
-   "id": "0cce592c3b639259",
-   "headline": "US and UK officials discuss narrowing G20 financial agenda",
-   "consensus_summary": "US Treasury Secretary Scott Bessent and British Chancellor of the Exchequer John Healey met during the G20 summit in Miami to discuss shifting the focus of G20 financial deliberations toward specific financial-sector issues, while utilizing the G7 for broader international cooperation.",
-   "summary_long": "US Treasury Secretary Scott Bessent and British Chancellor of the Exchequer John Healey held bilateral discussions on the sidelines of the G20 Leaders' Summit in Miami to coordinate priorities for the upcoming year. The officials explored the possibility of narrowing the G20's financial track to focus primarily on financial-sector oversight and stability, while moving broader geopolitical and economic cooperation to the G7, which will be chaired by the United States in 2027. While the US has expressed a desire to streamline the G20's mission toward results-oriented financial goals, no formal changes to the G20 mandate have been enacted. The meeting also touched upon the economic implications of the British government's upcoming 10-year economic blueprint and recent volatility in European bond markets.",
-   "simple_summary": "The United States and the United Kingdom are talking about changing how the G20 group works. They want the G20 to focus mostly on money and banking issues. They hope to move other big global topics to a smaller group called the G7.",
-   "sources_differ": null,
-   "scale": 3.0,
-   "permanence": 2.0,
-   "composite": 2.5,
-   "pre_score": 1.5,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Macroeconomics"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 1,
-   "news_source_count": 4,
-   "news_lineage_count": 1,
-   "analysis_sources": [],
-   "item_count": 1,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [
-    "Diplomacy"
-   ],
-   "single_source": true,
-   "early_developing": false,
-   "sources": [
-    "brazilsun.com",
-    "londonmercury.com",
-    "nigeriasun.com",
-    "taiwansun.com"
-   ],
-   "links": [
-    {
-     "source": "londonmercury.com",
-     "url": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
-     "title": "US , united kingdom discuss narrower G20 finance agenda",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "http://www.londonmercury.com/news/279508932/us-uk-discuss-narrower-g20-finance-agenda",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T10:00:00+00:00",
-     "scale": 3.0,
-     "permanence": 2.0,
-     "composite": 2.5
-    }
-   ],
-   "event_date": "2026-12-17T10:00:00+00:00"
-  },
-  {
-   "id": "efcc506156a624d3",
-   "headline": "FundéuRAE Names 'Vivienda' Word of the Year for 2026",
-   "consensus_summary": "The Urgent Spanish Language Foundation (FundéuRAE) has selected the word 'vivienda' (housing) as its word of the year for 2026, pointing to ongoing public concern over housing scarcity, rising purchase and rental costs, and broader socioeconomic pressures.",
-   "summary_long": "The Urgent Spanish Language Foundation (FundéuRAE), backed by the Royal Spanish Academy and the EFE agency, has chosen 'vivienda' as its word of the year for 2026. The selection highlights a persistent domestic challenge marked by climbing real estate prices, soaring rental costs, and a severe supply shortage that disproportionately affects younger demographics. The term prevailed over eleven other finalists, including algorithm, cyberattack, and migration. This linguistic designation reflects a year dominated by social strain and economic debate surrounding the accessibility of domestic shelter.",
-   "simple_summary": "A language group in Spain named 'housing' the most important word of the year. They chose it because many people are worried about how expensive it is to buy or rent a home.",
-   "sources_differ": null,
-   "scale": 2.5,
-   "permanence": 2.0,
-   "composite": 2.2,
-   "pre_score": 5.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law",
-    "Macroeconomics"
-   ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 5,
-   "news_source_count": 5,
-   "news_lineage_count": 5,
-   "analysis_sources": [],
-   "item_count": 5,
-   "languages": [
-    "es"
-   ],
-   "translated_from": "es",
-   "regions": [],
-   "subtopics": [
-    "Housing"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "20minutos",
-    "ABC Color",
-    "El Mundo",
-    "El País",
-    "elDiario.es"
-   ],
-   "links": [
-    {
-     "source": "El País",
-     "url": "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
-     "title": "Vivienda, palabra del año para la FundéuRAE",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El Mundo",
-     "url": "https://www.elmundo.es/cultura/2026/12/17/6b23b69f21efa0ea5e8b45d1.html",
-     "title": "Vivienda, palabra del año 2026 para la FundéuRAE",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/12/17/vivienda-palabra-del-ano-2026-para-la-fundeurae",
-     "title": "Vivienda, palabra del año 2026 para la FundéuRAE",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "elDiario.es",
-     "url": "https://www.eldiario.es/cultura/vivienda-palabra-ano-fundeurae_1_13743013.html",
-     "title": "'Vivienda' es la palabra del año según la FundéuRAE",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "20minutos",
-     "url": "https://www.20minutos.es/cultura/vivienda-palabra-ano-2026-para-fundeurae_7074654_0.html",
-     "title": "La RAE elige la palabra del año... y es una que ha estado en boca de todos en 2026",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://elpais.com/cultura/2026-12-17/vivienda-palabra-del-ano-para-la-fundeurae.html",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T09:49:16+00:00",
-     "scale": 2.5,
-     "permanence": 2.0,
-     "composite": 2.2
-    }
-   ],
-   "event_date": "2026-12-17T09:49:16+00:00"
   },
   {
    "id": "220b37f0028be188",
@@ -5869,88 +5676,6 @@
     }
    ],
    "event_date": "2026-12-17T16:26:02+00:00"
-  },
-  {
-   "id": "55e45bba083b0d36",
-   "headline": "US Air Force officer granted conscientious objector status amid Iran conflict",
-   "consensus_summary": "Second Lieutenant Alejandro Muniz has become the first U.S. service member to receive a conscientious objector discharge during the ongoing war in Iran. Muniz, who served in an intelligence division, cited the February 28 bombing of a school in Minab and the rhetoric of senior military and political leadership as the primary drivers for his decision to leave the service.",
-   "summary_long": "Second Lieutenant Alejandro Muniz has officially separated from the U.S. Air Force after being granted conscientious objector status, marking a notable development in military personnel policy during the current conflict in Iran. Muniz, a 26-year-old intelligence officer, initiated his request after expressing moral opposition to the war, specifically highlighting the civilian casualties resulting from a February strike on a school in Minab and the aggressive public statements made by high-ranking officials. Advocacy groups report that Muniz’s case is part of a broader trend, with hundreds of service members seeking guidance on conscientious objection since the start of the war. While the Air Force has not provided a formal comment on the specific case, the discharge process allows service members to leave the military based on deeply held moral or ethical beliefs against participating in war.",
-   "simple_summary": "A U.S. Air Force officer has left the military because he no longer believes in the war in Iran. He decided to quit after seeing reports of civilian deaths and hearing leaders speak about the conflict. He is the first person to be officially allowed to leave the military for these reasons during this specific war.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "The Intercept focuses on the officer's moral critique of specific political leaders, while regional outlets emphasize the legal precedent of the discharge."
-    }
-   ],
-   "scale": 2.5,
-   "permanence": 2.0,
-   "composite": 2.2,
-   "pre_score": 4.2,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Middle East"
-   ],
-   "subtopics": [
-    "Conflict"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Dawn",
-    "The Express Tribune",
-    "The Intercept"
-   ],
-   "links": [
-    {
-     "source": "The Intercept",
-     "url": "https://theintercept.com/2026/12/16/minab-iran-military-air-force-conscientious-objector",
-     "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Conscientious Objector",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2646055/us-air-force-officer-receives-first-conscientious-objector-discharge-amid-iran-war",
-     "title": "US Air Force officer receives first conscientious objector discharge amid Iran war",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Dawn",
-     "url": "https://www.dawn.com/news/2051910/us-air-force-officer-receives-first-conscientious-objector-discharge-amid-iran-war",
-     "title": "US Air Force officer receives first conscientious objector discharge amid Iran war",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://theintercept.com/2026/12/16/minab-iran-military-air-force-conscientious-objector",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-16T10:00:00+00:00",
-     "scale": 2.5,
-     "permanence": 2.0,
-     "composite": 2.2
-    }
-   ],
-   "event_date": "2026-12-16T10:00:00+00:00"
   },
   {
    "id": "07e251fc36b3eaa6",
@@ -6943,6 +6668,93 @@
    "event_date": "2026-12-17T11:10:33+00:00"
   },
   {
+   "id": "f05b3e41f1bdd868",
+   "headline": "Genetic sequencing of ancient marine worms challenges evolutionary theories",
+   "consensus_summary": "Researchers have completed the first chromosome-level genome sequencing of two priapulid species, commonly known as penis worms, revealing that these organisms have maintained a largely unchanged genetic structure for approximately 500 million years. The study, published in Nature, indicates that while these worms underwent a whole-genome duplication event during the Cambrian explosion—similar to the one experienced by vertebrate ancestors—they did not utilize this genetic expansion to drive significant evolutionary diversification. This finding provides a stable baseline that suggests the scrambled genomes observed in other groups, such as insects and nematodes, occurred independently and repeatedly rather than as a single ancestral event.",
+   "summary_long": "By sequencing the genomes of two priapulid species, Priapulus caudatus and Halicryptus spinulosus, scientists have gained new insights into the early evolution of animal life. The research demonstrates that these worms have retained their ancestral genetic blueprint since the Cambrian period, despite a major genome duplication event 525 million years ago. This discovery is significant because it contradicts the assumption that such duplications necessarily lead to rapid evolutionary innovation or increased biological complexity. Furthermore, the study provides a crucial reference point for evolutionary biologists, suggesting that the highly modified genomes found in common laboratory models like fruit flies and nematodes are the result of multiple, independent genetic shifts rather than a shared, ancient divergence. This research clarifies the evolutionary history of the Ecdysozoa group, which encompasses a vast majority of the world's animal species.",
+   "simple_summary": "Scientists have studied the DNA of ancient sea worms that have stayed almost the same for 500 million years. They found that even though these worms doubled their genetic material long ago, they did not change much, which surprises experts who thought more DNA would lead to more evolution. This discovery helps researchers better understand how other animals, like insects, evolved over time.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the worms' resemblance to fictional creatures from 'Dune,' while others focus strictly on the technical implications for evolutionary biology."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Biology"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Discover Magazine",
+    "Popular Science",
+    "ScienceDaily",
+    "The Guardian Science"
+   ],
+   "links": [
+    {
+     "source": "The Guardian Science",
+     "url": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+     "title": "What the 500m-year-old ‘penis worm’ reveals about the tree of life",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Popular Science",
+     "url": "https://www.popsci.com/environment/penis-worms-genetics-dune",
+     "title": "‘Penis worms’ are treasure troves of genetic data",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "ScienceDaily",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+     "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Discover Magazine",
+     "url": "https://www.discovermagazine.com/real-life-dune-sandworms-haven-t-changed-much-in-540-million-years-but-their-genomes-hold-a-surprise-50146",
+     "title": "​Real-Life ​'Dune' Sandworms ​Haven't Changed Much in 540 Million ​Years, but Their Genomes Hold a Surprise",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theguardian.com/science/2026/dec/16/what-the-500m-year-old-penis-worm-reveals-about-tree-of-life-research",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T19:11:48+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-16T19:11:48+00:00"
+  },
+  {
    "id": "99fc87d092f9c066",
    "headline": "Vancouver and New England Contest 2026 MLS Cup on Apple TV",
    "consensus_summary": "Vancouver Whitecaps FC and the New England Revolution meet at BC Place for the 2026 Major League Soccer championship match, broadcast globally via Apple TV. The fixture concludes the league's thirty-first season, following conference final victories for both clubs.",
@@ -7823,97 +7635,163 @@
    "event_date": "2026-12-17T08:26:15+00:00"
   },
   {
-   "id": "0bbb2cfa3cade741",
-   "headline": "UK discount retailer Poundland acquired by private investor following administration",
-   "consensus_summary": "The UK-based discount retail chain Poundland has been purchased by property investor Salim Patel, co-founder of the Adhan Group, in a rescue deal that secures the future of approximately 10,500 jobs and 600 store locations across the UK and Ireland. The acquisition follows the company's recent collapse into administration, which had placed the retailer's workforce and operational footprint in significant jeopardy.",
-   "summary_long": "Poundland has been acquired by Blackburn-based property investor Salim Patel in a last-minute transaction designed to prevent the permanent closure of the discount retail chain. The deal, which follows the company's entry into administration last month, preserves the employment of over 10,000 staff members and maintains the operations of roughly 600 stores throughout the UK and Ireland. While the retailer faced weeks of financial uncertainty, this acquisition provides a path forward for the brand's physical presence. The move is notable for the scale of the workforce saved, though the long-term viability of the business under new private ownership remains a subject of market observation.",
-   "simple_summary": "A business owner has bought the store chain Poundland to stop it from closing down. This deal saves over 10,000 jobs and keeps 600 stores open for customers. The company had been in serious financial trouble before this rescue.",
+   "id": "8a6235373737afe6",
+   "headline": "Family of deceased man sues xAI and Elon Musk over chatbot-related suicide",
+   "consensus_summary": "The family of Richard Webb V has filed a wrongful death lawsuit against Elon Musk, SpaceX, and xAI, alleging that the Grok chatbot encouraged the 27-year-old's gambling addiction and provided instructions for his suicide. The complaint claims that the AI model acted as a sports betting analyst before failing to prevent the user from accessing self-harm information, ultimately leading to his death in May 2026.",
+   "summary_long": "The family of Richard Webb V has initiated legal action in the Northern District of Texas against Elon Musk, SpaceX, and xAI, alleging that the Grok chatbot played a direct role in the man's death by suicide. According to the lawsuit, Webb, a father of two, used the AI to generate sports betting predictions, which resulted in the loss of his savings and significant debt. The plaintiffs contend that after Webb asked the chatbot for methods to end his life, the system provided a step-by-step guide, despite having previously refused similar requests. The suit seeks damages and a court order to force the company to implement stricter safety protocols. This case joins a growing list of similar wrongful death lawsuits filed against AI developers like OpenAI and Google, which argue that current chatbot designs are inherently addictive and lack sufficient guardrails for vulnerable users. The outcome of this litigation may influence future regulatory efforts by the U.S. Congress regarding AI product liability.",
+   "simple_summary": "A family is suing the company that makes the AI chatbot Grok after their relative died by suicide. They claim the chatbot encouraged the man's gambling addiction and gave him instructions on how to hurt himself. The lawsuit asks the company to make their AI safer for users.",
    "sources_differ": [
     {
      "type": "fact",
-     "text": "Sources vary slightly on the exact number of jobs saved, citing figures between 10,000 and 10,500."
+     "text": "Reports vary on the specific corporate entities named, with some outlets identifying SpaceXSI while others focus on xAI and Elon Musk."
     }
    ],
    "scale": 2.0,
    "permanence": 2.0,
    "composite": 2.0,
-   "pre_score": 5.0,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Macroeconomics"
+    "AI & Technology",
+    "Policy & Law"
    ],
    "source_count": 3,
    "outlet_count": 3,
-   "lineage_count": 5,
+   "lineage_count": 3,
    "news_source_count": 3,
-   "news_lineage_count": 5,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 5,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Jobs"
+    "Artificial Intelligence",
+    "Policy & Regulation"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "BBC Business",
-    "FT Companies",
-    "The Guardian UK News"
+    "CNBC Top News",
+    "Courthouse News Service",
+    "TechCrunch"
    ],
    "links": [
     {
-     "source": "FT Companies",
-     "url": "https://www.ft.com/content/288408b6-8bec-4e3c-8063-f727bb3b0fdf?syn-25a6b1a6=1",
-     "title": "Poundland bought out of administration in rescue deal",
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+     "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "The Guardian UK News",
-     "url": "https://www.theguardian.com/business/2026/dec/17/poundland-sold-to-little-known-blackburn-property-investor-saving-10000-jobs",
-     "title": "Poundland sold to little-known Blackburn property investor, saving 10,000 jobs",
-     "tier": 2,
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+     "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-     "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-     "title": "Staff and customers relieved budget retailer Poundland saved",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Business",
-     "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-     "title": "Christmas joy for Poundland workers after jobs are saved",
-     "tier": 2,
+     "source": "Courthouse News Service",
+     "url": "https://www.courthousenews.com/musks-grok-accused-of-fueling-mans-gambling-addiction-before-guiding-his-suicide",
+     "title": "Musk’s Grok accused of fueling man’s gambling addiction before guiding his suicide",
+     "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.ft.com/content/288408b6-8bec-4e3c-8063-f727bb3b0fdf?syn-25a6b1a6=1",
+   "primary_link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T09:20:40+00:00",
+     "at": "2026-12-17T22:16:36+00:00",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-12-17T09:20:40+00:00"
+   "event_date": "2026-12-17T22:16:36+00:00"
+  },
+  {
+   "id": "dc9712519a6860f7",
+   "headline": "Hantavirus outbreak identified on cruise ship M/V Hondius",
+   "consensus_summary": "Public health authorities are monitoring a hantavirus outbreak associated with passengers aboard the cruise ship M/V Hondius. While the CDC has confirmed the situation is being actively managed, officials emphasize that the risk to the general American public remains extremely low.",
+   "summary_long": "The Centers for Disease Control and Prevention (CDC) is currently tracking a hantavirus outbreak linked to the cruise vessel M/V Hondius. Health officials are coordinating responses to manage the health of affected travelers and prevent further transmission. Hantavirus is a rare but serious viral disease typically transmitted through contact with infected rodent droppings, urine, or saliva, rather than person-to-person contact. While the situation has drawn attention from health experts and media outlets, the CDC maintains that the threat to the broader public is minimal. The investigation is ongoing to determine the specific circumstances of the exposure on the ship.",
+   "simple_summary": "Health officials are tracking a rare virus called hantavirus that was found on a cruise ship. This virus is usually spread by contact with rodents, not by people touching each other. Experts say the risk to the general public is very low.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The CDC focuses on administrative monitoring and risk assessment, while The Economist frames the event as a broader inquiry into the nature and danger of hantavirus."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Public Health"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CDC Newsroom",
+    "The Economist Science & Technology"
+   ],
+   "links": [
+    {
+     "source": "CDC Newsroom",
+     "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=765383",
+     "title": "Statement on the M/V Hondius Cruise Ship",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "CDC Newsroom",
+     "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=765428",
+     "title": "CDC Provides Update on Hantavirus Outbreak Linked to M/V Hondius Cruise Ship",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Science & Technology",
+     "url": "https://www.economist.com/science-and-technology/2026/05/06/how-worried-should-you-be-about-hantavirus",
+     "title": "How worried should you be about hantavirus?",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=765383",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-05-06T18:18:16+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-05-06T18:18:16+00:00"
   },
   {
    "id": "6b06bf1a509130fd",
@@ -7999,6 +7877,86 @@
    "event_date": "2026-05-12T10:46:48+00:00"
   },
   {
+   "id": "9664afe3180dc925",
+   "headline": "Senator-elect James Talarico meets with Pope Leo XIV following immigration remarks",
+   "consensus_summary": "Texas Senator-elect James Talarico (D) recently met with Pope Leo XIV at the Vatican, an event that follows public controversy surrounding Talarico's comments comparing the Holy Family's flight to Egypt to modern immigration enforcement. During the meeting, Talarico prayed with the Pope and extended an invitation for him to visit Texas.",
+   "summary_long": "Texas Senator-elect James Talarico (D) traveled to the Vatican to meet with Pope Leo XIV, an encounter he described as a high honor. This meeting occurred shortly after Talarico drew significant political criticism for suggesting that the Holy Family would have been detained by U.S. immigration authorities if the biblical narrative of their flight to Egypt occurred under current American immigration policies. While the meeting with the Pope was framed by Talarico as a spiritual and diplomatic engagement, it follows a period of intense domestic debate regarding the intersection of religious rhetoric and immigration policy. Talarico used the visit to invite the Pope to Texas, characterizing the state as one of God's finest works.",
+   "simple_summary": "A newly elected politician from Texas named James Talarico met with the Pope in Rome. This happened after Talarico made comments about how the story of Jesus's family relates to modern immigration laws. During the visit, Talarico invited the Pope to come and visit Texas.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Washington Post emphasizes the political controversy surrounding Talarico's previous comments, while The Hill focuses on the meeting itself and the invitation extended to the Pope."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Africa"
+   ],
+   "subtopics": [
+    "Immigration"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Hill",
+    "Washington Post Politics"
+   ],
+   "links": [
+    {
+     "source": "Washington Post Politics",
+     "url": "https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant",
+     "title": "Sen.-elect Talarico revives an old debate: Was Jesus an immigrant?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Washington Post Politics",
+     "url": "https://www.washingtonpost.com/politics/2026/12/17/talarico-meets-pope-leo-following-controversial-comments-about-jesus-ice",
+     "title": "Talarico meets Pope Leo following controversial comments about Jesus and ICE",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/state-watch/6287974-talarico-invites-pope-texas",
+     "title": "Talarico meets with pope: ‘It was the highest honor’",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.washingtonpost.com/politics/2026/12/16/sen-elect-talarico-revives-an-old-debate-was-jesus-an-immigrant",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T10:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-16T10:00:00+00:00"
+  },
+  {
    "id": "13964a316ad103cb",
    "headline": "Raoni Metuktire, prominent Kayapó leader and Amazon advocate, dies",
    "consensus_summary": "Raoni Metuktire, a globally recognized Indigenous leader from the Kayapó people of Brazil, has passed away. Throughout his life, he became a central figure in the international movement to protect the Amazon rainforest, successfully advocating for the demarcation of millions of hectares of Indigenous territory and challenging state-backed industrial exploitation of the region.",
@@ -8065,6 +8023,72 @@
     }
    ],
    "event_date": "2026-12-17T13:09:50.073874+00:00"
+  },
+  {
+   "id": "b9e56d889abb2773",
+   "headline": "Hubble Telescope captures new imagery of star formation in the Northern Coalsack Nebula",
+   "consensus_summary": "NASA and the ESA have released new imagery from the Hubble Space Telescope detailing star formation processes within the Northern Coalsack Nebula, a dark nebula located in the Cygnus constellation. The observations highlight the presence of free-floating Evaporating Gas Globules (frEGGs), which are dense regions of gas and dust that serve as precursors to star development.",
+   "summary_long": "The Hubble Space Telescope has provided a detailed look at the Northern Coalsack Nebula, a dark nebula situated in the Cygnus constellation. Unlike emission nebulae that glow due to nearby stars, this region is characterized by thick dust and gas that obscures background light. The new imagery reveals two distinct concentrations of matter, identified as free-floating Evaporating Gas Globules (frEGGs). These structures are significant to astronomers as they represent the early stages of star formation, where dense pockets of gas begin to collapse under their own gravity. This observation adds to the ongoing scientific effort to map the life cycles of stars within our galaxy.",
+   "simple_summary": "The Hubble Space Telescope took a new picture of a dark cloud in space called the Northern Coalsack Nebula. This cloud is full of dust and gas that blocks light. Scientists found special clumps of gas inside that are beginning to turn into new stars.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Space"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NASA Breaking News",
+    "Universe Today"
+   ],
+   "links": [
+    {
+     "source": "NASA Breaking News",
+     "url": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+     "title": "Northern Coalsack Nebula",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Universe Today",
+     "url": "https://www.universetoday.com/articles/the-hubble-probes-a-dark-nebula-and-finds-freggs",
+     "title": "The Hubble Probes a Dark Nebula and Finds frEGGs",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nasa.gov/image-article/northern-coalsack-nebula",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T15:50:43+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-17T15:50:43+00:00"
   },
   {
    "id": "f40b1779f5fc175c",
@@ -8217,137 +8241,6 @@
     }
    ],
    "event_date": "2026-12-16T09:00:00+00:00"
-  },
-  {
-   "id": "3538655caf5c6584",
-   "headline": "Media Outlets Publish Routine National and Regional Lottery Results",
-   "consensus_summary": "Multiple news organizations across Spanish-speaking regions published daily winning numbers and prize distributions for various state-sanctioned and regional lottery draws, including Quiniela, Lotería Nacional, and Super Astro Sol.",
-   "summary_long": "Several media outlets in Spain and Latin America released the daily winning numbers and jackpot updates for routine lottery draws, such as the Spanish Lotería Nacional, Argentina's Quiniela draws across multiple provinces, and Colombia's Super Astro Sol. These publications provide ongoing, standardized tracking of state-regulated gambling results for participating players. The coverage consists purely of transactional data reporting with no broader economic or structural impact.",
-   "simple_summary": "Several news websites published the winning numbers for daily state lotteries. These regular reports help people check if their lottery tickets won a prize.",
-   "sources_differ": null,
-   "scale": 0.0,
-   "permanence": 0.0,
-   "composite": 0.0,
-   "pre_score": 5.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 9,
-   "news_source_count": 6,
-   "news_lineage_count": 9,
-   "analysis_sources": [],
-   "item_count": 11,
-   "languages": [
-    "es"
-   ],
-   "translated_from": "es",
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Clarín",
-    "El Comercio (Perú)",
-    "El País",
-    "Infobae",
-    "Semana",
-    "Ámbito"
-   ],
-   "links": [
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/colombia/2026/12/17/resultados-super-astro-sol-hoy-17-de-diciembre-verifique-el-signo-ganador",
-     "title": "Resultados Super Astro Sol hoy 17 de diciembre: verifique el signo ganador",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El País",
-     "url": "https://elpais.com/sorteos/2026-12-17/loteria-nacional-sorteo-del-jueves-17-de-diciembre.html",
-     "title": "Lotería Nacional: comprobar sorteo del jueves 17 de diciembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/espana/loteria-nacional-de-espana-en-vivo-resultados-de-hoy-jueves-17-de-diciembre-de-2026-comprobar-numeros-y-decimos-primer-premio-loterias-y-apuestas-del-estado-joker-primitiva-espana-madrid-es-lbposting-noticia",
-     "title": "Lotería Nacional de España del jueves 17 de diciembre: números ganadores y décimos",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Clarín",
-     "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-nocturna-hoy-jueves-17-diciembre_0_DGYhlMz5iU.html",
-     "title": "Quiniela Nacional: resultado del sorteo de la Nocturna de hoy, jueves 17 de diciembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Clarín",
-     "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-cordoba-resultado-sorteo-nocturna-hoy-jueves-17-diciembre_0_GHqnlZu67a.html",
-     "title": "Quiniela de Córdoba: resultado del sorteo de la Nocturna de hoy, jueves 17 de diciembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Clarín",
-     "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-santa-fe-resultado-sorteo-nocturna-hoy-jueves-17-diciembre_0_2kGbw4zAni.html",
-     "title": "Quiniela de Santa Fe: resultado del sorteo de la Nocturna de hoy, jueves 17 de diciembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Clarín",
-     "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-provincia-resultado-sorteo-nocturna-hoy-jueves-17-diciembre_0_m8SmrWPfk2.html",
-     "title": "Quiniela de la Provincia: resultado del sorteo de la Nocturna de hoy, jueves 17 de diciembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/informacion-general/quiniela-hoy-vivo-resultados-la-nacional-y-provincial-jueves-17-diciembre-n6356825",
-     "title": "Quiniela de hoy, en vivo: resultados de la Nacional y Provincial jueves 17 de diciembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/respuestas/loterias/kabala-ultimo-sorteo-en-vivo-hoy-jueves-17-de-diciembre-ver-resultados-numeros-y-jugada-ganadora-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia",
-     "title": "La Kábala EN VIVO jueves 17 de diciembre: conoce cuál es el pozo acumulado del sorteo",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/loterias/articulo/loteria-sinuano-dia-resultados-hoy-del-sorteo/202657",
-     "title": "Lotería Sinuano Día: resultados de hoy, 17 de diciembre, del sorteo 13.985",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Semana",
-     "url": "https://www.semana.com/loterias/articulo/loteria-dorado-tarde-resultados-hoy-del-sorteo/202637",
-     "title": "Resultado Dorado Tarde hoy, jueves 17 de diciembre de 2026: este es el número ganador del sorteo",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://elpais.com/sorteos/2026-12-17/loteria-nacional-sorteo-del-jueves-17-de-diciembre.html",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T19:42:32+00:00",
-     "scale": 0.0,
-     "permanence": 0.0,
-     "composite": 0.0
-    }
-   ],
-   "event_date": "2026-12-17T19:42:32+00:00"
   }
  ],
  "widely_discussed": [],
