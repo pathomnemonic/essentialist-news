@@ -360,18 +360,18 @@
   {
    "id": "91897a9324cc5451",
    "headline": "Jensen Huang's return to leadership amid political and market volatility",
-   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia following a period of uncertainty, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition occurs as the company navigates the complexities of the AI boom, with critics expressing concern over the concentration of power and the implications of his return for industry regulation and corporate governance.",
-   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has been welcomed by Wall Street and the technology sector as a stabilizing force for the ongoing AI investment cycle. However, the move has faced scrutiny from Republican legislators who are increasingly wary of the influence wielded by major AI figures over national policy and economic stability. The situation highlights a growing tension between the tech industry's desire for autonomy and Washington's increasing interest in regulating the AI sector. While investors view Huang's return as a necessary step to maintain market momentum, the political backlash suggests that the company may face a more challenging regulatory environment in the coming months. The event underscores the broader debate regarding the concentration of power within the AI industry and the potential for future government intervention.",
-   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. Investors are happy because they hope he will keep the company growing, but some politicians are worried about how much power he has. This shows a growing conflict between big tech companies and the government.",
+   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia following a period of uncertainty, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition occurs as the company navigates the complexities of the AI boom, raising questions about the sustainability of current industry growth and the concentration of power within the technology sector.",
+   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has stabilized market sentiment while simultaneously igniting a political firestorm. While Wall Street and Silicon Valley leaders have largely welcomed the move as a necessary step to maintain the momentum of the AI sector, Republican lawmakers have expressed strong opposition, citing concerns over the implications of such concentrated corporate power. This tension highlights a growing divide between the tech industry's operational priorities and the regulatory scrutiny emerging in Washington. The situation is further complicated by broader anxieties regarding the AI boom, with analysts questioning whether the current pace of investment and growth is sustainable or if further corporate interventions will be required to prevent market instability.",
+   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. Investors are happy, but some politicians in Washington are worried about how much power he and other tech leaders have. People are also wondering if the current excitement around artificial intelligence will last.",
    "sources_differ": [
     {
      "type": "interpretation",
-     "text": "Outlets differ on whether Huang's return is a sign of industry stability or a symptom of a fragile AI bubble that remains vulnerable to further shocks."
+     "text": "Outlets differ on whether Huang's return represents a necessary stabilization of the AI market or a concerning consolidation of corporate impunity."
     }
    ],
-   "scale": 4.0,
+   "scale": 4.5,
    "permanence": 3.0,
-   "composite": 3.5,
+   "composite": 3.8,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -430,9 +430,9 @@
    "score_history": [
     {
      "at": "2026-11-24T12:37:32+00:00",
-     "scale": 4.0,
+     "scale": 4.5,
      "permanence": 3.0,
-     "composite": 3.5
+     "composite": 3.8
     }
    ],
    "event_date": "2026-11-24T12:37:32+00:00"
@@ -1446,6 +1446,96 @@
     }
    ],
    "event_date": "2026-12-09T12:48:55+00:00"
+  },
+  {
+   "id": "5037e36f870c2a4b",
+   "headline": "Entertainment industry groups lobby for federal tax incentives",
+   "consensus_summary": "The Entertainment Software Association (ESA) has formally requested that the U.S. Congress include the video game industry in proposed federal tax credit legislation currently being considered for the film and television sectors. This push follows ongoing discussions regarding tax policy for creative industries, including a scheduled House Committee on Ways and Means hearing on the matter. While the film industry's tax credit proposal has received interest from political leadership, the expansion of such incentives to include interactive media remains a lobbying effort rather than an enacted policy.",
+   "summary_long": "The Entertainment Software Association (ESA) is actively lobbying the U.S. government to extend proposed tax incentives for film and television production to the video game industry. This request comes as the House Committee on Ways and Means prepares for a hearing on tax policy concerning American film and television production. Although President Trump has previously expressed support for film-related tax credits, the legislative path for these incentives remains uncertain, with reports suggesting that any significant action on such measures may be deferred to the next Congress. The ESA's open letter argues that video games provide similar economic and cultural benefits to the film industry, justifying their inclusion in any potential federal tax relief package.",
+   "simple_summary": "Trade groups for the video game industry are asking the U.S. government to give them the same tax breaks currently being discussed for movie and TV studios. These groups argue that video games are an important part of the economy and deserve similar support. No laws have been passed yet, and it is unclear if Congress will agree to these requests.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "Sources differ on the timing of potential legislation, with some suggesting action may be delayed until the next Congress while others focus on the upcoming committee hearing."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Macroeconomics"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [
+    "AEI"
+   ],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "AEI",
+    "Game Developer",
+    "GamesIndustry.biz",
+    "Roll Call"
+   ],
+   "links": [
+    {
+     "source": "AEI",
+     "url": "https://www.aei.org/economics/what-the-film-industry-can-teach-lawmakers-about-tax-reform",
+     "title": "What the Film Industry Can Teach Lawmakers About Tax Reform",
+     "tier": 3,
+     "kind": "analysis"
+    },
+    {
+     "source": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
+     "title": "The ESA calls for a US video game tax credit",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "GamesIndustry.biz",
+     "url": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
+     "title": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Roll Call",
+     "url": "https://rollcall.com/2026/12/10/movie-stars-skeptics-square-off-over-federal-film-tax-credit",
+     "title": "Movie stars, skeptics square off over federal film tax credit",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.aei.org/economics/what-the-film-industry-can-teach-lawmakers-about-tax-reform",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-09T14:18:20+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-09T14:18:20+00:00"
   },
   {
    "id": "b206d1b44dc3b9e2",
@@ -5939,12 +6029,10 @@
     }
    ],
    "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0,
+   "permanence": 5.0,
+   "composite": 4.5,
    "pre_score": 4.6,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -6010,12 +6098,6 @@
      "scale": 4.0,
      "permanence": 5.0,
      "composite": 4.5
-    },
-    {
-     "at": "2026-12-18T21:56:13.691709+00:00",
-     "scale": 4.0,
-     "permanence": 4.0,
-     "composite": 4.0
     }
    ],
    "event_date": "2026-12-14T14:45:07+00:00"
@@ -10677,10 +10759,15 @@
   {
    "id": "56a3d0ef3889d07c",
    "headline": "Naked mole-rats identified as first mammals capable of significant cutaneous respiration",
-   "consensus_summary": "Researchers have discovered that naked mole-rats possess the unique physiological ability to absorb oxygen through their skin, a trait previously undocumented in adult mammals. This mechanism allows the rodents to survive in the oxygen-depleted, high-carbon-dioxide environments of their deep underground burrows, challenging established biological models of mammalian respiration.",
-   "summary_long": "A study published in the Proceedings of the Royal Society B reveals that naked mole-rats utilize their hairless, wrinkled skin to facilitate gas exchange, a process typically reserved for amphibians like frogs. While most mammals rely almost exclusively on pulmonary respiration, these rodents exhibit a significant degree of cutaneous gas exchange that persists throughout their lives. This adaptation is likely an evolutionary response to the extreme conditions of their subterranean habitats, where oxygen levels are frequently too low for other mammals to thrive. By bypassing the limitations of lung-only breathing, the species maintains its metabolic functions in environments that would otherwise be lethal. This finding forces a revision of current physiological understanding regarding the limits of mammalian respiratory systems.",
-   "simple_summary": "Scientists have found that naked mole-rats can breathe through their skin. This is very unusual for mammals, as most only breathe through their lungs. This special ability helps them live in deep underground tunnels where there is very little fresh air.",
-   "sources_differ": null,
+   "consensus_summary": "Researchers have discovered that naked mole-rats possess the unique physiological ability to absorb oxygen through their skin, a trait previously undocumented in adult mammals. This mechanism allows the rodents to survive in the oxygen-depleted, high-carbon-dioxide environments of their subterranean burrows, challenging existing scientific models of mammalian gas exchange.",
+   "summary_long": "A study published in the Proceedings of the Royal Society B reveals that naked mole-rats utilize their hairless skin for significant gas exchange, a process typically reserved for amphibians like frogs. While most mammals rely almost exclusively on pulmonary respiration, these rodents exhibit a high degree of cutaneous oxygen absorption that persists into adulthood. This adaptation is likely an evolutionary response to the extreme conditions of their underground habitats, where oxygen levels are frequently low and carbon dioxide levels are high. By bypassing the limitations of lung-only breathing, the species maintains metabolic function in environments that would be lethal to other mammals. This finding expands the known physiological boundaries of the class Mammalia and provides new insights into how specialized species adapt to extreme ecological niches.",
+   "simple_summary": "Scientists have found that naked mole-rats can breathe through their skin. This is very unusual for mammals, as most only use their lungs to get oxygen. This special ability helps the animals live safely in deep, underground tunnels where there is very little fresh air.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Nature focuses on the mechanism in newborns, while Smithsonian and Live Science emphasize that this trait persists throughout the animal's entire adult life."
+    }
+   ],
    "scale": 2.0,
    "permanence": 2.0,
    "composite": 2.0,
@@ -18979,52 +19066,63 @@
    "event_date": "2026-12-16T19:45:25+00:00"
   },
   {
-   "id": "1197515bf06b2e51",
-   "headline": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
-   "consensus_summary": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use.",
-   "summary_long": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use.",
-   "simple_summary": "The test, Galleri, is already sold in the United States, but the approval could open the door for wider use.",
-   "sources_differ": null,
+   "id": "a5908bbb484d1ce4",
+   "headline": "FDA grants approval for multi-cancer early detection blood test",
+   "consensus_summary": "The U.S. Food and Drug Administration has granted approval for the Galleri blood test, a diagnostic tool designed to screen for over 50 types of cancer simultaneously. While the test is already available in the U.S. market, this regulatory milestone marks a significant step toward broader clinical integration, though medical experts remain divided on its current efficacy and ability to improve patient survival rates.",
+   "summary_long": "The FDA has officially cleared the Galleri multi-cancer early detection test, which utilizes genomic sequencing to identify signals associated with more than 50 different types of cancer from a single blood draw. The test is intended to serve as a supplement to existing, standard-of-care screening methods rather than a replacement. Despite the regulatory approval, the medical community is cautious; many oncologists point out that the test has not yet been definitively proven to reduce cancer mortality rates in large-scale clinical trials. Furthermore, the test has a high rate of false negatives, missing approximately two-thirds of cancers in some studies, which raises concerns about potential over-diagnosis or a false sense of security for patients. The approval is expected to influence global diagnostic standards, though its practical utility in clinical settings remains a subject of ongoing debate.",
+   "simple_summary": "The U.S. government has approved a new blood test that can look for signs of over 50 different types of cancer at once. Doctors say this is a new tool to help find cancer early, but it is not perfect and can sometimes miss the disease. Experts are still studying whether this test will actually help people live longer.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether the approval represents a significant medical breakthrough or a premature endorsement of a test with unproven clinical benefits."
+    }
+   ],
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0,
-   "pre_score": 5.2,
+   "pre_score": 4.6,
    "score_flags": [],
-   "summary_kind": "extractive",
-   "scored_by": "extractive",
+   "summary_kind": "llm",
+   "scored_by": "gemini",
    "domains": [
-    "Climate & Energy"
+    "Science & Medicine",
+    "Policy & Law"
    ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 6,
-   "news_source_count": 6,
-   "news_lineage_count": 6,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 6,
+   "item_count": 4,
    "languages": [
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "North America"
+   "regions": [],
+   "subtopics": [
+    "Medicine"
    ],
-   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
     "Deutsche Welle",
-    "Fierce Healthcare",
     "NYT Science",
-    "News4JAX",
     "Reason",
-    "Smithsonian Magazine"
+    "The Indian Express"
    ],
    "links": [
     {
      "source": "NYT Science",
      "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
      "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Indian Express",
+     "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/one-blood-test-multiple-cancers-galleri-what-it-could-mean-india-11010949",
+     "title": "Knowledge Nugget | Galleri: How does one blood test detect multiple cancers, and what could it mean for India?",
      "tier": 2,
      "kind": "news"
     },
@@ -19036,30 +19134,9 @@
      "kind": "news"
     },
     {
-     "source": "Fierce Healthcare",
-     "url": "https://www.fiercehealthcare.com/medtech/grails-galleri-gains-fda-approval-first-multi-cancer-detection-test",
-     "title": "Grail’s Galleri gains FDA approval as first multi-cancer detection test",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
      "source": "Reason",
      "url": "https://reason.com/2026/12/17/the-fda-just-approved-a-blood-test-that-can-detect-more-than-50-cancers",
      "title": "The FDA Just Approved a Blood Test That Can Detect More Than 50 Cancers",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "News4JAX",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSFFobGZuRjdwY19hTzVwd2FqdjlYZ1dHLVBwSG11NWhoc29CMmRvaGlka1daU0ZER2dsaGlNa0Ztc0pBZDA4Wk5HTTZlUF9BWkozWm51TkJYS1ktM1VjQlhJR3lkMDhYbVRoOW5lODZzSFQ3OEdKMXhxNnlQQmtVb0UxRjVneG9naHhOaFRIdVRWRnVkOEtlRlRzcS11RDFodHVYS1pzQWxZZ0xGMDgyOHlmVEtycVJEU2xzT1dfS1RSUnc?oc=5",
-     "title": "What's the science behind new FDA-approved blood test for cancer?",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Smithsonian Magazine",
-     "url": "https://www.smithsonianmag.com/smart-news/the-fda-approved-a-controversial-blood-test-said-to-detect-more-than-50-types-of-cancer-is-it-actually-beneficial-180990065",
-     "title": "The FDA Approved a Controversial Blood Test Said to Detect More Than 50 Types of Cancer. Is It Actually Beneficial?",
      "tier": 3,
      "kind": "news"
     }
@@ -19654,14 +19731,19 @@
   },
   {
    "id": "22e6e0b562e8c502",
-   "headline": "New forecast predicts catastrophic coral bleaching across major global reef systems",
-   "consensus_summary": "A new analysis from the Climate Risk Lab and the Barcelona Supercomputing Center projects that 77% of coral reefs in the Indian Ocean, the Great Barrier Reef, and the Coral Triangle face severe bleaching risks between December 2026 and May 2027. Researchers attribute this surge in heat stress primarily to human-caused climate change, noting that the likelihood of such bleaching events has increased ninefold for the Great Barrier Reef compared to a pre-industrial climate baseline.",
-   "summary_long": "A new predictive analysis warns of a catastrophic mass coral bleaching event expected to unfold over the next six months. By utilizing satellite observations and climate modeling, researchers determined that nearly 80% of reefs in key tropical regions are at severe risk of bleaching, a process where corals expel the algae essential for their survival due to prolonged heat stress. The study employs attribution analysis to isolate the impact of anthropogenic warming, concluding that human-induced climate change is the primary driver of this increased risk, significantly outweighing the temporary influence of the current El Niño cycle. While the methodology for temperature forecasting has undergone peer review, the specific model used to translate these temperatures into bleaching predictions has not yet been independently verified. Experts note that while the findings align with existing evidence of reef degradation, the reliance on a single climate model introduces potential uncertainties in the forecast.",
-   "simple_summary": "Scientists predict that most of the world's coral reefs will suffer severe damage from heat over the next six months. This happens because the ocean is getting too warm, mostly due to human-caused climate change. When the water stays hot for too long, corals lose the tiny plants they need to survive and may die.",
-   "sources_differ": null,
-   "scale": 6.5,
+   "headline": "New analysis forecasts catastrophic coral bleaching across major reef systems",
+   "consensus_summary": "A new predictive analysis from the Climate Risk Lab and Barcelona Supercomputing Center indicates that 77% of coral reefs in the Indian Ocean, the Great Barrier Reef, and the Coral Triangle face severe bleaching risks over the next six months. Researchers attribute this surge in heat stress primarily to human-caused climate change, noting that the ongoing El Niño event is exacerbating the damage. The study, which utilizes satellite observations and climate modeling, warns that bleaching levels in several regions could exceed 50% of total coral cover.",
+   "summary_long": "A new predictive analysis from the Climate Risk Lab and Barcelona Supercomputing Center indicates that 77% of coral reefs in the Indian Ocean, the Great Barrier Reef, and the Coral Triangle face severe bleaching risks over the next six months. Researchers attribute this surge in heat stress primarily to human-caused climate change, noting that the ongoing El Niño event is exacerbating the damage. The study, which utilizes satellite observations and climate modeling, warns that bleaching levels in several regions could exceed 50% of total coral cover. Coral bleaching occurs when heat stress forces corals to expel the algae they rely on for energy, leading to starvation. While the methodology for temperature forecasting has been peer-reviewed, the specific bleaching prediction model has not yet undergone the same process. Experts note that while the findings align with existing climate data, the reliance on a single model for attribution introduces some uncertainty compared to multi-model approaches.",
+   "simple_summary": "Scientists predict that most of the world's coral reefs will suffer from severe heat stress in the next six months. This heat causes corals to lose the algae they need to survive, which can lead to widespread death of reef ecosystems. The researchers say that human-driven climate change is the main reason for this dangerous warming.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "While the report emphasizes the severity of the forecast, some experts suggest caution regarding the model's uncertainty due to its reliance on a single simulation."
+    }
+   ],
+   "scale": 5.0,
    "permanence": 5.0,
-   "composite": 5.8,
+   "composite": 5.0,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -19716,9 +19798,9 @@
    "score_history": [
     {
      "at": "2026-12-16T23:01:00+00:00",
-     "scale": 6.5,
+     "scale": 5.0,
      "permanence": 5.0,
-     "composite": 5.8
+     "composite": 5.0
     }
    ],
    "event_date": "2026-12-16T23:01:00+00:00"
@@ -20293,12 +20375,10 @@
    "simple_summary": "The UK has had its hottest year since records began over 140 years ago. Scientists say this is happening because of human-caused climate change, which is making record-breaking heat much more likely. This is the second year in a row that the UK has set a new temperature record.",
    "sources_differ": null,
    "scale": 5.0,
-   "permanence": 6.0,
-   "composite": 5.5,
+   "permanence": 5.0,
+   "composite": 5.0,
    "pre_score": 4.6,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -20361,12 +20441,6 @@
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
-    },
-    {
-     "at": "2026-12-18T21:56:13.691709+00:00",
-     "scale": 5.0,
-     "permanence": 6.0,
-     "composite": 5.5
     }
    ],
    "event_date": "2026-12-17T00:01:58+00:00"
@@ -23333,6 +23407,81 @@
      "at": "2026-12-17T10:00:00+00:00",
      "scale": 5.0,
      "permanence": 2.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "id": "798074cb5a8edb28",
+   "headline": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+   "consensus_summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
+   "summary_long": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect.",
+   "simple_summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.2,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Inside Climate News",
+    "MIT Technology Review"
+   ],
+   "links": [
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+     "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
+     "title": "The shocking methane math of the data center boom",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "MIT Technology Review",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFZHbnpjdHVOaXpZcGY3dVhHa1l0ellSV1hMSi0zLW9xU1I5Z1NTeUhrdGh0MHdFNkNpcWUweklnZzNUOGFudHh2czZJdVNtZ3E3NUJWRXJuV3R6SXp2dGZIQU5fbmI3M3RKTFdRV0E2ekVFWTJHLW9jaEhlV01ha1BURmpXSGVsOG1hbXZxTGwzY2lNT0NTcjNkZ1ZwLVUyaXJFbndUbzBhQXlKa3k3RlR1aTXSAboBQVVfeXFMTzg2QkhpT0ljcHBGRDBWbGgtR3RHTDU2amtIczNkU3Z5MGFFdkstc3dNY0FaUE92SHNtVHVPa2R6eWxsTFRTbEJfUEpzNk5SQXlrR1o3b0F1WExzcnZFWGhlUWlkQWlzSTZZYnBvSDhmVy1UdTV4RFBfdlVTWWNZNU5jVExwZkd6TjdZR3dVOTlIT0M0Y0E4bEg5blk4MWVnZGMtTmYtMk5XNXMyd3g3WkkxSzhOUjdmMk13?oc=5",
+     "title": "The shocking methane math of the data center boom",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T10:00:00+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
      "composite": 3.5
     }
    ],
@@ -27132,12 +27281,10 @@
     }
    ],
    "scale": 5.0,
-   "permanence": 4.0,
-   "composite": 4.5,
+   "permanence": 5.0,
+   "composite": 5.0,
    "pre_score": 4.6,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -27206,12 +27353,6 @@
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
-    },
-    {
-     "at": "2026-12-18T21:56:13.691709+00:00",
-     "scale": 5.0,
-     "permanence": 4.0,
-     "composite": 4.5
     }
    ],
    "event_date": "2026-12-17T15:02:40+00:00"
@@ -27549,21 +27690,21 @@
    "event_date": "2026-12-17T15:06:04+00:00"
   },
   {
-   "id": "d3c4f0582568df11",
-   "headline": "US Senate Committee summons Nvidia leadership over alleged chip smuggling to China",
-   "consensus_summary": "The U.S. Senate Banking Committee has invited members of Nvidia's board of directors, its general counsel, and Commerce Department officials to testify publicly regarding allegations that advanced artificial intelligence chips reached China in violation of U.S. export controls.",
-   "summary_long": "The U.S. Senate Banking Committee has called upon Nvidia's board members and its general counsel, Tim Teter, to participate in public hearings regarding the alleged unauthorized transit of sensitive AI semiconductors to China. Lawmakers are seeking deeper transparency into supply chain vulnerabilities and Nvidia's oversight amid stringent federal restrictions designed to curb Beijing's technological capabilities. Commerce Secretary Howard Lutnick also stated he would provide his communications with Nvidia CEO Jensen Huang and the board to the congressional panel, heightening institutional pressure on both the firm and regulatory bodies.",
-   "simple_summary": "American senators want leaders from the tech company Nvidia to answer questions in public. The lawmakers are investigating how advanced computer chips ended up in China even though the United States has rules against selling them there.",
+   "id": "48cb56123bcf7f26",
+   "headline": "U.S. Senate Banking Committee requests testimony from Nvidia leadership regarding China export compliance",
+   "consensus_summary": "The U.S. Senate Banking Committee has formally requested that members of Nvidia’s board of directors and its general counsel appear for testimony regarding the company's compliance with federal export restrictions on advanced AI chips to China. The inquiry, which includes potential closed-door interviews and public hearings, seeks to clarify how high-end semiconductor technology continues to reach Chinese markets despite existing U.S. trade controls. Commerce Department officials have also indicated a willingness to cooperate with the committee's investigation into these supply chain gaps.",
+   "summary_long": "The U.S. Senate Banking Committee has initiated a formal inquiry into Nvidia's export practices, requesting that the company's board members and general counsel, Tim Teter, provide testimony regarding the flow of advanced AI chips into China. This move follows persistent reports that sensitive semiconductor technology is bypassing U.S. export controls, which were designed to limit China's access to high-performance computing capabilities essential for military and AI development. The committee is exploring both public and private testimony formats to better understand the efficacy of current enforcement mechanisms. Commerce Department leadership has signaled support for the investigation, offering to share communications with Nvidia executives to assist the panel. While the request for testimony is a significant oversight step, it remains in the preliminary stages of information gathering rather than a formal regulatory enforcement action or a change in trade law.",
+   "simple_summary": "U.S. senators want to talk to leaders from the tech company Nvidia. They are investigating how Nvidia's powerful computer chips are still reaching China despite government rules meant to stop them. The senators want to know if the company is following the law.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize the focus on board accountability, while others center on the broader issue of illegal chip smuggling routes into China."
+     "text": "Some outlets emphasize the potential for closed-door interviews, while others focus on the public hearing aspect of the Senate's request."
     }
    ],
-   "scale": 3.0,
-   "permanence": 3.5,
-   "composite": 3.2,
-   "pre_score": 5.0,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -27571,13 +27712,13 @@
     "AI & Technology",
     "Policy & Law"
    ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 5,
-   "news_source_count": 5,
-   "news_lineage_count": 5,
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 4,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 5,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -27586,9 +27727,9 @@
     "Asia"
    ],
    "subtopics": [
-    "Artificial Intelligence",
     "Chips",
-    "Legislation"
+    "Legislation",
+    "Regulation"
    ],
    "single_source": false,
    "early_developing": false,
@@ -27596,7 +27737,6 @@
     "Mint",
     "NYT Business",
     "Politico Congress",
-    "TechCrunch",
     "Tom's Hardware"
    ],
    "links": [
@@ -27615,9 +27755,9 @@
      "kind": "news"
     },
     {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year",
-     "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+     "source": "Mint",
+     "url": "https://www.livemint.com/news/us-news/nvidias-chip-exports-to-china-under-scrutiny-us-senate-lawmakers-want-its-board-chair-and-top-lawyer-to-testify-11797529718238.html",
+     "title": "Nvidia's chip exports to China under scrutiny: US Senate lawmakers want its board chair and top lawyer to testify",
      "tier": 3,
      "kind": "news"
     },
@@ -27627,13 +27767,6 @@
      "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
      "tier": 3,
      "kind": "news"
-    },
-    {
-     "source": "Mint",
-     "url": "https://www.livemint.com/news/us-news/nvidias-chip-exports-to-china-under-scrutiny-us-senate-lawmakers-want-its-board-chair-and-top-lawyer-to-testify-11797529718238.html",
-     "title": "Nvidia's chip exports to China under scrutiny: US Senate lawmakers want its board chair and top lawyer to testify",
-     "tier": 3,
-     "kind": "news"
     }
    ],
    "primary_link": "https://www.politico.com/live-updates/2026/12/17/congress/nvidia-board-kessler-must-testify-before-senate-banking-scott-says-01217587",
@@ -27641,9 +27774,9 @@
    "score_history": [
     {
      "at": "2026-12-17T15:08:16+00:00",
-     "scale": 3.0,
-     "permanence": 3.5,
-     "composite": 3.2
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
     }
    ],
    "event_date": "2026-12-17T15:08:16+00:00"
@@ -30470,19 +30603,19 @@
   },
   {
    "id": "1e48970a25d765ef",
-   "headline": "Analysis of the decline in public climate change discourse",
-   "consensus_summary": "Recent media commentary and analysis have highlighted a notable cooling in public and political engagement regarding climate change, despite record-breaking global temperatures. Observers note that the intense activism and political momentum seen between 2018 and 2019 have largely dissipated, replaced by a focus on energy security and economic concerns following the COVID-19 pandemic and geopolitical instability.",
-   "summary_long": "Recent analysis from various outlets examines the shift in climate discourse, noting that while global temperatures reached record highs in November, public and political urgency has declined compared to the 2018-2019 period. Experts attribute this cooling to several factors, including the disruption of protest movements by the pandemic, global inflation, and the energy price spikes following the invasion of Ukraine. These events shifted political priorities toward energy security and economic stability, moving climate change from a central existential concern to a secondary issue. While the Inflation Reduction Act is cited as a significant legislative achievement of the previous coalition, the current environment is described as one of normalization, where climate damage is increasingly viewed as an unavoidable background condition rather than a catalyst for immediate, radical policy change.",
-   "simple_summary": "Even though the world is getting hotter, people are talking about climate change less than they were a few years ago. Big events like the pandemic and rising costs of living have made leaders focus more on energy prices and security. This has caused the strong movement for climate action to lose its momentum.",
+   "headline": "No new climate policy or international agreements reported",
+   "consensus_summary": "Recent media coverage regarding climate change consists entirely of opinion pieces, editorial analysis, and commentary on existing political and economic trends. No new legislation, international treaties, funding commitments, or implementation of climate-related policies were reported by the provided sources.",
+   "summary_long": "The provided sources consist exclusively of opinion columns and analytical commentary regarding the state of climate policy and global energy transitions. These pieces discuss the effectiveness of climate communication strategies, the competitive dynamics of the global clean energy market between the United States and China, and proposals for future political action in the United States. Because these reports are limited to editorial perspectives and do not document any new legislative actions, signed agreements, or concrete policy implementations, there is no factual event to report. The content reflects ongoing discourse rather than a change in the status quo.",
+   "simple_summary": "There is no new news about climate change today. The articles provided are only opinions and ideas from writers. No new laws or plans were made.",
    "sources_differ": [
     {
      "type": "interpretation",
-     "text": "Outlets differ on whether the decline in climate discourse is a permanent normalization or a temporary setback that can be reversed through new political strategies."
+     "text": "Outlets differ on whether the United States should view China's dominance in clean energy as a strategic loss or a global environmental benefit."
     }
    ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
+   "scale": 0.0,
+   "permanence": 0.0,
+   "composite": 0.0,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -30506,7 +30639,9 @@
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [],
+   "subtopics": [
+    "Legislation"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
@@ -30563,9 +30698,9 @@
    "score_history": [
     {
      "at": "2026-12-17T19:55:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "scale": 0.0,
+     "permanence": 0.0,
+     "composite": 0.0
     }
    ],
    "event_date": "2026-12-17T19:55:00+00:00"
@@ -31969,50 +32104,49 @@
    "event_date": "2026-12-17T21:47:02+00:00"
   },
   {
-   "id": "87f6dd35c7a32dab",
-   "headline": "U.S. Health Department Tightens Eligibility Rules for 340B Drug Discount Program",
-   "consensus_summary": "The U.S. Department of Health and Human Services has issued an interpretive rule restricting eligibility for the 340B federal drug discount program for certain sexually transmitted disease and tuberculosis clinics. The administration stated that audits revealed widespread misuse of the program, with some participating providers purchasing unrelated medications instead of serving targeted patient populations. This action ends a long-standing policy that permitted clinics to qualify based on receiving free federal supplies.",
-   "summary_long": "The U.S. Department of Health and Human Services has moved to restrict 340B drug discount program eligibility for specific sexually transmitted disease and tuberculosis clinics following federal audits that uncovered widespread misuse. Under the new guidelines, clinics that previously qualified simply by receiving free supplies will face stricter oversight to ensure participating providers actually treat those specific conditions rather than purchasing unrelated pharmaceuticals at discounted rates. This decision closes a decade-long policy loophole in a major federal program that dictates how safety-net providers acquire medications for vulnerable populations. While supporters of the adjustment argue it restores fiscal integrity to a program intended for specialized care, public health advocates express concern over the potential financial strain on clinics that rely on these discounts to maintain comprehensive patient services.",
-   "simple_summary": "The United States government is making it harder for certain health clinics to get cheap medicines through a federal discount program. Officials found that some clinics were buying unrelated drugs instead of helping patients with specific diseases. This change stops a long-standing rule that let these clinics receive discounts easily.",
+   "id": "4b7730643a7f0b9e",
+   "headline": "HHS restricts 340B drug discount eligibility for STD and tuberculosis clinics",
+   "consensus_summary": "The U.S. Department of Health and Human Services (HHS) has issued an interpretive rule narrowing the eligibility criteria for the 340B drug pricing program as it applies to sexually transmitted disease (STD) and tuberculosis (TB) clinics. By reinterpreting the Public Health Service Act, the agency is ending a long-standing policy that permitted these clinics to access discounted medications if they received free supplies, a practice officials claim has been subject to misuse.",
+   "summary_long": "The U.S. Department of Health and Human Services (HHS) has finalized an interpretive rule that restricts which STD and TB clinics can participate in the 340B drug discount program. This program, established in 1992, allows certain safety-net providers to purchase outpatient drugs at significantly reduced prices. For over a decade, clinics that received free supplies were permitted to qualify for these discounts; however, the new guidance effectively closes this pathway. Federal officials stated the change is necessary to address the misuse of the program. This shift impacts the operational budgets of clinics that rely on the 340B program to subsidize care for vulnerable populations, though the immediate financial impact will depend on the specific funding structures of individual clinics.",
+   "simple_summary": "The U.S. government is changing the rules for a program that helps clinics buy medicine at lower prices. Some clinics that treat sexually transmitted diseases and tuberculosis will no longer be able to get these discounts. Officials say this change is needed to stop the program from being used incorrectly.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize administrative cleanup of program loopholes, while others highlight the resulting financial pressure on safety-net clinics."
+     "text": "STAT News frames the change as a restrictive action by the Trump administration, while the Federal Register presents it as a technical interpretation of existing statutory language."
     }
    ],
-   "scale": 5.0,
-   "permanence": 4.5,
-   "composite": 4.8,
-   "pre_score": 4.9,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.3,
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "Policy & Law",
     "Science & Medicine"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 4,
-   "news_source_count": 4,
-   "news_lineage_count": 4,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Medicine"
+    "Medicine",
+    "Public Health",
+    "Regulation"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
     "Federal Register",
-    "Fierce Healthcare",
     "Healthcare Dive",
     "STAT News"
    ],
@@ -32032,13 +32166,6 @@
      "kind": "news"
     },
     {
-     "source": "Fierce Healthcare",
-     "url": "https://www.fiercehealthcare.com/providers/hhs-restrict-340b-program-eligibility-thousands-hiv-tb-clinics",
-     "title": "HHS to restrict 340B program eligibility for thousands of HIV, TB clinics",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
      "source": "Healthcare Dive",
      "url": "https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323",
      "title": "HHS reins in 340B discounts for STD, tuberculosis clinics",
@@ -32051,15 +32178,9 @@
    "score_history": [
     {
      "at": "2026-12-17T21:53:42+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    },
-    {
-     "at": "2026-12-18T21:56:13.691709+00:00",
-     "scale": 5.0,
-     "permanence": 4.5,
-     "composite": 4.8
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
     }
    ],
    "event_date": "2026-12-17T21:53:42+00:00"
@@ -32385,19 +32506,22 @@
    "event_date": "2026-12-17T22:16:36+00:00"
   },
   {
-   "id": "721cb1dea0fe5cf7",
-   "headline": "FDA approves Novo Nordisk's dual-action weight loss drug Glemway",
-   "consensus_summary": "The U.S. Food and Drug Administration has granted approval to Glemway, a new injectable weight loss medication from Novo Nordisk that combines the GLP-1 agonist semaglutide with the amylin analog cagrilintide. This marks the first time a weight loss treatment has targeted the amylin hormone, with a commercial launch scheduled for early January.",
-   "summary_long": "The U.S. Food and Drug Administration has approved Glemway, a new weekly injectable weight loss medication developed by Novo Nordisk. The drug is a combination therapy consisting of semaglutide—the active ingredient in Wegovy and Ozempic—and cagrilintide, which targets the amylin hormone. By addressing both GLP-1 and amylin pathways, the drug represents a new class of obesity treatment. Novo Nordisk plans to bring the medication to the U.S. market in early January. This approval is a significant development for the pharmaceutical company as it seeks to maintain its market position in the rapidly expanding obesity drug sector, providing patients with an alternative to existing GLP-1 monotherapies.",
-   "simple_summary": "The U.S. government has approved a new medicine to help people lose weight. This drug is made by the company Novo Nordisk and is given as a weekly shot. It is the first medicine of its kind to use two different ways to help the body feel full.",
-   "sources_differ": null,
+   "id": "aafa1ec7c84c647c",
+   "headline": "FDA approves Novo Nordisk's Glemway for obesity treatment",
+   "consensus_summary": "The U.S. Food and Drug Administration has granted approval to Glemway, a new injectable obesity medication from Novo Nordisk that combines semaglutide with the amylin-targeting drug cagrilintide. This marks the first time an obesity treatment has utilized the amylin hormone pathway, and the company plans to launch the product in early January with a pricing strategy intended to compete with existing market alternatives.",
+   "summary_long": "The U.S. Food and Drug Administration has approved Glemway, a combination therapy for obesity developed by Novo Nordisk. The drug, previously known as CagriSema, pairs the GLP-1 receptor agonist semaglutide—the active ingredient in Wegovy—with cagrilintide, which targets the amylin hormone. This approval represents the first time an obesity medication has incorporated an amylin-based mechanism. While clinical trials indicated that Glemway did not outperform Eli Lilly’s Zepbound in direct head-to-head comparisons, Novo Nordisk intends to position the drug competitively by utilizing a lower price point when it launches in January. The approval provides the company with a new tool to address the high demand for weight-loss treatments and potentially regain market share in the rapidly expanding obesity drug sector.",
+   "simple_summary": "The FDA has approved a new weight-loss medicine called Glemway. It is made by the company Novo Nordisk and uses a new method to help people lose weight. The company plans to start selling the drug in January at a lower price than some of its competitors.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the drug's clinical performance relative to competitors, while others focus primarily on the company's pricing strategy as its main competitive advantage."
+    }
+   ],
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0,
-   "pre_score": 4.0,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "pre_score": 4.6,
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -32405,11 +32529,11 @@
    ],
    "source_count": 3,
    "outlet_count": 3,
-   "lineage_count": 3,
+   "lineage_count": 4,
    "news_source_count": 3,
-   "news_lineage_count": 3,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 3,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -32421,8 +32545,8 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "MarketWatch",
-    "NYT Well/Health",
+    "BioPharma Dive",
+    "MedCity News",
     "STAT News"
    ],
    "links": [
@@ -32434,17 +32558,24 @@
      "kind": "news"
     },
     {
-     "source": "NYT Well/Health",
-     "url": "https://www.nytimes.com/2026/12/17/well/fda-approves-cagrisema-glp-1-glemway.html",
-     "title": "F.D.A. Approves Another Powerful GLP-1 for Weight Loss",
+     "source": "STAT News",
+     "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes",
+     "title": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "MarketWatch",
-     "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-     "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-     "tier": 2,
+     "source": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281",
+     "title": "Novo to undercut Lilly on price with new obesity drug",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "MedCity News",
+     "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo",
+     "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
+     "tier": 3,
      "kind": "news"
     }
    ],
@@ -32453,12 +32584,6 @@
    "score_history": [
     {
      "at": "2026-12-17T22:22:42+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    },
-    {
-     "at": "2026-12-18T21:56:13.691709+00:00",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
@@ -32846,6 +32971,91 @@
     }
    ],
    "event_date": "2026-12-17T22:33:59+00:00"
+  },
+  {
+   "id": "a66ae9610b8862d2",
+   "headline": "He’s One of the Biggest Names in TV. His Shows Are a Hit With One Demographic in Particular. I Think I Know Why.",
+   "consensus_summary": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.",
+   "summary_long": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily. If you’ve seen any episodes of Tulsa King, or even caught a clip, the new Taylor Sheridan-produced spinoff Frisco King will feel confusingly familiar. Tulsa King wraps its fourth season on Friday, the same day Frisco King starts its first.",
+   "simple_summary": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 5.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 5,
+   "news_source_count": 2,
+   "news_lineage_count": 5,
+   "analysis_sources": [],
+   "item_count": 5,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "9to5Mac",
+    "Slate"
+   ],
+   "links": [
+    {
+     "source": "Slate",
+     "url": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html?via=rss",
+     "title": "He’s One of the Biggest Names in TV. His Shows Are a Hit With One Demographic in Particular. I Think I Know Why.",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date",
+     "title": "Apple TV’s hit film Greyhound is getting a sequel, release date announced",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales",
+     "title": "Apple TV changes release schedule next week for three big finales",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed",
+     "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year",
+     "title": "Apple TV has five hit shows named TV’s best of the year",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html?via=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T22:38:11+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-17T22:38:11+00:00"
   },
   {
    "id": "2151c5ec479a3267",
@@ -35490,88 +35700,6 @@
    "event_date": "2026-12-18T07:00:09+00:00"
   },
   {
-   "id": "ec529c24fb97b0dc",
-   "headline": "Mark Zuckerberg and Priscilla Chan just welcomed their fourth child. Here's a timeline of their 23-year relationship.",
-   "consensus_summary": "Mark Zuckerberg and Priscilla Chan announced on Thursday that they have welcomed their fourth child — a baby boy named Leo.",
-   "summary_long": "Mark Zuckerberg and Priscilla Chan announced on Thursday that they have welcomed their fourth child — a baby boy named Leo. The two met at a frat party at Harvard in 2003, when they were both students there. The couple remained together as Zuckerberg rose to stardom in Silicon Valley and Chan continued her studies, earning her medical degree and becoming a pediatrician.",
-   "simple_summary": "Mark Zuckerberg and Priscilla Chan announced on Thursday that they have welcomed their fourth child — a baby boy named Leo.",
-   "sources_differ": null,
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "extractive",
-   "scored_by": "extractive",
-   "domains": [
-    "Climate & Energy"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 4,
-   "news_source_count": 4,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en",
-    "es",
-    "nl"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "ABC Color",
-    "Business Insider",
-    "El Heraldo",
-    "NU.nl"
-   ],
-   "links": [
-    {
-     "source": "NU.nl",
-     "url": "https://www.nu.nl/achterklap/6420299/mark-zuckerberg-en-vrouw-priscilla-chan-verwelkomen-vierde-kind.html",
-     "title": "Mark Zuckerberg en vrouw Priscilla Chan verwelkomen vierde kind",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El Heraldo",
-     "url": "https://www.elheraldo.co/sociedad/2026/12/18/mark-zuckerberg-anuncia-el-nacimiento-de-su-cuarto-hijo-con-priscilla-chan",
-     "title": "Mark Zuckerberg anuncia el nacimiento de su cuarto hijo con Priscilla Chan",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/gente/2026/12/18/mark-zuckerberg-ya-tiene-a-su-cuarto-hijo-en-brazos",
-     "title": "¡Mark Zuckerberg ya tiene a su cuarto hijo en brazos!",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Business Insider",
-     "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chans-relationship-timeline-photos-2026-12",
-     "title": "Mark Zuckerberg and Priscilla Chan just welcomed their fourth child. Here's a timeline of their 23-year relationship.",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chans-relationship-timeline-photos-2026-12",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-18T07:09:31+00:00",
-     "scale": 4.5,
-     "permanence": 4.5,
-     "composite": 4.5
-    }
-   ],
-   "event_date": "2026-12-18T07:09:31+00:00"
-  },
-  {
    "id": "31d1292bdedb73c6",
    "headline": "Central banks issue upgraded economic forecasts amid regional growth variations",
    "consensus_summary": "Central banks in Estonia and the Netherlands have released updated economic outlooks, with Dutch officials raising their 2026 growth forecast due to the global artificial intelligence hardware boom, while the Bank of Estonia projected 2.6 percent growth for its economy alongside warnings regarding government debt and persistent inflation.",
@@ -36663,6 +36791,87 @@
    "event_date": "2026-12-18T11:59:44+00:00"
   },
   {
+   "id": "98318beb0114143a",
+   "headline": "Mark Zuckerberg and Priscilla Chan announce birth of fourth child",
+   "consensus_summary": "Mark Zuckerberg and Priscilla Chan have announced the birth of their fourth child, a son named Leo. The couple, who have been together since meeting at Harvard in 2003, are co-founders of the Chan Zuckerberg Initiative and have three older daughters.",
+   "summary_long": "Mark Zuckerberg and Priscilla Chan have announced the birth of their fourth child, a son named Leo. The couple, who met at a college party in 2003 and married in 2012, have previously welcomed three daughters: Max, August, and Aurelia. Zuckerberg and Chan are the co-CEOs of the Chan Zuckerberg Initiative, a philanthropic organization they established in 2015 with the stated goal of advancing human potential and promoting equality. Despite their high public profile as leaders in the technology sector, the couple has maintained a focus on their private family life, often sharing milestones and parenting philosophies through social media updates.",
+   "simple_summary": "Mark Zuckerberg and his wife, Priscilla Chan, have had a new baby boy named Leo. He is their fourth child. The couple has been together for over twenty years and works together on their charity organization.",
+   "sources_differ": null,
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0,
+   "pre_score": 4.9,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "de",
+    "en",
+    "es"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Business Insider",
+    "El Heraldo",
+    "ZDF heute"
+   ],
+   "links": [
+    {
+     "source": "ZDF heute",
+     "url": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
+     "title": "Erster Sohn für Mark Zuckerberg und Priscilla Chan",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Business Insider",
+     "url": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chans-relationship-timeline-photos-2026-12",
+     "title": "Mark Zuckerberg and Priscilla Chan just welcomed their fourth child. Here's a timeline of their 23-year relationship.",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Heraldo",
+     "url": "https://www.elheraldo.co/sociedad/2026/12/18/mark-zuckerberg-anuncia-el-nacimiento-de-su-cuarto-hijo-con-priscilla-chan",
+     "title": "Mark Zuckerberg anuncia el nacimiento de su cuarto hijo con Priscilla Chan",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Business Insider",
+     "url": "https://www.businessinsider.com/how-mark-zuckerberg-and-priscilla-chan-are-raising-their-kids-2026-12",
+     "title": "How billionaires Mark Zuckerberg and Priscilla Chan are raising their kids, from chores to screen-time limits",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.businessinsider.com/mark-zuckerberg-priscilla-chans-relationship-timeline-photos-2026-12",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-18T12:06:00+00:00",
+     "scale": 1.0,
+     "permanence": 1.0,
+     "composite": 1.0
+    }
+   ],
+   "event_date": "2026-12-18T12:06:00+00:00"
+  },
+  {
    "id": "ea263e284e42488e",
    "headline": "South Carolina Representative Joe Wilson to retire in 2029",
    "consensus_summary": "Republican Representative Joe Wilson of South Carolina has announced he will not seek reelection in 2028, marking the end of a congressional career that began in 2001. The announcement follows a narrow victory in his November 2024 reelection bid, where he secured a 15th term by a margin of approximately one percentage point. Wilson, a senior member of the House Armed Services and Foreign Affairs committees, stated that his decision to step down at the end of his current term was not influenced by the closeness of his recent race.",
@@ -37664,6 +37873,85 @@
    "event_date": "2026-12-18T14:32:22+00:00"
   },
   {
+   "id": "22b5e4c72826625b",
+   "headline": "House Democrats propose internal rule changes for upcoming legislative session",
+   "consensus_summary": "House Democrats have introduced a package of proposed rule changes for the upcoming Congress, which includes a prohibition on romantic relationships between lawmakers and their staff, a ban on member participation in prediction markets, and the implementation of remote voting options for members who are new parents.",
+   "summary_long": "House Democrats have unveiled a comprehensive set of proposed rules to govern the next legislative session. The package includes significant internal policy shifts, most notably a ban on sexual or romantic relationships between members of Congress and their staff, as well as a prohibition on lawmakers engaging in prediction markets. Additionally, the proposal introduces a mechanism for remote voting specifically for members who are new parents and establishes new restrictions regarding the floor access of expelled members. These changes are the result of internal negotiations and are intended to be adopted as the chamber transitions to the new Congress. Because these are proposed rules for a future session, they remain subject to the legislative process and potential modification before they are formally enacted.",
+   "simple_summary": "House Democrats have suggested new rules for the next Congress. These rules would stop lawmakers from dating their staff and from betting on political outcomes. They would also allow new parents to vote from home.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the controversial nature of the remote voting provision, while others focus on the ethical implications of the staff relationship ban."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Roll Call",
+    "The Hill",
+    "Washington Post Politics"
+   ],
+   "links": [
+    {
+     "source": "Washington Post Politics",
+     "url": "https://www.washingtonpost.com/politics/2026/12/18/house-democrats-move-ban-sexual-relationships-between-lawmakers-staff",
+     "title": "House Democrats move to ban sexual relationships between lawmakers, staff",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Roll Call",
+     "url": "https://rollcall.com/2026/12/18/democrats-outline-house-rules-changes-ahead-of-chamber-takeover",
+     "title": "Democrats outline House rules changes ahead of chamber takeover",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/house/6292051-house-democrats-unveil-new-rules",
+     "title": "House set to ban member-staff relationships, install proxy voting for new parents",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.washingtonpost.com/politics/2026/12/18/house-democrats-move-ban-sexual-relationships-between-lawmakers-staff",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-18T15:03:53+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-18T15:03:53+00:00"
+  },
+  {
    "id": "63ae0b721cc5f7d9",
    "headline": "How will spring training lockout affect Arizona's economy?",
    "consensus_summary": "KTTC | Rochester, MN",
@@ -38662,6 +38950,83 @@
    "event_date": "2026-12-18T16:31:50+00:00"
   },
   {
+   "id": "e2501bb7397e9275",
+   "headline": "State Supreme Courts Address NCAA Athlete Eligibility Disputes",
+   "consensus_summary": "State supreme courts in Kentucky and Ohio have initiated legal proceedings regarding the eligibility of collegiate athletes, specifically focusing on the NCAA's regulatory authority and enforcement of participation rules. These cases involve challenges to the association's ability to restrict student-athlete eligibility, with courts setting deadlines for responses and scheduling hearings to determine the scope of NCAA governance in state-level athletic programs.",
+   "summary_long": "State supreme courts in Kentucky and Ohio are currently reviewing legal challenges directed at the NCAA's eligibility standards for collegiate athletes. In Kentucky, the state supreme court has established a formal deadline for the NCAA to respond to litigation concerning the '5-for-5' eligibility rule, which governs the number of seasons an athlete may compete. Simultaneously, the Ohio Supreme Court has agreed to hear a separate case challenging the association's authority to enforce specific eligibility restrictions. These developments represent a broader trend of state-level judicial scrutiny into the NCAA's regulatory power, as courts weigh the association's internal bylaws against state interests and individual athlete rights. While these cases are currently in the procedural phase, they signal a potential shift in how collegiate athletic governance is interpreted under state law.",
+   "simple_summary": "Courts in Kentucky and Ohio are looking into rules set by the NCAA, the organization that runs college sports. They are deciding if the NCAA has the power to limit how many years students can play on their teams. These legal cases could change how college sports are managed in the future.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Heritage Foundation frames the legal activity as a broader constitutional question regarding voter eligibility and citizenship, whereas the other reports focus specifically on NCAA athletic eligibility."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Law360",
+    "The Heritage Foundation",
+    "WLKY"
+   ],
+   "links": [
+    {
+     "source": "The Heritage Foundation",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMWZSZEoyUEF4TXB1cEVEMmxmRXV2NE9SaVVBcEhteE4yRUNWOXFjNmVFYUNleldxV2tqR01SUno2MFVZUjg0MkpjalBMOExOR3BqMk5NMXJjQkVyZ0V3NnlDM1dIRnhmNDlja19xUlc0YWNoUnlWampSX292QklDYS00eWFYTmQwOE1SdklCRUFvdmdOUGs0WXVpZjVLa3M?oc=5",
+     "title": "Supreme Court Tackles Citizenship and Voter Eligibility",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "WLKY",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkRZdTVWUFdDdFphMnd0Q0tjdnBPbWV3bVJndGJmYmd2WDZ0Q2h6dVo2RUkwU08tbHJDd0QxdTVpc0V4TEwyZ3kta0tYUUstcVgzQ01hUzJCN1JRS292VU9iVEIyRmdVYWdSR1MwNkdxUVVMaktycVNWcjdGZkJfbnJTSEF6Q3dGbnZ6aElzUi1SWGc?oc=5",
+     "title": "Kentucky Supreme Court sets deadline for NCAA response in 5-for-5 case",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Law360",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQVBqVGlKWnJqNDZBWl9tRUNZZ0lQNzRJSVpBX0NsdEJDZG9KMzVVM24weERSSjYtb2dHbGxubjBSR1pxNEhVYUhwXzhxbnJnRjJ5MEtxTWNRTV9yNklfVks0eER0eWxnY0h3dS1RVUEtRjNwbFBQSW93UUhwaWlpTDFjNEZ0clF4cDczYkVpRTZSRzlWMFZnSklBaTM5Tk0yZnFfdTdQMVlHS29Iak4zZWhvcGFRQU1DVGfSAXJBVV95cUxPT0dPR043WUtrSWFkRFFUc2Y4bnIxT1FVTm1kd1l0aEhCakgxNURRV3F4M2hHTWpLbkQ1Zldoa0JEMjVxS2xKbVZUTldsR1d0ajY3bElsQnNZZmJkTTdUNDRhLWhUbjh1Yy01U3dldTZUQUE?oc=5",
+     "title": "Ohio Supreme Court Will Hear NCAA Eligibility Fight",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQkRZdTVWUFdDdFphMnd0Q0tjdnBPbWV3bVJndGJmYmd2WDZ0Q2h6dVo2RUkwU08tbHJDd0QxdTVpc0V4TEwyZ3kta0tYUUstcVgzQ01hUzJCN1JRS292VU9iVEIyRmdVYWdSR1MwNkdxUVVMaktycVNWcjdGZkJfbnJTSEF6Q3dGbnZ6aElzUi1SWGc?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-18T17:06:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-18T17:06:00+00:00"
+  },
+  {
    "id": "aaf63f98e2bf899c",
    "headline": "Ukraine’s Ambassador to the United Kingdom Valerii Zaluzhnyi Submits Resignation",
    "consensus_summary": "Valerii Zaluzhnyi has tendered his resignation as Ukraine's ambassador to the United Kingdom, though the Ukrainian president's office states it has not yet received a formal letter.",
@@ -39450,12 +39815,13 @@
   "2026-12-18T12:48:19.570362+00:00",
   "2026-12-18T16:18:06.139204+00:00",
   "2026-12-18T21:18:27.127375+00:00",
-  "2026-12-18T22:10:29.212117+00:00"
+  "2026-12-18T22:10:29.212117+00:00",
+  "2026-12-18T22:45:14.249488+00:00"
  ],
  "funnel": {
-  "items_read": 125677,
-  "events_scored": 317,
-  "above_bar": 25,
+  "items_read": 150344,
+  "events_scored": 322,
+  "above_bar": 23,
   "bar": 5.5
  }
 }
