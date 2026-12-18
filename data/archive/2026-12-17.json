@@ -4,6 +4,89 @@
  "fixture": false,
  "events": [
   {
+   "id": "6b06bf1a509130fd",
+   "headline": "Speculation grows regarding the political future of British Prime Minister Keir Starmer",
+   "consensus_summary": "The Economist has published a series of articles and editorial commentary questioning the viability of Keir Starmer’s leadership of the British Labour Party, citing perceived failures in governance and suggesting that a leadership transition may be necessary. While the publication is actively tracking potential successors and analyzing the political climate, Starmer remains in office and has indicated an intention to continue his tenure.",
+   "summary_long": "The Economist has intensified its criticism of British Prime Minister Keir Starmer, with recent editorial content explicitly calling for his resignation and analyzing the potential field of candidates who might replace him. These reports characterize his administration as having failed to meet expectations, arguing that the current governance is inadequate for the challenges facing the United Kingdom. Despite this intense media scrutiny and the publication's focus on tracking leadership odds, there is no evidence of a formal party challenge or an imminent resignation. The situation remains a matter of political commentary and speculation rather than a change in the actual structure of the government or the leadership of the Labour Party.",
+   "simple_summary": "British Prime Minister Keir Starmer is facing calls from a major magazine to step down from his job. The magazine says he has not done a good job leading the country. Even though they are talking about who might replace him, he is still the Prime Minister and has not said he will leave.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "The reports differ in tone, ranging from analytical tracking of leadership odds to direct editorial demands for the Prime Minister's resignation."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Economist Britain",
+    "The Economist Leaders"
+   ],
+   "links": [
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/britain/2026/05/12/sir-keir-starmer-is-on-the-way-out",
+     "title": "Sir Keir Starmer is on the way out",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Leaders",
+     "url": "https://www.economist.com/leaders/2026/05/14/sir-keir-starmer-has-failed-abjectly-he-should-go",
+     "title": "Sir Keir Starmer has failed abjectly. He should go",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/interactive/2025-british-politics/leadership-contest",
+     "title": "Who is leading the race to replace Sir Keir Starmer?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/britain/2026/05/12/blighty-newsletter-keir-today-gone-tomorrow",
+     "title": "Blighty newsletter: Keir today, gone tomorrow?",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.economist.com/britain/2026/05/12/sir-keir-starmer-is-on-the-way-out",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-05-12T10:46:48+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-05-12T10:46:48+00:00"
+  },
+  {
    "id": "4af6cb5110c4a05d",
    "headline": "Nvidia CEO Jensen Huang departs following espionage and GPU smuggling scandal",
    "consensus_summary": "Jensen Huang has stepped down as CEO of Nvidia following revelations of a personal relationship with an alleged Chinese spy and GPU smuggler, alongside reports that hundreds of thousands of restricted chips were illicitly diverted to China.",
@@ -488,21 +571,26 @@
   },
   {
    "id": "c4c1110372975ebc",
-   "headline": "United States Imposes Section 232 Tariffs and Price Floors on Imported Solar Materials",
-   "consensus_summary": "New federal trade protections under Section 232 have come into effect in the United States, placing price floors on imported solar polysilicon and its precursor components alongside an additional 15% tariff on most imported solar goods. The measures mark the first time the country has established minimum import prices for solar precursor materials, aiming to encourage domestic production while altering project economics across the national solar energy industry.",
-   "summary_long": "The United States government has officially implemented new Section 232 tariffs on solar energy imports, establishing mandatory price floors for imported polysilicon and related precursor components. In addition to import price minimums, most overseas solar hardware will face an extra 15% duty. Policy makers intended the trade restrictions to boost domestic manufacturing capacity and lessen reliance on foreign clean-energy supply chains. However, industry analysts and developers anticipate immediate headwinds for utility-scale solar projects due to elevated equipment costs and potential supply constraints. While trade advocates view the policy as a vital structural defense for US manufacturing, installers and developers face a altered cost structure that could slow short-term deployment.",
-   "simple_summary": "The United States has put new taxes and minimum price rules on foreign solar equipment and materials. The government wants to encourage companies to make solar panels inside the country. This change makes buying imported solar parts more expensive for American energy companies.",
-   "sources_differ": null,
+   "headline": "United States Imposes Sweeping Section 232 Tariffs and Floor Prices on Solar Imports",
+   "consensus_summary": "The United States has enacted a major new trade regime under Section 232, establishing import price floors and an additional tariff of around 15 percent on foreign solar panels, polysilicon, and related components. Taking effect to bolster domestic clean energy manufacturing, the measure significantly alters project economics across the American solar industry by raising baseline equipment costs and encouraging domestic supply chain investment.",
+   "summary_long": "A new trade policy enforcing Section 232 protections on the American solar market has officially taken effect, introducing the country's first price floors on imports of polysilicon, solar cells, and finished modules alongside a typical 15 percent tariff. The rules aim to protect and accelerate the development of domestic solar manufacturing by leveling price competition against cheaper foreign imports, particularly from Asia. While domestic manufacturers welcome the protection, project developers and installation companies face increased capital costs and potential delays as procurement strategies adjust to the higher price regime. The policy represents a major pivot in American clean energy industrial strategy, shifting emphasis from lowest-cost deployment to domestic supply chain resilience.",
+   "simple_summary": "The United States has placed new taxes and minimum prices on imported solar panels and materials. This rule is designed to encourage companies to make solar equipment inside the country. However, it will also make building new solar energy projects more expensive in the near term.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "PV Tech emphasizes the long-term readiness and manufacturing boost for domestic producers, while Canary Media focuses more immediately on the cost disruptions and anxiety among project developers."
+    }
+   ],
    "scale": 5.5,
-   "permanence": 5.5,
-   "composite": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2,
    "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Macroeconomics",
-    "Climate & Energy"
+    "Climate & Energy",
+    "Policy & Law"
    ],
    "source_count": 2,
    "outlet_count": 2,
@@ -519,8 +607,7 @@
     "North America"
    ],
    "subtopics": [
-    "Renewables",
-    "Trade"
+    "Renewables"
    ],
    "single_source": false,
    "early_developing": false,
@@ -564,8 +651,8 @@
     {
      "at": "2026-12-02T10:37:54+00:00",
      "scale": 5.5,
-     "permanence": 5.5,
-     "composite": 5.5
+     "permanence": 5.0,
+     "composite": 5.2
     }
    ],
    "event_date": "2026-12-02T10:37:54+00:00"
@@ -6612,19 +6699,19 @@
   },
   {
    "id": "9b54b8e3cd33b11a",
-   "headline": "Putin Addresses G20 by Video as Trump Announces Temporary Holiday Ceasefire Extension",
-   "consensus_summary": "Russian President Vladimir Putin addressed the G20 summit in Miami remotely via video link, defending Moscow's actions in Ukraine and criticizing Western sanctions. During the session, UK Prime Minister Andy Burnham confronted Putin directly, urging an end to the fighting and demanding an immediate ceasefire. Meanwhile, US President Donald Trump stated that Putin agreed to extend a temporary holiday ceasefire in Ukraine to cover December 24 through 26, creating a nine-day pause spanning Christmas, New Year's, and Orthodox celebrations.",
-   "summary_long": "At the G20 leaders' summit in Miami, Russian President Vladimir Putin joined via remote video connection after US President Donald Trump invited him to participate. Ukrainian President Volodymyr Zelensky was not invited, with Trump noting Ukraine is not a G20 member. In his address, Putin rejected characterizations of the war as an invasion and criticized Western sanctions. British Prime Minister Andy Burnham challenged Putin during the session, refusing to boycott the meeting and calling for an immediate halt to hostilities while highlighting Russian troop casualties. Concurrently, Trump announced that Putin had agreed to expand a planned holiday ceasefire to encompass nine days over late December and early January. Commentators and observers differed sharply on the summit's diplomatic significance: US officials pointed to the holiday pause as evidence of progress toward broader negotiations, whereas European allies and foreign-policy analysts argued Putin's speech demonstrated an ongoing refusal to engage in meaningful peace talks.",
-   "simple_summary": "World leaders met at the G20 summit, where Russian leader Vladimir Putin spoke over a video call. British leaders challenged him to stop the war in Ukraine, while US President Donald Trump said Putin agreed to pause fighting for a nine-day holiday break.",
+   "headline": "Putin Addresses G20 Leaders Remotely as Diplomacy Around Ukraine War Continues",
+   "consensus_summary": "Russian President Vladimir Putin addressed world leaders at the G20 summit in Miami via video link, defending Russia's actions in Ukraine and criticizing Western sanctions. UK Prime Minister Andy Burnham stated he would remain in the meeting to directly challenge Putin and demand an immediate ceasefire rather than staged walkouts. Concurrently, US President Donald Trump announced that Putin agreed to extend a holiday ceasefire with Ukraine across late December and early January, though global leaders remain divided on the prospects for lasting diplomatic progress.",
+   "summary_long": "During the G20 summit in Miami, Russian President Vladimir Putin participated remotely via video conference, delivering remarks that justified the war in Ukraine and blamed Western economic sanctions for global instability. UK Prime Minister Andy Burnham rejected calls for a summit boycott, opting instead to remain present to confront the Russian leader directly and advocate for an immediate cessation of hostilities as well as the reallocation of frozen Russian financial assets to support Ukraine. Ukrainian President Volodymyr Zelensky was not invited to the gathering, drawing concern from several European allies despite host expectations of diplomatic decorum. Separately, US President Donald Trump reported that Russia had agreed to a temporary extension of a holiday ceasefire covering late December through early January. While the announcement offers a brief lull in combat, commentators and diplomats disagree on whether the exchange reflects genuine movement toward peace negotiations or merely routine diplomatic maneuvering.",
+   "simple_summary": "World leaders met at the G20 summit, where Russian President Vladimir Putin spoke by video to defend his war in Ukraine. UK Prime Minister Andy Burnham said he would stay in the meeting to challenge Putin's claims directly and call for peace. Meanwhile, US President Donald Trump announced a brief extension to a temporary holiday ceasefire in Ukraine.",
    "sources_differ": [
     {
      "type": "interpretation",
-     "text": "US reporting highlighted the extended holiday truce as diplomatic momentum, whereas foreign policy analysts viewed Putin's remarks as proof of total disinterest in serious peace talks."
+     "text": "Axios highlights US President Trump's announcement of an extended holiday ceasefire as progress, whereas the Atlantic Council interprets Putin's G20 address as proof of no interest in peace negotiations."
     }
    ],
-   "scale": 4.5,
+   "scale": 5.5,
    "permanence": 2.5,
-   "composite": 3.5,
+   "composite": 4.0,
    "pre_score": 4.9,
    "score_flags": [],
    "summary_kind": "llm",
@@ -6647,6 +6734,7 @@
     "Europe"
    ],
    "subtopics": [
+    "Conflict",
     "Diplomacy",
     "Trade"
    ],
@@ -6692,9 +6780,9 @@
    "score_history": [
     {
      "at": "2026-12-14T09:15:49+00:00",
-     "scale": 4.5,
+     "scale": 5.5,
      "permanence": 2.5,
-     "composite": 3.5
+     "composite": 4.0
     }
    ],
    "event_date": "2026-12-14T09:15:49+00:00"
@@ -10600,16 +10688,16 @@
    "event_date": "2026-12-14T16:17:38+00:00"
   },
   {
-   "id": "3de15b9f63916904",
-   "headline": "European Central Bank selects 'Rivers and Birds' theme for future euro banknotes",
-   "consensus_summary": "The European Central Bank has finalized the design theme for its next generation of euro banknotes, choosing a concept titled 'Rivers and birds: resilience in diversity.' The selection follows a continent-wide design competition and public consultation process that gathered input from nearly 10 million respondents. The new notes, which will feature imagery of European rivers, birds, and institutional symbols, are scheduled to enter circulation in the early 2030s.",
-   "summary_long": "The European Central Bank has finalized the design theme for its next generation of euro banknotes, choosing a concept titled 'Rivers and birds: resilience in diversity.' The selection follows a continent-wide design competition and public consultation process that gathered input from nearly 10 million respondents. The new notes, which will feature imagery of European rivers, birds, and institutional symbols, are scheduled to enter circulation in the early 2030s. This decision marks the conclusion of a multi-year effort to refresh the currency's aesthetic, which the ECB describes as a tangible symbol of European integration. While the design has been selected, the notes will undergo further technical development to integrate enhanced security features and improve environmental sustainability. Existing banknotes will remain legal tender and continue to circulate alongside the new series once they are issued.",
-   "simple_summary": "The European Central Bank has picked a new look for euro paper money. The new bills will show pictures of birds and rivers to represent nature and unity. These new notes will not be used until the early 2030s.",
+   "id": "8c1626fcca85264d",
+   "headline": "European Central Bank selects new design theme for future euro banknotes",
+   "consensus_summary": "The European Central Bank has officially selected a new design theme for future euro banknotes titled 'Rivers and birds: resilience in diversity,' following a multi-year public consultation and design contest. The winning proposal, created by Atelier Goppel-Toperngpong, features imagery of European rivers, birds, and institutional symbols, and received the highest approval ratings in surveys involving nearly 10 million participants. While the design has been chosen, the new notes are not expected to enter circulation until the early 2030s, at which point they will coexist with existing currency.",
+   "summary_long": "The European Central Bank has officially selected a new design theme for future euro banknotes titled 'Rivers and birds: resilience in diversity,' following a multi-year public consultation and design contest. The winning proposal, created by Atelier Goppel-Toperngpong, features imagery of European rivers, birds, and institutional symbols, and received the highest approval ratings in surveys involving nearly 10 million participants. The ECB Governing Council finalized the selection after reviewing ten finalists and considering feedback from an independent jury and representative public surveys. While the design has been chosen, the new notes are not expected to enter circulation until the early 2030s. The transition will be gradual, with the new series incorporating updated security features and improved environmental sustainability standards, while older banknotes will retain their legal tender status and continue to circulate alongside the new issues.",
+   "simple_summary": "The European Central Bank has picked a new look for euro paper money featuring birds and rivers. This design was chosen after millions of people shared their opinions in surveys. You will not see these new bills in your wallet for several years, as they are not expected to be released until the early 2030s.",
    "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.3,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.9,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -10619,11 +10707,11 @@
    ],
    "source_count": 3,
    "outlet_count": 3,
-   "lineage_count": 3,
+   "lineage_count": 4,
    "news_source_count": 3,
-   "news_lineage_count": 3,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 3,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -10641,16 +10729,16 @@
    ],
    "links": [
     {
-     "source": "European Central Bank",
-     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
-     "title": "ECB selects design for new euro banknotes",
+     "source": "LSM (English)",
+     "url": "https://eng.lsm.lv/article/economy/banks/15.12.2026-future-euro-banknotes-revealed.a676220",
+     "title": "Future euro banknotes revealed",
      "tier": 1,
      "kind": "news"
     },
     {
-     "source": "LSM (English)",
-     "url": "https://eng.lsm.lv/article/economy/banks/15.12.2026-future-euro-banknotes-revealed.a676220",
-     "title": "Future euro banknotes revealed",
+     "source": "European Central Bank",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+     "title": "ECB selects design for new euro banknotes",
      "tier": 1,
      "kind": "news"
     },
@@ -10660,6 +10748,13 @@
      "title": "New birds and rivers euro design popular with Estonians surveyed",
      "tier": 1,
      "kind": "news"
+    },
+    {
+     "source": "European Central Bank",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbl9JY0daeDViWnNnMFFad1pxdjd6RUx3SWphdFpWTTl4QkRPNVVNLVppbzgzZzYzakwteTVlNmNDLXZsS0hEYnM0MlQwWnpnSWZtSENrWFZYdjBjZlRwUDdUd0VHWVpCazRzM3ZxMjRpNlozRklabEhicGh3ME4zcXE5Z1hDUWhm?oc=5",
+     "title": "ECB selects design for new euro banknotes",
+     "tier": 3,
+     "kind": "news"
     }
    ],
    "primary_link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
@@ -10667,9 +10762,9 @@
    "score_history": [
     {
      "at": "2026-12-14T16:40:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
     }
    ],
    "event_date": "2026-12-14T16:40:00+00:00"
@@ -12857,6 +12952,79 @@
     }
    ],
    "event_date": "2026-12-15T02:30:15+00:00"
+  },
+  {
+   "id": "3dcb2238e25f2f06",
+   "headline": "Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’",
+   "consensus_summary": "(Beirut) – The Israeli military’s conduct along the “Yellow Line” in Gaza has created areas where humanitarian organizations find it difficult or impossible to provide aid, Human Rights Watch said today.",
+   "summary_long": "(Beirut) – The Israeli military’s conduct along the “Yellow Line” in Gaza has created areas where humanitarian organizations find it difficult or impossible to provide aid, Human Rights Watch said today. Ongoing violence and insecurity along the Yellow Line coupled with barriers accessing aid are driving further displacement of Palestinians. On December 13, 2026, Israel’s new foreign minister, Yair Lapid, acknowledged the suffering of Gaza’s residents as a “humanitarian tragedy” and said that human suffering must never be used as a weapon.",
+   "simple_summary": "(Beirut) – The Israeli military’s conduct along the “Yellow Line” in Gaza has created areas where humanitarian organizations find it difficult or impossible to provide aid, Human Rights Watch said today.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.5,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Middle East"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Human Rights Watch",
+    "Middle East Monitor"
+   ],
+   "links": [
+    {
+     "source": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+     "title": "Gaza: Israeli Forces Impede Aid Near Shifting ‘Yellow Line’",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Human Rights Watch",
+     "url": "https://www.hrw.org/news/2026/12/17/gaza-israeli-forces-kill-wound-children",
+     "title": "Gaza: Israeli Forces Kill, Wound Children",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Middle East Monitor",
+     "url": "https://www.middleeastmonitor.com/20261216-gazas-humanitarian-situation-deteriorating-despite-israeli-claims-of-winter-aid-deliveries-media-office",
+     "title": "Gaza’s humanitarian situation deteriorating despite Israeli claims of winter aid deliveries: Media office",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.hrw.org/news/2026/12/15/gaza-israeli-forces-impede-aid-near-shifting-yellow-line",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-15T05:15:00+00:00",
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-15T05:15:00+00:00"
   },
   {
    "id": "e993590157799883",
@@ -15399,19 +15567,19 @@
   },
   {
    "id": "d649386069ec2e3f",
-   "headline": "UK abandons 2030 hydrogen production target to refocus on industrial hubs",
-   "consensus_summary": "The British government has abandoned its official target to produce 10 gigawatts of low-carbon hydrogen by 2030, calling the goal set under Boris Johnson in 2022 misaligned with realistic demand. In its place, the energy ministry published an updated strategy that directs state support toward heavy industrial heartlands where hydrogen can directly replace fossil fuels in manufacturing, rather than attempting rapid, broad-scale commercial rollout.",
-   "summary_long": "The UK Department for Energy Security and Net Zero has officially dropped the country's headline goal of generating 10 gigawatts of low-carbon hydrogen by 2030. Initially established in 2022, the target was deemed impractical amid slow project development and high production costs across the clean fuel sector. Under the revised policy, Whitehall plans to narrow state assistance to targeted industrial clusters where heavy industry has few alternatives to hydrogen for decarbonisation, stepping back from wider retail or transport applications. The move mirrors growing international caution regarding the commercial viability of hydrogen infrastructure, where several high-profile subsidies and transport projects have stalled due to insufficient demand.",
-   "simple_summary": "The British government decided to drop its goal of making a large amount of clean hydrogen fuel by 2030. Officials said the old goal was unrealistic and too expensive. Instead, they will focus on helping heavy factories use hydrogen where other clean energy options do not work.",
+   "headline": "UK abandons 2030 hydrogen production target amid broader European policy shifts",
+   "consensus_summary": "The UK government has formally scrapped its target to produce 10 gigawatts of low-carbon hydrogen by 2030, calling the original goal misaligned with current economic and technological realities. The decision forms part of a policy reset aimed at focusing hydrogen support on heavy industry and regional manufacturing rather than broad energy supply. The move coincides with similar recalibrations across northern Europe, such as Norway halting state funding for hydrogen truck refueling stations following project cancellations.",
+   "summary_long": "The UK government has officially dropped the 2030 target set under Boris Johnson's administration to generate 10 gigawatts of low-carbon hydrogen energy. Department officials stated the initial milestone was out of step with practical market development, prompting a revised strategy that targets decarbonization within core industrial clusters instead of widespread adoption. This adjustment reflects a wider European pattern of refining hydrogen priorities: in Norway, government funding for heavy-truck hydrogen filling stations has ceased after commercial partners withdrew from awards, leading authorities to shift remaining resources toward maritime transport where battery electrification remains less feasible.",
+   "simple_summary": "The UK government has canceled its goal to produce a large amount of low-carbon hydrogen gas by 2030, stating the original plan was no longer realistic. European countries are adjusting their plans to use hydrogen mainly for heavy industries and ships rather than everyday road transport.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Energy sector media led with the cancellation of the 10-gigawatt headline goal, while government announcements framed the change as an ambitious new strategy to support industrial heartlands."
+     "text": " financial reporting highlighted the retreat from original production targets, whereas industry press emphasized the update as a strategic realignment for manufacturing regions."
     }
    ],
-   "scale": 3.5,
-   "permanence": 4.0,
-   "composite": 3.8,
+   "scale": 4.0,
+   "permanence": 4.5,
+   "composite": 4.2,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -15431,7 +15599,9 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [],
+   "regions": [
+    "Europe"
+   ],
    "subtopics": [],
    "single_source": false,
    "early_developing": false,
@@ -15468,9 +15638,9 @@
    "score_history": [
     {
      "at": "2026-12-15T14:01:14+00:00",
-     "scale": 3.5,
-     "permanence": 4.0,
-     "composite": 3.8
+     "scale": 4.0,
+     "permanence": 4.5,
+     "composite": 4.2
     }
    ],
    "event_date": "2026-12-15T14:01:14+00:00"
@@ -22861,6 +23031,94 @@
    "event_date": "2026-12-16T09:59:33+00:00"
   },
   {
+   "id": "34ca0227d2b4be6e",
+   "headline": "US Lawmakers Reintroduce $2 Trillion Federal Clean Energy Investment Bills",
+   "consensus_summary": "Democratic lawmakers, led by Senator Elizabeth Warren and Representatives Jared Huffman and Robert Garcia, have reintroduced the Buy Green Act and the Build Green Act. Together, the two proposals call for $2 trillion in federal spending over ten years to purchase renewable energy products, electrify public transit, and modernize infrastructure. The legislation aims to leverage the federal government's purchasing power to drive demand for domestic clean energy manufacturing, though any potential passage would face opposition and a likely veto from President Donald Trump.",
+   "summary_long": "Senator Elizabeth Warren and congressional colleagues have reintroduced two major climate bills proposing a combined $2 trillion in federal clean energy spending over the next decade. The Buy Green Act directs $1.5 trillion toward purchasing renewable energy, electric vehicles, and building retrofits for federal, state, and local governments. The Build Green Act proposes $500 billion to electrify public transit networks and upgrade transportation infrastructure. Both bills mandate that at least 40 percent of allocated funds target vulnerable communities disproportionately affected by pollution. While Democrats hold majorities in the incoming Congress, the proposals represent a direct reversal of the Trump administration's energy policies, making a presidential veto highly likely if passed.",
+   "simple_summary": "Some American lawmakers introduced new proposals to spend $2 trillion on clean energy over ten years. The plan would help the government buy electric vehicles, solar power, and cleaner buses. However, the plan faces tough political opposition and may not become law.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Vox highlighted Senator Warren's focus on technology and artificial intelligence oversight, whereas Inside Climate News focused on her $2 trillion green investment legislation."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Legislation",
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Inside Climate News",
+    "Mother Jones",
+    "Vox"
+   ],
+   "links": [
+    {
+     "source": "Vox",
+     "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
+     "title": "Elizabeth Warren knows how the AI boom will turn out. It’s not good.",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
+     "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Mother Jones",
+     "url": "https://www.motherjones.com/politics/2026/12/sen-elizabeth-warren-2-trillion-buy-green-build-bill-proposals",
+     "title": "Sen. Elizabeth Warren Revives $2 Trillion “Buy Green” and “Build Green” Proposals",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Inside Climate News",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOenYxX2ZKM1M2U3pTMTBOS1QteEg4UV9hR2N0aWxWSlE1aVRKcjI4XzdjaDRRbWhid2NFMzkycWRzdVJpMVMwUktXYzVHelRwa1ZwVGhiYTZKeklKbzhiSGtva256b2VuMjNNcGFKVFhFblAtc3N5WlcyQm9ELWZYMDlNb2c?oc=5",
+     "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T10:00:00+00:00",
+     "scale": 3.0,
+     "permanence": 2.5,
+     "composite": 2.8
+    }
+   ],
+   "event_date": "2026-12-16T10:00:00+00:00"
+  },
+  {
    "id": "4c998f29e57971fd",
    "headline": "Mitch McConnell Concludes 40-Year Senate Career and Longest Party Leadership in U.S. History",
    "consensus_summary": "Kentucky Senator Mitch McConnell is casting his final votes and concluding a four-decade career in the United States Senate, having served as the longest-tenured party leader in the chamber's history. First elected in 1984, McConnell led Senate Republicans for 18 years across majority and minority roles, fundamentally shaping the federal judiciary through conservative appointments and heavily utilizing legislative procedures to influence policy and elections. His departure marks the end of an era in Capitol Hill leadership as colleagues gathered for his portrait unveiling and farewell remarks.",
@@ -23185,80 +23443,6 @@
      "scale": 5.0,
      "permanence": 2.5,
      "composite": 3.8
-    }
-   ],
-   "event_date": "2026-12-16T10:00:00+00:00"
-  },
-  {
-   "id": "cd6edd1464229bff",
-   "headline": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-   "consensus_summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy.",
-   "summary_long": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy. Sen. Elizabeth Warren (D-Mass.), who will hold the No.",
-   "simple_summary": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal investment in clean energy.",
-   "sources_differ": null,
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5,
-   "pre_score": 4.0,
-   "score_flags": [
-    "intent_cap"
-   ],
-   "summary_kind": "extractive",
-   "scored_by": "extractive",
-   "domains": [
-    "Climate & Energy"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Inside Climate News",
-    "Mother Jones",
-    "Vox"
-   ],
-   "links": [
-    {
-     "source": "Vox",
-     "url": "https://www.vox.com/podcasts/514426/elizabeth-warren-nvidia-scandal-jensen-huang-ai-regulation",
-     "title": "Elizabeth Warren knows how the AI boom will turn out. It’s not good.",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Inside Climate News",
-     "url": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
-     "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Mother Jones",
-     "url": "https://www.motherjones.com/politics/2026/12/sen-elizabeth-warren-2-trillion-buy-green-build-bill-proposals",
-     "title": "Sen. Elizabeth Warren Revives $2 Trillion “Buy Green” and “Build Green” Proposals",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-16T10:00:00+00:00",
-     "scale": 4.0,
-     "permanence": 3.0,
-     "composite": 3.5
     }
    ],
    "event_date": "2026-12-16T10:00:00+00:00"
@@ -28735,6 +28919,82 @@
    "event_date": "2026-12-16T16:06:43+00:00"
   },
   {
+   "id": "606ddfb698a4d6f8",
+   "headline": "Georgia Public Service Commission mandates data centers cover fuel costs",
+   "consensus_summary": "The Georgia Public Service Commission has unanimously voted to require large energy users, specifically data centers, to pay for their own fuel-related electricity costs starting January 1. This decision ends a practice where these expenses—including natural gas transport and storage—were partially subsidized by residential and small business ratepayers, a shift estimated to save smaller customers millions of dollars annually.",
+   "summary_long": "The Georgia Public Service Commission (PSC) has unanimously approved a policy requiring data centers and other large-load customers to pay their full share of fuel costs, effective January 1. Previously, commission staff identified that data centers were not being charged for various fuel-related expenses, such as natural gas transport and labor, resulting in approximately $329 million in costs being shifted to residential and small commercial ratepayers between 2023 and 2025. This regulatory change coincides with broader political shifts in the state, including the incoming governor's pledge to implement a moratorium on new data center development and a change in the PSC's partisan composition. The move reflects growing tension between the state's rapid expansion of energy-intensive data infrastructure and the capacity of the existing power grid to support it without placing undue financial burdens on the public.",
+   "simple_summary": "Georgia officials have decided that big data centers must now pay their own electricity fuel costs. Before this, regular families and small businesses were paying part of those bills. This change will stop that practice and make the companies pay their fair share starting in January.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 4.0,
+   "composite": 3.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Batteries & Storage",
+    "Fossil Fuels"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "Inside Climate News",
+    "Utility Dive"
+   ],
+   "links": [
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium",
+     "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040",
+     "title": "Georgia PSC orders large load customers to cover additional fuel costs",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/16/georgia-psc-requires-data-centers-to-pay-for-fair-share-of-fuel-costs",
+     "title": "Georgia PSC Requires Data Centers To Pay For Fair Share of Fuel Costs",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T16:14:20+00:00",
+     "scale": 3.0,
+     "permanence": 4.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-16T16:14:20+00:00"
+  },
+  {
    "id": "950e71772dd410ad",
    "headline": "Alaska authorities close investigation into Senate candidate name confusion",
    "consensus_summary": "The Alaska Department of Public Safety and the Department of Law have concluded their investigation into allegations that Democrats intentionally recruited a candidate named Daniel J. Sullivan to confuse voters during the state's Senate race against incumbent Republican Senator Dan S. Sullivan. State officials found no evidence of illegal activity or voter fraud, leading to the formal closure of the probe.",
@@ -31202,22 +31462,25 @@
   },
   {
    "id": "915126e86b0c0e1f",
-   "headline": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
-   "consensus_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
-   "summary_long": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
-   "simple_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
-   "sources_differ": null,
-   "scale": 4.5,
-   "permanence": 3.0,
-   "composite": 3.8,
-   "pre_score": 4.6,
-   "score_flags": [
-    "intent_cap"
+   "headline": "Waymo Expands Safety Record Data as Tesla Seeks California Robotaxi Testing Permit",
+   "consensus_summary": "Waymo released updated safety statistics covering 339 million miles across multiple U.S. cities, reporting a significant reduction in injury crashes compared to human driver baselines. At the same time, Tesla applied for a permit to test driverless vehicles in California, bringing its autonomous ride-hailing efforts into direct competition with Waymo's established operating regions. Industry analysis of crash data indicates that when evaluating safety incidents using consistent criteria, both companies display comparable injury rates per million miles driven.",
+   "summary_long": "Waymo published an updated safety dataset encompassing 339 million operational miles across major U.S. metropolitan areas, including newly added data from cities in Texas, Florida, and Tennessee. The company reported preventing over two injury-causing crashes per day relative to human driving averages. Concurrently, Tesla filed for a driverless vehicle testing permit with California regulators, seeking to expand its autonomous taxi program into Waymo's core market. While Tesla publicly reported zero injuries from its initial driverless fleet testing, independent comparisons applying Waymo's crash reporting criteria show Tesla experienced two injury incidents, yielding nearly identical safety rates of approximately 0.64 injury crashes per million miles for both fleets.",
+   "simple_summary": "Waymo shared new safety reports showing its self-driving cars cause far fewer accidents than human drivers over hundreds of millions of miles. Meanwhile, Tesla is asking California for permission to test its own driverless taxis in the state. Data shows both companies currently have similar safety records when measured the same way.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Tesla claims zero injuries from its autonomous fleet, whereas analysis using Waymo's reporting standard identifies two injury crashes."
+    }
    ],
-   "summary_kind": "extractive",
-   "scored_by": "extractive",
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
    "domains": [
-    "Climate & Energy"
+    "AI & Technology"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -31274,9 +31537,9 @@
    "score_history": [
     {
      "at": "2026-12-16T18:58:31+00:00",
-     "scale": 4.5,
-     "permanence": 3.0,
-     "composite": 3.8
+     "scale": 3.0,
+     "permanence": 2.5,
+     "composite": 2.8
     }
    ],
    "event_date": "2026-12-16T18:58:31+00:00"
@@ -34665,19 +34928,19 @@
   },
   {
    "id": "c8b01de76ff71b45",
-   "headline": "Trial finds Tamiflu provides no benefit and may increase risk of death in critically ill flu patients",
-   "consensus_summary": "A global randomized controlled trial evaluating the antiviral drug Tamiflu (oseltamivir) in intensive care patients has found that the medication does not improve survival in critically ill flu cases and may actually increase the risk of death. The REMAP-CAP study showed a 90-day mortality rate of nearly 20 percent among critically ill patients treated with oseltamivir, compared to 14 percent among those given no antiviral therapy, with researchers reporting a 98 percent probability that the drug caused harm in this group. Following the findings, regulatory agencies including the European Medicines Agency and health organizations in several countries have initiated safety reviews or issued warnings against using the drug for severe intensive care flu cases.",
-   "summary_long": "For decades, doctors worldwide have routinely prescribed oseltamivir (Tamiflu) to severely ill influenza patients under the assumption that it was safe and beneficial, leading governments to stockpile billions of dollars worth of the medication for pandemic preparedness. However, previous recommendations relied heavily on observational data and trials conducted on mild outpatients, as randomized controlled trials in intensive care units were considered difficult or ethically questionable to perform. The REMAP-CAP trial—conducted across 139 medical centers in 18 countries—is the first rigorous randomized evaluation of oseltamivir in critically ill patients. The results demonstrated no clinical benefit and indicated that the drug may interfere with the complex immune response in severe infections, particularly among immunocompromised individuals or those with secondary bacterial infections. In response, international health authorities, including the World Health Organization and the European Medicines Agency, are re-evaluating their treatment guidelines and pandemic stockpiling policies for severe flu.",
-   "simple_summary": "A major international study discovered that the common flu drug Tamiflu does not help people who are extremely sick in intensive care. In fact, the research showed that very sick patients who received the drug were more likely to die than those who did not. Health agencies around the world are now re-checking their safety rules for treating severe flu.",
+   "headline": "Clinical trial finds Tamiflu may increase mortality in critically ill flu patients",
+   "consensus_summary": "A large-scale international randomized trial has determined that the antiviral drug oseltamivir, commonly known as Tamiflu, provides no clinical benefit to patients critically ill with influenza and may actually increase the risk of death. The study, conducted across 139 centers, compared outcomes for patients receiving the drug against those who did not, finding a higher mortality rate among the treated group after 90 days. These findings challenge the long-standing medical practice of administering the drug to the most severe cases, a protocol currently supported by the World Health Organization's essential medicines list.",
+   "summary_long": "A randomized clinical trial involving 442 critically ill patients has concluded that oseltamivir, widely used to treat severe influenza, does not improve survival rates and may be associated with increased mortality. Researchers found that 90 days after treatment, 14 percent of patients who received no antiviral had died, compared to 19 to 20 percent of those who received the drug. The study suggests that the drug may interfere with the body's complex immune response during severe infection, particularly in immunocompromised patients or those in shock. This evidence contradicts decades of medical assumption based on observational data, which had previously suggested the drug was beneficial for severe cases. As a result, international health bodies, including the European Medicines Agency, have initiated safety reviews, and the World Health Organization is currently re-evaluating its clinical guidance for hospital settings.",
+   "simple_summary": "Doctors have long used a medicine called Tamiflu to help people very sick with the flu. A new, large study shows that for the sickest patients in the hospital, this medicine does not help and might even make it more likely for them to die. Health experts are now looking at this new information to decide if they should stop using the drug for these patients.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "STAT News emphasizes that Tamiflu remains effective when taken early in mild infections, whereas New Scientist and The Guardian focus primarily on the harm and increased mortality risk observed in hospital intensive care units."
+     "text": "While all sources report the potential for harm, some emphasize the drug's continued utility for mild cases, whereas others focus specifically on the failure of the drug in intensive care settings."
     }
    ],
-   "scale": 6.0,
-   "permanence": 7.5,
-   "composite": 6.8,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -34701,7 +34964,7 @@
    "subtopics": [
     "Courts",
     "Medicine",
-    "Regulation"
+    "Public Health"
    ],
    "single_source": false,
    "early_developing": false,
@@ -34738,9 +35001,9 @@
    "score_history": [
     {
      "at": "2026-12-16T23:30:00+00:00",
-     "scale": 6.0,
-     "permanence": 7.5,
-     "composite": 6.8
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
     }
    ],
    "event_date": "2026-12-16T23:30:00+00:00"
@@ -34972,13 +35235,11 @@
    "summary_long": "The UK Met Office has confirmed that 2026 will be the warmest year on record for the United Kingdom, surpassing the previous record set in 2025. With a projected mean temperature of 10.25C, the year has seen an unprecedented number of days above 30C, particularly in the south of England. Scientists attribute this trend directly to human-caused climate change, noting that all ten of the UK's warmest years have occurred since 2006. The report highlights that the climate of the 20th century is no longer the baseline, as the country faces more frequent heatwaves and extreme weather. While global temperatures are also reaching new highs, the Met Office warns that the warming trend is expected to continue, with 2027 potentially seeing even higher temperatures due to the influence of El Niño.",
    "simple_summary": "The UK has had its hottest year since records started in 1884. Scientists say this is happening because of climate change caused by human activity. This means the country is seeing more heatwaves and hotter weather than in the past.",
    "sources_differ": null,
-   "scale": 6.5,
-   "permanence": 6.0,
-   "composite": 6.2,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
    "pre_score": 5.0,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -35049,12 +35310,6 @@
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
-    },
-    {
-     "at": "2026-12-17T22:47:37.717739+00:00",
-     "scale": 6.5,
-     "permanence": 6.0,
-     "composite": 6.2
     }
    ],
    "event_date": "2026-12-17T00:01:58+00:00"
@@ -42957,6 +43212,172 @@
    "event_date": "2026-12-17T13:09:50.073874+00:00"
   },
   {
+   "id": "437fe4db166c87ab",
+   "headline": "Adani Group explores airline venture with IndiGo co-founder Rakesh Gangwal",
+   "consensus_summary": "The Adani Group is in preliminary discussions with Rakesh Gangwal, a co-founder of IndiGo, to potentially launch a new airline in India. While the conglomerate has previously expressed interest in the aviation sector, it currently faces regulatory hurdles due to its ownership of the Mumbai airport. The proposed partnership would combine Adani's infrastructure and financial resources with Gangwal's extensive industry experience, though no final decisions have been made regarding the structure or ownership of the potential venture.",
+   "summary_long": "The Adani Group is exploring a partnership with Rakesh Gangwal, a veteran airline executive and co-founder of India's largest carrier, IndiGo, to enter the commercial aviation market. Although the conglomerate has previously denied specific plans, its leadership has confirmed that it has sought government approval to invest in the sector, despite current regulatory restrictions stemming from its role as an airport operator. The potential venture aims to challenge the current duopoly held by IndiGo and Air India, which together control approximately 90% of India's domestic air traffic. The discussions remain exploratory, and any future airline would likely see the Adani Group retain a majority stake. This move follows the group's recent expansion into aviation manufacturing through a partnership with Embraer to produce regional transport aircraft.",
+   "simple_summary": "The Adani Group, a large Indian company, is talking to an airline expert about starting a new airline. They want to compete with the two big companies that currently control most flights in India. No final plans have been made yet, and the company still needs to clear government rules before they can start.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Business Standard",
+    "Mint",
+    "The Hindu"
+   ],
+   "links": [
+    {
+     "source": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/adani-group-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-126121800082_1.html",
+     "title": "Adani Group in talks with IndiGo co-founder Gangwal over airline venture",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hindu",
+     "url": "https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece",
+     "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mint",
+     "url": "https://www.livemint.com/news/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-reuters-11797514202177.html",
+     "title": "Adani said in talks with IndiGo co-founder Rakesh Gangwal for airline venture",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mint",
+     "url": "https://www.livemint.com/news/india/adani-explores-entry-into-airline-business-explores-partnership-with-indigo-co-founder-rakesh-gangwal-report-says-11797516354016.html",
+     "title": "Adani eyes entry into airline business, explores partnership with IndiGo co-founder Rakesh Gangwal, report says",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.business-standard.com/companies/news/adani-group-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-126121800082_1.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T13:32:42+00:00",
+     "scale": 3.5,
+     "permanence": 3.0,
+     "composite": 3.2
+    }
+   ],
+   "event_date": "2026-12-17T13:32:42+00:00"
+  },
+  {
+   "id": "36ff3043568dcc02",
+   "headline": "ExxonMobil and partners approve $14 billion Papua LNG project",
+   "consensus_summary": "ExxonMobil, TotalEnergies, and Santos have reached a Final Investment Decision (FID) to proceed with the $14 billion Papua LNG project in Papua New Guinea. The development aims to produce six million metric tons of liquefied natural gas annually, incorporating carbon capture technology into its operations.",
+   "summary_long": "ExxonMobil, TotalEnergies, and Santos have officially committed to the $14 billion Papua LNG project in Papua New Guinea, marking a significant expansion of the nation's energy export capacity. The project is designed to produce six million metric tons of liquefied natural gas (LNG) per year, with the developers emphasizing the inclusion of carbon capture technology as part of the infrastructure. This decision represents a major capital commitment by the consortium to bolster regional energy security, particularly as global markets seek alternatives to traditional supply chains amid ongoing geopolitical instability in the Middle East. The project will leverage existing infrastructure in the region to facilitate the processing and export of gas to Asian markets.",
+   "simple_summary": "ExxonMobil and its partners have decided to spend $14 billion to build a new natural gas project in Papua New Guinea. This project will produce gas to be shipped to other countries and will include technology to capture carbon emissions. It is a large investment meant to help provide energy to the Asian market.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Reports vary slightly on the total project cost, citing figures between $13.85 billion and $14.5 billion."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Oceania"
+   ],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Carbon Herald",
+    "Nikkei Asia",
+    "Rigzone"
+   ],
+   "links": [
+    {
+     "source": "Nikkei Asia",
+     "url": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
+     "title": "Energy giants greenlight $14bn Papua New Guinea LNG project",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Rigzone",
+     "url": "https://www.rigzone.com/news/papua_lng_reaches_fid-17-dec-2026-185338-article?rss=true",
+     "title": "Papua LNG Reaches FID",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Carbon Herald",
+     "url": "https://carbonherald.com/exxonmobil-invests-14-5-billion-in-papua-lng-project-featuring-carbon-capture-technology",
+     "title": "ExxonMobil Invests $14.5 Billion In Papua LNG Project Featuring Carbon Capture Technology",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T13:42:09+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-17T13:42:09+00:00"
+  },
+  {
    "id": "48fad34fb6d29832",
    "headline": "French Parliament removes statute of limitations for child sexual abuse and abolishes marital debt in civil code",
    "consensus_summary": "The French Parliament has given final approval to a comprehensive law that removes the statute of limitations for sexual offenses against minors, equating them legally with crimes against humanity, and introduces life imprisonment for serial rapists of children under fifteen. The legislation also amends the Civil Code to explicitly abolish the historical concept of marital duty, establishing that marriage does not obligate spouses to engage in sexual relations.",
@@ -43803,6 +44224,85 @@
     }
    ],
    "event_date": "2026-12-17T15:04:47+00:00"
+  },
+  {
+   "id": "126a9e3a1c7396a0",
+   "headline": "Scientific consensus confirms El Niño and climate change are altering winter weather patterns",
+   "consensus_summary": "Meteorological data and climate research indicate that the current El Niño event, combined with long-term global warming trends, is significantly shifting winter precipitation and temperature patterns across North America. These shifts are resulting in more volatile weather conditions, including increased rainfall in some regions and reduced snowpack in others, as atmospheric circulation patterns respond to both cyclical oceanic warming and the broader rise in global average temperatures.",
+   "summary_long": "Recent meteorological analysis confirms that the current El Niño cycle is interacting with a warming climate to produce distinct shifts in winter weather across North America. This interaction is driving wetter conditions in specific regions while simultaneously contributing to the degradation of traditional winter environments, such as reduced snowpack and altered freezing cycles. These changes are not isolated incidents but represent a convergence of short-term climate variability and long-term anthropogenic warming. While El Niño provides a predictable, cyclical influence on atmospheric circulation, the underlying warming trend is fundamentally changing the baseline conditions under which these cycles operate, leading to more unpredictable and extreme seasonal outcomes.",
+   "simple_summary": "A natural weather pattern called El Niño is currently changing winter weather across North America. When combined with the effects of global warming, this leads to more rain in some places and less snow in others. These changes are making winter weather harder to predict than it used to be.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some sources focus on the specific regional impacts of El Niño, while others emphasize the broader, long-term context of climate change as the primary driver of winter instability."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "13newsnow.com",
+    "DVIDS",
+    "PBS"
+   ],
+   "links": [
+    {
+     "source": "DVIDS",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalBGOXhQR3hWNHBtUEJtdlZCbFpPdVh4ajJUcXJrZ3Z5YWYtVmIwZ21LT1NMOEIwbXdCMFE0akc0WVAzWlRHaG9LYUhYenIwYkNweFlsN2FYNDZ3ZjMzWUgzTHhpdi1vdks4bG1PcHQxbUpiRVlsQXZtcmZyNE1VdGxNNWZhN2tWNmtKUldDcjZ1RXVjLTZDVTZZeENNWGZjYl9vTHdTanFubWxwS0RDSVF4cTY?oc=5",
+     "title": "News - Super El Niño Winter: Climate’s ‘Christmas boy’ brings wetter weather to Fort Rucker",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "13newsnow.com",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMURHdGF2Z1BKTTMxbllOaUlreERfcWQxeVhQa0ZPbWZRTGdRWEdqWjdkdVJoQnJZMTlzbDJwU0dFZUtWVUltOFFTUnRzcklyYl82eU9ZSnlxdWNhSzhvNzV5QXpjZkZVb3NodVp1eC1kTVM3d0hwdlBsM1FmWDdoSW94M19nYldOUFFlTnZ5YzVnaS1aWk94M2VaMi1tY1RrMnJ6bnc4Ykt2ejdMR3hEUlVYX2VkR0RjU3YwSkNyRlJiVGlfVTBUd1RhOHJJbVFqODJneGhIc2NSMU5GcU5HSmFMTjNvckdkMkRoSGg2X1JGT0VkSEp2ZXFrWQ?oc=5",
+     "title": "Climate change weather myths: Winter weather in a warming world",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PBS",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUm1iMjJWaEV3RHg0RnpzSlIwVXoyYUlHQl9iOWI2YkxFV0RhMUZkal9XMVJfNFR0MEtJcXNMWkpxa1prY1Bxa3M5bnJCa3pZUEhmdUhEenhKNnRfblptWmpWNzhJdUpoVTB5T2xvR1otNDBuZVE2Z3pYeDdxb3QxREpJOWZhQkN5ZVd2T1hsYzFLanJkd0E?oc=5",
+     "title": "How a warming climate is reshaping this winter wonderland",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPalBGOXhQR3hWNHBtUEJtdlZCbFpPdVh4ajJUcXJrZ3Z5YWYtVmIwZ21LT1NMOEIwbXdCMFE0akc0WVAzWlRHaG9LYUhYenIwYkNweFlsN2FYNDZ3ZjMzWUgzTHhpdi1vdks4bG1PcHQxbUpiRVlsQXZtcmZyNE1VdGxNNWZhN2tWNmtKUldDcjZ1RXVjLTZDVTZZeENNWGZjYl9vTHdTanFubWxwS0RDSVF4cTY?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T15:42:00+00:00",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-17T15:42:00+00:00"
   },
   {
    "id": "8d035f5fbaebe82e",
@@ -44704,6 +45204,86 @@
    "event_date": "2026-12-17T16:26:02+00:00"
   },
   {
+   "id": "dcf5722e69c5d4cd",
+   "headline": "US healthcare spending reaches $5.7 trillion in 2025",
+   "consensus_summary": "Federal data from the Centers for Medicare & Medicaid Services indicates that United States healthcare expenditures climbed to $5.7 trillion in 2025, representing 18.5% of the nation's total gross domestic product.",
+   "summary_long": "New data from the Centers for Medicare & Medicaid Services confirms that national healthcare spending hit $5.7 trillion in 2025, marking the third consecutive year that medical costs have grown faster than the broader economy. This expenditure now accounts for 18.5% of the United States' total GDP. The increase is attributed to sustained high demand for medical services and the rising complexity of care delivery. This trend highlights a persistent structural challenge in the American economy, where healthcare costs continue to consume an expanding share of national resources, outpacing general economic growth.",
+   "simple_summary": "The United States spent $5.7 trillion on healthcare in 2025. This is a very large amount of money that makes up nearly one-fifth of the entire country's economy. Costs for medical care are rising faster than the rest of the economy for the third year in a row.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While some outlets focus on the raw spending total, others emphasize the trend of healthcare costs consistently outpacing general economic growth."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Fierce Healthcare",
+    "Healthcare Dive",
+    "The Lund Report"
+   ],
+   "links": [
+    {
+     "source": "Fierce Healthcare",
+     "url": "https://www.fiercehealthcare.com/regulatory/us-healthcare-spending-reached-57t-2025-cms-study-shows",
+     "title": "US healthcare spending reached $5.7T in 2025, CMS study shows",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Healthcare Dive",
+     "url": "https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183",
+     "title": "US spent $5.7 trillion on healthcare in 2025, CMS says",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Lund Report",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdTVwQlV3RlRYYTVNVTZOMDUzd2R4YkZCXzhCd2tvVHRXZlBPS21VUnBkUnhaQWcwRHVHb3lQOFlTSkJkWVFkcTk2anZzWTZwWnAxenBhODlOQ05VNTBORFNCVC1ld1RQT1cxaFZXNnNCTHNhREVreWFuZ0VJTHQxNVJYR0d2U01FWGxVUENEU2ZydURVNjNnNzlFR21wMGRSV3REaTBWWHpndjFoRGRuYkprU29nZw?oc=5",
+     "title": "National healthcare spending in 2025 outpaced economy for third year, researchers say",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.healthcaredive.com/news/us-spent-57-trillion-on-healthcare-in-2025-cms-says/886183",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T16:35:53+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-17T16:35:53+00:00"
+  },
+  {
    "id": "a6810f0e76ffec47",
    "headline": "Micron Posts Record Quarterly Revenue Driven by AI Chip Demand but Warns of Downstream Pressures",
    "consensus_summary": "Micron Technology reported record financial results for the first quarter of fiscal 2027, driven by surging demand for high-bandwidth memory chips used in artificial intelligence infrastructure. Despite beating revenue expectations and issuing strong guidance for the upcoming quarter, the company's shares declined in extended trading as executives cautioned about potential macroeconomic headwinds, customer concentration, and regulatory pressures.",
@@ -45099,6 +45679,85 @@
     }
    ],
    "event_date": "2026-12-17T17:22:17+00:00"
+  },
+  {
+   "id": "d37247e5b97bea36",
+   "headline": "U.S. Congress approves $3.6 billion funding package for national park maintenance",
+   "consensus_summary": "The U.S. Congress has passed bipartisan legislation that allocates $3.6 billion over two years to address maintenance backlogs across national parks and public lands. The bill, which received overwhelming support in both the House and the Senate, now awaits the President's signature to become law.",
+   "summary_long": "The U.S. Congress has passed a bipartisan bill providing $3.6 billion in funding over the next two years to address critical maintenance needs within the national park system and other public lands. The measure, which passed the House with a 408-15 vote and cleared the Senate via unanimous consent, is designed to tackle long-standing infrastructure backlogs. The legislation also introduces a new surcharge for foreign tourists visiting national parks to help offset costs. This funding represents a significant legislative effort to preserve federal land assets, moving from a proposal to a finalized act of Congress awaiting executive signature.",
+   "simple_summary": "Congress has approved a plan to spend $3.6 billion to fix and maintain national parks over the next two years. The money will help repair trails, buildings, and other park facilities. A new fee for visitors from other countries will also be added to help pay for these improvements.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "One source specifically mentions the introduction of a new foreign tourist surcharge, while others focus primarily on the total funding amount."
+    }
+   ],
+   "scale": 3.5,
+   "permanence": 4.0,
+   "composite": 3.8,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NYT Climate",
+    "Roll Call",
+    "The Hill"
+   ],
+   "links": [
+    {
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html",
+     "title": "Congress Sends Trump a Bipartisan Public Lands Bill",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/policy/energy-environment/6289241-america-the-beautiful-nps-fws-national-parks-funding",
+     "title": "Congress sends bill boosting national parks funding to Trump’s desk",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Roll Call",
+     "url": "https://rollcall.com/2026/12/17/parks-and-lands-restoration-fund-renewal-clears-congress",
+     "title": "Parks and lands restoration fund renewal clears Congress",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/17/climate/america-beautiful-public-lands-bill.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T17:24:42+00:00",
+     "scale": 3.5,
+     "permanence": 4.0,
+     "composite": 3.8
+    }
+   ],
+   "event_date": "2026-12-17T17:24:42+00:00"
   },
   {
    "id": "cc882f1e1c8cf44f",
@@ -45944,6 +46603,84 @@
     }
    ],
    "event_date": "2026-12-17T22:22:42+00:00"
+  },
+  {
+   "id": "4807d2c27fdb7d6c",
+   "headline": "German Economy Minister Reassures Public on Winter Gas Supply Despite Low Storage Levels",
+   "consensus_summary": "German Economy Minister Katherina Reiche expressed confidence that Germany will maintain a sufficient gas supply through the winter despite unusually low storage levels. German gas storage facilities are currently filled to approximately 45 percent, compared to 64 percent at the same point last year. Reiche attributed elevated energy costs to high global demand and geopolitical disruptions affecting liquefied natural gas supplies, urging businesses to secure long-term procurement contracts to mitigate spot-market volatility while acknowledging government subsidies cannot absorb all market risks.",
+   "summary_long": "In an interview with German media, Economy Minister Katherina Reiche stated that Germany is prepared to manage its gas needs through the winter, even as national storage capacity sits at around 45 percent—significantly lower than the 64 percent recorded a year earlier. Reiche noted that while global LNG supply chains from key exporters like Qatar are gradually recovering from geopolitical conflicts, high international demand continues to drive up prices. To protect industrial competitiveness, the government has utilized relief measures such as electricity price compensation, but Reiche cautioned that state funds cannot entirely insulate consumers or businesses from world market fluctuations. Critics have accused the ministry of acting too late to mandate larger storage reserves, but Reiche defended her administration's rollout of targeted reserve options and noted that additional strategic gas buffer rules are being prepared for future winters.",
+   "simple_summary": "Germany's energy minister says the country has enough natural gas to get through the winter. Even though gas storage tanks are less full than last year and prices remain high, the government expects supplies to hold. The minister encouraged companies to sign long-term gas deals to avoid sudden price spikes.",
+   "sources_differ": null,
+   "scale": 4.5,
+   "permanence": 2.0,
+   "composite": 3.2,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "de"
+   ],
+   "translated_from": "de",
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Batteries & Storage",
+    "Fossil Fuels"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Die Welt",
+    "Frankfurter Allgemeine",
+    "Handelsblatt"
+   ],
+   "links": [
+    {
+     "source": "Frankfurter Allgemeine",
+     "url": "https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-reiche-zu-gasversorgung-werden-ueber-den-winter-kommen-faz-110093143.html",
+     "title": "Deutschland Liveblog: Reiche zu Gasversorgung: „Werden über den Winter kommen“",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Handelsblatt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/energieversorgung-reiche-zum-gas-werden-ueber-den-winter-kommen/100278819.html",
+     "title": "Energieversorgung: Reiche zum Gas: „Werden über den Winter kommen“",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Die Welt",
+     "url": "https://www.welt.de/wirtschaft/article6b24abe3c696b5361dcb32fb/energiepolitik-werden-ueber-den-winter-kommen-reiche-erwartet-ausreichende-gasversorgung.html",
+     "title": "„Werden über den Winter kommen“ – Reiche erwartet ausreichende Gasversorgung",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.handelsblatt.com/politik/deutschland/energieversorgung-reiche-zum-gas-werden-ueber-den-winter-kommen/100278819.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-18T03:30:06+00:00",
+     "scale": 4.5,
+     "permanence": 2.0,
+     "composite": 3.2
+    }
+   ],
+   "event_date": "2026-12-18T03:30:06+00:00"
   }
  ],
  "runs": [
@@ -45951,12 +46688,13 @@
   "2026-12-17T13:08:03.585216+00:00",
   "2026-12-17T18:18:54.917847+00:00",
   "2026-12-17T22:09:07.282504+00:00",
-  "2026-12-17T23:16:18.789744+00:00"
+  "2026-12-17T23:16:18.789744+00:00",
+  "2026-12-18T04:15:27.844205+00:00"
  ],
  "funnel": {
-  "items_read": 128866,
-  "events_scored": 338,
-  "above_bar": 38,
+  "items_read": 154621,
+  "events_scored": 347,
+  "above_bar": 35,
   "bar": 5.5
  }
 }
