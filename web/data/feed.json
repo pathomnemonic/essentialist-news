@@ -1,96 +1,7 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-19T03:18:42.755196+00:00",
+ "generated_at": "2026-12-19T04:16:43.682512+00:00",
  "events": [
-  {
-   "id": "01ccf7eb6dc3b7a0",
-   "headline": "United States Congress Passes Overhaul of Energy Permitting Laws",
-   "consensus_summary": "Both chambers of the United States Congress have approved the Bipartisan American Affordability and Jobs Act, a significant legislative overhaul aimed at expediting federal permits for major energy infrastructure. The bill speeds approval processes for high-voltage electricity transmission lines and clean energy projects, while simultaneously easing rules under cornerstone environmental statutes to benefit fossil-fuel pipelines, power plants, and data centers. Having cleared the Senate and House with bipartisan backing, the measure now awaits the signature of President Donald Trump.",
-   "summary_long": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act (BAAJA), clearing the final legislative hurdle before sending the measure to President Donald Trump for his expected signature. The legislation alters federal review procedures under foundational statutes such as the National Environmental Policy Act, the Clean Water Act, and the Endangered Species Act to accelerate infrastructure construction. Its core aim is breaking the long-standing logjam stalling high-voltage transmission lines critical for linking new wind, solar, and battery storage projects to the electric grid. However, the bill has divided environmental advocates and lawmakers because it also fast-tracks fossil-fuel power plants, pipelines, and data centers while curbing future administrative authority to freeze or revoke issued permits. While clean energy developers, trade unions, and the oil and gas sector supported the compromise, traditional conservation groups and tribal organizations opposed the rollback of environmental reviews and consultation protections.",
-   "simple_summary": "Lawmakers in the United States approved a new law to make building energy projects much faster. The law makes it easier to build large power lines for clean energy like wind and solar, but it also makes it easier to build oil and gas pipelines. The president must now sign the bill before it becomes law.",
-   "sources_differ": [
-    {
-     "type": "forecast",
-     "text": "Outlets highlight conflicting independent economic models predicting whether the law's fast-tracking of clean transmission lines will decrease overall carbon emissions or whether the accompanying fossil-fuel provisions will increase them."
-    }
-   ],
-   "scale": 6.5,
-   "permanence": 5.0,
-   "composite": 5.8,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Climate & Energy",
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 4,
-   "news_source_count": 3,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "North America"
-   ],
-   "subtopics": [
-    "Legislation"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Canary Media",
-    "Energy-Storage.News",
-    "PV Tech"
-   ],
-   "links": [
-    {
-     "source": "Canary Media",
-     "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
-     "title": "Major energy permitting reform bill clears Congress",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Energy-Storage.News",
-     "url": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off",
-     "title": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "PV Tech",
-     "url": "https://www.pv-tech.org/us-house-approves-baaja-permitting-reform-bill",
-     "title": "US House approves BAAJA permitting reform bill",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Canary Media",
-     "url": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
-     "title": "Transmission lines are the big winner of new permitting reform bill",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-01T23:20:00+00:00",
-     "scale": 6.5,
-     "permanence": 5.0,
-     "composite": 5.8
-    }
-   ],
-   "event_date": "2026-12-01T23:20:00+00:00"
-  },
   {
    "id": "52ebb165614c7e74",
    "headline": "US Congress Passes Five-Year Farm Bill with SNAP Cost-Shift Delay",
@@ -267,118 +178,6 @@
     }
    ],
    "event_date": "2026-12-18T15:48:14+00:00"
-  },
-  {
-   "id": "3d3497e97f0e9914",
-   "headline": "Argentina's trade surplus exceeds three billion dollars in November, driven by energy and agricultural exports",
-   "consensus_summary": "Argentina recorded a trade surplus of $3.259 billion in November, bringing the accumulated total for the year close to $30 billion, supported by year-on-year increases in exports led by crude oil and agricultural commodities.",
-   "summary_long": "Argentina registered a trade surplus of $3.259 billion in November, maintaining a strong positive balance despite a slight monthly decrease in exports following a record performance in October. Official data shows that exports rose 13.1% compared to the same month in the previous year, reaching approximately $9.202 billion, while imports stood at $5.943 billion. The expansion was primarily driven by shipments of fuels, energy, and agricultural goods such as crude oil, corn, and soy derivatives. With these figures, the accumulated trade surplus for the first eleven months of the year approaches $28 billion, on track to surpass the $30 billion threshold annually, while central bank reserves and purchases also marked multi-year highs.",
-   "simple_summary": "Argentina sold more goods to other countries than it bought in November, making over three billion dollars in profit. This brings the country's total trade earnings for the year close to thirty billion dollars, mostly thanks to sales of oil and farm products.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize the annual growth rate of exports, while others highlight the central bank's foreign reserve accumulation."
-    }
-   ],
-   "scale": 5.5,
-   "permanence": 5.5,
-   "composite": 5.5,
-   "pre_score": 5.2,
-   "score_flags": [
-    "plateau_reranked"
-   ],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Macroeconomics"
-   ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 6,
-   "news_source_count": 5,
-   "news_lineage_count": 6,
-   "analysis_sources": [],
-   "item_count": 6,
-   "languages": [
-    "es"
-   ],
-   "translated_from": "es",
-   "regions": [
-    "Latin America"
-   ],
-   "subtopics": [
-    "Trade"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "ABC Color",
-    "Clarín",
-    "Infobae",
-    "La Nación",
-    "Ámbito"
-   ],
-   "links": [
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/12/18/el-superavit-comercial-de-argentina-crece-el-285-interanual-en-noviembre",
-     "title": "El superávit comercial de Argentina crece el 28,5 % interanual en noviembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
-     "title": "El superávit comercial volvió a superar los u$s3.000 millones en noviembre, pese a caída mensual en las exportaciones",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "La Nación",
-     "url": "https://www.lanacion.com.ar/economia/el-saldo-comercial-en-lo-que-va-del-ano-se-acerca-a-los-us30000-millones-impulsado-por-las-nid18122026",
-     "title": "El saldo comercial en lo que va del año se acerca a los US$30.000 millones, impulsado por las exportaciones",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Clarín",
-     "url": "https://www.clarin.com/economia/pese-noviembre-volvieron-crecer-importaciones-superavit-comercial-afloja-alcanzo-us-3259-millones_0_iR12GuofzE.html",
-     "title": "Pese a que en noviembre volvieron a crecer las importaciones, el superávit comercial no afloja: alcanzó los US$ 3.259 millones",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/economia/2026/12/18/tras-un-nuevo-record-exportador-noviembre-cerro-con-un-superavit-comercial-de-3259-millones-de-dolares",
-     "title": "Tras un nuevo récord exportador, noviembre cerró con un superávit comercial de 3.259 millones de dólares",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/finanzas/las-compras-del-bcra-superaron-los-us17000-millones-el-ano-y-las-reservas-marcaron-otro-record-2019-n6357572",
-     "title": "Las compras del BCRA superaron los u$s17.000 millones en el año y las reservas marcaron otro récord desde 2019",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.ambito.com/economia/el-superavit-comercial-volvio-superar-los-us3000-millones-noviembre-pese-caida-mensual-las-exportaciones-n6357530",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-18T19:30:00+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    },
-    {
-     "at": "2026-12-18T21:56:13.691709+00:00",
-     "scale": 5.5,
-     "permanence": 5.5,
-     "composite": 5.5
-    }
-   ],
-   "event_date": "2026-12-18T19:30:00+00:00"
   },
   {
    "id": "fb12f1ef1b9680eb",
@@ -635,15 +434,15 @@
    "event_date": "2026-12-18T19:10:01+00:00"
   },
   {
-   "id": "d2e5ff37ddc2cd54",
-   "headline": "Global electricity grids face increasing strain from infrastructure and demand",
-   "consensus_summary": "Electricity grids in Nigeria and the United States are experiencing significant operational instability, driven by a combination of aging infrastructure and surging power demands from data centers. Nigeria has suffered multiple nationwide grid collapses in recent days, while the PJM Interconnection, which manages the power grid for the U.S. mid-Atlantic region, has warned that rapid growth in data center energy consumption may necessitate rolling blackouts to maintain system reliability.",
-   "summary_long": "Electricity grids in Nigeria and the United States are experiencing significant operational instability, driven by a combination of aging infrastructure and surging power demands from data centers. Nigeria has suffered multiple nationwide grid collapses in recent days, highlighting long-standing systemic failures in its power sector. Simultaneously, the PJM Interconnection, which manages the power grid for the U.S. mid-Atlantic region, has warned that rapid growth in data center energy consumption may necessitate rolling blackouts to maintain system reliability. While the causes differ—Nigeria's issues stem from chronic underinvestment and technical fragility, whereas the U.S. concerns are tied to the massive, concentrated energy requirements of AI and cloud computing infrastructure—both scenarios underscore the difficulty of modernizing power grids to meet contemporary demands. In Britain, similar concerns regarding grid dysfunction persist, though immediate blackouts are considered unlikely.",
-   "simple_summary": "Power grids in different parts of the world are struggling to keep up with demand. In Nigeria, the power system has failed multiple times recently. In the United States, the rapid growth of large computer centers is putting so much pressure on the power grid that officials are worried about potential blackouts next summer.",
+   "id": "a5908bbb484d1ce4",
+   "headline": "FDA grants approval for multi-cancer early detection blood test",
+   "consensus_summary": "The U.S. Food and Drug Administration has granted approval for the Galleri blood test, a diagnostic tool designed to screen for over 50 types of cancer simultaneously. While the test is already available in the U.S. market, this regulatory milestone marks a significant step toward broader clinical integration, though medical experts remain divided on its current efficacy and ability to improve patient survival rates.",
+   "summary_long": "The FDA has officially cleared the Galleri multi-cancer early detection test, which utilizes genomic sequencing to identify signals associated with more than 50 different types of cancer from a single blood draw. The test is intended to serve as a supplement to existing, standard-of-care screening methods rather than a replacement. Despite the regulatory approval, the medical community is cautious; many oncologists point out that the test has not yet been definitively proven to reduce cancer mortality rates in large-scale clinical trials. Furthermore, the test has a high rate of false negatives, missing approximately two-thirds of cancers in some studies, which raises concerns about potential over-diagnosis or a false sense of security for patients. The approval is expected to influence global diagnostic standards, though its practical utility in clinical settings remains a subject of ongoing debate.",
+   "simple_summary": "The U.S. government has approved a new blood test that can look for signs of over 50 different types of cancer at once. Doctors say this is a new tool to help find cancer early, but it is not perfect and can sometimes miss the disease. Experts are still studying whether this test will actually help people live longer.",
    "sources_differ": [
     {
-     "type": "forecast",
-     "text": "Sources differ on the likelihood of blackouts, with British reports suggesting they are unlikely while U.S. reports warn of potential rolling outages."
+     "type": "interpretation",
+     "text": "Outlets differ on whether the approval represents a significant medical breakthrough or a premature endorsement of a test with unproven clinical benefits."
     }
    ],
    "scale": 5.0,
@@ -654,8 +453,8 @@
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Climate & Energy",
-    "AI & Technology"
+    "Science & Medicine",
+    "Policy & Law"
    ],
    "source_count": 4,
    "outlet_count": 4,
@@ -668,60 +467,142 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "Africa",
-    "North America"
+   "regions": [],
+   "subtopics": [
+    "Medicine"
    ],
-   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "BBC Africa",
-    "The Economist Britain",
-    "The Hill",
-    "The Register"
+    "Deutsche Welle",
+    "NYT Science",
+    "Reason",
+    "The Indian Express"
    ],
    "links": [
     {
-     "source": "The Economist Britain",
-     "url": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter",
-     "title": "Will there be blackouts in Britain this winter?",
+     "source": "NYT Science",
+     "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+     "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "BBC Africa",
-     "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-     "title": "Nigeria hit by two nationwide blackouts in as many days after power grid collapses",
+     "source": "The Indian Express",
+     "url": "https://indianexpress.com/article/upsc-current-affairs/upsc-essentials/one-blood-test-multiple-cancers-galleri-what-it-could-mean-india-11010949",
+     "title": "Knowledge Nugget | Galleri: How does one blood test detect multiple cancers, and what could it mean for India?",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "The Register",
-     "url": "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437",
-     "title": "US power grid operator warns of rolling blackouts next summer due to datacenter electricity demand",
-     "tier": 3,
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/fda-clears-cancer-blood-test-but-does-it-save-lives/a-80255380?maca=en-rss-en-all-1573-rdf",
+     "title": "FDA clears cancer blood test, but does it save lives?",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "The Hill",
-     "url": "https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland",
-     "title": "Rolling blackouts possible across DC region next summer as data center demand grows",
+     "source": "Reason",
+     "url": "https://reason.com/2026/12/17/the-fda-just-approved-a-blood-test-that-can-detect-more-than-50-cancers",
+     "title": "The FDA Just Approved a Blood Test That Can Detect More Than 50 Cancers",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.economist.com/britain/2026/12/17/will-there-be-blackouts-in-britain-this-winter",
+   "primary_link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T15:02:40+00:00",
+     "at": "2026-12-16T19:53:37+00:00",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
     }
    ],
-   "event_date": "2026-12-17T15:02:40+00:00"
+   "event_date": "2026-12-16T19:53:37+00:00"
+  },
+  {
+   "id": "91897a9324cc5451",
+   "headline": "Political and market tensions rise following Jensen Huang's return to leadership",
+   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition has highlighted a growing divide between the tech industry's approach to corporate governance and the regulatory expectations of federal policymakers, while simultaneously failing to fully alleviate investor anxiety regarding the sustainability of the current artificial intelligence market boom.",
+   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has underscored the deep polarization surrounding the company's influence on the global economy. While Wall Street and Silicon Valley leaders have largely welcomed the move as a stabilizing force for the AI sector, the transition has faced vocal opposition from Republican legislators who are increasingly critical of the company's market dominance and its perceived lack of accountability. This friction reflects a broader tension between the tech industry's culture of impunity and the rising political appetite for stricter oversight of foundational AI infrastructure. Despite the leadership change, market analysts remain divided on whether this move will successfully mitigate the volatility currently plaguing the AI-driven tech sector.",
+   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. While investors are happy, some politicians are worried about how much power the company has. This shows a growing disagreement between tech leaders and the government over how to run big businesses.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether Huang's return is a stabilizing move for the market or a catalyst for further political and economic instability."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Artificial Intelligence",
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Economist Business",
+    "The Economist Leaders",
+    "The Economist United States"
+   ],
+   "links": [
+    {
+     "source": "The Economist United States",
+     "url": "https://www.economist.com/united-states/2026/11/24/republican-lawmakers-are-in-revolt-over-jensen-huangs-return",
+     "title": "Republican lawmakers are in revolt over Jensen Huang’s return",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Business",
+     "url": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+     "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Leaders",
+     "url": "https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
+     "title": "Jensen Huang and the age of impunity",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.economist.com/united-states/2026/11/24/republican-lawmakers-are-in-revolt-over-jensen-huangs-return",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-11-24T12:37:32+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-11-24T12:37:32+00:00"
   },
   {
    "id": "a3b0695e11dad7fd",
@@ -928,6 +809,179 @@
    "event_date": "2026-12-17T05:53:00+00:00"
   },
   {
+   "id": "3726789d5490cc4d",
+   "headline": "UN Climate Loss and Damage Fund Approves Initial $84 Million in Grants to Five Nations",
+   "consensus_summary": "The United Nations Fund for Responding to Loss and Damage has approved its first package of financial support, allocating roughly $84 million to five vulnerable nations. Chosen from 119 applicants, Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu will receive grants ranging from $6.4 million to $20 million to address destruction from climate-driven disasters such as hurricanes, floods, and desertification. The move marks the operational debut of the fund established at global climate negotiations in 2022, though developing countries and advocacy groups continue to note that the total capital available—around $350 million against more than $3 billion in formal requests—remains far below the scale of global climate impacts.",
+   "summary_long": "The United Nations Fund for Responding to Loss and Damage has issued its inaugural round of grants, directing nearly $84 million toward recovery and mitigation projects across five developing nations: Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu. Armenia was allocated $6.4 million following major flooding, while Jamaica was awarded $20 million in the wake of Hurricane Melissa. Somalia, Ivory Coast, and Vanuatu received allocations between $18.2 million and $20 million to support both national and community-level initiatives against worsening droughts, sea-level rise, and storm damage. An additional $22 million has been earmarked for flood recovery in Nepal, pending a formal proposal from its government. Established during international climate talks in 2022 to compensate poorer countries facing irreversible climate fallout, the fund has faced sustained criticism over its slow deployment and acute capital constraints. While the board described the awards as a critical operational turning point, climate advocacy groups emphasize that the fund's total resources of roughly $350 million are vastly outmatched by the more than $3 billion requested by over 180 applicants. The next round of grant approvals is not scheduled until March 2027.",
+   "simple_summary": "A United Nations fund has sent money to help poorer countries recover from severe storms, floods, and droughts for the first time. Five countries—Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu—will share about $84 million. While officials called this an important start, many people say the fund still does not have nearly enough money to fix the massive damages caused by climate change.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Inside Climate News emphasizes the historic milestone of wealthy nations finally providing direct compensation, whereas the BBC focuses on operational delays, bureaucratic hurdles, and the deep shortfall between total funding and damage requests."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 5.0,
+   "composite": 4.5,
+   "pre_score": 4.8,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Africa"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC",
+    "BBC Science",
+    "Inside Climate News"
+   ],
+   "links": [
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations",
+     "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Inside Climate News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2VQMkhuU0xrX25ITmdQcTRxZ1RyY19SdDNmbWdQeW1lTkVGQXgzRTdQNGVYZlRhbC1PV2lYcEY0YjdZd3E5QXppazZBQ2ZJQ2l6LTBWcmEtY3dybEkzNXRfbmtZWVpvbDVkUlpxRHg4RzZtUTJHalhxTjVpY0xCc204eWRfZTVGd3N2dW4zaDBPbWhpdy1tQkI3MWo2T0huNVB5M0ZKSUh0NzlMX1E?oc=5",
+     "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NFk1YWhTb082T0FlRWd0OWwtOE85OFRETm80X18ya0w3Uzk0NXA0SzZrMktObG8yaC1iLXRIWUMzN056bGVjQUV2VkZ0dWxpemxzQXZ5cTdldzQ?oc=5",
+     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T16:38:34+00:00",
+     "scale": 4.0,
+     "permanence": 5.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-17T16:38:34+00:00"
+  },
+  {
+   "id": "aafa1ec7c84c647c",
+   "headline": "FDA approves Novo Nordisk's Glemway for obesity treatment",
+   "consensus_summary": "The U.S. Food and Drug Administration has granted approval to Glemway, a new injectable obesity medication from Novo Nordisk that combines semaglutide with the amylin-targeting drug cagrilintide. This marks the first time an obesity treatment has utilized the amylin hormone pathway, and the company plans to launch the product in early January with a pricing strategy intended to compete with existing market alternatives.",
+   "summary_long": "The U.S. Food and Drug Administration has approved Glemway, a combination therapy for obesity developed by Novo Nordisk. The drug, previously known as CagriSema, pairs the GLP-1 receptor agonist semaglutide—the active ingredient in Wegovy—with cagrilintide, which targets the amylin hormone. This approval represents the first time an obesity medication has incorporated an amylin-based mechanism. While clinical trials indicated that Glemway did not outperform Eli Lilly’s Zepbound in direct head-to-head comparisons, Novo Nordisk intends to position the drug competitively by utilizing a lower price point when it launches in January. The approval provides the company with a new tool to address the high demand for weight-loss treatments and potentially regain market share in the rapidly expanding obesity drug sector.",
+   "simple_summary": "The FDA has approved a new weight-loss medicine called Glemway. It is made by the company Novo Nordisk and uses a new method to help people lose weight. The company plans to start selling the drug in January at a lower price than some of its competitors.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the drug's clinical performance relative to competitors, while others focus primarily on the company's pricing strategy as its main competitive advantage."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BioPharma Dive",
+    "MedCity News",
+    "STAT News"
+   ],
+   "links": [
+    {
+     "source": "STAT News",
+     "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway",
+     "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "STAT News",
+     "url": "https://www.statnews.com/pharmalot/2026/12/18/novo-new-obesity-pill-approved-340b-program-changes",
+     "title": "STAT+: Pharmalittle: We’re reading about Novo’s new obesity pill, 340B program changes, and more",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "BioPharma Dive",
+     "url": "https://www.biopharmadive.com/news/fda-approve-novo-obesity-drug-glemway-cagrisema/886281",
+     "title": "Novo to undercut Lilly on price with new obesity drug",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "MedCity News",
+     "url": "https://medcitynews.com/2026/12/novo-nordisk-obesity-glemway-semaglutide-cagrilintide-cagrisema-glp-1-amylin-nvo",
+     "title": "Novo Gets FDA Nod for Obesity Combo Drug, But Its Most Competitive Feature Is Price",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T22:22:42+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-17T22:22:42+00:00"
+  },
+  {
    "id": "7b59969fb8dd194b",
    "headline": "U.S. housing market faces structural imbalance as supply outpaces population growth",
    "consensus_summary": "The United States housing market is experiencing a significant downturn characterized by a decline in new construction starts and a growing surplus of housing units relative to population growth. While the broader national economy has avoided a recession, the residential real estate sector is currently stagnant, with data indicating that housing stock expansion has significantly outpaced the increase in the number of residents over the past two years.",
@@ -1014,6 +1068,248 @@
     }
    ],
    "event_date": "2026-12-18T05:20:17+00:00"
+  },
+  {
+   "id": "22e6e0b562e8c502",
+   "headline": "New analysis forecasts catastrophic coral bleaching across major reef systems",
+   "consensus_summary": "A new predictive analysis from the Climate Risk Lab and Barcelona Supercomputing Center indicates that 77% of coral reefs in the Indian Ocean, the Great Barrier Reef, and the Coral Triangle face severe bleaching risks over the next six months. Researchers attribute this surge in heat stress primarily to human-caused climate change, noting that the ongoing El Niño event is exacerbating the damage. The study, which utilizes satellite observations and climate modeling, warns that bleaching levels in several regions could exceed 50% of total coral cover.",
+   "summary_long": "A new predictive analysis from the Climate Risk Lab and Barcelona Supercomputing Center indicates that 77% of coral reefs in the Indian Ocean, the Great Barrier Reef, and the Coral Triangle face severe bleaching risks over the next six months. Researchers attribute this surge in heat stress primarily to human-caused climate change, noting that the ongoing El Niño event is exacerbating the damage. The study, which utilizes satellite observations and climate modeling, warns that bleaching levels in several regions could exceed 50% of total coral cover. Coral bleaching occurs when heat stress forces corals to expel the algae they rely on for energy, leading to starvation. While the methodology for temperature forecasting has been peer-reviewed, the specific bleaching prediction model has not yet undergone the same process. Experts note that while the findings align with existing climate data, the reliance on a single model for attribution introduces some uncertainty compared to multi-model approaches.",
+   "simple_summary": "Scientists predict that most of the world's coral reefs will suffer from severe heat stress in the next six months. This heat causes corals to lose the algae they need to survive, which can lead to widespread death of reef ecosystems. The researchers say that human-driven climate change is the main reason for this dangerous warming.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "While the report emphasizes the severity of the forecast, some experts suggest caution regarding the model's uncertainty due to its reliance on a single simulation."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Carbon Brief",
+    "The Guardian Climate Crisis"
+   ],
+   "links": [
+    {
+     "source": "Carbon Brief",
+     "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+     "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian Climate Crisis",
+     "url": "https://www.theguardian.com/environment/2026/dec/17/great-barrier-reef-faces-severe-coral-bleaching-amid-fifth-global-heat-stress-event",
+     "title": "Great Barrier Reef faces severe coral bleaching amid fifth global heat stress event",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Carbon Brief",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZjhabXdLcGtNQ1VEM0Nua2FMaWhNYThEcDJxcTlWS3lmcGItM3FKQS1hYmVLNUI1RmR0Rml6dldPWGI0VjhhYngtcHZTVWZBRHJuaFYwVGxKTWFfdEJUaWZOVVBBT3k1Wl96ejJVM29TV3dmbFhZLUJVR2xSb3ZNQ3NHcnVyUzBzekVHdFhjMFc2ZXllMlBPZ1ZNMEZ0alhyUlc5bEVKcG4xc1JD?oc=5",
+     "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T23:01:00+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-16T23:01:00+00:00"
+  },
+  {
+   "id": "6bf41c31306bbc0f",
+   "headline": "Federal Reserve Adjusts Interest Rates on Bank Reserves and Credit Extensions",
+   "consensus_summary": "The Federal Reserve Board has finalized amendments to Regulation D and Regulation A, formally adjusting the interest rate paid on reserve balances (IORB) to 4.15 percent and increasing the primary credit rate for Federal Reserve Bank lending. These regulatory updates are accompanied by routine administrative enforcement actions, including the termination of a previous order against Peoples-Marion Bancorp and a new enforcement action involving a former employee of Heritage State Bank.",
+   "summary_long": "The Federal Reserve has officially updated its regulatory framework by amending Regulation D and Regulation A. These changes codify the interest rate paid on balances held at Federal Reserve Banks, setting the IORB at 4.15 percent, and implement an increase in the primary credit rate, which dictates the cost for banks to borrow directly from the Federal Reserve. Alongside these monetary policy adjustments, the Board issued two administrative enforcement updates: the conclusion of a long-standing enforcement action against Peoples-Marion Bancorp and The Peoples Bank, and the initiation of a new enforcement action against a former employee of Heritage State Bank. These actions represent the standard operational management of the U.S. banking system's liquidity and regulatory oversight.",
+   "simple_summary": "The Federal Reserve has updated the interest rates it pays to banks and charges them for loans. These changes help the central bank manage the country's money supply. Additionally, the Fed closed one legal case against a bank and started a new one against a former bank employee.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.9,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Central Banks"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Federal Register",
+    "Federal Reserve Press Releases"
+   ],
+   "links": [
+    {
+     "source": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
+     "title": "Regulation D: Reserve Requirements of Depository Institutions",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25721/regulation-a-extensions-of-credit-by-federal-reserve-banks",
+     "title": "Regulation A: Extensions of Credit by Federal Reserve Banks",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Federal Reserve Press Releases",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+     "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Federal Reserve Press Releases",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+     "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+     "tier": 1,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.federalregister.gov/documents/2026/12/17/2026-25722/regulation-d-reserve-requirements-of-depository-institutions",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T05:00:00+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-17T05:00:00+00:00"
+  },
+  {
+   "id": "a66ae9610b8862d2",
+   "headline": "He’s One of the Biggest Names in TV. His Shows Are a Hit With One Demographic in Particular. I Think I Know Why.",
+   "consensus_summary": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.",
+   "summary_long": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily. If you’ve seen any episodes of Tulsa King, or even caught a clip, the new Taylor Sheridan-produced spinoff Frisco King will feel confusingly familiar. Tulsa King wraps its fourth season on Friday, the same day Frisco King starts its first.",
+   "simple_summary": "Sign up for the Slatest to get the most insightful analysis, criticism, and advice out there, delivered to your inbox daily.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 5.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 5,
+   "news_source_count": 2,
+   "news_lineage_count": 5,
+   "analysis_sources": [],
+   "item_count": 5,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "9to5Mac",
+    "Slate"
+   ],
+   "links": [
+    {
+     "source": "Slate",
+     "url": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html?via=rss",
+     "title": "He’s One of the Biggest Names in TV. His Shows Are a Hit With One Demographic in Particular. I Think I Know Why.",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/18/apple-tv-hit-greyhound-sequel-release-date",
+     "title": "Apple TV’s hit film Greyhound is getting a sequel, release date announced",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales",
+     "title": "Apple TV changes release schedule next week for three big finales",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed",
+     "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year",
+     "title": "Apple TV has five hit shows named TV’s best of the year",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html?via=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T22:38:11+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-17T22:38:11+00:00"
   },
   {
    "id": "6a9e827f1e68b560",
@@ -1114,21 +1410,21 @@
    "event_date": "2026-12-16T11:01:00+00:00"
   },
   {
-   "id": "3726789d5490cc4d",
-   "headline": "UN Climate Loss and Damage Fund Approves Initial $84 Million in Grants to Five Nations",
-   "consensus_summary": "The United Nations Fund for Responding to Loss and Damage has approved its first package of financial support, allocating roughly $84 million to five vulnerable nations. Chosen from 119 applicants, Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu will receive grants ranging from $6.4 million to $20 million to address destruction from climate-driven disasters such as hurricanes, floods, and desertification. The move marks the operational debut of the fund established at global climate negotiations in 2022, though developing countries and advocacy groups continue to note that the total capital available—around $350 million against more than $3 billion in formal requests—remains far below the scale of global climate impacts.",
-   "summary_long": "The United Nations Fund for Responding to Loss and Damage has issued its inaugural round of grants, directing nearly $84 million toward recovery and mitigation projects across five developing nations: Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu. Armenia was allocated $6.4 million following major flooding, while Jamaica was awarded $20 million in the wake of Hurricane Melissa. Somalia, Ivory Coast, and Vanuatu received allocations between $18.2 million and $20 million to support both national and community-level initiatives against worsening droughts, sea-level rise, and storm damage. An additional $22 million has been earmarked for flood recovery in Nepal, pending a formal proposal from its government. Established during international climate talks in 2022 to compensate poorer countries facing irreversible climate fallout, the fund has faced sustained criticism over its slow deployment and acute capital constraints. While the board described the awards as a critical operational turning point, climate advocacy groups emphasize that the fund's total resources of roughly $350 million are vastly outmatched by the more than $3 billion requested by over 180 applicants. The next round of grant approvals is not scheduled until March 2027.",
-   "simple_summary": "A United Nations fund has sent money to help poorer countries recover from severe storms, floods, and droughts for the first time. Five countries—Armenia, Ivory Coast, Jamaica, Somalia, and Vanuatu—will share about $84 million. While officials called this an important start, many people say the fund still does not have nearly enough money to fix the massive damages caused by climate change.",
+   "id": "01ccf7eb6dc3b7a0",
+   "headline": "United States Congress Passes Overhaul of Energy Permitting Laws",
+   "consensus_summary": "Both chambers of the United States Congress have approved the Bipartisan American Affordability and Jobs Act, a significant legislative overhaul aimed at expediting federal permits for major energy infrastructure. The bill speeds approval processes for high-voltage electricity transmission lines and clean energy projects, while simultaneously easing rules under cornerstone environmental statutes to benefit fossil-fuel pipelines, power plants, and data centers. Having cleared the Senate and House with bipartisan backing, the measure now awaits the signature of President Donald Trump.",
+   "summary_long": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act (BAAJA), clearing the final legislative hurdle before sending the measure to President Donald Trump for his expected signature. The legislation alters federal review procedures under foundational statutes such as the National Environmental Policy Act, the Clean Water Act, and the Endangered Species Act to accelerate infrastructure construction. Its core aim is breaking the long-standing logjam stalling high-voltage transmission lines critical for linking new wind, solar, and battery storage projects to the electric grid. However, the bill has divided environmental advocates and lawmakers because it also fast-tracks fossil-fuel power plants, pipelines, and data centers while curbing future administrative authority to freeze or revoke issued permits. While clean energy developers, trade unions, and the oil and gas sector supported the compromise, traditional conservation groups and tribal organizations opposed the rollback of environmental reviews and consultation protections.",
+   "simple_summary": "Lawmakers in the United States approved a new law to make building energy projects much faster. The law makes it easier to build large power lines for clean energy like wind and solar, but it also makes it easier to build oil and gas pipelines. The president must now sign the bill before it becomes law.",
    "sources_differ": [
     {
-     "type": "framing",
-     "text": "Inside Climate News emphasizes the historic milestone of wealthy nations finally providing direct compensation, whereas the BBC focuses on operational delays, bureaucratic hurdles, and the deep shortfall between total funding and damage requests."
+     "type": "forecast",
+     "text": "Outlets highlight conflicting independent economic models predicting whether the law's fast-tracking of clean transmission lines will decrease overall carbon emissions or whether the accompanying fossil-fuel provisions will increase them."
     }
    ],
-   "scale": 4.0,
+   "scale": 6.5,
    "permanence": 5.0,
-   "composite": 4.5,
-   "pre_score": 4.8,
+   "composite": 5.8,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -1148,57 +1444,59 @@
    ],
    "translated_from": null,
    "regions": [
-    "Africa"
+    "North America"
    ],
-   "subtopics": [],
+   "subtopics": [
+    "Legislation"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "BBC",
-    "BBC Science",
-    "Inside Climate News"
+    "Canary Media",
+    "Energy-Storage.News",
+    "PV Tech"
    ],
    "links": [
     {
-     "source": "Inside Climate News",
-     "url": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations",
-     "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Science",
-     "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-     "title": "Five countries first to receive cash from UN loss and damage climate fund",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Inside Climate News",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2VQMkhuU0xrX25ITmdQcTRxZ1RyY19SdDNmbWdQeW1lTkVGQXgzRTdQNGVYZlRhbC1PV2lYcEY0YjdZd3E5QXppazZBQ2ZJQ2l6LTBWcmEtY3dybEkzNXRfbmtZWVpvbDVkUlpxRHg4RzZtUTJHalhxTjVpY0xCc204eWRfZTVGd3N2dW4zaDBPbWhpdy1tQkI3MWo2T0huNVB5M0ZKSUh0NzlMX1E?oc=5",
-     "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
+     "title": "Major energy permitting reform bill clears Congress",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NFk1YWhTb082T0FlRWd0OWwtOE85OFRETm80X18ya0w3Uzk0NXA0SzZrMktObG8yaC1iLXRIWUMzN056bGVjQUV2VkZ0dWxpemxzQXZ5cTdldzQ?oc=5",
-     "title": "Five countries first to receive cash from UN loss and damage climate fund",
+     "source": "Energy-Storage.News",
+     "url": "https://www.energy-storage.news/us-permitting-reform-bill-baaja-passes-house-awaits-trumps-sign-off",
+     "title": "US permitting reform bill BAAJA passes House, awaits Trump’s sign-off",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/us-house-approves-baaja-permitting-reform-bill",
+     "title": "US House approves BAAJA permitting reform bill",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
+     "title": "Transmission lines are the big winner of new permitting reform bill",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+   "primary_link": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T16:38:34+00:00",
-     "scale": 4.0,
+     "at": "2026-12-01T23:20:00+00:00",
+     "scale": 6.5,
      "permanence": 5.0,
-     "composite": 4.5
+     "composite": 5.8
     }
    ],
-   "event_date": "2026-12-17T16:38:34+00:00"
+   "event_date": "2026-12-01T23:20:00+00:00"
   },
   {
    "id": "844fc26f8e54cb0e",
@@ -1288,31 +1586,122 @@
    "event_date": "2026-12-18T17:50:53+00:00"
   },
   {
-   "id": "4c13e35609390230",
-   "headline": "Merck and Moderna report early efficacy for mRNA cancer vaccine in bladder cancer trial",
-   "consensus_summary": "Merck and Moderna have announced that their experimental mRNA cancer vaccine, intismeran autogene, demonstrated preliminary efficacy in a clinical trial for high-risk muscle-invasive bladder cancer. The vaccine, when administered in combination with Merck’s immunotherapy drug Keytruda, outperformed the use of Keytruda alone in a 210-patient study. Based on these interim results, the companies have decided to expand their clinical research program to investigate the vaccine's potential across a broader range of cancer types.",
-   "summary_long": "Merck and Moderna have announced that their experimental mRNA cancer vaccine, intismeran autogene, demonstrated preliminary efficacy in a clinical trial for high-risk muscle-invasive bladder cancer. The vaccine, when administered in combination with Merck’s immunotherapy drug Keytruda, outperformed the use of Keytruda alone in a 210-patient study. Based on these interim results, the companies have decided to expand their clinical research program to investigate the vaccine's potential across a broader range of cancer types. This development follows previous successful Phase 3 results for the same vaccine in treating melanoma. While the companies have not released detailed data from this specific bladder cancer study, the decision to expand the program indicates that the vaccine met pre-defined clinical thresholds for success. This approach represents a significant shift in oncology, moving toward personalized mRNA-based therapies designed to prime the immune system to recognize and attack specific tumor cells.",
-   "simple_summary": "Merck and Moderna have created a new type of vaccine that helps the body fight cancer. In a recent study, this vaccine helped patients with bladder cancer better than current treatments. Because the results were positive, the companies plan to test the vaccine on other types of cancer as well.",
+   "id": "c4c1110372975ebc",
+   "headline": "United States Enforces New Section 232 Tariffs and Import Price Floors on Solar Materials",
+   "consensus_summary": "The United States has enacted new Section 232 trade protections on solar imports, establishing the country's first price floors for imported polysilicon and precursor solar materials along with an additional 15% tariff in most cases. The measure aims to incentivize domestic photovoltaic manufacturing by raising the cost of imported solar components. Industry participants are adjusting project economics as the price floor and duties alter financial calculations across the American clean energy market.",
+   "summary_long": "A new trade regime under Section 232 of the U.S. Trade Expansion Act has officially taken effect, imposing mandatory price floors and tariffs on imported solar equipment entering the U.S. market. The policy places minimum import prices on polysilicon and derivative components while applying a standard 15% tariff on most solar products. Intended to shield U.S. solar manufacturers from lower-cost foreign competition and spark local factory investments, the move directly impacts developers relying on imported equipment. While domestic solar suppliers welcome the protection, project developers face higher upfront procurement costs, raising concerns over near-term deployment rates for commercial and utility-scale solar projects.",
+   "simple_summary": "The United States government has started charging new taxes on solar panels and materials brought in from foreign countries. It also set a minimum price that foreign solar products can be sold for in America. This is designed to help companies build solar panels inside the United States, though it makes buying solar equipment more expensive for U.S. energy companies in the short term.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "While most outlets focus on the clinical implications, BioPharma Dive emphasizes the market reaction and the resulting increase in the companies' stock prices."
+     "text": "PV Tech emphasizes the long-term goal of building domestic manufacturing capacity, while Canary Media focuses on the immediate economic strain and price increases facing U.S. solar developers."
     }
    ],
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0,
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2,
+   "pre_score": 4.6,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Canary Media",
+    "PV Tech"
+   ],
+   "links": [
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
+     "title": "Section 232 explained: Is the US solar sector ready?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/section-232-boost-pv-manufacturing-usa",
+     "title": "Section 232 explained: Will it boost US PV manufacturing?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/us-section-232-solar-explainer",
+     "title": "US solar sector braces for sweeping Section 232 tariffs",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Canary Media",
+     "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+     "title": "How America’s solar industry is reacting as big new tariffs set in",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.pv-tech.org/section-232-explained-is-the-us-solar-sector-ready",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-02T10:37:54+00:00",
+     "scale": 5.5,
+     "permanence": 5.0,
+     "composite": 5.2
+    }
+   ],
+   "event_date": "2026-12-02T10:37:54+00:00"
+  },
+  {
+   "id": "3024be53fb18c6e9",
+   "headline": "BP exits North Sea oil and gas operations in $3.6 billion divestment",
+   "consensus_summary": "BP has reached an agreement to sell its remaining North Sea oil and gas assets to Serica Energy for $3.6 billion, marking the end of the company's six-decade presence in the region. The transaction, which is expected to close by the end of next year, aligns with a broader corporate strategy to streamline operations and refocus the company's portfolio.",
+   "summary_long": "BP has finalized a $3.6 billion deal to divest its North Sea oil and gas assets to Serica Energy, concluding over 60 years of operations in the basin. This move is part of a wider strategic overhaul led by CEO Meg O'Neill, aimed at restoring investor confidence and narrowing the company's operational focus. While BP is exiting the region, the infrastructure and production capacity remain intact, with smaller operators like Serica stepping in to manage the remaining reserves. The transition highlights a shift in the North Sea energy landscape, where major international oil companies are increasingly offloading mature assets to smaller, specialized firms as they pivot toward different global energy priorities.",
+   "simple_summary": "BP is selling its oil and gas business in the North Sea to another company called Serica Energy for $3.6 billion. This means BP will stop working in these waters after 60 years. Smaller companies will now take over the work of getting oil and gas from the area.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on whether this exit signals a decline in the North Sea's viability or simply a shift toward more specialized, smaller-scale operators."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 5.0,
+   "composite": 4.5,
    "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Science & Medicine"
+    "Climate & Energy",
+    "Macroeconomics"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
+   "source_count": 2,
+   "outlet_count": 2,
    "lineage_count": 4,
-   "news_source_count": 4,
+   "news_source_count": 2,
    "news_lineage_count": 4,
    "analysis_sources": [],
    "item_count": 4,
@@ -1322,57 +1711,132 @@
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Medicine"
+    "Fossil Fuels"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "BioPharma Dive",
-    "NYT Science",
-    "STAT Health",
-    "STAT News"
+    "FT Energy",
+    "The Guardian Energy Industry"
    ],
    "links": [
     {
-     "source": "STAT Health",
-     "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna",
-     "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+     "source": "FT Energy",
+     "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+     "title": "North Sea oil is now in the hands of the B-team",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "NYT Science",
-     "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
-     "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+     "source": "The Guardian Energy Industry",
+     "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+     "title": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "STAT News",
-     "url": "https://www.statnews.com/pharmalot/2026/12/17/mrna-cancer-vaccine-bladder-results-betting-on-clinical-trials",
-     "title": "STAT+: Pharmalittle: We’re reading about mRNA cancer vaccine results, betting on clinical trials, and more",
+     "source": "The Guardian Energy Industry",
+     "url": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy",
+     "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "BioPharma Dive",
-     "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154",
-     "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+     "source": "FT Energy",
+     "url": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
+     "title": "BP to shrink oil output in chief Meg O’Neill’s strategy overhaul",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T14:45:07+00:00",
+     "scale": 4.0,
+     "permanence": 5.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-14T14:45:07+00:00"
+  },
+  {
+   "id": "2d6029cfa9150868",
+   "headline": "Federal prosecutors charge five in scheme to sell fraudulent security clearances",
+   "consensus_summary": "Five individuals have been charged by the U.S. Department of Justice for operating a fraudulent scheme that sold over 1,000 security clearances to unauthorized individuals. The defendants allegedly provided fake sponsorships for secret and top-secret access, allowing individuals to bypass standard federal vetting processes. Prosecutors identified this as a significant security breach, noting that approximately 240 of the individuals who purchased these clearances were actively using them to access sensitive government information at the time of the arrests.",
+   "summary_long": "Five individuals have been charged by the U.S. Department of Justice for operating a fraudulent scheme that sold over 1,000 security clearances to unauthorized individuals. The defendants allegedly provided fake sponsorships for secret and top-secret access, allowing individuals to bypass standard federal vetting processes. Prosecutors identified this as a significant security breach, noting that approximately 240 of the individuals who purchased these clearances were actively using them to access sensitive government information at the time of the arrests. The scheme exploited the government's reliance on third-party contractors to verify and sponsor clearance applications, effectively creating a black market for access to classified data. While the investigation is ongoing, the breach highlights systemic vulnerabilities in the federal background check and sponsorship infrastructure. The government is now working to identify and revoke the clearances of those who obtained them through this illicit network.",
+   "simple_summary": "Five people were arrested for selling fake government security passes to over 1,000 people. These passes allowed people to see secret government information without going through the proper background checks. The government is now working to find these people and take away their access.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Sources vary on the total number of clearances sold, with reports citing figures ranging from over 1,000 to approximately 240 active users."
+    }
+   ],
+   "scale": 4.5,
+   "permanence": 4.0,
+   "composite": 4.2,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NYT U.S.",
+    "The Hill",
+    "Washington Post Politics"
+   ],
+   "links": [
+    {
+     "source": "NYT U.S.",
+     "url": "https://www.nytimes.com/2026/12/18/us/security-clearances-scheme-doj-charges.html",
+     "title": "Navy Employees Are Charged With Selling Top-Secret Security Clearances",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Washington Post Politics",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges",
+     "title": "Massive pay-to-play scheme sold access to U.S. government secrets, feds allege",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6289106-five-charged-security-clearance-scheme",
+     "title": "5 charged in scheme to sell access to US national security clearances",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna",
+   "primary_link": "https://www.washingtonpost.com/national-security/2026/12/17/massive-scheme-sold-access-us-government-secrets-justice-dept-alleges",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T11:45:00+00:00",
-     "scale": 5.0,
-     "permanence": 3.0,
-     "composite": 4.0
+     "at": "2026-12-17T21:01:07+00:00",
+     "scale": 4.5,
+     "permanence": 4.0,
+     "composite": 4.2
     }
    ],
-   "event_date": "2026-12-17T11:45:00+00:00"
+   "event_date": "2026-12-17T21:01:07+00:00"
   },
   {
    "id": "04db4e95b6f97e70",
@@ -1825,27 +2289,185 @@
    "event_date": "2026-12-17T06:26:43+00:00"
   },
   {
-   "id": "6b3828b2c4132dfd",
-   "headline": "Texas renewable energy projects projected to generate $75 billion in long-term economic impact",
-   "consensus_summary": "New data from the Advanced Power Alliance indicates that utility-scale solar, wind, and battery storage projects in Texas are set to contribute $32 billion in tax revenue and $43 billion in payments to landowners over the lifetime of these installations. This economic projection coincides with continued capital investment in the sector, exemplified by Apex Clean Energy securing $692 million in financing for new solar and battery storage infrastructure in Texas and Michigan.",
-   "summary_long": "Utility-scale renewable energy and storage projects in Texas are projected to deliver a combined $75 billion in economic benefits over their operational lifespans, according to a report from the Advanced Power Alliance. This total includes $32 billion in tax revenue for local jurisdictions and $43 billion in direct payments to landowners hosting the infrastructure. The report highlights the growing scale of the renewable sector in the state, which remains a leader in energy production. Simultaneously, the industry continues to attract significant capital, as evidenced by Apex Clean Energy's recent closure of $692 million in financing for projects in Texas and Michigan. These developments reflect a broader trend of institutional investment in energy transition infrastructure, which provides long-term fiscal stability for rural communities and landowners while expanding the regional power grid's capacity.",
-   "simple_summary": "New reports show that wind, solar, and battery projects in Texas will bring $75 billion to the state over time. This money will go to local taxes and to the people who own the land where the projects are built. Companies are also continuing to invest hundreds of millions of dollars to build more of these energy projects.",
+   "id": "35ac3d1558ce2f92",
+   "headline": "U.S. and China signal extension of trade truce",
+   "consensus_summary": "The United States and China have indicated an intent to extend their current trade truce beyond the previously established January 10 deadline. Following a meeting between President Donald Trump and President Xi Jinping, both nations have signaled a willingness to continue negotiations rather than escalate tariff measures, though specific details regarding the duration or terms of this extension remain undisclosed.",
+   "summary_long": "The United States and China have signaled a mutual intent to extend their ongoing trade truce, moving the deadline beyond January 10. This development follows a meeting between President Donald Trump and President Xi Jinping, where trade relations were a primary topic of discussion. While both governments have confirmed the intent to continue dialogue, neither side has released formal documentation or specific terms regarding the length of the extension or the conditions required to maintain the pause in tariff escalations. This move serves to temporarily stabilize the economic relationship between the world's two largest economies, providing a window for further negotiation rather than an immediate return to trade hostilities.",
+   "simple_summary": "The United States and China have agreed to keep their current trade deal in place for a longer time. They are talking to each other to avoid new taxes on goods. This helps keep the global economy stable for now.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize the total economic contribution to the state, while others focus on the specific financing of individual corporate projects."
+     "text": "The FT emphasizes the extension as a signal of intent, while The Hindu focuses on the specific diplomatic confirmation from the Chinese Ministry."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 4.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia",
+    "North America"
+   ],
+   "subtopics": [
+    "Trade"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Atlantic Council",
+    "FT Global Economy",
+    "The Hindu (International)"
+   ],
+   "links": [
+    {
+     "source": "FT Global Economy",
+     "url": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+     "title": "China signals extension of US trade war truce",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hindu (International)",
+     "url": "https://www.thehindu.com/news/international/china-us-will-work-to-extend-trade-truce-chinese-ministry/article71826772.ece",
+     "title": "China, U.S. will work to extend trade truce: Chinese Ministry",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/insight-impact/in-the-news/chhangani-interviewed-on-voice-of-america-chinese-on-chinas-negotiating-space-in-the-us-china-trade-truce",
+     "title": "Chhangani interviewed on Voice of America Chinese on China’s negotiating space in the US-China trade truce",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T10:04:44+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-17T10:04:44+00:00"
+  },
+  {
+   "id": "ca713cd6640d7cb0",
+   "headline": "BYD's Denza Z Supercar Sets New Production EV Lap Record at Nürburgring",
+   "consensus_summary": "Chinese automaker BYD achieved a new lap record for production electric vehicles at Germany's Nürburgring Nordschleife track with its Denza Z Racing supercar. Driven by Frank Stippler, the vehicle completed the circuit in 6 minutes and 50.964 seconds, surpassing the previous record held by the Porsche Taycan Turbo GT by 4.6 seconds. The track authority confirmed the official lap time, which marks the fourth time the production EV record has changed hands in 18 months.",
+   "summary_long": "BYD's track-focused Denza Z Racing has reclaimed the production electric vehicle lap record at the Nürburgring Nordschleife with a confirmed time of 6:50.964. Driven by veteran racer Frank Stippler, the 1,582-horsepower tri-motor vehicle topped 209 mph on the main straight and beat the previous record holder, a Porsche Taycan Turbo GT equipped with a performance kit, by 4.6 seconds. According to BYD, the record-setting car was unmodified from its production specification aside from a safety roll cage and street-legal track tires. The achievement underscores the rapid pace of technological competition among high-performance EV manufacturers, as the track's production EV record has been lowered by 14 seconds over the past year and a half through alternating records set by Xiaomi, BYD, and Porsche.",
+   "simple_summary": "A high-performance electric car made by Chinese company BYD set a new speed record for electric road cars on a famous German race track. The car beat the old record held by Porsche by more than four seconds. Electric car makers have been breaking this track record repeatedly as their technology improves.",
+   "sources_differ": null,
+   "scale": 1.5,
+   "permanence": 2.0,
+   "composite": 1.8,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Electrek",
+    "InsideEVs",
+    "heise online"
+   ],
+   "links": [
+    {
+     "source": "heise online",
+     "url": "https://www.heise.de/news/BYD-Elektro-Sportwagen-Denza-Z-knackt-Elektroauto-Rekord-auf-der-Nordschleife-11565464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "„Grüne Hölle“: BYDs elektrischer Denza Z schubst Porsche vom Nürburgring-Thron",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche",
+     "title": "BYD takes Nürburgring production EV record back from Porsche in 6:50",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819329/denza-byd-nurburgring-lap-record",
+     "title": "Porsche Couldn’t Hold Off China At The Nurburgring For Long",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://electrek.co/2026/12/17/byd-denza-z-nurburgring-production-ev-record-porsche",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T14:09:34+00:00",
+     "scale": 1.5,
+     "permanence": 2.0,
+     "composite": 1.8
+    }
+   ],
+   "event_date": "2026-12-17T14:09:34+00:00"
+  },
+  {
+   "id": "4b7730643a7f0b9e",
+   "headline": "HHS restricts 340B drug discount eligibility for STD and tuberculosis clinics",
+   "consensus_summary": "The U.S. Department of Health and Human Services (HHS) has issued an interpretive rule narrowing the eligibility criteria for the 340B drug pricing program as it applies to sexually transmitted disease (STD) and tuberculosis (TB) clinics. By reinterpreting the Public Health Service Act, the agency is ending a long-standing policy that permitted these clinics to access discounted medications if they received free supplies, a practice officials claim has been subject to misuse.",
+   "summary_long": "The U.S. Department of Health and Human Services (HHS) has finalized an interpretive rule that restricts which STD and TB clinics can participate in the 340B drug discount program. This program, established in 1992, allows certain safety-net providers to purchase outpatient drugs at significantly reduced prices. For over a decade, clinics that received free supplies were permitted to qualify for these discounts; however, the new guidance effectively closes this pathway. Federal officials stated the change is necessary to address the misuse of the program. This shift impacts the operational budgets of clinics that rely on the 340B program to subsidize care for vulnerable populations, though the immediate financial impact will depend on the specific funding structures of individual clinics.",
+   "simple_summary": "The U.S. government is changing the rules for a program that helps clinics buy medicine at lower prices. Some clinics that treat sexually transmitted diseases and tuberculosis will no longer be able to get these discounts. Officials say this change is needed to stop the program from being used incorrectly.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "STAT News frames the change as a restrictive action by the Trump administration, while the Federal Register presents it as a technical interpretation of existing statutory language."
     }
    ],
    "scale": 4.0,
    "permanence": 4.0,
    "composite": 4.0,
-   "pre_score": 4.2,
+   "pre_score": 4.3,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Climate & Energy",
-    "Macroeconomics"
+    "Policy & Law",
+    "Science & Medicine"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -1860,50 +2482,203 @@
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Batteries & Storage",
-    "Renewables"
+    "Medicine",
+    "Public Health",
+    "Regulation"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "CleanTechnica",
-    "PV Tech",
-    "Power Technology"
+    "Federal Register",
+    "Healthcare Dive",
+    "STAT News"
    ],
    "links": [
     {
-     "source": "PV Tech",
-     "url": "https://www.pv-tech.org/texas-renewable-energy-projects-to-generate-over-us32-billion-in-lifetime-tax-revenue",
-     "title": "Texas renewable energy projects to generate over US$32 billion in lifetime tax revenue",
-     "tier": 3,
+     "source": "Federal Register",
+     "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25841/340b-drug-pricing-program-interpretation-of-section-340ba4k-of-the-public-health-service-act",
+     "title": "340B Drug Pricing Program: Interpretation of Section 340B(a)(4)(K) of the Public Health Service Act Regarding Certain Sexually Transmitted Disease and Tuberculosis Clinics; Request for Comments",
+     "tier": 1,
      "kind": "news"
     },
     {
-     "source": "CleanTechnica",
-     "url": "https://cleantechnica.com/2026/12/17/new-report-clean-energy-projects-will-provide-75-billion-to-the-texas-economy",
-     "title": "New Report: Clean Energy Projects Will Provide $75 Billion to the Texas Economy",
-     "tier": 3,
+     "source": "STAT News",
+     "url": "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb",
+     "title": "STAT+: Trump administration will restrict 340B eligibility for clinics serving people with STDs and tuberculosis",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Power Technology",
-     "url": "https://www.power-technology.com/news/apex-clean-energy-secures-692m",
-     "title": "Apex Clean Energy secures $692m for Texas and Michigan projects",
+     "source": "Healthcare Dive",
+     "url": "https://www.healthcaredive.com/news/hhs-reins-in-340b-discounts-for-std-tb-clinics/886323",
+     "title": "HHS reins in 340B discounts for STD, tuberculosis clinics",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.pv-tech.org/texas-renewable-energy-projects-to-generate-over-us32-billion-in-lifetime-tax-revenue",
+   "primary_link": "https://www.federalregister.gov/documents/2026/12/18/2026-25841/340b-drug-pricing-program-interpretation-of-section-340ba4k-of-the-public-health-service-act",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T12:56:04+00:00",
+     "at": "2026-12-17T21:53:42+00:00",
      "scale": 4.0,
      "permanence": 4.0,
      "composite": 4.0
     }
    ],
-   "event_date": "2026-12-17T12:56:04+00:00"
+   "event_date": "2026-12-17T21:53:42+00:00"
+  },
+  {
+   "id": "f34c4704f97a257f",
+   "headline": "European Parliament adopts position on revised vehicle CO2 emission standards",
+   "consensus_summary": "The European Parliament has formally adopted its negotiating position regarding updated CO2 emission targets for new cars and vans, as well as new mandates for corporate vehicle fleets. This legislative step establishes the Parliament's stance ahead of upcoming negotiations with EU member state governments. The adopted position includes compromises that have drawn criticism from environmental advocacy groups, who argue the revised standards are weaker than previous proposals and may delay the transition to affordable electric vehicles by allowing certain combustion-engine vehicles to be classified under cleaner categories.",
+   "summary_long": "The European Parliament has finalized its internal position on a legislative package aimed at accelerating the adoption of zero- and low-emission vehicles, specifically targeting corporate fleets and setting broader CO2 emission standards for new light-duty vehicles. This move serves as the Parliament's opening bid for trilogue negotiations with the Council of the European Union, where the final legal text will be hammered out. While the policy is intended to push the automotive industry toward decarbonization, the adopted version has been characterized by industry observers and environmental groups as a dilution of earlier, more stringent climate goals. Critics, including Transport & Environment, contend that the inclusion of loopholes—such as counting specific combustion-engine vehicles as zero-emission—will slow the market penetration of electric vehicles and hinder the affordability of green transport options for consumers. The legislation remains in the proposal and negotiation phase, meaning the final impact on the European automotive market depends on the outcome of the forthcoming inter-institutional talks.",
+   "simple_summary": "The European Parliament has voted on new rules for car emissions and corporate vehicle fleets. These rules are meant to encourage the use of cleaner, electric cars across Europe. However, some groups are worried that the new plan is too weak and might keep gas-powered cars on the road for longer than expected.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The European Parliament press releases emphasize the legislative progress and incentives for clean vehicles, while CleanTechnica focuses on the weakening of standards and the potential negative impact on electric vehicle adoption."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "European Parliament Press"
+   ],
+   "links": [
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328",
+     "title": "Press release - Revised CO2 emission targets and more incentives for cleaner cars",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329",
+     "title": "Press release - Corporate cars and vans: increasing the share of clean vehicles",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/15/european-parliament-backs-weaker-car-co2-rules-making-consumers-wait-longer-for-more-affordable-electric-cars",
+     "title": "European Parliament Backs Weaker Car CO2 Rules, Making Consumers Wait Longer For More Affordable Electric Cars",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-15T12:33:24+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-15T12:33:24+00:00"
+  },
+  {
+   "id": "7a27eb1041819894",
+   "headline": "Nissan kills $30,000 LEAF in the US, raising starting price by $5,200",
+   "consensus_summary": "The Nissan LEAF’s starting price in the US is jumping by $5,200 for 2027.",
+   "summary_long": "The Nissan LEAF’s starting price in the US is jumping by $5,200 for 2027. Nissan announced the new pricing today, and the LEAF now starts at $35,190, up from $29,990. That’s because the S+, the entry-level version, is gone.",
+   "simple_summary": "The Nissan LEAF’s starting price in the US is jumping by $5,200 for 2027.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Electrek",
+    "InsideEVs"
+   ],
+   "links": [
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed",
+     "title": "Nissan kills $30,000 LEAF in the US, raising starting price by $5,200",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819252/nissan-leaf-ev-cheapest-model-dead",
+     "title": "Nissan Leaf Base Model Canceled: Another Affordable EV Bites The Dust",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/17/30000-ev-offers-most-value",
+     "title": "Which $30,000 EV offers the most value?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://electrek.co/2026/12/17/nissan-leaf-2027-us-price-30000-model-killed",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T16:10:58+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-17T16:10:58+00:00"
   },
   {
    "id": "606ddfb698a4d6f8",
@@ -1982,6 +2757,91 @@
     }
    ],
    "event_date": "2026-12-16T16:14:20+00:00"
+  },
+  {
+   "id": "915126e86b0c0e1f",
+   "headline": "Tesla applies for California driverless testing permit as robotaxi competition intensifies",
+   "consensus_summary": "Tesla has applied for a driverless testing permit in California, seeking regulatory approval to test autonomous vehicles on public roads without human safety drivers. The move sets up direct competition with Alphabet's Waymo in its primary market, coming as Waymo released safety data covering 339 million miles across multiple cities and secured local commercial partnerships in the San Francisco Bay Area.",
+   "summary_long": "Tesla has formally submitted an application for a driverless vehicle testing permit to California regulators, bringing the company closer to deploying its planned autonomous ride-hailing service in the state. California is currently the stronghold of Alphabet's Waymo, which recently published updated safety data covering 339 million autonomous miles across several metropolitan areas and announced a promotional partnership with the San Francisco 49ers. Industry observers have scrutinized safety records between the two firms, noting that while both claim low injury rates, their self-reporting standards differ and Waymo has accumulated significantly more driverless commercial miles. Tesla's permit application remains subject to state regulatory review before any unmanned testing can legally begin.",
+   "simple_summary": "Tesla has asked California regulators for permission to test self-driving cars without human safety drivers. This brings Tesla closer to competing with Waymo, which already offers driverless rides in San Francisco and recently shared new safety data from millions of miles of driving.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Outlets differ on how to evaluate safety records, with some highlighting Waymo's established statistical track record while others analyze whether Tesla's initial test data matches industry benchmarks when counted under identical rules."
+    }
+   ],
+   "scale": 2.5,
+   "permanence": 2.5,
+   "composite": 2.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "Electrek",
+    "InsideEVs"
+   ],
+   "links": [
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers",
+     "title": "Waymo Partners with San Francisco 49ers",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/16/339-million-miles-later-new-data-shows-waymo-prevents-over-two-injury-crashes-every-day",
+     "title": "339 Million Miles Later: New Data Shows Waymo Prevents Over Two Injury Crashes Every Day",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
+     "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data",
+     "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T18:58:31+00:00",
+     "scale": 2.5,
+     "permanence": 2.5,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-12-16T18:58:31+00:00"
   },
   {
    "id": "d37247e5b97bea36",
@@ -2170,178 +3030,6 @@
    "event_date": "2026-12-18T16:10:54+00:00"
   },
   {
-   "id": "48cb56123bcf7f26",
-   "headline": "U.S. Senate Banking Committee requests testimony from Nvidia leadership regarding China export compliance",
-   "consensus_summary": "The U.S. Senate Banking Committee has formally requested that members of Nvidia’s board of directors and its general counsel appear for testimony regarding the company's compliance with federal export restrictions on advanced AI chips to China. The inquiry, which includes potential closed-door interviews and public hearings, seeks to clarify how high-end semiconductor technology continues to reach Chinese markets despite existing U.S. trade controls. Commerce Department officials have also indicated a willingness to cooperate with the committee's investigation into these supply chain gaps.",
-   "summary_long": "The U.S. Senate Banking Committee has initiated a formal inquiry into Nvidia's export practices, requesting that the company's board members and general counsel, Tim Teter, provide testimony regarding the flow of advanced AI chips into China. This move follows persistent reports that sensitive semiconductor technology is bypassing U.S. export controls, which were designed to limit China's access to high-performance computing capabilities essential for military and AI development. The committee is exploring both public and private testimony formats to better understand the efficacy of current enforcement mechanisms. Commerce Department leadership has signaled support for the investigation, offering to share communications with Nvidia executives to assist the panel. While the request for testimony is a significant oversight step, it remains in the preliminary stages of information gathering rather than a formal regulatory enforcement action or a change in trade law.",
-   "simple_summary": "U.S. senators want to talk to leaders from the tech company Nvidia. They are investigating how Nvidia's powerful computer chips are still reaching China despite government rules meant to stop them. The senators want to know if the company is following the law.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize the potential for closed-door interviews, while others focus on the public hearing aspect of the Senate's request."
-    }
-   ],
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology",
-    "Policy & Law"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 4,
-   "news_source_count": 4,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Asia"
-   ],
-   "subtopics": [
-    "Chips",
-    "Legislation",
-    "Regulation"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Mint",
-    "NYT Business",
-    "Politico Congress",
-    "Tom's Hardware"
-   ],
-   "links": [
-    {
-     "source": "Politico Congress",
-     "url": "https://www.politico.com/live-updates/2026/12/17/congress/nvidia-board-kessler-must-testify-before-senate-banking-scott-says-01217587",
-     "title": "Nvidia board, Kessler must testify before Senate Banking, Scott says",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "NYT Business",
-     "url": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
-     "title": "Senators Ask Nvidia’s Board and Others to Testify",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Mint",
-     "url": "https://www.livemint.com/news/us-news/nvidias-chip-exports-to-china-under-scrutiny-us-senate-lawmakers-want-its-board-chair-and-top-lawyer-to-testify-11797529718238.html",
-     "title": "Nvidia's chip exports to China under scrutiny: US Senate lawmakers want its board chair and top lawyer to testify",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Tom's Hardware",
-     "url": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
-     "title": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.politico.com/live-updates/2026/12/17/congress/nvidia-board-kessler-must-testify-before-senate-banking-scott-says-01217587",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T15:08:16+00:00",
-     "scale": 4.0,
-     "permanence": 3.0,
-     "composite": 3.5
-    }
-   ],
-   "event_date": "2026-12-17T15:08:16+00:00"
-  },
-  {
-   "id": "91897a9324cc5451",
-   "headline": "Jensen Huang's return to leadership amid political and market volatility",
-   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia following a period of uncertainty, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition occurs as the company navigates the complexities of the AI boom, with critics expressing concern over the concentration of power and the implications of his return for industry regulation and corporate governance.",
-   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has been welcomed by Wall Street and the technology sector as a stabilizing force for the ongoing AI investment cycle. However, the move has faced scrutiny from Republican legislators who are increasingly wary of the influence wielded by major AI figures over national policy and economic stability. The situation highlights a growing tension between the tech industry's desire for autonomy and Washington's increasing interest in regulating the AI sector. While investors view Huang's return as a necessary step to maintain market momentum, the political backlash suggests that the company may face a more challenging regulatory environment in the coming months. The event underscores the broader debate regarding the concentration of power within the AI industry and the potential for future government intervention.",
-   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. Investors are happy because they hope he will keep the company growing, but some politicians are worried about how much power he has. This shows a growing conflict between big tech companies and the government.",
-   "sources_differ": [
-    {
-     "type": "interpretation",
-     "text": "Outlets differ on whether Huang's return is a sign of industry stability or a symptom of a fragile AI bubble that remains vulnerable to further shocks."
-    }
-   ],
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology",
-    "Macroeconomics"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "North America"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "The Economist Business",
-    "The Economist Leaders",
-    "The Economist United States"
-   ],
-   "links": [
-    {
-     "source": "The Economist United States",
-     "url": "https://www.economist.com/united-states/2026/11/24/republican-lawmakers-are-in-revolt-over-jensen-huangs-return",
-     "title": "Republican lawmakers are in revolt over Jensen Huang’s return",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Economist Leaders",
-     "url": "https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
-     "title": "Jensen Huang and the age of impunity",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Economist Business",
-     "url": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
-     "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.economist.com/united-states/2026/11/24/republican-lawmakers-are-in-revolt-over-jensen-huangs-return",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-11-24T12:37:32+00:00",
-     "scale": 4.0,
-     "permanence": 3.0,
-     "composite": 3.5
-    }
-   ],
-   "event_date": "2026-11-24T12:37:32+00:00"
-  },
-  {
    "id": "40f4d53977ec791a",
    "headline": "NASA spacecraft observations of Earth provide new template for detecting habitable exoplanets",
    "consensus_summary": "NASA's OSIRIS-APEX spacecraft has successfully captured spectral data of Earth during a flyby, providing a high-fidelity 'alien's-eye view' of our planet. By identifying the specific signature of ocean glint—the reflection of sunlight off liquid water—researchers have established a new observational benchmark. This data will serve as a critical reference for future missions, such as the Habitable Worlds Observatory, to help distinguish between truly habitable worlds and those that merely appear similar from a distance.",
@@ -2421,6 +3109,92 @@
     }
    ],
    "event_date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "id": "636e2dc2f9c659e5",
+   "headline": "Peruvian Judiciary Upholds 14-Year Prison Sentence for Former President Martín Vizcarra",
+   "consensus_summary": "The Peruvian judiciary has finalized a 14-year prison sentence for former President Martín Vizcarra, confirming his conviction for corruption related to his tenure as governor of the Moquegua region. The Third National Criminal Appeals Chamber rejected the defense's appeal, affirming that Vizcarra accepted over 2 million soles in bribes from construction firms in exchange for favorable treatment on public infrastructure projects, specifically the Lomas de Ilo and Moquegua Hospital contracts. Vizcarra, who has been incarcerated at the Barbadillo prison since late 2025, remains subject to this definitive ruling.",
+   "summary_long": "The Third National Criminal Appeals Chamber in Peru has officially upheld the 14-year prison sentence handed down to former President Martín Vizcarra. This ruling concludes the appellate process regarding his conviction for receiving illicit payments from construction companies Obrainsa and ICCGSA between 2014 and 2016. The court found that Vizcarra, while serving as the regional governor of Moquegua, solicited and accepted bribes to influence the bidding processes for the Lomas de Ilo irrigation project and the construction of the Moquegua Hospital. Having been held in the Barbadillo prison since November 2025, Vizcarra's legal team had sought to overturn the initial conviction, but the appellate court's decision confirms the original findings of the lower court. This judgment marks a significant legal milestone in Peru's ongoing efforts to prosecute high-level political corruption.",
+   "simple_summary": "A court in Peru has confirmed that former President Martín Vizcarra must serve 14 years in prison. He was found guilty of taking illegal payments from construction companies while he was a regional governor. He has been in jail since 2025 and will now continue to serve his sentence.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "Reporting outlets provided conflicting information regarding the specific date and time the final ruling was to be announced, with some citing Thursday and others Friday."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 5.0,
+   "composite": 3.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "ABC Color",
+    "El Comercio (Perú)",
+    "Gestión"
+   ],
+   "links": [
+    {
+     "source": "Gestión",
+     "url": "https://gestion.pe/peru/politica/pj-define-si-mantiene-o-anula-condena-de-14-anos-contra-martin-vizcarra-este-18-de-diciembre-noticia",
+     "title": "PJ definirá si mantiene o anula condena de 14 años contra Martín Vizcarra este viernes",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "ABC Color",
+     "url": "https://www.abc.com.py/internacionales/2026/12/18/tribunal-de-peru-confirma-la-condena-de-14-anos-de-prision-contra-el-expresidente-vizcarra",
+     "title": "Tribunal de Perú confirma la condena de 14 años de prisión contra el expresidente Vizcarra",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Gestión",
+     "url": "https://gestion.pe/peru/politica/martin-vizcarra-poder-judicial-confirma-condena-de-14-anos-contra-expresidente-noticia",
+     "title": "Martín Vizcarra: Poder Judicial confirma condena de 14 años contra expresidente",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/politica/martin-vizcarra-poder-judicial-anuncia-si-confirma-o-no-su-condena-a-14-anos-de-carcel-por-corrupcion-caso-lomas-de-ilo-hospital-de-moquegua-noticia",
+     "title": "Martín Vizcarra seguirá en prisión: PJ confirma condena a 14 años tras rechazar recurso de su defensa",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://gestion.pe/peru/politica/pj-define-si-mantiene-o-anula-condena-de-14-anos-contra-martin-vizcarra-este-18-de-diciembre-noticia",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-18T00:07:22+00:00",
+     "scale": 2.0,
+     "permanence": 5.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-18T00:07:22+00:00"
   },
   {
    "id": "31a857f1cca4f93d",
@@ -2583,29 +3357,180 @@
    "event_date": "2026-12-18T18:00:20+00:00"
   },
   {
-   "id": "f91d4528136c54c5",
-   "headline": "California sues federal government over withheld Medicaid funding",
-   "consensus_summary": "The California Attorney General has filed a lawsuit against the Trump administration, alleging that the Centers for Medicare & Medicaid Services (CMS) has unlawfully withheld approximately $2.3 billion in Medicaid funding. The state claims that the federal agency has implemented an unwritten policy to freeze these funds indefinitely, bypassing standard notice and comment procedures, and argues that the action is politically motivated. The withheld money is specifically designated for California's in-home care programs, which provide essential services to vulnerable residents.",
-   "summary_long": "California Attorney General Rob Bonta has initiated legal action against the Trump administration, challenging the federal government's decision to freeze over $2.3 billion in Medicaid funds. The lawsuit contends that the Centers for Medicare & Medicaid Services (CMS) exceeded its legal authority by establishing an informal, unwritten policy to block these payments without providing the state with proper notice or an opportunity to respond. California officials argue that the federal government is using this funding pause as a tool of political retaliation rather than a legitimate administrative action. The dispute centers on the financing of California's in-home supportive services, which are critical for the state's Medicaid-eligible population. While the state seeks to compel the release of these funds, the federal government has not yet provided a formal legal justification for the indefinite hold, leading to this escalation in federal-state litigation.",
-   "simple_summary": "California is suing the federal government for blocking $2.3 billion in Medicaid money. The state says the government is holding the money for political reasons without following the law. This money is needed to pay for care programs that help people in their homes.",
+   "id": "363d9ad3d04db7ae",
+   "headline": "US Department of Commerce initiates regulatory process for domestic battery and solar manufacturing",
+   "consensus_summary": "The US Department of Commerce has opened a public comment period and issued formal guidance regarding the use of Section 232 national security investigations to incentivize the domestic production of batteries and polysilicon for solar modules. This regulatory move follows a petition from T1 Energy seeking a structured plan to onshore manufacturing capabilities, marking a shift toward using national security trade authorities to reshape the domestic renewable energy supply chain.",
+   "summary_long": "The US Department of Commerce has officially moved to solicit public input and provide regulatory guidance under Section 232 of the Trade Expansion Act, a provision that allows the government to restrict imports if they are deemed a threat to national security. This initiative is specifically targeted at the battery and solar polysilicon sectors, following a formal application by solar manufacturer T1 Energy to establish an onshoring framework. By releasing guidance on how companies can participate in this process, the Commerce Department is signaling a transition from general trade policy to a specific, industry-focused strategy aimed at reducing reliance on foreign renewable energy components. While the process is currently in the information-gathering and guidance-issuance phase, it represents a significant step toward potential future trade barriers or subsidies designed to force the relocation of critical energy manufacturing to the United States.",
+   "simple_summary": "The US government is looking for ways to make more solar panels and batteries inside the country. They are asking for public opinions and have released new rules on how companies can help move this work to the US. This is part of a plan to rely less on other countries for important energy technology.",
    "sources_differ": null,
-   "scale": 3.5,
+   "scale": 4.0,
    "permanence": 3.0,
-   "composite": 3.2,
-   "pre_score": 4.2,
+   "composite": 3.5,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
+    "Climate & Energy",
     "Policy & Law"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
+   "source_count": 2,
+   "outlet_count": 2,
    "lineage_count": 3,
-   "news_source_count": 3,
+   "news_source_count": 2,
    "news_lineage_count": 3,
    "analysis_sources": [],
    "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Batteries & Storage",
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Energy-Storage.News",
+    "PV Tech"
+   ],
+   "links": [
+    {
+     "source": "Energy-Storage.News",
+     "url": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports",
+     "title": "US Department of Commerce seeks comments in Section 232 National Security Investigation on battery imports",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/t1-energy-files-section-232-onshoring-plan-us-commerce",
+     "title": "T1 Energy files Section 232 onshoring plan to US Commerce",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/us-commerce-section-232-polysilicon-onshoring-plan-procedures",
+     "title": "Explainer: Commerce releases guidance for Section 232 polysilicon onshoring plan",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.energy-storage.news/us-department-of-commerce-seeks-comments-in-section-232-national-security-investigation-on-battery-imports",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T12:00:12+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-14T12:00:12+00:00"
+  },
+  {
+   "id": "798074cb5a8edb28",
+   "headline": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+   "consensus_summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
+   "summary_long": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect.",
+   "simple_summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.2,
+   "score_flags": [
+    "intent_cap"
+   ],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Inside Climate News",
+    "MIT Technology Review"
+   ],
+   "links": [
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+     "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "MIT Technology Review",
+     "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
+     "title": "The shocking methane math of the data center boom",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "MIT Technology Review",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVFZHbnpjdHVOaXpZcGY3dVhHa1l0ellSV1hMSi0zLW9xU1I5Z1NTeUhrdGh0MHdFNkNpcWUweklnZzNUOGFudHh2czZJdVNtZ3E3NUJWRXJuV3R6SXp2dGZIQU5fbmI3M3RKTFdRV0E2ekVFWTJHLW9jaEhlV01ha1BURmpXSGVsOG1hbXZxTGwzY2lNT0NTcjNkZ1ZwLVUyaXJFbndUbzBhQXlKa3k3RlR1aTXSAboBQVVfeXFMTzg2QkhpT0ljcHBGRDBWbGgtR3RHTDU2amtIczNkU3Z5MGFFdkstc3dNY0FaUE92SHNtVHVPa2R6eWxsTFRTbEJfUEpzNk5SQXlrR1o3b0F1WExzcnZFWGhlUWlkQWlzSTZZYnBvSDhmVy1UdTV4RFBfdlVTWWNZNU5jVExwZkd6TjdZR3dVOTlIT0M0Y0E4bEg5blk4MWVnZGMtTmYtMk5XNXMyd3g3WkkxSzhOUjdmMk13?oc=5",
+     "title": "The shocking methane math of the data center boom",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T10:00:00+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-17T10:00:00+00:00"
+  },
+  {
+   "id": "c98c2c636da3408b",
+   "headline": "FAA officials explore AI-led air traffic management",
+   "consensus_summary": "Senior officials at the Federal Aviation Administration have begun internal discussions regarding a shift toward AI-managed air traffic control for high-altitude flights, potentially relegating human controllers to an exception-based oversight role. This initiative reflects broader industry efforts to integrate automated safety systems to manage increasing airspace complexity, including the anticipated rise in commercial drone traffic.",
+   "summary_long": "Senior officials at the Federal Aviation Administration have initiated internal discussions regarding the integration of artificial intelligence into air traffic control systems. The proposed model would transition human controllers from active management to an exception-based oversight role, specifically for high-altitude aircraft. This shift is part of a broader industry trend to modernize airspace management, as researchers and regulators look for ways to handle the increasing density of commercial and delivery drone traffic. While the proposal remains in the internal discussion phase, it signals a significant potential shift in aviation safety protocols and the future role of human personnel in critical infrastructure management.",
+   "simple_summary": "The Federal Aviation Administration is looking into using artificial intelligence to help manage air traffic for planes flying at high altitudes. This would mean human controllers would only step in when there is a specific problem. The goal is to help manage the growing number of aircraft and drones in the sky.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 3,
+   "news_source_count": 4,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -2617,44 +3542,52 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Fierce Healthcare",
-    "Healthcare Dive",
-    "The Hill"
+    "CNA",
+    "NYT Business",
+    "Popular Science",
+    "Reuters"
    ],
    "links": [
     {
-     "source": "The Hill",
-     "url": "https://thehill.com/policy/healthcare/6289037-bonta-trump-medicaid-lawsuit",
-     "title": "California Attorney General Bonta suing Trump over frozen Medicaid funds",
+     "source": "NYT Business",
+     "url": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+     "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNA",
+     "url": "https://www.channelnewsasia.com/business/faa-officials-privately-push-ai-take-some-air-traffic-control-duties-nyt-reports-6726741",
+     "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+     "title": "FAA officials privately push for AI to take some air traffic control duties, NYT reports",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "Fierce Healthcare",
-     "url": "https://www.fiercehealthcare.com/regulatory/california-ag-sues-trump-admin-over-approximately-226b-frozen-medicaid-funding",
-     "title": "California AG sues Trump admin over nearly $2.3B in frozen Medicaid funding",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Healthcare Dive",
-     "url": "https://www.healthcaredive.com/news/california-sues-cms-for-blocking-23b-in-medicaid-funding/886312",
-     "title": "California sues CMS for blocking $2.3B in Medicaid funding",
+     "source": "Popular Science",
+     "url": "https://www.popsci.com/technology/drone-delivery-air-traffic-control-safety",
+     "title": "Future delivery drones will need their own air-traffic control",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://thehill.com/policy/healthcare/6289037-bonta-trump-medicaid-lawsuit",
+   "primary_link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T22:53:19+00:00",
+     "at": "2026-12-18T18:04:00+00:00",
      "scale": 3.5,
      "permanence": 3.0,
      "composite": 3.2
     }
    ],
-   "event_date": "2026-12-17T22:53:19+00:00"
+   "event_date": "2026-12-18T18:04:00+00:00"
   },
   {
    "id": "67e38866744fc08e",
@@ -2908,6 +3841,102 @@
    "event_date": "2026-12-18T20:49:54+00:00"
   },
   {
+   "id": "9aa69d019762b1e4",
+   "headline": "California Governor Petitions Supreme Court to Resolve Death Penalty Commutation Deadlock",
+   "consensus_summary": "California Governor Gavin Newsom has formally requested that the state Supreme Court appoint two temporary justices to break a judicial stalemate regarding his efforts to commute the sentences of death row inmates. The court is currently divided on whether to uphold the governor's mass commutation requests, prompting the administration to seek an expansion of the bench to ensure a majority decision. Civil rights organizations, including the ACLU, have publicly urged the court to adhere to standard procedural norms rather than altering the composition of the bench to facilitate the governor's policy goals.",
+   "summary_long": "Governor Gavin Newsom has petitioned the California Supreme Court to appoint two temporary justices to resolve a deadlock concerning his administration's push to commute the sentences of death row inmates. The court has struggled to reach a consensus on the legal validity of these commutations, leading to a procedural impasse. By requesting the addition of temporary justices, the governor aims to break the tie and secure a definitive ruling on his executive actions. The ACLU of Northern California has intervened, arguing that the court should follow its established procedures for reviewing executive clemency rather than modifying the court's makeup to resolve a political or policy-driven dispute. This conflict highlights a significant tension between the executive branch's power to grant clemency and the judiciary's role in overseeing the procedural integrity of such actions.",
+   "simple_summary": "California's governor wants to change the number of judges on the state's highest court to help him finish his plan to remove people from death row. The court is currently split on whether his plan is allowed, so he asked for two extra judges to break the tie. Civil rights groups are worried that changing the court's size just to win a case goes against normal legal rules.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "CalMatters emphasizes the political embarrassment of the stalemate, while the ACLU focuses on the procedural risks of altering court composition."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 5,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [
+    "CalMatters"
+   ],
+   "item_count": 5,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Civil Rights",
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "ABC10",
+    "ACLU of Northern California",
+    "CalMatters"
+   ],
+   "links": [
+    {
+     "source": "CalMatters",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUnljbGRWbGp2UjJ3bzFvNXRYbGJValJOeGhBLTExbUd1VEZtMXBxVDJsX0hkMFNKNmFJbEgtd0otOWV2QVFQTzA3amJhWFVGWlB6cUVpNF9KcGxnRGlSOXlOVkMyM3FLeTNlQUdrY1VqMXNRTlFGTk5tbW9sVTM0VlI0cjdTT2c?oc=5",
+     "title": "‘Everyone has egg on their face’: Newsom’s death penalty options narrow at Supreme Court",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CalMatters",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85SGs1VFJzVDZqeVVUSEpkdkw1RFB0Uzh2SFZoN0h6Vlc0a1VNRU5HS0FTaFNfQzZnTjBOdGVCSUZPTzJRRERkN0hzcEVGdl9lTzBwMDl6LTZhTGMtSkhpWnN4S0JrVXBlUUNpQlBlMHp1ZXFubk0tZ293?oc=5",
+     "title": "Newsom asks Supreme Court to add 2 justices to break stalemate over death penalty cases",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "ACLU of Northern California",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2NsZHY3TWN2RmNSRWUzSFpTajZsMElTendERmYteklURGd1NHdsbmxId3RGSFV0U2dUTlRRSjl2Z2ZKY2lBT1g2SjRVX2tiSW91WDFxbWE5WTQ4ekY5TTdkUTFyeWZpZ0ZkUzFfbUlRa1pnMXFDZkZkTFJaUEk3TjNNaGhkQ0JiVXRRSmppOENzMHh4cjhlX3lHaWg1SFdmNDJLYjIwRkNIMXY1MWRuV1NfM0ZsQklOQWNDNUZ1LUk5amtLN1hzTE5OZUY5bVM2dVA4bWJrUlRsRFNJ?oc=5",
+     "title": "ACLU Urges California Supreme Court to Follow Typical Procedure in Reviewing Gov. Newsom’s Commutations",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CalMatters",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVlhiRWZYZHN1X0w0SjBwZmRlVGNHeVVuUzZiR3BmSm1sNkM5M2tLQXc2aHZuSjFsb3JWcVgyQldMXzFGTm1IdzZoWGhKUmhoVlJqeFoyZzZnXzF4QlB6T29iUURsTWI0SjFIRVpkSHNjSDRTcnEtOXE3SjRSMzUxZnVzZ0FzX1lUZjZiRHlnNmxBOUE?oc=5",
+     "title": "Opinion | The California Supreme Court is defying norms in Newsom's push to clear death row",
+     "tier": 3,
+     "kind": "analysis"
+    },
+    {
+     "source": "ABC10",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQX09oRWxsQk8tUXkwajZKdjdsLUxHOXQtblZaY3ZSYnRDWXFvZkJvUWU4N1dhWURhMnBkcnJTNkZDWkw0Y1lad0hmSUplTExoblhZOHFBNUs2eFVJcHB3bUlJemppM1M4a1JzWkd4OHNhbHJVbl9ldXJxTlpYWThRQjk3Z3p6bUFWd1ktQ0tpZFlpTkotakdUUEQtQTF0Z05BSkFiSnBaUGNFMTdRVEM3UlVZX1Z3UmlqaGdyMVR2Yk5JWVRVel9UUlBLdTlWUjBqYVZSUFJfaF95VTRxSldKNFhiQVE1OVB0UFdBR0FrZXRMTDgxNUhhTDRsbw?oc=5",
+     "title": "Newsom makes final push to save death row commutations in California Supreme Court",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUnljbGRWbGp2UjJ3bzFvNXRYbGJValJOeGhBLTExbUd1VEZtMXBxVDJsX0hkMFNKNmFJbEgtd0otOWV2QVFQTzA3amJhWFVGWlB6cUVpNF9KcGxnRGlSOXlOVkMyM3FLeTNlQUdrY1VqMXNRTlFGTk5tbW9sVTM0VlI0cjdTT2c?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T12:55:00+00:00",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-17T12:55:00+00:00"
+  },
+  {
    "id": "a67a1c0df05b4299",
    "headline": "Audi to produce rugged SUV in the United States using Scout Motors platform",
    "consensus_summary": "Volkswagen Group has announced that its luxury brand, Audi, will manufacture a new rugged SUV for the North American market at the Scout Motors production facility in South Carolina. The vehicle will utilize a body-on-frame platform developed by Scout, with production currently scheduled to begin around 2030. This initiative is part of a broader $800 million investment by Volkswagen to expand the South Carolina plant, which is expected to generate approximately 800 new jobs.",
@@ -3083,26 +4112,22 @@
    "event_date": "2026-12-18T14:30:00+00:00"
   },
   {
-   "id": "8ea3258f29dc2d68",
-   "headline": "Nintendo updates eShop guidelines to restrict low-quality and copycat software",
-   "consensus_summary": "Nintendo has implemented new content guidelines for its digital storefront, the eShop, aimed at curbing the influx of low-effort, misleading, and copycat games. The updated policy clarifies the company's stance on impermissible content and outlines potential punitive measures for developers who violate these standards, citing a need to improve discoverability and reduce customer confusion.",
-   "summary_long": "Nintendo has introduced updated content guidelines for the Nintendo eShop, establishing stricter criteria for software submissions to combat the proliferation of low-quality 'shovelware' and deceptive copycat titles. The new rules, which are set to take effect in January, provide Nintendo with clearer authority to reject or penalize developers who submit content deemed to lack sufficient review or quality control. This move comes as digital storefronts across the industry, including Valve's Steam, struggle with an increasing volume of low-effort submissions, a trend experts suggest may be exacerbated by the accessibility of generative AI tools. By formalizing these restrictions, Nintendo aims to protect the integrity of its platform and ensure that users can more easily find high-quality content.",
-   "simple_summary": "Nintendo is changing its rules for the digital game store to stop low-quality and fake games from being sold. The company wants to make it easier for players to find good games and avoid being tricked by copycats. These new rules will start in January.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "While most outlets focus on the policy change, one source uses the news as a hook to discuss a list of space-themed games on the platform."
-    }
-   ],
-   "scale": 2.0,
+   "id": "69d2009199a38100",
+   "headline": "Texas awards $40 million semiconductor grant to Tesla",
+   "consensus_summary": "The state of Texas has awarded a $40 million grant to Tesla from the Texas Semiconductor Innovation Fund to support the development of a semiconductor manufacturing facility at the company's Gigafactory in Austin.",
+   "summary_long": "The state of Texas has officially awarded a $40 million grant to Tesla, sourced from the Texas Semiconductor Innovation Fund, to facilitate the construction of a semiconductor production facility at the company's existing Gigafactory in Austin. This funding is intended to bolster local chip manufacturing capabilities within the state. While the grant provides significant capital for the project, it represents a specific industrial incentive rather than a fundamental shift in the global semiconductor market or Tesla's broader corporate strategy. The move aligns with Texas's ongoing efforts to attract high-tech manufacturing and expand its domestic supply chain infrastructure.",
+   "simple_summary": "Texas is giving Tesla $40 million to help build a factory that makes computer chips. This factory will be located at Tesla's large car plant in Austin. The money is meant to help the state grow its technology and manufacturing industry.",
+   "sources_differ": null,
+   "scale": 2.5,
    "permanence": 3.0,
-   "composite": 2.5,
+   "composite": 2.8,
    "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "AI & Technology"
+    "AI & Technology",
+    "Policy & Law"
    ],
    "source_count": 4,
    "outlet_count": 4,
@@ -3116,141 +4141,142 @@
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [],
+   "subtopics": [
+    "Chips"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Eurogamer",
-    "Game Developer",
-    "GamesIndustry.biz",
-    "Space.com"
+    "Austin American-Statesman",
+    "FOX 7 Austin",
+    "Seeking Alpha",
+    "Texas Border Business"
    ],
    "links": [
     {
-     "source": "Game Developer",
-     "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
-     "title": "Nintendo appears to update eShop guidelines to ban low-effort copycat games",
+     "source": "Texas Border Business",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFBwQ1VxM3FFUFZCRFFFTWNGdmx4VVpuRFotZWZBcTVsRlNveUVwZzhIeUpvR3FRaDBNbzBwY3lPblNDbEg5TTdzTXhBUU9VQi1aMGo1bXdYU0xBZnhHTWVWNVYyNF9Jb09GbDc5V3FiQ29JSDNXbi1ocXFwTXVoUTNyOFlkOERPdDJ3cGlWNTNqT0ZRaEVVVzFpZw?oc=5",
+     "title": "Tesla Lands $40M Grant From Texas Semiconductor Innovation Fund",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "GamesIndustry.biz",
-     "url": "https://www.gamesindustry.biz/nintendo-to-crack-down-on-misleading-and-low-quality-eshop-games-from-january",
-     "title": "Nintendo to crack down on misleading and low-quality eShop games from January",
+     "source": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ2U5MUJmMnl1ZVFlUzdUb1VoWXZRZlFmbjNuTDc1YkcySUpZVnJRTG9NN015eU9hc3FiVVdNbENZcDJzNjhhWVdiS0drRXZMUHI4VHhqTGFpSFNXbFcyclhtdjFQUllCT1VNcjh3d1VuVjc2MGlud0ZtTDdUdFBQYVltNmhYWFZqWWo0SXFFOXBaOVp4WmNIR1FCWWRLOWpqZ09EQmt0Xy1TXzJURVRBWGNnWQ?oc=5",
+     "title": "Tesla awarded $40M semiconductor grant for Gigafactory, Texas Gov. Abbott says (TSLA)",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "Eurogamer",
-     "url": "https://www.eurogamer.net/nintendo-guidelines-switch-eshop-shovelware",
-     "title": "Nintendo's updated guidelines seemingly aim to tackle low-effort shovelware and copycat games on the Switch and Switch 2 eShop",
+     "source": "Austin American-Statesman",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjFrVzZRZnN0S092dDFYTjJ6WDBJNUVRVE9jbmhreFQ0NzRCdF9NWnI2ZTRTWGZCOXRGMUptUE41VVpjdjNUTkZCZ1F2QnYxV2tHMGFBZEhmMUNkQ3lCTm9kVGV6b2VnS19oVlptR0FNS2h6ejBTcUk2NmJYMTRlSzBsVEpObWphRzBDZlpSUS1YZw?oc=5",
+     "title": "Tesla’s planned Gigafactory Texas chip facility gets $40 million grant",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "Space.com",
-     "url": "https://www.space.com/entertainment/space-games/best-space-and-sci-fi-games-on-nintendo-switch-2",
-     "title": "The 8 best space and sci-fi games on Nintendo Switch 2",
+     "source": "FOX 7 Austin",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN0ZxeERwUm9ReXF3MUtsR3hPeWNpNXZfUGRfQk5xaU40Qm5ZWUpVRERzRkVnUmtyeEY1enFxcEVpVXdTRy02RUh0alRKTFBtXzZVbjhpek8yZXVPZlBSMy1UYUQyMy1FVzdPdUZBNllDdVBkc2tLX091MHEza2FQem1SUnB2UnVIcHRXVmdfbVPSAZYBQVVfeXFMTXdTWW92alNOTHFXa1oyWjN0OEo4TGFPdWdpU19wSGVIdGdjQUxBSGdkX3llbjVFTVgtMDNReXpUb1Jmckhtc0o3am1mZjlKNFd0dGFqN2pBSERqQndrbkhZOVc3b0hLMzM1U0NGN05VOVNhV09KVmRncUlwTUpKbTgySjFGcHdrSTdiSDF2OW1zQk5tSzdR?oc=5",
+     "title": "Tesla gets $40M grant from Texas to build semiconductor facility at Gigafactory",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games",
+   "primary_link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFBwQ1VxM3FFUFZCRFFFTWNGdmx4VVpuRFotZWZBcTVsRlNveUVwZzhIeUpvR3FRaDBNbzBwY3lPblNDbEg5TTdzTXhBUU9VQi1aMGo1bXdYU0xBZnhHTWVWNVYyNF9Jb09GbDc5V3FiQ29JSDNXbi1ocXFwTXVoUTNyOFlkOERPdDJ3cGlWNTNqT0ZRaEVVVzFpZw?oc=5",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-14T14:57:15+00:00",
-     "scale": 2.0,
+     "at": "2026-12-18T17:58:05+00:00",
+     "scale": 2.5,
      "permanence": 3.0,
-     "composite": 2.5
+     "composite": 2.8
     }
    ],
-   "event_date": "2026-12-14T14:57:15+00:00"
+   "event_date": "2026-12-18T17:58:05+00:00"
   },
   {
-   "id": "915126e86b0c0e1f",
-   "headline": "Tesla applies for California driverless testing permit as robotaxi competition intensifies",
-   "consensus_summary": "Tesla has applied for a driverless testing permit in California, seeking regulatory approval to test autonomous vehicles on public roads without human safety drivers. The move sets up direct competition with Alphabet's Waymo in its primary market, coming as Waymo released safety data covering 339 million miles across multiple cities and secured local commercial partnerships in the San Francisco Bay Area.",
-   "summary_long": "Tesla has formally submitted an application for a driverless vehicle testing permit to California regulators, bringing the company closer to deploying its planned autonomous ride-hailing service in the state. California is currently the stronghold of Alphabet's Waymo, which recently published updated safety data covering 339 million autonomous miles across several metropolitan areas and announced a promotional partnership with the San Francisco 49ers. Industry observers have scrutinized safety records between the two firms, noting that while both claim low injury rates, their self-reporting standards differ and Waymo has accumulated significantly more driverless commercial miles. Tesla's permit application remains subject to state regulatory review before any unmanned testing can legally begin.",
-   "simple_summary": "Tesla has asked California regulators for permission to test self-driving cars without human safety drivers. This brings Tesla closer to competing with Waymo, which already offers driverless rides in San Francisco and recently shared new safety data from millions of miles of driving.",
+   "id": "f1924618a4d8e967",
+   "headline": "Peruvian residents file new climate liability lawsuit against German energy firm RWE",
+   "consensus_summary": "Four residents of Huaraz, Peru, have initiated a lawsuit in an Essen, Germany, court seeking financial contributions from the energy company RWE to fund flood defenses. The plaintiffs argue that RWE’s historical greenhouse gas emissions have contributed to the melting of glaciers above their city, which has significantly increased the risk of catastrophic flooding from Lake Palcacocha. This legal action follows a decade-long case brought by another Peruvian resident, which established the principle that major emitters could be held liable for climate-related damages under German civil law, even though that specific claim was ultimately dismissed.",
+   "summary_long": "Four residents of Huaraz, Peru, have filed a lawsuit against the German energy giant RWE in an Essen district court, demanding that the company pay a proportional share of the costs required to protect their city from glacial lake flooding. The plaintiffs contend that RWE’s historical carbon emissions have accelerated the melting of glaciers, directly increasing the danger posed by Lake Palcacocha. This case builds upon a landmark 2015 lawsuit brought by Saúl Luciano Lliuya, which, while unsuccessful in securing damages, established a legal precedent that major emitters could be held accountable for climate impacts under German civil law. The new plaintiffs, who live within a designated high-risk flood zone, hope that improved attribution science and the legal groundwork laid by the previous case will lead to a faster resolution. RWE maintains that its operations have always complied with applicable laws and argues that recent rulings by German federal courts have rejected the concept of corporate liability for lawful carbon emissions.",
+   "simple_summary": "Four people in Peru are suing a large German energy company. They say the company's pollution caused glaciers near their homes to melt, which makes the risk of dangerous floods much higher. They want the company to help pay for walls and other projects to keep their city safe from the water.",
    "sources_differ": [
     {
-     "type": "interpretation",
-     "text": "Outlets differ on how to evaluate safety records, with some highlighting Waymo's established statistical track record while others analyze whether Tesla's initial test data matches industry benchmarks when counted under identical rules."
+     "type": "framing",
+     "text": "Some reports emphasize the potential for this case to set a new legal precedent, while others focus on the company's defense regarding the legality of its past emissions."
     }
    ],
    "scale": 2.5,
-   "permanence": 2.5,
-   "composite": 2.5,
-   "pre_score": 4.6,
+   "permanence": 3.0,
+   "composite": 2.8,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "AI & Technology",
+    "Climate & Energy",
     "Policy & Law"
    ],
    "source_count": 3,
    "outlet_count": 3,
-   "lineage_count": 4,
+   "lineage_count": 3,
    "news_source_count": 3,
-   "news_lineage_count": 4,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
-   "regions": [],
-   "subtopics": [],
+   "regions": [
+    "Europe",
+    "Latin America"
+   ],
+   "subtopics": [
+    "Courts",
+    "Extreme Weather"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "CleanTechnica",
-    "Electrek",
-    "InsideEVs"
+    "Deutsche Welle",
+    "The Guardian",
+    "The Guardian Climate Crisis"
    ],
    "links": [
     {
-     "source": "CleanTechnica",
-     "url": "https://cleantechnica.com/2026/12/16/waymo-partners-with-san-francisco-49ers",
-     "title": "Waymo Partners with San Francisco 49ers",
-     "tier": 3,
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/can-peruvians-force-a-german-energy-giant-to-pay-for-climate-risks/a-80255430?maca=en-rss-en-all-1573-rdf",
+     "title": "Can Peruvians force a German energy giant to pay for climate risks?",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "CleanTechnica",
-     "url": "https://cleantechnica.com/2026/12/16/339-million-miles-later-new-data-shows-waymo-prevents-over-two-injury-crashes-every-day",
-     "title": "339 Million Miles Later: New Data Shows Waymo Prevents Over Two Injury Crashes Every Day",
-     "tier": 3,
+     "source": "The Guardian Climate Crisis",
+     "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+     "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "InsideEVs",
-     "url": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
-     "title": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Electrek",
-     "url": "https://electrek.co/2026/12/17/tesla-robotaxi-zero-injuries-waymo-safety-data",
-     "title": "Tesla claims zero Robotaxi injuries, but Waymo’s rules would count two",
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamkzQ09rQXk3QkRxNEl3ZU9kcHhrMWprSHoxYzc0cXpCUkRkZmcwSWM3WWdtOGlWcnJZQXQ3WjdiYjl6RkxOR1JoeS1udG9vRlhoT2w0a0RmUUo4dFlFd1U3Z1RweFM0R05SVDdwZTQycE1PYW9TdW5FcHo3clhlc2E5cl9OQlFPMm9yME5KN1FhWTZiWHZ6VDJTV2JWYi1GUlNsc0JOQXN0TVpXdXB0NWk0RGMxYjZ6VV9kOWJR?oc=5",
+     "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://insideevs.com/news/819105/tesla-robotaxi-california-driverless-permit",
+   "primary_link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-16T18:58:31+00:00",
+     "at": "2026-12-17T05:00:05+00:00",
      "scale": 2.5,
-     "permanence": 2.5,
-     "composite": 2.5
+     "permanence": 3.0,
+     "composite": 2.8
     }
    ],
-   "event_date": "2026-12-16T18:58:31+00:00"
+   "event_date": "2026-12-17T05:00:05+00:00"
   },
   {
    "id": "dc96fd6d6f07e14e",
@@ -3996,105 +5022,6 @@
    "event_date": "2026-12-18T15:27:00+00:00"
   },
   {
-   "id": "3460d89882fb29f3",
-   "headline": "Earthquake Activity in Japan and Indonesia Prompts Regional Advisories",
-   "consensus_summary": "Substantial seismic activity occurred across the Asia-Pacific region, marked by a magnitude 7.2 offshore earthquake near Hokkaido, Japan, and a magnitude 6.3 intermediate-depth earthquake in the Savu Sea of eastern Indonesia. Japanese meteorological authorities issued a temporary megaquake advisory following the northern event, while Indonesian officials confirmed no tsunami threat arose from the tremors felt across Bali and neighboring islands.",
-   "summary_long": "Independent seismic events struck multiple tectonic fault lines in Japan and Indonesia, prompting immediate regional monitoring and cautionary advisories from national agencies. In northern Japan, an offshore earthquake initially measured at 7.2 triggered a megaquake advisory from the Japan Meteorological Agency regarding a heightened, though still low-probability, risk of a subsequent major tremor within a week, though initial tsunami threats were lifted. Simultaneously, a 6.3 magnitude earthquake centered at a depth of 104 kilometers in eastern Indonesia generated widespread indoor tremors across the Savu Sea region, including Bali and Lombok, without causing structural casualties or triggering tsunami warnings. Both events highlighted ongoing vulnerability in active seismic zones but resulted in transient disruptions rather than structural damage.",
-   "simple_summary": "Two strong earthquakes struck Japan and Indonesia. Officials in Japan warned people to stay alert for possible future tremors, while authorities in Indonesia reported no danger of giant ocean waves.",
-   "sources_differ": [
-    {
-     "type": "fact",
-     "text": "Outlets report differing magnitudes for the Hokkaido earthquake, ranging from 7.1 to 7.2."
-    },
-    {
-     "type": "framing",
-     "text": "Some international reports emphasize the general tsunami threat status while others focus specifically on Japan's newly issued megaquake advisory."
-    }
-   ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 5.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Climate & Energy"
-   ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 5,
-   "news_source_count": 5,
-   "news_lineage_count": 5,
-   "analysis_sources": [],
-   "item_count": 5,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Asia"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Euronews",
-    "Malay Mail",
-    "Modern Diplomacy",
-    "The Hindu (International)",
-    "The Korea Times"
-   ],
-   "links": [
-    {
-     "source": "Malay Mail",
-     "url": "https://www.malaymail.com/news/world/2026/12/18/magnitude-63-earthquake-strikes-eastern-indonesia-tremors-felt-in-bali-and-lombok/247730",
-     "title": "Magnitude 6.3 earthquake strikes eastern Indonesia, tremors felt in Bali and Lombok",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Hindu (International)",
-     "url": "https://www.thehindu.com/news/international/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido/article71832802.ece",
-     "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Korea Times",
-     "url": "https://www.koreatimes.co.kr/world/20261219/japan-warns-of-possible-major-earthquake-after-magnitude-72-quake-off-hokkaido",
-     "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Euronews",
-     "url": "https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan",
-     "title": "Magnitude 7.2 earthquake strikes off northern Japan",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Modern Diplomacy",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWFgzdTR0WExoRFYxQUpicjFmSkZrQktaZ1VHRTF2b0JDMjUxUTVzZ0NHSFNkYjNzVlBNWDFHb29FQTJJUFB2SF81VC12R0c4TVR4TE9BUE9wYVJIemZmZE1TNlVHT2Q1OG5jX0kwQTZTT3Z3RnJBdThwNjZKelBTZ0Ftc2tPQUpUUnY3WlVYZ3c4WEg2NENvNTRkV2YyTnAyZ00xMW1nMHFoWlNDT1hSb3dpTWNoVXF6M1Nn?oc=5",
-     "title": "Tsunami threat lifted after magnitude 7.1 earthquake strikes near Hokkaido, Japan",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.malaymail.com/news/world/2026/12/18/magnitude-63-earthquake-strikes-eastern-indonesia-tremors-felt-in-bali-and-lombok/247730",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-18T09:28:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-18T09:28:00+00:00"
-  },
-  {
    "id": "9bbcaf9c4b78b840",
    "headline": "WVU Medicine Westmoreland Hospital opens dedicated pediatric unit",
    "consensus_summary": "WVU Medicine Westmoreland Hospital is opening a new dedicated pediatric unit to expand specialized medical care for children in the region.",
@@ -4286,6 +5213,96 @@
    "event_date": "2026-12-18T17:17:00+00:00"
   },
   {
+   "id": "5037e36f870c2a4b",
+   "headline": "Entertainment industry groups lobby for federal tax incentives",
+   "consensus_summary": "The Entertainment Software Association (ESA) has formally requested that the U.S. Congress include the video game industry in proposed federal tax credit legislation currently being considered for the film and television sectors. This push follows ongoing discussions regarding tax policy for creative industries, including a scheduled House Committee on Ways and Means hearing on the matter. While the film industry's tax credit proposal has received interest from political leadership, the expansion of such incentives to include interactive media remains a lobbying effort rather than an enacted policy.",
+   "summary_long": "The Entertainment Software Association (ESA) is actively lobbying the U.S. government to extend proposed tax incentives for film and television production to the video game industry. This request comes as the House Committee on Ways and Means prepares for a hearing on tax policy concerning American film and television production. Although President Trump has previously expressed support for film-related tax credits, the legislative path for these incentives remains uncertain, with reports suggesting that any significant action on such measures may be deferred to the next Congress. The ESA's open letter argues that video games provide similar economic and cultural benefits to the film industry, justifying their inclusion in any potential federal tax relief package.",
+   "simple_summary": "Trade groups for the video game industry are asking the U.S. government to give them the same tax breaks currently being discussed for movie and TV studios. These groups argue that video games are an important part of the economy and deserve similar support. No laws have been passed yet, and it is unclear if Congress will agree to these requests.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "Sources differ on the timing of potential legislation, with some suggesting action may be delayed until the next Congress while others focus on the upcoming committee hearing."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Macroeconomics"
+   ],
+   "source_count": 4,
+   "outlet_count": 4,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [
+    "AEI"
+   ],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "AEI",
+    "Game Developer",
+    "GamesIndustry.biz",
+    "Roll Call"
+   ],
+   "links": [
+    {
+     "source": "AEI",
+     "url": "https://www.aei.org/economics/what-the-film-industry-can-teach-lawmakers-about-tax-reform",
+     "title": "What the Film Industry Can Teach Lawmakers About Tax Reform",
+     "tier": 3,
+     "kind": "analysis"
+    },
+    {
+     "source": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit",
+     "title": "The ESA calls for a US video game tax credit",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "GamesIndustry.biz",
+     "url": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
+     "title": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Roll Call",
+     "url": "https://rollcall.com/2026/12/10/movie-stars-skeptics-square-off-over-federal-film-tax-credit",
+     "title": "Movie stars, skeptics square off over federal film tax credit",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.aei.org/economics/what-the-film-industry-can-teach-lawmakers-about-tax-reform",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-09T14:18:20+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-09T14:18:20+00:00"
+  },
+  {
    "id": "8fceadba674c03a5",
    "headline": "Analysis of 57,000-year-old bone markings challenges theories of Neanderthal cannibalism",
    "consensus_summary": "A new study published in Science Advances suggests that cut marks found on 57,000-year-old Neanderthal bones in Les Pradelles, France, differ significantly from those found on reindeer bones processed for food. Researchers observed that the Neanderthal remains featured a higher density of cut marks and distinct directional patterns compared to the animal bones, leading them to propose that the defleshing of the dead may have been a cultural or funerary practice rather than a nutritional one.",
@@ -4458,91 +5475,6 @@
     }
    ],
    "event_date": "2026-12-16T19:11:48+00:00"
-  },
-  {
-   "id": "26cbae1ba46ab81e",
-   "headline": "OpenAI delays launch of proprietary smart speaker hardware",
-   "consensus_summary": "OpenAI has postponed the release of its rumored screenless smart speaker, with reports now indicating a potential launch in the spring of 2027. The delay is attributed to supply chain complications, including challenges in securing hardware components amid ongoing legal tensions involving Apple. The device, which has been in development for over a year, is expected to feature a unique doughnut-shaped design and utilize advanced voice-based AI models.",
-   "summary_long": "OpenAI has pushed back the release of its anticipated smart speaker, with current reports suggesting the device will not arrive until at least March or April 2027. The hardware, which has been the subject of industry speculation for over a year, is described as a screenless, doughnut-shaped device designed to leverage advanced ChatGPT voice capabilities. The delay is reportedly driven by supply chain complexities, a situation potentially exacerbated by broader industry competition and legal disputes. OpenAI has previously noted that its hardware development efforts have faced friction, including the loss of suppliers who feared retaliation from larger competitors like Apple. While the device is expected to carry a premium price point exceeding $300, its specific business applications and the function of its rumored moving parts remain unconfirmed.",
-   "simple_summary": "OpenAI is delaying the release of its new AI-powered smart speaker until 2027. The company is having trouble getting the parts it needs to build the device. This speaker is expected to be shaped like a doughnut and will use voice technology to help people with their work.",
-   "sources_differ": [
-    {
-     "type": "forecast",
-     "text": "Outlets vary on whether the device will focus primarily on home use or specific business applications."
-    }
-   ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 4,
-   "news_source_count": 4,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Android Authority",
-    "Ars Technica",
-    "SiliconANGLE",
-    "ZDNet"
-   ],
-   "links": [
-    {
-     "source": "ZDNet",
-     "url": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays",
-     "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ars Technica",
-     "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
-     "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "SiliconANGLE",
-     "url": "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back",
-     "title": "Release of OpenAI’s upcoming AI smart speaker reportedly pushed back",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Android Authority",
-     "url": "https://www.androidauthority.com/openai-ai-speaker-launch-delay-3748089",
-     "title": "OpenAI’s first AI speaker could tap into Dots and Skydive, but its launch is reportedly delayed",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-17T21:45:45+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-17T21:45:45+00:00"
   },
   {
    "id": "77dab599e06eae84",
@@ -5113,6 +6045,78 @@
    "event_date": "2026-12-18T16:31:50+00:00"
   },
   {
+   "id": "a4aaa2867d046932",
+   "headline": "New York municipalities sue to overturn federal renaming of Lake Ontario",
+   "consensus_summary": "The city of Rochester and Monroe County, New York, have filed a federal lawsuit challenging President Trump's executive order to rename Lake Ontario as \"Lake America.\" The plaintiffs argue that the administration lacks the legal authority to unilaterally alter established geographic names and that the change has caused financial and administrative harm to local government operations and tourism. The lawsuit seeks to have the executive order declared invalid and to block the Interior Department from removing the traditional name from federal databases.",
+   "summary_long": "The city of Rochester and Monroe County, New York, have initiated a federal lawsuit against President Trump and the Department of the Interior, seeking to reverse an August executive order that renamed Lake Ontario to \"Lake America.\" The plaintiffs contend that the president exceeded his constitutional and statutory authority, noting that naming rights for geographic features are delegated to the Secretary of the Interior and the Board on Geographic Names. The lawsuit highlights that the change has resulted in tangible administrative costs and negative impacts on local tourism and economic development. This renaming effort occurred during a period of heightened trade tensions between the United States and Canada, following the imposition of significant tariffs on Canadian goods. While the administration maintains the action is a symbolic gesture of national pride, the plaintiffs argue the move was an arbitrary exercise of power that ignores historical and legal naming conventions.",
+   "simple_summary": "Local officials in New York are suing the U.S. government to stop the president from renaming Lake Ontario to \"Lake America.\" They argue that the president does not have the legal power to change the names of lakes on his own. The lawsuit claims this change is hurting local businesses and causing confusion.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CNBC Top News",
+    "NYT Politics",
+    "The Hill"
+   ],
+   "links": [
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "NYT Politics",
+     "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
+     "title": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6291228-trump-lake-america-lawsuit-new-york",
+     "title": "City, county in New York sue Trump administration over Lake Ontario name change",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-18T18:22:32+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-18T18:22:32+00:00"
+  },
+  {
    "id": "7da140538754ea8d",
    "headline": "Argentine President Javier Milei schedules national address and media interviews",
    "consensus_summary": "Argentine President Javier Milei has scheduled a national broadcast for Tuesday at 8:30 p.m., with the government providing no advance details regarding the content of the 20-minute address. In addition to this broadcast, the President has confirmed upcoming media appearances, including a live interview with journalist Antonio Laje and a separate, high-profile sit-down with streamer Pedro Rosemblat at the Casa Rosada.",
@@ -5281,6 +6285,166 @@
     }
    ],
    "event_date": "2026-12-18T22:22:01+00:00"
+  },
+  {
+   "id": "6b06bf1a509130fd",
+   "headline": "Speculation grows regarding the political future of British Prime Minister Keir Starmer",
+   "consensus_summary": "The Economist has published a series of articles and editorial commentary questioning the viability of Keir Starmer’s leadership of the British Labour Party, citing perceived failures in governance and suggesting that a leadership transition may be necessary. While the publication is actively tracking potential successors and analyzing the political climate, Starmer remains in office and has indicated an intention to continue his tenure.",
+   "summary_long": "The Economist has intensified its criticism of British Prime Minister Keir Starmer, with recent editorial content explicitly calling for his resignation and analyzing the potential field of candidates who might replace him. These reports characterize his administration as having failed to meet expectations, arguing that the current governance is inadequate for the challenges facing the United Kingdom. Despite this intense media scrutiny and the publication's focus on tracking leadership odds, there is no evidence of a formal party challenge or an imminent resignation. The situation remains a matter of political commentary and speculation rather than a change in the actual structure of the government or the leadership of the Labour Party.",
+   "simple_summary": "British Prime Minister Keir Starmer is facing calls from a major magazine to step down from his job. The magazine says he has not done a good job leading the country. Even though they are talking about who might replace him, he is still the Prime Minister and has not said he will leave.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "The reports differ in tone, ranging from analytical tracking of leadership odds to direct editorial demands for the Prime Minister's resignation."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Economist Britain",
+    "The Economist Leaders"
+   ],
+   "links": [
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/britain/2026/05/12/sir-keir-starmer-is-on-the-way-out",
+     "title": "Sir Keir Starmer is on the way out",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Leaders",
+     "url": "https://www.economist.com/leaders/2026/05/14/sir-keir-starmer-has-failed-abjectly-he-should-go",
+     "title": "Sir Keir Starmer has failed abjectly. He should go",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/interactive/2025-british-politics/leadership-contest",
+     "title": "Who is leading the race to replace Sir Keir Starmer?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Britain",
+     "url": "https://www.economist.com/britain/2026/05/12/blighty-newsletter-keir-today-gone-tomorrow",
+     "title": "Blighty newsletter: Keir today, gone tomorrow?",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.economist.com/britain/2026/05/12/sir-keir-starmer-is-on-the-way-out",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-05-12T10:46:48+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-05-12T10:46:48+00:00"
+  },
+  {
+   "id": "989baafb7f63176b",
+   "headline": "Colorado updates electric vehicle incentive program for 2025",
+   "consensus_summary": "Starting January 1, 2025, Colorado will increase its state tax credit for electric vehicle (EV) purchases to $2,000 and introduce a limited-availability $3,000 rebate lottery for qualifying buyers. The state is also adjusting its MSRP eligibility caps, lowering the threshold for the tax credit to $50,000 while raising the limit for an additional $2,500 credit to $40,000. These changes are part of a broader state effort to incentivize EV adoption through a mix of guaranteed tax credits and a randomized selection process for supplemental rebates.",
+   "summary_long": "Colorado is restructuring its electric vehicle incentive program effective January 1, 2025, to encourage consumer adoption. The state tax credit will increase from $750 to $2,000 for eligible vehicles, and the state is introducing a new 'E-Drive' rebate program that will randomly select 600 residents to receive an additional $3,000 discount. To qualify for the tax credit, the MSRP of the vehicle must be $50,000 or less, a reduction from the previous $80,000 cap. Additionally, the state is expanding the eligibility for a $2,500 tax credit by raising the MSRP limit for those specific vehicles to $40,000. These adjustments represent a shift in how the state manages its EV subsidies, moving toward a combination of broader tax incentives and a lottery-based supplemental rebate system.",
+   "simple_summary": "Colorado is changing how it helps people buy electric cars starting in January. The state will offer a larger tax credit for many buyers and hold a lottery to give 600 people an extra $3,000 discount. These rules are meant to make it cheaper for residents to choose electric vehicles over gas-powered ones.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "One outlet frames the incentive changes as a necessary boost for EV sales, while another criticizes the strategy of using state-level rebates to replace federal incentives."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Electrek",
+    "InsideEVs"
+   ],
+   "links": [
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch",
+     "title": "Colorado is offering up to $7,500 off a new EV – but there’s a catch",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "InsideEVs",
+     "url": "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive",
+     "title": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/18/state-ev-incentives-3500-mike-murphy-wrong-approach",
+     "title": "Push for $3,500 EV incentives in up to 10 more states is the wrong fix",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://electrek.co/2026/12/17/colorado-is-offering-up-to-7500-off-a-new-ev-but-theres-a-catch",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-17T23:36:18+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-17T23:36:18+00:00"
   },
   {
    "id": "98318beb0114143a",
