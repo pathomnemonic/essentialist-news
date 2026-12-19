@@ -1,19 +1,25 @@
 {
  "id": "ff1328c6c74628f2",
- "headline": "STAT+: FDA grants broad approval to Grail\u2019s cancer detection blood test",
- "consensus_summary": "The Food and Drug Administration for the first time has approved a test to screen for multiple types of cancer, greenlighting the Galleri test developed by Grail.",
- "summary_long": "The Food and Drug Administration for the first time has approved a test to screen for multiple types of cancer, greenlighting the Galleri test developed by Grail. The decision is a long-awaited milestone for developers of multi-cancer early detection blood tests, an emerging technology that has seen limited uptake thus far. The approval comes after the cancer test produced mixed results in a key trial, but won the support of an FDA advisory committee.",
- "simple_summary": "The Food and Drug Administration for the first time has approved a test to screen for multiple types of cancer, greenlighting the Galleri test developed by Grail.",
- "sources_differ": null,
+ "headline": "FDA Approves First Multi-Cancer Early Detection Blood Test",
+ "consensus_summary": "The U.S. Food and Drug Administration has granted approval to Grail's Galleri test, marking the first time a blood test capable of screening for multiple types of cancer has received regulatory clearance. The test detects signals from dozens of malignancies and indicates their origin within the body, though debate persists among specialists regarding false positives, false reassurance, and whether current data proves it improves patient survival rates.",
+ "summary_long": "The U.S. Food and Drug Administration has approved Grail's Galleri test, marking the first regulatory clearance for a blood test designed to screen for multiple forms of cancer simultaneously. The milestone arrives following mixed clinical trial results and subsequent backing from an FDA advisory committee, opening a potential pathway for broader clinical adoption of multi-cancer early detection technology. While developers emphasize the test's ability to identify numerous cancers that lack routine screening methods, medical experts remain divided on its clinical utility. Critics caution that the test can yield false positives leading to unnecessary and invasive follow-up procedures, or provide false reassurance, prompting warnings that patients must continue standard screenings for cancers like those of the colon, lung, and skin.",
+ "simple_summary": "United States regulators have approved a new blood test that can look for many different types of cancer at the same time. Doctors and scientists disagree on how well the test works, with some worried it might cause unnecessary worry or miss some cancers.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Some outlets emphasize the milestone of the regulatory approval, while others highlight expert warnings about potential patient confusion and false positives."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.8,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine",
+  "Policy & Law"
  ],
  "source_count": 9,
  "outlet_count": 9,
@@ -28,7 +34,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Medicine"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
