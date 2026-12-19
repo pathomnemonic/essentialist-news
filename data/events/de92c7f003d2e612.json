@@ -1,19 +1,25 @@
 {
  "id": "de92c7f003d2e612",
- "headline": "Philippine senators find Sara Duterte guilty of having unexplained wealth after impeachment trial",
- "consensus_summary": "The minimum of 14 votes required for conviction was reached after Senator Juan Miguel Zubiri declared that he found the vice president guilty of the charge.",
- "summary_long": "The minimum of 14 votes required for conviction was reached after Senator Juan Miguel Zubiri declared that he found the vice president guilty of the charge.",
- "simple_summary": "The minimum of 14 votes required for conviction was reached after Senator Juan Miguel Zubiri declared that he found the vice president guilty of the charge.",
- "sources_differ": null,
+ "headline": "Philippine Senate Convicts and Removes Vice President Sara Duterte",
+ "consensus_summary": "The Philippine Senate has convicted Vice President Sara Duterte of amassing unexplained wealth during an impeachment trial, removing her from office and permanently barring her from holding public office. The conviction effectively blocks her anticipated frontrunner candidacy in the 2028 presidential election, fundamentally altering the country's national political landscape and breaking the immediate momentum of the powerful Duterte political dynasty.",
+ "summary_long": "The Philippine Senate voted to convict Vice President Sara Duterte following an impeachment trial centered on charges of unexplained wealth, securing the minimum 14 votes required for a guilty verdict. The decision immediately removes her from office, strips her of her executive position, and disqualifies her from holding future public office. As the daughter of former President Rodrigo Duterte, she had been widely considered the early frontrunner for the 2028 presidential race. While her removal alters the trajectory of national leadership and disrupts the ruling coalition's immediate succession plans, analysts note that the populist political movement associated with her family remains a potent force in regional politics. Duterte has stated that she accepts the court's verdict.",
+ "simple_summary": "The Philippine Senate found Vice President Sara Duterte guilty of hiding unexplained wealth. She has been removed from her job and is no longer allowed to run for president in 2028. This decision changes the future of politics in the country.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Some outlets emphasize the definitive end of the Duterte family's national dominance, while others argue that the underlying populist movement will persist."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 8.0,
+ "composite": 6.5,
  "pre_score": 5.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Policy & Law",
+  "Geopolitics"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -27,7 +33,11 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Courts",
+  "Elections",
+  "Legislation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -40,16 +50,16 @@
  ],
  "links": [
   {
-   "source": "Nikkei Asia",
-   "url": "https://asia.nikkei.com/politics/sara-duterte-s-ouster-raises-questions-over-philippines-next-leader",
-   "title": "Sara Duterte's ouster raises questions over Philippines' next leader",
+   "source": "BBC Asia",
+   "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
+   "title": "Philippines' Sara Duterte has been impeached - what happens next?",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "BBC Asia",
-   "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
-   "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+   "source": "Nikkei Asia",
+   "url": "https://asia.nikkei.com/politics/sara-duterte-s-ouster-raises-questions-over-philippines-next-leader",
+   "title": "Sara Duterte's ouster raises questions over Philippines' next leader",
    "tier": 2,
    "kind": "news"
   },
@@ -109,8 +119,8 @@
   {
    "at": "2026-12-17T09:23:30+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 8.0,
+   "composite": 6.5
   }
  ],
  "event_date": "2026-12-17T09:23:30+00:00"
