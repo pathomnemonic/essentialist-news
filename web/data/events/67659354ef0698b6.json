@@ -1,19 +1,25 @@
 {
  "id": "67659354ef0698b6",
- "headline": "There has never been a scandal like the Jensen Huang affair",
- "consensus_summary": "A journey through the annals of corporate crises",
- "summary_long": "A journey through the annals of corporate crises",
- "simple_summary": "A journey through the annals of corporate crises",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Nvidia CEO Jensen Huang resigns following disclosures regarding a relationship with an alleged intelligence asset and illicit GPU transfers",
+ "consensus_summary": "Jensen Huang has stepped down as CEO of Nvidia after revelations regarding a personal relationship with an individual alleged to be a Chinese spy and GPU smuggler, an affair that reportedly involved the unauthorized transfer of hundreds of thousands of advanced processors to China. The fallout has directly impacted the firm's leadership structure and drawn scrutiny toward federal oversight and cabinet-level administration figures who were previously briefed on the matter.",
+ "summary_long": "Jensen Huang has departed as the chief executive of Nvidia, concluding a tenure that defined the modern artificial intelligence boom, following disclosures of a personal relationship with an individual alleged to be a Chinese spy and GPU smuggler. Investigations indicate the affair coincided with the unauthorized diversion of approximately 240,000 high-performance graphics processing units into China, bypassing export controls. The scandal has exposed vulnerabilities in Silicon Valley's foundational cult of the charismatic founder and drawn immediate political repercussions, including intense scrutiny directed at Commerce Secretary Howard Lutnick and the Trump administration regarding prior intelligence briefings and inaction. As Nvidia grapples with succession and the loss of its central architect, the event marks a sharp inflection point for the governance of critical technology supply chains and the intersection of corporate leadership with national security.",
+ "simple_summary": "The head of the giant computer chip company Nvidia has left his job after it was revealed he had a relationship with a person accused of spying and smuggling restricted microchips to China. This situation has left the company without its long-time leader and raised serious questions about how technology secrets and trade rules are guarded.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focus on corporate governance and the collapse of the founder-centric model, while others emphasize geopolitical security failures and illicit supply chain breaches."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 7.0,
+ "composite": 7.2,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -26,8 +32,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [
+  "Chips",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -92,9 +103,9 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 7.0,
+   "composite": 7.2
   }
  ],
  "event_date": "2026-11-11T00:56:40+00:00"

@@ -1,19 +1,25 @@
 {
  "id": "01ccf7eb6dc3b7a0",
- "headline": "Major energy permitting reform bill clears Congress",
- "consensus_summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress.",
- "summary_long": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress. President Donald Trump has praised the controversial legislation and is expected to sign it into law, just weeks before Democrats take control of Congress following the historic midterm elections last month. The Bipartisan American Affordability and Jobs Act passed the House on Tuesday by a 249\u2013176 vote.",
- "simple_summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "US Congress passes major energy permitting reform bill",
+ "consensus_summary": "Both houses of the United States Congress have passed the Bipartisan American Affordability and Jobs Act, a major legislative reform intended to accelerate energy infrastructure projects. The bill alters procedures under several long-standing federal environmental laws to shorten review times and streamline permitting. While the legislation creates faster approval pathways for high-voltage electricity transmission lines needed for renewable energy, it simultaneously eases approval for fossil-fuel plants, pipelines, and data centers. The bill now awaits the president's signature to become law.",
+ "summary_long": "The U.S. House of Representatives and Senate have approved landmark energy permitting legislation, sending the bill to President Donald Trump for his signature. The law modifies processes under bedrock environmental statutes, including the National Environmental Policy Act, Clean Water Act, and Endangered Species Act, to prevent long administrative delays and legal challenges. Proponents argue the changes are essential to rapidly expand the nationwide power grid for renewable energy and lower electricity costs. However, environmental groups remain deeply divided: while transmission provisions are widely welcomed by clean-energy advocates, critics warn that weaker environmental oversight will lock in long-term fossil-fuel infrastructure and weaken regulatory protections for local communities. Independent modeling offers conflicting projections on whether the bill will ultimately reduce overall carbon emissions.",
+ "simple_summary": "The United States Congress passed a new law to speed up building power lines, pipelines, and power plants. Supporters say it will help build clean energy faster by cutting through red tape, but critics worry it will also make it easier to build polluting fossil fuel projects. The bill now goes to the president to be signed into law.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Independent analysis groups project the law will reduce overall carbon emissions, whereas some environmental organizations forecast emissions will increase under current administration policies."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 5.0,
+ "composite": 5.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -26,8 +32,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +81,9 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

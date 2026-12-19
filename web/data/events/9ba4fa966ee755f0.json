@@ -1,19 +1,19 @@
 {
  "id": "9ba4fa966ee755f0",
- "headline": "Linux app support fixes one of the Googlebooks\u2019 biggest problems",
- "consensus_summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome.",
- "summary_long": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option to have multiple Chrome profiles.",
- "simple_summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome.",
+ "headline": "Google releases Apps Lab to bring desktop Linux applications to Googlebooks",
+ "consensus_summary": "Google has launched a new software tool called Apps Lab for its Googlebooks line, enabling the installation and execution of desktop Linux applications and full desktop web browsers. The release addresses a major limitation of early Googlebook models, which were previously restricted to mobile browser environments and apps. The new utility automates installation processes for supported software packages, including desktop versions of Chrome, Slack, and Discord, while integrating launcher icons and notification support into the device's operating system.",
+ "summary_long": "Google has introduced Apps Lab, a utility designed to bring full desktop Linux application support to Googlebooks. When Googlebooks were first released earlier this year, reviewers and users noted that they were severely limited by mobile-centric browsers and lacked crucial desktop features such as multi-profile management in Chrome. Apps Lab resolves a portion of these shortcomings by allowing users to install desktop-grade software, including standard versions of Chrome, Slack, and Discord, either via manual file integration or an internal app catalog. The tool automatically handles installation steps, generates launcher shortcuts, and enables native notification integration. However, the feature is currently in an early preview stage and exhibits technical limitations. While Chromium-based browsers generally function well, alternative browsers like Firefox experience immediate crashes, and complex software such as Steam encounters errors upon launch, indicating that further development is required to achieve seamless compatibility.",
+ "simple_summary": "Google made a new tool called Apps Lab that lets people use regular computer programs on Googlebooks. Before this, these laptops could only run mobile phone versions of apps and websites. Now, users can easily install full computer programs like desktop web browsers and messaging tools.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -79,9 +79,9 @@
  "score_history": [
   {
    "at": "2026-12-17T22:39:10+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-17T22:39:10+00:00"

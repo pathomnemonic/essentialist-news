@@ -1,18 +1,24 @@
 {
  "id": "6a9e827f1e68b560",
- "headline": "New gas-powered US datacenters could add equivalent emissions to Germany\u2019s annual amount, study finds",
- "consensus_summary": "The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.",
- "summary_long": "The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found. The surging growth of datacenters to service the artificial intelligence industry will require as much as 191 gigawatts of new electricity generation, according to a count of planned projects by the Environmental Integrity Project (EIP). At least 130 new power plants running on gas, a fossil fuel, will be built specifically to fuel datacenters\u2019 energy needs rather than the wider grid.",
- "simple_summary": "The galloping pace of new datacenter construction in the US will add at least 130 new gas-fired power plants that will emit as much planet-heating pollution as Canada or Germany, a new analysis has found.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Analysis finds planned US AI datacenters rely on significant new gas power",
+ "consensus_summary": "A study by the Environmental Integrity Project indicates that at least 130 new gas-fired power plants are planned across the United States to supply energy exclusively for artificial intelligence datacenters. These facilities could generate up to 191 gigawatts of new electricity and produce roughly 864 million tons of greenhouse gas emissions annually, matching the yearly output of countries like Germany or Canada.",
+ "summary_long": "An analysis released by the Environmental Integrity Project reveals that the rapid expansion of artificial intelligence datacenters in the United States is driving the planned construction of at least 130 new gas-fired power plants. These facilities are designed to bypass regular electrical grid queues to meet the surging power demands of tech companies. When operating at full capacity, the plants would collectively emit about 864 million tons of greenhouse gases each year, alongside significant volumes of air pollutants such as nitrogen oxides and volatile organic compounds. While developers argue that AI infrastructure is essential for economic growth and national security, critics and environmental groups point to the substantial climate and public health costs associated with locking in fossil fuel reliance for emerging technologies.",
+ "simple_summary": "Tech companies are building many new computers for artificial intelligence. To power these computers, developers plan to build at least 130 new gas-burning power plants in the United States. These plants will create a large amount of pollution that heats up the Earth.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate local air pollution risks, while others focus on the total national greenhouse gas emissions."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "AI & Technology",
   "Climate & Energy"
  ],
  "source_count": 4,
@@ -30,7 +36,9 @@
   "Europe",
   "North America"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -81,9 +89,9 @@
  "score_history": [
   {
    "at": "2026-12-16T11:01:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-16T11:01:00+00:00"

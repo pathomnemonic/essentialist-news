@@ -1,19 +1,24 @@
 {
  "id": "eefae68f0380a08b",
- "headline": "Meet Skydive",
- "consensus_summary": "Use your computer at the speed of thought.",
- "summary_long": "Use your computer at the speed of thought. Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows. Skydive is a new interface for your computer that turns words into actions.",
- "simple_summary": "Use your computer at the speed of thought.",
- "sources_differ": null,
+ "headline": "OpenAI releases real-time desktop AI agent Skydive",
+ "consensus_summary": "OpenAI has introduced Skydive, a voice- and text-driven computer-use agent integrated into the ChatGPT desktop app for macOS and Windows. Utilizing real-time video and audio streams rather than traditional screenshot loops, the tool allows users to operate software, navigate applications, and execute workflows at significantly faster speeds.",
+ "summary_long": "OpenAI has launched Skydive, a new computer-use interface designed to let users control desktop software using natural voice or text instructions. Unlike previous iterations that relied on sequential screenshot loops, Skydive processes continuous live video and audio feeds to interact with applications in real time. Built upon advancements from the GPT-6 model family, the system is engineered to handle complex multi-step workflows rapidly while incorporating redesigned safety checks and user override controls. The feature is initially rolling out to ChatGPT Pro and Business Premium users on macOS and Windows, though regional restrictions currently apply to parts of Europe.",
+ "simple_summary": "OpenAI made a new tool called Skydive that lets you control your computer just by talking to it. The AI can see your screen in real time and click or type for you much faster than before.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the breakthrough in productivity and speed, while others focus heavily on privacy, cost, and safety concerns."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 5,
  "outlet_count": 5,
