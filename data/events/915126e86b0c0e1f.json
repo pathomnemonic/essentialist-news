@@ -1,21 +1,24 @@
 {
  "id": "915126e86b0c0e1f",
- "headline": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
- "consensus_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
- "summary_long": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
- "simple_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 3.0,
- "composite": 3.8,
- "pre_score": 4.6,
- "score_flags": [
-  "intent_cap"
+ "headline": "Waymo releases expanded safety data as Tesla seeks California robotaxi testing permits",
+ "consensus_summary": "Waymo has published an updated safety dataset covering 339 million miles driven across multiple US cities, claiming its autonomous driving system reduces injury-causing crashes compared to human drivers. Simultaneously, competitor Tesla has applied for a driverless testing permit in California, while industry analysts note differing methodology in how Tesla and Waymo report collision and injury statistics.",
+ "summary_long": "Autonomous vehicle operator Waymo released its expanded Safety Impact Data Hub report, incorporating driving metrics from six additional cities including Dallas, Houston, and Miami. Across 339 million operational miles, Waymo reports preventing more than two injury crashes daily relative to human driver baselines. Meanwhile, Tesla has filed an application for driverless testing permits in California, attempting to expand its robotaxi efforts into Waymo's primary operating territory. Public data comparisons reveal that while Tesla claims zero robotaxi injuries, applying Waymo's standardized crash reporting criteria indicates both companies currently operate at comparable injury crash rates per million miles.",
+ "simple_summary": "Waymo shared new data showing its self-driving cars have driven over 300 million miles and cause fewer accidents than human drivers. At the same time, Tesla is asking for permission to test its own driverless cars in California.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Tesla claims its robotaxi fleet has zero injuries, whereas applying Waymo's reporting rules to Tesla's data yields two injury crashes."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 3.0,
+ "permanence": 2.5,
+ "composite": 2.8,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -72,9 +75,9 @@
  "score_history": [
   {
    "at": "2026-12-16T18:58:31+00:00",
-   "scale": 4.5,
-   "permanence": 3.0,
-   "composite": 3.8
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-16T18:58:31+00:00"

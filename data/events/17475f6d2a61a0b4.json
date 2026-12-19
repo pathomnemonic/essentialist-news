@@ -1,15 +1,17 @@
 {
  "id": "17475f6d2a61a0b4",
- "headline": "NASA Releases First Images from the Nancy Grace Roman Space Telescope",
- "consensus_summary": "NASA has published the first images captured by the Nancy Grace Roman Space Telescope following its launch in August. The initial release features high-resolution observations of stellar formations, the Large Magellanic Cloud, and the center of the Milky Way, demonstrating a field of view substantially larger than that of the Hubble Space Telescope.",
- "summary_long": "NASA has released the first images captured by the Nancy Grace Roman Space Telescope following its launch from Cape Canaveral aboard a Falcon Heavy rocket in August. Positioned approximately a million miles from Earth, the observatory has shared early observations including a 1.3-pixel image of the Carina Nebula, detailed views of the Large Magellanic Cloud, and a deep-field survey aimed at mapping the large-scale structure of the universe. Project scientists emphasized the telescope's unprecedented data collection capacity and its wide field of view, which is designed to be at least one hundred times larger than Hubble's. The mission's core objectives include tracking dark energy, dark matter, and thousands of exoplanets using an onboard coronagraph to directly image distant worlds.",
- "simple_summary": "NASA has shared the first pictures taken by its new space telescope, named after Nancy Grace Roman. The telescope can see areas of space much wider than the old Hubble telescope can. Scientists plan to use it to study distant galaxies, find planets outside our solar system, and learn more about the universe.",
+ "headline": "NASA Releases First Operational Images from the Nancy Grace Roman Space Telescope",
+ "consensus_summary": "NASA has published the initial set of images captured by the Nancy Grace Roman Space Telescope following its launch in August. The released photographs, which include views of the Carina Nebula, the Large Magellanic Cloud, and the center of the Milky Way, demonstrate the observatory's wide-field imaging capabilities, which cover an area significantly larger than that of the Hubble Space Telescope.",
+ "summary_long": "NASA has released the first operational images from the Nancy Grace Roman Space Telescope, showcasing the observatory's unprecedented field of view and data-collection capacity. Launched in August and positioned roughly a million miles from Earth, the telescope returned high-resolution images of stellar nurseries, nearby galaxies, and the galactic core, including a 1.3-pixel view of the Carina Nebula containing millions of individual stars. Project scientists noted that the telescope's survey speed allows it to accumulate data volume equivalent to the entire historical archive of the Hubble Space Telescope in a matter of weeks. The mission is engineered to conduct wide-field surveys intended to map cosmic structure, aid in the investigation of dark energy and dark matter, and test coronagraph technology designed to directly image distant exoplanets.",
+ "simple_summary": "NASA showed the first pictures taken by a powerful new space telescope called the Nancy Grace Roman. The telescope can take huge, clear pictures of stars and galaxies much faster than older telescopes. Scientists will use it to learn more about how the universe is built and search for planets far away.",
  "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 4.9,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -74,6 +76,12 @@
  "score_history": [
   {
    "at": "2026-12-07T21:42:06+00:00",
+   "scale": 5.0,
+   "permanence": 4.5,
+   "composite": 4.8
+  },
+  {
+   "at": "2026-12-19T17:47:15.619669+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

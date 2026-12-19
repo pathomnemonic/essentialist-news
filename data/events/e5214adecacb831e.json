@@ -1,24 +1,26 @@
 {
  "id": "e5214adecacb831e",
- "headline": "US Department of Energy issues conditional multi-billion dollar loan for Utah geothermal expansion",
- "consensus_summary": "The United States Department of Energy has issued a conditional loan commitment of between $4.3 billion and $4.8 billion to Fervo Energy to support the gigawatt-scale expansion of its enhanced geothermal project in southwestern Utah.",
- "summary_long": "The United States Department of Energy's Office of Energy Dominance Financing has announced a conditional loan commitment ranging up to $4.8 billion to back Fervo Energy's Project Cape expansion in Utah. The funding aims to support the development of enhanced geothermal systems capable of delivering gigawatt-scale capacity. This financial backing follows Fervo's initial commercial operations at the site and represents a major federal investment in next-generation geothermal energy technology, despite past questions regarding company ties and broader shifts in domestic energy policy priorities.",
- "simple_summary": "The US government is lending billions of dollars to a clean energy company. The money will help build a giant geothermal power project in Utah that uses the heat from deep underground to make electricity.",
+ "headline": "US Department of Energy Issues Multibillion-Dollar Conditional Loan for Geothermal Expansion",
+ "consensus_summary": "The United States Department of Energy has issued a conditional loan commitment of between $4.3 billion and $4.8 billion to Fervo Energy. The funding aims to support the expansion of the Project Cape enhanced geothermal energy facility in southwestern Utah toward a gigawatt-scale capacity.",
+ "summary_long": "The United States Department of Energy has issued a conditional loan commitment ranging from $4.3 billion to $4.8 billion to support Fervo Energy's Project Cape expansion in southwestern Utah. The initiative is designed to scale the facility up to one gigawatt of enhanced geothermal capacity following the company's recent commercial operations at the site. While the administration backing the loan has publicly emphasized traditional fossil fuels, this multibillion-dollar commitment provides significant federal backing to next-generation geothermal energy technology, aiming to transition enhanced geothermal systems toward broader commercial viability.",
+ "simple_summary": "The United States government has promised a loan of more than four billion dollars to a clean energy company. The money will help build a very large geothermal power plant in Utah that makes electricity from heat deep inside the Earth.",
  "sources_differ": [
   {
    "type": "fact",
-   "text": "Outlets report varying exact loan amounts, citing figures between $4.3 billion and $4.8 billion."
+   "text": "Outlets report varying exact loan amounts ranging between $4.3 billion and $4.8 billion depending on the inclusion of capitalized interest."
   },
   {
    "type": "framing",
-   "text": "Some outlets emphasize political ironies involving past energy policy shifts, while others focus strictly on the technological and financial scale of the project."
+   "text": "Some outlets emphasize continuity in federal clean energy backing, while others frame the move as an ideological contradiction to broader administration energy policies."
   }
  ],
  "scale": 5.0,
  "permanence": 6.5,
  "composite": 5.8,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -109,6 +111,12 @@
  "score_history": [
   {
    "at": "2026-12-16T19:38:02+00:00",
+   "scale": 5.0,
+   "permanence": 6.5,
+   "composite": 5.8
+  },
+  {
+   "at": "2026-12-19T17:47:15.619669+00:00",
    "scale": 5.0,
    "permanence": 6.5,
    "composite": 5.8

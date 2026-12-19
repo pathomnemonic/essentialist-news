@@ -1,18 +1,18 @@
 {
  "id": "d26fbfba3a584b66",
- "headline": "Google Reverses Course on Gmail 'Send As' Removal While Proceeding with Other Phase-Outs",
- "consensus_summary": "Google has announced it will preserve the 'Send as' feature for third-party email addresses in Gmail, reversing its earlier plan to eliminate the capability. However, the company is still proceeding with the scheduled January 2027 discontinuation of Gmailify and web-based POP fetching for external mailboxes.",
- "summary_long": "Google has updated its roadmap for Gmail features, backtracking on an earlier announcement that would have removed the ability to send emails from non-Gmail addresses within the service. While the 'Send as' functionality will remain available, Google is still moving forward with plans to terminate Gmailify and web-based POP fetching for external accounts by January 2027. These incoming changes mean that while users can continue sending mail on behalf of other accounts, Gmail on the web will no longer serve as an integrated hub to fetch and organize messages from third-party inboxes like Outlook or Yahoo. Workarounds such as mobile app IMAP access and automatic email forwarding will remain available for users looking to manage multiple accounts.",
- "simple_summary": "Google changed its mind and will let you keep sending emails from other addresses inside Gmail. But starting in 2027, Gmail will stop pulling in your messages from other email services automatically on the web. You can still use phone apps or automatic forwarding to see your other messages.",
+ "headline": "Google Reverses Plan to Remove 'Send As' Feature from Gmail While Retiring Other Integration Tools",
+ "consensus_summary": "Google has adjusted its upcoming changes to Gmail, dropping plans to eliminate the 'Send as' feature for external email addresses while confirming that Gmailify and POP-based web fetching will still be discontinued in January 2027. Initial confusion arose after conflicting reports regarding the survival of the 'Send as' capability, but updated developer and help center communications clarify that users will still be able to send mail from non-Gmail addresses through the web interface, though automated fetching of external inboxes via POP and Gmailify will cease.",
+ "summary_long": "Google has partially reversed its previously announced changes to Gmail, confirming that the 'Send as' feature for managing and sending mail from non-Gmail addresses will remain intact on the web platform. However, the tech giant will still proceed with shutting down Gmailify and web-based POP fetching in January 2027, meaning Gmail will no longer function as a central web hub to automatically pull and filter messages from outside providers like Outlook or Yahoo. While initial reports suggested all external integration tools were being scrapped, follow-up clarifications revealed that users can still send mail using alternative addresses and manage external inboxes through IMAP on mobile applications or via email forwarding setups. The adjustment provides a reprieve for power users and enterprise workflows that rely on sending messages from secondary domains within the primary Gmail web interface.",
+ "simple_summary": "Google changed its mind about removing a feature from Gmail that lets you send emails from other addresses. You will still be able to use that feature, but Google will still stop letting Gmail automatically pull in messages from other email accounts on the web starting in January 2027.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Initial reports emphasized the complete phase-out of multi-account tools, while later updates highlighted Google's backtrack on the 'Send as' feature."
+   "text": "Early reports emphasized the complete elimination of external account management, while subsequent updates focused on the reversal regarding the 'Send as' function."
   }
  ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "scale": 2.5,
+ "permanence": 3.0,
+ "composite": 2.8,
  "pre_score": 5.2,
  "score_flags": [],
  "summary_kind": "llm",
@@ -93,9 +93,9 @@
  "score_history": [
   {
    "at": "2026-12-16T16:57:43+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-16T16:57:43+00:00"

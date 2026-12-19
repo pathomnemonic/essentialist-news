@@ -1,20 +1,17 @@
 {
  "id": "14046239f6d193f7",
- "headline": "Google and OpenAI Release Full-Duplex Multimodal AI Voice Models with Real-Time Video Capabilities",
- "consensus_summary": "Google has launched Gemini Live 1 and Gemini Live Duplex 1, real-time voice and multimodal AI models capable of listening, speaking, and processing live video feeds simultaneously. Released alongside similar updates from OpenAI for its GPT-Live models, the new systems enable full-duplex conversations where the AI can react instantly to user interruptions, audio cues, and live camera or screen sharing inputs.",
- "summary_long": "Google has expanded its real-time conversational AI offerings with the release of Gemini Live 1 and Gemini Live Duplex 1, joining concurrent updates from OpenAI that bring live video and screen sharing to voice-based AI assistants. The Duplex 1 model combines audio and video inputs into a single continuous stream, allowing the system to process what a user shows through a camera or screen while maintaining a fluid, uninterrupted conversation. This capability matches and extends previous demonstrations by both companies, moving voice assistants closer to natural, human-like interaction. While OpenAI handles conversation and backend reasoning through separate systems, Google integrates reasoning directly into its Live model. Both tools are now available to developers via APIs, though high costs, session limits, and compute requirements currently restrict heavy production use.",
- "simple_summary": "Google and OpenAI have released new artificial intelligence voice programs that can talk, listen, and watch through a phone camera all at the same time. These new tools let users have natural, back-and-forth conversations while showing the computer what is happening around them.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize Google's new model release as a catch-up effort against OpenAI, while others focus on its technical integration of audio and video into a single stream."
-  }
- ],
+ "headline": "OpenAI Introduces Real-Time Video and Audio Model for ChatGPT",
+ "consensus_summary": "OpenAI has released GPT-Live-1.2, a new voice and video model that allows ChatGPT to process audio, live camera feeds, and screen sharing simultaneously in real time. The updated model is now available to paid subscribers across mobile and desktop applications, and it is also accessible to developers through the OpenAI API.",
+ "summary_long": "OpenAI has rolled out GPT-Live-1.2, replacing its previous voice systems with an architecture capable of full-duplex processing across audio, video, and screen-sharing inputs. The model enables users to stream live footage from their device cameras or share their screens while conversing with the assistant, allowing for real-time visual and contextual guidance. Alongside the consumer rollout on iOS and Android for subscribers, the model is being made available to developers via the OpenAI API alongside an expansion of supported languages and voices. Competitors like Google have introduced similar multimodal real-time capabilities as conversational AI shifts toward continuous audio-visual interaction.",
+ "simple_summary": "OpenAI updated its chat assistant so it can see through your phone camera and watch your screen while you talk to it. The computer program can now answer questions about what it sees right away. This new feature is available for people using the app on their phones.",
+ "sources_differ": null,
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
- "pre_score": 5.3,
- "score_flags": [],
+ "permanence": 4.0,
+ "composite": 4.5,
+ "pre_score": 5.6,
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -40,17 +37,17 @@
   "9to5Mac",
   "Android Authority",
   "Golem.de",
-  "Hacker News",
   "MacRumors",
+  "OpenAI News",
   "TechCrunch",
   "The New Stack"
  ],
  "links": [
   {
-   "source": "The New Stack",
-   "url": "https://thenewstack.io/gemini-live-duplex-voice",
-   "title": "Google\u2019s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
-   "tier": 3,
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "tier": 1,
    "kind": "news"
   },
   {
@@ -68,9 +65,9 @@
    "kind": "news"
   },
   {
-   "source": "Hacker News",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/gemini-live-duplex-voice",
+   "title": "Google\u2019s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
    "tier": 3,
    "kind": "news"
   },
@@ -96,7 +93,7 @@
    "kind": "news"
   }
  ],
- "primary_link": "https://thenewstack.io/gemini-live-duplex-voice",
+ "primary_link": "https://openai.com/index/introducing-gpt-live-1-2",
  "story_arc_id": null,
  "score_history": [
   {
@@ -104,6 +101,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-19T17:47:15.619669+00:00",
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-16T23:01:14+00:00"
