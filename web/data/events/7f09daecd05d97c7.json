@@ -10,11 +10,13 @@
    "text": "Outlets differ on whether the budget passage represents a meaningful stabilization or merely a short-term delay of an inevitable financial crisis."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 4.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -74,6 +76,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-19T17:47:15.619669+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-18T20:29:27+00:00"

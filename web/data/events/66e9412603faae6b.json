@@ -1,19 +1,27 @@
 {
  "id": "66e9412603faae6b",
- "headline": "Sanctions, War and Economic Pressure: Why Iran Has Yet to Collapse",
- "consensus_summary": "Modern Diplomacy",
- "summary_long": "Modern Diplomacy",
- "simple_summary": "Modern Diplomacy",
- "sources_differ": null,
+ "headline": "Economic resilience in Iran persists despite long-term international sanctions and regional conflict",
+ "consensus_summary": "Despite enduring years of heavy international sanctions and regional conflict, analyses across multiple reports indicate that Iran's economy continues to resist total collapse, while experts warn that simply lifting sanctions and ending war would not automatically revive domestic economic stability.",
+ "summary_long": "Analyses from multiple international outlets indicate that the Iranian economy has successfully avoided systemic collapse despite decades of severe sanctions and ongoing regional military pressures. Observers note that while the country faces intense economic strain, structural adaptation and alternative trade mechanisms have allowed the economy to persist. However, economic analysts caution that structural domestic issues mean that the mere removal of sanctions or an end to active conflict would be insufficient to fully restore economic health. The reporting highlights a complex picture of endurance under external pressure balanced against deep-seated internal economic challenges.",
+ "simple_summary": "Even though other countries put heavy economic rules and pressure on Iran, its economy is still running. Experts say that just stopping the fights and lifting the rules would not instantly fix all of Iran's money problems.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Outlets differ on whether the primary threat to the economy is external sanctions or domestic structural mismanagement."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
- "pre_score": 5.1,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "permanence": 5.5,
+ "composite": 5.2,
+ "pre_score": 4.9,
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Macroeconomics",
+  "Geopolitics"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -29,7 +37,10 @@
  "regions": [
   "Middle East"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Conflict",
+  "Trade"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -39,6 +50,20 @@
   "Reuters"
  ],
  "links": [
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
+   "title": "Iran's economy is under siege, but resisting collapse",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Daily Sabah",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUswNWgzOTUzMy15elU1YmFKMXgtRllwU1BpckRuQVduOVh2X1JWRU9KdDNEeXlnSHJqWWNfNU5lNEtrWUNxS0lzeV9ZR0E4bWtqeEpReVc4Rnc3M1NhdGN1RVQyaDB5U1FCUTk0bTJSMzBicm1QRkFXSGE4cm5XcDRWaDRPUGltS1UydlAzV1p1WElCdk5CdlEzVdIBoAFBVV95cUxOMVhRT0tQVWFfWkNhNFJlMWV1cF90M0xZYlpPenl0Y051MGtweV9nTnZwbXBxZ2NEb2hZV2ViVXNRWGljR292U1g3QWZaT1pDcjE5dmx5Zy0wLWdfY2pVTTdRdUJIdFBpVjJISVo0Y25SeUpaMzVMQllxVUYtRXVuMmhHMkdtS1hPTU8zTG9kSkt6YjhLcWc1SC1JU3RuY0VL?oc=5",
+   "title": "Iran's economy is under siege, but resisting collapse | Daily Sabah",
+   "tier": 3,
+   "kind": "news"
+  },
   {
    "source": "Modern Diplomacy",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEhFWEV0S1BqdkhNQlBYLUxnNEdnUjBOX3BoUWl6ODJHdjVZNjF6MUdiUS1ReUFZLVhFc2hfaGNFZmREa2NBTmJYMFRPYzg5MU1rU0dSQWVtN3FVSDZlUkY5TXlRZkVKV1ZGR2lacm93MVVHWDAzMlhfRU9uUlppbGt4dGplbTY0TUp3Y2RrSFFZTElRVjR4Mm54Wl9EVjFhWGJscndn?oc=5",
@@ -52,31 +77,23 @@
    "title": "Ending war and sanctions alone won\u2019t revive Iran\u2019s economy, experts warn",
    "tier": 3,
    "kind": "news"
-  },
-  {
-   "source": "Daily Sabah",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUUswNWgzOTUzMy15elU1YmFKMXgtRllwU1BpckRuQVduOVh2X1JWRU9KdDNEeXlnSHJqWWNfNU5lNEtrWUNxS0lzeV9ZR0E4bWtqeEpReVc4Rnc3M1NhdGN1RVQyaDB5U1FCUTk0bTJSMzBicm1QRkFXSGE4cm5XcDRWaDRPUGltS1UydlAzV1p1WElCdk5CdlEzVdIBoAFBVV95cUxOMVhRT0tQVWFfWkNhNFJlMWV1cF90M0xZYlpPenl0Y051MGtweV9nTnZwbXBxZ2NEb2hZV2ViVXNRWGljR292U1g3QWZaT1pDcjE5dmx5Zy0wLWdfY2pVTTdRdUJIdFBpVjJISVo0Y25SeUpaMzVMQllxVUYtRXVuMmhHMkdtS1hPTU8zTG9kSkt6YjhLcWc1SC1JU3RuY0VL?oc=5",
-   "title": "Iran's economy is under siege, but resisting collapse | Daily Sabah",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
-   "title": "Iran's economy is under siege, but resisting collapse",
-   "tier": 3,
-   "kind": "news"
   }
  ],
- "primary_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeEhFWEV0S1BqdkhNQlBYLUxnNEdnUjBOX3BoUWl6ODJHdjVZNjF6MUdiUS1ReUFZLVhFc2hfaGNFZmREa2NBTmJYMFRPYzg5MU1rU0dSQWVtN3FVSDZlUkY5TXlRZkVKV1ZGR2lacm93MVVHWDAzMlhfRU9uUlppbGt4dGplbTY0TUp3Y2RrSFFZTElRVjR4Mm54Wl9EVjFhWGJscndn?oc=5",
+ "primary_link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5",
  "story_arc_id": null,
  "score_history": [
   {
-   "at": "2026-12-18T11:45:21+00:00",
+   "at": "2026-12-18T06:03:00+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-19T17:47:15.619669+00:00",
+   "scale": 5.0,
+   "permanence": 5.5,
+   "composite": 5.2
   }
  ],
- "event_date": "2026-12-18T11:45:21+00:00"
+ "event_date": "2026-12-18T06:03:00+00:00"
 }

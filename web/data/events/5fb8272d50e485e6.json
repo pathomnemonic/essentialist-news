@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize the procedural bypass of Congress as the primary story, while others focus on the ongoing military context in Gaza."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
+ "scale": 5.5,
+ "permanence": 4.5,
  "composite": 5.0,
  "pre_score": 6.8,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -172,6 +174,12 @@
    "at": "2026-12-19T00:58:50+00:00",
    "scale": 5.0,
    "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-19T17:47:15.619669+00:00",
+   "scale": 5.5,
+   "permanence": 4.5,
    "composite": 5.0
   }
  ],
