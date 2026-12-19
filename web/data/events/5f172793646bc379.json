@@ -1,0 +1,87 @@
+{
+ "id": "5f172793646bc379",
+ "headline": "Microsoft Advises Windows 11 Reinstallation Following Flawed Update",
+ "consensus_summary": "Microsoft has issued guidance regarding a software bug in the December Windows 11 update, identified by error code 0x800f081f, which fails to install properly and in some cases requires users to reinstall the operating system.",
+ "summary_long": "Microsoft has acknowledged a significant technical issue stemming from the December Windows 11 update cycle that causes installations to fail with the error code 0x800f081f. While automated repair tools and subsequent fixes have been distributed, the patches have not resolved the problem for all affected users, leading the company to recommend a full operating system reinstallation in persistent cases. This disruption highlights ongoing quality control challenges in large-scale software deployment, affecting IT administrators and individual users alike as they work to maintain security patching without compromising system stability.",
+ "simple_summary": "A recent computer update for Windows 11 has a serious bug that breaks the system. Because automatic fixes do not always work, Microsoft tells some users they must completely reinstall the software to fix the error.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the burden on enterprise IT teams, while others focus on general consumer remediation steps."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "de",
+  "en",
+  "es"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "20minutos",
+  "Golem.de",
+  "Semana",
+  "TechRepublic"
+ ],
+ "links": [
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/tecnologia/aplicaciones/microsoft-recomienda-reinstalar-windows-11-detectar-fallo-actualizaciones_7075223_0.html",
+   "title": "Microsoft recomienda reinstalar Windows 11 a usuarios tras detectar un fallo en sus actualizaciones",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/nach-update-panne-microsoft-raet-zur-neuinstallation-von-windows-11-2612-216532.html",
+   "title": "Nach Update-Panne: Microsoft r\ufffdt zur Neuinstallation von Windows 11",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-windows-11-december-update-repair",
+   "title": "Microsoft Addresses Windows 11 Update Failures: What IT Teams Should Do",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/tecnologia/articulo/windows-11-tiene-un-problema-que-preocupa-a-microsoft-esto-es-lo-que-debe-hacer-para-no-resultar-afectado/202646",
+   "title": "Windows 11 tiene un problema que preocupa a Microsoft: esto es lo que debe hacer para no resultar afectado",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.techrepublic.com/article/news-windows-11-december-update-repair",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-18T07:35:01+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-18T07:35:01+00:00"
+}
