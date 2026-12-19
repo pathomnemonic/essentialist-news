@@ -1,19 +1,25 @@
 {
  "id": "8cf32e9b09d3797d",
- "headline": "Meta Launches Optional 'Interests' Connector for Muse AI Agent to Personalize Ads Across Ecosystem",
- "consensus_summary": "Meta has introduced an optional 'Interests' connector for its Muse AI agent, enabling conversation summaries to be shared with Facebook and Instagram for targeted advertising and shopping recommendations. The feature will be enabled by default for new users and will begin powering ad personalization no earlier than March 31, while offering users visibility and editing tools over their shared profile data.",
- "summary_long": "Meta has rolled out a new optional feature called 'Interests' for its Muse personal AI assistant, bridging the gap between the standalone assistant and the company's broader family of applications. The connector compiles summaries of user interactions with Muse and shares them with Facebook and Instagram to drive targeted advertising and product recommendations. While presented as optional, the setting will default to active for all new users, requiring a manual opt-out in the application settings. Meta has stated that highly sensitive categories such as religious beliefs and sexual orientation will be excluded from the summaries, and users retain the ability to view and edit their compiled interest profiles. The rollout represents an early step in Meta's strategy to monetize its conversational AI products through ad integration and future subscription models.",
- "simple_summary": "Meta has added a new feature to its AI helper app called Muse. This feature looks at what you talk about with the AI and shares that information with Facebook and Instagram to show you more ads you might like. If you use a new account, this feature is turned on automatically, but you can turn it off in the settings.",
- "sources_differ": null,
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Meta introduces data-sharing connector between Muse AI agent and ad networks",
+ "consensus_summary": "Meta has rolled out an optional connector called Interests for its Muse AI agent, enabling conversation summaries to be shared with Facebook and Instagram for targeted advertising. While the feature is optional for existing users, it is enabled by default for new accounts, with personalized ad delivery scheduled to begin by late March. Additionally, Meta released the underlying Muse Realtime Voice model to developers and launched a local coding model, Muse Glimmer 1.5.",
+ "summary_long": "Meta has rolled out a new optional connector named Interests for its Muse artificial intelligence agent, permitting conversation summaries to be shared across Facebook and Instagram to drive targeted advertising and shopping recommendations. Although users can opt out or edit their interest profiles, the feature is enabled by default for new accounts, with data utilization for ad placement set to commence by the end of March. Alongside this consumer-facing integration, Meta has made the Muse Realtime Voice speech-to-speech model available to developers and released a local 30-billion parameter coding model, Muse Glimmer 1.5. These updates illustrate Meta's ongoing strategy to integrate conversational AI tools more deeply into its core advertising ecosystem while expanding its developer footprint.",
+ "simple_summary": "Meta is adding a new feature to its AI helper app called Muse. This feature will look at what you talk about with the AI and use that information to show you personalized ads on Facebook and Instagram. The setting is turned on by default for new users, but people can choose to turn it off.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the privacy implications of default data collection, while others focus on the technical capabilities of the new voice and coding models."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 4.0,
+ "composite": 4.5,
  "pre_score": 5.6,
  "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 8,
  "outlet_count": 8,
@@ -112,9 +118,9 @@
  "score_history": [
   {
    "at": "2026-12-17T08:15:00+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-17T08:15:00+00:00"
