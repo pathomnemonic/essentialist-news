@@ -1,25 +1,21 @@
 {
  "id": "915126e86b0c0e1f",
- "headline": "Waymo and Tesla Advance Autonomous Vehicle Efforts Amid Safety Data Benchmarking",
- "consensus_summary": "Autonomous vehicle operators Waymo and Tesla are expanding their driverless operations and face renewed scrutiny over safety performance. Waymo released an updated safety dataset covering 339 million driving miles across multiple U.S. cities, asserting that its system significantly reduces injury crashes compared to human drivers. Concurrently, Tesla applied for a permit to test fully autonomous vehicles in California, while industry analyses highlighted how differences in crash-reporting standards affect safety comparisons between the two rivals.",
- "summary_long": "Waymo published an expanded safety report detailing 339 million miles of driving data, incorporating figures from six newly added operational cities including Dallas, Houston, and Miami. The company asserts that its autonomous driving system prevents more than two injury-causing crashes per day relative to human driving baselines. Meanwhile, Tesla submitted an application for a driverless vehicle testing permit in California, taking an initial regulatory step toward launching a competing robotaxi service in Waymo's primary market. Analysis of safety disclosures shows that while Tesla reported zero injuries in its initial robotaxi testing, applying Waymo's broader crash definition yields nearly identical injury crash rates of roughly 0.64 per million miles for both companies, though Waymo has accumulated far more autonomous miles. Additionally, Waymo secured a promotional partnership with the San Francisco 49ers to serve as the team's official ride-hailing provider.",
- "simple_summary": "Waymo released new data showing its self-driving cars have fewer accidents than human drivers over hundreds of millions of miles. At the same time, Tesla asked California for permission to test driverless cars without human safety drivers. Reports show that when both companies count accidents the same way, their safety records are very similar.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Outlets frame the developments differently, with some emphasizing Waymo's safety milestones and partnerships while others focus on Tesla's permit application and safety reporting comparisons."
-  }
- ],
- "scale": 3.5,
- "permanence": 3.5,
- "composite": 3.5,
+ "headline": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
+ "consensus_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
+ "summary_long": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
+ "simple_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 3.0,
+ "composite": 3.8,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -76,9 +72,9 @@
  "score_history": [
   {
    "at": "2026-12-16T18:58:31+00:00",
-   "scale": 3.5,
-   "permanence": 3.5,
-   "composite": 3.5
+   "scale": 4.5,
+   "permanence": 3.0,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-12-16T18:58:31+00:00"
