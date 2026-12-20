@@ -1,24 +1,27 @@
 {
  "id": "46b53701aa50018e",
- "headline": "French AI lab Mistral releases Mistral 5 open-weight models with enterprise licensing limits",
- "consensus_summary": "French artificial intelligence developer Mistral AI has released its new Mistral 5 family of open-weight models, featuring the Nano and Flash variants, built in partnership with Nvidia using recursive self-improvement techniques. While the models offer high efficiency and compete on cost rather than raw intelligence against top-tier Chinese offerings, Mistral has introduced a revenue restriction requiring organizations with over $1 billion in annual revenue to secure a separate commercial agreement for enterprise use.",
- "summary_long": "French artificial intelligence developer Mistral AI has launched its new Mistral 5 family of open-weight models, starting with the Nano and Flash variants, which are designed to support tasks ranging from coding to finance. Built in partnership with Nvidia using recursive self-improvement techniques, the models prioritize high efficiency and low operating costs over raw capability, positioning themselves against dominant open-weight offerings from Chinese labs like Moonshot and DeepSeek. While the weights are made freely available for download and customization, Mistral has implemented a revenue restriction requiring organizations with annual revenue exceeding $1 billion to obtain a separate commercial agreement. This release arrives as Western businesses increasingly turn to open-weight models to control costs and navigate data sovereignty and security regulations under frameworks like the European Union's AI Act.",
- "simple_summary": "A French tech company named Mistral has released new, cheaper artificial intelligence models that anyone can download and use. However, very large companies with over one billion dollars in yearly revenue must pay Mistral for a special license to use them.",
+ "headline": "Mistral Releases Open-Weight Mistral 5 Models with Enterprise Licensing Restrictions",
+ "consensus_summary": "French artificial intelligence lab Mistral has released its Mistral 5 family of open-weight models, featuring the Nano and Flash variants. The new models are designed for high efficiency and lower operational costs compared to competitors, though they incorporate a licensing restriction requiring companies with over $1 billion in annual revenue to secure a separate agreement for enterprise use.",
+ "summary_long": "French AI developer Mistral has launched its new Mistral 5 family of open-weight models, consisting of the Nano and Flash variants. Built to handle tasks ranging from coding to finance, the models utilize recursive self-improvement training techniques developed in partnership with Nvidia. While they trail the performance metrics of leading open-weight models from Chinese labs such as Moonshot, Mistral positions the release as a cost-effective and legally compliant alternative for Western enterprises navigating data security regulations and geopolitical concerns. Alongside the technical release, the company introduced a commercial constraint requiring organizations with annual revenues exceeding $1 billion to negotiate bespoke agreements for enterprise deployment.",
+ "simple_summary": "A French tech company named Mistral has released new artificial intelligence models that are cheap to run and free for most businesses to download. However, very large companies with over one billion dollars in yearly revenue must pay for a special license to use them.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize Mistral's commercial licensing revenue gate, while others focus on its competitive positioning against Chinese open-weight models."
+   "text": "Some outlets emphasize the models' cost efficiency and competition with Chinese AI labs, while others highlight the new one-billion-dollar revenue threshold for enterprise licensing."
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -105,6 +108,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 5.0,
+   "permanence": 4.5,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-17T03:56:04+00:00"

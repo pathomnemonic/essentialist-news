@@ -1,15 +1,17 @@
 {
  "id": "2fd0a4033d6b1697",
- "headline": "Meta Releases Realtime Voice Model and Open-Weight Code Model to Developers",
- "consensus_summary": "Meta has made its Muse Realtime Voice speech-to-speech model and its Muse Glimmer 1.5 open-weight coding model available to developers through its API and partner platforms. The voice model provides low-latency conversational audio capabilities, competing directly with offerings from Google and OpenAI, while the coding model runs locally and handles programming tasks.",
- "summary_long": "Meta has expanded its developer offerings by releasing the speech-to-speech voice model that powers its Muse agent, along with a new dense open-weight coding model called Muse Glimmer 1.5. The Muse Realtime Voice model enables low-latency conversational audio applications and is accessible via the Meta Model API, LiveKit, and Pipecat. While testing shows its performance is slightly behind Google's top-tier offerings on certain benchmarks, Meta has positioned the model as a more cost-effective alternative. Additionally, the release of Muse Glimmer 1.5 allows developers to run a capable local coding model on standard hardware. These releases mark Meta's broader push to distribute its proprietary and open-weight AI infrastructure directly to third-party developers.",
- "simple_summary": "Meta is now letting other programmers use the special voice technology and computer code helpers that power its own AI apps. These new tools let computers talk back and forth with people quickly and help write computer programs. Meta hopes developers will use these tools to build their own smart apps.",
+ "headline": "Meta makes its Muse Realtime Voice speech model and Muse Glimmer 1.5 coding model available to developers",
+ "consensus_summary": "Meta Platforms has released its Muse Realtime Voice speech-to-speech model and its dense open-weight coding model, Muse Glimmer 1.5, to external developers via application programming interfaces and partner platforms. The voice model, which powers Meta's Muse AI agent, processes spoken instructions and generates synthetic replies within hundreds of milliseconds, competing directly with voice offerings from Google and OpenAI.",
+ "summary_long": "Meta Platforms has made its Muse Realtime Voice speech-to-speech model and Muse Glimmer 1.5 coding model available to developers through its Model API and partner services like LiveKit and Pipecat. The speech model is designed to handle conversational dialogue and route complex queries to backend language models while maintaining continuous speech. It benchmarks closely against similar offerings from Google and OpenAI, though it operates as a single-turn audio model rather than a fully concurrent duplex system. Alongside the voice release, Meta introduced Muse Glimmer 1.5, a 30-billion parameter open-weight model optimized for local execution and coding tasks. These releases expand Meta's developer ecosystem and position its infrastructure as a lower-cost alternative in the commercial AI voice and tooling markets.",
+ "simple_summary": "Meta now lets outside computer programmers use the artificial intelligence voice and coding tools that power its own software. These tools let apps talk out loud with users and help programmers write computer code. Meta is offering these features to compete with similar technology from companies like Google and OpenAI.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.0,
- "composite": 4.2,
+ "scale": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -94,9 +96,15 @@
  "score_history": [
   {
    "at": "2026-12-17T08:15:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.0,
-   "composite": 4.2
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 5.0,
+   "permanence": 4.5,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-17T08:15:00+00:00"

@@ -1,20 +1,22 @@
 {
  "id": "8a7553b4266fad11",
  "headline": "FDA Approves First Multi-Cancer Detection Blood Test",
- "consensus_summary": "The U.S. Food and Drug Administration has granted approval to Grail's Galleri blood test, marking the first time a diagnostic assay designed to screen for multiple types of cancer has received federal clearance. The approval follows mixed clinical trial results and recommendations from an advisory committee, entering the market amid ongoing medical debates regarding false positives, false reassurance, and clinical utility.",
- "summary_long": "The U.S. Food and Drug Administration has granted approval to Grail's Galleri test, making it the first blood-based screening assay capable of detecting signals from numerous cancer types to receive federal clearance. The milestone follows mixed clinical trial results and an advisory committee review, establishing a regulatory precedent for multi-cancer early detection technologies. While developers and proponents view the approval as a significant step forward for oncology screening, many medical specialists express caution, warning that the test's current accuracy profile risks causing patient confusion, unnecessary invasive follow-up procedures, or false reassurance regarding undetected malignancies. Grail emphasizes that the test is intended to complement, rather than replace, standard screening protocols such as mammography and colonoscopy.",
- "simple_summary": "U.S. health regulators have approved a new blood test that can look for many different kinds of cancer at once. Doctors disagree on how well the test works right now, with some worried it might cause unnecessary worry or miss some cancers.",
+ "consensus_summary": "The U.S. Food and Drug Administration has granted approval to Grail's Galleri test, marking the first time a blood test capable of screening for multiple types of cancer has received regulatory green light. The decision follows mixed clinical trial results and recommendations from an advisory committee, entering the market amid ongoing debate among specialists regarding the balance between early detection benefits and the risks of false positives or unnecessary follow-up procedures.",
+ "summary_long": "The U.S. Food and Drug Administration has approved Grail's Galleri test, establishing the first regulatory precedent for a blood-based screening assay capable of detecting signals from numerous cancer types across the body. This approval represents a major milestone for the emerging field of multi-cancer early detection, moving the technology from experimental status into the regulated marketplace despite reservations from certain medical experts. Critics and specialists have raised concerns that the test could produce false positives, lead to fruitless and frightening diagnostic searches, or provide false reassurance to patients who might neglect standard single-cancer screenings. Developers maintain that while the test is not definitive, it offers a novel approach to identifying malignancies that currently lack routine screening protocols.",
+ "simple_summary": "U.S. regulators have approved a new blood test that can look for many different kinds of cancer at once. Some doctors worry the test might cause worry with false results, while others hope it will help find hidden sicknesses earlier.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Some outlets emphasize the milestone for emerging biotech, while others focus primarily on medical warnings about patient confusion and unproven clinical benefits."
+   "type": "framing",
+   "text": "Some outlets emphasize the historic milestone of the first multi-cancer approval, while others highlight expert warnings about patient confusion and unproven clinical benefits."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -106,6 +108,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-15T16:45:31+00:00"

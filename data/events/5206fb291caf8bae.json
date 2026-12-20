@@ -1,24 +1,22 @@
 {
  "id": "5206fb291caf8bae",
- "headline": "U.S. housing market contracts significantly as supply outpaces population growth",
- "consensus_summary": "U.S. housing starts declined more than anticipated in November, capping a year of severe downturn for the residential real estate sector despite a broader national economy avoiding recession. Data indicates that housing stock growth has significantly outpaced overall population growth over a two-year period, pointing toward potential oversupply issues in coming years.",
- "summary_long": "U.S. housing starts fell more than expected in November, leaving the residential real estate market in a considerably weaker position at the end of the year than anticipated at its outset. While the broader U.S. economy has avoided a recession, the housing market remains severely constrained, muting a sector that typically drives broader economic activity. Meanwhile, housing stock growth has vastly outpaced population gains over a recent two-year period, with the construction of millions of new units far exceeding demographic growth. Analysts suggest this widening gap between housing supply and population growth points to a structural oversupply that will heavily influence both the housing and labor markets in the coming years.",
- "simple_summary": "Building new homes slowed down more than expected toward the end of the year, while the number of newly built homes grew much faster than the population. This means the housing market is struggling even though the rest of the economy is okay, which could lead to too many empty homes in the future.",
+ "headline": "U.S. Housing Market Faces Severe Oversupply and Slowdown Amid Demographic Shifts",
+ "consensus_summary": "U.S. housing starts declined more than expected in November, leaving the residential real estate market in a severe slowdown while the broader economy avoids a recession. Data indicates that housing stock growth significantly outpaces population growth, driven by millions of new units built over a two-year period against sluggish demographic increases.",
+ "summary_long": "U.S. housing starts fell more than expected in November, compounding a difficult year for the residential real estate market that has sharply underperformed broader economic indicators. While the wider economy avoids recessionary conditions, the housing sector remains constrained by high costs and sluggish activity. Concurrently, data shows that the national housing stock has expanded by roughly three million units over a two-year period, far exceeding the population growth of about 1.62 million over the same timeframe. This widening gap between supply and population growth points toward a substantial oversupply of housing units heading into 2027, which analysts warn will exert sustained downward pressure on prices and alter dynamics across both the labor and real estate markets.",
+ "simple_summary": "Building new homes slowed down more than expected at the end of the year. At the same time, builders have made far more new homes than the number of people moving in. This mismatch means there will likely be too many empty homes and a weak housing market in the coming years.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Some outlets focus strictly on monthly construction declines, while others emphasize long-term demographic imbalances between population growth and new housing stock."
-  },
-  {
    "type": "forecast",
-   "text": "Reports diverge on whether the growing gap between housing supply and population will primarily trigger market oversupply or continue to affect broader economic indicators."
+   "text": "Outlets differ on whether the current housing slowdown will stabilize soon or worsen significantly into an oversupply crisis by 2027."
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 3.5,
+ "composite": 4.2,
  "pre_score": 5.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -93,6 +91,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 5.0,
+   "permanence": 3.5,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-18T05:20:17+00:00"
