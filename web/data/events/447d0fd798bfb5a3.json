@@ -1,22 +1,20 @@
 {
  "id": "447d0fd798bfb5a3",
- "headline": "Google to Retire POP Fetching and Gmailify in Gmail by January 2027",
- "consensus_summary": "Google has announced plans to discontinue several cross-platform features in its Gmail service by January 2027, including POP fetching and Gmailify, which currently allow users to integrate and manage third-party email accounts directly within the Gmail web interface. While initial conflicting reports suggested the 'Send as' feature would also be entirely removed or subject to sudden changes, subsequent clarifications confirmed that sending mail on behalf of external addresses will remain supported, though users relying on automated web-based inbox aggregation will need to transition to alternative methods such as mobile app IMAP settings or direct email forwarding.",
- "summary_long": "Google has announced that it will deprecate several auxiliary inbox integration features within Gmail by January 2027, ending support for POP fetching and Gmailify on the web. These features historically allowed users to pull messages from external providers like Outlook into a single Gmail inbox, applying Google's spam filters and organizational tools to third-party accounts. Early reporting created temporary confusion by suggesting the 'Send as' feature was also marked for immediate elimination, but later updates clarified that sending mail from external addresses will continue to function. Affected power users and enterprise IT administrators will need to adapt their workflows ahead of the 2027 deadline by utilizing native mobile applications, configuring automatic email forwarding, or employing standalone email clients.",
- "simple_summary": "Starting in January 2027, Google will remove tools from Gmail that let you check and organize your other email accounts in one web inbox. You will still be able to send emails using other addresses, but if you want to view outside emails inside Gmail on a computer, you will need to use different apps or set up automatic forwarding.",
+ "headline": "Google to Retire POP Fetching and Gmailify in Gmail by 2027",
+ "consensus_summary": "Google has announced plans to discontinue several web-based inbox management features in Gmail by January 2027, including Gmailify and POP fetching, while clarifying that users will still be able to send mail from alternative addresses on the web and access external accounts via mobile applications.",
+ "summary_long": "Google will remove several cross-platform email management tools from the web version of Gmail by January 2027, officially ending support for Gmailify, POP fetching, and certain third-party sending configurations on the browser interface. Initial reporting created confusion regarding whether the 'Send as' feature would be entirely eliminated, but subsequent updates clarified that the ability to send emails from external addresses will remain supported, though automated web-based fetching of third-party inboxes will cease. Affected users will still be able to manage multiple accounts using Gmail's mobile applications via IMAP or by configuring automatic forwarding from their other email providers, shifting the paradigm for power users who previously relied on the web client as a centralized multi-provider hub.",
+ "simple_summary": "Google will stop letting people check their other email accounts directly inside the Gmail website by January 2027. You will still be able to use the Gmail phone app or set up automatic forwarding to see your other messages.",
  "sources_differ": [
   {
    "type": "fact",
-   "text": "Initial reports differed on whether Google intended to eliminate the 'Send as' feature entirely or only remove Gmailify and POP fetching."
+   "text": "Initial reports claimed Google was completely killing the 'Send as' feature, which later coverage corrected to note that the feature is being retained."
   }
  ],
- "scale": 3.0,
- "permanence": 3.0,
- "composite": 3.0,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.2,
- "score_flags": [
-  "intent_cap"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -94,9 +92,9 @@
  "score_history": [
   {
    "at": "2026-12-16T16:57:43+00:00",
-   "scale": 3.0,
-   "permanence": 3.0,
-   "composite": 3.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-16T16:57:43+00:00"

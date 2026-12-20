@@ -1,19 +1,31 @@
 {
  "id": "01ccf7eb6dc3b7a0",
- "headline": "Major energy permitting reform bill clears Congress",
- "consensus_summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress.",
- "summary_long": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress. President Donald Trump has praised the controversial legislation and is expected to sign it into law, just weeks before Democrats take control of Congress following the historic midterm elections last month. The Bipartisan American Affordability and Jobs Act passed the House on Tuesday by a 249\u2013176 vote.",
- "simple_summary": "After years of failed attempts, a major energy permitting bill has finally cleared both chambers of Congress.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "US Congress passes major energy permitting reform bill",
+ "consensus_summary": "Both chambers of Congress have approved the Bipartisan American Affordability and Jobs Act of 2026, a sweeping energy permitting and infrastructure reform bill awaiting President Trump's signature. The legislation alters several major environmental laws to expedite the construction of energy projects, aiming to accelerate the expansion of high-voltage transmission lines while simultaneously supporting fossil-fuel infrastructure.",
+ "summary_long": "The US Congress has passed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) following years of failed attempts at energy permitting reform. The legislation cleared both the House and the Senate with bipartisan support and now awaits signature by President Trump. BAAJA introduces sweeping changes to bedrock environmental statutes like the Clean Water Act and the National Environmental Policy Act to streamline the approval process for major infrastructure projects. While proponents argue the reforms are essential for rapid transmission line buildout and renewable energy integration, opponents warn that provisions weakening environmental oversight and insulating projects from regulatory delays will permanently benefit fossil-fuel development and increase carbon emissions.",
+ "simple_summary": "The US Congress has passed a major new law to make it faster and easier to build energy projects like power lines and power plants. The rules change older environmental laws to speed up construction. Supporters say this will help build clean energy sources, but critics worry it will help fossil fuels and harm the environment.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Independent models project net emission reductions from the bill, whereas other modeling suggests emissions could rise depending on future executive actions."
+  },
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the division among environmental groups over the bill's compromises, while others focus primarily on the bipartisan legislative victory."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +39,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Legislation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +84,9 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"
