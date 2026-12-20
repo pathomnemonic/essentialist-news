@@ -1,48 +1,48 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-19T21:25:27.501185+00:00",
+ "generated_at": "2026-12-20T01:14:31.943314+00:00",
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 10615,
-   "events_published": 8,
+   "raw_items": 10391,
+   "events_published": 4,
    "above_bar": 0
   },
   {
    "domain": "Science & Medicine",
-   "raw_items": 3686,
-   "events_published": 9,
+   "raw_items": 3706,
+   "events_published": 10,
    "above_bar": 0
   },
   {
    "domain": "AI & Technology",
    "raw_items": 3694,
-   "events_published": 5,
+   "events_published": 7,
    "above_bar": 1
   },
   {
    "domain": "Macroeconomics",
-   "raw_items": 2377,
-   "events_published": 6,
+   "raw_items": 2376,
+   "events_published": 8,
    "above_bar": 1
   },
   {
    "domain": "Climate & Energy",
-   "raw_items": 1824,
-   "events_published": 11,
+   "raw_items": 1834,
+   "events_published": 24,
    "above_bar": 0
   },
   {
    "domain": "Policy & Law",
-   "raw_items": 2161,
-   "events_published": 21,
+   "raw_items": 2157,
+   "events_published": 20,
    "above_bar": 0
   }
  ],
  "totals": {
-  "raw_items": 24580,
-  "events_published": 44,
+  "raw_items": 24161,
+  "events_published": 51,
   "above_bar": 1
  },
  "score_bands": [
@@ -54,12 +54,12 @@
   {
    "min": 1.0,
    "max": 2.0,
-   "count": 2
+   "count": 1
   },
   {
    "min": 2.0,
    "max": 3.0,
-   "count": 14
+   "count": 12
   },
   {
    "min": 3.0,
@@ -69,12 +69,12 @@
   {
    "min": 4.0,
    "max": 5.0,
-   "count": 11
+   "count": 14
   },
   {
    "min": 5.0,
    "max": 6.0,
-   "count": 6
+   "count": 13
   },
   {
    "min": 6.0,
@@ -2381,12 +2381,12 @@
  ],
  "funnel": {
   "feeds_read": 456,
-  "items_read": 24580,
-  "items_after_dedup": 24127,
-  "events_grouped": 19181,
-  "candidates_eligible": 947,
+  "items_read": 24161,
+  "items_after_dedup": 23741,
+  "events_grouped": 19042,
+  "candidates_eligible": 891,
   "candidates_taken": 150,
-  "events_scored": 29,
-  "events_published": 44
+  "events_scored": 44,
+  "events_published": 51
  }
 }
