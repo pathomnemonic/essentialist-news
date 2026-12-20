@@ -1,10 +1,15 @@
 {
  "id": "4ac227f30ed0dd33",
- "headline": "Meta opens its real-time speech-to-speech AI voice model to developers",
- "consensus_summary": "Meta has released its Muse Realtime Voice model to external developers via its API, entering the commercial speech-to-speech AI market alongside competing offerings from Google and OpenAI.",
- "summary_long": "Meta has made its Muse Realtime Voice model available to developers through the Meta Model API, as well as integration platforms like LiveKit and Pipecat. The speech-to-speech model, which serves as the audio interface for Meta's Muse agent, handles conversational turn-taking while routing more complex reasoning tasks to backend language models. Benchmark testing places its performance close to Google's Gemini Live offerings while undercutting competitors on pricing for both audio generation and backend reasoning tokens. Although the model supports dozens of languages and hundreds of voices, it currently operates asynchronously rather than as a true full-duplex system and processes audio input exclusively without visual capabilities.",
- "simple_summary": "Meta is letting outside programmers use the artificial intelligence voice system that powers its talkative assistant. This tool can chat with people and works almost as well as similar products from Google, but at a lower cost.",
- "sources_differ": null,
+ "headline": "Meta Releases Muse Realtime Voice Model and Developer API",
+ "consensus_summary": "Meta has made its Muse Realtime Voice speech-to-speech model available to developers via its API and platforms like LiveKit and Pipecat. Positioned as a lower-cost alternative to similar offerings from Google and OpenAI, the model is designed to handle conversational audio directly while delegating complex reasoning to backend language models.",
+ "summary_long": "Meta has opened access to Muse Realtime Voice, the speech-to-speech model that powers its Muse agent, allowing external developers to integrate the technology into their own applications. Available through Meta's Model API as well as LiveKit and Pipecat, the model is priced competitively against offerings from Google and OpenAI. While it does not support full duplex operation or video inputs like some competing systems, it handles conversational audio directly and routes more complex tasks to backend language models such as Meta's Ember or Muse Spark. The release marks Meta's broader commercial push into real-time voice developer tools, offering lower token and inference costs compared to established industry benchmarks.",
+ "simple_summary": "Meta is letting other computer programmers use the voice technology that powers its AI assistant, Muse. This tool allows applications to talk with users out loud. Meta hopes developers will use it because it costs less than similar tools made by companies like Google.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the developer availability of the voice model, while others focus on its integration into Meta's advertising ecosystem."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,

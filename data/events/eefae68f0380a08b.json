@@ -1,18 +1,18 @@
 {
  "id": "eefae68f0380a08b",
  "headline": "OpenAI Releases Real-Time Desktop Agent for ChatGPT",
- "consensus_summary": "OpenAI has introduced Skydive, a new voice and text-driven computer control agent integrated into the ChatGPT desktop application for macOS and Windows. The tool uses a continuous video feed and direct audio streams to let users direct the AI to navigate applications, click, type, and complete workflows at speeds significantly faster than previous implementations.",
- "summary_long": "OpenAI has introduced Skydive, a real-time computer-control agent designed to operate desktop applications through voice and text commands. Built on advancements from the GPT-6 model family, the tool streams live desktop video and audio directly to the model, bypassing the slower screenshot-and-response loops of earlier iterations. While early testers and reviewers note the potential for major workflow acceleration, security analysts and business technology experts have raised questions regarding privacy safeguards, computational costs, and the operational risks of granting autonomous agents direct control over desktop operating systems.",
- "simple_summary": "A new computer helper called Skydive lets people control their computers just by talking to it. It can look at your screen and click buttons for you much faster than older versions. However, experts warn that it brings new privacy and security concerns.",
+ "consensus_summary": "OpenAI has launched Skydive, a new desktop interface for ChatGPT that allows users to operate their Mac and Windows computers using real-time voice and text instructions. The tool streams live video and audio directly to frontier models, enabling the AI to navigate applications, click, and type significantly faster than previous generations of computer-use agents. Available initially to paid subscribers on macOS and Windows, the rollout includes redesigned real-time safety checks and privacy controls that do not permanently store screen captures or audio feeds.",
+ "summary_long": "OpenAI has introduced Skydive, a real-time computer-use agent integrated into the ChatGPT desktop application for macOS and Windows. The software represents a shift from screenshot-based interactions to a continuous live video and audio feed, allowing the model to observe desktop activity and execute tasks such as navigating applications, filling out forms, and annotating screens at speeds significantly outpacing prior iterations. Built on recent improvements in the GPT-6 model family, the system incorporates customized mouse speeds, real-time audio-visual collaboration, and dedicated safety safeguards that monitor and interrupt actions before they are executed. While analysts note that the technology streamlines complex software workflows and opens new avenues for human-computer interaction, significant barriers remain regarding enterprise adoption, subscription costs, and user privacy concerns associated with granting an AI full operational control over a personal computer.",
+ "simple_summary": "OpenAI released a new tool called Skydive that lets you control your computer just by talking or typing to ChatGPT. The AI can watch your screen in real time and open apps, click buttons, and do work much faster than before. It is currently available for people who pay for ChatGPT on Mac and Windows computers.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the breakthrough in workflow speed and natural interaction, while others focus primarily on enterprise privacy and security barriers."
+   "text": "Some outlets emphasize the breakthrough in computing workflows and speed, while others focus primarily on enterprise adoption hurdles, privacy, and cost."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 7.0,
+ "permanence": 6.5,
+ "composite": 6.8,
  "pre_score": 5.3,
  "score_flags": [],
  "summary_kind": "llm",
@@ -84,9 +84,9 @@
  "score_history": [
   {
    "at": "2026-12-14T18:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.0,
+   "permanence": 6.5,
+   "composite": 6.8
   }
  ],
  "event_date": "2026-12-14T18:00:00+00:00"
