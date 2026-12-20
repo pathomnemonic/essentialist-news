@@ -1,24 +1,26 @@
 {
  "id": "01ccf7eb6dc3b7a0",
- "headline": "United States Congress passes major energy permitting overhaul",
- "consensus_summary": "The United States Congress has approved the Bipartisan American Affordability and Jobs Act, a significant legislative overhaul designed to accelerate federal environmental reviews and ease approvals for energy infrastructure. Passing the House after earlier approval in the Senate, the legislation amends processes under foundational statutes including the National Environmental Policy Act and the Clean Water Act. The measure aims to expedite the construction of long-distance electrical transmission lines, power plants, pipelines, and data centers. It now goes to President Donald Trump, who has indicated support and is expected to sign it into law.",
- "summary_long": "Both chambers of the United States Congress have approved the Bipartisan American Affordability and Jobs Act (BAAJA), passing major reforms to federal permitting rules that govern large infrastructure projects. Co-authored by Democratic senators and passed with broad Republican and moderate Democratic backing, the legislation reduces review times and limits administrative revocations of approved permits. Backers argue the changes are vital to unlocking the stalled transmission grid required to transport renewable electricity from remote solar and wind installations to population centers. However, the bill has split environmental organizations: while clean energy trade groups and some climate policy advocates support the compromise, conservation groups warn that weakening review standards under the Endangered Species Act and Clean Water Act will fast-track fossil fuel pipelines and industrial facilities. The act now heads to the president's desk, after which federal regulatory agencies must write administrative rules to implement the statutory revisions.",
- "simple_summary": "Lawmakers in the United States voted to change the rules for approving big energy projects like power lines, power plants, and pipelines. Supporters say the new rules will make it much faster to build new electrical grids for clean energy. Critics worry the law weakens environmental protections and will also make it easier to build oil and gas projects.",
+ "headline": "US Congress passes major energy permitting reform bill",
+ "consensus_summary": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act, sweeping energy permitting legislation that now heads to President Donald Trump to be signed into law. The measure overhauls federal review procedures under landmark environmental statutes to accelerate the approval and construction of major infrastructure. Designed primarily to untangle regulatory bottlenecks delaying long-distance electric transmission lines, the bill also expedites approvals for fossil-fuel pipelines and industrial projects, dividing environmental groups and clean energy advocates over its net climate impact.",
+ "summary_long": "Both chambers of the US Congress have approved the Bipartisan American Affordability and Jobs Act, sending the most consequential overhaul of federal infrastructure permitting in decades to President Donald Trump, who is expected to sign it. The legislation cleared the House by a 249\u2013176 vote following prior Senate approval, propelled by broad Republican support alongside a minority of Democrats. The law alters regulatory processes under the National Environmental Policy Act, the Clean Water Act, and the Endangered Species Act to shorten project review timelines and insulate approved developments from administrative revocations. Proponents, including clean energy developers and several climate lawmakers, argue that streamlined permitting is vital to rapidly build interstate transmission lines required to connect renewable generation to the electrical grid. Conversely, prominent environmental and tribal advocacy groups oppose the bill, cautioning that rolling back bedrock environmental review standards will facilitate new oil and gas infrastructure, lock in long-term emissions, and weaken local community protections.",
+ "simple_summary": "United States lawmakers have approved a new law to make it much faster to build large energy projects. The rules will help companies build long power lines that carry solar and wind energy to cities, but they also make it easier to build oil and gas pipes. Environmental groups are divided over whether the law will ultimately help or harm the planet.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Climate groups and analysts disagree on whether the reform will ultimately decrease greenhouse gas emissions via faster grid construction or increase them by locking in new fossil fuel infrastructure."
+   "type": "framing",
+   "text": "Energy trade publications focus primarily on the relief the bill provides to renewable and storage queues, whereas broader reporting centers on the political rift the bill created between traditional environmental allies."
   },
   {
-   "type": "framing",
-   "text": "Mainstream energy reporting highlights the political rift among environmental organizations, whereas trade outlets focus more narrowly on the timeline toward presidential enactment."
+   "type": "forecast",
+   "text": "Independent energy researchers project the reforms will reduce national emissions on balance, while conservation groups model a net emissions increase if fossil projects are prioritized over renewables."
   }
  ],
- "scale": 6.0,
+ "scale": 6.5,
  "permanence": 5.0,
- "composite": 5.5,
+ "composite": 5.8,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -87,6 +89,12 @@
    "scale": 6.0,
    "permanence": 5.0,
    "composite": 5.5
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 6.5,
+   "permanence": 5.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

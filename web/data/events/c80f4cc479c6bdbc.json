@@ -10,11 +10,13 @@
    "text": "While some outlets emphasize the bipartisan rebuke of the administration's policy, others focus on the President's characterization of the bill as a victory for his administration."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -75,6 +77,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-18T17:00:00+00:00"

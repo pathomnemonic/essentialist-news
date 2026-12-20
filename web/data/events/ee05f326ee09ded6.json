@@ -1,25 +1,21 @@
 {
  "id": "ee05f326ee09ded6",
- "headline": "EFF Releases Browser Extension to Remove AI Overviews from Search Engines",
- "consensus_summary": "The Electronic Frontier Foundation has launched a browser extension named Just the Links, which removes AI-generated summaries from Google and Bing search results. The release follows a settlement between Google and the Federal Trade Commission in which Google agreed to let schools opt out of AI search features, prompting digital rights advocates to demand similar controls for all users.",
- "summary_long": "The Electronic Frontier Foundation has released a free, open-source browser extension called Just the Links, designed to remove AI-generated summaries from Google Search and Bing. The tool arrives in the wake of an FTC settlement requiring Google to provide schools with an option to disable AI search features. While that concession applies strictly to educational institutions, consumer advocacy groups argue that all internet users should possess the ability to turn off unwanted AI integrations. The extension operates across major browsers without disrupting standard search functionality or requiring user accounts, offering an alternative for individuals seeking traditional search results.",
- "simple_summary": "A digital rights group has made a new browser tool that hides AI summaries from Google and Bing. This comes after Google agreed to let schools turn off AI search features following a settlement with the government. Activists say everyone should be able to turn off these summaries, not just students.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the technical capabilities of the new browser extension, while others focus on the political campaign calling on Google to expand its opt-out settings."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Google, Don\u2019t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+ "consensus_summary": "Google announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features.",
+ "summary_long": "Google announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators demanding more control over the use of AI in schools. But as a trillion-dollar monopolist Google must go further to ensure all users have control over AI tools.",
+ "simple_summary": "Google announced that as part of an FTC settlement, it will let schools choose a version of its search tools without AI features.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 3.5,
+ "composite": 4.0,
  "pre_score": 4.8,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -77,9 +73,15 @@
  "score_history": [
   {
    "at": "2026-12-17T21:52:28+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 4.5,
+   "permanence": 3.5,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-17T21:52:28+00:00"

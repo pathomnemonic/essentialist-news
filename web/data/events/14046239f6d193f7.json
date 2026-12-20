@@ -1,15 +1,17 @@
 {
  "id": "14046239f6d193f7",
- "headline": "OpenAI Introduces Real-Time Video and Audio Model for Consumer Apps and APIs",
- "consensus_summary": "OpenAI has released GPT-Live-1.2, a new voice model that incorporates native full-duplex video and screen-sharing capabilities for consumer applications and developers. The model allows users to interact with artificial intelligence through simultaneous listening, speaking, and visual processing using device cameras or screen feeds. Available immediately to paying subscribers on mobile platforms and through developer application programming interfaces, the software expands real-time multimodal interaction to a broader user base.",
- "summary_long": "OpenAI has released GPT-Live-1.2, a new voice model that incorporates native full-duplex video and screen-sharing capabilities for consumer applications and developers. The model allows users to interact with artificial intelligence through simultaneous listening, speaking, and visual processing using device cameras or screen feeds. Available immediately to paying subscribers on mobile platforms and through developer application programming interfaces, the software expands real-time multimodal interaction to a broader user base. This release follows similar capability announcements from competitors like Google, reflecting a broader industry shift toward real-time multimodal assistants that can observe physical environments and user screens to provide contextual guidance.",
- "simple_summary": "A company made a new computer program that can see, hear, and talk at the same time. People can use their phone cameras to show the program what they are looking at and ask questions about it. The technology is now available to millions of users on their phones.",
+ "headline": "OpenAI Introduces GPT-Live-1.2 with Native Full-Duplex Video Capabilities",
+ "consensus_summary": "OpenAI has launched GPT-Live-1.2, a new voice model that incorporates native full-duplex video and screen-sharing capabilities across its mobile and API platforms. The model allows users to engage in real-time voice conversations while simultaneously sharing live camera feeds or phone screens, enabling the AI to see, hear, and respond concurrently. The update also introduces fifteen new voices, expands language support, and rolls out as the default voice model for paying subscribers.",
+ "summary_long": "OpenAI has launched GPT-Live-1.2, its latest voice model featuring native full-duplex video and screen-sharing capabilities for mobile applications and developer APIs. This update allows users to interact with the artificial intelligence through simultaneous voice and video streams, enabling the system to observe physical environments, analyze smartphone screens, and provide real-time guidance or translation. The technology builds upon previous full-duplex audio architectures by integrating continuous video frame processing alongside speech recognition. Alongside consumer availability for subscription tiers, the model is accessible to developers via the OpenAI API to build multimodal voice-and-vision agents. The release coincides with similar multimodal rollouts from competitors like Google, marking a broader industry shift toward real-time sensory integration in consumer AI assistants.",
+ "simple_summary": "A company called OpenAI has updated its computer voice assistant so that it can see through your phone camera while you talk to it. The computer can now look at things in the real room with you or see your phone screen to help answer questions right away. This new feature is now available for people who use the application on their phones.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
+ "scale": 6.0,
+ "permanence": 4.0,
  "composite": 5.0,
  "pre_score": 5.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -28,9 +30,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Artificial Intelligence"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -100,6 +100,12 @@
    "at": "2026-12-16T23:01:14+00:00",
    "scale": 5.0,
    "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 6.0,
+   "permanence": 4.0,
    "composite": 5.0
   }
  ],

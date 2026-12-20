@@ -1,19 +1,21 @@
 {
  "id": "17475f6d2a61a0b4",
- "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
- "consensus_summary": "NASA has released the first images from the Nancy Grace Roman Space Telescope, and experts say they are already illuminating the universe in eye-popping detail.",
- "summary_long": "NASA has released the first images from the Nancy Grace Roman Space Telescope, and experts say they are already illuminating the universe in eye-popping detail. The images showcase a host of phenomena, from stellar nurseries to the core of the Milky Way Galaxy \u2014 and the telescope's handlers say this is just the start. The Roman Telescope launched from NASA's Kennedy Space Center in Florida on Aug.",
- "simple_summary": "NASA has released the first images from the Nancy Grace Roman Space Telescope, and experts say they are already illuminating the universe in eye-popping detail.",
+ "headline": "NASA releases first operational images from the Nancy Grace Roman Space Telescope",
+ "consensus_summary": "NASA has published the initial images captured by the Nancy Grace Roman Space Telescope following its launch in August. The observatory, positioned approximately one million miles from Earth, returned detailed views of cosmic structures including the Carina Nebula, the Large Magellanic Cloud, and the center of the Milky Way. Officials reported that the telescope possesses a field of view at least 100 times larger than the Hubble Space Telescope and is gathering data at a volume that outpaces Hubble's entire historical archive.",
+ "summary_long": "NASA has released the first operational images from the Nancy Grace Roman Space Telescope, marking the official beginning of its scientific mission following its August launch aboard a Falcon Heavy rocket. Operating from a stable gravitational point one million miles from Earth, the observatory returned high-resolution captures of the Carina Nebula, a nearby galactic neighbor in the Large Magellanic Cloud, and the core of the Milky Way containing approximately 300 million stars. Project scientists emphasized that the telescope's primary advantage lies in its expansive field of view\u2014roughly 100 times that of Hubble\u2014which allows it to survey vast cosmic regions simultaneously. The mission is designed to collect data at a rate that will exceed Hubble's total accumulated 30-year archive within a matter of weeks, supporting future investigations into dark energy, dark matter, and the discovery of thousands of exoplanets using an onboard coronagraph.",
+ "simple_summary": "NASA has shared the very first pictures taken by a powerful new space telescope called Nancy Grace Roman. This telescope can see areas of space much larger than older telescopes can. Scientists will use it to study stars, planets, and the mysterious forces that shape our universe.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.9,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -28,7 +30,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -73,8 +77,14 @@
   {
    "at": "2026-12-07T21:42:06+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 6.0,
+   "composite": 5.5
+  },
+  {
+   "at": "2026-12-20T18:34:07.324112+00:00",
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-07T21:42:06+00:00"
