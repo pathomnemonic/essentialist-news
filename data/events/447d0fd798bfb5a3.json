@@ -1,0 +1,103 @@
+{
+ "id": "447d0fd798bfb5a3",
+ "headline": "Google to Retire POP Fetching and Gmailify in Gmail by January 2027",
+ "consensus_summary": "Google has announced plans to discontinue several cross-platform features in its Gmail service by January 2027, including POP fetching and Gmailify, which currently allow users to integrate and manage third-party email accounts directly within the Gmail web interface. While initial conflicting reports suggested the 'Send as' feature would also be entirely removed or subject to sudden changes, subsequent clarifications confirmed that sending mail on behalf of external addresses will remain supported, though users relying on automated web-based inbox aggregation will need to transition to alternative methods such as mobile app IMAP settings or direct email forwarding.",
+ "summary_long": "Google has announced that it will deprecate several auxiliary inbox integration features within Gmail by January 2027, ending support for POP fetching and Gmailify on the web. These features historically allowed users to pull messages from external providers like Outlook into a single Gmail inbox, applying Google's spam filters and organizational tools to third-party accounts. Early reporting created temporary confusion by suggesting the 'Send as' feature was also marked for immediate elimination, but later updates clarified that sending mail from external addresses will continue to function. Affected power users and enterprise IT administrators will need to adapt their workflows ahead of the 2027 deadline by utilizing native mobile applications, configuring automatic email forwarding, or employing standalone email clients.",
+ "simple_summary": "Starting in January 2027, Google will remove tools from Gmail that let you check and organize your other email accounts in one web inbox. You will still be able to send emails using other addresses, but if you want to view outside emails inside Gmail on a computer, you will need to use different apps or set up automatic forwarding.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Initial reports differed on whether Google intended to eliminate the 'Send as' feature entirely or only remove Gmailify and POP fetching."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
+ "pre_score": 5.2,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 6,
+ "news_source_count": 5,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Android Authority",
+  "Computerworld",
+  "TechRepublic",
+  "ZDNet",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Gmail-Google-streicht-Gmailify-und-POP-Abruf-Senden-als-bleibt-11563928.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Gmail: Google streicht Gmailify und POP-Abruf, \u201eSenden als\u201c bleibt",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes",
+   "title": "Gmail won\u2019t let you \u2018Send as\u2019 another email address anymore \u2013 but there\u2019s a workaround",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop",
+   "title": "Gmail won\u2019t kill \u2018Send as\u2019 after all \u2013 but Gmailify and POP still end in 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-gmail-send-as-stays-pop-imports-ending",
+   "title": "Gmail\u2019s \u2018Send Mail As\u2019 U-Turn: A Wake-Up Call for Enterprises",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/gmail-send-as-3747746",
+   "title": "Google backtracks on plans to kill off Gmail\u2019s \u2018Send as\u2019 feature",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4258800/gmail-ai-inbox-how-to-find-enable-and-actually-make-it-useful.html",
+   "title": "Inside Gmail\u2019s awkward new AI Inbox \u2014 and how to put it to work",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/tech/gmail-end-support-outside-mailboxes",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-16T16:57:43+00:00",
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
+  }
+ ],
+ "event_date": "2026-12-16T16:57:43+00:00"
+}
