@@ -11,10 +11,11 @@
   }
  ],
  "scale": 5.0,
- "permanence": 4.0,
- "composite": 4.5,
+ "permanence": 3.0,
+ "composite": 4.0,
  "pre_score": 6.3,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -23,13 +24,13 @@
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 9,
- "outlet_count": 9,
+ "source_count": 10,
+ "outlet_count": 10,
  "lineage_count": 10,
  "news_source_count": 8,
  "news_lineage_count": 10,
  "analysis_sources": [],
- "item_count": 16,
+ "item_count": 25,
  "languages": [
   "en"
  ],
@@ -50,7 +51,8 @@
   "RT\u00c9 News",
   "Radio Free Europe/Radio Liberty",
   "South China Morning Post",
-  "The Hill"
+  "The Hill",
+  "The Japan Times"
  ],
  "links": [
   {
@@ -110,6 +112,13 @@
    "kind": "news"
   },
   {
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/12/20/world/us-russia-serbia-factory-blast",
+   "title": "U.S. believes Russia was behind Serbia explosives factory blast: NYT",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/europe/article/3378730/us-believes-russia-was-behind-serbia-explosives-factory-blast-report-says",
    "title": "US believes Russia was behind Serbia explosives factory blast, report says",
@@ -143,6 +152,6 @@
  ],
  "event_date": "2026-12-19T19:54:54+00:00",
  "merged_event_ids": [
-  "75aed1823dfafced"
+  "da91e6894745a33c"
  ]
 }

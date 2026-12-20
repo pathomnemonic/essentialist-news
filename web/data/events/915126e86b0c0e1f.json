@@ -1,21 +1,25 @@
 {
  "id": "915126e86b0c0e1f",
- "headline": "Tesla Wants To Bring The Robotaxi Fight To Waymo's Home Turf",
- "consensus_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
- "summary_long": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
- "simple_summary": "Elon Musk's company applied for a driverless testing permit in California, bringing it a bit closer to launching autonomous rides there.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 3.0,
- "composite": 3.8,
- "pre_score": 4.6,
- "score_flags": [
-  "intent_cap"
+ "headline": "Waymo Expands Driverless Safety Reporting as Tesla Seeks California Testing Approval",
+ "consensus_summary": "Waymo released expanded safety metrics covering 339 million driverless miles across several major U.S. cities, reporting that its autonomous fleet significantly reduces injury crashes compared to human drivers. Meanwhile, Tesla has filed an application for a driverless testing permit in California to expand its own autonomous vehicle testing. Analysis of public safety data shows both companies record comparable injury rates per million miles when measured using identical crash-reporting criteria.",
+ "summary_long": "Waymo updated its Safety Impact Data Hub to incorporate vehicle performance data from six additional U.S. cities, including Dallas, Houston, and Miami, bringing its total reported autonomous mileage to 339 million. The company estimates its system prevents more than two injury crashes daily relative to human driving baselines. Concurrently, Tesla has applied for a driverless testing permit from California regulators, seeking to test autonomous rides in Waymo's home market. While Tesla reported zero injuries during initial testing, safety analysts point out that applying Waymo's broader crash reporting definitions brings Tesla's injury rate per million miles roughly equal to Waymo's, though Waymo has accumulated far more total driverless miles.",
+ "simple_summary": "Waymo shared new safety reports showing its self-driving cars cause fewer injury crashes than human drivers across 339 million miles. At the same time, Tesla applied for permission to test self-driving cars in California. When measuring crash data using the same standards, both companies currently show similar injury rates per mile.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Outlets differ on Tesla's safety record, with one highlighting Tesla's claim of zero injuries while another calculates a non-zero injury rate using Waymo's broader reporting rules."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -72,9 +76,9 @@
  "score_history": [
   {
    "at": "2026-12-16T18:58:31+00:00",
-   "scale": 4.5,
+   "scale": 3.5,
    "permanence": 3.0,
-   "composite": 3.8
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-16T18:58:31+00:00"
