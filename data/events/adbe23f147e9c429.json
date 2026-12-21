@@ -1,19 +1,25 @@
 {
  "id": "adbe23f147e9c429",
- "headline": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
- "consensus_summary": "BEIJING \u2014 U.S.",
- "summary_long": "BEIJING \u2014 U.S. President Donald Trump described chips manufactured in Taiwan as \"made in China.\" His choice of words has left some wondering whether it was a slip of the tongue or a sign of a shift in how his administration views Taiwan, the self-governing island that China claims as its own. The distinction is important: Washington acknowledges Beijing's position that Taiwan is part of China but does not explicitly endorse it.",
- "simple_summary": "BEIJING \u2014 U.S.",
- "sources_differ": null,
+ "headline": "Trump refers to Taiwan-made semiconductors as 'made in China', drawing criticism from Taipei",
+ "consensus_summary": "During remarks on semiconductor export controls, US President Donald Trump stated that advanced computer chips manufactured in Taiwan are 'made in China'. The comments prompted swift pushback from Taiwan's Foreign Ministry, which asserted that goods made in Taiwan are distinct from those made in China, while Chinese state media interpreted the phrasing as an alignment with Beijing's sovereignty claims.",
+ "summary_long": "During a press discussion regarding semiconductor export controls, US President Donald Trump referred to advanced computer chips manufactured in Taiwan as being 'made in China'. The remarks quickly drew a sharp rebuttal from Taiwan's Foreign Ministry, which insisted that Taiwan and China are not subordinate to one another and that products manufactured on the island bear a distinct identity. Meanwhile, Chinese state media outlets characterized the phrasing as a favorable shift toward Beijing's stance on Taiwan's sovereignty. The incident follows conflicting accounts between Washington and Beijing regarding diplomatic discussions concerning the self-governing island, though the US State Department has maintained that official policy toward Taiwan remains unchanged.",
+ "simple_summary": "US President Donald Trump called computer chips made in Taiwan 'made in China' while talking about trade rules. Taiwan's government quickly disagreed, saying that items made in Taiwan are separate from China.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Chinese state media framed the remarks as a sign of Washington shifting toward Beijing's territorial claims, while Western reports treated them primarily as a potential verbal slip."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "AI & Technology"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -29,7 +35,9 @@
  "regions": [
   "Asia"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -89,8 +97,8 @@
   {
    "at": "2026-12-19T00:42:09+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-19T00:42:09+00:00"
