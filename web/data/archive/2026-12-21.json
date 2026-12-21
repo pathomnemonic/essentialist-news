@@ -83,14 +83,19 @@
   },
   {
    "id": "6b06bf1a509130fd",
-   "headline": "The Economist Calls for UK Prime Minister Keir Starmer to Resign Amid Mounting Political Pressure",
-   "consensus_summary": "The Economist has published a series of articles calling for UK Prime Minister Sir Keir Starmer to step down, arguing that his leadership has failed to deliver effective governance. While commentary and betting odds on potential Labour successors are growing, Starmer currently remains in office and appears intent on retaining power despite severe political headwinds.",
-   "summary_long": "In a severe public critique, political commentary from The Economist argues that British Prime Minister Sir Keir Starmer should resign, asserting that his administration has failed to provide effective leadership for the country. The publication has begun tracking betting odds for potential candidates to replace Starmer as Labour Party leader. However, no formal vote of no confidence or resignation has occurred, and Starmer remains determined to hold onto his position. The political pressure reflects broader discontent with the government's progress since taking power, though any potential change in leadership remains speculative.",
-   "simple_summary": "A major political magazine has suggested that British Prime Minister Keir Starmer should step down. Starmer has not resigned and is still in power, but people are discussing who might replace him if he leaves.",
-   "sources_differ": null,
-   "scale": 4.0,
-   "permanence": 2.5,
-   "composite": 3.2,
+   "headline": "Speculation grows regarding the political future of British Prime Minister Keir Starmer",
+   "consensus_summary": "The Economist has published a series of articles and editorial commentary questioning the viability of Keir Starmer’s leadership of the British Labour Party, citing perceived failures in governance and suggesting that a leadership transition may be necessary. While the publication is actively tracking potential successors and analyzing the political climate, Starmer remains in office and has indicated an intention to continue his tenure.",
+   "summary_long": "The Economist has intensified its criticism of British Prime Minister Keir Starmer, with recent editorial content explicitly calling for his resignation and analyzing the potential field of candidates who might replace him. These reports characterize his administration as having failed to meet expectations, arguing that the current governance is inadequate for the challenges facing the United Kingdom. Despite this intense media scrutiny and the publication's focus on tracking leadership odds, there is no evidence of a formal party challenge or an imminent resignation. The situation remains a matter of political commentary and speculation rather than a change in the actual structure of the government or the leadership of the Labour Party.",
+   "simple_summary": "British Prime Minister Keir Starmer is facing calls from a major magazine to step down from his job. The magazine says he has not done a good job leading the country. Even though they are talking about who might replace him, he is still the Prime Minister and has not said he will leave.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "The reports differ in tone, ranging from analytical tracking of leadership odds to direct editorial demands for the Prime Minister's resignation."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
    "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
@@ -152,9 +157,9 @@
    "score_history": [
     {
      "at": "2026-05-12T10:46:48+00:00",
-     "scale": 4.0,
-     "permanence": 2.5,
-     "composite": 3.2
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
     }
    ],
    "event_date": "2026-05-12T10:46:48+00:00"
@@ -1187,6 +1192,72 @@
    "event_date": "2026-12-11T01:22:00+00:00"
   },
   {
+   "id": "74009a1b0e9c935a",
+   "headline": "NASA's Roman Space Telescope captures high-resolution imagery of galactic collision",
+   "consensus_summary": "NASA's Nancy Grace Roman Space Telescope has released its first high-resolution panoramic images, featuring the Fornax A galaxy and the remnants of a massive galactic merger. The telescope captured the entire galaxy in a single nine-hour observation, revealing detailed structures such as displaced star streams, a destroyed dwarf galaxy, and an active supermassive black hole, demonstrating the instrument's efficiency in wide-field astronomical surveying.",
+   "summary_long": "NASA's Nancy Grace Roman Space Telescope has successfully captured a detailed panoramic image of the Fornax A galaxy, providing a clear view of the ongoing gravitational interactions within the Fornax Cluster. By utilizing its Wide Field Instrument to observe in red and infrared light, the telescope revealed complex features including stellar shells, debris from a shredded dwarf galaxy, and the influence of a central supermassive black hole. This observation, completed in just nine hours, would have previously required a mosaic of over 100 individual images. The data allows astronomers to perform 'galactic archaeology' by tracing the origins of specific star clusters to their parent galaxies. This mission is designed to survey millions of galaxies to better understand cosmic evolution and the nature of dark energy, utilizing the telescope's ability to combine high resolution with a vast field of view.",
+   "simple_summary": "NASA's new space telescope has taken a very clear, wide picture of a galaxy that is currently colliding with others. This image shows how gravity is tearing apart smaller galaxies and pulling stars into new shapes. The telescope can see these details much faster than older tools, which will help scientists learn more about how the universe changes over time.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Space"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Physics World",
+    "ScienceDaily (Health & Medicine)"
+   ],
+   "links": [
+    {
+     "source": "ScienceDaily (Health & Medicine)",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+     "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Physics World",
+     "url": "https://physicsworld.com/a/quiz-of-the-week-the-largest-image-released-this-week-from-nasas-nancy-grace-roman-space-telescope-contains-how-many-gigapixels",
+     "title": "Quiz of the week: the largest image released this week from NASA’s Nancy Grace Roman Space Telescope contains how many gigapixels?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-11T16:00:40+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-11T16:00:40+00:00"
+  },
+  {
    "id": "dafeb1fda9ac6af9",
    "headline": "NASA's Roman Space Telescope begins operations with high-resolution cosmic imagery",
    "consensus_summary": "NASA's Nancy Grace Roman Space Telescope has completed its commissioning phase and released a high-resolution, billion-pixel panorama of the Carina Nebula Complex. Captured in nine hours, the image reveals millions of stars across a 19,000-square-light-year region, demonstrating the telescope's wide-field infrared capabilities ahead of its formal scientific surveys.",
@@ -1287,6 +1358,78 @@
     }
    ],
    "event_date": "2026-12-12T12:54:50+00:00"
+  },
+  {
+   "id": "4c3305f7b7c8d444",
+   "headline": "Israeli Prime Minister Eisenkot to meet President Trump at Mar-a-Lago",
+   "consensus_summary": "Israeli Prime Minister Gadi Eisenkot is scheduled to meet with U.S. President Donald Trump at Mar-a-Lago next week to discuss regional security strategy, specifically regarding Iran and the ongoing conflict in Gaza.",
+   "summary_long": "Israeli Prime Minister Gadi Eisenkot will travel to Mar-a-Lago for his first official meeting with President Donald Trump. The meeting comes as the administration evaluates its approach to Iran, with the President having previously indicated that a stable Israeli government is a prerequisite for any potential escalation in combat operations against Tehran. Analysts suggest the meeting will also serve as a platform for the Israeli leadership to advocate for adjustments to the current U.S. strategy regarding the conflict in Gaza, which some observers argue has been ineffective against Hamas. The meeting represents a critical diplomatic touchpoint for coordinating U.S.-Israeli military and political objectives in the Middle East.",
+   "simple_summary": "The leader of Israel is going to meet with the President of the United States. They will talk about how to handle the war in Gaza and the situation with Iran. This meeting is important because it could change how the two countries work together on these problems.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Axios focuses on the meeting as a prerequisite for potential U.S. military action against Iran, while the Atlantic Council frames it as an opportunity to pivot the current strategy in Gaza."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 3.8,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Middle East"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Atlantic Council",
+    "Axios"
+   ],
+   "links": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+     "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/dispatches/hamas-is-winning-in-gaza-eisenkot-and-trump-can-change-that-at-mar-a-lago",
+     "title": "Hamas is winning in Gaza. Eisenkot and Trump can change that at Mar-a-Lago.",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.axios.com/2026/12/13/trump-eisenkot-israel-mar-a-lago-iran",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-13T18:37:27+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-13T18:37:27+00:00"
   },
   {
    "id": "ecd5b7eac5ab6141",
@@ -1544,35 +1687,35 @@
    "event_date": "2026-12-14T12:00:12+00:00"
   },
   {
-   "id": "ab1382dd0a88b147",
-   "headline": "White House Holds Hearing to Consider Firing Federal Reserve Governor Lisa Cook",
-   "consensus_summary": "The White House conducted a closed-door hearing to examine mortgage fraud allegations against Federal Reserve Governor Lisa Cook, marking a new step in the administration's efforts to oust her. While the Justice Department presented its findings at the proceeding, officials confirmed no criminal charges have been filed against Cook, whose legal team criticized the session as an unfair ambush aimed at building a case for dismissal.",
-   "summary_long": "The White House held an unusual closed-door hearing to weigh mortgage fraud allegations against Federal Reserve Governor Lisa Cook, marking the administration's latest effort to remove her from office. The session featured a presentation from the Justice Department regarding allegations that Cook improperly designated two homes as primary residences on mortgage applications, though she has not been charged with any crime more than 15 months after the claims surfaced. Cook's attorneys condemned the proceeding as a sham designed to manufacture cause for dismissal following previous legal setbacks. The dispute tests the boundaries of central bank independence and places the burden on newly appointed Fed leadership to navigate potential enforcement actions if a firing recommendation is issued and challenged in federal court.",
-   "simple_summary": "The White House held a private meeting to look into claims that a top leader at the U.S. central bank made mistakes on mortgage forms. The official has not been charged with any crime, and her lawyers say the meeting is unfair. If the president tries to fire her again, the legal battle will likely return to court.",
+   "id": "5fde668da1cde774",
+   "headline": "White House Holds Hearing on Allegations Against Fed Governor Lisa Cook",
+   "consensus_summary": "The White House convened an administrative hearing to review mortgage fraud allegations against Federal Reserve Governor Lisa Cook, seeking to establish a procedural basis for her potential dismissal. Cook has denied wrongdoing, and the Justice Department has not brought criminal charges against her. The proceedings follow a previous attempt by the administration to remove Cook, which federal courts halted partly because she had not been granted adequate notice or an opportunity to respond. Should the administration move to dismiss Cook following the panel's review, the dispute is expected to trigger another legal challenge over presidential authority and Federal Reserve independence.",
+   "summary_long": "A White House panel held an administrative hearing to review allegations that Federal Reserve Governor Lisa Cook improperly listed two residences as primary homes on mortgage documents. Cook's legal team condemned the hearing as an unfair ambush designed to generate grounds for her removal, emphasizing that lenders have raised no complaints and the Department of Justice has brought no criminal case against her. The session represents an effort by the administration to satisfy procedural requirements set out by federal courts, including the Supreme Court, which previously blocked Cook's dismissal because the president had failed to provide her with a forum to respond to the charges. If the panel advises removal and the president fires Cook again, the situation will test new Federal Reserve Chair Kevin Warsh. Warsh will have to decide whether to recognize the firing or follow the precedent of his predecessor, Jerome Powell, who permitted Cook to continue her duties and vote on monetary policy while her court challenge proceeded.",
+   "simple_summary": "The White House held a special meeting to review accusations against Lisa Cook, a leader at the Federal Reserve. Government officials want to see if they have enough reason to fire her, but her lawyers say she did nothing wrong and was treated unfairly. If she is fired, the decision will likely go back to court to decide how much power the president has over the central bank.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize the procedural challenge to Federal Reserve independence, while others focus primarily on the White House's investigative maneuvers regarding mortgage paperwork."
+     "text": "Axios focuses on Cook's lawyers labeling the hearing an ambush, while CNBC emphasizes the impending leadership dilemma the dispute creates for Fed Chair Kevin Warsh."
     }
    ],
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0,
-   "pre_score": 5.0,
+   "scale": 3.5,
+   "permanence": 2.5,
+   "composite": 3.0,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Macroeconomics",
-    "Policy & Law"
+    "Policy & Law",
+    "Macroeconomics"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 5,
-   "news_source_count": 4,
-   "news_lineage_count": 5,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 5,
+   "item_count": 3,
    "languages": [
     "en"
    ],
@@ -1586,18 +1729,9 @@
    "early_developing": false,
    "sources": [
     "Axios",
-    "CNBC Economy",
-    "SCOTUSblog",
-    "The Guardian US News"
+    "CNBC Economy"
    ],
    "links": [
-    {
-     "source": "SCOTUSblog",
-     "url": "https://www.scotusblog.com/2026/12/court-takes-up-horseracing-and-us-attorney-appointment-disputes",
-     "title": "Court takes up horseracing and U.S. attorney appointment disputes",
-     "tier": 2,
-     "kind": "news"
-    },
     {
      "source": "CNBC Economy",
      "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
@@ -1618,13 +1752,6 @@
      "title": "Fed governor Cook's lawyer calls White House hearing \"an ambush\"",
      "tier": 2,
      "kind": "news"
-    },
-    {
-     "source": "The Guardian US News",
-     "url": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-     "title": "White House holds hearing on Lisa Cook in latest effort to oust Fed governor",
-     "tier": 2,
-     "kind": "news"
     }
    ],
    "primary_link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
@@ -1632,9 +1759,9 @@
    "score_history": [
     {
      "at": "2026-12-14T13:08:20+00:00",
-     "scale": 5.0,
-     "permanence": 3.0,
-     "composite": 4.0
+     "scale": 3.5,
+     "permanence": 2.5,
+     "composite": 3.0
     }
    ],
    "event_date": "2026-12-14T13:08:20+00:00"
@@ -1971,6 +2098,73 @@
     }
    ],
    "event_date": "2026-12-14T19:04:35+00:00"
+  },
+  {
+   "id": "416d6581d8243a13",
+   "headline": "Indigenous Amazonian leader Chief Raoni Metuktire dies at 94",
+   "consensus_summary": "Chief Raoni Metuktire, a prominent Kayapó leader and global advocate for the protection of the Amazon rainforest and Indigenous rights, has died at the age of 94. Over several decades, he became an internationally recognized figure, known for his traditional appearance and his efforts to secure legal land protections for Indigenous communities in Brazil.",
+   "summary_long": "Chief Raoni Metuktire, a central figure in the struggle for Indigenous land rights and environmental conservation in Brazil, has passed away at approximately 94 years old. Rising to international prominence in the late 1970s and 1980s through documentaries and high-profile advocacy tours with figures like Sting, Raoni successfully brought global attention to the threats of deforestation and illegal land encroachment in the Xingu River basin. Throughout his life, he navigated complex political landscapes, from opposing the Belo Monte dam to engaging with various Brazilian administrations, including a public rivalry with former President Jair Bolsonaro and a collaborative relationship with President Luiz Inácio Lula da Silva. His legacy is defined by his role in securing legal demarcations for Indigenous territories and his persistent call for younger generations to continue the fight for environmental and cultural preservation.",
+   "simple_summary": "Chief Raoni Metuktire, a famous leader who fought to protect the Amazon rainforest and the rights of Indigenous people, has died at 94. He spent his life teaching the world about the importance of the forest and working to keep his people's land safe. He was well-known for his traditional clothing and his long, successful career as an activist.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 2.0,
+   "composite": 2.8,
+   "pre_score": 3.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Latin America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Latin America",
+    "NPR Science"
+   ],
+   "links": [
+    {
+     "source": "NPR Science",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+     "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "BBC Latin America",
+     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+     "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T19:04:49+00:00",
+     "scale": 3.5,
+     "permanence": 2.0,
+     "composite": 2.8
+    }
+   ],
+   "event_date": "2026-12-14T19:04:49+00:00"
   },
   {
    "id": "d76135c3cabc1c22",
@@ -7975,19 +8169,19 @@
   },
   {
    "id": "4e530d56cde23eba",
-   "headline": "Waymo releases expanded safety data on autonomous vehicle performance",
-   "consensus_summary": "Waymo has published updated safety performance data covering 339 million miles of autonomous driving across 11 U.S. regions, reporting a statistically significant reduction in injury-related crashes compared to human-driven benchmarks. The company claims its autonomous system results in fewer serious injuries and airbag-deployment incidents in both mature and newly entered markets. Independent analysis suggests that while Waymo's safety metrics are robust, comparisons with other industry players like Tesla remain complex due to differing reporting methodologies.",
-   "summary_long": "Waymo has released an extensive update to its Safety Impact Data Hub, documenting performance across 339 million miles of autonomous operation. The data indicates that the Waymo Driver consistently outperforms human drivers in the same regions, showing a 95% reduction in serious-injury-or-worse crashes and an 84% reduction in any-injury-reported crashes. These findings, which now include data from six additional cities, are supported by third-party insurance claims. While the company emphasizes the safety benefits for riders and local healthcare systems, industry observers note that comparing these figures to other autonomous vehicle developers, such as Tesla, is difficult because companies utilize different criteria for defining and reporting injury-related incidents.",
-   "simple_summary": "Waymo released new data showing that its self-driving cars are involved in fewer accidents than human drivers. The report covers millions of miles of driving in several cities. Experts note that it is hard to compare these results to other companies because everyone counts accidents in different ways.",
+   "headline": "Waymo Publishes Expanded Safety Record Spanning 339 Million Autonomous Miles",
+   "consensus_summary": "Waymo has released updated autonomous vehicle safety data covering 339 million driving miles across multiple United States cities, asserting that its driverless operations significantly reduce injury-causing collisions compared to human drivers. The publication of this expanded dataset has prompted direct comparisons with competitor performance metrics, notably Tesla's nascent autonomous safety claims, while Waymo continues commercial expansion through regional partnerships such as teaming with the San Francisco 49ers.",
+   "summary_long": "Autonomous vehicle developer Waymo published its latest comprehensive safety data update, extending its public self-reporting across 339 million miles driven, with newly incorporated figures from six additional metropolitan areas including Dallas, Houston, and Miami. According to the company, its autonomous system avoids more than two injury-causing crashes per day relative to average human driving benchmarks. The released statistics have become an industry baseline, prompting technical comparisons with Tesla's robotaxi data, where analysts note that standardizing crash definitions aligns injury rates between the two systems despite vastly different accumulated mileage. Alongside the data release, Waymo announced a multi-year promotional deal as the official ride-hailing partner of the San Francisco 49ers, highlighting ongoing efforts to normalize commercial driverless transport.",
+   "simple_summary": "Waymo shared new data from 339 million miles of robot car driving, showing that its cars get into fewer injury accidents than human drivers. The report helps people compare Waymo's safety record directly against other companies like Tesla. At the same time, Waymo made a deal to give rides to fans at San Francisco football games.",
    "sources_differ": [
     {
-     "type": "fact",
-     "text": "Outlets report different interpretations of how to count injury crashes when comparing Waymo's data to Tesla's internal safety claims."
+     "type": "framing",
+     "text": "CleanTechnica highlights Waymo's raw safety achievements and sports marketing partnership, whereas Electrek focuses on using Waymo's reporting standards to critique Tesla's safety claims."
     }
    ],
-   "scale": 3.0,
-   "permanence": 3.0,
-   "composite": 3.0,
+   "scale": 2.5,
+   "permanence": 2.5,
+   "composite": 2.5,
    "pre_score": 4.2,
    "score_flags": [],
    "summary_kind": "llm",
@@ -8006,7 +8200,9 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [],
+   "regions": [
+    "North America"
+   ],
    "subtopics": [],
    "single_source": false,
    "early_developing": false,
@@ -8042,9 +8238,9 @@
    "score_history": [
     {
      "at": "2026-12-17T03:31:25+00:00",
-     "scale": 3.0,
-     "permanence": 3.0,
-     "composite": 3.0
+     "scale": 2.5,
+     "permanence": 2.5,
+     "composite": 2.5
     }
    ],
    "event_date": "2026-12-17T03:31:25+00:00"
@@ -14120,13 +14316,13 @@
   {
    "id": "989baafb7f63176b",
    "headline": "Colorado updates electric vehicle incentive program for 2025",
-   "consensus_summary": "Starting January 1, 2025, Colorado will increase its state tax credit for electric vehicle (EV) purchases to $2,000 and introduce a limited-availability $3,000 rebate lottery for qualifying buyers. The state is also adjusting its MSRP eligibility caps, lowering the threshold for the tax credit to $50,000 while raising the limit for an additional $2,500 credit to $40,000. These changes are part of a broader state effort to incentivize EV adoption through a mix of guaranteed tax credits and a randomized selection process for supplemental rebates.",
-   "summary_long": "Colorado is restructuring its electric vehicle incentive program effective January 1, 2025, to encourage consumer adoption. The state tax credit will increase from $750 to $2,000 for eligible vehicles, and the state is introducing a new 'E-Drive' rebate program that will randomly select 600 residents to receive an additional $3,000 discount. To qualify for the tax credit, the MSRP of the vehicle must be $50,000 or less, a reduction from the previous $80,000 cap. Additionally, the state is expanding the eligibility for a $2,500 tax credit by raising the MSRP limit for those specific vehicles to $40,000. These adjustments represent a shift in how the state manages its EV subsidies, moving toward a combination of broader tax incentives and a lottery-based supplemental rebate system.",
-   "simple_summary": "Colorado is changing how it helps people buy electric cars starting in January. The state will offer a larger tax credit for many buyers and hold a lottery to give 600 people an extra $3,000 discount. These rules are meant to make it cheaper for residents to choose electric vehicles over gas-powered ones.",
+   "consensus_summary": "Starting January 1, 2025, Colorado will increase its state-level electric vehicle (EV) tax credit to $2,000 and introduce a limited-availability $3,000 rebate program for select buyers. The state is also adjusting its eligibility criteria, raising the MSRP limit for certain credits to $40,000 while lowering the cap for others to $50,000. The new $3,000 rebate will be distributed via a lottery system for over 600 participants, with applications opening in early January.",
+   "summary_long": "The Colorado Energy Office has announced a restructuring of its electric vehicle purchase incentives effective January 1, 2025. The primary state tax credit will increase from $750 to $2,000, and the state is introducing a competitive $3,000 'E-Drive' rebate for more than 600 randomly selected residents. To qualify for the full range of incentives, vehicles must have an MSRP under $50,000, with specific credits applying to vehicles priced up to $40,000. The lottery-based rebate requires an application process in early January, with winners notified by January 11. These changes represent a shift in how the state manages EV subsidies, moving toward a mix of broader tax credits and targeted, limited-availability rebates to encourage adoption.",
+   "simple_summary": "Colorado is changing how it helps people buy electric cars starting in January. The state will offer a larger tax credit for many buyers and a special $3,000 rebate for a small group of people chosen by a lottery. These changes are meant to make electric vehicles more affordable for more residents.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "One outlet frames the incentive changes as a necessary boost for EV sales, while another criticizes the strategy of using state-level rebates to replace federal incentives."
+     "text": "One outlet focuses on the mechanics of the new state incentives, while another frames the move as a potentially ineffective alternative to federal tax credits."
     }
    ],
    "scale": 2.0,
@@ -23618,6 +23814,94 @@
    "event_date": "2026-12-20T15:22:45+00:00"
   },
   {
+   "id": "913a4f49db9612c9",
+   "headline": "U.S. Congress enacts legislation to increase transparency regarding Jeffrey Epstein records",
+   "consensus_summary": "The U.S. Congress has successfully overridden a presidential veto to pass the Epstein Files Transparency Act II, a legislative measure intended to compel the disclosure of additional government records related to the late convicted sex offender Jeffrey Epstein. While the act mandates greater transparency, the actual release of documents remains subject to the discretion and procedural timelines of the Department of Justice, leading to uncertainty regarding the speed and scope of future disclosures.",
+   "summary_long": "The U.S. Congress has enacted the Epstein Files Transparency Act II following a successful override of a presidential veto. This legislation aims to facilitate the public release of federal records associated with Jeffrey Epstein, a convicted sex offender whose criminal network has been the subject of intense public and political scrutiny. Despite the legislative mandate, the Department of Justice retains significant control over the disclosure process, and it remains unclear how quickly or comprehensively these files will be made public. House Speaker Mike Johnson, who supported the override, has simultaneously criticized some lawmakers for allegedly attempting to leverage the release of these records for partisan political gain. The move reflects ongoing institutional tension regarding the balance between government transparency and the protection of sensitive investigative materials.",
+   "simple_summary": "Congress passed a new law to force the government to release more files about the criminal Jeffrey Epstein. Even though the law passed, it is not yet clear when or how many of these secret documents will actually be shared with the public. Some politicians are arguing over whether this information is being used for fair justice or for political fighting.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets differ on whether to emphasize the legislative achievement of the transparency act or the political friction between House leadership and other members regarding the files' usage."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NPR News",
+    "NYT Politics",
+    "The Hill"
+   ],
+   "links": [
+    {
+     "source": "NYT Politics",
+     "url": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html",
+     "title": "The Web of Influence Revealed in the Epstein Files",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "NPR News",
+     "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+     "title": "The lawsuits are starting. When could we see more Epstein files?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency",
+     "title": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/house/6295003-mike-johnson-criticizes-epstein-files-push",
+     "title": "Johnson accuses members of using Epstein files ‘for raw partisan political purposes’",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/21/podcasts/the-daily/epstein-emails-influence-network-revealed-files.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-20T15:25:30+00:00",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-20T15:25:30+00:00"
+  },
+  {
    "id": "1ef3dff92165ad2a",
    "headline": "French Foreign Minister Visits Gaza in First Such Diplomatic Entry Since 2023",
    "consensus_summary": "French Foreign Minister Jean-Noël Barrot entered the Gaza Strip briefly via the Kerem Shalom crossing alongside a humanitarian convoy, marking the first visit to the territory by a foreign minister since October 2023. Barrot described the visit as symbolic and called for sustained access for aid, journalists, and diplomats.",
@@ -30058,20 +30342,26 @@
   },
   {
    "id": "280709a4849f8bba",
-   "headline": "The Big Stories of 2026",
-   "consensus_summary": "Welcome to Inside Climate, a podcast from the staff of Inside Climate News.",
-   "summary_long": "Welcome to Inside Climate, a podcast from the staff of Inside Climate News. The year is winding down and before it ends, the team is taking some time to reflect on its most significant events. A massive glacier collapsed, extreme heat gripped Europe and political push and pull reshaped America’s position in global negotiations.",
-   "simple_summary": "Welcome to Inside Climate, a podcast from the staff of Inside Climate News.",
-   "sources_differ": null,
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0,
+   "headline": "Environmental outlets publish year-end retrospectives on energy policy shifts and severe weather",
+   "consensus_summary": "Environmental news organizations, including Inside Climate News, Civil Eats, and Climate Home News, released their year-end retrospectives examining the foremost climate developments. The retrospectives centered on major policy changes, including federal efforts to exit multilateral climate agreements, challenges to domestic emission standards, and the passage of bipartisan energy permitting reform aimed at expediting infrastructure development. Coverage also reviewed compounding climate extremes, highlighting severe heatwaves in Europe, glacial flooding in high-altitude regions, and marine disruptions exacerbated by El Niño.",
+   "summary_long": "Several prominent climate-focused news organizations have issued their annual retrospectives assessing the year's most consequential environmental developments. A central focus of the coverage was the shifting legal and regulatory landscape in the United States, particularly executive actions seeking withdrawal from international treaties such as the United Nations Framework Convention on Climate Change and litigation targeting the legal foundations of federal greenhouse gas regulation. The reviews also examined legislative developments, notably the enactment of bipartisan permitting reform designed to limit procedural delays under environmental review laws to accelerate both clean energy and fossil infrastructure. Alongside political shifts, the retrospectives tracked extreme physical impacts worldwide, including severe summer heat in Europe linked to tens of thousands of casualties, devastating glacial outburst floods in the Himalayas, and ocean temperature spikes tied to El Niño that affected marine ecosystems and food costs. While outlets organized their retrospectives around their respective beats—ranging from agricultural supply chains to international negotiations—the collective reporting underscored accelerating climatic disruptions amid contested regulatory governance.",
+   "simple_summary": "Several environmental news organizations released lists of the biggest climate stories from the past year. The reports focused on changes to government energy rules, new laws meant to build energy projects faster, and severe weather events like European heatwaves and mountain floods. These summaries look back on how laws and weather shaped the year.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets framed their retrospectives around differing institutional lenses, ranging from domestic federal energy regulation to global climate diplomacy and food production."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 1.5,
+   "composite": 1.8,
    "pre_score": 4.2,
    "score_flags": [],
-   "summary_kind": "extractive",
-   "scored_by": "extractive",
+   "summary_kind": "llm",
+   "scored_by": "gemini",
    "domains": [
-    "Climate & Energy"
+    "Climate & Energy",
+    "Policy & Law"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -30084,7 +30374,9 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [],
+   "regions": [
+    "Europe"
+   ],
    "subtopics": [],
    "single_source": false,
    "early_developing": false,
@@ -30121,9 +30413,9 @@
    "score_history": [
     {
      "at": "2026-12-21T09:04:43+00:00",
-     "scale": 4.0,
-     "permanence": 4.0,
-     "composite": 4.0
+     "scale": 2.0,
+     "permanence": 1.5,
+     "composite": 1.8
     }
    ],
    "event_date": "2026-12-21T09:04:43+00:00"
@@ -30898,6 +31190,83 @@
     }
    ],
    "event_date": "2026-12-21T11:00:00+00:00"
+  },
+  {
+   "id": "fa35da806ca7d0e3",
+   "headline": "Global oil demand remains suppressed following Strait of Hormuz disruption",
+   "consensus_summary": "The ongoing conflict between the United States and Iran has led to a sustained bottleneck at the Strait of Hormuz, resulting in reduced global oil demand and a slight decrease in carbon dioxide emissions throughout 2026. While the International Energy Agency projects that demand will remain below 2025 levels through 2027, experts remain uncertain whether this shift will lead to a permanent decline in fossil fuel emissions or if consumption will rebound as markets adjust.",
+   "summary_long": "The U.S.-Iran conflict has significantly altered global energy markets by restricting access to the Strait of Hormuz, a critical transit point for approximately 20 percent of the world's oil. This supply constraint caused Brent crude prices to peak at nearly $114 per barrel in early 2026, effectively reducing global oil demand by 2.7 million barrels per day and contributing to a 0.4 percent drop in global carbon dioxide emissions. Although demand is expected to recover slightly in 2027, it is projected to remain roughly 500,000 barrels per day lower than 2025 levels. While some analysts view this as a potential catalyst for a transition toward electric vehicles and renewable energy, others note that many nations have pivoted to coal to compensate for natural gas shortages. The long-term climate impact remains ambiguous, as it depends on whether developing nations maintain current energy shifts once oil and gas prices stabilize or decrease.",
+   "simple_summary": "A conflict between the U.S. and Iran has made it harder to ship oil around the world, causing prices to rise. Because oil is more expensive, people are using less of it, which has slightly lowered global pollution. Experts are not sure if this change will last or if people will go back to using as much oil as before once prices drop.",
+   "sources_differ": null,
+   "scale": 5.5,
+   "permanence": 4.0,
+   "composite": 4.8,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Geopolitics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Middle East",
+    "North America"
+   ],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Scientific American",
+    "Yahoo"
+   ],
+   "links": [
+    {
+     "source": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions",
+     "title": "Oil supplies will stay down in 2027—will CO2 emissions?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Scientific American",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTGoyaFdmWUxFejJMeTEtaVVIMFZkV0lpVkU3Y0VMMWJsZzBaM2t6RjZGLXhlZEh0MHV4VWxoaVpBbWFfNEFUUWVfMnJMUmdGdWJqTzdPT1NWWWRpOGVoSWEyX3dycHdRNU5OTnNGbnM1dEdMc3dNX083bzRXZUpZejlwakRHUHA2OHZxeXlnUTJIRUl5RkpTbmpzUy1EMHM?oc=5",
+     "title": "Oil supplies will stay down in 2027—will CO2 emissions?",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMHNxS0JoU3Q3RmZUWm9OelJoVGd0VVBOOWwzUEphR3VMZDd2Z0JSNVctQW1Ld2pSdlFlXzZnUW9OVTN4bG0zRWVFUk1ha3BmQ2NmNzRjSlV1dGFHYU5ld01kUzVqY1RDVVFIYzNxR3o0RFJ4eC1lYXBHdEdKYVpFT3pqMjRGMG0xcXlfMWI5bw?oc=5",
+     "title": "Oil supplies will stay down in 2027—will CO2 emissions?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T12:00:00+00:00",
+     "scale": 5.5,
+     "permanence": 4.0,
+     "composite": 4.8
+    }
+   ],
+   "event_date": "2026-12-21T12:00:00+00:00"
   },
   {
    "id": "7f23188d6ac89bd1",
@@ -32768,6 +33137,85 @@
    "event_date": "2026-12-21T14:13:21+00:00"
   },
   {
+   "id": "2d02957291c54c38",
+   "headline": "Upcoming U.S. Economic Data Releases to Shape Market Sentiment",
+   "consensus_summary": "Financial markets are preparing for a series of key U.S. economic reports, including updated inflation figures and GDP growth estimates, following a shortened holiday trading week. These indicators are expected to provide critical insight into the current trajectory of the American economy and influence investor confidence regarding future monetary policy and corporate performance.",
+   "summary_long": "Investors are bracing for a significant week of economic data releases, specifically focusing on the latest inflation metrics and revised GDP figures. These reports are essential for gauging the health of the U.S. economy and determining whether the recent optimism surrounding artificial intelligence and market performance is sustainable. Analysts are closely monitoring these figures to assess the likelihood of continued economic growth versus potential inflationary pressures. The data will serve as a primary test for market sentiment as traders look for signals regarding the Federal Reserve's interest rate path and the potential for year-end market rallies.",
+   "simple_summary": "Financial experts are waiting for new reports on how much prices are rising and how fast the U.S. economy is growing. These numbers will help people understand if the economy is doing well. The results will also help investors decide if they should buy or sell stocks.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the impact of these reports on AI-related market optimism, while others focus more broadly on traditional economic indicators and holiday-season market trends."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 2.0,
+   "composite": 2.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Inflation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Fox Business",
+    "Proactive financial news",
+    "U.S. News & World Report"
+   ],
+   "links": [
+    {
+     "source": "U.S. News & World Report",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFRaT2FEa2tVTEQteFY0YmI4S1k0NGRvcmNzbGsydUZzX2swZEN6Nk5lazJvNUVjSkVpdDY4bkstRWZUVm1FV2pBMlhxcnhLcDZLSzdRYnI5TDZ3YU9LcmdNdERGanpuYVVQcEtudllyS05LdDIzRXJrbkd4NHJDcF8xMGYwNVc0S1FvV3BLUGhCWlEtLW8td05DQ3ZoNWZWNlcxMlJuaw?oc=5",
+     "title": "Short Week Brings Updates on Inflation, GDP | National News | U.S. News",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Proactive financial news",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVWozdUk4YmlLMm1aWFhZeTdMc3RmN0dFa2VGcFdBclA3endkZnJySlFobUZuX2NLTnpNSXh2QmFETURxVkJUb2xRTE1iaWVfcWNmcExuTERJMHdsZGl5VVFmWnZfZXp3aW5USlZaak45cUoycGtpNkN2bGZQR1ZHZmxNY2xHWTFGQVBkSktHbGs4eHEwVkY1WTlUdmc4TjNGNERrbVVPRjV3UjMzZktnNjIwT0pnVjgzLVJkakg5RW5fZnhhRW9jVVZtR29HdW1sUnlWM0NBX1JZYWl6S3VMMy1RZw?oc=5",
+     "title": "Week ahead: A short trading week brings big tests for inflation and AI optimism",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Fox Business",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkxwVmJsUGhBa1UyZWlNdWRVY1RZNmxyYllkQThaLU1ZRTRQQnBtdWdZaGlHenEzN0NCTXE5eVEwMndGZEJZQkJwaHFFZUh3cjI3SUx5OHpfdDY5UzRuZm1UUFZzOUstOFBTM2s3bUVfY04teHZwTElPb2R6dzZSWUIwajI3aW83WlhXa28wazR0UUpSS2JsQTF6MkR6QmFMMTl5Vi04WdIBrAFBVV95cUxQQlZfekZjVXYweWNrR0FzTjBsMzBIQWdZM0xWUzRzaFNxSXpBcm1xaXlDUVVTQmFQTy1MLTRLTWRNbmVSU0NoUElJbjN2clYwcEgtZHhVaWw3UHZlaThBc3dPTnhaaEJSdlNDNTIzYWVKN0lzMVhkVmwxYlVTTlN1RVFoRGxGc1ZGN3NmM3RMZ05wSnp0bmctdXQ2THpqSnVQZlZLaGFmSTNvOVBt?oc=5",
+     "title": "Week ahead: New inflation data, GDP reading and a possible Santa Claus rally",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFRaT2FEa2tVTEQteFY0YmI4S1k0NGRvcmNzbGsydUZzX2swZEN6Nk5lazJvNUVjSkVpdDY4bkstRWZUVm1FV2pBMlhxcnhLcDZLSzdRYnI5TDZ3YU9LcmdNdERGanpuYVVQcEtudllyS05LdDIzRXJrbkd4NHJDcF8xMGYwNVc0S1FvV3BLUGhCWlEtLW8td05DQ3ZoNWZWNlcxMlJuaw?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T14:15:00+00:00",
+     "scale": 3.0,
+     "permanence": 2.0,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-12-21T14:15:00+00:00"
+  },
+  {
    "id": "1745979840f4682d",
    "headline": "Argentina receives bids for privatization of Belgrano Cargas rail network",
    "consensus_summary": "The Argentine government has received five technical bids for the 50-year concession of the Belgrano, San Martín, and Urquiza railway lines, marking a significant step in the administration's plan to privatize state-owned freight infrastructure. The tender process, which follows authorization from the 2024 'Ley Bases' legislation, focuses on selecting operators based on the lowest cost for track usage rather than immediate revenue for the national treasury. The government intends for private firms to manage infrastructure and assume operational risks, while the state retains regulatory and planning oversight.",
@@ -32850,6 +33298,89 @@
     }
    ],
    "event_date": "2026-12-21T14:17:00+00:00"
+  },
+  {
+   "id": "81d981618d007839",
+   "headline": "Global equity markets rise amid ongoing investor focus on artificial intelligence and inflation",
+   "consensus_summary": "Major stock indices and oil prices saw gains as investors balanced optimism regarding artificial intelligence sector growth against persistent concerns over inflationary pressures. Market participants continue to monitor economic data and corporate performance to gauge the trajectory of interest rates and broader economic stability.",
+   "summary_long": "Global equity markets and oil prices experienced upward movement as investors weighed the potential of artificial intelligence against the backdrop of ongoing inflation risks. The market sentiment reflects a cautious optimism, with participants closely watching for signals from central banks and corporate earnings reports to determine the future direction of interest rates. While the AI sector continues to drive significant interest and capital allocation, the broader macroeconomic environment remains sensitive to inflationary data, which influences investor confidence and asset pricing. These market fluctuations represent standard reactions to current economic indicators rather than a fundamental shift in the global financial structure.",
+   "simple_summary": "Stock markets and oil prices went up today. Investors are feeling hopeful about new technology like artificial intelligence. At the same time, they are still worried about the rising cost of goods and services.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence",
+    "Inflation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Kitco",
+    "Reuters",
+    "Virginia Business"
+   ],
+   "links": [
+    {
+     "source": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWtzR2MwV1dwVmh5SVFGdEVHYjY1a0s2aUtKTkllYm0waGx4eE5IdzZRRHNhMGxGRWdmTjItMXFiQ01SOXZyVVBjdmxRdG9CSGZ0ODE2ZUZ2N0FNWE8zOThSbGpsMjBkUGtTMUpRUzVUa2hOZmZudFY1NG5WWGRYc0NtU1UyaFhLWHRQWGFNbzNITERDMDJFTUVoaldnY2ZKYkdRdXlR?oc=5",
+     "title": "Stocks post gains as investors weigh AI, inflation risks",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+     "title": "Wall Street higher as investors eye AI, inflation risks",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Kitco",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUmw0X2c3TGlrd0hkYjlIZ2VTcEJGNkNHQzhzYUR3bGM0bmdHaUJ4SS1PeWhFVm9xaFRQN2lWUDBibkNJRXJSd3FfRzZsME9GcFVxcXhUS3BCbTNpRW5aelhrTFBPSTMtNzlkODJqMWJVRUtCSU4tVTZucUVUZzk3VEJBTlBtUmlabWo4YXRGcnRnLXZSWmJBbDZDdzM5anlaNjd0VVhLeF8zQ1dG?oc=5",
+     "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Virginia Business",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUhtbWJCRG5JZ09nclIzUWtrUmQ2ZmdPOW1ua0RxbUdJVFV2OG5pTUVWajQ0VkNZbG9MaHhfWTNkTEt4bGtvQWtIbDlYMTk5cl9fWVVwTWprX0JlSkNLcjltd1JSLVJGb3N4MFVLanVjSjl0WkZseGw0YTluZUdKTzVhWUIwaDRxN18yOXh3dGsyZ3ZB?oc=5",
+     "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZWtzR2MwV1dwVmh5SVFGdEVHYjY1a0s2aUtKTkllYm0waGx4eE5IdzZRRHNhMGxGRWdmTjItMXFiQ01SOXZyVVBjdmxRdG9CSGZ0ODE2ZUZ2N0FNWE8zOThSbGpsMjBkUGtTMUpRUzVUa2hOZmZudFY1NG5WWGRYc0NtU1UyaFhLWHRQWGFNbzNITERDMDJFTUVoaldnY2ZKYkdRdXlR?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T14:22:53+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T14:22:53+00:00"
   },
   {
    "id": "d84ba5592adafb45",
@@ -33152,6 +33683,167 @@
    "event_date": "2026-12-21T15:24:57+00:00"
   },
   {
+   "id": "768937dbc9366ef8",
+   "headline": "US Core PCE Inflation Data Maintains Pressure on Federal Reserve Policy",
+   "consensus_summary": "The latest Personal Consumption Expenditures (PCE) price index data indicates that core inflation remains persistent, complicating the Federal Reserve's path toward interest rate adjustments. While some indicators suggest a potential cooling in price growth for November, the underlying stickiness of core inflation continues to influence market expectations regarding the central bank's future monetary policy decisions.",
+   "summary_long": "Recent PCE inflation data shows that core price pressures remain elevated, keeping the Federal Reserve's interest rate strategy in a state of uncertainty. Although there are signs that the rate of price increases may have stabilized or slowed in November, the persistence of core inflation—which excludes volatile food and energy costs—suggests that the central bank may maintain a hawkish stance. This data is critical for investors and policymakers as they assess whether current interest rate levels are sufficient to bring inflation down to the Fed's long-term target. The ongoing debate centers on whether the Fed will prioritize further rate hikes to ensure price stability or pause to avoid over-tightening the economy.",
+   "simple_summary": "New data shows that the cost of goods and services is still rising at a rate that concerns the Federal Reserve. Because inflation is not falling as quickly as hoped, the central bank may decide to keep interest rates high. This makes it more expensive for people and businesses to borrow money.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Sources differ on whether the data signals a definitive end to rising prices or if the Fed's commitment to rate hikes remains the primary driver of market outlook."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 3.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 2,
+   "news_source_count": 3,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Central Banks",
+    "Inflation",
+    "Markets"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "24/7 Wall St.",
+    "Yahoo Finance",
+    "www.stonex.com"
+   ],
+   "links": [
+    {
+     "source": "www.stonex.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5",
+     "title": "Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONngzUWprZFVjSVBXWG1aS2NUN0Y1OTMzSnNDSkx1dWdnUmNsVk5qeEc4SHFnREJBbnFYLXZheWRLNTNIVUdScXNVSDRfY2pHck9LMFdNbzNYMGZLSWJDSGlDWk53Zm5UejJ6UmViQk5NMHpPd1NjSVRsbzBSdzlybkE0M0MzRFpGZ21QTk9SSnlwOUtwYXROeTZPeU02UHpOYU1HU0RVc2JLYlVRSzVvZF9ZbmFuMl9LcU0zMTkxSXZCUURrT3Z3Sk1MSnZQQQ?oc=5",
+     "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVN5djFVQ1FyajJNN3Rtc09ZWlZreHVyVDZwcVlGbnFoaFN3aDF6bmhrenV6TkJfMWRzbHgwTlQ5dGxLeXAwbUROU0ZpYmM3QUVId1NHa2xIOS05QlI4bm5CWm9PdUtzWXhLMmNXQ2VpS2IyUU5kTzM0eU45NWJRY2lKMDJtWm1sNl9Sc3BjSTNtdTRtTTNkenlSeUE?oc=5",
+     "title": "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T16:11:01+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-21T16:11:01+00:00"
+  },
+  {
+   "id": "1788b2a3bde55292",
+   "headline": "U.S. Senator introduces legislation to impose term and age limits on Supreme Court justices",
+   "consensus_summary": "U.S. Senator Elissa Slotkin has introduced legislation aimed at reforming the Supreme Court by establishing 18-year term limits for justices and implementing mandatory retirement ages. The proposal seeks to alter the current structure of lifetime appointments, though it remains in the initial legislative stage as a proposed bill.",
+   "summary_long": "Senator Elissa Slotkin has introduced a bill in the U.S. Senate that proposes significant structural changes to the Supreme Court, specifically by instituting 18-year term limits and setting age-based retirement requirements for justices. This legislative effort follows ongoing national discourse regarding the composition and tenure of the high court. Because the proposal is currently in the introduction phase, it has not been enacted, funded, or implemented. The bill represents a formal attempt to shift the court from its traditional lifetime appointment model to a fixed-term system, though it faces significant constitutional and political hurdles before it could become law.",
+   "simple_summary": "A U.S. senator has proposed a new law to change how long Supreme Court justices can serve. The plan would limit their time on the court to 18 years and require them to retire at a certain age. This is just a proposal and has not been passed into law.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some reports focus exclusively on the legislative proposal for term limits, while others conflate this with separate, unrelated discussions regarding bail reform."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Courts",
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Aloha State Daily",
+    "U.S. Senate (.gov)",
+    "WILX"
+   ],
+   "links": [
+    {
+     "source": "U.S. Senate (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQalpTRHNKb0R3Q2hQa0haLTJVYTN5UXNzX1VJZ1hYOURhRnFzTXhpRjVKOHRYSlBaU2dZTDlJWTNDVnpJTDl5eE9ORVM5RkJtLWtMWFVnRzhIRm5uMXVHX0JxanVsTExGeDkyUmFTTy0wdzNQZEhBVWxiWGtiSW13Y2U2eDEzTjlfTU82aWVfUUxCQnljSUVUdkxBTWRkWFZqblRFMGtfOFc3TFNfemZXc2JER2YzYTFIdzJtbVdldlFtMWVQSmkwZklSYw?oc=5",
+     "title": "Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "WILX",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRG9HVGR2Z2JZa3NmQjFWTWNnakl0SEIxQnpGdWhscldlQThQdzZwblRwcFFZQVRtdFBrYVFTYWFJVU9UYTQ2X3FHOWpfcERZc0phOU5INm92a0NQTlIzS1ZyTG5qY0hrbHZjVGJhV1RONHRwTEw1c1VQNlJrZmx2bjNLVElLeWItWW01QmFjNlh1cTYtc0JXNE84cmhFTkZhaFFMbA?oc=5",
+     "title": "Slotkin introduces bill to reform Supreme Court, set term limits for justices",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Aloha State Daily",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3EtNEVHT0tpd0hsSFAyX2RKMGxtdndRX3E4YzRzTGhxMmtMbVFxMTNjVFdDXzlGTS1CN1h4U3B3SUhHYldRUi1BRFhMU2lZME1WN0VULTJ2bjg4NExqU2ZCbDZXdHBZTDJkS1ZNOG9yeWROaWs2RnhQd25NbENMY3ZBUHFISWNXNEVXM2pWUQ?oc=5",
+     "title": "Supreme Court discusses 'reasonable' bail limits",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQalpTRHNKb0R3Q2hQa0haLTJVYTN5UXNzX1VJZ1hYOURhRnFzTXhpRjVKOHRYSlBaU2dZTDlJWTNDVnpJTDl5eE9ORVM5RkJtLWtMWFVnRzhIRm5uMXVHX0JxanVsTExGeDkyUmFTTy0wdzNQZEhBVWxiWGtiSW13Y2U2eDEzTjlfTU82aWVfUUxCQnljSUVUdkxBTWRkWFZqblRFMGtfOFc3TFNfemZXc2JER2YzYTFIdzJtbVdldlFtMWVQSmkwZklSYw?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T17:31:11+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T17:31:11+00:00"
+  },
+  {
    "id": "fdc4111eecc5037e",
    "headline": "Anthropic Releases Claude Opus 5.6 and Claude Sonnet 5.6 Models",
    "consensus_summary": "Anthropic has released two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, making them immediately available on Amazon Bedrock and the Claude Platform on AWS. The updated models feature improved capabilities in coding, spatial reasoning, data analysis, and multi-step agent workflows. Alongside standard API availability, the release introduces expanded data safeguards and integration with enterprise cloud controls.",
@@ -33329,6 +34021,152 @@
    "event_date": "2026-12-21T19:00:00+00:00"
   },
   {
+   "id": "96355f21e4dedfd5",
+   "headline": "Former Olympian files administrative claim against federal government over dismissed charges",
+   "consensus_summary": "Former Olympic canoeist David Hearn has initiated a legal claim seeking over $3 million in damages from the federal government, alleging that his arrest and prosecution for damaging the Lincoln Memorial Reflecting Pool were politically motivated and based on knowingly false information. The criminal case against Hearn was previously dismissed by a court, and his legal team now contends that investigators pursued the charges despite knowing he was innocent to satisfy political pressure.",
+   "summary_long": "Former Olympic canoeist David Hearn has filed an administrative claim against the federal government, marking the initial step in a lawsuit seeking more than $3 million in damages. Hearn was previously charged with intentionally damaging the Lincoln Memorial Reflecting Pool, but the case was ultimately dismissed by a court. His legal representatives allege that federal investigators were aware of his innocence throughout the process and that the prosecution was driven by political pressure rather than evidence. This filing under the Federal Tort Claims Act is a mandatory precursor to a formal civil lawsuit against the Department of Justice and the administration.",
+   "simple_summary": "A former Olympic athlete is suing the government for over $3 million. He says he was wrongly arrested and charged for damaging a famous pool in Washington, D.C. A court already dropped the charges, and he now claims the government knew he was innocent the whole time.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets differ on whether to emphasize the specific political administration involved or the broader institutional actions of the Department of Justice."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian World",
+    "The Hill",
+    "Washington Post National"
+   ],
+   "links": [
+    {
+     "source": "Washington Post National",
+     "url": "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest",
+     "title": "Ex-Olympian arrested at Reflecting Pool prepares to sue Trump administration",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian World",
+     "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
+     "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/regulation/court-battles/6295280-david-hearn-trump-reflecting-pool-case-damages",
+     "title": "Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T19:07:27+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T19:07:27+00:00"
+  },
+  {
+   "id": "29cc7d826b19bb33",
+   "headline": "Researchers test mineral-enhanced snow production in Pyrenees",
+   "consensus_summary": "Scientists are conducting field trials at the Vall de Núria ski resort in the Spanish Pyrenees to determine if adding the mineral feldspar to snow cannons can increase artificial snow production efficiency. Preliminary tests suggest that feldspar acts as a potent ice nucleator, potentially allowing resorts to manufacture snow at slightly higher temperatures and improve the quality of the resulting snowpack. The trial aims to assess the technical viability and environmental impact of this method as European ski resorts face declining natural snowfall due to rising regional temperatures.",
+   "summary_long": "Researchers from the Institute of Materials Science of Barcelona are launching a field trial at the Vall de Núria resort to test whether injecting feldspar into snow cannons can mitigate the effects of climate change on winter tourism. Feldspar is known to be an effective ice nucleator, and previous small-scale tests at the La Molina resort indicated that it could boost snow production by approximately 27% while potentially extending the temperature range for snowmaking by 1C. The upcoming trial will evaluate the durability and quality of this snow under real-world skiing conditions. While this technology may offer a temporary reprieve for lower-altitude resorts struggling with warming winters, experts note that it does not address the long-term structural decline of the ski industry. Many analysts argue that resorts must eventually pivot toward year-round tourism models as rising temperatures make traditional snowmaking increasingly unsustainable regardless of efficiency improvements.",
+   "simple_summary": "Scientists are testing a new way to make artificial snow for ski resorts by adding a common mineral called feldspar to snow machines. This mineral helps water turn into ice more easily, which could help resorts stay open even when the weather is warmer than usual. While this might help ski areas in the short term, experts say it is not a permanent solution to the warming climate.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Medicine"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "The Guardian Climate Crisis"
+   ],
+   "links": [
+    {
+     "source": "The Guardian Climate Crisis",
+     "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+     "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ3hqWWd3cVFRLTRPcjdrQnhzU25iaXh4X3RsMHVDZm9OT2tkVUVwMVNLNkRfQ2E4SFJKdjVidER5TUdlQjZsWkh0a3RIazJpNVpYXzhqOFkxSkM2Nlp6amFjRDFSMDBaVDBvcTVwS3dVWFE3N2pKYVJEaDFTUlB6YTJ4aEQzU1o5Um1GSU12SUE2UnozQ0drVXNxMldWQWpLUm03R3M4RzlpSm51blE?oc=5",
+     "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T20:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T20:00:00+00:00"
+  },
+  {
    "id": "72fb6eb33ddef13d",
    "headline": "SpaceX distributes $2.8 billion in stock to government-backed children's investment accounts",
    "consensus_summary": "SpaceX has begun distributing two shares of company stock to each activated 'Trump Account,' a federally established investment vehicle for children. The distribution, which involves 9.2 million accounts and represents a total value of approximately $2.8 billion, includes shares donated by both the company and CEO Elon Musk. To facilitate this early transfer, Goldman Sachs granted a waiver on Musk's IPO lockup restrictions, and the accounts now include promotional messaging from SpaceX regarding its technological initiatives.",
@@ -33489,11 +34327,12 @@
   "2026-12-21T15:15:53.347231+00:00",
   "2026-12-21T15:53:48.874368+00:00",
   "2026-12-21T16:26:20.583002+00:00",
-  "2026-12-21T21:13:54.234097+00:00"
+  "2026-12-21T21:13:54.234097+00:00",
+  "2026-12-21T22:14:46.087360+00:00"
  ],
  "funnel": {
-  "items_read": 122926,
-  "events_scored": 259,
+  "items_read": 147378,
+  "events_scored": 270,
   "above_bar": 10,
   "bar": 5.5
  }
