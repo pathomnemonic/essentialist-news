@@ -29,6 +29,16 @@ class FakeREST:
         self.tables = tables
 
     def get(self, table, query="select=*"):
+        if table == "profiles":
+            # Readers are profiles with is_active = true (C1 fix). By default
+            # every preferences row has an active profile; a test can pass
+            # its own "profiles" rows to make someone inactive.
+            rows = self.tables.get("profiles") or [
+                {"id": r["user_id"], "is_active": True} for r in self.tables.get("user_preferences", [])
+            ]
+            if "is_active=eq.true" in query:
+                rows = [r for r in rows if r.get("is_active")]
+            return rows
         return self.tables.get(table, [])
 
 
@@ -147,3 +157,11 @@ def test_story_url_and_sources_line_shapes():
     assert sources_line({"sources": ["A", "B"]}) == "A · B"
     assert sources_line({"sources": []}) == ""
     assert sources_line({}) == ""
+
+
+def test_c1_an_inactive_profile_is_never_a_push_candidate():
+    events = [_event("e1", 5.5, ["Geopolitics"])]
+    inactive = _tables(profiles=[{"id": "u1", "is_active": False}])
+    assert plan_pushes(FakeREST(inactive), events) == []
+    active = _tables(profiles=[{"id": "u1", "is_active": True}])
+    assert len(plan_pushes(FakeREST(active), events)) == 1

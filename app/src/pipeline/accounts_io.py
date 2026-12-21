@@ -179,3 +179,19 @@ def load_published_events(data_dir: Path = WEB_DATA) -> list[dict]:
         key=lambda e: e.get("event_date") or "",
         reverse=True,
     )
+
+
+def active_user_ids(rest) -> set[str]:
+    """The ids of Essentialist readers: profiles with is_active = true.
+
+    The one place the pipeline decides who counts as a reader (C1 fix,
+    2026-12-21). The auth pool is shared with other apps, so a profile
+    or preferences row alone no longer means "reader"; the web client's
+    claim (account.js ensureProfile) sets is_active when a person
+    actually opens Essentialist. Every script that reads profiles or
+    user_preferences must filter through this, and it fails closed: if
+    the lookup raises, the run stops and nothing is sent.
+    """
+    return {
+        row["id"] for row in rest.get("profiles", "select=id&is_active=eq.true")
+    }
