@@ -356,14 +356,14 @@
   },
   {
    "id": "91897a9324cc5451",
-   "headline": "Political and market tensions rise following Jensen Huang's return to leadership",
-   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition has highlighted a growing divide between the tech industry's approach to corporate governance and the regulatory expectations of federal policymakers, while simultaneously failing to fully alleviate investor anxiety regarding the sustainability of the current artificial intelligence market boom.",
-   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has underscored the deep polarization surrounding the company's influence on the global economy. While Wall Street and Silicon Valley leaders have largely welcomed the move as a stabilizing force for the AI sector, the transition has faced vocal opposition from Republican legislators who are increasingly critical of the company's market dominance and its perceived lack of accountability. This friction reflects a broader tension between the tech industry's culture of impunity and the rising political appetite for stricter oversight of foundational AI infrastructure. Despite the leadership change, market analysts remain divided on whether this move will successfully mitigate the volatility currently plaguing the AI-driven tech sector.",
-   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. While investors are happy, some politicians are worried about how much power the company has. This shows a growing disagreement between tech leaders and the government over how to run big businesses.",
+   "headline": "Jensen Huang's return to Nvidia leadership sparks political and economic debate",
+   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia, a move that has been met with enthusiasm from financial markets and Silicon Valley, but has triggered significant pushback from Republican lawmakers in Washington. The transition highlights a growing tension between the tech industry's pursuit of rapid AI development and the regulatory and political concerns regarding corporate power and national security.",
+   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has been celebrated by Wall Street and Silicon Valley as a stabilizing force for the AI sector. However, the move has faced criticism from Republican lawmakers who are increasingly wary of the influence wielded by major tech figures. This friction underscores a broader debate regarding the 'age of impunity' in Silicon Valley, where the concentration of power in AI development is beginning to clash with traditional political oversight. While markets view Huang's return as essential for maintaining the momentum of the AI boom, Washington is signaling a shift toward greater scrutiny of the industry's autonomy and its alignment with national interests.",
+   "simple_summary": "Jensen Huang is back in charge of the computer chip company Nvidia. Investors are happy, but some politicians in Washington are worried about how much power he and other tech leaders have. This shows a growing conflict between the tech industry and the government.",
    "sources_differ": [
     {
      "type": "interpretation",
-     "text": "Outlets differ on whether Huang's return is a stabilizing move for the market or a catalyst for further political and economic instability."
+     "text": "Outlets differ on whether Huang's return is a necessary stabilization for the AI market or a symbol of dangerous corporate overreach."
     }
    ],
    "scale": 5.0,
@@ -392,7 +392,6 @@
     "North America"
    ],
    "subtopics": [
-    "Artificial Intelligence",
     "Legislation"
    ],
    "single_source": false,
@@ -705,6 +704,115 @@
     }
    ],
    "event_date": "2026-12-07T21:42:06+00:00"
+  },
+  {
+   "id": "dd475087e0001160",
+   "headline": "Federal Reserve raises interest rates and signals further hikes through 2027",
+   "consensus_summary": "The Federal Reserve has increased its target interest rate by 25 basis points to a range of 4% to 4.25%, citing the need to address persistent inflation. Despite public pressure from President Trump to lower rates, the central bank's leadership indicated that additional rate hikes are likely necessary throughout 2027 to stabilize the economy.",
+   "summary_long": "The Federal Reserve has raised its target interest rate by a quarter percentage point, bringing the range to 4% to 4.25% as it continues efforts to curb inflation, which remains above the central bank's target. Projections released alongside the decision suggest that a majority of Fed officials anticipate at least two more rate increases in 2027. This move occurs despite vocal opposition from President Trump, who has publicly demanded lower interest rates. Simultaneously, Fed Chair Kevin Warsh is attempting to reform the institution's internal communication and debate practices, including potentially ending the long-standing tradition of publishing full meeting transcripts. While Warsh seeks to modernize the Fed's approach to monetary policy, he faces significant resistance from traditionalists within the committee and skepticism regarding his proposed structural changes.",
+   "simple_summary": "The Federal Reserve raised interest rates to help lower the cost of goods and services. Even though the President asked them to lower rates, the bank's leaders said they will likely need to raise them more in the future. The head of the bank is also trying to change how the group talks about its decisions.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the conflict between the Fed's independence and President Trump's demands, while others focus on the internal institutional reforms proposed by Chairman Warsh."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 5.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 7,
+   "news_source_count": 3,
+   "news_lineage_count": 7,
+   "analysis_sources": [],
+   "item_count": 7,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Central Banks",
+    "Inflation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Axios",
+    "CNBC Economy",
+    "NYT Economy"
+   ],
+   "links": [
+    {
+     "source": "CNBC Economy",
+     "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+     "title": "Peterson: Why this could be the last boring Fed meeting",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Economy",
+     "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+     "title": "Here is what changed in the new Fed statement",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Economy",
+     "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+     "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump",
+     "title": "Fed raises rates, sees more to come in '27",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Economy",
+     "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+     "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "NYT Economy",
+     "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-meeting-interest-rate-increase.html",
+     "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "NYT Economy",
+     "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+     "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-08T16:05:05+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-08T16:05:05+00:00"
   },
   {
    "id": "e486158c06c6bd44",
@@ -9488,11 +9596,16 @@
   },
   {
    "id": "c764e2fc456311b7",
-   "headline": "Apple begins domestic assembly of Mac mini in Houston",
-   "consensus_summary": "Apple has commenced the final assembly of its Mac mini desktop computers at a manufacturing facility in Houston, Texas. This development marks the first time the product line has been assembled within the United States, following the site's previous transition to producing AI servers. The expansion is part of a broader multi-year investment strategy by the company to increase its domestic manufacturing footprint and workforce training initiatives.",
-   "summary_long": "Apple has officially begun shipping Mac mini units assembled at its Houston, Texas, facility, marking a shift in the company's production strategy for its desktop hardware. The Houston site, which previously began operations producing AI servers for Apple's data centers, has now doubled its operational footprint to accommodate the Mac mini assembly line. This move is part of a larger $600 billion U.S. investment commitment that includes the establishment of an Advanced Manufacturing Center in Houston, designed to provide training in automation and machine learning for local students and small businesses. While the components for the devices continue to be sourced globally, the final assembly and quality control processes are now localized. The expansion is supported by ongoing partnerships with regional educational institutions and aligns with Apple's broader multi-year investment plan for Texas, which includes significant operations in Austin.",
-   "simple_summary": "Apple has started building its Mac mini computers at a factory in Houston, Texas. This is the first time these computers have been put together in the United States. The company is also using this location to teach students and local workers how to use new manufacturing technology.",
-   "sources_differ": null,
+   "headline": "Apple begins domestic assembly of Mac mini in Texas",
+   "consensus_summary": "Apple has initiated the final assembly of its Mac mini desktop computers at a facility in Houston, Texas, with the first domestically produced units scheduled for delivery to U.S. customers. This move coincides with broader industry data indicating that 85% of global enterprises now incorporate Mac hardware into their computing fleets.",
+   "summary_long": "Apple has officially commenced the final assembly of its Mac mini line at a manufacturing facility in Houston, marking a shift toward domestic production for the compact desktop computer. The first units produced at this site are expected to reach U.S. customers within the coming week. This development occurs alongside recent industry analysis from IDC, which highlights the growing penetration of Apple hardware in the enterprise sector, with 85% of surveyed organizations now utilizing Mac devices. While the company also expanded its smart home accessory offerings through new collaborations with LG and Schneider Electric, the domestic assembly of the Mac mini represents a notable change in Apple's supply chain logistics, moving a portion of final assembly closer to its primary consumer market.",
+   "simple_summary": "Apple has started building its Mac mini computers at a factory in Texas. These computers will be sent to customers in the United States starting next week. More businesses are using Apple computers than ever before.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the supply chain shift as a strategic milestone, while others focus on the broader context of Apple's enterprise market growth."
+    }
+   ],
    "scale": 2.5,
    "permanence": 3.0,
    "composite": 2.8,
@@ -9515,9 +9628,7 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "North America"
-   ],
+   "regions": [],
    "subtopics": [],
    "single_source": false,
    "early_developing": false,
@@ -9581,6 +9692,80 @@
     }
    ],
    "event_date": "2026-12-14T18:20:10+00:00"
+  },
+  {
+   "id": "17778b99e8dd8460",
+   "headline": "Federal judge dismisses classified information case against former FBI Director James Comey",
+   "consensus_summary": "A U.S. District Court judge has dismissed the government's case against former FBI Director James Comey, ruling that prosecutors failed to bring charges within the legally mandated statute of limitations regarding the alleged mishandling of classified information from 2016.",
+   "summary_long": "U.S. District Judge Trevor McFadden has dismissed the criminal case brought by the Department of Justice against former FBI Director James Comey. The court ruled that the government's attempt to prosecute Comey for the alleged unauthorized disclosure of classified information was untimely, as prosecutors failed to file charges before the statute of limitations expired. The Justice Department had attempted to utilize specific legal arguments to circumvent these time constraints, but the court found these efforts insufficient. This ruling effectively ends the government's legal pursuit of Comey regarding these specific 2016-era allegations, marking a definitive conclusion to this particular litigation effort.",
+   "simple_summary": "A judge has thrown out a legal case against former FBI leader James Comey. The court decided that the government waited too long to file the charges. Because of this delay, the case cannot move forward.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Courts",
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Axios",
+    "The Volokh Conspiracy"
+   ],
+   "links": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+     "title": "Judge tosses charges against James Comey",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Volokh Conspiracy",
+     "url": "https://reason.com/volokh/2026/12/14/court-dismisses-classified-document-case-against-james-comey",
+     "title": "Court Dismisses Classified Document Case Against James Comey",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Volokh Conspiracy",
+     "url": "https://reason.com/volokh/2026/12/14/classified-material-leaks-prosecution-of-fbi-ex-director-jim-comey-thrown-out-as-untimely",
+     "title": "Classified Material Leaks Prosecution of FBI Ex-Director Jim Comey Thrown Out as Untimely",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T21:07:24+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-14T21:07:24+00:00"
   },
   {
    "id": "d76135c3cabc1c22",
@@ -15262,16 +15447,21 @@
    "event_date": "2026-12-17T09:41:30+00:00"
   },
   {
-   "id": "9ddcf254962b3f37",
-   "headline": "Trump Administration Proposes Relaxed Federal Methane Rules for Oil and Gas",
-   "consensus_summary": "The U.S. Environmental Protection Agency has advanced a proposal to replace previous federal methane regulations for the oil and gas sector with less stringent standards. The initiative seeks to establish long-term regulatory stability while rolling back several provisions from the prior administration, including satellite monitoring programs and restrictions on routine venting and flaring.",
-   "summary_long": "The U.S. Environmental Protection Agency has introduced a new regulatory proposal aimed at establishing durable federal standards for methane emissions from oil and gas infrastructure, replacing the complex framework established in 2024. The proposed rules would significantly weaken previous requirements by relaxing hardware standards, exempting marginal wells, and eliminating third-party satellite emissions monitoring programs. While energy companies have historically sought federal rules to ensure regulatory certainty and facilitate access to international export markets, the industry has favored less stringent requirements to avoid the compliance costs associated with aggressive leakage and flaring controls. This development marks the latest iteration in a decade-long cycle of shifting federal methane policies driven by changing presidential administrations, compounded by recent judicial constraints following the dismantling of the Chevron doctrine.",
-   "simple_summary": "The U.S. government is planning new, looser rules for gas and oil pollution. These changes would get rid of satellite tracking and make it easier for energy companies to release gases into the air. The proposal aims to stop years of changing rules between different presidential administrations.",
-   "sources_differ": null,
+   "id": "c103e043cfe95393",
+   "headline": "EPA Proposes New Federal Methane Regulations for Oil and Gas Industry",
+   "consensus_summary": "The U.S. Environmental Protection Agency has proposed a new regulatory framework for methane emissions from oil and gas infrastructure, aiming to replace existing Biden-era rules with less stringent standards. The proposal seeks to provide long-term regulatory certainty for the energy industry while eliminating specific monitoring requirements, such as the satellite-based 'Methane Super Emitter Program.'",
+   "summary_long": "The U.S. Environmental Protection Agency has introduced a proposal to establish federal methane standards for the oil and gas sector, a move intended to replace the more rigorous 2024 Biden-era regulations that the current administration has previously delayed or blocked. The new rules would relax requirements for equipment like valves and vents, create exemptions for low-producing 'marginal' wells, and abolish the satellite-based monitoring program designed to detect large methane leaks. Industry stakeholders have expressed support for a consistent federal framework, noting that clear, durable rules are necessary for long-term business planning and international market compliance. However, the proposal represents a significant rollback of previous climate-focused initiatives. The EPA is currently in a public comment period and intends to finalize the regulatory text next year, with a specific focus on ensuring the rules are legally robust enough to survive potential judicial challenges following the end of the Chevron doctrine.",
+   "simple_summary": "The U.S. government is creating new rules for how oil and gas companies must handle methane, a gas that traps heat in the atmosphere. These new rules will be less strict than previous ones and will remove a program that uses satellites to find gas leaks. The goal is to give companies a clear, permanent set of rules to follow for their business operations.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the industry's desire for regulatory certainty, while others focus on the environmental impact of weakening methane oversight."
+    }
+   ],
    "scale": 5.0,
    "permanence": 3.0,
    "composite": 4.0,
-   "pre_score": 5.4,
+   "pre_score": 5.2,
    "score_flags": [
     "intent_cap"
    ],
@@ -15281,13 +15471,13 @@
     "Climate & Energy",
     "Policy & Law"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 6,
-   "news_source_count": 4,
-   "news_lineage_count": 6,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 5,
+   "news_source_count": 3,
+   "news_lineage_count": 5,
    "analysis_sources": [],
-   "item_count": 6,
+   "item_count": 5,
    "languages": [
     "en"
    ],
@@ -15300,7 +15490,6 @@
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Environmental Defense Fund",
     "Inside Climate News",
     "MIT Technology Review",
     "Santa Fe New Mexican"
@@ -15318,13 +15507,6 @@
      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom",
      "title": "The shocking methane math of the data center boom",
      "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Environmental Defense Fund",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVFEMklac2JsN3RiT3pqdHZwZkRJUGJsU2wyWWZuY282eU1reXNaTU80MENEcUQxZF8tdWhpV29KeEVoM0F2UTVVRUNma3FDMlAyWVZ1YzV0NjN3VF9LSDhpczJfSFVySHhOUi0tUXlTT3RMUEl3QUxKUExXaldfMmJFYkp6QjZPdXJZNnNJSkdWaTFvWEVyTk1BNUhpZ2NmbmZmNjZzWmJRamVuTzJWWjNrXzhuZ0k?oc=5",
-     "title": "Governor Lujan Grisham further delivers on promise to cut oil and gas methane emissions in capstone to her administration",
-     "tier": 3,
      "kind": "news"
     },
     {
@@ -21049,6 +21231,87 @@
     }
    ],
    "event_date": "2026-12-18T12:00:00+00:00"
+  },
+  {
+   "id": "0e9444cf8cdd2fc7",
+   "headline": "Historical review of U.S. Supreme Court rulings from December",
+   "consensus_summary": "Recent reporting has revisited three significant U.S. Supreme Court cases decided or argued in mid-December across the 20th century: the 1944 Korematsu v. U.S. decision regarding Japanese internment, the 1940 U.S. v. Darby argument concerning federal labor standards, and the 1976 Craig v. Boren ruling on gender-based discrimination.",
+   "summary_long": "This retrospective analysis examines the legal and historical impact of three specific Supreme Court milestones occurring in late December. Korematsu v. U.S. (1944) upheld the constitutionality of the internment of Japanese Americans during World War II, a decision later widely criticized and eventually repudiated. U.S. v. Darby (1940) served as a pivotal moment in constitutional law, ultimately affirming the federal government's authority to regulate labor conditions under the Commerce Clause. Finally, Craig v. Boren (1976) established the 'intermediate scrutiny' standard for evaluating gender-based classifications under the Equal Protection Clause. These summaries provide context for how these specific judicial actions shaped modern American jurisprudence and civil rights protections.",
+   "simple_summary": "This report looks back at three important court cases from the past. These cases helped decide rules about fair treatment, workers' rights, and how the government can make laws. They are still studied today because they changed how the law works in the United States.",
+   "sources_differ": null,
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Civil Rights",
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Reason",
+    "Reason Magazine"
+   ],
+   "links": [
+    {
+     "source": "Reason",
+     "url": "https://reason.com/volokh/2026/12/18/today-in-supreme-court-history-december-18-1944-8",
+     "title": "Today in Supreme Court History: December 18, 1944",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Reason",
+     "url": "https://reason.com/volokh/2026/12/19/today-in-supreme-court-history-december-19-1940-8",
+     "title": "Today in Supreme Court History: December 19, 1940",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Reason",
+     "url": "https://reason.com/volokh/2026/12/20/today-in-supreme-court-history-december-20-1976-8",
+     "title": "Today in Supreme Court History: December 20, 1976",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Reason Magazine",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRVF2bmhEYkVKYVV2OHlXbTR4emtRcEhPMElxWEktVnd0b3JGRVBJNVYyYUZMMHNnNmpNMUo1M3BVck1EWnluQTNwVy12a3dXN3dvTXBRNTZtTElqQ2EzS204eTFFUURDXzlhWVNaTFN2UUR3QzhCaEJ0Z1FaNmV2TnlQamFmMHhHRWpTVEZIeXA?oc=5",
+     "title": "Today in Supreme Court History: December 20, 1976",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://reason.com/volokh/2026/12/18/today-in-supreme-court-history-december-18-1944-8",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-18T12:00:15+00:00",
+     "scale": 1.0,
+     "permanence": 1.0,
+     "composite": 1.0
+    }
+   ],
+   "event_date": "2026-12-18T12:00:15+00:00"
   },
   {
    "id": "7927a2cae7990fc4",
@@ -31911,6 +32174,115 @@
    "event_date": "2026-12-19T20:13:02+00:00"
   },
   {
+   "id": "01931c74a3497b9e",
+   "headline": "Daily fluctuations in Argentine currency exchange rates",
+   "consensus_summary": "Financial outlets in Argentina continue to track daily variations in the official, parallel (blue), and financial (MEP/CCL) exchange rates for the Argentine peso against the U.S. dollar. These reports provide ongoing data on the widening or narrowing gaps between the government-regulated official rate and the various market-driven alternatives used by businesses and individuals.",
+   "summary_long": "Financial reporting in Argentina remains focused on the daily volatility of the peso, documenting the specific exchange rates for the official, blue, MEP, and CCL markets. These figures serve as a primary indicator of the country's ongoing macroeconomic instability and the effectiveness of current monetary controls. The persistent gap between the official rate and the parallel market rates reflects broader structural challenges in the Argentine economy, including high inflation and limited access to foreign currency. While these daily updates are essential for local market participants to navigate trade and savings, they represent routine reporting on a long-standing economic environment rather than a singular, transformative event.",
+   "simple_summary": "Financial news outlets are reporting the daily changes in the value of the Argentine peso compared to the U.S. dollar. These reports track different exchange rates used by people and businesses in Argentina. This information helps people understand the current state of the country's economy.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 8,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [
+    "Latin America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "El Comercio (Perú)",
+    "Infobae",
+    "Ámbito"
+   ],
+   "links": [
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-sabado-19-diciembre-n6357640",
+     "title": "Dólar hoy: a cuánto cotiza este sábado 19 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-domingo-20-diciembre-n6357795",
+     "title": "Dólar hoy: a cuánto cotiza este domingo 20 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-sabado-19-diciembre-n6357641",
+     "title": "Dólar blue hoy: a cuánto opera este sábado 19 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-domingo-20-diciembre-n6357796",
+     "title": "Dólar blue hoy: a cuánto opera este domingo 20 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/finanzas/dolar-blue-hoy-cuanto-opera-este-lunes-21-diciembre-n6357998",
+     "title": "Dólar blue hoy: a cuánto opera este lunes 21 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-2026-cuanto-esta-el-dolar-este-domingo-20-de-diciembre-compra-y-venta-segun-el-bcrp-sbs-cotizacion-lbposting-noticia",
+     "title": "Precio del dólar en Perú: cuál fue el tipo de cambio del domingo 20 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/respuestas/venezuela/dolar-bcv-hoy-tasa-oficial-y-tipo-de-cambio-en-venezuela-dolares-a-bolivares-tdpe-noticia",
+     "title": "Tasa del dólar BCV hoy, domingo 20 de diciembre: Precio y tipo de cambio en Venezuela",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/espana/2026/12/21/cuantos-euros-me-dan-por-un-dolar-este-21-de-diciembre",
+     "title": "Cuántos euros me dan por un dólar este 21 de diciembre",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ambito.com/finanzas/dolar-hoy-cuanto-cotiza-este-sabado-19-diciembre-n6357640",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-19T20:28:49+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-19T20:28:49+00:00"
+  },
+  {
    "id": "30bab843387bdd44",
    "headline": "Violent protests erupt in Tel Aviv against Israel's new government led by Gadi Eisenkot",
    "consensus_summary": "Thousands of supporters of former Israeli Prime Minister Benjamin Netanyahu gathered in Tel Aviv to protest the newly formed government led by Prime Minister Gadi Eisenkot, resulting in violent clashes that left dozens of police officers and protesters injured and at least 45 people detained.",
@@ -35197,6 +35569,86 @@
    "event_date": "2026-12-20T07:34:47+00:00"
   },
   {
+   "id": "da33d1b417f3574e",
+   "headline": "U.S. Senate approves short-term extension of Section 702 surveillance powers",
+   "consensus_summary": "The U.S. Senate voted 73-25 to pass a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act, maintaining the government's authority to conduct warrantless surveillance on foreign targets. The measure, which was brokered with the House, includes provisions requiring increased transparency regarding the Justice Department's use of settlement funds. This legislative action occurred during the final days of the 119th Congress, ensuring the surveillance program remains operational as the legislative body transitions.",
+   "summary_long": "The U.S. Senate voted 73-25 to pass a short-term reauthorization of Section 702 of the Foreign Intelligence Surveillance Act, maintaining the government's authority to conduct warrantless surveillance on foreign targets. The measure, which was brokered with the House, includes provisions requiring increased transparency regarding the Justice Department's use of settlement funds. This legislative action occurred during the final days of the 119th Congress, ensuring the surveillance program remains operational as the legislative body transitions. Section 702 is a critical component of the U.S. intelligence apparatus, allowing for the collection of communications from non-U.S. persons located abroad. While the program has faced significant scrutiny from privacy advocates and some lawmakers regarding its impact on the privacy of U.S. citizens, this extension serves as a stopgap measure. The White House has indicated that a more comprehensive overhaul of the surveillance framework is expected to be addressed in the upcoming legislative session.",
+   "simple_summary": "The U.S. Senate voted to keep a government spying program running for a short time longer. This program allows the government to collect information on people outside the country without a warrant. Lawmakers plan to look at the rules for this program again next year.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets differ on whether to emphasize the transparency requirements regarding settlement funds or the broader context of the legislative transition."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Geopolitics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Roll Call",
+    "The Hill",
+    "The Record"
+   ],
+   "links": [
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal",
+     "title": "Senate passes short-term FISA renewal measures",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Record",
+     "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+     "title": "Senate approves FISA renewal, sending it to Trump",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Roll Call",
+     "url": "https://rollcall.com/2026/12/20/short-term-renewal-of-foreign-data-collection-powers-cleared",
+     "title": "Short-term renewal of foreign data collection powers cleared",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-20T08:15:19+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-20T08:15:19+00:00"
+  },
+  {
    "id": "5c47bc129d3d5b2b",
    "headline": "Australian Department of Home Affairs Targeted in Wave of Cyberattacks",
    "consensus_summary": "The Australian Department of Home Affairs has been targeted in a cyberattack, leading authorities to temporarily take several online portals and forms offline as a precautionary measure. This incident follows a series of recent attacks on major commercial entities in the country, including supermarkets and discount retailers, amid a broader wave of digital intrusions affecting dozens of organizations.",
@@ -36611,6 +37063,84 @@
     }
    ],
    "event_date": "2026-12-20T10:50:39+00:00"
+  },
+  {
+   "id": "0ee4da10bf4f4f61",
+   "headline": "Climate change intensifies El Niño weather patterns",
+   "consensus_summary": "Scientific observations confirm that the El Niño climate phenomenon is being amplified by anthropogenic climate change, leading to more extreme temperature anomalies and severe drought conditions across Central America and coastal California. The interaction between rising global baseline temperatures and the cyclical El Niño pattern is resulting in record-breaking heat and disrupted precipitation cycles that exceed historical norms.",
+   "summary_long": "Recent meteorological data indicates that the current El Niño cycle is being significantly exacerbated by long-term climate change, resulting in more intense and widespread weather disruptions. In Central America, this combination has triggered severe, life-threatening drought conditions, while coastal California is experiencing unprecedented temperature spikes. These events demonstrate how the warming of the global climate is not merely a background trend but an active force that amplifies the severity of natural climate oscillations. By pushing regional temperatures into record territory, these combined factors are creating environmental stresses that challenge existing agricultural and water management systems in the affected regions.",
+   "simple_summary": "Climate change is making the natural El Niño weather pattern stronger and more dangerous. This is causing record-breaking heat in California and serious droughts in Central America. These changes are making it harder for people to get water and grow food.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Los Angeles Times focuses on the specific humanitarian impact of drought in Central America, while CBS News emphasizes the broader meteorological mechanics of temperature warming."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CBS News",
+    "Los Angeles Times"
+   ],
+   "links": [
+    {
+     "source": "Los Angeles Times",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMkQ0b3JBUExzbHpYTXpZVUFMTnpmRERFSFkwWThSdHhVbmVQR2g1TzNjMms2LVJxRU9lVnFLNjJoSkFCVjFFX05lMkdDOEdjQ3B3V083STNyYXZteWJBZi16cUVJM2t3UlMweUJkdHhtQUlPZGRULU1TWC16SlhOMTJGQjZlR0hwU0piel91RXNrT3JZUmJtOGRCaTlDNE5BRDk1TGh4SGtxNXJYX2ptZ3JmQlg5UklQLS1JV3pTSzRFWFhqWmFpLQ?oc=5",
+     "title": "Climate change and a super El Niño are bringing deadly drought to Central America",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeVdSTVJkb3h4V3JudDNTemlpaXlnNWtROUpvZ3ZyWm10bGlOYWZmSzgwVkR1SG02ZmhRd1NyNzZzX1RzQmVtOXdTYmNLOVJtdW50QnJvaW9oa29vVEhncHBjRS01djBVVkp6TjRFS3E1NXM4LVc4ZlJaQl9Ycy1MVUNxV0dBSzE2NEVTb0hhbXR4dVdDMF96Q0QwOHdLUF80Q284T3pha2N4aTA1amNndlBPQVJ5eVlt?oc=5",
+     "title": "El Niño's temperature-warming effect more widespread due to climate change",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWDFmeExDY05reWVfZVA4MGl0YnQzZlVZNkdtUnlsc0o1R2hLcTZXd04tZTU0VkYwbUJxV19LWDY2VFZoVWs4RlpRVWFMQVVfb2lFd3BBdGlScEJ4aVpNRkN2V3VuakwxMW81WHY1cjJpT2NGYUVmam9FeW9iZTNLYThFNzdadmpPeFB6cm13YU9oajljSUlHOHRmVG90dw?oc=5",
+     "title": "Climate change helping El Niño push coastal CA temps into record territory",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMkQ0b3JBUExzbHpYTXpZVUFMTnpmRERFSFkwWThSdHhVbmVQR2g1TzNjMms2LVJxRU9lVnFLNjJoSkFCVjFFX05lMkdDOEdjQ3B3V083STNyYXZteWJBZi16cUVJM2t3UlMweUJkdHhtQUlPZGRULU1TWC16SlhOMTJGQjZlR0hwU0piel91RXNrT3JZUmJtOGRCaTlDNE5BRDk1TGh4SGtxNXJYX2ptZ3JmQlg5UklQLS1JV3pTSzRFWFhqWmFpLQ?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-20T11:00:00+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-20T11:00:00+00:00"
   },
   {
    "id": "b7769c4ddf539d56",
@@ -38301,11 +38831,12 @@
   "2026-12-20T18:03:04.825611+00:00",
   "2026-12-20T21:42:06.729132+00:00",
   "2026-12-20T23:17:24.016286+00:00",
-  "2026-12-21T05:14:08.919317+00:00"
+  "2026-12-21T05:14:08.919317+00:00",
+  "2026-12-21T05:43:28.672681+00:00"
  ],
  "funnel": {
-  "items_read": 192261,
-  "events_scored": 279,
+  "items_read": 216400,
+  "events_scored": 285,
   "above_bar": 20,
   "bar": 5.5
  }
