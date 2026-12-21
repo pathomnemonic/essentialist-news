@@ -646,23 +646,11 @@
 
   // --- Session ---------------------------------------------------------------
 
+  // Claim the profile (C1 fix, 2026-12-21): opening Essentialist while
+  // signed in is what makes a person an Essentialist reader. The logic
+  // is pure and tested in pro.js (ProLogic.claimProfile).
   function ensureProfile(sb, user) {
-    return sb.from("profiles").select("id,rss_token,saved_share_token").eq("id", user.id)
-      .then(function (res) {
-        if (res.data && res.data.length > 0) return res.data[0];
-        // The trigger normally creates the row at sign up; this is
-        // the belt and braces for any account that predates it.
-        // (profiles carries no email column by design; the email
-        // lives on the auth user.)
-        var meta = user.user_metadata || {};
-        return sb.from("profiles").insert({
-          id: user.id,
-          display_name: meta.full_name || meta.name || null,
-        }).select().then(function (ins) {
-          return (ins.data || [])[0] || null;
-        });
-      })
-      .catch(function () { return null; });
+    return P.claimProfile(sb, user);
   }
 
   function loadAccountState() {

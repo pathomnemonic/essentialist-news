@@ -1,65 +1,65 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-20T23:17:24.016286+00:00",
+ "generated_at": "2026-12-21T10:15:35.068063+00:00",
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 10185,
-   "events_published": 10,
-   "above_bar": 1
+   "raw_items": 10593,
+   "events_published": 12,
+   "above_bar": 0
   },
   {
    "domain": "Science & Medicine",
-   "raw_items": 3707,
-   "events_published": 9,
+   "raw_items": 3681,
+   "events_published": 11,
    "above_bar": 0
   },
   {
    "domain": "AI & Technology",
-   "raw_items": 3744,
-   "events_published": 15,
-   "above_bar": 0
+   "raw_items": 3694,
+   "events_published": 18,
+   "above_bar": 3
   },
   {
    "domain": "Macroeconomics",
-   "raw_items": 2380,
-   "events_published": 9,
-   "above_bar": 0
-  },
-  {
-   "domain": "Climate & Energy",
-   "raw_items": 1840,
-   "events_published": 16,
+   "raw_items": 2301,
+   "events_published": 61,
    "above_bar": 1
   },
   {
+   "domain": "Climate & Energy",
+   "raw_items": 1833,
+   "events_published": 7,
+   "above_bar": 0
+  },
+  {
    "domain": "Policy & Law",
-   "raw_items": 2121,
-   "events_published": 27,
-   "above_bar": 2
+   "raw_items": 2144,
+   "events_published": 32,
+   "above_bar": 1
   }
  ],
  "totals": {
-  "raw_items": 24033,
-  "events_published": 54,
-  "above_bar": 2
+  "raw_items": 24302,
+  "events_published": 113,
+  "above_bar": 3
  },
  "score_bands": [
   {
    "min": 0.0,
    "max": 1.0,
-   "count": 1
+   "count": 0
   },
   {
    "min": 1.0,
    "max": 2.0,
-   "count": 2
+   "count": 1
   },
   {
    "min": 2.0,
    "max": 3.0,
-   "count": 17
+   "count": 22
   },
   {
    "min": 3.0,
@@ -69,22 +69,22 @@
   {
    "min": 4.0,
    "max": 5.0,
-   "count": 11
+   "count": 19
   },
   {
    "min": 5.0,
    "max": 6.0,
-   "count": 9
+   "count": 55
   },
   {
    "min": 6.0,
    "max": 7.0,
-   "count": 0
+   "count": 1
   },
   {
    "min": 7.0,
    "max": 8.0,
-   "count": 0
+   "count": 1
   },
   {
    "min": 8.0,
@@ -2381,12 +2381,12 @@
  ],
  "funnel": {
   "feeds_read": 456,
-  "items_read": 24033,
-  "items_after_dedup": 23585,
-  "events_grouped": 18917,
-  "candidates_eligible": 902,
+  "items_read": 24302,
+  "items_after_dedup": 23851,
+  "events_grouped": 19171,
+  "candidates_eligible": 906,
   "candidates_taken": 150,
-  "events_scored": 30,
-  "events_published": 54
+  "events_scored": 107,
+  "events_published": 113
  }
 }
