@@ -1,25 +1,19 @@
 {
  "id": "d88b500bd0f824c0",
- "headline": "United States Loses Measles Elimination Status Amid National Surge",
- "consensus_summary": "The Centers for Disease Control and Prevention reports that the United States has recorded over 9,200 confirmed measles cases and multiple deaths in 2026, marking a 35-year high and the formal loss of the nation's measles elimination status. The surge is primarily driven by localized outbreaks in regions with low immunization rates, most notably Wisconsin, which has accounted for hundreds of infections overwhelmingly concentrated among unvaccinated individuals.",
- "summary_long": "The United States has officially lost its measles elimination status following a massive national surge, with the CDC confirming more than 9,200 cases and associated deaths so far in 2026. This resurgence represents a 35-year high for the virus in the country and is heavily concentrated in states with declining or low vaccination rates, such as Wisconsin. Public health authorities note that nearly all infected individuals are unvaccinated. The loss of elimination status signals that the domestic transmission of the measles virus has been continuous for over a year in some areas, forcing healthcare providers, employers, and public health officials to reinforce workplace protocols and immunization outreach to contain further spread of the highly contagious disease.",
- "simple_summary": "The United States has recorded over 9,200 measles cases this year, which is the highest number in 35 years. Because of this large outbreak, the country has officially lost its disease-free status for measles. Nearly all of the sick people did not get the vaccine.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets focus narrowly on specific state outbreaks like Wisconsin, while others emphasize national employer guidelines and the loss of elimination status."
-  }
- ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "U.S. Measles Cases Are Surging",
+ "consensus_summary": "The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.",
+ "summary_long": "The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.",
+ "simple_summary": "The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Science & Medicine",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -32,12 +26,8 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
- "subtopics": [
-  "Medicine"
- ],
+ "regions": [],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -81,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-17T16:34:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-17T16:34:00+00:00"
