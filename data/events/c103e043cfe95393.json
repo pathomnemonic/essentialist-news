@@ -1,10 +1,15 @@
 {
  "id": "c103e043cfe95393",
- "headline": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
- "consensus_summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
- "summary_long": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they\u2019d be good for business. Yet, at the federal level, no such rules have taken effect.",
- "simple_summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
- "sources_differ": null,
+ "headline": "EPA Proposes New Federal Methane Regulations for Oil and Gas Industry",
+ "consensus_summary": "The U.S. Environmental Protection Agency has proposed a new regulatory framework for methane emissions from oil and gas infrastructure, aiming to replace existing Biden-era rules with less stringent standards. The proposal seeks to provide long-term regulatory certainty for the energy industry while eliminating specific monitoring requirements, such as the satellite-based 'Methane Super Emitter Program.'",
+ "summary_long": "The U.S. Environmental Protection Agency has introduced a proposal to establish federal methane standards for the oil and gas sector, a move intended to replace the more rigorous 2024 Biden-era regulations that the current administration has previously delayed or blocked. The new rules would relax requirements for equipment like valves and vents, create exemptions for low-producing 'marginal' wells, and abolish the satellite-based monitoring program designed to detect large methane leaks. Industry stakeholders have expressed support for a consistent federal framework, noting that clear, durable rules are necessary for long-term business planning and international market compliance. However, the proposal represents a significant rollback of previous climate-focused initiatives. The EPA is currently in a public comment period and intends to finalize the regulatory text next year, with a specific focus on ensuring the rules are legally robust enough to survive potential judicial challenges following the end of the Chevron doctrine.",
+ "simple_summary": "The U.S. government is creating new rules for how oil and gas companies must handle methane, a gas that traps heat in the atmosphere. These new rules will be less strict than previous ones and will remove a program that uses satellites to find gas leaks. The goal is to give companies a clear, permanent set of rules to follow for their business operations.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the industry's desire for regulatory certainty, while others focus on the environmental impact of weakening methane oversight."
+  }
+ ],
  "scale": 5.0,
  "permanence": 3.0,
  "composite": 4.0,
@@ -12,10 +17,11 @@
  "score_flags": [
   "intent_cap"
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -30,7 +36,8 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Fossil Fuels"
+  "Fossil Fuels",
+  "Regulation"
  ],
  "single_source": false,
  "early_developing": false,
