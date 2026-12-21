@@ -1,25 +1,19 @@
 {
  "id": "6eec0a3267ec0b52",
- "headline": "UK Prime Minister Andy Burnham Unveils 10-Year National Policy Plan",
- "consensus_summary": "British Prime Minister Andy Burnham has published a comprehensive 10-year policy blueprint for the United Kingdom, introducing significant state interventions across housing, transport, and public utilities. The plan includes a \u00a320 billion allocation for council housebuilding funded partly by redirected carbon capture budgets, price caps on long-distance rail travel, free bus transport for teenagers, and a mechanism to bring failing water companies under mutual or public control. Additionally, the proposals outline the potential replacement of the House of Lords with an elected senate and various adjustments to the welfare and public transport systems.",
- "summary_long": "British Prime Minister Andy Burnham has published a comprehensive 10-year policy blueprint for the United Kingdom, introducing significant state interventions across housing, transport, and public utilities. The plan includes a \u00a320 billion allocation for council housebuilding funded partly by redirected carbon capture budgets, price caps on long-distance rail travel, free bus transport for teenagers, and a mechanism to bring failing water companies under mutual or public control. Additionally, the proposals outline the potential replacement of the House of Lords with an elected senate and various adjustments to the welfare and public transport systems. The release of the 200-page document marks a central legislative effort by Burnham's administration to reshape state infrastructure and public services following decades of private operation. While the government has outlined specific funding sources for several measures\u2014such as cutting consultancy spending and shifting green energy budgets\u2014critics, including opposition politicians and economic analysts, point to notable funding gaps and potential friction with existing institutional stakeholders like Buckingham Palace over the proposed constitutional reforms.",
- "simple_summary": "The British prime minister has announced a 10-year plan to change how the country's housing, trains, buses, and water companies are run. The plan includes building more public houses, lowering certain travel costs, and potentially replacing the country's upper house of parliament with a new elected group. While supporters call it a fresh start, critics worry about how much it will cost and how it will be paid for.",
- "sources_differ": [
-  {
-   "type": "interpretation",
-   "text": "Some outlets view the 10-year plan as a historic turning point for the British state, while others dismiss it as a vague and underwhelming package that avoids difficult choices."
-  }
- ],
+ "headline": "Burnham to offer free travel for teenagers and bring England\u2019s buses under public control",
+ "consensus_summary": "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a \u00a320bn \u201ccouncil housebuilding revolution\u201d and the prospect of water companies being nationalised as part of an overhaul which he compares to the establishment of the postwar state.",
+ "summary_long": "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a \u00a320bn \u201ccouncil housebuilding revolution\u201d and the prospect of water companies being nationalised as part of an overhaul which he compares to the establishment of the postwar state. Burnham\u2019s long-awaited 10-year plan, officially published as the Plan for Britain, would be \u201ca chance to restore people\u2019s belief that tomorrow can be better\u201d, said the prime minister, as he urged the public to \u201cget behind\u201d a reset of the British state. Early plans include a decision to raid the government\u2019s green budget for carbon capture to spend instead on building council houses, with a promise to invest \u00a360bn in \u201cgreen, energy-efficient council housing\u201d.",
+ "simple_summary": "Andy Burnham has promised to bring all buses in England under public control, price caps on train journeys in Britain, a \u00a320bn \u201ccouncil housebuilding revolution\u201d and the prospect of water companies being nationalised as part of an overhaul which he compares to the establishment of the postwar state.",
+ "sources_differ": null,
  "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 7.0,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Policy & Law",
-  "Macroeconomics"
+  "Climate & Energy"
  ],
  "source_count": 10,
  "outlet_count": 10,
@@ -36,11 +30,10 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [
-  "Housing",
-  "Legislation"
+ "regions": [
+  "Europe"
  ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -148,13 +141,6 @@
    "kind": "news"
   },
   {
-   "source": "The Guardian Energy Industry",
-   "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-10-year-plan-key-takeaways",
-   "title": "From reversing privatisation to Brexit: what\u2019s in Andy Burnham\u2019s 10-year plan?",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "BBC Politics",
    "url": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
    "title": "Does Andy Burnham's 10-year plan add up?",
@@ -179,6 +165,13 @@
    "source": "Carbon Brief",
    "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
    "title": "Q&A: What Andy Burnham\u2019s UK \u201810-year plan\u2019 means for climate, energy and nature",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Energy Industry",
+   "url": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-10-year-plan-key-takeaways",
+   "title": "From reversing privatisation to Brexit: what\u2019s in Andy Burnham\u2019s 10-year plan?",
    "tier": 2,
    "kind": "news"
   },
@@ -231,8 +224,8 @@
   {
    "at": "2026-12-17T09:51:20+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-17T09:51:20+00:00"
