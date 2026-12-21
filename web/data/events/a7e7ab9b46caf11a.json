@@ -14,20 +14,22 @@
  "permanence": 3.0,
  "composite": 4.0,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Policy & Law",
   "AI & Technology"
  ],
- "source_count": 18,
- "outlet_count": 18,
+ "source_count": 23,
+ "outlet_count": 23,
  "lineage_count": 20,
  "news_source_count": 18,
  "news_lineage_count": 20,
  "analysis_sources": [],
- "item_count": 20,
+ "item_count": 25,
  "languages": [
   "en"
  ],
@@ -44,13 +46,18 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "BBC",
+  "BBC World",
   "Engadget",
   "Euronews",
   "France 24",
   "Global Times",
   "Mass Market Retailers",
   "Mint",
+  "Politico Congress",
+  "RT\u00c9 News",
   "Reuters",
+  "Roll Call",
   "SiliconANGLE",
   "TechCrunch",
   "The Guardian World",
@@ -64,6 +71,13 @@
   "Yahoo Finance"
  ],
  "links": [
+  {
+   "source": "RT\u00c9 News",
+   "url": "https://www.rte.ie/news/2026/1221/1603687-us-china-chips",
+   "title": "China vows 'measures' after US vote to curb chip exports",
+   "tier": 1,
+   "kind": "news"
+  },
   {
    "source": "Washington Post Politics",
    "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy",
@@ -110,6 +124,20 @@
    "source": "The Jerusalem Post",
    "url": "https://www.jpost.com/business-and-innovation/article-918888",
    "title": "US Senate passes bill giving congress power over advanced chip exports amid Nvidia's Huang scandal",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Politico Congress",
+   "url": "https://www.politico.com/live-updates/2026/12/21/congress/house-gop-turns-to-chip-curbs-on-way-out-01222649",
+   "title": "Capitol agenda: House GOP turns to chip curbs on way out",
    "tier": 2,
    "kind": "news"
   },
@@ -203,6 +231,20 @@
    "title": "How did China get Nvidia\u2019s advanced chips? US senators intensify scrutiny of Lutnick over export control lapses",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Bel9pQm1wcDE5UzVkbTNOdjd3RlM3aENfc29HY0F6WWJEcDFVTUtlOFJiWWJNQWpXZjZXR0Y4WTFIX0ttcEFHbXowX0V1TGlPVllGTTNlbFdNcnc?oc=5",
+   "title": "China threatens measures against US laws to restrict AI chip exports",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Roll Call",
+   "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china",
+   "title": "This week: House seeks to wrap up its year with curbs on chip exports to China",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.washingtonpost.com/politics/2026/12/20/senate-passes-chip-export-control-bill-wake-nvidia-controversy",
@@ -215,5 +257,8 @@
    "composite": 4.0
   }
  ],
- "event_date": "2026-12-20T17:02:11+00:00"
+ "event_date": "2026-12-20T17:02:11+00:00",
+ "merged_event_ids": [
+  "10f6f3442479f581"
+ ]
 }
