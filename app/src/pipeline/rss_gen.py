@@ -82,7 +82,7 @@ def main(argv: list[str]) -> int:
     RSS_DIR.mkdir(parents=True, exist_ok=True)
     written = 0
     live_tokens: set[str] = set()
-    for profile in rest.get("profiles", "select=id,rss_token"):
+    for profile in rest.get("profiles", "select=id,rss_token&is_active=eq.true"):
         token = profile.get("rss_token")
         if not token:
             continue

@@ -26,6 +26,14 @@ class FakeREST:
         self.tables = tables
 
     def get(self, table, query="select=*"):
+        if table == "profiles":
+            rows = self.tables.get("profiles") or [
+                {"id": r["user_id"], "is_active": True}
+                for r in self.tables.get("user_preferences", [])
+            ]
+            if "is_active=eq.true" in query:
+                rows = [r for r in rows if r.get("is_active")]
+            return rows
         return self.tables.get(table, [])
 
 

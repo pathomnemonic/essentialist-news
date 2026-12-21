@@ -47,7 +47,7 @@ import urllib.parse
 from datetime import datetime, timezone
 
 from . import config
-from .accounts_io import SupabaseREST, guarded_main, load_published_events, service_key
+from .accounts_io import SupabaseREST, active_user_ids, guarded_main, load_published_events, service_key
 from .digest_send import followed_hits
 from .email_template import SITE_BASE
 
@@ -72,10 +72,11 @@ def plan_pushes(rest: SupabaseREST, events: list[dict]) -> list[dict]:
     entry carries every subscription the reader holds, the payload
     fields, and the follow or hit to stamp once it lands.
     """
+    active = active_user_ids(rest)
     prefs = {
         row["user_id"]: row
         for row in rest.get("user_preferences", "select=*")
-        if row.get("push_enabled")
+        if row.get("push_enabled") and row["user_id"] in active
     }
     if not prefs:
         return []

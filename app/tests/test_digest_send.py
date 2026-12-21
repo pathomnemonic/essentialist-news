@@ -144,6 +144,16 @@ class _Rest:
         }
 
     def get(self, table, query="select=*"):
+        if table == "profiles":
+            # Readers are profiles with is_active = true (C1 fix). By default
+            # every preferences row has an active profile; a test can pass
+            # its own "profiles" rows to make someone inactive.
+            rows = self._tables.get("profiles") or [
+                {"id": r["user_id"], "is_active": True} for r in self._tables["user_preferences"]
+            ]
+            if "is_active=eq.true" in query:
+                rows = [r for r in rows if r.get("is_active")]
+            return rows
         return self._tables[table]
 
 
@@ -248,3 +258,28 @@ def test_render_email_subject_and_parts():
     subject, html, text = digest_send.render_email(prefs, stories, [], NOW)
     assert subject == "Essentialist News: 1 story cleared your bar"
     assert "Big story" in html and "Big story" in text
+
+
+def test_c1_an_inactive_profile_is_never_a_digest_candidate():
+    """The auth pool is shared: a preferences row with no active profile
+    belongs to someone who never opened Essentialist (C1, 2026-12-21)."""
+    events = [_ev("a", 7.0, 1), _ev("b", 6.5, 1)]
+    row = _prefs_row("daily", 2)
+    rest = _Rest([row])
+    rest._tables["profiles"] = [{"id": row["user_id"], "is_active": False}]
+    assert digest_send.plan_run(rest, events, NOW) == []
+    rest._tables["profiles"] = [{"id": row["user_id"], "is_active": True}]
+    assert len(digest_send.plan_run(rest, events, NOW)) == 1
+
+
+def test_c1_a_failed_active_lookup_sends_nothing():
+    class Boom(_Rest):
+        def get(self, table, query="select=*"):
+            if table == "profiles":
+                raise RuntimeError("profiles unreachable")
+            return super().get(table, query)
+    try:
+        digest_send.plan_run(Boom([_prefs_row("daily", 2)]), [_ev("a", 7.0, 1)], NOW)
+    except RuntimeError:
+        return
+    raise AssertionError("the run must stop, not fall back to everyone")

@@ -65,7 +65,7 @@ import uuid
 from datetime import datetime, timezone
 
 from . import config
-from .accounts_io import PROJECT_URL, WEB_DATA, SupabaseREST, guarded_main, load_published_events, parse_dt, service_key
+from .accounts_io import PROJECT_URL, active_user_ids, WEB_DATA, SupabaseREST, guarded_main, load_published_events, parse_dt, service_key
 from .digest import DigestEvent, UserPreferences, cadence_due, closest_events, closest_limit, plan_daily_sends, qualifying_events, send_digest, should_send_digest, styled_stories, watch_word_hits
 from .email_template import primary_link, render_digest_email
 
@@ -309,7 +309,11 @@ def sent_today(rest: SupabaseREST, now: datetime) -> int:
 def plan_run(rest: SupabaseREST, events: list[dict], now: datetime) -> list[dict]:
     """The run's work list, computed without sending anything: one
     entry per reader who is due, oldest waiting first, capped."""
-    rows = rest.get("user_preferences", "select=*")
+    active = active_user_ids(rest)
+    rows = [
+        r for r in rest.get("user_preferences", "select=*")
+        if r["user_id"] in active
+    ]
     follows_by_user: dict[str, list[dict]] = {}
     for follow in rest.get("topic_follows", "select=*"):
         follows_by_user.setdefault(follow["user_id"], []).append(follow)
