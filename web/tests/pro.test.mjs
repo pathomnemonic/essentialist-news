@@ -204,3 +204,78 @@ test("auth return url keeps the app subpath (the Google sign in fix)", () => {
     "http://localhost:5173/account.html"
   );
 });
+
+// --- The profile claim (C1 fix, 2026-12-21) ---------------------------------
+// A fake supabase client: from(t).select/insert/update(...).eq(...).select()
+// are thenables over a script of responses, recording every call.
+function fakeSb(rows, opts = {}) {
+  const calls = [];
+  const sb = {
+    calls,
+    from(table) {
+      const q = { op: null, payload: null, table };
+      const chain = {
+        select(cols) { if (!q.op) q.op = "select"; q.cols = cols; return chain; },
+        insert(p) { q.op = "insert"; q.payload = p; return chain; },
+        update(p) { q.op = "update"; q.payload = p; return chain; },
+        eq() { return chain; },
+        then(ok, bad) {
+          calls.push({ op: q.op, payload: q.payload, cols: q.cols });
+          let out;
+          if (q.op === "select") {
+            out = opts.selectError && String(q.cols).includes("is_active")
+              ? { error: { message: "column is_active does not exist" } }
+              : { data: rows.slice() };
+          } else if (q.op === "insert") {
+            rows.push({ ...q.payload, rss_token: "t" }); out = { data: [rows[rows.length - 1]] };
+          } else {
+            Object.assign(rows[0], q.payload); out = { data: [rows[0]] };
+          }
+          return Promise.resolve(out).then(ok, bad);
+        },
+      };
+      return chain;
+    },
+  };
+  return sb;
+}
+
+test("claim: a missing profile is inserted active, with the display name", async () => {
+  const sb = fakeSb([]);
+  const row = await P.claimProfile(sb, { id: "u1", user_metadata: { full_name: "Ada" } });
+  const ins = sb.calls.find((c) => c.op === "insert");
+  assert.deepEqual(ins.payload, { id: "u1", display_name: "Ada", is_active: true });
+  assert.equal(row.is_active, true);
+});
+
+test("claim: an inactive profile (made by the old shared trigger) is activated and renamed", async () => {
+  const sb = fakeSb([{ id: "u1", is_active: false, display_name: null }]);
+  const row = await P.claimProfile(sb, { id: "u1", user_metadata: { name: "Grace" } });
+  const up = sb.calls.find((c) => c.op === "update");
+  assert.deepEqual(up.payload, { is_active: true, display_name: "Grace" });
+  assert.equal(row.is_active, true);
+});
+
+test("claim: an inactive profile with no name is activated without touching the name", async () => {
+  const sb = fakeSb([{ id: "u1", is_active: false, display_name: "Keep" }]);
+  await P.claimProfile(sb, { id: "u1" });
+  assert.deepEqual(sb.calls.find((c) => c.op === "update").payload, { is_active: true });
+});
+
+test("claim: an active profile is left alone, no write", async () => {
+  const sb = fakeSb([{ id: "u1", is_active: true }]);
+  await P.claimProfile(sb, { id: "u1" });
+  assert.equal(sb.calls.filter((c) => c.op !== "select").length, 0);
+});
+
+test("claim: before the migration (no is_active column) sign in still works and claims nothing", async () => {
+  const sb = fakeSb([{ id: "u1" }], { selectError: true });
+  const row = await P.claimProfile(sb, { id: "u1" });
+  assert.equal(row.id, "u1");
+  assert.equal(sb.calls.filter((c) => c.op !== "select").length, 0);
+});
+
+test("claim: any failure returns null instead of throwing", async () => {
+  const sb = { from() { throw new Error("offline"); } };
+  assert.equal(await P.claimProfile(sb, { id: "u1" }), null);
+});

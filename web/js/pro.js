@@ -245,7 +245,55 @@
     return String(origin || "") + dir + "account.html";
   }
 
+  // The profile claim (C1 fix, 2026-12-21). The auth pool is shared with
+  // other apps, so a profile row alone no longer means "Essentialist
+  // reader": a profile counts only when is_active is true, and this is
+  // the one place that sets it, when a person actually opens the app.
+  // Insert-if-missing became claim: insert active, or flip an existing
+  // inactive row to active and refresh the display name from the user's
+  // metadata. Returns the profile row, or null on any failure (the app
+  // works without it). If the is_active column does not exist yet (the
+  // web shipped before the migration), it falls back to reading the row
+  // and claims nothing, so shipping order cannot break sign in.
+  var PROFILE_COLS = "id,rss_token,saved_share_token,is_active";
+  function claimProfile(sb, user) {
+    var meta = (user && user.user_metadata) || {};
+    var name = meta.full_name || meta.name || null;
+    var first;
+    try {
+      first = sb.from("profiles").select(PROFILE_COLS).eq("id", user.id);
+    } catch (e) {
+      return Promise.resolve(null);
+    }
+    return first
+      .then(function (res) {
+        if (res.error) {
+          return sb.from("profiles").select("id,rss_token,saved_share_token")
+            .eq("id", user.id).then(function (old) {
+              return (old.data || [])[0] || null;
+            });
+        }
+        var row = (res.data || [])[0];
+        if (row && row.is_active) return row;
+        if (row) {
+          var patch = { is_active: true };
+          if (name) patch.display_name = name;
+          return sb.from("profiles").update(patch).eq("id", user.id)
+            .select(PROFILE_COLS).then(function (up) {
+              return (up.data || [])[0] || row;
+            });
+        }
+        return sb.from("profiles").insert({
+          id: user.id, display_name: name, is_active: true,
+        }).select(PROFILE_COLS).then(function (ins) {
+          return (ins.data || [])[0] || null;
+        });
+      })
+      .catch(function () { return null; });
+  }
+
   var ProLogic = {
+    claimProfile: claimProfile,
     GATED_FEATURES: GATED_FEATURES,
     canUse: canUse,
     accountPlan: accountPlan,
