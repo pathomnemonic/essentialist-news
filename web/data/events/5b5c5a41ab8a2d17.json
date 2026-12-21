@@ -1,0 +1,84 @@
+{
+ "id": "5b5c5a41ab8a2d17",
+ "headline": "OpenAI uses artificial intelligence to solve Birch and Swinnerton-Dyer conjecture",
+ "consensus_summary": "OpenAI has utilized artificial intelligence to provide a formal proof for the Birch and Swinnerton-Dyer conjecture, a long-standing problem in number theory designated as one of the seven Millennium Prize Problems by the Clay Mathematics Institute. The proof, which includes a 1,000-page document and a machine-verified proof in the Lean programming language, has been independently confirmed by mathematicians. This achievement marks the third Millennium Prize Problem solved by AI in recent months, signaling a significant shift in the application of computational models to pure mathematics.",
+ "summary_long": "OpenAI has successfully resolved the Birch and Swinnerton-Dyer (BSD) conjecture, a foundational problem in number theory concerning the patterns of solutions for elliptic curves. The proof was released alongside a machine-verified version in the Lean programming language, which has since been independently validated by experts. While the BSD conjecture itself does not have immediate cryptographic implications, the mathematical techniques developed by the AI to solve it provide deeper insights into elliptic curves, which are the basis for widely used encryption methods. This development follows a series of rapid breakthroughs by AI labs in solving complex mathematical problems, leading to concerns regarding the future security of current cryptographic standards. The resolution of this conjecture is viewed by the mathematical community as a transition into a new era of computational discovery, potentially accelerating progress on remaining open problems in the field.",
+ "simple_summary": "OpenAI used a powerful computer program to solve a very difficult math puzzle that has stumped experts for decades. This puzzle is about special patterns in numbers that are also used to keep internet data safe. Because the computer solved it so quickly, experts are now worried that current ways of protecting private information might need to be updated.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "While Scientific American and Der Standard focus on the mathematical breakthrough, El Pa\u00eds emphasizes the potential security risks to current communication encryption methods."
+  }
+ ],
+ "scale": 7.0,
+ "permanence": 7.0,
+ "composite": 7.0,
+ "pre_score": 4.0,
+ "score_flags": [
+  "clamped_to_prescore"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "Science & Medicine",
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en",
+  "es"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Der Standard",
+  "El Pa\u00eds",
+  "Scientific American"
+ ],
+ "links": [
+  {
+   "source": "Scientific American",
+   "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+   "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+   "title": "OpenAI anuncia la resoluci\u00f3n del tercer problema matem\u00e1tico del milenio en apenas tres meses",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000355273/drittes-millenniumsproblem-der-mathematik-durch-ki-geloest",
+   "title": "Drittes Millenniumsproblem der Mathematik durch KI gel\u00f6st",
+   "tier": 2,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-20T14:30:00+00:00",
+   "scale": 7.0,
+   "permanence": 7.0,
+   "composite": 7.0
+  }
+ ],
+ "event_date": "2026-12-20T14:30:00+00:00"
+}
