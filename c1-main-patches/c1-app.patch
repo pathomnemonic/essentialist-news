@@ -1,0 +1,336 @@
+diff --git a/app/migrations/2026-12-21-c1-active-profiles.sql b/app/migrations/2026-12-21-c1-active-profiles.sql
+new file mode 100644
+index 00000000..e325c047
+--- /dev/null
++++ b/app/migrations/2026-12-21-c1-active-profiles.sql
+@@ -0,0 +1,49 @@
++-- C1 fix, Phase 1 (PROPOSED, NOT APPLIED). Source: the C1 fix pack
++-- (collision-c1-essentialist-trigger-fix-pack.md, 2026-12-20), settled design.
++--
++-- Why: the global trigger slow_news_on_auth_user_created writes a profile and
++-- a preferences row for every signup in the shared auth pool (132 rows, 7
++-- genuine Essentialist users). A row's existence is not a reader. This phase
++-- adds the activation flag, backfills exactly the users with recorded
++-- Essentialist activity, and moves preference-row creation inside the schema.
++-- Safe with today's client and trigger still live. Run the pack's
++-- verification steps 1 and 2 around it (expect 7 active).
++
++alter table slow_news.profiles
++  add column if not exists is_active boolean not null default false;
++
++update slow_news.profiles p set is_active = true
++where p.id in (
++  select user_id from slow_news.digest_logs
++  union select user_id from slow_news.saved_stories
++  union select user_id from slow_news.topic_follows
++  union select user_id from slow_news.arc_follows
++  union select user_id from slow_news.push_subscriptions
++  union select user_id from slow_news.pro_entitlements
++  union select user_id from slow_news.supporter_entitlements
++  union select user_id from slow_news.user_bars
++  union select user_id from slow_news.user_preferences
++    where domains <> '{}' or subtopics <> '{}' or regions <> '{}'
++       or hidden_terms <> '{}' or languages <> '{}'
++       or last_digest_at is not null or theme is not null
++       or color_scheme is not null
++);
++
++create or replace function slow_news.ensure_preferences_for_profile()
++returns trigger
++language plpgsql
++security definer
++set search_path to 'slow_news', 'public'
++as $fn$
++begin
++  insert into slow_news.user_preferences (user_id)
++  values (new.id)
++  on conflict (user_id) do nothing;
++  return new;
++end;
++$fn$;
++
++drop trigger if exists slow_news_on_profile_created on slow_news.profiles;
++create trigger slow_news_on_profile_created
++  after insert on slow_news.profiles
++  for each row execute function slow_news.ensure_preferences_for_profile();
+diff --git a/app/migrations/2026-12-21-c1-drop-auth-trigger.sql b/app/migrations/2026-12-21-c1-drop-auth-trigger.sql
+new file mode 100644
+index 00000000..a2b59d72
+--- /dev/null
++++ b/app/migrations/2026-12-21-c1-drop-auth-trigger.sql
+@@ -0,0 +1,14 @@
++-- C1 fix, Phase 4 (PROPOSED, NOT APPLIED). Apply ONLY after Phase 1 is applied,
++-- the web client (claim) is live, and the pipeline gate (is_active) is live.
++-- Applying it earlier would stop new Essentialist profiles being created for
++-- clients that still insert-if-missing without activating them.
++--
++-- slow_news.handle_new_user() stays in place, unused, for one release as the
++-- rollback path; drop it in a later cleanup.
++
++drop trigger if exists slow_news_on_auth_user_created on auth.users;
++
++-- Rollback, verbatim original:
++--   create trigger slow_news_on_auth_user_created
++--     after insert on auth.users
++--     for each row execute function slow_news.handle_new_user();
+diff --git a/app/src/pipeline/accounts_io.py b/app/src/pipeline/accounts_io.py
+index c48a935a..9908d5d3 100644
+--- a/app/src/pipeline/accounts_io.py
++++ b/app/src/pipeline/accounts_io.py
+@@ -179,3 +179,19 @@ def load_published_events(data_dir: Path = WEB_DATA) -> list[dict]:
+         key=lambda e: e.get("event_date") or "",
+         reverse=True,
+     )
++
++
++def active_user_ids(rest) -> set[str]:
++    """The ids of Essentialist readers: profiles with is_active = true.
++
++    The one place the pipeline decides who counts as a reader (C1 fix,
++    2026-12-21). The auth pool is shared with other apps, so a profile
++    or preferences row alone no longer means "reader"; the web client's
++    claim (account.js ensureProfile) sets is_active when a person
++    actually opens Essentialist. Every script that reads profiles or
++    user_preferences must filter through this, and it fails closed: if
++    the lookup raises, the run stops and nothing is sent.
++    """
++    return {
++        row["id"] for row in rest.get("profiles", "select=id&is_active=eq.true")
++    }
+diff --git a/app/src/pipeline/digest_send.py b/app/src/pipeline/digest_send.py
+index e8c04c02..9e480fbd 100644
+--- a/app/src/pipeline/digest_send.py
++++ b/app/src/pipeline/digest_send.py
+@@ -65,7 +65,7 @@ import uuid
+ from datetime import datetime, timezone
+ 
+ from . import config
+-from .accounts_io import PROJECT_URL, WEB_DATA, SupabaseREST, guarded_main, load_published_events, parse_dt, service_key
++from .accounts_io import PROJECT_URL, active_user_ids, WEB_DATA, SupabaseREST, guarded_main, load_published_events, parse_dt, service_key
+ from .digest import DigestEvent, UserPreferences, cadence_due, closest_events, closest_limit, plan_daily_sends, qualifying_events, send_digest, should_send_digest, styled_stories, watch_word_hits
+ from .email_template import primary_link, render_digest_email
+ 
+@@ -309,7 +309,11 @@ def sent_today(rest: SupabaseREST, now: datetime) -> int:
+ def plan_run(rest: SupabaseREST, events: list[dict], now: datetime) -> list[dict]:
+     """The run's work list, computed without sending anything: one
+     entry per reader who is due, oldest waiting first, capped."""
+-    rows = rest.get("user_preferences", "select=*")
++    active = active_user_ids(rest)
++    rows = [
++        r for r in rest.get("user_preferences", "select=*")
++        if r["user_id"] in active
++    ]
+     follows_by_user: dict[str, list[dict]] = {}
+     for follow in rest.get("topic_follows", "select=*"):
+         follows_by_user.setdefault(follow["user_id"], []).append(follow)
+diff --git a/app/src/pipeline/push_send.py b/app/src/pipeline/push_send.py
+index 72258ccd..882d1e7f 100644
+--- a/app/src/pipeline/push_send.py
++++ b/app/src/pipeline/push_send.py
+@@ -47,7 +47,7 @@ import urllib.parse
+ from datetime import datetime, timezone
+ 
+ from . import config
+-from .accounts_io import SupabaseREST, guarded_main, load_published_events, service_key
++from .accounts_io import SupabaseREST, active_user_ids, guarded_main, load_published_events, service_key
+ from .digest_send import followed_hits
+ from .email_template import SITE_BASE
+ 
+@@ -72,10 +72,11 @@ def plan_pushes(rest: SupabaseREST, events: list[dict]) -> list[dict]:
+     entry carries every subscription the reader holds, the payload
+     fields, and the follow or hit to stamp once it lands.
+     """
++    active = active_user_ids(rest)
+     prefs = {
+         row["user_id"]: row
+         for row in rest.get("user_preferences", "select=*")
+-        if row.get("push_enabled")
++        if row.get("push_enabled") and row["user_id"] in active
+     }
+     if not prefs:
+         return []
+diff --git a/app/src/pipeline/rss_gen.py b/app/src/pipeline/rss_gen.py
+index 46d54d6a..a25210f0 100644
+--- a/app/src/pipeline/rss_gen.py
++++ b/app/src/pipeline/rss_gen.py
+@@ -82,7 +82,7 @@ def main(argv: list[str]) -> int:
+     RSS_DIR.mkdir(parents=True, exist_ok=True)
+     written = 0
+     live_tokens: set[str] = set()
+-    for profile in rest.get("profiles", "select=id,rss_token"):
++    for profile in rest.get("profiles", "select=id,rss_token&is_active=eq.true"):
+         token = profile.get("rss_token")
+         if not token:
+             continue
+diff --git a/app/tests/test_accounts_pipeline.py b/app/tests/test_accounts_pipeline.py
+index 9e439a55..6e500d0a 100644
+--- a/app/tests/test_accounts_pipeline.py
++++ b/app/tests/test_accounts_pipeline.py
+@@ -26,6 +26,14 @@ class FakeREST:
+         self.tables = tables
+ 
+     def get(self, table, query="select=*"):
++        if table == "profiles":
++            rows = self.tables.get("profiles") or [
++                {"id": r["user_id"], "is_active": True}
++                for r in self.tables.get("user_preferences", [])
++            ]
++            if "is_active=eq.true" in query:
++                rows = [r for r in rows if r.get("is_active")]
++            return rows
+         return self.tables.get(table, [])
+ 
+ 
+diff --git a/app/tests/test_digest_send.py b/app/tests/test_digest_send.py
+index 8bd91cd3..98324ba2 100644
+--- a/app/tests/test_digest_send.py
++++ b/app/tests/test_digest_send.py
+@@ -144,6 +144,16 @@ class _Rest:
+         }
+ 
+     def get(self, table, query="select=*"):
++        if table == "profiles":
++            # Readers are profiles with is_active = true (C1 fix). By default
++            # every preferences row has an active profile; a test can pass
++            # its own "profiles" rows to make someone inactive.
++            rows = self._tables.get("profiles") or [
++                {"id": r["user_id"], "is_active": True} for r in self._tables["user_preferences"]
++            ]
++            if "is_active=eq.true" in query:
++                rows = [r for r in rows if r.get("is_active")]
++            return rows
+         return self._tables[table]
+ 
+ 
+@@ -248,3 +258,28 @@ def test_render_email_subject_and_parts():
+     subject, html, text = digest_send.render_email(prefs, stories, [], NOW)
+     assert subject == "Essentialist News: 1 story cleared your bar"
+     assert "Big story" in html and "Big story" in text
++
++
++def test_c1_an_inactive_profile_is_never_a_digest_candidate():
++    """The auth pool is shared: a preferences row with no active profile
++    belongs to someone who never opened Essentialist (C1, 2026-12-21)."""
++    events = [_ev("a", 7.0, 1), _ev("b", 6.5, 1)]
++    row = _prefs_row("daily", 2)
++    rest = _Rest([row])
++    rest._tables["profiles"] = [{"id": row["user_id"], "is_active": False}]
++    assert digest_send.plan_run(rest, events, NOW) == []
++    rest._tables["profiles"] = [{"id": row["user_id"], "is_active": True}]
++    assert len(digest_send.plan_run(rest, events, NOW)) == 1
++
++
++def test_c1_a_failed_active_lookup_sends_nothing():
++    class Boom(_Rest):
++        def get(self, table, query="select=*"):
++            if table == "profiles":
++                raise RuntimeError("profiles unreachable")
++            return super().get(table, query)
++    try:
++        digest_send.plan_run(Boom([_prefs_row("daily", 2)]), [_ev("a", 7.0, 1)], NOW)
++    except RuntimeError:
++        return
++    raise AssertionError("the run must stop, not fall back to everyone")
+diff --git a/app/tests/test_push_send.py b/app/tests/test_push_send.py
+index 718d9ad7..f4f25ba8 100644
+--- a/app/tests/test_push_send.py
++++ b/app/tests/test_push_send.py
+@@ -29,6 +29,16 @@ class FakeREST:
+         self.tables = tables
+ 
+     def get(self, table, query="select=*"):
++        if table == "profiles":
++            # Readers are profiles with is_active = true (C1 fix). By default
++            # every preferences row has an active profile; a test can pass
++            # its own "profiles" rows to make someone inactive.
++            rows = self.tables.get("profiles") or [
++                {"id": r["user_id"], "is_active": True} for r in self.tables.get("user_preferences", [])
++            ]
++            if "is_active=eq.true" in query:
++                rows = [r for r in rows if r.get("is_active")]
++            return rows
+         return self.tables.get(table, [])
+ 
+ 
+@@ -147,3 +157,11 @@ def test_story_url_and_sources_line_shapes():
+     assert sources_line({"sources": ["A", "B"]}) == "A · B"
+     assert sources_line({"sources": []}) == ""
+     assert sources_line({}) == ""
++
++
++def test_c1_an_inactive_profile_is_never_a_push_candidate():
++    events = [_event("e1", 5.5, ["Geopolitics"])]
++    inactive = _tables(profiles=[{"id": "u1", "is_active": False}])
++    assert plan_pushes(FakeREST(inactive), events) == []
++    active = _tables(profiles=[{"id": "u1", "is_active": True}])
++    assert len(plan_pushes(FakeREST(active), events)) == 1
+diff --git a/app/tests/test_rss_gen_active.py b/app/tests/test_rss_gen_active.py
+new file mode 100644
+index 00000000..0b40d6a2
+--- /dev/null
++++ b/app/tests/test_rss_gen_active.py
+@@ -0,0 +1,22 @@
++"""RSS generation only reads active profiles (C1, 2026-12-21)."""
++from pipeline import rss_gen
++
++
++class SpyRest:
++    def __init__(self):
++        self.queries = []
++
++    def get(self, table, query="select=*"):
++        self.queries.append((table, query))
++        return []
++
++
++def test_rss_gen_asks_only_for_active_profiles(monkeypatch, tmp_path):
++    spy = SpyRest()
++    monkeypatch.setattr(rss_gen, "service_key", lambda: "k")
++    monkeypatch.setattr(rss_gen, "SupabaseREST", lambda key: spy)
++    monkeypatch.setattr(rss_gen, "load_published_events", lambda: [])
++    monkeypatch.setattr(rss_gen, "RSS_DIR", tmp_path)
++    rss_gen.main([])
++    profile_queries = [q for t, q in spy.queries if t == "profiles"]
++    assert profile_queries and all("is_active=eq.true" in q for q in profile_queries)
+diff --git a/app/migrations/2026-12-21-c1-verification-probes.sql b/app/migrations/2026-12-21-c1-verification-probes.sql
+new file mode 100644
+index 00000000..fbf74dcb
+--- /dev/null
++++ b/app/migrations/2026-12-21-c1-verification-probes.sql
+@@ -0,0 +1,36 @@
++-- C1 verification probes (READ-ONLY, for the owner route to run at each phase).
++-- Expected values are the pack's (collision-c1 fix pack, 2026-12-20).
++
++-- Step 1, BEFORE Phase 1: expect 132 / 132 / 132 and a union of 7.
++select
++  (select count(*) from auth.users)                  as auth_users,
++  (select count(*) from slow_news.profiles)          as profiles,
++  (select count(*) from slow_news.user_preferences)  as prefs;
++
++with activity as (
++  select user_id from slow_news.digest_logs
++  union select user_id from slow_news.saved_stories
++  union select user_id from slow_news.topic_follows
++  union select user_id from slow_news.arc_follows
++  union select user_id from slow_news.push_subscriptions
++  union select user_id from slow_news.pro_entitlements
++  union select user_id from slow_news.supporter_entitlements
++  union select user_id from slow_news.user_bars
++  union select user_id from slow_news.user_preferences
++    where domains <> '{}' or subtopics <> '{}' or regions <> '{}'
++       or hidden_terms <> '{}' or languages <> '{}'
++       or last_digest_at is not null or theme is not null
++       or color_scheme is not null
++)
++select count(*) as activity_union from activity;      -- expect 7
++
++-- Step 2, AFTER Phase 1: must equal the union count above (7).
++select count(*) as active_profiles from slow_news.profiles where is_active;
++
++-- After Phase 1: the new trigger exists, and the old one is still there until Phase 4.
++select tgname, tgrelid::regclass from pg_trigger
++where tgname in ('slow_news_on_profile_created', 'slow_news_on_auth_user_created');
++
++-- After Phase 4: expect only slow_news_on_profile_created.
++-- Probes 3, 4 and 6 (isolation, end-to-end signup, anonymous) create test users through
++-- the Auth Admin API and are run by hand per the pack; delete the test users afterwards.

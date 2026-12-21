@@ -1,0 +1,214 @@
+diff --git a/web/js/account.js b/web/js/account.js
+index 914dfc58..c04c28ab 100644
+--- a/web/js/account.js
++++ b/web/js/account.js
+@@ -646,23 +646,11 @@
+ 
+   // --- Session ---------------------------------------------------------------
+ 
++  // Claim the profile (C1 fix, 2026-12-21): opening Essentialist while
++  // signed in is what makes a person an Essentialist reader. The logic
++  // is pure and tested in pro.js (ProLogic.claimProfile).
+   function ensureProfile(sb, user) {
+-    return sb.from("profiles").select("id,rss_token,saved_share_token").eq("id", user.id)
+-      .then(function (res) {
+-        if (res.data && res.data.length > 0) return res.data[0];
+-        // The trigger normally creates the row at sign up; this is
+-        // the belt and braces for any account that predates it.
+-        // (profiles carries no email column by design; the email
+-        // lives on the auth user.)
+-        var meta = user.user_metadata || {};
+-        return sb.from("profiles").insert({
+-          id: user.id,
+-          display_name: meta.full_name || meta.name || null,
+-        }).select().then(function (ins) {
+-          return (ins.data || [])[0] || null;
+-        });
+-      })
+-      .catch(function () { return null; });
++    return P.claimProfile(sb, user);
+   }
+ 
+   function loadAccountState() {
+diff --git a/web/js/pro.js b/web/js/pro.js
+index 5441b3b7..a8586726 100644
+--- a/web/js/pro.js
++++ b/web/js/pro.js
+@@ -245,7 +245,55 @@
+     return String(origin || "") + dir + "account.html";
+   }
+ 
++  // The profile claim (C1 fix, 2026-12-21). The auth pool is shared with
++  // other apps, so a profile row alone no longer means "Essentialist
++  // reader": a profile counts only when is_active is true, and this is
++  // the one place that sets it, when a person actually opens the app.
++  // Insert-if-missing became claim: insert active, or flip an existing
++  // inactive row to active and refresh the display name from the user's
++  // metadata. Returns the profile row, or null on any failure (the app
++  // works without it). If the is_active column does not exist yet (the
++  // web shipped before the migration), it falls back to reading the row
++  // and claims nothing, so shipping order cannot break sign in.
++  var PROFILE_COLS = "id,rss_token,saved_share_token,is_active";
++  function claimProfile(sb, user) {
++    var meta = (user && user.user_metadata) || {};
++    var name = meta.full_name || meta.name || null;
++    var first;
++    try {
++      first = sb.from("profiles").select(PROFILE_COLS).eq("id", user.id);
++    } catch (e) {
++      return Promise.resolve(null);
++    }
++    return first
++      .then(function (res) {
++        if (res.error) {
++          return sb.from("profiles").select("id,rss_token,saved_share_token")
++            .eq("id", user.id).then(function (old) {
++              return (old.data || [])[0] || null;
++            });
++        }
++        var row = (res.data || [])[0];
++        if (row && row.is_active) return row;
++        if (row) {
++          var patch = { is_active: true };
++          if (name) patch.display_name = name;
++          return sb.from("profiles").update(patch).eq("id", user.id)
++            .select(PROFILE_COLS).then(function (up) {
++              return (up.data || [])[0] || row;
++            });
++        }
++        return sb.from("profiles").insert({
++          id: user.id, display_name: name, is_active: true,
++        }).select(PROFILE_COLS).then(function (ins) {
++          return (ins.data || [])[0] || null;
++        });
++      })
++      .catch(function () { return null; });
++  }
++
+   var ProLogic = {
++    claimProfile: claimProfile,
+     GATED_FEATURES: GATED_FEATURES,
+     canUse: canUse,
+     accountPlan: accountPlan,
+diff --git a/web/sw.js b/web/sw.js
+index 7175edce..fd213321 100644
+--- a/web/sw.js
++++ b/web/sw.js
+@@ -3,7 +3,7 @@
+  * loaded stays readable offline. Data fetches revalidate (no-cache), so
+  * the browser's own HTTP cache never serves a stale feed over a fresh
+  * one. Bump VERSION when the shell changes. */
+-var VERSION = "shell-v52";
++var VERSION = "shell-v53";
+ var SHELL = [
+   "./",
+   "index.html",
+diff --git a/web/tests/pro.test.mjs b/web/tests/pro.test.mjs
+index 4fbf509a..d87ebdc7 100644
+--- a/web/tests/pro.test.mjs
++++ b/web/tests/pro.test.mjs
+@@ -204,3 +204,78 @@ test("auth return url keeps the app subpath (the Google sign in fix)", () => {
+     "http://localhost:5173/account.html"
+   );
+ });
++
++// --- The profile claim (C1 fix, 2026-12-21) ---------------------------------
++// A fake supabase client: from(t).select/insert/update(...).eq(...).select()
++// are thenables over a script of responses, recording every call.
++function fakeSb(rows, opts = {}) {
++  const calls = [];
++  const sb = {
++    calls,
++    from(table) {
++      const q = { op: null, payload: null, table };
++      const chain = {
++        select(cols) { if (!q.op) q.op = "select"; q.cols = cols; return chain; },
++        insert(p) { q.op = "insert"; q.payload = p; return chain; },
++        update(p) { q.op = "update"; q.payload = p; return chain; },
++        eq() { return chain; },
++        then(ok, bad) {
++          calls.push({ op: q.op, payload: q.payload, cols: q.cols });
++          let out;
++          if (q.op === "select") {
++            out = opts.selectError && String(q.cols).includes("is_active")
++              ? { error: { message: "column is_active does not exist" } }
++              : { data: rows.slice() };
++          } else if (q.op === "insert") {
++            rows.push({ ...q.payload, rss_token: "t" }); out = { data: [rows[rows.length - 1]] };
++          } else {
++            Object.assign(rows[0], q.payload); out = { data: [rows[0]] };
++          }
++          return Promise.resolve(out).then(ok, bad);
++        },
++      };
++      return chain;
++    },
++  };
++  return sb;
++}
++
++test("claim: a missing profile is inserted active, with the display name", async () => {
++  const sb = fakeSb([]);
++  const row = await P.claimProfile(sb, { id: "u1", user_metadata: { full_name: "Ada" } });
++  const ins = sb.calls.find((c) => c.op === "insert");
++  assert.deepEqual(ins.payload, { id: "u1", display_name: "Ada", is_active: true });
++  assert.equal(row.is_active, true);
++});
++
++test("claim: an inactive profile (made by the old shared trigger) is activated and renamed", async () => {
++  const sb = fakeSb([{ id: "u1", is_active: false, display_name: null }]);
++  const row = await P.claimProfile(sb, { id: "u1", user_metadata: { name: "Grace" } });
++  const up = sb.calls.find((c) => c.op === "update");
++  assert.deepEqual(up.payload, { is_active: true, display_name: "Grace" });
++  assert.equal(row.is_active, true);
++});
++
++test("claim: an inactive profile with no name is activated without touching the name", async () => {
++  const sb = fakeSb([{ id: "u1", is_active: false, display_name: "Keep" }]);
++  await P.claimProfile(sb, { id: "u1" });
++  assert.deepEqual(sb.calls.find((c) => c.op === "update").payload, { is_active: true });
++});
++
++test("claim: an active profile is left alone, no write", async () => {
++  const sb = fakeSb([{ id: "u1", is_active: true }]);
++  await P.claimProfile(sb, { id: "u1" });
++  assert.equal(sb.calls.filter((c) => c.op !== "select").length, 0);
++});
++
++test("claim: before the migration (no is_active column) sign in still works and claims nothing", async () => {
++  const sb = fakeSb([{ id: "u1" }], { selectError: true });
++  const row = await P.claimProfile(sb, { id: "u1" });
++  assert.equal(row.id, "u1");
++  assert.equal(sb.calls.filter((c) => c.op !== "select").length, 0);
++});
++
++test("claim: any failure returns null instead of throwing", async () => {
++  const sb = { from() { throw new Error("offline"); } };
++  assert.equal(await P.claimProfile(sb, { id: "u1" }), null);
++});
+diff --git a/web/tests/share.test.mjs b/web/tests/share.test.mjs
+index 87a5174c..c9c319e0 100644
+--- a/web/tests/share.test.mjs
++++ b/web/tests/share.test.mjs
+@@ -140,7 +140,7 @@ test("wiring: cards carry Share, the feed passes it in both views", () => {
+ 
+ test("wiring: the service worker lands a tap on the story", () => {
+   const sw = read("../sw.js");
+-  assert.ok(sw.includes("shell-v52"), "shell bumped");
++  assert.ok(sw.includes("shell-v53"), "shell bumped");
+   assert.ok(sw.includes('"js/share.js"'), "share.js is in the shell");
+   assert.ok(sw.includes("data: { url: data.url }"), "the push payload's url rides the notification");
+   assert.ok(sw.includes("navigate"), "an open window is navigated to the story");
+diff --git a/web/tools/smoke_test.py b/web/tools/smoke_test.py
+index a1b0eee7..e4e8a67f 100644
+--- a/web/tools/smoke_test.py
++++ b/web/tools/smoke_test.py
+@@ -265,7 +265,7 @@ CHECKS = [
+                                # the shared bar wiring (Dec 1).
+                                "side_intro_", "updateSideViewControl",
+                                "renderList"]),
+-    ("/sw.js", ["shell-v52", "no-cache"]),
++    ("/sw.js", ["shell-v53", "no-cache"]),
+     ("/sw.js", ["addEventListener"]),
+     ("/favicon.svg", ["<svg"]),
+     ("/favicon.ico", []),
