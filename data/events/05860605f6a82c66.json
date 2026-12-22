@@ -1,0 +1,84 @@
+{
+ "id": "05860605f6a82c66",
+ "headline": "OpenAI releases GPT-6.2 Cyber for automated exploit generation and patching",
+ "consensus_summary": "OpenAI has launched GPT-6.2 Cyber, an artificial intelligence model designed to autonomously discover software vulnerabilities, develop exploit chains, and generate patches without requiring source code. The model demonstrates advanced capabilities in binary analysis and handling production security mitigations, and is being made available to select customers through the Daybreak platform alongside related general-purpose models.",
+ "summary_long": "OpenAI has introduced GPT-6.2 Cyber, a specialized cybersecurity model engineered to find, validate, and patch software vulnerabilities with minimal human intervention. The release marks a significant technical step in autonomous security research, as the model can operate directly on compiled software binaries and firmware without access to source code, successfully navigating common protections like address space layout randomization. Alongside this dedicated offensive and defensive model, OpenAI is expanding access to general-purpose variants such as GPT-6.3 Astra with reduced restrictions for cybersecurity tasks. While positioned as a defensive tool to help organizations identify high-impact exploit chains before malicious actors can leverage them, the model's high success rate in generating working exploits underscores the escalating dual-use capabilities of frontier AI systems.",
+ "simple_summary": "OpenAI has made a new computer program that can find security holes in software and fix them all by itself. It works even when it cannot see the original code used to build the program. The company says this tool will help computer security workers protect systems from cyber attacks.",
+ "sources_differ": null,
+ "scale": 7.5,
+ "permanence": 8.0,
+ "composite": 7.8,
+ "pre_score": 4.9,
+ "score_flags": [
+  "clamped_to_prescore"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "OpenAI News",
+  "SiliconANGLE",
+  "The New Stack",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further",
+   "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/gpt62-cyber-binary-scanning",
+   "title": "OpenAI\u2019s GPT-6.2 Cyber can now patch software without access to source code",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them",
+   "title": "OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-21T00:00:00+00:00",
+   "scale": 7.5,
+   "permanence": 8.0,
+   "composite": 7.8
+  }
+ ],
+ "event_date": "2026-12-21T00:00:00+00:00"
+}
