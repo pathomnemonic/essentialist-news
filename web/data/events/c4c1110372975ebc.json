@@ -1,18 +1,21 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "Section 232 explained: Is the US solar sector ready?",
- "consensus_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "summary_long": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "simple_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
+ "headline": "United States Enforces New Section 232 Tariffs and Price Floors on Solar Imports",
+ "consensus_summary": "The United States is implementing sweeping Section 232 trade protections on imported solar equipment, introducing the country's first price floors on polysilicon and precursor materials along with a 15% tariff on most imported panels. The regulations aim to insulate domestic solar manufacturers from foreign competition, though energy developers warn the increased costs could complicate short-term solar project economics across the nation.",
+ "summary_long": "New trade measures under Section 232 are taking effect in the United States, introducing import price floors for polysilicon and key solar components, along with a standard 15% tariff on most solar imports. The policy represents a major effort by federal regulators to incentivize domestic solar supply chains and reduce reliance on overseas manufacturing, particularly from Asia. While domestic manufacturers stand to benefit from the price controls, project developers and industry analysts note that higher material costs will increase the capital required to build utility-scale solar farms. The industry is currently recalibrating project timelines and procurement strategies to adapt to the higher cost floor.",
+ "simple_summary": "The United States government is putting new taxes and minimum price limits on imported solar panels and materials. This is meant to help American companies make more solar equipment at home. However, it will also make building new solar power projects more expensive in the near future.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 5.5,
+ "permanence": 6.0,
+ "composite": 5.8,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Macroeconomics",
   "Climate & Energy"
  ],
  "source_count": 2,
@@ -26,9 +29,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
-  "Renewables"
+  "Renewables",
+  "Trade"
  ],
  "single_source": false,
  "early_developing": false,
@@ -71,9 +77,15 @@
  "score_history": [
   {
    "at": "2026-12-02T10:37:54+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
+  },
+  {
+   "at": "2026-12-22T20:58:44.961433+00:00",
+   "scale": 5.5,
+   "permanence": 6.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-02T10:37:54+00:00"

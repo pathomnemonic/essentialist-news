@@ -1,20 +1,22 @@
 {
  "id": "25b1a3dc99efba04",
- "headline": "US Congress passes legislation banning prediction market wagers on war and death",
- "consensus_summary": "The United States Congress has approved the Death Bets Act, which prohibits prediction markets from offering contracts related to wars, terrorism, assassinations, and individual deaths. The measure advanced following scrutiny over users profiting from classified military information and wagering on geopolitical events, and it now awaits the president's signature.",
- "summary_long": "The United States Congress has passed the Death Bets Act, establishing a federal prohibition on prediction market wagers concerning war, military operations, terrorism, and individual deaths. The legislation gained momentum after public scrutiny highlighted cases where individuals used sensitive information to profit from geopolitical events. The bill passed the House by voice vote and now heads to the president's desk for signature. While the ban targets specific controversial event contracts, it leaves other prediction market sectors untouched, drawing mixed reactions from industry observers and gaming groups who note potential jurisdictional overlaps with state-regulated betting.",
- "simple_summary": "The United States Congress passed a new law to ban betting on wars, terrorism, and deaths in prediction games. Lawmakers acted after people made money by betting on real-world conflicts using secret information. The bill now goes to the president to be signed into law.",
+ "headline": "US Congress passes legislation to prohibit prediction market wagers on war and death",
+ "consensus_summary": "The United States Congress has approved legislation to ban prediction markets from offering contracts related to wars, terrorism, military operations, and individual deaths. The measure, commonly referred to as the Death Bets Act, advanced following scrutiny over users profiting from high-profile geopolitical events using classified information, and now awaits the President's signature.",
+ "summary_long": "The United States Congress has approved legislation prohibiting prediction markets from hosting wagers on war, terrorism, military operations, and individual deaths. The measure advanced following growing public and regulatory scrutiny after incidents involving users profiting from geopolitical events, including the use of classified information for financial gain. The bill passed the House by voice vote and now heads to the President's desk for enactment. While the legislation creates a targeted federal prohibition on these specific categories of event contracts, it leaves broader prediction market operations and sports betting largely untouched, though gaming groups have raised concerns regarding potential impacts on state and tribal regulatory authority.",
+ "simple_summary": "The US Congress passed a new law to stop betting websites from taking wagers on wars, terrorism, and people dying. The bill was created after people made money betting on real-world military events. The law now goes to the President to be signed.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the illicit use of classified military information, while others highlight the broader policy conflict with state-level gaming authorities."
+   "text": "Some outlets emphasize the insider trading scandal involving classified military information, while others focus on the broader regulatory conflict with state gaming authorities."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 5.7,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -116,6 +118,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-22T20:58:44.961433+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-21T20:15:11+00:00"

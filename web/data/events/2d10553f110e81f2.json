@@ -1,19 +1,21 @@
 {
  "id": "2d10553f110e81f2",
- "headline": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
- "consensus_summary": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.",
- "summary_long": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code. We are introducing GPT\u20116.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We\u2019re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.",
- "simple_summary": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.",
+ "headline": "OpenAI Releases GPT-6.2 Cyber for Automated Vulnerability Research and Patching",
+ "consensus_summary": "OpenAI has released GPT-6.2 Cyber, a new artificial intelligence model optimized for cybersecurity tasks including vulnerability discovery, binary analysis, exploit development, and automated patching without requiring source code access. According to company evaluations, the model achieved high success rates on various exploit benchmarks and demonstrated the ability to chain complex vulnerabilities across multiple security boundaries with minimal human intervention. Alongside the specialized model, OpenAI expanded access to several general-purpose models with reduced restrictions for authorized cybersecurity tasks through its Daybreak platform.",
+ "summary_long": "OpenAI has introduced GPT-6.2 Cyber, a specialized artificial intelligence model designed for autonomous cybersecurity research, vulnerability identification, and software patching. The model is capable of analyzing compiled software binaries without access to source code, identifying complex exploit chains across kernels and userspace, and generating functional patches while operating largely independently. Company testing demonstrated success across multiple standardized exploit benchmarks, outperforming previous iterations and competitor models in handling hardened production environments equipped with security mitigations like address space layout randomization. Concurrently, OpenAI expanded access to its Daybreak Red and Blue platforms, allowing select customers and security professionals to utilize advanced models with fewer restrictions for defensive testing and zero-day patch validation.",
+ "simple_summary": "A technology company has released a new artificial intelligence tool that can automatically find security flaws in computer software and fix them. The system works even when it cannot see the original programming code, using advanced reasoning to test and patch vulnerabilities. Experts say this tool can help defenders secure systems faster, but it also increases the power of automated cyber attacks.",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 6.0,
+ "composite": 5.5,
  "pre_score": 5.3,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -27,7 +29,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -82,6 +86,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-22T20:58:44.961433+00:00",
+   "scale": 5.0,
+   "permanence": 6.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-21T00:00:00+00:00"

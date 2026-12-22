@@ -11,10 +11,12 @@
   }
  ],
  "scale": 7.0,
- "permanence": 5.0,
- "composite": 6.0,
+ "permanence": 6.5,
+ "composite": 6.8,
  "pre_score": 5.8,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -116,6 +118,12 @@
    "scale": 7.0,
    "permanence": 5.0,
    "composite": 6.0
+  },
+  {
+   "at": "2026-12-22T20:58:44.961433+00:00",
+   "scale": 7.0,
+   "permanence": 6.5,
+   "composite": 6.8
   }
  ],
  "event_date": "2026-12-22T02:27:01+00:00"
