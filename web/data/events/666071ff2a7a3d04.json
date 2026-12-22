@@ -1,0 +1,88 @@
+{
+ "id": "666071ff2a7a3d04",
+ "headline": "Linux Kernel 7.4 Released with Rust Android Binder and Apple Silicon Support",
+ "consensus_summary": "Linus Torvalds has released the Linux 7.4 kernel, featuring significant updates including the replacement of Google's C-based Android Binder driver with a Rust equivalent and early support for Apple's M4 and A18 chips. The release follows a massive merge window that saw nearly 24,000 changesets contributed by thousands of developers.",
+ "summary_long": "Linus Torvalds has officially released the Linux 7.4 kernel on schedule, capping off what has been recorded as the largest merge window in kernel history with nearly 24,000 non-merge changesets from over 3,500 contributors. A major milestone in this release is the wholesale replacement of Google's C-based Android Binder driver with its Rust equivalent, marking the first time a major C-based Linux subsystem has been entirely superseded by Rust code. Additionally, the update introduces early, bare-bones support for Apple's M4 and A18 Pro processors, enabling basic console booting on newer Apple Silicon hardware. The release also incorporates HDMI 2.1 Fixed Rate Link support for AMD graphics cards, alongside various scheduler and driver enhancements. Torvalds has encouraged kernel maintainers and developers to take a holiday break before the 7.5 merge window opens.",
+ "simple_summary": "Linus Torvalds released a major update to the Linux operating system kernel. This version completely replaces an important Google Android driver written in the C programming language with one written in the Rust programming language. It also adds early support for newer Apple computer chips and better graphics features for AMD hardware.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the routine holiday timing and minor nature of the final week, while others highlight the major milestone of replacing C with Rust."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Golem.de",
+  "The Verge",
+  "ZDNet",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Linux-Kernel 7.4 erschienen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds",
+   "title": "Happy Linux 7.4 release to all who celebrate: What\u2019s inside",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/kernel-release-linux-7-4-bringt-hdmi-2-1-fuer-amd-gpus-zen6-und-m4-support-2612-216635.html",
+   "title": "Kernel-Release: Linux 7.4 bringt HDMI 2.1 f\ufffdr AMD-GPUs, Zen6- und M4-Support",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/tech/linux-7-4-release-torvalds",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-21T10:05:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-21T10:05:00+00:00"
+}

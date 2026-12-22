@@ -6,22 +6,24 @@
  "simple_summary": "A British man was put in prison for life after admitting he drugged and raped his wife over many years. He also invited strangers to hurt her and took secret pictures of her. His wife bravely spoke out about the abuse, and several other men involved were also sent to prison.",
  "sources_differ": null,
  "scale": 2.0,
- "permanence": 5.0,
- "composite": 3.5,
+ "permanence": 3.5,
+ "composite": 2.8,
  "pre_score": 6.6,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Policy & Law"
  ],
- "source_count": 13,
- "outlet_count": 13,
+ "source_count": 18,
+ "outlet_count": 18,
  "lineage_count": 14,
  "news_source_count": 13,
  "news_lineage_count": 14,
  "analysis_sources": [],
- "item_count": 14,
+ "item_count": 19,
  "languages": [
   "en"
  ],
@@ -34,11 +36,16 @@
  "early_developing": false,
  "sources": [
   "ABC News Australia",
+  "BBC Mundo",
   "BBC UK",
   "CBC Top Stories",
   "Cyprus Mail",
   "Deutsche Welle",
+  "El Heraldo",
+  "El Mundo",
+  "El Pa\u00eds",
   "France 24",
+  "La Vanguardia",
   "NYT World",
   "RT\u00c9 News",
   "South China Morning Post",
@@ -53,6 +60,41 @@
    "url": "https://www.rte.ie/news/uk/2026/1221/1603692-joanne-young-rape",
    "title": "25-year minimum term for UK man who drugged, raped wife",
    "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/internacional/2026/12/21/6b2982d3e9cf4ac7418b4599.html",
+   "title": "El 'caso Pelicot' brit\u00e1nico expone la proliferaci\u00f3n de los abusos sexuales con \"sumisi\u00f3n qu\u00edmica\"",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/vida/20261221/11713978/caso-pelicot-britanico-espera-sentencia-joanne-young-drogada-ofrecida-exmarido-otros-violaran.html",
+   "title": "Cadena perpetua para Philip Young por drogar, violar y ofrecer a su exmujer a otros cinco hombres",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/c6rrrlvvjwr8o?at_medium=RSS&at_campaign=rss",
+   "title": "Condenan a cadena perpetua al hombre que drog\u00f3 a su esposa para que \u00e9l y otros hombres abusaran sexualmente de ella en Reino Unido",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2026/12/22/cadena-perpetua-a-empresario-britanico-por-drogar-a-su-esposa-para-que-el-y-otros-hombres-abusaran-sexualmente-de-ella",
+   "title": "Cadena perpetua a empresario brit\u00e1nico por drogar a su esposa para que \u00e9l y otros hombres abusaran sexualmente de ella",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/sociedad/2026-12-22/de-dominique-pelicot-a-philip-young-que-lleva-a-un-hombre-a-drogar-violar-y-ofrecer-a-otros-a-sus-parejas.html",
+   "title": "De Dominique Pelicot a Philip Young: \u00bfqu\u00e9 lleva a un hombre a drogar, violar y ofrecer a otros a sus parejas?",
+   "tier": 2,
    "kind": "news"
   },
   {
@@ -157,5 +199,8 @@
    "composite": 3.5
   }
  ],
- "event_date": "2026-12-21T14:11:36+00:00"
+ "event_date": "2026-12-21T14:11:36+00:00",
+ "merged_event_ids": [
+  "d30062ef5a6a796e"
+ ]
 }
