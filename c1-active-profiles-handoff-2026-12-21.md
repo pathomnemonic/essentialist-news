@@ -33,3 +33,12 @@ Source: `collision-c1-essentialist-trigger-fix-pack.md` (Orion's workspace, 2026
 
 ## Not covered by me
 The pack's live verification probes (signup through Essentialist, anonymous and other-app isolation, plan_run dry runs) need the live project and are the owner route's. The digest mailer (L2) and the BREVO secrets (L3) are untouched.
+
+## Outcome (recorded 2026-12-22): C1 closed
+Applied live by Orion, phase by phase, each checked against the pack before the next:
+- Phase 1: before probes 132 / 132 / 132 and a union of 7; after, 7 active (equal to the union), totals unchanged, new profile trigger present, old auth trigger untouched.
+- Landing: patches on main as 51522746 (pipeline gate, SQL files, probes, tests) and f64eab78 (client claim, shell v53). Served site confirmed on shell v53 with claimProfile. A pipeline run containing the gate ran green through RSS, digests and push.
+- plan_run live dry run: candidate set exactly the 7 active profiles; widened pool would plan exactly the 125 inactive ones.
+- Phase 4: `slow_news_on_auth_user_created` dropped. Post-drop probes: a fresh email signup and an anonymous signup create no slow_news rows; a claimed profile lands active with its default preferences row. Counts still 132 / 132 / 7 active; probe rows cleaned up.
+
+Left on purpose: `slow_news.handle_new_user()` stays as the rollback path for one release (rollback is the one-line create trigger in `2026-12-21-c1-drop-auth-trigger.sql`); drop it in a later cleanup. The ~125 inactive rows are kept and heal through the claim if their owners open Essentialist. Any new script that reads profiles or user_preferences must use `active_user_ids`.
