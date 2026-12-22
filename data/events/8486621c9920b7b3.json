@@ -1,24 +1,21 @@
 {
  "id": "8486621c9920b7b3",
- "headline": "Scientific Studies Yield Conflicting Projections on Future Milky Way-Andromeda Collision",
- "consensus_summary": "Recent analyses of European Space Agency Gaia mission data have produced conflicting scientific preprints regarding whether the Milky Way and Andromeda galaxies will eventually collide, with one study suggesting a clean miss due to sideways motion and another concluding a merger is nearly inevitable.",
- "summary_long": "Recent analyses of European Space Agency Gaia mission data have produced conflicting scientific preprints regarding the long-term trajectory of our local galactic neighborhood. One research team analyzing the proper motions of stars within Andromeda concluded that the galaxy's sideways velocity is large enough to ensure a clean miss during its future encounter with the Milky Way. However, a separate study released almost simultaneously argued that the lateral motion is smaller than previously estimated, placing the probability of a galactic collision at greater than 94 percent within the next 10 billion years. These contrasting projections highlight the ongoing methodological challenges in measuring stellar velocities across vast cosmic distances. Final resolution of the debate is not expected until the definitive release of Gaia mission data around 2030.",
- "simple_summary": "Scientists are arguing about whether our Milky Way galaxy will crash into our neighbor, the Andromeda galaxy, in the distant future. One new study says they will completely miss each other, while another study says a crash is almost certain to happen. Researchers will need to collect better space data over the next few years to find out which answer is correct.",
- "sources_differ": [
-  {
-   "type": "forecast",
-   "text": "Outlets report opposing scientific conclusions regarding whether a galactic collision is guaranteed or will be avoided entirely."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Is the Milky Way\u2013Andromeda collision canceled? Not so fast",
+ "consensus_summary": "I love writing about science.",
+ "summary_long": "I love writing about science. I\u2019m sometimes frustrated writing about science, too. Call it Column A or Column B.",
+ "simple_summary": "I love writing about science.",
+ "sources_differ": null,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -76,9 +73,15 @@
  "score_history": [
   {
    "at": "2026-12-18T00:26:36+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-22T20:58:44.961433+00:00",
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-18T00:26:36+00:00"
