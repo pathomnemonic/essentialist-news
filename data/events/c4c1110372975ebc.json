@@ -1,19 +1,25 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "Section 232 explained: Is the US solar sector ready?",
- "consensus_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "summary_long": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "simple_summary": "America\u2019s latest solar tariff regime drops at the end of this week, and is arguably its most consequential yet.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "United States implements Section 232 tariffs and import price floors on solar equipment",
+ "consensus_summary": "New federal trade protections under Section 232 have taken effect across the United States solar industry, establishing minimum import price floors for polysilicon, wafers, cells, and panels alongside an additional 15% duty on most foreign shipments. The measures are designed to shield domestic manufacturers from lower-cost overseas competition, particularly from Asia, by raising the baseline cost of imported clean energy hardware. The policy marks a structural shift in how the country regulates renewable energy imports, aiming to encourage domestic production while altering cost projections for utility-scale and distributed solar installations nationwide.",
+ "summary_long": "Trade restrictions enforced under Section 232 of the Trade Expansion Act have officially taken effect in the United States, imposing mandatory price floors and a baseline 15% tariff on imported solar polysilicon and related hardware derivatives. The federal policy seeks to bolster domestic manufacturing capacity and reduce reliance on overseas supply chains, especially those centered in Asia. While US component fabricators stand to gain pricing leverage, project developers face increased capital expenditures and potential procurement delays for ongoing and planned clean energy developments. Industry analysts and trade publications present differing outlooks on the net effect: domestic manufacturing advocates project a surge in domestic factory utilization, whereas project developers warn that elevated hardware costs may slow the pace of overall renewable energy deployment across the power grid.",
+ "simple_summary": "The United States government has started charging extra fees and setting minimum prices on imported solar parts. The goal is to help American factories build more solar panels at home instead of buying them from other countries. However, this also makes building new solar power projects more expensive in the short term.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets differ on whether the tariffs will successfully stimulate domestic manufacturing fast enough to offset the drag on clean power deployment caused by higher hardware prices."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -26,7 +32,10 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "Asia",
+  "North America"
+ ],
  "subtopics": [
   "Renewables"
  ],
@@ -71,9 +80,9 @@
  "score_history": [
   {
    "at": "2026-12-02T10:37:54+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-02T10:37:54+00:00"
