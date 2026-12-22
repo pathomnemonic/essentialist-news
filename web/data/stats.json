@@ -1,49 +1,49 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-21T22:14:46.087360+00:00",
+ "generated_at": "2026-12-22T00:39:18.841225+00:00",
  "default_bar": 5.5,
  "domains": [
   {
    "domain": "Geopolitics",
-   "raw_items": 10186,
-   "events_published": 9,
+   "raw_items": 10280,
+   "events_published": 7,
    "above_bar": 0
   },
   {
    "domain": "Science & Medicine",
-   "raw_items": 3709,
-   "events_published": 9,
+   "raw_items": 3711,
+   "events_published": 15,
    "above_bar": 2
   },
   {
    "domain": "AI & Technology",
    "raw_items": 4149,
-   "events_published": 13,
-   "above_bar": 2
+   "events_published": 15,
+   "above_bar": 3
   },
   {
    "domain": "Macroeconomics",
    "raw_items": 2384,
-   "events_published": 15,
+   "events_published": 14,
    "above_bar": 0
   },
   {
    "domain": "Climate & Energy",
-   "raw_items": 1829,
-   "events_published": 20,
+   "raw_items": 1839,
+   "events_published": 17,
    "above_bar": 0
   },
   {
    "domain": "Policy & Law",
-   "raw_items": 2094,
-   "events_published": 33,
-   "above_bar": 0
+   "raw_items": 2123,
+   "events_published": 35,
+   "above_bar": 1
   }
  ],
  "totals": {
-  "raw_items": 24452,
-  "events_published": 66,
-  "above_bar": 2
+  "raw_items": 24859,
+  "events_published": 69,
+  "above_bar": 3
  },
  "score_bands": [
   {
@@ -54,32 +54,32 @@
   {
    "min": 1.0,
    "max": 2.0,
-   "count": 1
+   "count": 2
   },
   {
    "min": 2.0,
    "max": 3.0,
-   "count": 24
+   "count": 25
   },
   {
    "min": 3.0,
    "max": 4.0,
-   "count": 12
+   "count": 16
   },
   {
    "min": 4.0,
    "max": 5.0,
-   "count": 16
+   "count": 11
   },
   {
    "min": 5.0,
    "max": 6.0,
-   "count": 11
+   "count": 12
   },
   {
    "min": 6.0,
    "max": 7.0,
-   "count": 1
+   "count": 2
   },
   {
    "min": 7.0,
@@ -2381,12 +2381,12 @@
  ],
  "funnel": {
   "feeds_read": 456,
-  "items_read": 24452,
-  "items_after_dedup": 23988,
-  "events_grouped": 19322,
-  "candidates_eligible": 913,
+  "items_read": 24859,
+  "items_after_dedup": 24373,
+  "events_grouped": 19575,
+  "candidates_eligible": 951,
   "candidates_taken": 150,
-  "events_scored": 42,
-  "events_published": 66
+  "events_scored": 44,
+  "events_published": 69
  }
 }

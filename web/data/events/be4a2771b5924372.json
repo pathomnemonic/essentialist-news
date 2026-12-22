@@ -1,22 +1,25 @@
 {
  "id": "be4a2771b5924372",
- "headline": "Amazon secures long-term nuclear power supply and backs small modular reactor development in Pennsylvania",
- "consensus_summary": "Amazon has entered into a 20-year power purchase agreement with Vistra to secure the entire output of the existing 1,872-megawatt Beaver Valley nuclear power plant in Pennsylvania. Simultaneously, the companies have announced a joint development agreement to deploy up to 960 megawatts of new capacity using X-energy\u2019s Xe-100 small modular reactors (SMRs) at the same site. This move is part of Amazon's broader strategy to secure at least 5 gigawatts of nuclear energy by 2039 to meet the rising electricity demands of its data center operations.",
- "summary_long": "Amazon has finalized a 20-year agreement to purchase the full electrical output of Vistra\u2019s Beaver Valley nuclear power station in Pennsylvania, while also committing to a joint development project to install up to 12 X-energy Xe-100 small modular reactors (SMRs) at the facility. The SMR project is expected to add 960 megawatts of new generation capacity, utilizing high-temperature, helium-cooled reactor technology. This initiative follows a series of similar nuclear energy investments by Amazon across the United States, including projects in Washington and Indiana, as the company seeks to stabilize its energy supply for power-intensive data centers. The deal is supported by the U.S. Department of Energy, which recently issued a conditional loan commitment to Vistra for the modernization and license extension of its nuclear assets. While the existing plant provides immediate power, the SMR deployment represents a significant step in the commercial scaling of advanced nuclear technology.",
- "simple_summary": "Amazon has signed a 20-year deal to buy all the electricity produced by a nuclear power plant in Pennsylvania. They also plan to build new, smaller nuclear reactors at the same site to create even more power. This helps Amazon get the large amount of electricity needed to run its data centers.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
- "pre_score": 4.6,
- "score_flags": [
-  "intent_cap"
+ "headline": "Amazon secures long-term nuclear power and initiates small modular reactor project in Pennsylvania",
+ "consensus_summary": "Amazon has entered into a 20-year power purchase agreement with Vistra to acquire the entire output of the existing 1,872 MW Beaver Valley nuclear power plant. Additionally, the companies have announced a joint development agreement to site up to 12 X-energy small modular reactors (SMRs) at the same location, potentially adding 960 MW of new carbon-free generation capacity to the PJM grid.",
+ "summary_long": "Amazon has finalized a significant 20-year power purchase agreement with Vistra to secure electricity from the existing Beaver Valley nuclear facility in Pennsylvania. Beyond this immediate supply, the companies have partnered with X-energy to develop a new 960 MW installation featuring advanced small modular reactors (SMRs) at the same site. This move is part of Amazon's broader strategy to secure at least 5 gigawatts of nuclear power by 2039 to meet the surging energy demands of its data center operations. The project leverages existing nuclear infrastructure and workforce, which the companies argue will enhance grid reliability and support regional economic growth. While the agreement marks a major commitment to nuclear expansion, the deployment of SMR technology remains subject to regulatory and construction timelines.",
+ "simple_summary": "Amazon is buying all the electricity from a large nuclear power plant in Pennsylvania for the next 20 years. They also plan to build new, smaller nuclear reactors at the same site to create more clean energy. This helps Amazon power its large computer centers that run internet services.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate power purchase agreement, while others focus on the long-term development of the SMR technology."
+  }
  ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.6,
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Climate & Energy",
-  "AI & Technology"
+  "AI & Technology",
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -76,8 +79,8 @@
   {
    "at": "2026-12-19T17:43:55+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-19T17:43:55+00:00"
