@@ -1,13 +1,13 @@
 {
  "id": "5b5c5a41ab8a2d17",
  "headline": "OpenAI uses artificial intelligence to solve Birch and Swinnerton-Dyer conjecture",
- "consensus_summary": "OpenAI has utilized artificial intelligence to provide a formal proof for the Birch and Swinnerton-Dyer conjecture, a long-standing problem in number theory designated as one of the seven Millennium Prize Problems by the Clay Mathematics Institute. The proof, which includes a 1,000-page document and a machine-verified proof in the Lean programming language, has been independently confirmed by mathematicians. This achievement marks the third Millennium Prize Problem solved by AI in recent months, signaling a significant shift in the application of computational models to pure mathematics.",
- "summary_long": "OpenAI has successfully resolved the Birch and Swinnerton-Dyer (BSD) conjecture, a foundational problem in number theory concerning the patterns of solutions for elliptic curves. The proof was released alongside a machine-verified version in the Lean programming language, which has since been independently validated by experts. While the BSD conjecture itself does not have immediate cryptographic implications, the mathematical techniques developed by the AI to solve it provide deeper insights into elliptic curves, which are the basis for widely used encryption methods. This development follows a series of rapid breakthroughs by AI labs in solving complex mathematical problems, leading to concerns regarding the future security of current cryptographic standards. The resolution of this conjecture is viewed by the mathematical community as a transition into a new era of computational discovery, potentially accelerating progress on remaining open problems in the field.",
- "simple_summary": "OpenAI used a powerful computer program to solve a very difficult math puzzle that has stumped experts for decades. This puzzle is about special patterns in numbers that are also used to keep internet data safe. Because the computer solved it so quickly, experts are now worried that current ways of protecting private information might need to be updated.",
+ "consensus_summary": "OpenAI has utilized artificial intelligence to provide a formal proof for the Birch and Swinnerton-Dyer conjecture, a long-standing and significant problem in number theory that was designated as one of the seven Millennium Prize Problems by the Clay Mathematics Institute. The proof, which has been verified for logical correctness using the Lean programming language, represents the third such major mathematical challenge resolved by AI systems in recent months. While the conjecture itself relates to the patterns of solutions for elliptic curves, the new mathematical tools developed during this process have broader implications for the field of cryptography.",
+ "summary_long": "OpenAI has successfully resolved the Birch and Swinnerton-Dyer (BSD) conjecture, a foundational problem in number theory that has challenged mathematicians for decades. The proof was released alongside a 1,000-page document and a machine-verified proof in the Lean language, which was independently confirmed by experts. This achievement marks the third Millennium Prize Problem solved by AI in just three months, signaling a rapid acceleration in mathematical discovery. The BSD conjecture concerns the structure of solutions to elliptic curves, which are essential to modern encryption methods like those securing Bitcoin. While the conjecture itself does not immediately break current security protocols, the underlying mathematical techniques developed by the AI\u2014specifically new 'tensor' tools\u2014could potentially threaten existing cryptographic standards. The U.S. National Security Agency has already advised a transition away from elliptic curve cryptography, citing recent advancements in mathematical research.",
+ "simple_summary": "OpenAI used a powerful computer program to solve a very difficult math puzzle that has stumped experts for years. This puzzle is about patterns in numbers that are used to keep digital information safe. Because the computer found a new way to solve these problems, it might change how we protect secrets online in the future.",
  "sources_differ": [
   {
    "type": "interpretation",
-   "text": "While Scientific American and Der Standard focus on the mathematical breakthrough, El Pa\u00eds emphasizes the potential security risks to current communication encryption methods."
+   "text": "While all sources confirm the proof, El Pa\u00eds emphasizes the potential security risks to communications, whereas Scientific American focuses on the historical significance of the mathematical breakthrough."
   }
  ],
  "scale": 7.0,
@@ -65,7 +65,7 @@
   {
    "source": "Der Standard",
    "url": "https://www.derstandard.at/story/3000000355273/drittes-millenniumsproblem-der-mathematik-durch-ki-geloest",
-   "title": "Drittes Millenniumsproblem der Mathematik durch KI gel\u00f6st",
+   "title": "Drittes Millennium-Problem der Mathematik durch KI gel\u00f6st",
    "tier": 2,
    "kind": "news"
   }
