@@ -1,18 +1,24 @@
 {
  "id": "1600a4b4afd607bc",
- "headline": "UK accuses Russia of launching major cyber-attack on energy sector",
- "consensus_summary": "Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence.",
- "summary_long": "Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence. Andy Burnham said the UK would place sanctions on FSB Centre 16 for the attempted targeting of the UK\u2019s energy sector in June, promising a \u201crobust response\u201d to the attack. British officials said the attack had not succeeded in putting the UK energy supply at risk but that the sector had been briefed on new ways to protect and secure their systems.",
- "simple_summary": "Russia launched a major cyber-attack on British energy systems, the UK has said, the first known strike of its kind against Britain by a state-sponsored hacking group linked to Russian intelligence.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "UK government attributes June energy sector cyber-attack to Russian intelligence",
+ "consensus_summary": "The British government has formally accused the Russian Federal Security Service (FSB) of orchestrating a cyber-attack against the UK's energy infrastructure in June. Prime Minister Andy Burnham stated that the attempt, linked to the FSB's 'Centre 16' unit, did not successfully compromise energy supplies, though the government plans to impose sanctions in response. The Kremlin has denied the allegations, labeling them groundless.",
+ "summary_long": "The British government has formally attributed a June cyber-attack on the UK's energy sector to the Russian FSB, specifically identifying the 'Centre 16' unit as the perpetrator. Prime Minister Andy Burnham confirmed that while the attack failed to disrupt energy supplies, the government intends to implement sanctions against the responsible entity. This incident marks the first time the UK has publicly accused the Russian state of targeting its critical national infrastructure rather than merely attempting to cause disruption. The accusation follows similar reports of Russian-linked cyber activity in Poland and occurs amid a broader increase in hybrid threats against NATO members. While the UK government maintains that the attack was unsuccessful, officials have briefed energy sector leaders on enhanced security measures. The Kremlin has categorically rejected the claims, and the UK government continues to monitor the situation as part of its broader strategy regarding the conflict in Ukraine.",
+ "simple_summary": "The British government says Russian hackers tried to break into the UK's energy system earlier this year. The attack did not succeed in stopping the power supply, but the UK plans to punish Russia with new sanctions. Russia denies that it had anything to do with the incident.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Some experts suggest the UK's decision to publicly attribute the attack is motivated by geopolitical posturing rather than purely technical evidence."
+  }
+ ],
+ "scale": 4.0,
+ "permanence": 3.0,
+ "composite": 3.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Geopolitics",
   "Climate & Energy"
  ],
  "source_count": 2,
@@ -26,10 +32,10 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "Europe"
+ "regions": [],
+ "subtopics": [
+  "Trade"
  ],
- "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,9 +77,9 @@
  "score_history": [
   {
    "at": "2026-12-14T08:05:06+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-14T08:05:06+00:00"
