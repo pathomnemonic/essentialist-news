@@ -1,20 +1,22 @@
 {
  "id": "01ccf7eb6dc3b7a0",
- "headline": "US Congress passes major energy permitting reform bill",
- "consensus_summary": "Both chambers of the US Congress have passed the Bipartisan American Affordability and Jobs Act of 2026, sending the broad energy permitting reform bill to President Donald Trump for his expected signature. The legislation overhauls long-standing environmental review processes under federal laws like the National Environmental Policy Act to accelerate infrastructure construction. Proponents emphasize that the bill will significantly speed up the approval and construction of high-voltage electrical transmission lines necessary to connect renewable energy projects to the grid. However, the bill also streamlines federal approvals for fossil-fuel power plants, pipelines, and data centers, creating deep divisions among environmental organizations.",
- "summary_long": "The US Congress has approved sweeping energy permitting legislation known as the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), sending it to President Donald Trump's desk just before a party shift in Congress. Passing with bipartisan support in both the House and Senate, the bill modifies cornerstone environmental laws\u2014including the National Environmental Policy Act, the Clean Water Act, and the Endangered Species Act\u2014to shorten review timelines and limit legal challenges against infrastructure projects.\n\nThe legislation has sparked intense debate within the energy and environmental sectors. Clean energy advocates and transmission developers praise provisions that reduce regulatory bottlenecks for building interstate high-voltage power lines, which experts consider the single largest barrier to scaling up wind and solar power in the United States. Conversely, major conservation groups warn that weakening environmental protections will allow expedited approvals for long-term fossil-fuel infrastructure, natural gas pipelines, and power-hungry data centers. While independent economic modeling suggests the bill could achieve a net reduction in national emissions by accelerating grid expansion, opponents argue that administration policy shifts could tilt the outcomes toward increased fossil reliance.",
- "simple_summary": "The US Congress passed a new law designed to make building large energy projects faster and easier. The law helps build new power lines that carry electricity from solar and wind farms to cities. However, because it also speeds up approvals for oil and gas projects, environmental groups disagree on whether it will help or harm the planet overall.",
+ "headline": "US Congress passes landmark energy permitting reform bill",
+ "consensus_summary": "Both houses of the U.S. Congress have passed the Bipartisan American Affordability and Jobs Act of 2026, a major energy permitting reform bill that now awaits the president's signature. The legislation modifies bedrock environmental statutes, including the National Environmental Policy Act, Clean Water Act, and Endangered Species Act, to expedite federal approvals for major infrastructure projects. Designed to break decades of regulatory gridlock, the bill aims to speed up the construction of high-voltage electrical transmission lines critical for clean energy while also accelerating permitting for oil, gas, and pipeline projects.",
+ "summary_long": "The U.S. House of Representatives passed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) by a 249\u2013176 vote, following prior approval by the Senate. The bill broadens and expedites permitting processes across federal lands and waters, addressing long-standing bottlenecks in high-voltage power transmission line construction. Transmission capacity is widely regarded as the principal bottleneck preventing new solar, wind, and battery storage projects from connecting to the electrical grid. However, the bill has split environmental and climate organizations. Supporters, including clean energy trade groups and some climate policy analysts, argue that the expanded transmission infrastructure will yield a net reduction in carbon emissions despite faster approvals for fossil fuels. Opponents, including major conservation groups, contend that weakening statutory protections under the Clean Water Act and Endangered Species Act creates long-term risks and enables persistent fossil-fuel lock-in. Implementation will depend on subsequent rulemakings by federal regulatory agencies.",
+ "simple_summary": "The U.S. Congress has passed a big new law to make it faster and easier to build major power projects. The goal is to build power lines quickly so clean energy like solar and wind can get to homes, but the law also helps fossil fuel projects get built faster. People disagree on whether the new rules will ultimately help or hurt the environment.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Outlets highlight differing climate modeling conclusions, with some studies predicting a net reduction in emissions due to faster transmission buildouts and others warning of increased emissions under fossil-friendly administration policies."
+   "type": "forecast",
+   "text": "Independent modeling groups predict the bill will reduce overall emissions, while opposing environmental groups model a net increase in emissions under policies favoring fossil fuels."
   }
  ],
- "scale": 6.5,
- "permanence": 5.0,
- "composite": 5.8,
+ "scale": 5.5,
+ "permanence": 3.0,
+ "composite": 4.2,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -34,8 +36,8 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Legislation",
-  "Renewables"
+  "Fossil Fuels",
+  "Legislation"
  ],
  "single_source": false,
  "early_developing": false,
@@ -79,9 +81,9 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 6.5,
-   "permanence": 5.0,
-   "composite": 5.8
+   "scale": 5.5,
+   "permanence": 3.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

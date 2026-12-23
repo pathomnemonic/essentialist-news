@@ -1,19 +1,24 @@
 {
  "id": "0b29ab20f83f2041",
- "headline": "Meet Skydive",
- "consensus_summary": "Use your computer at the speed of thought.",
- "summary_long": "Use your computer at the speed of thought. Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows. Skydive is a new interface for your computer that turns words into actions.",
- "simple_summary": "Use your computer at the speed of thought.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "OpenAI releases voice- and text-driven computer control agent for desktop",
+ "consensus_summary": "OpenAI has launched a new desktop interface feature called Skydive for ChatGPT, allowing users on macOS and Windows to control their computers using voice or text commands in real time. The software operates by streaming live video and audio inputs to the model, enabling it to execute tasks across desktop applications significantly faster than previous computer-use iterations. The feature is rolling out immediately to paid professional and business tier subscribers, accompanied by updated safety safeguards and real-time intervention controls.",
+ "summary_long": "OpenAI has rolled out Skydive, a new computer-use interface integrated into the ChatGPT desktop application designed to translate natural language into direct computer actions. By streaming continuous video feeds and audio tokens directly to the model rather than relying on sequential screenshots, the system allows users to dictate workflows, have AI execute desktop tasks at accelerated speeds, and interrupt or guide the process at any moment. While initial reviews highlight the technology's potential to fundamentally shift how humans interact with operating systems and software, industry analysts have raised immediate concerns regarding privacy, security, and the cost of scaling such resource-intensive capabilities within enterprise environments. The feature is currently available to Pro and Business subscribers outside the European Economic Area, the UK, and Switzerland, marking a major step toward general-purpose desktop automation agents.",
+ "simple_summary": "OpenAI made a new tool for ChatGPT that lets people control their computers just by talking or typing. The AI can watch your computer screen and do tasks for you much faster than before. People can use their voice to open apps, write text, and get work done without touching the mouse.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the breakthrough in productivity and speed, while others focus primarily on enterprise adoption barriers and privacy risks."
+  }
+ ],
+ "scale": 7.0,
+ "permanence": 6.5,
+ "composite": 6.8,
  "pre_score": 4.9,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-14T18:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.0,
+   "permanence": 6.5,
+   "composite": 6.8
   }
  ],
  "event_date": "2026-12-14T18:00:00+00:00"

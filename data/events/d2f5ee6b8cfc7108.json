@@ -1,17 +1,22 @@
 {
  "id": "d2f5ee6b8cfc7108",
- "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
- "consensus_summary": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
- "summary_long": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
- "simple_summary": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "China Reports First MERS Cases in a Decade, Prompting Investigation into Unknown Source",
+ "consensus_summary": "Chinese health authorities have reported three confirmed cases of Middle East Respiratory Syndrome (MERS) in the northwestern city of Urumqi, resulting in one death. These infections represent the country's first reported MERS cases since 2015. Because the patients had no known contact with camels\u2014the primary animal reservoir for the virus\u2014and no epidemiological link has been established between the infected individuals, the World Health Organization and local scientists are actively investigating the source of transmission, though contact tracing has revealed no onward transmission among hundreds of monitored individuals.",
+ "summary_long": "Chinese health authorities have confirmed three cases of Middle East Respiratory Syndrome (MERS) in the northwestern city of Urumqi, including one fatality. These infections mark the first time the severe respiratory coronavirus has been detected in China in over a decade. The emergence has raised questions among public health officials because the patients reported no contact with camels, the known animal host for the virus, and investigators have found no epidemiological links connecting the three individuals. Despite the mysterious origin, extensive contact tracing involving hundreds of monitored contacts has thus far shown no evidence of secondary transmission or community spread. Global health agencies are monitoring the situation closely, while international experts emphasize that the overall risk of a wider outbreak remains low.",
+ "simple_summary": "China has found three people sick with a rare disease called MERS, and one person has died. Doctors are trying to figure out how they got sick because they did not touch camels, which usually spread the illness. Right now, health experts say there is a low chance that the sickness will spread to other people.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the mystery of the unknown infection source, while others focus on reassuring the public that no onward transmission has been found."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 6.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
   "Science & Medicine"
  ],
@@ -31,6 +36,7 @@
   "Middle East"
  ],
  "subtopics": [
+  "Medicine",
   "Public Health"
  ],
  "single_source": false,
@@ -131,9 +137,9 @@
  "score_history": [
   {
    "at": "2026-12-21T06:21:49+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-21T06:21:49+00:00"
