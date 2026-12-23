@@ -1,0 +1,88 @@
+{
+ "id": "e9d4929631a7d9b8",
+ "headline": "Major technology firms accelerate transition to post-quantum encryption standards",
+ "consensus_summary": "A coalition of leading technology companies, including Amazon, Google, Microsoft, and OpenAI, has formally committed to accelerating the adoption of NIST-approved post-quantum cryptography standards. This industry-wide shift is driven by the increasing capability of quantum computing research, which threatens to render current encryption methods obsolete. Cloudflare has specifically announced an advancement of its internal deadline for full post-quantum implementation from 2029 to 2027 to address these emerging security risks.",
+ "summary_long": "A coalition of major technology firms, including Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, and Oracle, has issued a joint statement pledging to accelerate the migration to post-quantum cryptography (PQC) standards established by the National Institute of Standards and Technology (NIST). This move is a direct response to the rapid advancement of quantum computing, which is expected to eventually break the encryption protocols currently securing global digital communications. Cloudflare has further signaled the urgency of this transition by moving its internal deadline for full post-quantum compliance forward by two years, to 2027. These developments follow recent breakthroughs in quantum simulation and error correction, which have shortened the projected timeline for functional quantum computers capable of decrypting existing data. The industry-wide effort aims to ensure that sensitive data remains secure against future decryption capabilities, effectively forcing a massive infrastructure upgrade across the internet.",
+ "simple_summary": "Major tech companies are working together to update how they protect private information online. They are doing this because new, powerful quantum computers will soon be able to break the security codes we use today. By switching to stronger, new codes now, these companies hope to keep internet data safe from future threats.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Cloudflare provides a specific 2027 deadline for its transition, while the joint statement from other firms emphasizes a general commitment to accelerate adoption without a unified industry-wide date."
+  }
+ ],
+ "scale": 7.0,
+ "permanence": 7.0,
+ "composite": 7.0,
+ "pre_score": 4.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [
+  "EFF"
+ ],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Cloudflare Blog",
+  "EFF",
+  "NVIDIA Blog",
+  "OpenAI News"
+ ],
+ "links": [
+  {
+   "source": "NVIDIA Blog",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum",
+   "title": "NVIDIA\u2019s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "title": "Joint statement on transition to post-quantum cryptography",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Cloudflare Blog",
+   "url": "https://blog.cloudflare.com/project-quantum-leap",
+   "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "EFF",
+   "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you",
+   "title": "What This Week's Cryptography News Means for You",
+   "tier": 3,
+   "kind": "analysis"
+  }
+ ],
+ "primary_link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-02T08:00:00+00:00",
+   "scale": 7.0,
+   "permanence": 7.0,
+   "composite": 7.0
+  }
+ ],
+ "event_date": "2026-12-02T08:00:00+00:00"
+}
