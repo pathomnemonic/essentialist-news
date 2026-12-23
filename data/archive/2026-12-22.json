@@ -1363,6 +1363,92 @@
    "event_date": "2026-12-14T07:41:12+00:00"
   },
   {
+   "id": "1600a4b4afd607bc",
+   "headline": "UK government attributes June energy sector cyber-attack to Russian intelligence",
+   "consensus_summary": "The British government has formally accused the Russian Federal Security Service (FSB) of orchestrating a cyber-attack against the UK's energy infrastructure in June. Prime Minister Andy Burnham stated that the attempt, linked to the FSB's 'Centre 16' unit, did not successfully compromise energy supplies, though the government plans to impose sanctions in response. The Kremlin has denied the allegations, labeling them groundless.",
+   "summary_long": "The British government has formally attributed a June cyber-attack on the UK's energy sector to the Russian FSB, specifically identifying the 'Centre 16' unit as the perpetrator. Prime Minister Andy Burnham confirmed that while the attack failed to disrupt energy supplies, the government intends to implement sanctions against the responsible entity. This incident marks the first time the UK has publicly accused the Russian state of targeting its critical national infrastructure rather than merely attempting to cause disruption. The accusation follows similar reports of Russian-linked cyber activity in Poland and occurs amid a broader increase in hybrid threats against NATO members. While the UK government maintains that the attack was unsuccessful, officials have briefed energy sector leaders on enhanced security measures. The Kremlin has categorically rejected the claims, and the UK government continues to monitor the situation as part of its broader strategy regarding the conflict in Ukraine.",
+   "simple_summary": "The British government says Russian hackers tried to break into the UK's energy system earlier this year. The attack did not succeed in stopping the power supply, but the UK plans to punish Russia with new sanctions. Russia denies that it had anything to do with the incident.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Some experts suggest the UK's decision to publicly attribute the attack is motivated by geopolitical posturing rather than purely technical evidence."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Trade"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Europe",
+    "The Guardian Energy Industry"
+   ],
+   "links": [
+    {
+     "source": "The Guardian Energy Industry",
+     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+     "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian Energy Industry",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+     "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian Energy Industry",
+     "url": "https://www.theguardian.com/news/video/2026/dec/14/how-russia-is-using-cyber-attacks-to-target-uk-infrastructure-the-latest",
+     "title": "How Russian hackers are targeting UK infrastructure – The Latest",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "BBC Europe",
+     "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss",
+     "title": "Kremlin 'categorically rejects' UK energy grid attack claim",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T08:05:06+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-14T08:05:06+00:00"
+  },
+  {
    "id": "7a7f00149be05c25",
    "headline": "G20 leaders react to Putin's virtual participation and discuss Ukraine ceasefire proposals",
    "consensus_summary": "World leaders gathered in Miami for the G20 summit, where Russian President Vladimir Putin participated via video link. UK Prime Minister Andy Burnham announced he would remain in G20 sessions to directly confront Putin over Russia's invasion of Ukraine and advocate using frozen Russian assets to aid Ukrainian defense. Meanwhile, US President Donald Trump stated that Putin had agreed to extend a temporary holiday ceasefire with Ukraine by three days to cover Christmas and New Year's.",
@@ -1825,6 +1911,94 @@
     }
    ],
    "event_date": "2026-12-14T19:04:49+00:00"
+  },
+  {
+   "id": "8b268c797e738187",
+   "headline": "US state attorneys general sue major AI labs to halt frontier model development",
+   "consensus_summary": "A bipartisan coalition of four US state attorneys general has filed a federal lawsuit against leading artificial intelligence companies, including OpenAI and Anthropic, seeking to legally mandate a pause on the training and deployment of new frontier AI models until independent safety oversight is established.",
+   "summary_long": "A bipartisan group of four US state attorneys general has initiated federal litigation against major AI developers, aiming to halt the development and release of high-risk frontier models. The lawsuit alleges that these companies are knowingly creating unsafe products and demands that they submit to independent safety verification before proceeding with further training. This legal challenge coincides with ongoing efforts by OpenAI leadership to lobby the US federal government and international bodies for the creation of dedicated AI regulatory agencies. Meanwhile, the industry's long-standing 'accelerationist' narrative—which justifies rapid development as a necessity to maintain a competitive edge over China—is facing increased scrutiny as evidence suggests the US lead in AI capabilities is already widening significantly.",
+   "simple_summary": "Four US states have sued top AI companies to stop them from building new, powerful AI models. The states argue that these companies are not doing enough to ensure their technology is safe. They want a judge to force these companies to prove their systems are safe before they are allowed to release them to the public.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "One source emphasizes the legal challenge as a direct threat to the industry's development pace, while another frames it alongside the industry's own lobbying efforts for federal oversight."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 5.1,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence",
+    "Policy & Regulation",
+    "Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Axios",
+    "Mobile World Live"
+   ],
+   "links": [
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+     "title": "Exclusive: OpenAI pitches new federal, global AI agencies",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/16/china-ai-race-superintelligence-safety",
+     "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Axios",
+     "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+     "title": "States sue OpenAI, Anthropic, other labs to halt frontier AI development",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/ai-cloud/us-states-sue-major-ai-developers-over-safety-risks",
+     "title": "US states sue major AI developers over safety risks",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-15T11:22:33+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-15T11:22:33+00:00"
   },
   {
    "id": "cd350e411f773574",
@@ -2563,12 +2737,10 @@
    "simple_summary": "Scientists have found a way to make electricity flow without any loss of energy at temperatures near freezing. They did this by squeezing special materials under extreme pressure. While this is a major scientific discovery, it cannot yet be used in everyday devices because the pressure required is far too high.",
    "sources_differ": null,
    "scale": 5.0,
-   "permanence": 4.0,
-   "composite": 4.5,
+   "permanence": 5.0,
+   "composite": 5.0,
    "pre_score": 4.3,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -2624,15 +2796,103 @@
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
-    },
-    {
-     "at": "2026-12-22T20:58:44.961433+00:00",
-     "scale": 5.0,
-     "permanence": 4.0,
-     "composite": 4.5
     }
    ],
    "event_date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "id": "8c472647da64e318",
+   "headline": "Bank of England maintains interest rate at 4 percent",
+   "consensus_summary": "The Bank of England's Monetary Policy Committee has officially decided to keep the Bank Rate steady at 4 percent, as confirmed in the minutes released on December 17, 2026. This decision follows the standard procedural cycle for monetary policy oversight, with the Governor providing further context on the economic outlook through a scheduled broadcast interview.",
+   "summary_long": "The Bank of England has maintained the Bank Rate at 4 percent, a decision finalized by the Monetary Policy Committee during their December 2026 session. The official minutes and the subsequent interview with the Governor serve to communicate the committee's current assessment of inflation and economic stability to the public and financial markets. This action is part of the ongoing management of the United Kingdom's monetary policy, which aims to balance price stability with economic growth. The decision reflects the committee's current evaluation of macroeconomic data, though it remains a routine adjustment within the established framework of central bank operations.",
+   "simple_summary": "The Bank of England has decided not to change the current interest rate, which stays at 4 percent. This rate affects how much it costs to borrow money and how much interest people earn on their savings. The bank leaders made this choice after reviewing the country's economic situation.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 5.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 6,
+   "news_source_count": 2,
+   "news_lineage_count": 6,
+   "analysis_sources": [],
+   "item_count": 6,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Central Banks"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Bank of England News",
+    "European Central Bank"
+   ],
+   "links": [
+    {
+     "source": "Bank of England News",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+     "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Central Bank",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+     "title": "Monetary policy decisions",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Bank of England News",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+     "title": "Monetary Policy Committee dates for 2028",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Bank of England News",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+     "title": "Announcement of the publication of the Governor's interview transcript",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Bank of England News",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/the-governor-interview-transcript-17-december-2026",
+     "title": "Transcript of the Governor's pooled broadcast interview given on 17 December 2026",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Central Bank",
+     "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+     "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+     "tier": 1,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bankofengland.co.uk/news/2026/december/statement-announcing-governors-interview",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T10:00:00+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-16T10:00:00+00:00"
   },
   {
    "id": "10a24435b6d7d45a",
@@ -22240,6 +22500,91 @@
    "event_date": "2026-12-21T10:23:00+00:00"
   },
   {
+   "id": "c9de5e367f711a13",
+   "headline": "US Passes Bipartisan Permitting Reform to Speed Energy Infrastructure Construction",
+   "consensus_summary": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act, enacting major changes to federal environmental permitting rules for energy infrastructure. The law limits the use of the National Environmental Policy Act (NEPA) to delay or block energy developments in court, requiring litigants to demonstrate specific, direct environmental damage. Designed as a compromise between political parties, the legislation applies equally to renewable energy projects—such as wind, solar, and battery storage waiting for grid connection—and traditional fossil fuel infrastructure, including natural gas pipelines.",
+   "summary_long": "In a major shift for U.S. energy and environmental policy, Congress enacted the Bipartisan American Affordability and Jobs Act to streamline the federal approval process for major energy projects. Under the new statute, legal challenges brought under NEPA face stricter standards, reducing the ability of states, tribes, and environmental organizations to delay infrastructure through procedural court challenges. Proponents in the clean energy sector argue the reform is vital to unclogging massive backlogs of solar, wind, and storage projects waiting to connect to the national grid. Conversely, critics caution that relaxing environmental review standards removes essential protections and will accelerate the buildout of fossil fuel pipelines. The legislation arrives alongside broader executive actions altering U.S. climate policy, including formal steps to withdraw from international climate agreements and legal challenges to federal greenhouse gas regulations.",
+   "simple_summary": "The U.S. government passed a new law to make building energy projects faster and easier. The law limits how environmental rules can be used in court to block new projects like power lines, solar farms, and gas pipelines. Supporters say this will help build clean energy faster, but critics fear it will also lead to more fossil fuel projects.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "Clean energy advocates predict the law will primarily accelerate renewable grid connections, while environmental critics forecast it will disproportionately benefit fossil fuel expansion."
+    }
+   ],
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Batteries & Storage",
+    "Courts",
+    "Fossil Fuels",
+    "Legislation",
+    "Renewables"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Inside Climate News",
+    "Smithsonian Magazine"
+   ],
+   "links": [
+    {
+     "source": "Inside Climate News",
+     "url": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap",
+     "title": "The Big Stories of 2026",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Smithsonian Magazine",
+     "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079",
+     "title": "The Ten Most Significant Science Stories of 2026",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Smithsonian Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjNpRkRMMXo1aG82QlVLM3NFYzZiS0x2WHFFT2pxcHJQV0xBcmctdjVMNkpscU43Y1VGcHlzWUhxMG15TldzTUE5RlJSclNBY1ZJV01yV1dNQTY1TmRfM1FZajRDMExuU29FZkI0SjBaVUhTSUdwUVo5b0lBeVN4WW04aU5MTndOR3M0LUtBdHNRRU9GMjR0S2ZHUFJ4bXFVNkRHeGFySWc?oc=5",
+     "title": "The Ten Most Significant Science Stories of 2026",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://insideclimatenews.org/news/21122026/inside-climate-podcast-2026-recap",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T10:30:00+00:00",
+     "scale": 6.5,
+     "permanence": 6.5,
+     "composite": 6.5
+    }
+   ],
+   "event_date": "2026-12-21T10:30:00+00:00"
+  },
+  {
    "id": "9b02bb7a2439afbe",
    "headline": "German Federal Government Blocks Joint Working Group on AfD Party Ban",
    "consensus_summary": "German Chancellor Friedrich Merz and Interior Minister Alexander Dobrindt have rejected a proposal from the Bundesrat to establish a joint federal-state working group to examine the constitutional requirements and viability of banning the Alternative for Germany (AfD) party. Despite twelve federal states supporting the exploratory initiative through the upper house of parliament, the federal leadership dismissed the approach, insisting that the states must act independently if they choose to pursue a ban, while the Social Democratic Party (SPD) and other opposition figures criticized the decision as an impediment to coordinated strategy.",
@@ -24314,82 +24659,6 @@
    "event_date": "2026-12-21T12:49:00+00:00"
   },
   {
-   "id": "3302efe54803a194",
-   "headline": "California Governor Gavin Newsom evaluates future political trajectory",
-   "consensus_summary": "California Governor Gavin Newsom has announced that he will decide on his future political plans within the next few months, amid ongoing speculation regarding a potential presidential bid in 2028. This statement follows a period of retrospective analysis regarding his tenure as governor, which has been marked by significant legislative efforts in climate policy and shifts in the state's economic landscape.",
-   "summary_long": "California Governor Gavin Newsom recently confirmed that he intends to finalize decisions regarding his political future in the coming months, addressing persistent rumors about a potential run for the Democratic presidential nomination in 2028. This announcement coincides with a broader public assessment of his gubernatorial record, specifically focusing on the outcomes of his climate change initiatives and the state's economic performance during his time in office. While his administration has pursued aggressive environmental targets and navigated complex economic challenges, the governor's future remains a subject of intense speculation. The current reporting focuses on his stated timeline for a decision rather than any concrete steps toward a national campaign.",
-   "simple_summary": "California Governor Gavin Newsom says he will decide on his future political plans in the next few months. People are wondering if he will run for president in 2028. He is currently finishing his time as governor, where he focused on climate and economic policies.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "One outlet frames the news through the lens of a retrospective on Newsom's policy legacy, while the other focuses on his future political intentions."
-    }
-   ],
-   "scale": 3.0,
-   "permanence": 2.0,
-   "composite": 2.5,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 3,
-   "news_source_count": 2,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "CalMatters",
-    "The Hill"
-   ],
-   "links": [
-    {
-     "source": "CalMatters",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yTy1pQzU3OUVXaklUMmp4TnlCcXcwTzhacDBIY0JtOVF5X1RaVDJLTTlkekhNdkNaS0NmYmNhT1NXVlRLRlFXd3R0OElSWDd3TGt4TDljRU8tUzIyZGljcW5mZ19jVFhVTEx1OVVWOUtQRnZBY1hweE5oaU1xSTA?oc=5",
-     "title": "By the numbers: A look back at Gavin Newsom’s climate legacy",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "CalMatters",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGRjdCTmxzWFM2YkRmMlZHeS14bG5ja3BqVDdiUFRSMDNuX3JOdU5VYXVXUlBac3h4Uk0yZVR1R0x3X2dwNHFBT3lWMGJETUhhSFVPcUxEZldpeGZ1XzNHTmNaVV9icnFLZTFSVWJwS0xSVGhOLUE?oc=5",
-     "title": "A by-the-numbers look at California’s economy at the end of the Newsom era",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans",
-     "title": "Newsom says he’ll make decision on political future ‘in next few months’",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yTy1pQzU3OUVXaklUMmp4TnlCcXcwTzhacDBIY0JtOVF5X1RaVDJLTTlkekhNdkNaS0NmYmNhT1NXVlRLRlFXd3R0OElSWDd3TGt4TDljRU8tUzIyZGljcW5mZ19jVFhVTEx1OVVWOUtQRnZBY1hweE5oaU1xSTA?oc=5",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-21T13:00:00+00:00",
-     "scale": 3.0,
-     "permanence": 2.0,
-     "composite": 2.5
-    }
-   ],
-   "event_date": "2026-12-21T13:00:00+00:00"
-  },
-  {
    "id": "5356261501081743",
    "headline": "Emerging lawyers are paying an unfair price for Arkansas’s bar exam scandal",
    "consensus_summary": "The Arkansas Supreme Court has not dealt fairly with the lawyers — or perhaps non-lawyers — whose bar results have apparently been invalidated.",
@@ -24657,6 +24926,90 @@
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T13:00:00+00:00"
+  },
+  {
+   "id": "9eba692f478f2286",
+   "headline": "California Governor Gavin Newsom's policy record and future political intentions",
+   "consensus_summary": "As Governor Gavin Newsom approaches the end of his tenure, recent reporting has synthesized his administration's impact on California's climate and economic landscape while noting his public commitment to decide on his future political trajectory within the coming months.",
+   "summary_long": "Recent analyses of Governor Gavin Newsom's administration have focused on quantifying the tangible shifts in California's climate policy and economic performance during his time in office. These reports highlight specific metrics regarding energy transition, infrastructure, and state economic indicators to evaluate the long-term legacy of his governance. Simultaneously, Newsom has publicly addressed speculation regarding his potential candidacy for the 2028 Democratic presidential nomination, stating that he intends to finalize his decision on his political future in the near term. While the policy analysis focuses on the retrospective impact of his legislative and executive actions, the political commentary remains focused on his future ambitions.",
+   "simple_summary": "California Governor Gavin Newsom is finishing his time in office, and experts are looking back at how his policies changed the state's economy and environment. At the same time, Newsom said he will decide soon if he plans to run for president in 2028. He expects to make this choice in the next few months.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "CalMatters focuses on a retrospective analysis of policy outcomes, while The Hill focuses on the governor's future political intentions."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CalMatters",
+    "The Hill"
+   ],
+   "links": [
+    {
+     "source": "CalMatters",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yTy1pQzU3OUVXaklUMmp4TnlCcXcwTzhacDBIY0JtOVF5X1RaVDJLTTlkekhNdkNaS0NmYmNhT1NXVlRLRlFXd3R0OElSWDd3TGt4TDljRU8tUzIyZGljcW5mZ19jVFhVTEx1OVVWOUtQRnZBY1hweE5oaU1xSTA?oc=5",
+     "title": "By the numbers: A look back at Gavin Newsom’s climate legacy",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CalMatters",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSVBtNTdMRnRfUHlYX0lqNUdKTEVSbVFDc0d6MG1YWDR5b01xcGVoQm5sejE0aFhSZlN6Wm0zSExCdUg4SGJCRk4tOEZSaFQ2eXdJNDhubnlDMUVsbURjcF9MNzM4WFcwNTJQTmVFRWEzcENGbDZLNUdNVmdHNm1rUl9B?oc=5",
+     "title": "How California actually changed under Gavin Newsom’s policies — in 11 big numbers",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CalMatters",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGRjdCTmxzWFM2YkRmMlZHeS14bG5ja3BqVDdiUFRSMDNuX3JOdU5VYXVXUlBac3h4Uk0yZVR1R0x3X2dwNHFBT3lWMGJETUhhSFVPcUxEZldpeGZ1XzNHTmNaVV9icnFLZTFSVWJwS0xSVGhOLUE?oc=5",
+     "title": "A by-the-numbers look at California’s economy at the end of the Newsom era",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans",
+     "title": "Newsom says he’ll make decision on political future ‘in next few months’",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yTy1pQzU3OUVXaklUMmp4TnlCcXcwTzhacDBIY0JtOVF5X1RaVDJLTTlkekhNdkNaS0NmYmNhT1NXVlRLRlFXd3R0OElSWDd3TGt4TDljRU8tUzIyZGljcW5mZ19jVFhVTEx1OVVWOUtQRnZBY1hweE5oaU1xSTA?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T13:00:00+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
     }
    ],
    "event_date": "2026-12-21T13:00:00+00:00"
@@ -27683,13 +28036,13 @@
   {
    "id": "315e44d16c155619",
    "headline": "U.S. Department of Labor proposes new rules for association health plans",
-   "consensus_summary": "The U.S. Department of Labor has issued a proposed regulation aimed at clarifying the criteria for how groups of employers or self-employed individuals can form association health plans (AHPs) under the Employee Retirement Income Security Act (ERISA). This proposal seeks to expand the ability of small businesses and independent workers to pool their resources to purchase health insurance coverage, a move that revives previous administrative efforts to broaden access to these plans.",
-   "summary_long": "The Department of Labor has introduced a new proposed rule designed to redefine the standards for what constitutes a 'group or association of employers' under ERISA. By adjusting these criteria, the administration aims to make it easier for small businesses and self-employed individuals to join together to offer health insurance, potentially bypassing some of the regulatory requirements faced by individual small-group plans. This initiative represents a renewed attempt to expand the availability of AHPs, which have historically been a subject of debate regarding their regulatory oversight and the level of consumer protections they provide. Because this is currently a proposed regulation, it remains in the administrative review phase and has not yet been implemented as final policy.",
-   "simple_summary": "The U.S. government has suggested a new rule that would make it easier for small businesses and self-employed people to join together to buy health insurance. By pooling their resources, these groups could potentially offer different types of health plans. This is currently just a proposal and has not yet become an official law.",
+   "consensus_summary": "The U.S. Department of Labor has issued a proposed regulation aimed at clarifying the criteria for how groups of employers or self-employed individuals can form association health plans (AHPs) under the Employee Retirement Income Security Act (ERISA). This proposal seeks to expand the ability of small businesses and independent workers to pool their resources to purchase health insurance coverage, a move that revives previous administrative efforts to broaden access to these types of plans.",
+   "summary_long": "The Department of Labor has formally introduced a proposed rule designed to redefine the standards for what constitutes a 'group or association of employers' under ERISA. By adjusting these criteria, the administration intends to make it easier for small businesses and self-employed individuals to join together to offer health insurance, potentially bypassing some of the regulatory requirements faced by individual small-group plans. This initiative represents a renewed attempt to expand the AHP market, a policy area that has seen significant debate regarding the balance between increasing coverage options and maintaining consumer protections. Because this is currently a proposed regulation, it remains subject to public comment and administrative review before any changes to the existing legal framework are finalized.",
+   "simple_summary": "The U.S. government has suggested new rules that would make it easier for small businesses and self-employed people to join together to buy health insurance. By pooling their resources, these groups might be able to offer different types of health plans. This is currently just a proposal, meaning it is not yet a final law.",
    "sources_differ": [
     {
-     "type": "framing",
-     "text": "Outlets differ on whether to emphasize the technical regulatory clarification or the political context of reviving a controversial past policy."
+     "type": "interpretation",
+     "text": "Outlets differ on whether this proposal is a distinct new approach or a revival of previous, controversial administrative efforts."
     }
    ],
    "scale": 4.0,
@@ -30526,21 +30879,21 @@
   },
   {
    "id": "4e2bf589c9c8ee28",
-   "headline": "Researchers to test feldspar mineral in Pyrenean snow cannons to extend ski seasons",
-   "consensus_summary": "Scientists from the Institute of Materials Science of Barcelona are launching a field trial in the Spanish Pyrenees to test whether adding the mineral feldspar to snow cannons can improve artificial snow production in warmer weather. The trial, scheduled for January at the Vall de Núria ski resort, follows preliminary tests suggesting that minute amounts of feldspar induce rapid ice crystal formation, potentially raising the viable temperature for artificial snowmaking by one degree Celsius. Researchers plan to coat hundreds of meters of a ski run to evaluate the snow's durability, texture, and ecological impact on mountain soil.",
-   "summary_long": "A research team led by the Institute of Materials Science of Barcelona will conduct a field test in January at the Vall de Núria resort in the eastern Pyrenees, fitting snow cannons with feldspar-injection systems across several hundred meters of slopes. Feldspar promotes ice nucleation by organizing water molecules into crystalline lattices, an effect first observed in cloud-formation studies at the University of Leeds. Early trials at another Pyrenean resort indicated that trace quantities of the powder increased snow production by 27 percent and yielded lighter, more natural snow. While low-altitude ski areas across Europe increasingly rely on artificial snow as global warming shrinks natural snowpack, snowmaking machines require low temperatures and humidity to function. If successful, the technique could allow marginal resorts to operate at temperatures roughly one degree Celsius higher, though environmental researchers caution that artificial snow cannot avert the long-term decline of low-altitude winter tourism and that ecological tests on local soil remain ongoing.",
-   "simple_summary": "Scientists in Spain are testing whether adding a common mineral called feldspar to snow machines can make snow at slightly warmer temperatures. They will spray the mixture on a ski slope this winter to see how well it works and how long it lasts. While this might help ski hills stay open a little longer as the climate warms, it will not stop winter snow from disappearing over time.",
+   "headline": "Researchers Test Mineral Additive to Boost Artificial Snowmaking in Pyrenees Trial",
+   "consensus_summary": "Scientists from the Institute of Materials Science of Barcelona are starting a field trial at the Vall de Núria ski resort in the Pyrenees to test whether adding small amounts of the mineral feldspar can improve artificial snow production. Feldspar acts as a nucleating agent, promoting ice crystal formation at slightly higher temperatures than standard snow cannons require. Preliminary tests indicate the mineral could boost snow yield by 27 percent and potentially extend snowmaking feasibility by one degree Celsius, offering lower-altitude European resorts a way to cope with shrinking winter seasons.",
+   "summary_long": "Researchers are conducting a winter field trial at the Vall de Núria ski resort in the eastern Pyrenees to evaluate whether injecting microscopic particles of feldspar into snow cannons can slow the decline of winter sports infrastructure. Mountain regions in the Alps and Pyrenees are warming at roughly double the global average rate, shortening natural snow seasons and forcing resorts to rely heavily on artificial snow. Because snow cannons require sub-freezing temperatures and low humidity, warming trends are reducing the windows of time in which artificial snow can be produced. The field trial builds on findings that feldspar's molecular structure induces water droplets to freeze more rapidly upon collision. While early trials showed efficiency gains, researchers are also monitoring potential environmental impacts on mountain soil. Industry analysts caution that while mineral-assisted snowmaking may extend the viability of mid-altitude ski resorts by a few decades, it remains a temporary adaptation rather than a permanent solution to climate warming.",
+   "simple_summary": "Scientists are testing a common mineral called feldspar to help ski resorts make artificial snow at higher temperatures. A field trial at a Spanish ski resort aims to see if the mineral makes snowmaking easier as winters become warmer. Experts warn that while this could help resorts stay open longer, it is only a temporary fix for climate change.",
    "sources_differ": null,
-   "scale": 1.5,
+   "scale": 2.5,
    "permanence": 2.5,
-   "composite": 2.0,
+   "composite": 2.5,
    "pre_score": 4.5,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Science & Medicine",
-    "Climate & Energy"
+    "Climate & Energy",
+    "Science & Medicine"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -30561,12 +30914,12 @@
    "early_developing": false,
    "sources": [
     "The Guardian",
-    "The Guardian Climate Crisis",
+    "The Guardian Environment",
     "krem.com"
    ],
    "links": [
     {
-     "source": "The Guardian Climate Crisis",
+     "source": "The Guardian Environment",
      "url": "https://www.theguardian.com/world/2026/dec/21/how-common-mineral-could-save-europe-ski-resorts-climate-crisis",
      "title": "How a common mineral could help Europe’s ski resorts hold off climate crisis",
      "tier": 2,
@@ -30592,9 +30945,9 @@
    "score_history": [
     {
      "at": "2026-12-21T20:00:00+00:00",
-     "scale": 1.5,
+     "scale": 2.5,
      "permanence": 2.5,
-     "composite": 2.0
+     "composite": 2.5
     }
    ],
    "event_date": "2026-12-21T20:00:00+00:00"
@@ -31473,6 +31826,85 @@
     }
    ],
    "event_date": "2026-12-21T20:55:00+00:00"
+  },
+  {
+   "id": "fb35e07fe8fac58c",
+   "headline": "Google updates smart home ecosystem with Gemini-powered features and performance fixes",
+   "consensus_summary": "Google has released a series of updates for its Home ecosystem, integrating new Gemini AI capabilities and addressing technical performance issues. The update introduces a 'concise' response mode for voice assistants, expands the 'Ask Home' feature to handle general knowledge queries, and allows users to create smart home automations through natural language prompts. Additionally, the release includes stability improvements for security camera livestreams, video playback, and music service integrations.",
+   "summary_long": "Google has released a series of updates for its Home ecosystem, integrating new Gemini AI capabilities and addressing technical performance issues. The update introduces a 'concise' response mode for voice assistants, expands the 'Ask Home' feature to handle general knowledge queries, and allows users to create smart home automations through natural language prompts. Additionally, the release includes stability improvements for security camera livestreams, video playback, and music service integrations. These changes represent a continued effort by Google to transition its smart home hardware toward its generative AI models, moving away from older, rigid command structures. While the update includes seasonal features like a temporary 'Chat with Santa' mode, the core of the release focuses on reducing latency in device controls and improving the reliability of third-party music and video streaming services. The update is currently rolling out to users in the United States.",
+   "simple_summary": "Google updated its smart home system to make it easier to use. You can now talk to the app to create new settings or ask it general questions. The update also fixes bugs to make cameras and music players work more reliably.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.6,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Android Authority",
+    "Engadget",
+    "ZDNet"
+   ],
+   "links": [
+    {
+     "source": "ZDNet",
+     "url": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update",
+     "title": "I tried Google Home’s big December update – now Santa is a command away",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Engadget",
+     "url": "https://www.engadget.com/2354889/google-home-christmas-update-what-is-different",
+     "title": "Google Home received an update in time for Christmas: Here's what's different",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/gemini-for-home-update-3748908",
+     "title": "Ask Home now lets you talk to the Google Home app like it’s one of your smart devices",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/google-home-update-conversational-automation-setup-3748917",
+     "title": "Google Home now lets you create and refine automations by just describing what you want them to do",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T21:06:26+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T21:06:26+00:00"
   },
   {
    "id": "d536a0f0a3376f98",
@@ -34636,6 +35068,92 @@
     }
    ],
    "event_date": "2026-12-21T23:15:00+00:00"
+  },
+  {
+   "id": "2fb8add87f017a94",
+   "headline": "Market analyst Jim Cramer attributes recent stock market rebound to technical and fundamental factors",
+   "consensus_summary": "Television host Jim Cramer has identified a combination of oversold technical conditions and specific corporate developments as the primary drivers behind the recent four-day rally in major U.S. stock indices. He cited positive earnings reports from Oracle, the resolution of cybersecurity issues at Principal Financial, and renewed investor confidence in AI-focused companies like Anthropic and Nvidia as key catalysts that helped reverse recent bearish market sentiment.",
+   "summary_long": "Television host Jim Cramer has identified a combination of oversold technical conditions and specific corporate developments as the primary drivers behind the recent four-day rally in major U.S. stock indices. He cited positive earnings reports from Oracle, the resolution of cybersecurity issues at Principal Financial, and renewed investor confidence in AI-focused companies like Anthropic and Nvidia as key catalysts that helped reverse recent bearish market sentiment. Cramer specifically pointed to the S&P Short Range Oscillator reaching extreme oversold levels as a technical indicator that historically precedes market rallies. Furthermore, he highlighted that Oracle's strong earnings alleviated concerns regarding the profitability of AI infrastructure, while regulatory signals and capital-raising efforts by Anthropic bolstered confidence in the broader artificial intelligence sector. These factors collectively countered the negative narratives that had previously pressured the S&P 500, Nasdaq, and Dow Jones Industrial Average.",
+   "simple_summary": "A financial commentator named Jim Cramer says the stock market is rising again because investors feel more confident. He points to good news from big technology companies and the end of recent technical problems at a financial firm as reasons for the change. These events helped turn around a period where many people were worried about the market's future.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 5.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 5,
+   "news_source_count": 2,
+   "news_lineage_count": 5,
+   "analysis_sources": [],
+   "item_count": 5,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CNBC",
+    "CNBC Top News"
+   ],
+   "links": [
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+     "title": "Cramer's lightning round: Buy IBM",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+     "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+     "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+     "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUDZ1M0s1OFVHWDRYVXZWLWEyS2ppTlNDczFkTDZBVTRJeUVFZGJsbUVlSlZpbkIwenF2c21xM0MxSDZiX196REMtb0loSzN0WW1PbkJIbkM1ck5RVmJ1Z3lOQlhUYXBXclZpdllqSUFmZ25Lczg4SEhkLXh1bkJiT092SzcxbEtjZUNiaFZpVmRjU18xRkxfNGVaR25ZQ1NJQnA0UENvTEVURWYyRHdmZ2hRTkhHVk9aNTgyWUc4b1R6elJfZl9xR2h2Q21QVVIwbjVzN3Jn?oc=5",
+     "title": "Tuesday, December 22, 2026: Jim Cramer explains why this semiconductor giant is a buy",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T23:25:01+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T23:25:01+00:00"
   },
   {
    "id": "1928866fa7c3551d",
@@ -41691,6 +42209,86 @@
    "event_date": "2026-12-22T12:26:39+00:00"
   },
   {
+   "id": "4b8b6cdea6b7bd93",
+   "headline": "Federal Reserve revises inflation outlook amid persistent economic volatility",
+   "consensus_summary": "Federal Reserve officials have issued updated projections anticipating inflation will moderate to 2.4 percent by 2027, a target that mirrors previous forecasts for 2026 that were ultimately missed due to geopolitical conflict and rapid technological expansion. Despite these cooling expectations, financial analysts suggest that the central bank may still consider further interest rate hikes to address current inflationary pressures.",
+   "summary_long": "The Federal Reserve has released new economic projections forecasting that inflation will decline to 2.4 percent by 2027. This outlook is notable because it repeats the same target the central bank previously set for 2026, a year in which actual inflation reached approximately 3.7 percent. The discrepancy between the prior forecast and the realized outcome was driven by the economic fallout from the war with Iran and the unexpected surge in productivity and investment associated with the AI boom. While the Fed's current outlook suggests a path toward stabilization, market observers remain cautious, with some outlets reporting that the persistence of current price levels may necessitate additional interest rate increases in the near term to bring the economy back into alignment with the Fed's long-term goals.",
+   "simple_summary": "The Federal Reserve thinks inflation will go down to 2.4 percent by 2027. They had hoped for this result in 2026, but unexpected events like war and new technology kept prices high. Because prices are still rising, the bank might decide to raise interest rates again soon.",
+   "sources_differ": [
+    {
+     "type": "forecast",
+     "text": "While the Fed focuses on a cooling trend, some financial reporting emphasizes the continued likelihood of near-term interest rate hikes."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Central Banks",
+    "Inflation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Barron's",
+    "The Washington Post",
+    "Washington Post Business"
+   ],
+   "links": [
+    {
+     "source": "Washington Post Business",
+     "url": "https://www.washingtonpost.com/business/2026/12/22/fed-2027-inflation-forecast-will-24-percent-projection-hold",
+     "title": "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Washington Post",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmF2eDFhWjFzdHN3VkxpNzVxNVl1MHpaZ3FZMkFfZ2hiaTBRZGotUm1rSmV4Q3ozQnpBV19EOUp4aXNZSk9rdlB3Q24ycm5mZnFTYlJMMjNlSEhLcU50WFpTOFlmd3owMENZNkJwLWFydXNnZjFfR3ZaTDlENlRTaGsyMTY0RDUwZ3VrR2xSb0dpSjNtV1I1UDFDOHZoRzZoYnZzalJuOG9hUzRoNTlCOA?oc=5",
+     "title": "The Fed expects inflation to cool in 2027. But it was wrong about 2026.",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5",
+     "title": "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.washingtonpost.com/business/2026/12/22/fed-2027-inflation-forecast-will-24-percent-projection-hold",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-22T13:00:00+00:00",
+     "scale": 5.0,
+     "permanence": 3.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-22T13:00:00+00:00"
+  },
+  {
    "id": "67f3526094a87b03",
    "headline": "Saxony-Anhalt government initiates termination of public broadcasting treaties",
    "consensus_summary": "The state government of Saxony-Anhalt, led by Minister-President Ulrich Siegmund, has formally initiated the process to terminate the state's participation in Germany's public broadcasting media treaties. Following a parliamentary vote supported by the AfD and BSW, Siegmund signed an initial administrative order and announced that a required approval bill will be submitted to the state parliament in January to ensure legal certainty before the final cancellation is executed.",
@@ -42555,6 +43153,83 @@
    "event_date": "2026-12-22T14:50:25+00:00"
   },
   {
+   "id": "f87264c74e1997c5",
+   "headline": "Disney expands access to Avengers: Doomsday post-credits scene following viewer backlash",
+   "consensus_summary": "Disney has reversed its decision to restrict the post-credits scene of the film 'Avengers: Doomsday' exclusively to premium 'Infinity Vision' cinema screens. Following widespread viewer dissatisfaction and reports of refund requests from audiences who saw the film in standard 2D formats, the studio instructed exhibitors to make the additional footage available across all screening formats.",
+   "summary_long": "Disney has updated its distribution strategy for 'Avengers: Doomsday' to include the film's post-credits scene in all cinema formats, ending a brief period of exclusivity for its premium 'Infinity Vision' screens. The decision follows significant public backlash from viewers who felt misled after discovering the additional content was withheld from standard 2D screenings during the film's opening weekend. Reports indicate that some theater operators faced customer complaints and demands for ticket refunds as a result of the restriction. Disney has now provided the necessary digital keys to exhibitors to ensure the scene is shown universally. While 'Doomsday' performed well at the box office, the controversy highlights the friction between studio efforts to drive traffic to premium large-format screens and audience expectations for complete cinematic experiences.",
+   "simple_summary": "Disney decided to show a special extra scene at the end of their new movie in all theaters. At first, they only showed it in expensive, high-quality screening rooms. Many fans were upset that they missed the scene, so the company changed its plan to include everyone.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the studio's response to fan outrage, while others focus on the logistical shift in how the digital content is being distributed to theaters."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "El Comercio (Perú)",
+    "El Universal",
+    "Ámbito"
+   ],
+   "links": [
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/espectaculos/la-escena-postcreditos-avengers-doomsday-ahora-se-podra-ver-todas-las-pantallas-cine-n6358581",
+     "title": "La escena postcréditos de \"Avengers: Doomsday\" ahora se podrá ver en todas las pantallas de cine",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/luces/cine/avengers-doomsday-escena-poscreditos-se-vera-en-todas-las-proyecciones-tras-criticas-de-los-fans-ultimas-noticia",
+     "title": "“Avengers: Doomsday”: escena poscréditos se verá en todas las proyecciones tras críticas de los fans",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Universal",
+     "url": "https://www.eluniversal.com.mx/tendencias/ya-viste-avengers-doomsday-sin-postcreditos-a-partir-de-hoy-todas-las-salas-de-cinepolis-la-proyectaran",
+     "title": "¿Ya viste Avengers: Doomsday sin postcréditos?; a partir de hoy todas las salas de Cinépolis la proyectarán",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ambito.com/espectaculos/la-escena-postcreditos-avengers-doomsday-ahora-se-podra-ver-todas-las-pantallas-cine-n6358581",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-22T15:02:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-22T15:02:00+00:00"
+  },
+  {
    "id": "f1cec07e0b866726",
    "headline": "Final supermoon of 2026 to occur on December 23",
    "consensus_summary": "The final full moon of 2026, classified as a supermoon due to its proximity to Earth at perigee, will reach its peak illumination on the night of December 23, 2026. This astronomical event, occurring at a distance of approximately 356,740 kilometers, will be the largest and brightest full moon of the year, remaining visible to the naked eye through the Christmas holiday period.",
@@ -43069,6 +43744,157 @@
    "event_date": "2026-12-22T15:26:41+00:00"
   },
   {
+   "id": "a7761f39200605f1",
+   "headline": "Billionaire Len Blavatnik acquires major voting stake in media firm Versant",
+   "consensus_summary": "Billionaire investor Len Blavatnik, through his firm AI Media Investments, has reached an agreement to purchase the stake held by Comcast chairman Brian Roberts in Versant, a media company that operates networks including CNBC and MSNBC. The transaction grants Blavatnik control over one-third of the voting power in the $5 billion cable business, which was previously spun off from Comcast.",
+   "summary_long": "Billionaire investor Len Blavatnik has agreed to acquire the stake held by Comcast chairman Brian Roberts in Versant, a media company that manages cable networks such as CNBC and MSNBC. The deal, executed through Blavatnik’s AI Media Investments, provides the investor with 33.3% of the voting power in the $5 billion entity. Versant was established as an independent company following a spin-off from Comcast. This acquisition marks a significant shift in the ownership structure of a major media player, as Blavatnik continues to expand his influence in the sports and media sectors. While the financial terms of the transaction were not fully disclosed, the transfer of voting control represents a notable consolidation of power within the cable television industry.",
+   "simple_summary": "Investor Len Blavatnik is buying a large share of a media company called Versant from Comcast executive Brian Roberts. This company owns TV channels like CNBC and MSNBC. The deal gives Blavatnik a major say in how the company is run.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets differ on whether to emphasize the transaction as a shift in media power or as a specific move by the Comcast chairman to divest his personal stake."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 5.0,
+   "composite": 3.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CNBC Top News",
+    "FT Companies",
+    "NYT Business"
+   ],
+   "links": [
+    {
+     "source": "FT Companies",
+     "url": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc?syn-25a6b1a6=1",
+     "title": "Leonard Blavatnik buys Comcast chief’s stake in CNBC owner Versant",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "NYT Business",
+     "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+     "title": "Brian Roberts Is Selling His Stake in Owner of CNBC and MS NOW",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "CNBC Top News",
+     "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+     "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ft.com/content/45c392a7-ef15-435b-a452-db8ef099d3dc?syn-25a6b1a6=1",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-22T16:07:23+00:00",
+     "scale": 2.0,
+     "permanence": 5.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-22T16:07:23+00:00"
+  },
+  {
+   "id": "9e2a888cf8643300",
+   "headline": "Anthropic engineer claims software development is nearing a productivity singularity",
+   "consensus_summary": "Boris Cherny, the creator of Claude Code at Anthropic, stated in a personal blog post that software development is reaching a point where building software becomes faster than planning it. Cherny described this dynamic as a software singularity, arguing that artificial intelligence agents are dramatically reducing technical friction. According to Cherny, software planning cycles at Anthropic have shortened significantly as high-level product design and goal definition increasingly replace traditional coding tasks.",
+   "summary_long": "In a personal blog post, Anthropic engineer Boris Cherny argued that the software industry is entering a software singularity, defined as the moment when artificial intelligence can turn concepts into functioning code faster than teams can decide on their next steps. Cherny clarified that this does not require broad artificial general intelligence, but rather models capable of translating clear natural-language instructions into code. He noted that project roadmaps at his team at Anthropic have compressed from months to weeks as execution is handed off to AI tools, shifting human engineering effort primarily toward defining product problems and verifying assumptions. While acknowledging that massive infrastructure migrations still require substantial manual oversight, Cherny suggested that natural language is becoming the primary programming medium.",
+   "simple_summary": "An engineer who builds AI tools says making computer programs is getting much faster. He believes people will soon spend more time thinking of ideas than writing the actual computer code. Computer models are now doing much of the typing and building work.",
+   "sources_differ": null,
+   "scale": 3.5,
+   "permanence": 2.5,
+   "composite": 3.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Business Insider",
+    "SiliconANGLE",
+    "The New Stack"
+   ],
+   "links": [
+    {
+     "source": "Business Insider",
+     "url": "https://www.businessinsider.com/software-singularity-boris-cherny-anthropic-2026-12",
+     "title": "Claude Code creator says we’re entering 'the software singularity'",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The New Stack",
+     "url": "https://thenewstack.io/claude-code-antigravity-codex-open-source",
+     "title": "Claude Code broke out last Christmas. Here are 7 other coding agents to try going into 2027",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity",
+     "title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.businessinsider.com/software-singularity-boris-cherny-anthropic-2026-12",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-22T16:46:31+00:00",
+     "scale": 3.5,
+     "permanence": 2.5,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-22T16:46:31+00:00"
+  },
+  {
    "id": "a34fb3923df6a0ce",
    "headline": "U.S. Congress passes legislation banning prediction markets from hosting wagers on violent events",
    "consensus_summary": "The United States Congress has passed a bipartisan bill that prohibits federally regulated prediction markets from offering contracts related to war, military operations, terrorist attacks, assassinations, or the death of individuals. The legislation, which received unanimous support in the Senate, now awaits the signature of President Donald Trump to become law.",
@@ -43546,6 +44372,86 @@
    "event_date": "2026-12-22T17:12:23+00:00"
   },
   {
+   "id": "c6b45a2b3e078439",
+   "headline": "Metalworkers in Argentina and minimum wage earners in New Jersey receive scheduled pay adjustments",
+   "consensus_summary": "Workers in Argentina's metalworking sector and minimum wage earners in New Jersey are set to receive scheduled pay increases beginning in January 2027, following previously established labor agreements and legislative mandates.",
+   "summary_long": "In Argentina, the metalworkers' union (UOM) and industry representatives have finalized a schedule for January 2027 that includes a 2% increase in base salaries and a non-remunerative bonus of 40,000 pesos. This adjustment is part of a broader, staggered agreement that extends through April 2027, incorporating periodic reviews to account for inflation. Simultaneously, in the United States, the state of New Jersey is implementing a scheduled increase to its minimum wage effective January 1, 2027. These updates represent the continuation of existing economic policies and labor contracts rather than new legislative or industrial shifts, reflecting the ongoing management of wage floors and compensation structures in their respective regions.",
+   "simple_summary": "Workers in Argentina's metal industry and minimum wage earners in New Jersey will see their pay go up in January 2027. These raises were already planned as part of existing agreements and laws. The changes help adjust earnings to match current economic conditions.",
+   "sources_differ": [
+    {
+     "type": "fact",
+     "text": "The reports cover two distinct, unrelated geographic regions and labor sectors, with no shared subject matter beyond the timing of the wage adjustments."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [
+    "Latin America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "El Comercio (Perú)",
+    "Gestión",
+    "Ámbito"
+   ],
+   "links": [
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/economia/salarios-y-paritarias-metalurgicos-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6358673",
+     "title": "Salarios y paritarias de metalúrgicos: cuánto cobrarán en enero de 2027 tras el nuevo aumento",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Comercio (Perú)",
+     "url": "https://elcomercio.pe/mag/usa/local-us/subira-desde-el-1-de-enero-cual-sera-el-salario-minimo-en-nueva-jersey-en-2027-nj-estados-unidos-nnda-nnlt-noticia",
+     "title": "Subirá desde el 1 de enero: cuál será el salario mínimo en Nueva Jersey en 2027",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Gestión",
+     "url": "https://gestion.pe/mix/usa/nueva-jersey-aumentara-el-salario-minimo-en-2027-cuanto-cobraran-los-trabajadores-desde-enero-1-de-enero-nj-estados-unidos-nnda-nnlt-noticia",
+     "title": "Nueva Jersey aumentará el salario mínimo en 2027: ¿cuánto cobrarán los trabajadores desde enero 1 de enero?",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ambito.com/economia/salarios-y-paritarias-metalurgicos-cuanto-cobraran-enero-2027-el-nuevo-aumento-n6358673",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-22T17:13:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-22T17:13:00+00:00"
+  },
+  {
    "id": "74c44634d6a6f801",
    "headline": "Landslide in Southern Peru Kills at Least 23 People",
    "consensus_summary": "A large mudslide struck the Interoceanic Highway in the Puno region of southern Peru, burying several vehicles, including two passenger buses, and leaving at least 23 people dead and over 100 injured. The disaster occurred amid heavy rainfall driven by the El Niño weather phenomenon, marking the second major fatal landslide in the country within a week.",
@@ -43657,6 +44563,81 @@
     }
    ],
    "event_date": "2026-12-22T18:26:43+00:00"
+  },
+  {
+   "id": "dea7a4e25410f7d4",
+   "headline": "Rising interest rates constrain residential construction in Iowa",
+   "consensus_summary": "Increased inflation and the resulting rise in interest rates have significantly slowed residential construction activity across Iowa. Higher borrowing costs have made it more difficult for developers to finance new projects and for potential homebuyers to secure affordable mortgages, leading to a cooling effect on the state's housing market.",
+   "summary_long": "Rising inflation and the subsequent increase in interest rates have created a challenging environment for the residential construction sector in Iowa. Developers are facing higher costs for capital, which has forced a reduction in new housing starts and slowed the pace of development across the state. Simultaneously, the increased cost of borrowing has reduced the purchasing power of prospective homebuyers, further dampening demand for new construction. This trend reflects broader macroeconomic pressures where central bank policies aimed at curbing inflation have directly impacted the affordability and feasibility of real estate development at the local level.",
+   "simple_summary": "Higher interest rates are making it more expensive for people to borrow money to build or buy houses in Iowa. Because of this, fewer new homes are being built across the state. This change is making it harder for families to find affordable housing.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 1.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 1,
+   "news_source_count": 3,
+   "news_lineage_count": 1,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Housing",
+    "Inflation"
+   ],
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "Radio Iowa",
+    "Sioux County Radio",
+    "Storm Lake Radio"
+   ],
+   "links": [
+    {
+     "source": "Radio Iowa",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXFtd3VQRjRiTE9ubzgwVWxsUE5FdmFDVy1XLWhTTnBYSlZqeTE5UHBJZUhabW9nbnFyU2duaWlCWUNkNnhTSW9icURTSDZNUW1rQ0JLRG92SEh6aWFoQS1ydG13LXA3WnhQaVYzci1DVTN6cGRLQ1ZYVXlSZGZXSFRPcmhXYXhRajZLRnJDT1hKeGRZ?oc=5",
+     "title": "Rising inflation rates impact Iowa home construction",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Storm Lake Radio",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZFZmemNzNzNQaWxXVC0wQkFSVW9uOHV1Z3FZTUNtVnVXakRWcWV3dllUWUROUm9RTjg0ZjM4UG04TEJLbmprOEdpVG94eW9Eb1pQZEV0dERYUENHTnRqUmpOM2lNamcxTXF4Sk9EdTdHdllHTkJkNEFkV3BNcXJSQW5jVGFScktHTGtVeFhLd3dXYkZMUWc?oc=5",
+     "title": "Rising inflation rates impact Iowa home construction",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Sioux County Radio",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOEpVNHJKRHQxZmRiZXRzN2E0VjhwRzdidDBQbnF4czVvNndlX29HMkFHM3FkaExCLXZJbTBrYzhSMzlBalc2WndFby1OdG16dWxPbnBvMVVVN0wzaW1wNEI0dnNmUWMxc1NWUFFYVWszN1NkRHhBXzVLMjl5VnF2YzNsaXJBZlRjbGtpc0o2Q1lJa0hJOTJDeQ?oc=5",
+     "title": "Rising inflation rates impact Iowa home construction",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXFtd3VQRjRiTE9ubzgwVWxsUE5FdmFDVy1XLWhTTnBYSlZqeTE5UHBJZUhabW9nbnFyU2duaWlCWUNkNnhTSW9icURTSDZNUW1rQ0JLRG92SEh6aWFoQS1ydG13LXA3WnhQaVYzci1DVTN6cGRLQ1ZYVXlSZGZXSFRPcmhXYXhRajZLRnJDT1hKeGRZ?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-22T19:04:15+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-22T19:04:15+00:00"
   },
   {
    "id": "2f33dceb5d27387e",
@@ -44060,12 +45041,13 @@
   "2026-12-22T14:05:00.963039+00:00",
   "2026-12-22T14:55:29.814477+00:00",
   "2026-12-22T20:16:13.605505+00:00",
-  "2026-12-22T23:10:04.493460+00:00"
+  "2026-12-22T23:10:04.493460+00:00",
+  "2026-12-23T01:14:41.164116+00:00"
  ],
  "funnel": {
-  "items_read": 126195,
-  "events_scored": 346,
-  "above_bar": 26,
+  "items_read": 151444,
+  "events_scored": 358,
+  "above_bar": 27,
   "bar": 5.5
  }
 }
