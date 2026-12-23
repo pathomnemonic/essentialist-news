@@ -1,22 +1,27 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "United States Imposes Section 232 Tariffs and Price Floors on Solar Imports",
- "consensus_summary": "The United States has enacted Section 232 trade protections targeting solar imports, introducing minimum price floors on imported polysilicon and key precursor materials alongside an additional 15% tariff on most solar equipment. The measures mark a major shift in trade policy for the U.S. solar sector, aimed at protecting and stimulating domestic clean energy manufacturing by raising costs on foreign-made components.",
- "summary_long": "New trade protections under Section 232 have taken effect in the United States, introducing mandatory price floors for imported solar components\u2014including polysilicon, wafers, and cells\u2014plus an additional 15% tariff on most foreign solar hardware. Designed to shield emerging domestic manufacturers from cheaper foreign imports, the rules alter the financial calculations for U.S. solar project developers and manufacturers dependent on international supply chains. While supporters argue the move is essential for establishing an independent national solar manufacturing base, industry analysts caution that higher procurement costs and potential material bottlenecks could temporarily hinder the pace of U.S. utility-scale solar installations.",
- "simple_summary": "The U.S. government has started charging new taxes and setting minimum prices on imported solar panels and raw materials. This policy aims to encourage companies to build solar parts inside the United States, though it will make buying foreign equipment more expensive.",
- "sources_differ": null,
+ "headline": "United States Imposes New Section 232 Tariffs and Price Floors on Imported Solar Equipment",
+ "consensus_summary": "New federal trade protections under Section 232 have officially taken effect in the United States, establishing mandatory price floors on imported solar equipment\u2014including polysilicon, wafers, cells, and finished modules\u2014alongside an additional 15% duty in most cases. Designed to bolster domestic solar manufacturing by curbing cheap foreign imports, the trade regime raises the baseline costs for solar projects across the country. While domestic producers welcome the market protection, project developers face immediate cost increases and supply-chain adjustments.",
+ "summary_long": "A new trade regime under Section 232 has gone into effect in the United States, marking a significant shift in national renewable energy trade policy. For the first time, federal rules enforce baseline price floors on imported polysilicon and its refined derivatives, coupled with an added 15% tariff on most foreign-made solar components. The policy aims to spur domestic solar manufacturing capacity and reduce reliance on overseas supply chains, particularly from Asia. However, because U.S. domestic manufacturing capacity for precursor materials like wafers and ingots remains limited, project developers anticipate higher capital expenditures and potential delays for utility-scale installations in the near term.",
+ "simple_summary": "The U.S. government has started charging new tariffs and minimum prices on solar equipment brought in from foreign countries. The policy aims to help American factories build more solar parts at home. In the short term, buying solar equipment will cost more for U.S. energy projects.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Canary Media focuses primarily on the financial pressure higher import costs place on U.S. solar developers, whereas PV Tech emphasizes the policy's long-term incentives for building out domestic manufacturing infrastructure."
+  }
+ ],
  "scale": 5.5,
  "permanence": 5.0,
  "composite": 5.2,
  "pre_score": 4.6,
  "score_flags": [
-  "intent_cap"
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Climate & Energy",
-  "Policy & Law"
+  "Macroeconomics",
+  "Climate & Energy"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -33,7 +38,8 @@
   "North America"
  ],
  "subtopics": [
-  "Renewables"
+  "Renewables",
+  "Trade"
  ],
  "single_source": false,
  "early_developing": false,
@@ -76,6 +82,12 @@
  "score_history": [
   {
    "at": "2026-12-02T10:37:54+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
+  },
+  {
+   "at": "2026-12-23T23:34:33.171082+00:00",
    "scale": 5.5,
    "permanence": 5.0,
    "composite": 5.2

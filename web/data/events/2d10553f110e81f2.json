@@ -1,15 +1,17 @@
 {
  "id": "2d10553f110e81f2",
- "headline": "OpenAI Releases GPT-6.2 Cyber for Automated Vulnerability Research and Binary Patching",
- "consensus_summary": "OpenAI has released GPT-6.2 Cyber, a specialized cybersecurity model designed to discover zero-day vulnerabilities, construct exploit chains, and generate patches for software binaries without requiring access to source code. Evaluated across several specialized benchmarks, the model demonstrated high success rates in executing autonomous penetration testing tasks and bypasses standard production security mitigations with minimal human intervention.",
- "summary_long": "OpenAI has released GPT-6.2 Cyber, a specialized cybersecurity model designed to discover zero-day vulnerabilities, construct exploit chains, and generate patches for software binaries without requiring access to source code. Evaluated across several specialized benchmarks, the model demonstrated high success rates in executing autonomous penetration testing tasks and bypasses standard production security mitigations with minimal human intervention. The release includes deployment to select customers through platforms like Amazon Bedrock alongside broader access tiers for general-purpose companion models. The capability represents a significant technical step in autonomous software analysis, combining offensive exploit generation and defensive patching within a single system.",
- "simple_summary": "A company named OpenAI made a new artificial intelligence tool that can find hidden security problems in computer programs. This tool can also write fixes for those problems all by itself, even when it does not have the original computer code.",
+ "headline": "OpenAI Releases GPT-6.2 Cyber for Automated Vulnerability Research and Patching",
+ "consensus_summary": "OpenAI has released GPT-6.2 Cyber, a specialized cybersecurity model designed for autonomous vulnerability research, exploit development, and binary patching without requiring source code access. In company evaluations, the model demonstrated the ability to chain multiple vulnerabilities across kernels and userspace to achieve root access, outperforming previous versions and general-purpose models on specialized cybersecurity benchmarks.",
+ "summary_long": "OpenAI has officially released GPT-6.2 Cyber, a new AI model engineered specifically for offensive and defensive cybersecurity tasks, including the discovery of zero-day vulnerabilities, binary reverse engineering, and automated patching. According to the company, the model can operate with minimal human guidance, generating working exploit chains and testing its own fixes against compiled software and firmware. The release includes restricted access tiers for verified defenders and researchers through platforms like Amazon Bedrock. This development marks a significant shift in the automated capabilities of security-focused AI systems, raising both defensive possibilities for scanning proprietary binaries and security concerns regarding the automation of advanced cyber exploits.",
+ "simple_summary": "OpenAI has built a new computer model called GPT-6.2 Cyber that can automatically find security flaws in software and fix them. The system can work on compiled computer programs even without seeing the original source code. It is designed to help security experts find and patch dangerous bugs faster.",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 6.0,
- "composite": 5.5,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 5.3,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -80,8 +82,14 @@
   {
    "at": "2026-12-21T00:00:00+00:00",
    "scale": 5.0,
-   "permanence": 6.0,
-   "composite": 5.5
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-23T23:34:33.171082+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-21T00:00:00+00:00"

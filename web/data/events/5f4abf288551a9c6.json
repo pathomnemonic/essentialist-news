@@ -14,19 +14,21 @@
  "permanence": 2.0,
  "composite": 3.5,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_3_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics"
  ],
- "source_count": 16,
- "outlet_count": 16,
+ "source_count": 26,
+ "outlet_count": 26,
  "lineage_count": 18,
  "news_source_count": 16,
  "news_lineage_count": 18,
  "analysis_sources": [],
- "item_count": 18,
+ "item_count": 42,
  "languages": [
   "en"
  ],
@@ -44,11 +46,19 @@
   "ABC News Australia",
   "BBC World",
   "Cyprus Mail",
+  "Der Spiegel",
+  "Der Standard",
   "Deutsche Welle",
+  "Die Welt",
+  "Die Zeit",
   "EUobserver",
+  "Euronews",
   "Financial Times",
   "France 24",
+  "Frankfurter Allgemeine",
+  "Handelsblatt",
   "Modern Diplomacy",
+  "NDTV News",
   "NYT World",
   "RT\u00c9 News",
   "Radio Free Europe/Radio Liberty",
@@ -56,6 +66,8 @@
   "Taipei Times",
   "The Guardian World",
   "The Hindu (International)",
+  "Ukrainska Pravda (English)",
+  "Ukrinform",
   "Washington Post World"
  ],
  "links": [
@@ -70,6 +82,76 @@
    "source": "RT\u00c9 News",
    "url": "https://www.rte.ie/news/ukraine/2026/1223/1603864-ukraine-russia-world",
    "title": "Russian attacks kill 19 in Ukraine before Christmas truce",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198301-russian-drone-attacks-on-dnipro-and-surrounding-region-kill-one-and-injure-several-including-a-child.html",
+   "title": "Russian drone attacks on Dnipro and surrounding region kill one and injure several, including child",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198266-russian-attack-on-zaporizhzhia-apartment-block-injures-three-people.html",
+   "title": "Russian attack on Zaporizhzhia apartment block injures three people",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198396-russian-attacks-on-zaporizhzhia-injure-13-including-three-children.html",
+   "title": "Russian attacks on Zaporizhzhia injure 13, including three children",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198359-two-injured-in-fresh-drone-attack-on-zaporizhzhia.html",
+   "title": "Two injured in fresh drone attack on Zaporizhzhia",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198259-russian-mass-attack-on-kyiv-kills-five-people-in-podilskyi-district.html",
+   "title": "Russian mass attack on Kyiv kills five people in Podilskyi district",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198329-russian-mass-attack-on-kyiv-kills-eight-and-injures-more-than-35.html",
+   "title": "Russian mass attack on Kyiv kills eight and injures more than 35",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198268-injuries-from-russian-attack-on-kyiv-region-rise-to-three.html",
+   "title": "Injuries from Russian attack on Kyiv region rise to three",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198143-11-injured-in-russian-attack-on-kyiv-including-a-child.html",
+   "title": "14 Injured in massive Russian attack on Kyiv since midnight \u2013 mayor",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198330-russian-drone-crashes-into-international-organisations-building-in-central-kyiv.html",
+   "title": "Russian drone crashes into international organisation\u2019s building in central Kyiv",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrinform",
+   "url": "https://www.ukrinform.net/rubric-ato/4198387-russia-strikes-red-cross-facilities-in-kyiv-and-zaporizhzhia.html",
+   "title": "Russia strikes Red Cross facilities in Kyiv and Zaporizhzhia",
    "tier": 1,
    "kind": "news"
   },
@@ -165,6 +247,104 @@
    "kind": "news"
   },
   {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/jetzt/livebericht/3000000355648/u",
+   "title": "Waffenruhe zwischen Russland und Ukraine in Kraft getreten",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/politik/ausland/article6b2c121b2e12c8bd39aac1c9/ukraine-krieg-russland-attackiert-kiew-stundenlang-mindestens-17-tote-rotes-kreuz-gebaeude-in-flammen.html",
+   "title": "Russland attackiert Kiew stundenlang \u2013 mindestens 17 Tote, Rotes-Kreuz-Geb\u00e4ude in Flammen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Zeit",
+   "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+   "title": "Krieg gegen die Ukraine: Russland greift Rote-Kreuz-B\u00fcros in Kyjiw an",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/krieg-gegen-die-ukraine-ukraine-luftangriff-trifft-rotes-kreuz-in-kiew/100280052.html",
+   "title": "Krieg gegen die Ukraine: Ukraine: Luftangriff trifft Rotes Kreuz in Kiew",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-luftangriff-trifft-rotes-kreuz-in-kiew-faz-110683325.html",
+   "title": "Liveblog Ukrainekrieg: Luftangriff trifft Rotes Kreuz in Kiew",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Spiegel",
+   "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-luftangriff-auf-rotes-kreuz-in-kyjiw-vor-waffenruhe-a-938f3c0a-9a2a-43a7-b3ea-06ae40da6c3e",
+   "title": "Russland-Ukraine-Krieg: Luftangriff auf Rotes Kreuz in Kyjiw vor Waffenruhe",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrainska Pravda (English)",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069148",
+   "title": "One killed and four injured in Russian drone strike on Dnipro",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrainska Pravda (English)",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069188",
+   "title": "Russian drone attack on Zaporizhzhia injures 13 people, including two children \u2013 photos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrainska Pravda (English)",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069174",
+   "title": "Russian forces attack Zaporizhzhia's Dniprovskyi district twice: high-rise building catches fire, five injured",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrainska Pravda (English)",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069165",
+   "title": "Six people killed and 14 injured in large-scale Russian attack on Kyiv",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrainska Pravda (English)",
+   "url": "https://www.pravda.com.ua/eng/news/2026/12/23/8069181",
+   "title": "International Committee of the Red Cross building catches fire in central Kyiv after Russian attack \u2013 photos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Cyprus Mail",
+   "url": "https://cyprus-mail.com/2026/12/23/russia-strikes-red-cross-offices-in-kyiv",
+   "title": "Russia strikes Red Cross offices in Kyiv",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Euronews",
+   "url": "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
+   "title": "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NDTV News",
+   "url": "https://www.ndtv.com/world-news/reprehensible-canada-summons-russian-ambassador-over-drone-strike-in-kyiv-12506066",
+   "title": "\"Reprehensible\": Canada Summons Russian Ambassador Over Drone Strike In Kyiv",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "South China Morning Post",
    "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
    "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
@@ -196,5 +376,9 @@
    "composite": 3.5
   }
  ],
- "event_date": "2026-12-23T04:13:33+00:00"
+ "event_date": "2026-12-23T04:13:33+00:00",
+ "merged_event_ids": [
+  "0ebfba3c963e4c61",
+  "d34ba45fa1ae13a6"
+ ]
 }

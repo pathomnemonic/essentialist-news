@@ -1,20 +1,22 @@
 {
  "id": "e861ddf19542e3a4",
- "headline": "Amazon and Vistra partner on Pennsylvania nuclear power deal for data centers",
- "consensus_summary": "Amazon has signed a 20-year power purchase agreement for the entire generating capacity of the Beaver Valley nuclear power plant in Pennsylvania and entered into a joint development agreement with Vistra and X-energy to explore building 12 small modular reactors at the site.",
- "summary_long": "Amazon and power producer Vistra have concluded commercial agreements to tie future data center operations directly to nuclear generation in Pennsylvania. The arrangement includes a 20-year power purchase agreement covering the 1,872-megawatt Beaver Valley Nuclear Power Plant, starting at the beginning of 2027 and ramping up to full capacity by 2029, while keeping the energy flowing onto the regional grid. Additionally, Amazon and Vistra formed a joint development agreement with X-energy to evaluate constructing twelve advanced small modular reactors yielding up to 960 megawatts of new capacity at the site. The partnership forms part of a broader corporate push by technology companies to secure stable, carbon-free electricity supplies for energy-intensive artificial intelligence infrastructure by directly co-locating with or underwriting nuclear assets.",
- "simple_summary": "Amazon has agreed to buy all the electricity from a nuclear power plant in Pennsylvania for the next twenty years. The companies also plan to study building twelve new, smaller nuclear reactors next to it to power computer data centers.",
+ "headline": "Amazon and Vistra Partner for 20-Year Nuclear Power Agreement and SMR Development in Pennsylvania",
+ "consensus_summary": "Amazon has signed a 20-year power purchase agreement with Vistra for the entire generating capacity of the Beaver Valley Nuclear Power Plant in Pennsylvania, alongside a joint development agreement with X-energy to explore building twelve small modular reactors at the site.",
+ "summary_long": "Amazon has entered into major commercial agreements with power producer Vistra and advanced nuclear developer X-energy to secure carbon-free electricity for its operations in Pennsylvania. The deal includes a 20-year power purchase agreement for the entire 1,872-megawatt capacity of the existing Beaver Valley Nuclear Power Plant, starting in 2027. Additionally, the companies have established a joint development agreement to evaluate the feasibility of constructing a 960-megawatt facility featuring twelve small modular reactors at the site. The partnership highlights a growing trend of technology companies directly funding and contracting nuclear generation to power energy-intensive data centers while supporting the continued operation of aging atomic infrastructure.",
+ "simple_summary": "Amazon is buying all the electricity from a nuclear power plant in Pennsylvania for the next twenty years. Amazon and energy companies are also planning to study building twelve new, smaller nuclear reactors next to it to provide more power for data centers.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the immediate power purchase agreement for existing generation, while others highlight the future deployment of small modular reactors."
+   "text": "Some outlets emphasize the immediate power purchase agreement for the existing plant, while others lead with the future deployment of small modular reactors."
   }
  ],
  "scale": 5.5,
- "permanence": 5.0,
- "composite": 5.2,
+ "permanence": 5.5,
+ "composite": 5.5,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -79,9 +81,15 @@
  "score_history": [
   {
    "at": "2026-12-21T12:37:18+00:00",
-   "scale": 5.5,
+   "scale": 5.0,
    "permanence": 5.0,
-   "composite": 5.2
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-23T23:34:33.171082+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-21T12:37:18+00:00"
