@@ -1,17 +1,17 @@
 {
  "id": "deb22ad05a02ccaf",
- "headline": "Annual winter solstice celebrations held at Stonehenge",
- "consensus_summary": "Thousands of visitors and Druids gathered at the Stonehenge monument in the United Kingdom to observe the winter solstice, marking the shortest day of the year and the beginning of the astronomical winter in the Northern Hemisphere.",
- "summary_long": "Crowds assembled at the ancient Stonehenge site to participate in traditional rituals, drumming, and chanting to welcome the sunrise following the winter solstice. This event, which occurs annually when the North Pole is tilted at its maximum distance from the sun, serves as a cultural touchstone for various groups, including modern Druids and tourists. While the solstice is a significant astronomical phenomenon that dictates the seasonal cycle and daylight hours, it remains a recurring natural event rather than a singular news development. Celebrations of this transition occur globally, ranging from the Dongzhi festival in China to Shab-e Yalda in Iran, reflecting the historical importance of the sun's cycle to human civilization.",
- "simple_summary": "People gathered at the ancient Stonehenge monument to celebrate the shortest day of the year. This event marks the start of winter and the time when days begin to get longer again. It is a yearly tradition that happens all over the world.",
+ "headline": "What\u2019s the Winter Solstice? Celebrations, Science, Livestream",
+ "consensus_summary": "Welcome to the official start of astronomical winter, which is marked by the winter solstice.",
+ "summary_long": "Welcome to the official start of astronomical winter, which is marked by the winter solstice. In 2026, the winter solstice in the Northern Hemisphere begins on December 21 around 3:50 pm EST. While this time won\u2019t be as dramatic as the 2020 conjunction of Jupiter and Saturn, the longest night of the year remains a significant turning point.",
+ "simple_summary": "Welcome to the official start of astronomical winter, which is marked by the winter solstice.",
  "sources_differ": null,
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
   "Science & Medicine"
  ],
@@ -38,13 +38,6 @@
  ],
  "links": [
   {
-   "source": "Washington Post World",
-   "url": "https://www.washingtonpost.com/world/2026/12/22/longest-night-ends-stonehenge-with-drums-druids-biker-king",
-   "title": "The longest night ends at Stonehenge, with drums, druids and a biker king",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "Wired",
    "url": "https://www.wired.com/story/winter-solstice",
    "title": "What\u2019s the Winter Solstice? Celebrations, Science, Livestream",
@@ -55,6 +48,13 @@
    "source": "BBC UK",
    "url": "https://www.bbc.co.uk/news/videos/cwvgglpy4klko?at_medium=RSS&at_campaign=rss",
    "title": "Watch: Winter solstice sunrise celebrations at Stonehenge",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Washington Post World",
+   "url": "https://www.washingtonpost.com/world/2026/12/22/longest-night-ends-stonehenge-with-drums-druids-biker-king",
+   "title": "Spending winter solstice with the druids at Stonehenge",
    "tier": 2,
    "kind": "news"
   },
@@ -71,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-21T11:30:00+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-21T11:30:00+00:00"

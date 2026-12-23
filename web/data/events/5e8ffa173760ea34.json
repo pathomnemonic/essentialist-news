@@ -1,26 +1,33 @@
 {
  "id": "5e8ffa173760ea34",
- "headline": "Burnham promises to \u2018build a more hopeful Britain\u2019 by investing in young people",
- "consensus_summary": "Andy Burnham has promised young people \u201cwe are backing you as a country\u201d as he set out his stall for an overhaul of the state, which he has billed as a turning point in British politics.",
- "summary_long": "Andy Burnham has promised young people \u201cwe are backing you as a country\u201d as he set out his stall for an overhaul of the state, which he has billed as a turning point in British politics. In a speech in east London before the publication of his 10-year plan, Hope for Britain, Burnham said the plan would provide \u201ca clear direction\u201d to help turn Britain around after 40 years of being on the \u201cwrong track\u201d. Running through proposals announced on Thursday morning \u2013 including funding for council housing, potential renationalisation of water companies, bringing buses under public control in England, and price caps on train and bus fares \u2013 Burnham said the government would focus on creating a better future for young people.",
- "simple_summary": "Andy Burnham has promised young people \u201cwe are backing you as a country\u201d as he set out his stall for an overhaul of the state, which he has billed as a turning point in British politics.",
- "sources_differ": null,
+ "headline": "UK Prime Minister Andy Burnham Unveils 10-Year National Reform Plan",
+ "consensus_summary": "British Prime Minister Andy Burnham has published a comprehensive 10-year policy blueprint titled 'Hope for Britain,' detailing proposed overhauls to state infrastructure, public transport, and governance. The 200-page plan outlines measures including the potential renationalization of failing water companies, public control of regional bus services, and a proposal to replace the House of Lords with an elected regional senate by 2030.",
+ "summary_long": "British Prime Minister Andy Burnham has published a comprehensive 10-year policy blueprint titled 'Hope for Britain,' detailing proposed overhauls to state infrastructure, public transport, and governance. The 200-page plan outlines measures including the potential renationalization of failing water companies, public control of regional bus services, and a proposal to replace the House of Lords with an elected regional senate by 2030. The announcement, delivered during a speech in east London alongside his cabinet, aims to reverse decades of privatization and recentralize economic power. While the government has outlined funding for certain aspects of the agenda, critics and commentators have highlighted significant financial gaps and questioned the viability of passing major constitutional reforms, such as abolishing the House of Lords, which has already drawn a cautious response from Buckingham Palace.",
+ "simple_summary": "The British Prime Minister, Andy Burnham, has released a ten-year plan to change how the country is run. His proposals include taking over failing water companies, making bus services public, and replacing the House of Lords with a new elected group. Some commentators point out that many details and funding plans are still missing.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "While government-aligned coverage emphasizes the plan's hopeful vision and structural ambition, political analysts and opposition outlets characterize the proposals as a vague manifesto lacking concrete financial details."
+  },
+  {
+   "type": "forecast",
+   "text": "Outlets differ on whether the government can successfully deliver the proposed constitutional and utility reforms against expected political and institutional resistance."
+  }
+ ],
  "scale": 5.0,
  "permanence": 3.0,
  "composite": 4.0,
  "pre_score": 6.7,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Policy & Law"
  ],
- "source_count": 8,
- "outlet_count": 8,
+ "source_count": 7,
+ "outlet_count": 7,
  "lineage_count": 18,
- "news_source_count": 7,
+ "news_source_count": 6,
  "news_lineage_count": 16,
  "analysis_sources": [
   "BBC Politics",
@@ -34,7 +41,9 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Legislation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -44,7 +53,6 @@
   "The Guardian Energy Industry",
   "The Guardian Environment",
   "The Guardian Money",
-  "The Guardian Politics",
   "The Guardian UK News"
  ],
  "links": [
@@ -168,7 +176,7 @@
    "kind": "news"
   },
   {
-   "source": "The Guardian Politics",
+   "source": "The Guardian Money",
    "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
    "title": "End of the line for extortionate fares? Passengers react to Burnham\u2019s rail plans",
    "tier": 2,
