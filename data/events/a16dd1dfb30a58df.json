@@ -1,19 +1,24 @@
 {
  "id": "a16dd1dfb30a58df",
- "headline": "Introducing OpenAI Voyager",
- "consensus_summary": "Resize the artwork.",
- "summary_long": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.",
- "simple_summary": "Resize the artwork.",
- "sources_differ": null,
+ "headline": "OpenAI Launches Invite-Only 'Voyager' Program Featuring GPT-Ada",
+ "consensus_summary": "OpenAI has introduced Voyager, an invite-only program that grants select corporate and research partners early access to advanced artificial intelligence capabilities, beginning with a model designated as GPT-Ada. Alongside this announcement, competing releases from Anthropic\u2014specifically the Opus 5.6 and Sonnet 5.6 models\u2014have entered the market, bringing new pricing structures, performance benchmarks, and strict usage safeguards regarding cybersecurity and biology.",
+ "summary_long": "OpenAI has formally launched Voyager, an invite-only enterprise program designed to give select companies and research organizations early access to emerging artificial intelligence capabilities. The initial offering within Voyager is GPT-Ada, a model that OpenAI reports has demonstrated significant internal utility, including the optimization of complex software and automated code generation for hardware design tasks. Simultaneously, rival artificial intelligence firm Anthropic released its Opus 5.6 and Sonnet 5.6 models across major cloud platforms, emphasizing improvements in coding and 3D simulation while implementing new safeguards that restrict usage in sensitive areas like cryptography and pretraining. Together, these releases highlight an accelerating commercial push by leading AI labs to monetize frontier capabilities through tightly controlled enterprise partnerships while navigating rising industry-wide constraints on model behavior.",
+ "simple_summary": "OpenAI and Anthropic have both released powerful new artificial intelligence models for businesses and researchers. OpenAI's new program lets special partners test advanced tools to help build computer chips and video games. At the same time, Anthropic released updated models with new safety rules that limit what the AI is allowed to do.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the commercial expansion and enterprise partnerships of the new AI releases, while others focus primarily on the new safety restrictions and safeguards built into the models."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 7.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 12,
  "outlet_count": 12,
@@ -28,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -40,7 +47,7 @@
   "Scientific American",
   "TechRepublic",
   "The New Stack",
-  "The Verge",
+  "The Verge (AI)",
   "Tom's Hardware",
   "ZDNet",
   "heise online"
@@ -89,7 +96,7 @@
    "kind": "news"
   },
   {
-   "source": "The Verge",
+   "source": "The Verge (AI)",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
    "title": "Claude is refusing to do a ton of math now",
    "tier": 2,
