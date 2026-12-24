@@ -10,12 +10,13 @@
    "text": "Outlets differ slightly on the exact number of affected families, citing figures ranging from 42,000 to over 200,000 individuals."
   }
  ],
- "scale": 5.0,
- "permanence": 3.5,
- "composite": 4.2,
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
  "pre_score": 5.2,
  "score_flags": [
-  "plateau_reranked"
+  "plateau_reranked",
+  "median_of_2_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -23,13 +24,13 @@
   "Climate & Energy",
   "Policy & Law"
  ],
- "source_count": 6,
- "outlet_count": 6,
+ "source_count": 9,
+ "outlet_count": 9,
  "lineage_count": 6,
  "news_source_count": 6,
  "news_lineage_count": 6,
  "analysis_sources": [],
- "item_count": 6,
+ "item_count": 9,
  "languages": [
   "es"
  ],
@@ -40,11 +41,14 @@
  "early_developing": false,
  "sources": [
   "ABC Color",
+  "Anadolu Ajans\u0131",
   "EFE Verde",
   "Gesti\u00f3n",
   "La Tercera",
   "La Vanguardia",
-  "Mongabay (Espa\u00f1ol)"
+  "Mongabay (Espa\u00f1ol)",
+  "Reuters",
+  "\u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632"
  ],
  "links": [
   {
@@ -88,6 +92,27 @@
    "title": "Paraguay decreta cat\u00e1strofe clim\u00e1tica por fuertes lluvias que ya dejan una veintena de fallecidos",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb1FTWGxvVzFKWlRjcWFIYV9hWUlUYWsxUXRKclc3YXdTMVNSNTV6ZnZJVVFERTd0OFdVaUJpcHpEVzIxekUyX2p1SFpxV3BjemlLQml0SVNsdUdHdlViR3BWNGpRRW1EbWhyaHBxT24zaFdTbHgwNS1kd3VDdGxsMTF6RkZBTVFaYmFaY2RxNnVYLWYtNGFhaENzX0UxMW9GQ20wenEwMjlLNXJqSkQyTjJwcGVPLV83NjJfeDdENlJJaE1yMUtiMQ?oc=5",
+   "title": "Paraguay deploys soldiers to tackle 'climate catastrophe' after deadly storms",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Anadolu Ajans\u0131",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV1dTdElMRzZ4ZTNaaTdYUVFRRzI4SnpTblJoNkdGV0U2dkdielJERVpvUU5yNkxZVW9pWkloYUFtell3ZzF6c0dDM2ttbVBORkhOVXB6QjQwY0FYdmlzWnUyajZsMFlUQXRid0NqM2psLUwwaU9US3AtZkJXbXd5d1FkU2VFMnJXUFZjeFFuM0RJcUJZaUNncFZjRXdRYm8?oc=5",
+   "title": "Paraguay declares 120-day \u2018climate catastrophe\u2019 due to El Nino",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "\u0627\u0633\u0644\u0627\u0645 \u062a\u0627\u064a\u0645\u0632",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZFRFeDM4MllCdWF4M2lPcmxVcER1bVlyQmVkdTVkbWh3aDJQWldISXctckg5SzdRbU9samtwNWhMOGJUQlI0bTdqdTB5V0E1aGI4RFhXX05XS3ZTTE02UE51UXdBVVctZGhMbm9aWm1xZVl6c3V2VERwTXhiTkwzV2dlb3RhLWhZZjdXcHI3VllRRWhSRkZoU3A0SnpzRDZ4MXRnZEFoUjg2X2FjMVVOel9FMlZFOU1OcDJuSXg5V2xoQQ?oc=5",
+   "title": "Paraguay Declares 120-Day Climate Emergency as El Ni\u00f1o Fuels Severe Flooding",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://gestion.pe/mundo/internacional/paraguay-declara-la-catastrofe-climatica-por-los-efectos-de-el-nino-noticia",
@@ -106,5 +131,8 @@
    "composite": 4.2
   }
  ],
- "event_date": "2026-12-23T15:07:44+00:00"
+ "event_date": "2026-12-23T15:07:44+00:00",
+ "merged_event_ids": [
+  "103921d526b0a6a4"
+ ]
 }

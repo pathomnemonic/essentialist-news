@@ -1,31 +1,7 @@
 {
  "lane": "ideas",
- "generated_at": "2026-12-24T06:18:53.223415+00:00",
+ "generated_at": "2026-12-24T10:56:19.176895+00:00",
  "items": [
-  {
-   "id": "ideas-96f349ad0804",
-   "lane": "ideas",
-   "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we\u2019ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don\u2019t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don\u2019t want Claude to feed an intelligence explosion that humans can\u2019t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don\u2019t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-   "source": "Simon Willison",
-   "domain": "simonwillison.net",
-   "published_at": "2026-12-21T23:47:39+00:00",
-   "score": 7.4,
-   "permanence": 5.7,
-   "resonance": 5.713,
-   "hn_points": 716,
-   "reach_multiplier": 13.5,
-   "scored_by": "deterministic",
-   "why": "Broke out at 14 times its blog's usual reach, with 716 points on Hacker News",
-   "sources": [
-    {
-     "source": "Simon Willison",
-     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
-    }
-   ]
-  },
   {
    "id": "ideas-16d7bc63ca5c",
    "lane": "ideas",
@@ -35,13 +11,13 @@
    "source": "The Marginalian",
    "domain": "themarginalian.org",
    "published_at": "2026-12-21T01:43:24+00:00",
-   "score": 6.7,
-   "permanence": 4.5,
-   "resonance": 5.866,
-   "hn_points": 176,
-   "reach_multiplier": 35.2,
-   "scored_by": "deterministic",
-   "why": "Broke out at 35 times its blog's usual reach, with 176 points on Hacker News",
+   "score": 7.6,
+   "permanence": 6.0,
+   "resonance": 5.883,
+   "hn_points": 179,
+   "reach_multiplier": 35.8,
+   "scored_by": "gemini",
+   "why": "Broke out at 36 times its blog's usual reach, with 179 points on Hacker News",
    "sources": [
     {
      "source": "The Marginalian",
@@ -59,12 +35,12 @@
    "source": "Stratechery",
    "domain": "stratechery.com",
    "published_at": "2026-12-14T11:45:43+00:00",
-   "score": 5.1,
-   "permanence": 4.5,
+   "score": 6.6,
+   "permanence": 7.0,
    "resonance": 3.045,
    "hn_points": 10,
    "reach_multiplier": 2.0,
-   "scored_by": "deterministic",
+   "scored_by": "gemini",
    "why": "Discussed on Hacker News (10 points)",
    "sources": [
     {
@@ -75,74 +51,26 @@
    ]
   },
   {
-   "id": "ideas-fbee1ca42771",
+   "id": "ideas-96f349ad0804",
    "lane": "ideas",
-   "headline": "What\u2019s the purpose of banning Chinese cars?",
-   "summary": "Is this about giving ourselves time to compete, or are we simply fighting the future?",
-   "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
-   "source": "Noahpinion",
-   "domain": "noahpinion.blog",
-   "published_at": "2026-12-13T07:05:00+00:00",
-   "score": 5.1,
-   "permanence": 4.5,
-   "resonance": 2.944,
-   "hn_points": 9,
-   "reach_multiplier": 1.8,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (9 points)",
+   "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we\u2019ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don\u2019t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don\u2019t want Claude to feed an intelligence explosion that humans can\u2019t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don\u2019t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "source": "Simon Willison",
+   "domain": "simonwillison.net",
+   "published_at": "2026-12-21T23:47:39+00:00",
+   "score": 6.3,
+   "permanence": 4.0,
+   "resonance": 4.916,
+   "hn_points": 718,
+   "reach_multiplier": 13.5,
+   "scored_by": "gemini",
+   "why": "Broke out at 14 times its blog's usual reach, with 718 points on Hacker News",
    "sources": [
     {
-     "source": "Noahpinion",
-     "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
-     "title": "What\u2019s the purpose of banning Chinese cars?"
-    }
-   ]
-  },
-  {
-   "id": "ideas-2e8dbdb76ebb",
-   "lane": "ideas",
-   "headline": "Why people don\u2019t use RSS readers",
-   "summary": "for example being bad",
-   "url": "https://dynomight.net/feed-readers",
-   "source": "Dynomight",
-   "domain": "dynomight.net",
-   "published_at": "2026-12-14T00:00:00+00:00",
-   "score": 5.0,
-   "permanence": 4.5,
-   "resonance": 2.833,
-   "hn_points": 8,
-   "reach_multiplier": 1.6,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (8 points)",
-   "sources": [
-    {
-     "source": "Dynomight",
-     "url": "https://dynomight.net/feed-readers",
-     "title": "Why people don\u2019t use RSS readers"
-    }
-   ]
-  },
-  {
-   "id": "ideas-1e35742be1c8",
-   "lane": "ideas",
-   "headline": "The fall and rise of the American boarding house",
-   "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
-   "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
-   "source": "Works in Progress",
-   "domain": "worksinprogress.co",
-   "published_at": "2026-12-21T11:13:50+00:00",
-   "score": 4.9,
-   "permanence": 4.5,
-   "resonance": 2.708,
-   "hn_points": 7,
-   "reach_multiplier": 1.4,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (7 points)",
-   "sources": [
-    {
-     "source": "Works in Progress",
-     "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
-     "title": "The fall and rise of the American boarding house"
+     "source": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
     }
    ]
   },
@@ -155,13 +83,13 @@
    "source": "Astral Codex Ten",
    "domain": "astralcodexten.com",
    "published_at": "2026-12-23T21:17:16+00:00",
-   "score": 4.6,
-   "permanence": 4.5,
-   "resonance": 2.398,
-   "hn_points": 5,
-   "reach_multiplier": 1.0,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (5 points)",
+   "score": 6.2,
+   "permanence": 7.0,
+   "resonance": 2.565,
+   "hn_points": 6,
+   "reach_multiplier": 1.2,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (6 points)",
    "sources": [
     {
      "source": "Astral Codex Ten",
@@ -171,26 +99,50 @@
    ]
   },
   {
-   "id": "ideas-26ca0fa210da",
+   "id": "ideas-1e35742be1c8",
    "lane": "ideas",
-   "headline": "The Terrible Two",
-   "summary": "...",
-   "url": "https://www.astralcodexten.com/p/the-terrible-two",
-   "source": "Astral Codex Ten",
-   "domain": "astralcodexten.com",
-   "published_at": "2026-12-22T21:45:26+00:00",
-   "score": 4.5,
-   "permanence": 4.5,
-   "resonance": 2.197,
-   "hn_points": 4,
-   "reach_multiplier": null,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (4 points)",
+   "headline": "The fall and rise of the American boarding house",
+   "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+   "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
+   "source": "Works in Progress",
+   "domain": "worksinprogress.co",
+   "published_at": "2026-12-21T11:13:50+00:00",
+   "score": 5.8,
+   "permanence": 6.0,
+   "resonance": 2.708,
+   "hn_points": 7,
+   "reach_multiplier": 1.4,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (7 points)",
    "sources": [
     {
-     "source": "Astral Codex Ten",
-     "url": "https://www.astralcodexten.com/p/the-terrible-two",
-     "title": "The Terrible Two"
+     "source": "Works in Progress",
+     "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
+     "title": "The fall and rise of the American boarding house"
+    }
+   ]
+  },
+  {
+   "id": "ideas-f08f34eb75ba",
+   "lane": "ideas",
+   "headline": "Why won\u2019t California burn?",
+   "summary": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won\u2019t do it.",
+   "url": "https://worksinprogress.co/issue/why-wont-california-burn",
+   "source": "Works in Progress",
+   "domain": "worksinprogress.co",
+   "published_at": "2026-12-16T10:34:29+00:00",
+   "score": 5.5,
+   "permanence": 7.0,
+   "resonance": 1.609,
+   "hn_points": 2,
+   "reach_multiplier": null,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (2 points)",
+   "sources": [
+    {
+     "source": "Works in Progress",
+     "url": "https://worksinprogress.co/issue/why-wont-california-burn",
+     "title": "Why won\u2019t California burn?"
     }
    ]
   },
@@ -203,12 +155,12 @@
    "source": "Aeon",
    "domain": "aeon.co",
    "published_at": "2026-12-11T11:00:00+00:00",
-   "score": 4.3,
-   "permanence": 4.5,
+   "score": 5.2,
+   "permanence": 6.0,
    "resonance": 1.946,
    "hn_points": 3,
    "reach_multiplier": null,
-   "scored_by": "deterministic",
+   "scored_by": "gemini",
    "why": "Discussed on Hacker News (3 points)",
    "sources": [
     {
@@ -227,42 +179,18 @@
    "source": "Works in Progress",
    "domain": "worksinprogress.co",
    "published_at": "2026-12-21T12:29:50+00:00",
-   "score": 4.3,
-   "permanence": 4.5,
+   "score": 5.2,
+   "permanence": 6.0,
    "resonance": 1.946,
    "hn_points": 3,
    "reach_multiplier": null,
-   "scored_by": "deterministic",
+   "scored_by": "gemini",
    "why": "Discussed on Hacker News (3 points)",
    "sources": [
     {
      "source": "Works in Progress",
      "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts",
      "title": "Why does England have green belts?"
-    }
-   ]
-  },
-  {
-   "id": "ideas-a5fd430a0d73",
-   "lane": "ideas",
-   "headline": "The Lucas Museum of Narrative Art, Los Angeles",
-   "summary": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk about it, and so on. The halls are crowded, and the visitors seemed happy and involved. That [\u2026] The post The Lucas Museum of Narrative Art, Los Angeles appeared first on Marginal REVOLUTION .",
-   "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html",
-   "source": "Marginal Revolution",
-   "domain": "marginalrevolution.com",
-   "published_at": "2026-12-21T06:00:30+00:00",
-   "score": 4.0,
-   "permanence": 4.5,
-   "resonance": 1.609,
-   "hn_points": 2,
-   "reach_multiplier": null,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (2 points)",
-   "sources": [
-    {
-     "source": "Marginal Revolution",
-     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html",
-     "title": "The Lucas Museum of Narrative Art, Los Angeles"
     }
    ]
   },
@@ -275,18 +203,90 @@
    "source": "Aeon",
    "domain": "aeon.co",
    "published_at": "2026-12-22T11:00:00+00:00",
-   "score": 4.0,
-   "permanence": 4.5,
+   "score": 4.9,
+   "permanence": 6.0,
    "resonance": 1.609,
    "hn_points": 2,
    "reach_multiplier": null,
-   "scored_by": "deterministic",
+   "scored_by": "gemini",
    "why": "Discussed on Hacker News (2 points)",
    "sources": [
     {
      "source": "Aeon",
      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
      "title": "Mapping our dynamic minds"
+    }
+   ]
+  },
+  {
+   "id": "ideas-fbee1ca42771",
+   "lane": "ideas",
+   "headline": "What\u2019s the purpose of banning Chinese cars?",
+   "summary": "Is this about giving ourselves time to compete, or are we simply fighting the future?",
+   "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
+   "source": "Noahpinion",
+   "domain": "noahpinion.blog",
+   "published_at": "2026-12-13T07:05:00+00:00",
+   "score": 4.8,
+   "permanence": 4.0,
+   "resonance": 2.944,
+   "hn_points": 9,
+   "reach_multiplier": 1.8,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (9 points)",
+   "sources": [
+    {
+     "source": "Noahpinion",
+     "url": "https://www.noahpinion.blog/p/whats-the-purpose-of-banning-chinese",
+     "title": "What\u2019s the purpose of banning Chinese cars?"
+    }
+   ]
+  },
+  {
+   "id": "ideas-6fd3dcd13c9d",
+   "lane": "ideas",
+   "headline": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
+   "summary": "Today's links The Darth Vader MBA enshittified Windows Solitaire: Benevolent dictators don't exist. Hey look at this: Delights to delectate. Object permanence: Cnet serves adware; HP calls cat hair a warranty-voiding \"biological hazard\"; SCOTUS on patents for practicing medicine; Google Groups rescues Usenet's early years; Blindsight; Tory MP x Nazi stag party; Ten types of people; Instacart takes a third off your bank balance. Upcoming appearances: San Francisco, Alameda, Santa Barbara, Montreal, Bath. Recent appearances: Where I've been. Latest books: You keep readin' em, I'll keep writin' 'em. Upcoming books: Like I said, I'll keep writin' 'em. Colophon: All the rest. The Darth Vader MBA enshittified Windows Solitaire (permalink) It's been a quarter-century since a team from Microsoft came to EFF to tell us about their plan to introduce \"trusted computing\" to the PC, a plan that would, among other things, allow Microsoft to decide which software you could run on your computer: https://pluralistic.net/2024/01/18/descartes-delenda-est/#self-destruct-sequence-initiated This has since become a ubiquitous feature of computing. Apple's most popular devices \u2013 the iOS ecosystem of phones, tablets, watches, etc \u2013 all work this way. So does Microsoft's Xbox, as well as the versions of its desktop operating systems that it sells to large companies. Google is switching all Google-based Android devices to this model in three weeks' time: https://keepandroidopen.org/en/ To a one, these companies claim that they do this for your benefit. You, after all, are an inattentive, sloppy dolt, and if you are allowed to install any old software you want, someone will steal all your money, take and publish nude photos of you, and impersonate you to your friends and relatives in order to steal their money, too. Whereas these companies are all made up of Very Serious Grownups Who Take Their Jobs Seriously, and so if they have a veto over your software choices, they will combine that veto with their really top-notch judgment and skill and Keep You Very Very Safe Indeed. I don't doubt for a moment that many people in these companies really do want to protect you, and I will also stipulate that I am an inattentive, sloppy dolt. The problem is that once a company puts a gun on the mantelpiece in Act One of its product roadmap, they invite the company's worst, greediest, most shameless executives to take that gun and riddle you with bullets: https://pluralistic.net/2025/02/25/sneak-and-peek/#pavel-chekov You see, corporations are people, just like you and me! And like you and me, they have warring noble and venal impulses. The angels on the CEO's right shoulder are forever wrestling with the devils on the CEO's left shoulder. When the company can make more money by cheating \u2013 because it has bought out its competitors, locked in its users, captured its regulators, broken its workers' spirit and harnessed IP law to criminalize modifications to its products \u2013 then it will cheat: https://pluralistic.net/2024/04/24/naming-names/#prabhakar-raghavan This is called \"enshittification,\" and it's the result of a system in which the evil go unpunished, and thus go on to seize control of every part of our lives. Earlier, I alluded to the way that IP law makes it a crime to modify a company's products. If that seems mysterious and technical to you, consider this: it means that a company can reach into your home and alter your own property to take away the features you value, but you can't ask someone to restore those features to your property, and if you do, you commit a felony: https://pluralistic.net/2026/01/14/sole-and-despotic/#world-turned-upside-down I call this the Darth Vader MBA, as in \"I am altering the deal. Pray I don't alter it any further\": https://pluralistic.net/2023/10/26/hit-with-a-brick/#graceful-failure The Darth Vader MBA is the reason Trusted Computing can't be trusted. Once the rules say a company can snatch features from the products you buy after the fact, leaving you with no legal recourse but to pay them to put those features back, then the kind of sadistic, greedy creep who loves that kind of thing will capture control of every important firm, and they will vanquish any corporate rivals with a shred of ethics or a hint of conscience. Now, consider that this whole thing was dreamt up by Microsoft, after the company was convicted of operating an illegal monopoly. Microsoft, a company that was officially, legally, totally untrustworthy, wanted us to trust it with total control over our computers. Microsoft had always operated a corporate culture of cheating and lying and sadistic, gleeful abuse of its customers, and then it invented a technology that would let it overrule your own decisions about how your computer worked, designed so that it would be a felony for you to disagree with them. It was pretty rich. So here we are, a quarter-century on, and Microsoft is cutting a quarter of its workforce, even though it can't keep its cloud platforms from catastrophically failing for days at a time: https://pluralistic.net/2026/11/13/outlookpocalypse/#bright-line-test But forget about multi-day Outlook outages. Let's talk about what Microsoft did to Solitaire. Back in 1990, Microsoft included a free version of Klondike solitaire in Windows 3.0. In the decades since, that simple little card game has provided a small respite to hundreds of millions of office workers stuck on conference calls. It's arguably the best thing Microsoft ever made. Or it was. Starting in 2013, Microsoft stuck ads into Solitaire, and then added a \"premium\" version that let you pay to remove them. Soon after that, \"Premium\" solitaire went from a product to a subscription that you had to pay for every month. Since then, Microsoft has steadily increased the price of a premium subscription: today, it's $2.99/month or $19.99/year. That price is per device: your PC solitaire may be ad-free, but you can still expect ads on your Xbox and phone: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ But even \"ad-free\" doesn't mean ad-free. Many players report seeing ads on their \"Premium\" solitaire. It's not clear if this is a glitch or a strategy, but it doesn't matter: either Microsoft is so incompetent (or indifferent) that they can't keep track of who has paid them not to see ads, or they're so smugly crooked that they'll show you ads after promising not to. Remember, this is the company that tries to get you to use its products instead of Google's because they don't spy on you: https://venturebeat.com/business/microsoft-ie-do-not-track-ad-campaign Not only do they spy on you to run ads in your solitaire, they also spy on you so they can rat you out to your boss for playing solitaire: https://pluralistic.net/2021/02/24/gwb-rumsfeld-monsters/#bossware I may be an inattentive, sloppy dolt, but it's obvious to me that any time a company can force you to use its products in the way it prefers (rather than having to convince you that it wants to look out for you), they will end up abusing that power, either to make more money, or out of sheer arrogance. Take HSBC: I've had an account with their UK subsidiary Firstdirect for decades. In that time, the company has imposed a fantastic and surreal variety of passwords, passphrases, PINs, hardware login tokens and other \"security\" technology on me. This is all the more galling because the company makes so many stupid, unforced security errors, like severe limits on how long your password can be and which special characters you are allowed to use. A company that can't do simple form validation to prevent code-injections by people who put curly-braces and backslashes in their passwords has no business imposing \"security\" measures on its customers. I've been with Firstdirect for a couple decades, but I'm about to leave them. Earlier this year, I switched to Graphene, a more open, more secure version of Android. I was moved to do this by Google's decision to block Android users from installing apps without its approval. As soon as Firstdirect noticed that I was no longer using a Google device, they blocked me from using their app (and you need their app to log in to their website). When I called them about this, the support rep told me that the company \"does not consider open source to be secure.\" No one there has been able to explain this absolute nonsense to me, nor why they don't use a standard, interoperable authenticator app to protect logins to their site. I get it: why explain when you can dictate? Companies can give you advice that will keep you secure. They have a bird's eye view of their operation that provides insight into attacks that a customer might miss due to our worm's eye view. But a company that can give you orders \u2013 rather than securing your cooperation by winning your trust \u2013 quickly turns into a petty, sadistic tyrant who'll shove ads and apps down your throat. Hey look at this (permalink) The Passport Data of World Leaders Was Exposed by Flaws in Border Systems https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/ The Internet Needs New Locks. Don't Let NSA Pick Them https://soghoian.net/blog/internet-needs-new-locks/ The Crypt of Covers: The Complete EC Covers Compendium https://www.fantagraphics.com/products/the-crypt-of-covers-the-complete-ec-covers-compendium AI as \u201cNormal Capitalism\u201d https://www.unpopularfront.news/p/ai-as-normal-capitalism Former M\u00fctter Museum curator auctions 'whimsical' office trinkets to fund disease research https://www.phillyvoice.com/mutter-museum-curator-auction-anna-dhody-disease-reserach/ Object permanence (permalink) #25yrsago Google Groups adds Usenet's first 20 years https://web.archive.org/web/20011212191924/https://www.google.com/googlegroups/archive_announce_20.html #20yrsago Peter Watt\u2019s Blindsight \u2013 breakout novel under CC https://web.archive.org/web/20061213095233/http://www.rifters.com/real/Blindsight.htm #15yrsago Tory MP regrets attending Nazi stag party https://www.theguardian.com/politics/2011/dec/11/tory-mp-regrets-nazi-slogans #15yrsago Congressional staffers behind SOPA get shiny new jobs as entertainment industry lobbyists https://www.politico.com/story/2011/12/gop-aides-head-to-k-st-for-tech-war-070149 #15yrsago CNet\u2019s Download.com secretly installs adware with open/free downloads https://www.eff.org/deeplinks/2011/12/downloadcom-debacle-what-cnet-needs-do-make-it-right #15yrsago TCF bank penalizes kid with $4.85 in his account by charging him $234.95 in fees in two weeks https://web.archive.org/web/20111209003132/http://www.chicagotribune.com/business/problemsolver/ct-biz-1208-problem-ganziano-20111208,0,7226121.column #15yrsago HP: cat hair is a \u201cbiological hazard,\u201d voids your warranty https://web.archive.org/web/20111210143130/http://consumerist.com/2011/12/cat-hair-in-hp-computer-means-no-repair-for-you.html #15yrsago US Supreme Court to rule on whether practicing medicine is patentable https://www.forbes.com/sites/erikkain/2011/12/08/supreme-court-takes-a-look-at-medical-patents/ #10yrsago Climate purge: Trump demands list of Department of Energy climate negotiators https://www.csmonitor.com/USA/Politics/2016/1210/Trump-team-s-intrusive-memo-alarms-federal-climate-scientists #10yrsago America: a welcome home for corrupt foreign politicians and businesspeople https://www.propublica.org/article/corrupt-foreign-officials-find-refuge-in-united-states #10yrsago America\u2019s largest chain of psych hospitals kidnaps people seeking care, drugs and holds them until they\u2019re out of insurance https://www.buzzfeednews.com/article/rosalindadams/intake#.ad3OA3wb #5yrsago The Ten Types of People https://pluralistic.net/2021/12/11/the-ten-types-of-people/ #1yrago Instacart reaches into your pocket and lops a third off your dollars https://pluralistic.net/2025/12/11/nothing-personal/#instacartography Upcoming appearances (permalink) San Francisco: Reverse Centaurs with Wendy Liu (Internet Archive), Feb 5 https://booksmith.com/event/2027-02-05/internet-archive-presents-cory-doctorow-and-wendy-liu Alameda: When Enshittification Meets AI (EFF), Feb 9 https://join.eff.org/Payment/?readableEventId=2027_Roadshow_Bay_Area_3181300352 Santa Barbara: UCSB Reads, Apr 29 https://www.library.ucsb.edu/events-exhibitions/ucsb-reads-2027-presents-author-cory-doctorow Montreal: World Science Fiction Convention, Sep 2-6 https://montreal2027.ca/en Bath: Post-American Internet (Topping & Company), Sep 27 https://www.toppingbooks.co.uk/events/bath/cory-doctorow-bath-2027/ Recent appearances (permalink) Money Talks: We\u2019re All Paying for the AI Hype Bubble (Slate) https://slate.com/podcasts/slate-money/2026/12/cory-doctorow-book-enshittification-tech-bubble-reverse-centaurs-guide-to-life-after-ai Enshittification (Edinburgh International Book Festival) https://www.edbookfest.co.uk/on-demand/cory-doctorow-enshittification Beyond the robot apocalypse \u2013 who really wins in a world of AI? (ABC Conversations) https://www.abc.net.au/listen/programs/conversations/cory-doctorow-artificial-intelligence/107388236 How AI is Breaking the Internet (and Everything Else) (Blood in the Machine) https://www.youtube.com/watch?v=mXRaPjFRyT0 Clint Eastwood (No Gods No Mayors) https://www.patreon.com/NoGodsNoMayors/posts/clint-eastwood-173008088 Latest books (permalink) \"The Reverse-Centaur's Guide to AI,\" a short book about being a better AI critic, Farrar, Straus and Giroux, June 2026 https://us.macmillan.com/books/9780374621568/thereversecentaursguidetolifeafterai/ \"Canny Valley\": A limited edition collection of the collages I create for Pluralistic, self-published, September 2025 https://pluralistic.net/2025/09/04/illustrious/#chairman-bruce \"Enshittification: Why Everything Suddenly Got Worse and What to Do About It,\" Farrar, Straus, Giroux, October 7 2025 https://us.macmillan.com/books/9780374619329/enshittification/ \"Picks and Shovels\": a sequel to \"Red Team Blues,\" about the heroic era of the PC, Tor Books (US), Head of Zeus (UK), February 2025 (https://us.macmillan.com/books/9781250865908/picksandshovels). \"The Bezzle\": a sequel to \"Red Team Blues,\" about prison-tech and other grifts, Tor Books (US), Head of Zeus (UK), February 2024 (thebezzle.org). \"The Lost Cause:\" a solarpunk novel of hope in the climate emergency, Tor Books (US), Head of Zeus (UK), November 2023 (http://lost-cause.org). \"The Internet Con\": A nonfiction book about interoperability and Big Tech (Verso) September 2023 (http://seizethemeansofcomputation.org). Signed copies at Book Soup (https://www.booksoup.com/book/9781804291245). \"Red Team Blues\": \"A grabby, compulsive thriller that will leave you knowing more about how the world works than you did before.\" Tor Books http://redteamblues.com. \"Chokepoint Capitalism: How to Beat Big Tech, Tame Big Content, and Get Artists Paid, with Rebecca Giblin\", on how to unrig the markets for creative labor, Beacon Press/Scribe 2022 https://chokepointcapitalism.com Upcoming books (permalink) \"The Post-American Internet,\" a geopolitical sequel of sorts to Enshittification, Farrar, Straus and Giroux, 2027 \"Unauthorized Bread\": a middle-grades graphic novel adapted from my novella about refugees, toasters and DRM, FirstSecond, April 20, 2027 \"Enshittification, Why Everything Suddenly Got Worse and What to Do About It\" (the graphic novel), Firstsecond, 2027 \"The Memex Method,\" Farrar, Straus, Giroux, 2027 Colophon (permalink) Today's top sources: Currently writing: \u201cOnce Is Enemy Action,\u201d a science fiction novel about the origins of modern technofascism. Today's words: 524 (46067 total). \"The Post-American Internet,\" a sequel to \"Enshittification,\" about the better world the rest of us get to have now that Trump has torched America. Fourth draft completed. Submitted to editor. A Little Brother short story about DIY insulin PLANNING This work \u2013 excluding any serialized fiction \u2013 is licensed under a Creative Commons Attribution 4.0 license. That means you can use it any way you like, including commercially, provided that you attribute it to me, Cory Doctorow, and include a link to pluralistic.net. https://creativecommons.org/licenses/by/4.0/ Quotations and images are not included in this license; they are included either under a limitation or exception to copyright, or on the basis of a separate license. Please exercise caution. How to get Pluralistic: Blog (no ads, tracking, or data-collection): Pluralistic.net Newsletter (no ads, tracking, or data-collection): https://pluralistic.net/plura-list Mastodon (no ads, tracking, or data-collection): https://mamot.fr/@pluralistic Bluesky (no ads, possible tracking and data-collection): https://bsky.app/profile/doctorow.pluralistic.net Medium (no ads, paywalled): https://doctorow.medium.com/ Tumblr (mass-scale, unrestricted, third-party surveillance and advertising): https://mostlysignssomeportents.tumblr.com/tagged/pluralistic \"When life gives you SARS, you make sarsaparilla\" -Joey \"Accordion Guy\" DeVilla READ CAREFULLY: By reading this, you agree, on behalf of your employer, to release me from all obligations and waivers arising from any and all NON-NEGOTIATED agreements, licenses, terms-of-service, shrinkwrap, clickwrap, browsewrap, confidentiality, non-disclosure, non-compete and acceptable use policies (\"BOGUS AGREEMENTS\") that I have entered into with your employer, its partners, licensors, agents and assigns, in perpetuity, without prejudice to my ongoing rights and privileges. You further represent that you have the authority to release me from any BOGUS AGREEMENTS on behalf of your employer. ISSN: 3066-764X",
+   "url": "https://pluralistic.net/2026/12/12/vaderism",
+   "source": "Pluralistic",
+   "domain": "pluralistic.net",
+   "published_at": "2026-12-12T19:01:54+00:00",
+   "score": 4.8,
+   "permanence": 4.0,
+   "resonance": 2.926,
+   "hn_points": 15,
+   "reach_multiplier": 1.8,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (15 points)",
+   "sources": [
+    {
+     "source": "Pluralistic",
+     "url": "https://pluralistic.net/2026/12/12/vaderism",
+     "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)"
+    }
+   ]
+  },
+  {
+   "id": "ideas-64f31090e92b",
+   "lane": "ideas",
+   "headline": "\u2605 Skydemo",
+   "summary": "Some great demos are *only* great demos. Other great demos are also great products. ChatGPT Skydive is the former, not the latter.",
+   "url": "https://daringfireball.net/2026/12/skydemo",
+   "source": "Daring Fireball",
+   "domain": "daringfireball.net",
+   "published_at": "2026-12-17T20:37:29+00:00",
+   "score": 3.7,
+   "permanence": 4.5,
+   "resonance": 1.299,
+   "hn_points": 2,
+   "reach_multiplier": null,
+   "scored_by": "deterministic",
+   "why": "Discussed on Hacker News (2 points)",
+   "sources": [
+    {
+     "source": "Daring Fireball",
+     "url": "https://daringfireball.net/2026/12/skydemo",
+     "title": "\u2605 Skydemo"
     }
    ]
   }
