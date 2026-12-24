@@ -1,18 +1,26 @@
 {
  "id": "ae2a1966e19990c0",
- "headline": "STAT+: FTC forces anesthesia giant backed by Welsh Carson to scale back operations in Texas",
- "consensus_summary": "The Federal Trade Commission and U.S.",
- "summary_long": "The Federal Trade Commission and U.S. Anesthesia Partners (USAP) have revealed a settlement that will require the large private-equity backed anesthesia practice to unwind significant parts of its business in Texas that antitrust officials said led to higher prices and fewer choices for patients. The settlement, some of which remains under seal, requires USAP to terminate \u201cexclusive\u201d contracts with five hospitals in Houston and five hospitals in Dallas.",
- "simple_summary": "The Federal Trade Commission and U.S.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "FTC settlement forces private equity-backed anesthesia firm to divest Texas contracts",
+ "consensus_summary": "The Federal Trade Commission has reached a settlement with U.S. Anesthesia Partners (USAP) to resolve antitrust allegations regarding the firm's market dominance in Texas. Under the agreement, USAP must terminate exclusive contracts with ten hospitals in Houston and Dallas and release over 200 clinicians from noncompete agreements. Additionally, the firm is now required to seek federal approval for any future acquisitions in the anesthesiology sector.",
+ "summary_long": "The Federal Trade Commission has reached a settlement with U.S. Anesthesia Partners (USAP) to resolve antitrust allegations regarding the firm's market dominance in Texas. Under the agreement, USAP must terminate exclusive contracts with ten hospitals in Houston and Dallas and release over 200 clinicians from noncompete agreements. Additionally, the firm is now required to seek federal approval for any future acquisitions in the anesthesiology sector. The action follows federal investigations into whether private equity-backed consolidation in medical specialties has led to artificially inflated prices and reduced patient choice. By forcing the termination of exclusive contracts and the release of clinicians from restrictive covenants, the FTC aims to restore competition in the Texas market. The settlement also imposes a long-term oversight mechanism, requiring USAP to obtain prior approval for future acquisitions, signaling a broader regulatory effort to curb the influence of private equity in healthcare delivery.",
+ "simple_summary": "A large company that provides anesthesia services in Texas must end its exclusive deals with ten hospitals. The company also has to let its doctors work for other employers if they choose. This change is meant to lower costs and give patients more options for their care.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Sources vary on whether the settlement is currently finalized or subject to pending federal court approval."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
  "pre_score": 4.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Policy & Law",
   "Science & Medicine"
  ],
  "source_count": 3,
@@ -63,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-22T17:36:36+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-22T17:36:36+00:00"

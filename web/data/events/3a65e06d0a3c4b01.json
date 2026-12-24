@@ -1,19 +1,26 @@
 {
  "id": "3a65e06d0a3c4b01",
- "headline": "Happy Linux 7.4 release to all who celebrate: What\u2019s inside",
- "consensus_summary": "ZDNET\u2019s power user brief - As Linus hoped, we have a fresh new Linux kernel under our Christmas tree.",
- "summary_long": "ZDNET\u2019s power user brief - As Linus hoped, we have a fresh new Linux kernel under our Christmas tree. - Linux 7.4 includes early support for Apple M4 and A18 chips. - With that done, Torvalds wants developers to take some time off until the new year.",
- "simple_summary": "ZDNET\u2019s power user brief - As Linus hoped, we have a fresh new Linux kernel under our Christmas tree.",
- "sources_differ": null,
+ "headline": "Linux Kernel 7.4 Released with Rust-Based Android Binder",
+ "consensus_summary": "Linus Torvalds has officially released Linux kernel 7.4, marking a significant milestone by replacing the C-based Android Binder driver with a Rust-based implementation. The release, which Torvalds described as a large but routine update, includes initial support for Apple's M4 and A18 Pro chips and various performance improvements for scheduling and networking.",
+ "summary_long": "The Linux 7.4 kernel has been released, featuring the first wholesale replacement of a major C-based Linux subsystem with a Rust equivalent: the Android Binder driver. This transition represents a significant shift in kernel development practices, emphasizing the integration of memory-safe languages. The release also introduces early, limited support for Apple's M4 and A18 Pro silicon, though full functionality remains a work in progress for the reverse-engineering community. Torvalds noted that the development cycle was particularly active, with record-breaking commit volumes, and he has encouraged maintainers to take a holiday break before the 7.5 merge window begins. While the kernel is now stable, the Apple hardware support is currently restricted to basic console booting, requiring further development to achieve full usability.",
+ "simple_summary": "The team behind the Linux operating system has released a new version of its core software. This update is important because it replaces older computer code with a newer, safer version called Rust. It also adds basic support for the newest Apple computer chips.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Tom's Hardware focuses on specific performance patches for USB drives in the upcoming 7.5 release, while ZDNet emphasizes the architectural shift to Rust in 7.4."
+  }
+ ],
  "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "permanence": 4.5,
+ "composite": 4.2,
  "pre_score": 4.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -29,7 +36,7 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Public Health"
+  "Consumer Tech"
  ],
  "single_source": false,
  "early_developing": false,
@@ -67,8 +74,14 @@
   {
    "at": "2026-12-21T10:05:00+00:00",
    "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "permanence": 5.0,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-24T21:45:52.079093+00:00",
+   "scale": 4.0,
+   "permanence": 4.5,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-21T10:05:00+00:00"

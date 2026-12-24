@@ -5,11 +5,13 @@
  "summary_long": "The Indian Lok Sabha has approved three bills\u2014amending the CGST, IGST, and UTGST Acts\u2014to reform the nation's tax enforcement framework. Key changes include the removal of arrest powers for tax officials and the establishment of a \u20b95 crore threshold for launching criminal prosecution. Additionally, the amendments replace mandatory minimum prison sentences with judicial discretion for fines in certain cases. The legislation also addresses a long-standing legal dispute by retrospectively validating consolidated show-cause notices issued by tax authorities since the inception of the GST regime in 2017. This move aims to settle conflicting high court rulings and ensure that tax disputes are adjudicated based on their merits rather than procedural technicalities regarding notice consolidation. The changes are scheduled to take effect in stages, with IGST amendments starting in January and others in April 2027.",
  "simple_summary": "India's government has changed tax laws to make it harder for officials to arrest people for tax mistakes. They also raised the amount of money involved before someone can be taken to court. These new rules help settle legal arguments about how tax notices were sent out in the past.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.0,
+ "permanence": 5.5,
+ "composite": 5.8,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -71,6 +73,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-24T21:45:52.079093+00:00",
+   "scale": 6.0,
+   "permanence": 5.5,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-24T10:54:05+00:00"

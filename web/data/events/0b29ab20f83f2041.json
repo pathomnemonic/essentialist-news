@@ -1,18 +1,18 @@
 {
  "id": "0b29ab20f83f2041",
- "headline": "OpenAI releases voice- and text-driven computer control agent for desktop apps",
- "consensus_summary": "OpenAI has rolled out a real-time computer-use interface called Skydive for ChatGPT desktop users on macOS and Windows. The tool allows users to control desktop applications using voice or text instructions while the AI processes live video feeds of the screen, operating at speeds significantly faster than previous generations of computer-use agents. The release is currently available to subscribers on specific business and professional tiers, accompanied by newly redesigned real-time safety monitoring and privacy controls.",
- "summary_long": "OpenAI has introduced Skydive, a new desktop interface for ChatGPT designed to operate software through real-time voice and text commands. By streaming live video feeds of the user's desktop rather than relying on discrete screenshot loops, the agent can click, type, and navigate applications at speeds up to 26 times faster than earlier computer-use features. The rollout is immediately available to business and high-tier professional subscribers on macOS, with Windows availability following. While reviewers and industry analysts note the dramatic potential for productivity gains by eliminating manual keyboard and mouse interactions, early assessments also highlight significant barriers to enterprise adoption, specifically regarding cost, privacy safeguards, and security risks inherent in autonomous system navigation.",
- "simple_summary": "A new computer program lets people control their computers just by talking or typing to an artificial intelligence helper. The software can watch your computer screen and click buttons or open apps for you much faster than before. Right now, this tool is only available for certain paid subscribers on Mac and Windows computers.",
+ "headline": "OpenAI releases real-time computer-control agent Skydive",
+ "consensus_summary": "OpenAI has released Skydive, a voice- and text-driven desktop agent integrated into the ChatGPT app that allows users to interact with their operating system and applications in real time. Operating at speeds significantly faster than previous iterations through continuous video and audio streaming, the tool executes complex desktop workflows while prioritizing user interruption and feedback. The feature is currently rolling out to macOS Pro and Business Premium users outside select European regions.",
+ "summary_long": "OpenAI has rolled out Skydive, a real-time computer-control interface for its ChatGPT desktop application designed to translate natural language into direct desktop actions. Built on improvements from the GPT-6 model family, Skydive streams continuous video of the desktop and audio inputs directly to the model, eliminating the latency of traditional screenshot-based loops and performing desktop tasks several times faster than previous capabilities. The system supports voice and text collaboration, allowing users to interrupt or guide the agent at any point. While analysts and early testers view the technology as a potential shift in how humans interact with operating systems, adoption hurdles remain regarding cost, security, and privacy across enterprise environments. The feature is currently available to macOS Pro and Business Premium users in select jurisdictions, with Windows support anticipated.",
+ "simple_summary": "OpenAI built a new tool called Skydive that lets you control your computer using only your voice or typed words. The artificial intelligence watches your screen and clicks through apps for you much faster than before. Right now, it is available to certain paying users on Mac computers.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the personal productivity experience of working without a mouse, while others focus primarily on enterprise security and cost hurdles."
+   "text": "Some outlets emphasize the breakthrough in operational speed and user experience, while others highlight the accompanying privacy and cost concerns for businesses."
   }
  ],
- "scale": 7.5,
- "permanence": 6.5,
- "composite": 7.0,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.9,
  "score_flags": [],
  "summary_kind": "llm",
@@ -32,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -76,9 +78,9 @@
  "score_history": [
   {
    "at": "2026-12-14T18:00:00+00:00",
-   "scale": 7.5,
-   "permanence": 6.5,
-   "composite": 7.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-14T18:00:00+00:00"

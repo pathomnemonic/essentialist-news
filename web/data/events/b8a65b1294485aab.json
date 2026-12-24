@@ -1,19 +1,24 @@
 {
  "id": "b8a65b1294485aab",
- "headline": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
- "consensus_summary": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.",
- "summary_long": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code. We are introducing GPT\u20116.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We\u2019re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.",
- "simple_summary": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "OpenAI Releases Autonomous Cybersecurity Model Capable of Finding and Patching Exploits",
+ "consensus_summary": "OpenAI has released GPT-6.2 Cyber, a specialized artificial intelligence model designed to conduct automated vulnerability research, execute binary reverse engineering, and patch software without requiring source code. According to the company, the model can independently discover complex exploit chains and generate tested fixes across various operating systems, firmware, and hardware devices. Access to the new model is currently restricted to select enterprise customers through the company's Daybreak platform under enhanced safety monitoring.",
+ "summary_long": "OpenAI has released GPT-6.2 Cyber, a specialized artificial intelligence model designed to conduct automated vulnerability research, execute binary reverse engineering, and patch software without requiring source code. According to the company, the model can independently discover complex exploit chains and generate tested fixes across various operating systems, firmware, and hardware devices. Access to the new model is currently restricted to select enterprise customers through the company's Daybreak platform under enhanced safety monitoring. The release highlights a significant shift in automated security capabilities, as advanced AI systems transition from assisting human researchers to independently navigating hardened software environments, identifying zero-day vulnerabilities, and deploying patches. While developers and defenders argue the technology is necessary to keep pace with automated threats, the ability of such models to autonomously generate working exploit chains raises critical challenges for digital infrastructure security.",
+ "simple_summary": "A technology company has released a new artificial intelligence tool that can automatically find security flaws in computer software and fix them without needing the original program code. This tool can test computer systems for weaknesses much faster than humans can. Experts say it can be used by defenders to secure software, but it also raises concerns because it is very good at finding ways to break into systems.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the defensive utility of automated patching, while others focus heavily on the model's proficiency in generating powerful exploits."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 7.0,
+ "composite": 7.2,
  "pre_score": 4.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -63,9 +70,9 @@
  "score_history": [
   {
    "at": "2026-12-21T00:00:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 7.5,
+   "permanence": 7.0,
+   "composite": 7.2
   }
  ],
  "event_date": "2026-12-21T00:00:00+00:00"

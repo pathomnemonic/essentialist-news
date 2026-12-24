@@ -1,19 +1,25 @@
 {
  "id": "ade4f8a97a0b444e",
- "headline": "There has never been a scandal like the Jensen Huang affair",
- "consensus_summary": "A journey through the annals of corporate crises",
- "summary_long": "A journey through the annals of corporate crises",
- "simple_summary": "A journey through the annals of corporate crises",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Nvidia CEO Jensen Huang Resigns Amid Espionage and Sanction Evasion Scandal",
+ "consensus_summary": "Nvidia CEO Jensen Huang has resigned following revelations of an affair with an alleged Chinese spy and GPU smuggler, an incident that has also drawn US Commerce Secretary Howard Lutnick into political scrutiny. The scandal revealed that hundreds of thousands of advanced graphics processing units were smuggled into China despite export controls, prompting the departure of Huang and forcing the tech giant to transition to new leadership.",
+ "summary_long": "Nvidia CEO Jensen Huang has stepped down following a major corporate crisis involving an affair with an alleged Chinese spy and GPU smuggler. Investigations and reporting revealed that approximately 240,000 restricted graphics processing units were smuggled into China under the watch of company leadership, a breach that has directly implicated US Commerce Secretary Howard Lutnick, who was briefed on the matter by administration officials. The sudden departure of Huang marks a critical turning point for Nvidia, a company historically structured entirely around his leadership, and highlights vulnerabilities in the enforcement of high-technology export controls. The fallout forces the world's most valuable chipmaker to navigate a difficult transition while dealing with regulatory and reputational damage.",
+ "simple_summary": "The head of the giant tech company Nvidia, Jensen Huang, has stepped down from his job. It was discovered that he had a relationship with a person accused of being a spy who illegally smuggled computer chips into China. The company now has to find a way to run without the leader who built it.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Financial outlets focus primarily on corporate governance and succession challenges, whereas independent reporting emphasizes the geopolitical implications of smuggled military-grade GPUs."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 6.5,
+ "composite": 7.0,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -26,8 +32,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -84,9 +94,9 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 6.5,
+   "composite": 7.0
   }
  ],
  "event_date": "2026-11-11T00:56:40+00:00"
