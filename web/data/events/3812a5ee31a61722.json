@@ -1,0 +1,96 @@
+{
+ "id": "3812a5ee31a61722",
+ "headline": "Developers run unmodified iOS natively on an Android smartphone using an AI-assisted translation layer",
+ "consensus_summary": "Software developers have successfully run an unmodified version of Apple's iOS operating system natively on a Samsung Galaxy S26 smartphone without using an emulator. Operating through an application called iDroid, the system translates iOS code to execute directly on the Android device's ARM64 CPU using a small kernel substitute. While core functions such as the native camera app operate successfully, features relying on Apple ecosystem services like iCloud and the App Store remain inaccessible.",
+ "summary_long": "Software developers have successfully executed an unmodified version of Apple's iOS operating system natively on a Samsung Galaxy S26 smartphone without relying on an emulator or custom device flashing. The breakthrough is achieved through an application environment that utilizes AI-assisted coding tools to translate iOS binary code, allowing it to run directly on the device's ARM64 CPU via a specialized kernel translation layer. While media reports highlight successful native hardware integration\u2014including switching between device cameras within the Apple camera interface\u2014the software exhibits notable functional limitations, notably the inability to access Apple ecosystem services such as iCloud or the App Store. This development demonstrates an unexpected technical convergence between competing mobile operating systems driven by automated translation tooling.",
+ "simple_summary": "Some computer programmers found a way to run Apple's iPhone software directly on a Samsung Android phone using a special app. The phone runs the Apple system without needing to replace its original software or use a slow simulator. However, you still cannot use Apple services like the App Store or cloud storage on the device.",
+ "sources_differ": null,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 6,
+ "news_source_count": 3,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "en",
+  "es"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "Android Authority",
+  "El Universal"
+ ],
+ "links": [
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/descubre-y-compra/galaxy-s26-ultra-precio-en-mexico-y-que-version-elegir",
+   "title": "Galaxy S26 Ultra: precio en M\u00e9xico, c\u00e1mara nocturna y qu\u00e9 versi\u00f3n elegir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/descubre-y-compra/galaxy-watch-9-precio-en-mexico-y-que-tamano-elegir",
+   "title": "Galaxy Watch 9: precio en M\u00e9xico y qu\u00e9 tama\u00f1o elegir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/descubre-y-compra/galaxy-watch-ultra-2-precio-en-mexico-y-para-quien-vale-la-pena",
+   "title": "Galaxy Watch Ultra 2: precio en M\u00e9xico y para qui\u00e9n vale la pena",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator",
+   "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587",
+   "title": "vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-s26-ultra-under-1000-deal-3749720",
+   "title": "Save $400 on the Galaxy S26 Ultra as it dips below $1,000",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-22T12:44:16+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-22T12:44:16+00:00"
+}

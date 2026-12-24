@@ -1,19 +1,24 @@
 {
  "id": "0b29ab20f83f2041",
- "headline": "Meet Skydive",
- "consensus_summary": "Use your computer at the speed of thought.",
- "summary_long": "Use your computer at the speed of thought. Update on December 18, 2026: Skydive is now available in the ChatGPT desktop app for Windows. Skydive is a new interface for your computer that turns words into actions.",
- "simple_summary": "Use your computer at the speed of thought.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "OpenAI Launches Voice-Driven Computer Control Agent for ChatGPT",
+ "consensus_summary": "OpenAI has released a new desktop interface called Skydive, allowing ChatGPT Pro and Business users to control Mac computers using real-time voice or text instructions. The tool streams live video and audio directly to the underlying model, enabling the AI to navigate applications, click, and type significantly faster than previous computer-use iterations. Built-in safety systems and user-override controls accompany the rollout, though analysts have noted potential barriers regarding privacy, security, and operational costs.",
+ "summary_long": "OpenAI has introduced Skydive, a real-time computer-control agent integrated into the ChatGPT desktop application for macOS and Windows. Designed to function as a new interface between users and their operating systems, the tool processes continuous video and audio streams to execute complex workflows at speeds substantially higher than earlier generation computer-use implementations. Users can guide the system using natural voice commands or text while retaining the ability to interrupt or take manual control at any moment. While the technological advancement signals a shift toward conversational operating system navigation, industry analysts highlight significant remaining hurdles related to enterprise adoption, cost structures, and data privacy safeguards.",
+ "simple_summary": "OpenAI made a new tool for ChatGPT that lets people control their computers just by talking to it. The computer can open apps, click buttons, and do tasks much faster than before. While it makes using software easier, experts point out that people will need to watch out for privacy and safety issues.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the breakthrough in interaction speed and potential workflow transformation, while others focus primarily on enterprise security and cost barriers."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 7.5,
+ "composite": 7.5,
  "pre_score": 4.9,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -71,9 +76,9 @@
  "score_history": [
   {
    "at": "2026-12-14T18:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 7.5,
+   "composite": 7.5
   }
  ],
  "event_date": "2026-12-14T18:00:00+00:00"

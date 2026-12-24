@@ -1,0 +1,80 @@
+{
+ "id": "3a65e06d0a3c4b01",
+ "headline": "Linux Kernel 7.4 Released with Rust-Based Android Binder",
+ "consensus_summary": "Linus Torvalds has officially released Linux kernel 7.4, marking a significant milestone by replacing the C-based Android Binder driver with a Rust-based implementation. The release, which Torvalds described as a large but routine update, includes initial support for Apple's M4 and A18 Pro chips and various performance improvements for scheduling and networking.",
+ "summary_long": "The Linux 7.4 kernel has been released, featuring the first wholesale replacement of a major C-based Linux subsystem with a Rust equivalent: the Android Binder driver. This transition represents a significant shift in kernel development practices, emphasizing the integration of memory-safe languages. The release also introduces early, limited support for Apple's M4 and A18 Pro silicon, though full functionality remains a work in progress for the reverse-engineering community. Torvalds noted that the development cycle was particularly active, with record-breaking commit volumes, and he has encouraged maintainers to take a holiday break before the 7.5 merge window begins. While the kernel is now stable, the Apple hardware support is currently restricted to basic console booting, requiring further development to achieve full usability.",
+ "simple_summary": "The team behind the Linux operating system has released a new version of its core software. This update is important because it replaces older computer code with a newer, safer version called Rust. It also adds basic support for the newest Apple computer chips.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Tom's Hardware focuses on specific performance patches for USB drives in the upcoming 7.5 release, while ZDNet emphasizes the architectural shift to Rust in 7.4."
+  }
+ ],
+ "scale": 4.0,
+ "permanence": 5.0,
+ "composite": 4.5,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Tom's Hardware",
+  "ZDNet",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Linux-Kernel-7-4-erschienen-11567640.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Linux-Kernel 7.4 erschienen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/tech/linux-7-4-release-torvalds",
+   "title": "Happy Linux 7.4 release to all who celebrate: What\u2019s inside",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-with-an-ai-assistant",
+   "title": "Linux 7.5 makes cheap USB flash drives up to 3x faster",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/tech/linux-7-4-release-torvalds",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-21T10:05:00+00:00",
+   "scale": 4.0,
+   "permanence": 5.0,
+   "composite": 4.5
+  }
+ ],
+ "event_date": "2026-12-21T10:05:00+00:00"
+}
