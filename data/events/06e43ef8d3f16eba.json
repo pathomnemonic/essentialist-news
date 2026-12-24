@@ -5,11 +5,13 @@
  "summary_long": "South Korea's 2026 AI initiative has permeated multiple sectors, ranging from government-backed public service agents to the high-stakes semiconductor industry. The government's 'AI for All' program, launched in December, provides citizens with AI-driven assistance for public tasks, while the nation's chipmakers have seen significant labor shifts, including record-breaking bonus structures and a surge in university enrollment for AI-aligned semiconductor degrees. The entertainment sector has also formalized its relationship with the technology; the Korea Music Copyright Association (KOMCA) announced that beginning in 2027, it will implement a royalty system for AI-assisted K-pop, mandating that songwriters declare the use of synthetic composition or lyrics. These developments follow a volatile year for the KOSPI index, which saw record highs driven by AI optimism before experiencing a significant correction. While the government continues to commit billions in funding toward AI infrastructure and startups, the long-term economic stability of this rapid integration remains a subject of debate among financial analysts and the Bank of Korea.",
  "simple_summary": "South Korea is using artificial intelligence for everything from government services to pop music. The country is training more students for tech jobs and paying chip workers higher bonuses because of the AI boom. New rules will also start in 2027 to make sure human musicians get paid fairly when they use AI to help write songs.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 5.5,
+ "composite": 5.5,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -74,6 +76,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-24T21:45:52.079093+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-24T05:17:54+00:00"
