@@ -1,6 +1,6 @@
 {
  "lane": "ideas",
- "generated_at": "2026-12-24T14:40:05.748162+00:00",
+ "generated_at": "2026-12-24T15:50:49.424536+00:00",
  "items": [
   {
    "id": "ideas-16d7bc63ca5c",
@@ -11,114 +11,18 @@
    "source": "The Marginalian",
    "domain": "themarginalian.org",
    "published_at": "2026-12-21T01:43:24+00:00",
-   "score": 7.0,
-   "permanence": 5.0,
-   "resonance": 5.889,
-   "hn_points": 180,
-   "reach_multiplier": 36.0,
+   "score": 7.6,
+   "permanence": 6.0,
+   "resonance": 5.894,
+   "hn_points": 181,
+   "reach_multiplier": 36.2,
    "scored_by": "gemini",
-   "why": "Broke out at 36 times its blog's usual reach, with 180 points on Hacker News",
+   "why": "Broke out at 36 times its blog's usual reach, with 181 points on Hacker News",
    "sources": [
     {
      "source": "The Marginalian",
      "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
      "title": "The Woman Who Mapped the Moon"
-    }
-   ]
-  },
-  {
-   "id": "ideas-a5bd5b134ee0",
-   "lane": "ideas",
-   "headline": "AI Computers",
-   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
-   "url": "https://stratechery.com/2026/ai-computers",
-   "source": "Stratechery",
-   "domain": "stratechery.com",
-   "published_at": "2026-12-14T11:45:43+00:00",
-   "score": 6.6,
-   "permanence": 7.0,
-   "resonance": 3.045,
-   "hn_points": 10,
-   "reach_multiplier": 2.0,
-   "scored_by": "gemini",
-   "why": "Discussed on Hacker News (10 points)",
-   "sources": [
-    {
-     "source": "Stratechery",
-     "url": "https://stratechery.com/2026/ai-computers",
-     "title": "AI Computers"
-    }
-   ]
-  },
-  {
-   "id": "ideas-f08f34eb75ba",
-   "lane": "ideas",
-   "headline": "Why won\u2019t California burn?",
-   "summary": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won\u2019t do it.",
-   "url": "https://worksinprogress.co/issue/why-wont-california-burn",
-   "source": "Works in Progress",
-   "domain": "worksinprogress.co",
-   "published_at": "2026-12-16T10:34:29+00:00",
-   "score": 6.1,
-   "permanence": 8.0,
-   "resonance": 1.609,
-   "hn_points": 2,
-   "reach_multiplier": null,
-   "scored_by": "gemini",
-   "why": "Discussed on Hacker News (2 points)",
-   "sources": [
-    {
-     "source": "Works in Progress",
-     "url": "https://worksinprogress.co/issue/why-wont-california-burn",
-     "title": "Why won\u2019t California burn?"
-    }
-   ]
-  },
-  {
-   "id": "ideas-1e35742be1c8",
-   "lane": "ideas",
-   "headline": "The fall and rise of the American boarding house",
-   "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
-   "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
-   "source": "Works in Progress",
-   "domain": "worksinprogress.co",
-   "published_at": "2026-12-21T11:13:50+00:00",
-   "score": 5.8,
-   "permanence": 6.0,
-   "resonance": 2.708,
-   "hn_points": 7,
-   "reach_multiplier": 1.4,
-   "scored_by": "gemini",
-   "why": "Discussed on Hacker News (7 points)",
-   "sources": [
-    {
-     "source": "Works in Progress",
-     "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
-     "title": "The fall and rise of the American boarding house"
-    }
-   ]
-  },
-  {
-   "id": "ideas-96f349ad0804",
-   "lane": "ideas",
-   "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we\u2019ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don\u2019t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don\u2019t want Claude to feed an intelligence explosion that humans can\u2019t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don\u2019t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-   "source": "Simon Willison",
-   "domain": "simonwillison.net",
-   "published_at": "2026-12-21T23:47:39+00:00",
-   "score": 5.7,
-   "permanence": 3.0,
-   "resonance": 4.916,
-   "hn_points": 718,
-   "reach_multiplier": 13.5,
-   "scored_by": "gemini",
-   "why": "Broke out at 14 times its blog's usual reach, with 718 points on Hacker News",
-   "sources": [
-    {
-     "source": "Simon Willison",
-     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
     }
    ]
   },
@@ -131,8 +35,8 @@
    "source": "Astral Codex Ten",
    "domain": "astralcodexten.com",
    "published_at": "2026-12-23T21:17:16+00:00",
-   "score": 5.6,
-   "permanence": 6.0,
+   "score": 6.2,
+   "permanence": 7.0,
    "resonance": 2.565,
    "hn_points": 6,
    "reach_multiplier": 1.2,
@@ -143,6 +47,30 @@
      "source": "Astral Codex Ten",
      "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
      "title": "The Hard Problem Of Consciousness Doesn\u2019t Correlate With Anything"
+    }
+   ]
+  },
+  {
+   "id": "ideas-a5bd5b134ee0",
+   "lane": "ideas",
+   "headline": "AI Computers",
+   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "url": "https://stratechery.com/2026/ai-computers",
+   "source": "Stratechery",
+   "domain": "stratechery.com",
+   "published_at": "2026-12-14T11:45:43+00:00",
+   "score": 6.0,
+   "permanence": 6.0,
+   "resonance": 3.045,
+   "hn_points": 10,
+   "reach_multiplier": 2.0,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (10 points)",
+   "sources": [
+    {
+     "source": "Stratechery",
+     "url": "https://stratechery.com/2026/ai-computers",
+     "title": "AI Computers"
     }
    ]
   },
@@ -195,6 +123,54 @@
    ]
   },
   {
+   "id": "ideas-96f349ad0804",
+   "lane": "ideas",
+   "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we\u2019ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don\u2019t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don\u2019t want Claude to feed an intelligence explosion that humans can\u2019t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don\u2019t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "source": "Simon Willison",
+   "domain": "simonwillison.net",
+   "published_at": "2026-12-21T23:47:39+00:00",
+   "score": 5.1,
+   "permanence": 2.0,
+   "resonance": 4.916,
+   "hn_points": 718,
+   "reach_multiplier": 13.5,
+   "scored_by": "gemini",
+   "why": "Broke out at 14 times its blog's usual reach, with 718 points on Hacker News",
+   "sources": [
+    {
+     "source": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+    }
+   ]
+  },
+  {
+   "id": "ideas-d29aae8fd70c",
+   "lane": "ideas",
+   "headline": "How to Take Care of Rabbits",
+   "summary": "A short but definitive guide.",
+   "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
+   "source": "Noahpinion",
+   "domain": "noahpinion.blog",
+   "published_at": "2026-12-15T09:12:05+00:00",
+   "score": 5.1,
+   "permanence": 7.0,
+   "resonance": 1.099,
+   "hn_points": 1,
+   "reach_multiplier": null,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (1 points)",
+   "sources": [
+    {
+     "source": "Noahpinion",
+     "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
+     "title": "How to Take Care of Rabbits"
+    }
+   ]
+  },
+  {
    "id": "ideas-db0d65163de5",
    "lane": "ideas",
    "headline": "Mapping our dynamic minds",
@@ -215,6 +191,30 @@
      "source": "Aeon",
      "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
      "title": "Mapping our dynamic minds"
+    }
+   ]
+  },
+  {
+   "id": "ideas-f08f34eb75ba",
+   "lane": "ideas",
+   "headline": "Why won\u2019t California burn?",
+   "summary": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won\u2019t do it.",
+   "url": "https://worksinprogress.co/issue/why-wont-california-burn",
+   "source": "Works in Progress",
+   "domain": "worksinprogress.co",
+   "published_at": "2026-12-16T10:34:29+00:00",
+   "score": 4.9,
+   "permanence": 6.0,
+   "resonance": 1.609,
+   "hn_points": 2,
+   "reach_multiplier": null,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (2 points)",
+   "sources": [
+    {
+     "source": "Works in Progress",
+     "url": "https://worksinprogress.co/issue/why-wont-california-burn",
+     "title": "Why won\u2019t California burn?"
     }
    ]
   },
@@ -267,26 +267,26 @@
    ]
   },
   {
-   "id": "ideas-d29aae8fd70c",
+   "id": "ideas-1e35742be1c8",
    "lane": "ideas",
-   "headline": "How to Take Care of Rabbits",
-   "summary": "A short but definitive guide.",
-   "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
-   "source": "Noahpinion",
-   "domain": "noahpinion.blog",
-   "published_at": "2026-12-15T09:12:05+00:00",
-   "score": 3.6,
-   "permanence": 4.5,
-   "resonance": 1.099,
-   "hn_points": 1,
-   "reach_multiplier": null,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (1 points)",
+   "headline": "The fall and rise of the American boarding house",
+   "summary": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+   "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
+   "source": "Works in Progress",
+   "domain": "worksinprogress.co",
+   "published_at": "2026-12-21T11:13:50+00:00",
+   "score": 4.6,
+   "permanence": 4.0,
+   "resonance": 2.708,
+   "hn_points": 7,
+   "reach_multiplier": 1.4,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (7 points)",
    "sources": [
     {
-     "source": "Noahpinion",
-     "url": "https://www.noahpinion.blog/p/how-to-take-care-of-rabbits",
-     "title": "How to Take Care of Rabbits"
+     "source": "Works in Progress",
+     "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house",
+     "title": "The fall and rise of the American boarding house"
     }
    ]
   }
