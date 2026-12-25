@@ -1,20 +1,22 @@
 {
  "id": "01ccf7eb6dc3b7a0",
- "headline": "US Congress passes major energy permitting and infrastructure reform bill",
- "consensus_summary": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act of 2026, a sweeping energy permitting and infrastructure reform package awaiting President Trump's signature. The legislation modifies bedrock environmental laws and introduces provisions designed to accelerate the construction of high-voltage transmission lines, while simultaneously providing regulatory tailwinds for fossil-fuel projects. The bill has generated deep divisions within the environmental community, splitting climate groups and lawmakers over whether its transmission benefits outweigh potential rollbacks to environmental protections and increased fossil-fuel development.",
- "summary_long": "The United States Congress has approved the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), sending the controversial energy permitting and infrastructure reform legislation to President Donald Trump's desk. The package introduces sweeping changes to several foundational environmental statutes, including the National Environmental Policy Act, the Clean Water Act, and the Endangered Species Act, aimed at speeding up major infrastructure projects. Proponents and independent modelers argue that the legislation's provisions to fast-track high-voltage power lines are vital for expanding the nation's renewable energy capacity and decarbonizing the electrical grid. Conversely, major environmental organizations and progressive lawmakers warn that the law weakens essential community safeguards and provides lasting support for fossil-fuel infrastructure. The bill represents a rare bipartisan compromise on energy policy, backed by segments of the clean energy industry, oil and gas developers, and trade unions, even as climate groups remain deeply fractured over its net emissions impact.",
- "simple_summary": "The United States Congress passed a major new law to make it faster and easier to build energy projects like power lines and power plants. Supporters say it will help bring more clean solar and wind energy to the power grid, but critics worry it weakens important environmental rules and could increase pollution.",
+ "headline": "US Congress passes major bipartisan energy permitting and infrastructure reform bill",
+ "consensus_summary": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act of 2026, a sweeping energy permitting and infrastructure reform package aimed at accelerating both renewable energy transmission and fossil-fuel projects. The legislation passed the House following earlier Senate approval and is expected to be signed into law by President Donald Trump.",
+ "summary_long": "The United States Congress has passed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), a major infrastructure and energy permitting reform bill. The legislation aims to address the slow pace of high-voltage power line construction, which is widely considered a primary bottleneck for expanding renewable energy on the power grid. To secure broad bipartisan support, the bill also includes provisions that benefit fossil-fuel power plants, pipelines, and data-center developments while modifying bedrock environmental statutes such as the Clean Water Act and the National Environmental Policy Act. While clean energy advocates and industry groups largely welcomed the transmission reforms, major environmental organizations opposed the legislation, arguing that its changes to environmental safeguards and fossil-fuel permitting could increase planet-warming emissions.",
+ "simple_summary": "The US Congress has passed a new law to make it faster and easier to build energy projects like power lines and power plants. Supporters say it will help clean energy grow, but opponents worry it will weaken environmental protections and help fossil fuels.",
  "sources_differ": [
   {
    "type": "forecast",
-   "text": "Independent modeling firms disagree on whether the bill will reduce overall carbon emissions or increase them under future administration policies."
+   "text": "Some independent modeling suggests the bill will reduce overall emissions, while other projections indicate it could increase them depending on future administrative policies."
   }
  ],
- "scale": 5.0,
- "permanence": 6.5,
- "composite": 5.8,
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -32,9 +34,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
-  "Legislation"
+  "Legislation",
+  "Renewables"
  ],
  "single_source": false,
  "early_developing": false,
@@ -78,9 +83,9 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 5.0,
-   "permanence": 6.5,
-   "composite": 5.8
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"
