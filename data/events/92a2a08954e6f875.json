@@ -1,24 +1,26 @@
 {
  "id": "92a2a08954e6f875",
- "headline": "SpaceX acknowledges throttling Starlink in Ukraine due to unauthorized drone use",
- "consensus_summary": "SpaceX has formally acknowledged that it intentionally applied speed restrictions to Ukraine's Starlink satellite internet connections in October, citing extensive unauthorized military drone operations that violated its terms of service. The company stated that while restrictions over Russian-occupied territories remain to prevent offensive drone usage, limits elsewhere have been lifted. Ukrainian officials disputed the characterization, maintaining that low-speed aerial platform usage fell within an existing agreement involving the U.S. Air Force, and reported that the throttling hindered defensive operations against incoming Russian attacks.",
- "summary_long": "SpaceX has formally acknowledged that it intentionally applied speed restrictions to Ukraine's Starlink satellite internet connections in October, citing extensive unauthorized military drone operations that violated its terms of service. The company stated that while restrictions over Russian-occupied territories remain to prevent offensive drone usage, limits elsewhere have been lifted. Ukrainian officials disputed the characterization, maintaining that low-speed aerial platform usage fell within an existing agreement involving the U.S. Air Force, and reported that the throttling hindered defensive operations against incoming Russian attacks. The public admission follows months of tension and conflicting accounts between Kyiv, Elon Musk's company, and Washington regarding private corporate control over critical wartime communications infrastructure. Analysts and lawmakers in the United States have raised questions regarding the intersection of commercial space ventures, Department of Defense contracts, and geopolitical strategy, prompting calls for greater transparency and legislative oversight of private satellite networks used in active conflict zones.",
- "simple_summary": "SpaceX admitted it slowed down internet speeds for Ukraine's military in October because it found unauthorized drone use on its network. Ukraine said the drones were used for defense and were part of an agreement with the U.S. Air Force. The dispute has raised questions about a private company's power over communications during a war.",
+ "headline": "SpaceX Confirms Throttling Starlink Speeds in Ukraine Over Unauthorized Drone Operations",
+ "consensus_summary": "SpaceX has formally acknowledged that it imposed speed limits on Ukraine's access to the Starlink satellite network in October, citing extensive unauthorized use of the system for military drone operations. The company stated that commercial Starlink terminals were not contracted or permitted for fast-moving airborne platforms, prompting restrictions that left limitations in place over Russian-occupied territories while lifting them elsewhere. Ukrainian officials disputed the action, arguing that low-speed aerial platform usage was implicitly covered under existing agreements with the U.S. Air Force and implemented without prior warning.",
+ "summary_long": "SpaceX has acknowledged for the first time that it imposed speed restrictions on Ukraine's Starlink satellite internet network in October, stating that the measures were necessary after discovering unauthorized military drone operations using commercial terminals. The company maintained that its contracts did not cover the use of the network for fast-moving airborne platforms and that restrictions remain active over Russian-occupied areas to prevent offensive drone strikes, although limits have otherwise been eased. Ukrainian diplomats and military analysts strongly disputed this account, asserting that the operations complied with agreements coordinated through the U.S. Air Force and that the sudden throttling compromised critical defense capabilities against incoming attacks. The admission has intensified scrutiny in Washington, where lawmakers from both parties are examining the private aerospace company's operational role and contractual obligations in an active conflict zone.",
+ "simple_summary": "The company SpaceX admitted that it slowed down internet speeds for Ukraine's military in October. SpaceX said Ukraine was using the satellite service for drones in ways that were not allowed. Ukraine said the actions were part of its defense against attacks and were a surprise.",
  "sources_differ": [
   {
-   "type": "fact",
-   "text": "SpaceX claims Ukraine used commercial terminals for drones outside the contract, while Ukrainian officials state the operations were covered under existing agreements with the U.S. Air Force."
+   "type": "framing",
+   "text": "Some outlets emphasize SpaceX's technical justification regarding contract terms, while others focus on the disruption to Ukraine's military defenses."
   },
   {
    "type": "interpretation",
-   "text": "SpaceX frames the restrictions as a technical enforcement of contract terms, whereas outside analysts and Ukrainian representatives suggest the decision was political and driven by leadership."
+   "text": "Outside analysts suggest the speed limits may stem from political directives involving company leadership, contrasting with SpaceX's technical explanation."
   }
  ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -40,9 +42,7 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [
-  "Conflict"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -205,6 +205,12 @@
  "score_history": [
   {
    "at": "2026-12-23T19:12:10+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-25T18:58:07.193265+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

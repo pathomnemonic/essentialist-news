@@ -1,19 +1,27 @@
 {
  "id": "3ea86ccbca0be51e",
- "headline": "SpaceX successfully catches booster after Starship rocket launch",
- "consensus_summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
- "summary_long": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth. It's the first of two rocket stages SpaceX aims to catch and eventually reuse. The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
- "simple_summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
- "sources_differ": null,
+ "headline": "SpaceX successfully captures both Starship stages in first orbital rocket full recovery",
+ "consensus_summary": "SpaceX successfully executed the first-ever full recovery of an orbital launch system by capturing both the Super Heavy booster and the Starship upper stage using mechanical launch pad arms in Texas. The flight test achieved complete reuse capability of all major rocket elements, marking a significant milestone in reducing orbital launch costs.",
+ "summary_long": "SpaceX achieved a major milestone in aerospace engineering during its 16th Starship flight test by successfully executing a full recovery of both the Super Heavy booster and the Starship upper stage. Both components returned from orbit to the launch site in Texas and were intercepted mid-air by the mechanical arms of the launch tower. This unprecedented 'double catch' represents the first time an entire orbital-class launch system has been recovered intact for potential reuse. While the successful recovery validates the mechanical and guidance systems required for rapid turnaround, the harder test\u2014flying these recovered vehicles again\u2014lies ahead as the company prepares future operations.",
+ "simple_summary": "SpaceX successfully caught both parts of its giant Starship rocket using large metal arms on the ground. This is the first time an entire rocket that went into space has been caught and saved to be used again.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the broader economic impact on space launch costs, while others focus on the engineering novelty of the mechanical catch."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 6.3,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Science & Medicine"
  ],
  "source_count": 9,
  "outlet_count": 9,
@@ -146,6 +154,12 @@
  "score_history": [
   {
    "at": "2026-12-21T21:48:39+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-25T18:58:07.193265+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
