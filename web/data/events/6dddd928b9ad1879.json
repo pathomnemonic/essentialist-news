@@ -1,21 +1,25 @@
 {
  "id": "6dddd928b9ad1879",
- "headline": "China's central bank vows to maintain financial market stability",
- "consensus_summary": "The Lufkin Daily News",
- "summary_long": "The Lufkin Daily News",
- "simple_summary": "The Lufkin Daily News",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
- "pre_score": 5.3,
- "score_flags": [
-  "intent_cap"
+ "headline": "China's Central Bank Pledges Market Stability After Bond Yields Decline",
+ "consensus_summary": "The People's Bank of China has issued a formal pledge to maintain financial market stability following a significant slide in government bond yields that triggered regulatory warnings. Central bank officials emphasized their commitment to preventing systemic risks in the domestic debt market amidst growing economic uncertainties.",
+ "summary_long": "The People's Bank of China has issued a formal commitment to maintain financial market stability following a sharp decline in government bond yields that raised concerns among financial regulators. The central bank's committee warned against excessive risk-taking in the debt market, signaling a more explicit stance on intervention to prevent asset bubbles and maintain orderly trading conditions. This development reflects ongoing tension between monetary authorities attempting to lower borrowing costs to stimulate a sluggish economy and the risk of destabilizing speculative behavior in fixed-income markets. While multiple outlets confirm the central bank's warnings and pledges of support, reports vary slightly in their interpretation of how aggressively regulators will intervene in daily trading.",
+ "simple_summary": "China's central bank promised to keep the country's financial markets safe and stable. This comes after government bond prices shifted in a way that worried financial regulators. The bank wants to make sure people do not take too many risks with their money.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Outlets differ on whether the central bank's statement signals imminent market intervention or a long-term warning policy."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 5.0,
+ "permanence": 2.5,
+ "composite": 3.8,
+ "pre_score": 5.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Macroeconomics",
+  "Policy & Law"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -31,7 +35,10 @@
  "regions": [
   "Asia"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Central Banks",
+  "Markets"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -100,8 +107,8 @@
   {
    "at": "2026-12-25T11:06:05+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 2.5,
+   "composite": 3.8
   }
  ],
  "event_date": "2026-12-25T11:06:05+00:00"

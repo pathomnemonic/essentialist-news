@@ -1,19 +1,19 @@
 {
  "id": "cd82419dc91c3444",
- "headline": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
- "consensus_summary": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone.",
- "summary_long": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone. To be clear, this isn\u2019t an emulator, it\u2019s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations \u2026 Macworld\u2019s Filipe Esposito says that iOS 27 thinks it\u2019s running on an iPhone 14. iDroid is an app that essentially lets you run iOS on Android [running] just like any other app on your phone.",
- "simple_summary": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone.",
+ "headline": "Developers run unmodified iOS natively on Android hardware via AI-assisted translation",
+ "consensus_summary": "An AI-assisted translation tool has allowed an unmodified version of iOS to run natively on a Samsung Galaxy S26 smartphone without relying on an emulator or hypervisor. Using an application called iDroid and a custom kernel component named ikernel, the software translates iOS code to execute directly on the device's ARM64 processor while operating within a standard app environment. Although core functionalities like switching cameras operate normally, key Apple services such as iCloud and the App Store remain inaccessible.",
+ "summary_long": "An AI-assisted translation tool has enabled an unmodified version of iOS to run natively on a Samsung Galaxy S26 smartphone without relying on an emulator or hypervisor. Using an application called iDroid and a custom kernel component named ikernel, the software translates iOS code to execute directly on the device's ARM64 processor while operating within a standard app environment, requiring no root access or custom ROM flashing. While core hardware features like the native camera app function properly, key Apple ecosystem services such as iCloud and the App Store remain inaccessible. This development highlights the growing capability of AI-assisted code translation to bridge distinct mobile operating system architectures.",
+ "simple_summary": "Some developers made an app that lets a Samsung phone run Apple's iPhone software. The app translates the iPhone code so it works on the Android phone without needing to change the phone's built-in system. Some features work, but you still cannot use Apple services like the App Store.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +27,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +72,9 @@
  "score_history": [
   {
    "at": "2026-12-22T12:44:16+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-22T12:44:16+00:00"
