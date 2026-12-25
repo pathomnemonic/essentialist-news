@@ -1,20 +1,22 @@
 {
  "id": "abe8d5d060b3ee91",
  "headline": "PJM Capacity Auction Hits Price Cap and Records 16.3 GW Shortfall Driven by Data Center Demand",
- "consensus_summary": "The PJM Interconnection grid, the largest in the United States, concluded its capacity auction for the 2029/2030 delivery year by hitting the pre-determined price cap of $337.82 per megawatt-day and recording a reliability shortfall of 16.3 gigawatts. This deficit more than doubles the 6.8-gigawatt shortfall from the previous auction held in July. The capacity constraint is heavily driven by surging electricity demand from data centers and generation resources committing to serve loads outside the auction pool, while fossil fuels continue to make up the vast majority of cleared energy resources.",
- "summary_long": "The PJM Interconnection grid, which spans several mid-Atlantic and Midwestern states, has completed its capacity auction for the 2029/2030 delivery year with prices reaching the predetermined ceiling of $337.82 per megawatt-day. The auction revealed a supply shortfall of 16.3 gigawatts, more than double the 6.8-gigawatt deficit recorded in the prior auction in July. This persistent capacity gap is driven by a combination of surging power demand from expanding data centers, generators bypassing the auction to contract directly with outside loads, and an overall reduction in total participating supply. Independent market monitors and advocacy groups have raised serious concerns about grid reliability and affordability for retail consumers as the region struggles to balance expanding tech infrastructure with available power generation.",
- "simple_summary": "The company that manages the biggest electric power system in the United States held an auction for future energy supplies and found a major shortage of power. Prices hit their maximum legal limit, and experts warn there is not enough electricity planned for the future because new computer data centers are using up so much energy.",
+ "consensus_summary": "The PJM Interconnection grid operator concluded its capacity auction for the 2029/2030 delivery year, hitting the predetermined price cap of $337.82 per megawatt-day and recording a supply shortfall of 16.3 gigawatts. The deficit is more than double the shortfall from the previous auction in July, driven by tightening electricity supplies and surging demand from data centers bypassing the auction market.",
+ "summary_long": "The PJM Interconnection, the largest electrical grid in the United States, completed its capacity auction for the 2029/2030 delivery year with prices reaching the predetermined ceiling of $337.82 per megawatt-day. The auction revealed a severe reliability gap, securing 16.3 gigawatts less capacity than estimated necessary to serve peak demand reliably. This deficit represents a substantial increase from the 6.8-gigawatt shortfall recorded in the prior auction held in July. The supply crunch has been exacerbated by rising electricity consumption from data centers and generation resources committing to bilateral agreements outside the standard auction framework. Independent market monitors and industry watchdogs have raised concerns over the structural reliability of the grid and are urging limitations on connecting large loads when sufficient capacity is lacking.",
+ "simple_summary": "The company that runs the biggest electric power grid in the US held an auction to buy future power. Prices hit their highest legal limit, and the grid still ended up short of the power it needs by a large amount. This shortage is happening because new computer data centers are using much more electricity.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the regulatory alarm and watchdog calls to halt data center connections, while others focus primarily on the auction pricing mechanisms and capacity shortfall numbers."
+   "text": "Some outlets emphasize the high consumer cost and affordability crisis, while others focus primarily on the physical reliability shortfall and data center integration issues."
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 5.5,
+ "composite": 5.2,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -32,9 +34,7 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
+ "regions": [],
  "subtopics": [],
  "single_source": false,
  "early_developing": false,
@@ -90,6 +90,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-25T18:58:07.193265+00:00",
+   "scale": 5.0,
+   "permanence": 5.5,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-22T22:43:59+00:00"

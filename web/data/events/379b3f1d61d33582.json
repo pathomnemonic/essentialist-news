@@ -5,11 +5,13 @@
  "summary_long": "The California Supreme Court issued a unanimous ruling determining that holders of water rights must adhere to state laws requiring enough water to remain in streams to protect fish populations. The decision resolves a long-standing dispute over the Kern River near Bakersfield, where diversions by agricultural interests had frequently left dry riverbeds. By upholding the public trust doctrine and prioritizing environmental protections over historical diversion rights, the court establishes a significant legal precedent for water management throughout the state, affecting how regional water authorities balance agricultural needs against ecosystem preservation during periods of drought and scarcity.",
  "simple_summary": "California's highest court decided that farmers cannot take all the water from the Kern River. They must leave enough water in the river so fish can survive.",
  "sources_differ": null,
- "scale": 4.0,
+ "scale": 4.5,
  "permanence": 6.5,
- "composite": 5.2,
+ "composite": 5.5,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -122,6 +124,12 @@
    "scale": 4.0,
    "permanence": 6.5,
    "composite": 5.2
+  },
+  {
+   "at": "2026-12-25T18:58:07.193265+00:00",
+   "scale": 4.5,
+   "permanence": 6.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-24T19:46:45+00:00"

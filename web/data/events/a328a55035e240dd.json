@@ -10,11 +10,13 @@
    "text": "Some outlets emphasize heavy pressure from the Trump administration during negotiations, while others focus primarily on the defensive rationale against regional security threats."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 5.5,
+ "composite": 5.5,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -99,6 +101,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-25T18:58:07.193265+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-25T04:54:14+00:00"

@@ -1,20 +1,23 @@
 {
  "id": "b8a65b1294485aab",
- "headline": "OpenAI Releases GPT-6.2 Cyber for Automated Vulnerability Research and Patching",
- "consensus_summary": "OpenAI has released GPT-6.2 Cyber, a new AI model designed for autonomous cybersecurity research, binary reverse engineering, and software patching without requiring source code. The model demonstrates high success rates in identifying zero-day vulnerabilities, developing exploit chains, and applying verified patches directly to compiled software. Access is currently restricted to authorized customers through the company's Daybreak program with enhanced safety monitoring.",
- "summary_long": "OpenAI has introduced GPT-6.2 Cyber, an advanced AI model engineered specifically for offensive and defensive cybersecurity tasks, including vulnerability research, binary analysis, and automated patching without access to source code. According to benchmarks and company testing, the model can independently discover complex exploit chains and generate working fixes across various operating systems and firmware with minimal human intervention. The release coincides with expanded access to related general-purpose models under strict platform controls and monitoring designed to mitigate misuse risks. While defenders can leverage the technology to secure infrastructure and reduce the backlog of unpatched software vulnerabilities, the capability also significantly lowers the technical barrier for automated cyber attacks.",
- "simple_summary": "A technology company has released a new artificial intelligence tool that can automatically find security flaws in computer programs and fix them. The tool can work even when it does not have the original computer code used to build the software. Experts say this technology can help protect computer systems, but it can also be used to create cyber attacks more easily.",
+ "headline": "OpenAI Releases GPT-6.2 Cyber and Expands Access to Automated Vulnerability Tools",
+ "consensus_summary": "OpenAI has released GPT-6.2 Cyber, an advanced AI model designed for autonomous vulnerability research, binary analysis, and automated patching without requiring source code. Alongside this model, the company expanded access to other cyber-critical models for approved enterprise customers under controlled deployment frameworks.",
+ "summary_long": "OpenAI has officially launched GPT-6.2 Cyber, an AI model engineered specifically for offensive and defensive cybersecurity tasks, including finding exploits, patching bugs, and bypassing software security mitigations with minimal human guidance. The model demonstrates high success rates on benchmark evaluations like ExploitBench and can analyze compiled binaries and firmware directly to implement fixes. Concurrently, OpenAI expanded access to its cyber-critical models for customers through controlled environments like Amazon Bedrock, implementing stricter account monitoring and safeguards to balance defensive utility with the risks of automated exploitation.",
+ "simple_summary": "A technology company made a new computer program that can find security holes in software and fix them all by itself. It is much better at these security tasks than older programs. The company is letting certain customers use it carefully to help keep computer systems safe.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the defensive utility of automated patching, while others focus on the risks of powerful exploit generation capabilities."
+   "text": "Outlets balance the dual nature of the release differently, emphasizing either the defensive patching capabilities or the potent exploit-generation risks."
   }
  ],
- "scale": 7.0,
- "permanence": 6.5,
- "composite": 6.8,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.3,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap",
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -70,9 +73,15 @@
  "score_history": [
   {
    "at": "2026-12-21T00:00:00+00:00",
-   "scale": 7.0,
-   "permanence": 6.5,
-   "composite": 6.8
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-25T18:58:07.193265+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-21T00:00:00+00:00"
