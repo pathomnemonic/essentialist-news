@@ -1,13 +1,13 @@
 {
  "id": "f3608bcb3e8411da",
- "headline": "MIT researchers develop AI to extend the lifespan of green hydrogen electrolyzers",
- "consensus_summary": "MIT engineers have created a reinforcement learning-based control system that optimizes the operation of water electrolyzers, reducing material degradation by approximately 60 percent. By balancing electricity price fluctuations with the physical stress caused by frequent power cycling, the AI software allows electrolyzers to operate more efficiently and durably without requiring hardware modifications.",
- "summary_long": "MIT researchers have developed an AI-driven control system designed to mitigate the rapid degradation of water electrolyzers used in green hydrogen production. These devices often suffer from shortened lifespans due to the intermittent nature of renewable energy sources like wind and solar, which force frequent, stressful power cycling. The new system uses reinforcement learning to predict how specific operating trajectories affect material health, allowing it to make real-time decisions that balance electricity costs against long-term equipment wear. In laboratory tests, this software-based approach reduced material degradation by 60 percent compared to standard cost-optimized models. This development addresses a significant economic hurdle for the green hydrogen industry, as it enables existing hardware to last longer and perform more reliably under the volatile conditions of modern power grids.",
- "simple_summary": "Scientists at MIT have built a smart computer program that helps machines make green hydrogen more efficiently. These machines usually wear out quickly because they have to turn on and off to match changing energy prices. The new program helps the machines run in a way that saves money and makes them last much longer.",
+ "headline": "MIT researchers develop AI-driven control system to extend electrolyzer lifespan",
+ "consensus_summary": "MIT engineers have created a reinforcement learning model that optimizes the operation of water electrolyzers, significantly reducing material degradation caused by frequent power fluctuations. By balancing electricity costs with the physical stress of ramping current up or down, the AI system achieved a 60 percent reduction in degradation during 200-hour experimental trials compared to standard cost-based control methods.",
+ "summary_long": "MIT researchers have developed a reinforcement learning-based software controller designed to manage the operation of water electrolyzers, which are essential for producing green hydrogen. Because green hydrogen production relies on intermittent renewable energy sources like wind and solar, electrolyzers must frequently cycle on and off, a process that accelerates material wear and reduces equipment lifespan. The new AI model, detailed in Nature Chemical Engineering, uses a physics-informed neural network to predict voltage evolution and degradation, allowing it to make real-time decisions that balance electricity market prices against the physical health of the hardware. In laboratory tests, this approach maintained hydrogen production levels while cutting material degradation by approximately 60 percent. This development addresses a critical technical bottleneck in the green hydrogen industry, potentially improving the economic viability of renewable energy storage and industrial decarbonization without requiring hardware modifications.",
+ "simple_summary": "Scientists at MIT have built a smart computer program that helps machines make green hydrogen more efficiently. These machines often break down quickly because they have to turn on and off to match the changing power from wind and solar energy. The new program helps the machines run in a way that saves energy and makes the parts last much longer.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "CleanTechnica focuses on the policy and economic implications of hydrogen deployment, while MIT News focuses on the technical engineering breakthrough."
+   "text": "CleanTechnica focuses on the policy and economic implications of hydrogen production, while MIT News focuses on the technical engineering breakthrough."
   }
  ],
  "scale": 3.5,
@@ -18,8 +18,8 @@
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology",
-  "Climate & Energy"
+  "Climate & Energy",
+  "AI & Technology"
  ],
  "source_count": 2,
  "outlet_count": 2,

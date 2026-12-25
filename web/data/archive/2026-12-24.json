@@ -434,26 +434,26 @@
   },
   {
    "id": "91897a9324cc5451",
-   "headline": "Political and market tensions rise following Jensen Huang's return to leadership",
-   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition has highlighted a growing divide between the tech industry's approach to corporate governance and the regulatory expectations of federal policymakers, while simultaneously failing to fully alleviate investor anxiety regarding the sustainability of the current artificial intelligence market boom.",
-   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has underscored the deep polarization surrounding the company's influence on the global economy. While Wall Street and Silicon Valley leaders have largely welcomed the move as a stabilizing force for the AI sector, the transition has faced vocal opposition from Republican legislators who are increasingly critical of the company's market dominance and its perceived lack of accountability. This friction reflects a broader tension between the tech industry's culture of impunity and the rising political appetite for stricter oversight of foundational AI infrastructure. Despite the leadership change, market analysts remain divided on whether this move will successfully mitigate the volatility currently plaguing the AI-driven tech sector.",
-   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. While investors are happy, some politicians are worried about how much power the company has. This shows a growing disagreement between tech leaders and the government over how to run big businesses.",
+   "headline": "Jensen Huang's return to leadership amid political and market volatility",
+   "consensus_summary": "Jensen Huang has resumed his leadership role at Nvidia following a period of uncertainty, a move that has been met with enthusiasm from financial markets and Silicon Valley but has triggered significant pushback from Republican lawmakers in Washington. The transition occurs as the company navigates the complexities of the AI boom, with critics expressing concern over the concentration of power and the implications of his return for industry regulation and corporate governance.",
+   "summary_long": "Jensen Huang has returned to the helm of Nvidia, a development that has been welcomed by Wall Street and the technology sector as a stabilizing force for the ongoing AI investment cycle. However, the move has faced scrutiny from Republican legislators who are increasingly wary of the influence wielded by major AI figures over national policy and economic stability. The situation highlights a growing tension between the tech industry's desire for autonomy and Washington's increasing interest in regulating the AI sector. While investors view Huang's return as a necessary step to maintain market momentum, the political backlash suggests that the company may face a more challenging regulatory environment in the coming months. The event underscores the broader debate regarding the concentration of power within the AI industry and the potential for future government intervention.",
+   "simple_summary": "Jensen Huang is back in charge of the tech company Nvidia. Investors are happy because they hope he will keep the company growing, but some politicians are worried about how much power he has. This shows a growing conflict between big tech companies and the government.",
    "sources_differ": [
     {
      "type": "interpretation",
-     "text": "Outlets differ on whether Huang's return is a stabilizing move for the market or a catalyst for further political and economic instability."
+     "text": "Outlets differ on whether Huang's return is a sign of industry stability or a symptom of a fragile AI bubble that remains vulnerable to further shocks."
     }
    ],
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0,
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "AI & Technology",
-    "Policy & Law"
+    "Macroeconomics"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -469,10 +469,7 @@
    "regions": [
     "North America"
    ],
-   "subtopics": [
-    "Artificial Intelligence",
-    "Legislation"
-   ],
+   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
@@ -489,16 +486,16 @@
      "kind": "news"
     },
     {
-     "source": "The Economist Business",
-     "url": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
-     "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
+     "source": "The Economist Leaders",
+     "url": "https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
+     "title": "Jensen Huang and the age of impunity",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "The Economist Leaders",
-     "url": "https://www.economist.com/leaders/2026/11/24/jensen-huang-and-the-age-of-impunity",
-     "title": "Jensen Huang and the age of impunity",
+     "source": "The Economist Business",
+     "url": "https://www.economist.com/business/2026/11/25/jensen-huangs-bail-out-will-not-be-the-ai-booms-last",
+     "title": "Jensen Huang’s bail-out will not be the AI boom’s last",
      "tier": 2,
      "kind": "news"
     }
@@ -508,9 +505,9 @@
    "score_history": [
     {
      "at": "2026-11-24T12:37:32+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
     }
    ],
    "event_date": "2026-11-24T12:37:32+00:00"
@@ -1155,6 +1152,86 @@
     }
    ],
    "event_date": "2026-12-14T18:00:00+00:00"
+  },
+  {
+   "id": "c6ab8c17afbcd0b2",
+   "headline": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
+   "consensus_summary": "The Internal Market, Industry and Trade committees have adopted their negotiating position on the Industrial Accelerator Act to help the European strategic manufacturing industry.",
+   "summary_long": "The Internal Market, Industry and Trade committees have adopted their negotiating position on the Industrial Accelerator Act to help the European strategic manufacturing industry.",
+   "simple_summary": "The Internal Market, Industry and Trade committees have adopted their negotiating position on the Industrial Accelerator Act to help the European strategic manufacturing industry.",
+   "sources_differ": null,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 5.1,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "European Parliament Press",
+    "PV Tech"
+   ],
+   "links": [
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384",
+     "title": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333",
+     "title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036",
+     "title": "Press release - Fisheries Committee insists on future EU budget support for small-scale fishing",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/europe-industrial-accelerator-act-solar-tougher-lanuage",
+     "title": "EU committees back tougher Industrial Accelerator Act for PV, gaps remain",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T18:33:00+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-14T18:33:00+00:00"
   },
   {
    "id": "416d6581d8243a13",
@@ -2848,14 +2925,14 @@
   },
   {
    "id": "fdee6215b04a1673",
-   "headline": "Conflicting astronomical data leaves future of Milky Way-Andromeda collision uncertain",
-   "consensus_summary": "Recent analysis of data from the European Space Agency’s Gaia mission has produced contradictory findings regarding the long-term trajectory of the Andromeda galaxy relative to the Milky Way. While one research team suggests that new measurements of lateral motion indicate the galaxies will miss each other entirely, a separate analysis of the same data concludes that a collision remains highly probable within the next five to ten billion years.",
-   "summary_long": "Astronomers are currently debating the future interaction between the Milky Way and the Andromeda galaxy following the release of new data from the Gaia mission. For years, the scientific consensus leaned toward an eventual collision, though estimates of the timing and likelihood have fluctuated as researchers accounted for the gravitational influence of surrounding galaxies and refined measurements of lateral velocity. Two preprints released in December 2026 highlight this ongoing uncertainty: one team argues that Andromeda possesses sufficient sideways motion to avoid a collision, while another team contends that previous analyses overestimated this velocity, making a merger nearly inevitable. These conflicting interpretations underscore the difficulty of modeling galactic dynamics over multi-billion-year timescales. A definitive resolution is not expected until the final release of Gaia mission data, currently anticipated around 2030.",
-   "simple_summary": "Scientists are trying to figure out if our galaxy will crash into our neighbor, the Andromeda galaxy, billions of years from now. New information from a space telescope has led to two different answers, with some experts saying they will miss each other and others saying they will definitely collide. We will likely have to wait for more data in 2030 to know for sure.",
+   "headline": "Conflicting scientific analyses leave the future of the Milky Way-Andromeda collision in doubt",
+   "consensus_summary": "Recent analysis of data from the European Space Agency’s Gaia mission has produced contradictory findings regarding the long-term trajectory of the Andromeda galaxy relative to the Milky Way. While one research team suggests that Andromeda's lateral motion is sufficient to avoid a collision entirely, a separate analysis of the same data concludes that a merger remains highly probable within the next five to ten billion years. These conflicting preprints highlight the ongoing difficulty in calculating precise galactic orbits, with astronomers expecting more definitive results following the final release of Gaia mission data in 2030.",
+   "summary_long": "The long-standing scientific consensus that the Milky Way and Andromeda galaxies are destined to collide has been challenged by recent, conflicting interpretations of data from the Gaia space observatory. In December 2026, two separate research teams published preprints on arXiv.org reaching opposite conclusions: one team argues that Andromeda possesses enough sideways velocity to bypass the Milky Way, while the other maintains that a collision is nearly inevitable. This uncertainty stems from the complex gravitational interactions between nearby galaxies and the difficulty of measuring precise stellar motions across vast distances. Astronomers anticipate that the final data release from the Gaia mission, expected around 2030, will provide the necessary resolution to determine whether a galactic merger is truly in our future. This debate underscores the iterative nature of astrophysics, where new data frequently forces the revision of long-held cosmic predictions.",
+   "simple_summary": "Scientists are currently arguing about whether our galaxy will crash into our neighbor, the Andromeda galaxy, in the distant future. One group of researchers thinks the two galaxies will miss each other, while another group believes a crash is almost certain. We will likely have to wait until 2030 for better data to know for sure.",
    "sources_differ": [
     {
      "type": "forecast",
-     "text": "Researchers disagree on whether the galaxies will collide or pass each other based on their interpretation of the same Gaia mission data."
+     "text": "Researchers disagree on whether the Andromeda galaxy will collide with the Milky Way or pass by it entirely."
     }
    ],
    "scale": 2.0,
@@ -8548,13 +8625,13 @@
   {
    "id": "6a0ff85eae8c8750",
    "headline": "Growing geopolitical pressure on international human rights oversight mechanisms",
-   "consensus_summary": "International human rights institutions, including the European Court of Human Rights and various United Nations investigative bodies, are facing increasing challenges as member states prioritize geopolitical interests over legal compliance. Recent reports highlight a trend where governments ignore binding court orders and attempt to defund independent UN rights investigations, signaling a shift toward the instrumentalization of international law to serve national security and diplomatic agendas.",
-   "summary_long": "International human rights oversight bodies are experiencing a period of significant strain as member states increasingly subordinate legal obligations to geopolitical priorities. The European Court of Human Rights, while maintaining a critical historical record of state abuses, is seeing its binding rulings—such as those regarding political prisoners in Turkey—routinely ignored by member states that prioritize security, migration, and energy cooperation. Simultaneously, at the United Nations, there is a concerted effort by various governments to restrict the funding and operational capacity of independent human rights investigations. These developments reflect a broader trend where the political will to enforce international human rights standards is being eroded by the pragmatic demands of state-to-state diplomacy, effectively weakening the efficacy of international legal institutions.",
-   "simple_summary": "International courts and the United Nations are finding it harder to protect human rights because many countries are choosing their own political interests over following international rules. Some governments are ignoring court orders to release prisoners and are trying to cut the money used to investigate human rights abuses. This makes it difficult for these global organizations to hold powerful countries accountable for their actions.",
+   "consensus_summary": "International human rights institutions, including the European Court of Human Rights and various UN investigative bodies, are facing increasing challenges as member states prioritize geopolitical interests over legal compliance. Recent reports highlight a trend where governments are either ignoring binding judicial orders—such as those concerning political prisoners in Turkey—or actively attempting to defund UN-led human rights investigations during budgetary negotiations. This shift reflects a broader pattern where diplomatic and security priorities frequently override the enforcement of established human rights standards.",
+   "summary_long": "International human rights oversight bodies are experiencing a period of significant strain as member states increasingly subordinate legal obligations to geopolitical, security, and economic interests. The European Court of Human Rights, while serving as a vital repository for historical records of state abuses, is currently struggling to enforce its rulings, as evidenced by the continued detention of political figures in Turkey despite binding release orders. Simultaneously, at the United Nations, member states are leveraging budgetary processes to undermine independent human rights investigations. These developments suggest that while the legal frameworks for human rights remain intact, the political will to enforce them is diminishing, as governments prioritize cooperation on migration, energy, and defense over the protection of individual rights.",
+   "simple_summary": "International courts and the United Nations are finding it harder to protect human rights because countries are putting their own political and security goals first. Some governments are ignoring court orders to release prisoners, while others are trying to cut funding for investigations into human rights abuses. This makes it difficult for these organizations to hold powerful nations accountable for their actions.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "While some sources focus on the historical value of court records, others emphasize the active political efforts to defund and dismantle investigative mechanisms."
+     "text": "While legal scholars emphasize the historical importance of court records, human rights organizations focus on the immediate threat of defunding and political obstruction."
     }
    ],
    "scale": 4.5,
@@ -8579,7 +8656,9 @@
     "en"
    ],
    "translated_from": null,
-   "regions": [],
+   "regions": [
+    "Middle East"
+   ],
    "subtopics": [
     "Courts",
     "Regulation"
@@ -12533,29 +12612,29 @@
    "event_date": "2026-12-21T10:52:27+00:00"
   },
   {
-   "id": "deb22ad05a02ccaf",
-   "headline": "Annual winter solstice celebrations mark the shortest day of the year in the Northern Hemisphere",
-   "consensus_summary": "People around the world, including crowds gathering at Stonehenge in the United Kingdom, observed the annual winter solstice, marking the shortest day of the year in the Northern Hemisphere and the official astronomical start of winter.",
-   "summary_long": "Communities globally marked the winter solstice, the astronomical event occurring when the Earth's pole reaches its maximum tilt away from the sun. In the UK, thousands of visitors and modern Druids gathered at the ancient Stonehenge monument to greet the sunrise with music, chanting, and traditional rituals. Similar cultural observances and culinary traditions take place worldwide during this period to celebrate the turning point after which daylight hours begin to lengthen again.",
-   "simple_summary": "People around the world celebrated the winter solstice. This is the day with the least amount of sunlight in the year for the Northern Hemisphere. Crowds gathered at old stone monuments like Stonehenge to watch the sunrise and welcome longer days ahead.",
+   "id": "78e3bd704eb824e1",
+   "headline": "Global observances mark the 2026 winter solstice",
+   "consensus_summary": "On December 21, 2026, the Northern Hemisphere experienced the winter solstice, the astronomical event marking the year's shortest day and the point at which the North Pole is tilted furthest from the sun. The occasion was marked by traditional gatherings and sunrise celebrations, most notably at the Stonehenge monument in the United Kingdom, where visitors and Druids gathered to observe the first sunrise following the solstice.",
+   "summary_long": "The winter solstice occurred on December 21, 2026, at approximately 3:50 pm EST, signaling the start of astronomical winter in the Northern Hemisphere. This event is caused by the Earth's axial tilt, which results in the sun reaching its lowest point in the sky for northern observers, leading to the longest night of the year. While the event is a routine astronomical occurrence, it has historically served as a significant cultural marker for civilizations tracking seasonal changes and crop cycles. Modern celebrations continue to draw crowds to ancient sites like Stonehenge, while other cultures maintain traditions involving specific foods and communal gatherings, such as the Iranian festival of Shab-e Yalda. The event serves as a recurring cultural touchstone for reflection and the anticipation of lengthening daylight hours.",
+   "simple_summary": "The winter solstice is the shortest day of the year in the Northern Hemisphere. People around the world celebrate this day with special traditions and gatherings. Many people visited Stonehenge in England to watch the sunrise and mark the start of winter.",
    "sources_differ": null,
-   "scale": 1.0,
-   "permanence": 1.0,
-   "composite": 1.0,
-   "pre_score": 4.6,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "Science & Medicine"
    ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 4,
-   "news_source_count": 4,
-   "news_lineage_count": 4,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
@@ -12567,7 +12646,6 @@
    "sources": [
     "BBC UK",
     "Euronews",
-    "Washington Post World",
     "Wired"
    ],
    "links": [
@@ -12575,13 +12653,6 @@
      "source": "Wired",
      "url": "https://www.wired.com/story/winter-solstice",
      "title": "What’s the Winter Solstice? Celebrations, Science, Livestream",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Washington Post World",
-     "url": "https://www.washingtonpost.com/world/2026/12/22/longest-night-ends-stonehenge-with-drums-druids-biker-king",
-     "title": "Spending winter solstice with the druids at Stonehenge",
      "tier": 2,
      "kind": "news"
     },
@@ -12605,9 +12676,9 @@
    "score_history": [
     {
      "at": "2026-12-21T11:30:00+00:00",
-     "scale": 1.0,
-     "permanence": 1.0,
-     "composite": 1.0
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
     }
    ],
    "event_date": "2026-12-21T11:30:00+00:00"
@@ -13110,42 +13181,41 @@
    "event_date": "2026-12-21T12:00:35+00:00"
   },
   {
-   "id": "5d90ed4c707f5f97",
-   "headline": "Meta Launches Muse AI Agent and Faces Early Antitrust Challenge",
-   "consensus_summary": "Meta has introduced Muse Network, a platform enabling personal AI agents to communicate with each other, alongside a data-sharing feature called Interests that connects user conversations with Meta's advertising ecosystem. The rollout has already drawn regulatory scrutiny, with an Indian nonprofit filing a challenge with the competition regulator to block the integration on WhatsApp unless rival AI assistants are permitted.",
-   "summary_long": "Meta has officially launched Muse Network, a new platform designed to let personal AI assistants interact with friends' agents for scheduling and coordination tasks. Alongside the launch, the company introduced 'Interests,' an optional connector that transmits conversation summaries from the AI model to Meta's broader application family, including Instagram and Facebook, to drive targeted advertising and content personalization. The feature is set to default on for new users and default off for existing ones. Just days after its debut, the feature faced its first regulatory hurdle as an Indian nonprofit petitioned the national competition regulator to block Muse's deployment on WhatsApp unless third-party AI assistants are granted equal access.",
-   "simple_summary": "Meta has released a new AI assistant tool that can talk to other people's assistants. The tool also shares what you talk about with Meta's advertising system. Shortly after the launch, a group in India asked regulators to block the tool on WhatsApp unless other companies' AI tools are allowed too.",
+   "id": "b68b4e22f929e868",
+   "headline": "Meta integrates AI agent data into advertising and social ecosystem",
+   "consensus_summary": "Meta has launched the 'Muse Network,' a system allowing AI agents to communicate with one another to coordinate schedules, alongside a new 'Interests' feature that shares user conversation data from these AI agents with Meta's broader advertising and social media platforms. While the company states that users can manage or opt out of these data-sharing settings, the feature is enabled by default for new users, effectively linking private AI interactions to the company's existing targeted advertising infrastructure.",
+   "summary_long": "Meta has introduced the Muse Network, a framework designed to enable AI agents to interact with each other to facilitate tasks like scheduling, while simultaneously rolling out an 'Interests' connector. This connector allows Meta to ingest data from a user's AI conversations to refine content recommendations and targeted advertising across its platforms, including Instagram and Facebook. Although Meta claims the system excludes sensitive categories like religious or sexual orientation and provides users with manual controls to edit or remove shared interests, the feature is set to 'on' by default for new users. This development marks a significant step in Meta's strategy to monetize AI interactions by bridging the gap between generative AI tools and its established data-driven advertising business model.",
+   "simple_summary": "Meta is letting its AI programs talk to each other to help people plan events. At the same time, the company is using what you tell these AI programs to show you more relevant ads on Facebook and Instagram. New users will have this data-sharing turned on automatically, though they can change their settings later.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Security commentators focus on privacy risks of data harvesting, while tech product coverage emphasizes agent-to-agent networking capabilities."
+     "text": "Tech outlets focus on the utility of AI-to-AI communication, while security-focused commentary emphasizes the privacy implications of Meta accessing private AI conversations for ad targeting."
     }
    ],
-   "scale": 2.5,
-   "permanence": 3.0,
-   "composite": 2.8,
-   "pre_score": 4.9,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.3,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "AI & Technology",
-    "Policy & Law"
+    "AI & Technology"
    ],
    "source_count": 3,
    "outlet_count": 3,
-   "lineage_count": 4,
+   "lineage_count": 3,
    "news_source_count": 3,
-   "news_lineage_count": 4,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Policy & Regulation"
+    "Consumer Tech"
    ],
    "single_source": false,
    "early_developing": false,
@@ -13175,13 +13245,6 @@
      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
      "tier": 3,
      "kind": "news"
-    },
-    {
-     "source": "TechCrunch",
-     "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed",
-     "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-     "tier": 3,
-     "kind": "news"
     }
    ],
    "primary_link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
@@ -13189,9 +13252,9 @@
    "score_history": [
     {
      "at": "2026-12-21T12:02:10+00:00",
-     "scale": 2.5,
-     "permanence": 3.0,
-     "composite": 2.8
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
     }
    ],
    "event_date": "2026-12-21T12:02:10+00:00"
@@ -17185,14 +17248,14 @@
   },
   {
    "id": "f3608bcb3e8411da",
-   "headline": "MIT researchers develop AI to extend the lifespan of green hydrogen electrolyzers",
-   "consensus_summary": "MIT engineers have created a reinforcement learning-based control system that optimizes the operation of water electrolyzers, reducing material degradation by approximately 60 percent. By balancing electricity price fluctuations with the physical stress caused by frequent power cycling, the AI software allows electrolyzers to operate more efficiently and durably without requiring hardware modifications.",
-   "summary_long": "MIT researchers have developed an AI-driven control system designed to mitigate the rapid degradation of water electrolyzers used in green hydrogen production. These devices often suffer from shortened lifespans due to the intermittent nature of renewable energy sources like wind and solar, which force frequent, stressful power cycling. The new system uses reinforcement learning to predict how specific operating trajectories affect material health, allowing it to make real-time decisions that balance electricity costs against long-term equipment wear. In laboratory tests, this software-based approach reduced material degradation by 60 percent compared to standard cost-optimized models. This development addresses a significant economic hurdle for the green hydrogen industry, as it enables existing hardware to last longer and perform more reliably under the volatile conditions of modern power grids.",
-   "simple_summary": "Scientists at MIT have built a smart computer program that helps machines make green hydrogen more efficiently. These machines usually wear out quickly because they have to turn on and off to match changing energy prices. The new program helps the machines run in a way that saves money and makes them last much longer.",
+   "headline": "MIT researchers develop AI-driven control system to extend electrolyzer lifespan",
+   "consensus_summary": "MIT engineers have created a reinforcement learning model that optimizes the operation of water electrolyzers, significantly reducing material degradation caused by frequent power fluctuations. By balancing electricity costs with the physical stress of ramping current up or down, the AI system achieved a 60 percent reduction in degradation during 200-hour experimental trials compared to standard cost-based control methods.",
+   "summary_long": "MIT researchers have developed a reinforcement learning-based software controller designed to manage the operation of water electrolyzers, which are essential for producing green hydrogen. Because green hydrogen production relies on intermittent renewable energy sources like wind and solar, electrolyzers must frequently cycle on and off, a process that accelerates material wear and reduces equipment lifespan. The new AI model, detailed in Nature Chemical Engineering, uses a physics-informed neural network to predict voltage evolution and degradation, allowing it to make real-time decisions that balance electricity market prices against the physical health of the hardware. In laboratory tests, this approach maintained hydrogen production levels while cutting material degradation by approximately 60 percent. This development addresses a critical technical bottleneck in the green hydrogen industry, potentially improving the economic viability of renewable energy storage and industrial decarbonization without requiring hardware modifications.",
+   "simple_summary": "Scientists at MIT have built a smart computer program that helps machines make green hydrogen more efficiently. These machines often break down quickly because they have to turn on and off to match the changing power from wind and solar energy. The new program helps the machines run in a way that saves energy and makes the parts last much longer.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "CleanTechnica focuses on the policy and economic implications of hydrogen deployment, while MIT News focuses on the technical engineering breakthrough."
+     "text": "CleanTechnica focuses on the policy and economic implications of hydrogen production, while MIT News focuses on the technical engineering breakthrough."
     }
    ],
    "scale": 3.5,
@@ -17203,8 +17266,8 @@
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "AI & Technology",
-    "Climate & Energy"
+    "Climate & Energy",
+    "AI & Technology"
    ],
    "source_count": 2,
    "outlet_count": 2,
@@ -21992,6 +22055,77 @@
    ]
   },
   {
+   "id": "94f95506280c9a23",
+   "headline": "Oil Executives Predict Future WTI Oil Prices",
+   "consensus_summary": "Executives from oil and gas firms revealed where they expect the West Texas Intermediate (WTI) crude oil price to be at various points in the future in the fourth quarter Dallas Fed Energy Survey, which was released recently.",
+   "summary_long": "Executives from oil and gas firms revealed where they expect the West Texas Intermediate (WTI) crude oil price to be at various points in the future in the fourth quarter Dallas Fed Energy Survey, which was released recently. The survey asked participants what they expect WTI prices to be in six months, one year, two years, and five years. Executives from 104 oil and gas firms answered this question and gave a mean response of $80 per barrel for the six month mark, $77 per barrel for the year and two year marks, and $81 per barrel for the five year mark, the survey showed.",
+   "simple_summary": "Executives from oil and gas firms revealed where they expect the West Texas Intermediate (WTI) crude oil price to be at various points in the future in the fourth quarter Dallas Fed Energy Survey, which was released recently.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "OilPrice.com",
+    "Rigzone"
+   ],
+   "links": [
+    {
+     "source": "Rigzone",
+     "url": "https://www.rigzone.com/news/oil_executives_predict_future_wti_oil_prices-22-dec-2026-185377-article?rss=true",
+     "title": "Oil Executives Predict Future WTI Oil Prices",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Rigzone",
+     "url": "https://www.rigzone.com/news/wire/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article?rss=true",
+     "title": "Oil Surges as Tanker Attacks Intensify",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+     "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.rigzone.com/news/oil_executives_predict_future_wti_oil_prices-22-dec-2026-185377-article?rss=true",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-22T20:00:01+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-22T20:00:01+00:00"
+  },
+  {
    "id": "8ce4f163d69f485a",
    "headline": "NASA Restores Scientific Data Flow from Voyager 1 Spacecraft",
    "consensus_summary": "NASA engineers have successfully restored scientific data transmission from all four active instruments on Voyager 1, the farthest human-made object from Earth. The spacecraft stopped sending legible data in November 2023 due to a technical glitch in its flight data subsystem caused by a damaged memory chip. After isolating the fault, engineers relocated the corrupted code to work around the hardware failure, allowing Voyager 1 to resume transmitting valid measurements of plasma waves, magnetic fields, and interstellar particles.",
@@ -26266,6 +26400,83 @@
     }
    ],
    "event_date": "2026-12-23T05:52:19+00:00"
+  },
+  {
+   "id": "543d1bc35068dad7",
+   "headline": "European mistletoe genome sequenced as largest on record",
+   "consensus_summary": "Researchers have successfully sequenced the genome of the European mistletoe, identifying it as the largest genome ever fully assembled. The plant contains 94 billion DNA base pairs, surpassing the previous record held by the South American lungfish. While the genome is 30 times larger than that of a human, the vast majority of its genetic material consists of non-functional 'junk DNA' rather than indicators of biological complexity.",
+   "summary_long": "Scientists at the Royal Botanic Gardens, Kew, have completed the sequencing of the European mistletoe genome, which now holds the Guinness World Record for the largest genome ever assembled. The project, part of the broader Darwin Tree of Life initiative, revealed that the plant possesses 94 billion DNA base pairs. Despite its massive size, experts note that only 0.05% of this genetic material is actively used for biological functions, with the remainder categorized as non-coding 'junk DNA' that has persisted through evolution. This sequencing effort aims to better understand the plant's parasitic nature and potential applications in medicine or materials science. However, the record is expected to be temporary, as other organisms, such as certain ferns, are known to have even larger genomes that have not yet been fully sequenced.",
+   "simple_summary": "Scientists have mapped the entire genetic code of the European mistletoe plant. It is the largest genome ever recorded, containing 30 times more DNA than a human. Most of this DNA does not actually do anything, which is why the plant is not more complex than other living things.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some outlets emphasize the plant's festive cultural association with Christmas, while others focus strictly on the technical achievement of the sequencing project."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Science",
+    "Discover Magazine",
+    "The Guardian Science"
+   ],
+   "links": [
+    {
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+     "title": "Mistletoe claims world record for its super-sized genome",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian Science",
+     "url": "https://www.theguardian.com/science/2026/dec/23/mistletoe-claims-the-world-record-for-largest-genome-ever-assembled",
+     "title": "Mistletoe claims world record for largest genome ever assembled",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Discover Magazine",
+     "url": "https://www.discovermagazine.com/mistletoe-s-genome-is-over-30-times-larger-than-the-human-genome-and-just-earned-a-guinness-world-record-50185",
+     "title": "Mistletoe’s Genome Is Over 30 Times Larger Than the Human Genome and Just Earned a Guinness World Record",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-23T06:00:05+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-23T06:00:05+00:00"
   },
   {
    "id": "209afd311f500c39",
@@ -33693,6 +33904,80 @@
    "event_date": "2026-12-23T17:53:36+00:00"
   },
   {
+   "id": "4822984d2600aa2f",
+   "headline": "House Democrats appoint David O'Neil as general counsel",
+   "consensus_summary": "House Minority Leader Hakeem Jeffries has appointed attorney David O'Neil to serve as the general counsel for the U.S. House of Representatives for the upcoming congressional session. O'Neil, a former Department of Justice official who served under both the Bush and Obama administrations, is tasked with managing the legal strategy for the Democratic caucus as they prepare for potential oversight and litigation involving the incoming Trump administration.",
+   "summary_long": "House Minority Leader Hakeem Jeffries has officially named David O'Neil as the general counsel for the U.S. House of Representatives for the next Congress. O'Neil brings extensive experience from his previous roles at the Department of Justice, where he served during both the George W. Bush and Obama administrations, including a tenure as chief of staff to the deputy attorney general. The appointment signals a strategic focus by House Democrats on institutional legal defense and oversight, with O'Neil explicitly stating his intent to ensure the House maintains its role as a coequal branch of government. This move comes as the Democratic caucus prepares for a period of divided government and anticipated legal friction with the executive branch.",
+   "simple_summary": "House Democrats have hired a lawyer named David O'Neil to be their top legal advisor. He will help the party handle legal issues and oversight when the new government begins. O'Neil has worked for the government before in high-level legal roles.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Politico Congress",
+    "The Hill",
+    "Washington Post Politics"
+   ],
+   "links": [
+    {
+     "source": "Politico Congress",
+     "url": "https://www.politico.com/live-updates/2026/12/23/congress/democrats-house-counsel-01226087",
+     "title": "Democrats have selected their top lawyer to take on the Trump administration",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Washington Post Politics",
+     "url": "https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes",
+     "title": "House Democrats tap high-powered lawyer on brink of Trump probes",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/house/6300345-jeffries-names-david-oneil",
+     "title": "Jeffries taps O’Neil to serve as general counsel of the House",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.politico.com/live-updates/2026/12/23/congress/democrats-house-counsel-01226087",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-23T17:54:20+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-23T17:54:20+00:00"
+  },
+  {
    "id": "ccfdc0465a4e16dd",
    "headline": "Russia and Ukraine Begin Temporary Christmas Truce Amid Mutual Accusations of Violations",
    "consensus_summary": "A series of temporary 48-hour Christmas truces negotiated between Russia and Ukraine in Abu Dhabi has entered into force, accompanied by a major exchange of 3,404 prisoners and immediate mutual accusations of ceasefire violations.",
@@ -36715,15 +37000,15 @@
    "event_date": "2026-12-23T21:15:00+00:00"
   },
   {
-   "id": "6f0066d37b422f33",
-   "headline": "Tesla named in wrongful death lawsuit following 2025 highway collision",
-   "consensus_summary": "The family of Dr. Syed Imam has expanded an existing wrongful death lawsuit to include Tesla, alleging that the company's driver-assistance technology failed to prevent a fatal collision with a tractor-trailer in 2025. The litigation, which initially targeted the truck driver involved in the incident, now seeks to hold the automaker accountable for the performance of its automated driving systems during the crash.",
-   "summary_long": "The family of Dr. Syed Imam has filed a legal action naming Tesla as a defendant in a wrongful death lawsuit stemming from a 2025 highway accident. The plaintiffs contend that Tesla's driver-assistance software was a contributing factor in the collision between a Tesla Model 3 and a tractor-trailer. This development expands a pre-existing case that was originally focused on the actions of the truck driver. While Tesla has faced numerous legal challenges regarding the safety and reliability of its Autopilot and Full Self-Driving features, this specific filing highlights ongoing scrutiny into how these systems detect and respond to large obstacles on public roads. The case remains in the early stages of litigation, and the court will now determine the extent of the automaker's liability in the incident.",
-   "simple_summary": "A family is suing Tesla after a fatal car crash in 2025. They claim that Tesla's self-driving technology did not work correctly when the car hit a large truck. The case is now moving through the court system to decide if the company is responsible for the accident.",
+   "id": "fcd532e072ccc257",
+   "headline": "Tesla named in wrongful death lawsuit following fatal highway collision",
+   "consensus_summary": "The family of Dr. Syed Imam has expanded an existing wrongful death lawsuit to include Tesla, alleging that the company's driver-assistance technology failed to prevent a fatal collision with a tractor-trailer in 2025. The legal action, filed in Illinois, seeks to hold the automaker accountable for the vehicle's performance during the incident.",
+   "summary_long": "The family of Dr. Syed Imam has added Tesla as a defendant in a wrongful death lawsuit originally filed against a truck driver involved in a 2025 highway accident. The plaintiffs contend that Tesla's driver-assistance software was a contributing factor in the fatal crash, which occurred when the vehicle failed to detect or avoid a tractor-trailer. This development highlights ongoing scrutiny regarding the reliability of Tesla's automated driving features in real-world traffic conditions. While the case is currently in the litigation phase, it underscores the broader legal and safety challenges facing manufacturers of advanced driver-assistance systems as these technologies become more prevalent on public roads.",
+   "simple_summary": "A family is suing Tesla after a fatal car crash involving one of the company's vehicles. They claim that the car's automated driving technology did not work correctly during the accident. The case is now moving through the court system.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "CleanTechnica contrasts the incident with SpaceX's recent engineering successes, while other outlets focus strictly on the legal filing."
+     "text": "While some outlets focus strictly on the legal filing, others contrast the incident with Tesla's broader technological reputation and the achievements of related companies like SpaceX."
     }
    ],
    "scale": 2.0,
@@ -36756,8 +37041,8 @@
    "early_developing": false,
    "sources": [
     "CleanTechnica",
-    "NY Daily Record",
-    "The Hill"
+    "The Hill",
+    "WAVY.com"
    ],
    "links": [
     {
@@ -36768,9 +37053,9 @@
      "kind": "news"
     },
     {
-     "source": "NY Daily Record",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTWFJeUVvMUtPVi11UWVaT25PV3J6TjRmUDJyeDNwemlBOFZIdzgwNVYybXRxeEJYWUNpR3BYSmFkQ2JpN0VidGd6dzJWcHFzdlpSNElEX1J6aGVNdWhobDROQWJZQldzVXNRdWVDeE9tbWQ4bjQ0aVl5eHFzNEptb2pIeTdVMUltSUdTbHlBWWZKZmFTbEVvRDdoWTlMNnhBOHVwVU1DdHBwNVk?oc=5",
-     "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
+     "source": "WAVY.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRlBhY3ZmcVVKZzIyTlhXZzg2VTBfNzJDblBDcW0tQURLSVVGVFJCVWpVR1pEVjhpdTBIaG9iOExLQUxhemZ5SG5DODhQejk4anlVV3ZiZnRCNHhZUk91bGdTQ1d2bDlERW5QRUxpMVhqcnlUZnJrSkstWldYdEp1bDdHaVd1SzBwbHAxSFhPT0szaTU2WDYzREpyMHRURGg5dTNGTFlFX3RUbFNsbk5LTtIBtgFBVV95cUxQWXJPakltc1VQSV9QY011RTl1RFZtcEhZYTQ1TmhfWkkwTkRyUHpnTXFFUC15QkxYR3VaZUxITDRUSGZKcGM2T2VLZXk0czFSejFrSWYycG51bEtUeEhlZHBIQkRUQ2x4cEhLYUNlay1ZY3l5SnNvZ3FGdjRWcEZLNHlpZUF5RTJoaG1QbUpfNDJDbS1UZjhubDUyTkJBNnJKWHAtMmU0Y3FzR1dORzZMaG1uZE1NUQ?oc=5",
+     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
      "tier": 3,
      "kind": "news"
     },
@@ -41588,6 +41873,81 @@
    "event_date": "2026-12-24T09:15:00+00:00"
   },
   {
+   "id": "7b6ee074701cb0a1",
+   "headline": "Astronomers observe magnetic siphoning of exoplanet atmosphere",
+   "consensus_summary": "Researchers using the Hubble Space Telescope have identified a phenomenon where a young star's magnetic field captures and funnels escaping hydrogen gas from an orbiting exoplanet, DS Tucanae A b. This process, known as magnetic siphoning, represents the first time such an interaction has been observed, providing new insight into how stellar environments influence the evolution of planetary atmospheres.",
+   "summary_long": "Astronomers have documented a unique interaction between a young, Sun-like star and its Neptune-sized exoplanet, DS Tucanae A b, located 140 light-years away. Data from the Hubble Space Telescope revealed that hydrogen gas escaping the planet's atmosphere is being trapped by the star's magnetic field lines and pulled inward toward the stellar surface, rather than simply blowing away into space. This discovery, published in Nature Astronomy, confirms a theoretical mechanism for how active stars can strip and reshape the atmospheres of close-orbiting planets during their early development. The research team, led by the Space Telescope Science Institute, utilized ultraviolet light observations to track the gas movement and plans to investigate other planetary systems to determine if this magnetic siphoning is a common occurrence in the universe.",
+   "simple_summary": "Scientists used a space telescope to watch a star pull gas away from a nearby planet. The star uses its magnetic field like a vacuum to suck the planet's air toward itself. This helps experts understand how young stars can change the planets that orbit them.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Biology",
+    "Space"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NASA Breaking News",
+    "NASA Science (.gov)",
+    "Phys.org"
+   ],
+   "links": [
+    {
+     "source": "NASA Breaking News",
+     "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "NASA Science (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZF83MXozbGVsbVBURFFiNjBtQjhYQ2tabVgyWWpuQkdRdWw3QVk5TmhhdHRmSnlJakcxekhIYTZibmNJYXZacE9JZzFQUlBKM2xiSnJLWVpwYlREc0RYSktLNVN5aVFUbHpiTGpFcnVSU2d5YjFHSjhlYkxZcEF4SGJpb29zb1FUbHlIY1MxZXBzZjZIM2hFUGZ5LUVKTG5qajF6TzdvVlFxZHV2bHc?oc=5",
+     "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Phys.org",
+     "url": "https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html",
+     "title": "Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-24T10:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-24T10:00:00+00:00"
+  },
+  {
    "id": "a3663000ab9a6dc9",
    "headline": "MIT researchers demonstrate lab method converting plastic waste into edible nutrients using engineered bacteria",
    "consensus_summary": "Researchers at MIT have developed a two-stage laboratory process that converts plastic waste into edible nutrients, including vitamins and proteins. In a study published in Nature Chemical Engineering, the team chemically broke down plastics such as PET and polyethylene into dicarboxylic acids, which were then fed to genetically engineered Acinetobacter baylyi bacteria. The microbes converted these carbon compounds into riboflavin, beta-carotene, and proteins found in cow's milk and muscle. To demonstrate potential applications, the researchers processed the resulting microbial biomass into prototype protein bars, though significant safety testing and scaling work remain before any commercial deployment.",
@@ -42868,6 +43228,78 @@
    "event_date": "2026-12-24T15:02:58+00:00"
   },
   {
+   "id": "250279b0c6212daa",
+   "headline": "UK communities organize local climate resilience networks",
+   "consensus_summary": "Local community groups across the United Kingdom are increasingly forming neighborhood-level resilience networks to prepare for climate-related emergencies such as floods, heatwaves, and power outages. These initiatives, which include mutual aid, first-aid training, and shared resource planning, are emerging as a grassroots response to the growing awareness of climate risks and the limitations of individual household preparedness.",
+   "summary_long": "Local community groups across the United Kingdom are increasingly forming neighborhood-level resilience networks to prepare for climate-related emergencies such as floods, heatwaves, and power outages. These initiatives, which include mutual aid, first-aid training, and shared resource planning, are emerging as a grassroots response to the growing awareness of climate risks and the limitations of individual household preparedness. While the UK government recently launched a 'Be Ready' campaign encouraging households to stockpile supplies, community organizers argue that collective action is more effective for long-term safety. These efforts draw inspiration from the mutual aid networks established during the COVID-19 pandemic, aiming to create local hubs for refuge and resource sharing. Proponents of these networks suggest that such localized action provides citizens with a sense of agency in the face of global climate instability, moving the conversation beyond mitigation toward active adaptation.",
+   "simple_summary": "People in neighborhoods across the UK are starting to work together to get ready for extreme weather like floods and heatwaves. They are sharing tools, learning first aid, and planning how to help each other if power or food supplies are cut off. These groups believe that neighbors helping neighbors is the best way to stay safe during climate emergencies.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 2,
+   "news_source_count": 3,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Guardian",
+    "The Guardian Climate Crisis",
+    "aol.co.uk"
+   ],
+   "links": [
+    {
+     "source": "The Guardian Climate Crisis",
+     "url": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
+     "title": "‘Taking control back’: the local communities prepping for climate catastrophe",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "aol.co.uk",
+     "url": "https://www.aol.co.uk/articles/taking-control-back-local-communities-151004000.html",
+     "title": "Taking control back : the local communities prepping for climate catastrophe",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbk9scEMwb0NRV3BQaFNZVm1WODJCaW1mVHlKWHFIbHF0OWlxZzR4dVhONjdEVTJJRVY5eDY4U19EZ2djd0VveHVFVU9LQ2daOUFsNEx2cEZzSGlZWEJGR2pxbTJZTGQ0RExLZXpXb3lsejV1QmFRUVd1NHljV1dwV2F0MHdqdlJBOHQ4UkhFaEVJRE01RUhIWWVOc2VWa1lwMlNBS0ttaTRfUQ?oc=5",
+     "title": "‘Taking control back’: the local communities prepping for climate catastrophe",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theguardian.com/environment/2026/dec/24/community-resilience-prepping-nature-climate-breakdown",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-24T15:10:04+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-24T15:10:04+00:00"
+  },
+  {
    "id": "ce4e4d66f1f9616c",
    "headline": "MIT researchers present climate research and policy frameworks at COP31",
    "consensus_summary": "Researchers and faculty from the Massachusetts Institute of Technology participated in the COP31 climate summit, presenting academic research and policy frameworks intended to inform global climate finance, carbon market regulation, and clean energy technology deployment.",
@@ -42940,6 +43372,66 @@
     }
    ],
    "event_date": "2026-12-24T15:28:41+00:00"
+  },
+  {
+   "id": "3a9d3d3220c90a3a",
+   "headline": "Fairmont Opens New Resort on Saudi Arabia's Shura Island",
+   "consensus_summary": "Red Sea Global has opened a new Fairmont-branded resort on Shura Island, marking the latest addition to the Saudi Arabian tourism development project. The property features 193 accommodations, including guestrooms and private villas, alongside various dining, fitness, and leisure facilities. This opening brings the total number of operational resorts on the island to nine, as part of a broader initiative to diversify the Saudi economy through luxury, renewable-energy-powered tourism.",
+   "summary_long": "Red Sea Global has officially opened Fairmont The Red Sea on Shura Island, a key component of the larger Red Sea destination project in Saudi Arabia. The resort offers 193 units, ranging from standard guestrooms to multi-bedroom villas, and includes amenities such as a spa, multiple swimming pools, and six dining concepts. The development is designed to integrate with the island's natural environment, utilizing the 'Coral Bloom' architectural concept and operating entirely on renewable energy. This launch is part of the Saudi Vision 2030 initiative, which aims to reduce the nation's economic reliance on oil by expanding the tourism sector. With this addition, nine of the planned eleven resorts on Shura Island are now operational, supporting the developer's goal of attracting hundreds of thousands of visitors annually to the region.",
+   "simple_summary": "A new luxury hotel called Fairmont has opened on Shura Island in Saudi Arabia. This is part of a large project to build many resorts that run on clean energy. The goal is to help the country attract more tourists from around the world.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 1.8,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 1,
+   "news_source_count": 3,
+   "news_lineage_count": 1,
+   "analysis_sources": [],
+   "item_count": 1,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Middle East"
+   ],
+   "subtopics": [],
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "edmontonsun.com",
+    "saultstar.com",
+    "standard-freeholder.com"
+   ],
+   "links": [
+    {
+     "source": "saultstar.com",
+     "url": "https://www.saultstar.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island",
+     "title": "Red Sea Global Brings Fairmont Legacy to Shura Island",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.saultstar.com/press-releases/business-wire/red-sea-global-brings-fairmonts-legacy-to-shura-island",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-24T16:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-24T16:00:00+00:00"
   },
   {
    "id": "f5d43ec76a69fc58",
@@ -43430,6 +43922,143 @@
    "event_date": "2026-12-24T21:16:47.667458+00:00"
   },
   {
+   "id": "8e0e5d8de2c4f5a6",
+   "headline": "Court suspends power of attorney for explorer Sir Ranulph Fiennes",
+   "consensus_summary": "A UK judge has suspended the lasting power of attorney held by the wife of explorer Sir Ranulph Fiennes, following a legal challenge from his relatives. The Court of Protection ruling allowed family members and friends to visit the 82-year-old, who suffers from Parkinson's disease, for the first time in two years. The court cited concerns regarding the management of his welfare and the restriction of access to his social circle, with further legal proceedings scheduled for January.",
+   "summary_long": "A UK judge has suspended the lasting power of attorney held by the wife of explorer Sir Ranulph Fiennes, following a legal challenge from his relatives. The Court of Protection ruling allowed family members and friends to visit the 82-year-old, who suffers from Parkinson's disease, for the first time in two years. The court cited concerns regarding the management of his welfare and the restriction of access to his social circle, with further legal proceedings scheduled for January. The intervention occurred after relatives alleged that the explorer's wife was making unilateral decisions and preventing contact with his inner circle. While the judge noted that Sir Ranulph appeared to be well-cared for, the court determined that the allegations were substantial enough to warrant interim protection and further investigation. This legal action marks a significant shift in the explorer's personal affairs, as he had not been seen in public since shortly after disclosing his diagnosis.",
+   "simple_summary": "A judge has temporarily taken away the legal power Sir Ranulph Fiennes's wife had over his personal decisions. This allowed his family to visit the famous explorer for the first time in two years. The court is now investigating concerns about how he is being cared for.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Courts"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Health",
+    "The Sydney Morning Herald"
+   ],
+   "links": [
+    {
+     "source": "BBC Health",
+     "url": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+     "title": "Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Sydney Morning Herald",
+     "url": "https://www.smh.com.au/world/europe/explorer-sir-ranulph-fiennes-given-best-christmas-present-in-reunion-with-loved-ones-20261225-p61orq.html",
+     "title": "Explorer Sir Ranulph Fiennes given ‘best Christmas present’ in reunion with loved ones",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-24T22:28:24+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-24T22:28:24+00:00"
+  },
+  {
+   "id": "79e36f045ba1edb8",
+   "headline": "Michigan Medicine clinician killed in Georgia shooting",
+   "consensus_summary": "A prosthetist employed by Michigan Medicine was fatally shot in Columbus, Georgia, leading to the arrest of a suspect by local law enforcement. The incident, which occurred while the victim was traveling, has been confirmed by both the medical institution and local news outlets.",
+   "summary_long": "A clinician working as a prosthetist for Michigan Medicine was killed in a shooting in Columbus, Georgia. Local authorities have taken a suspect into custody following the incident. Michigan Medicine has publicly acknowledged the loss of their staff member, expressing condolences to the victim's family and colleagues. While the investigation into the circumstances of the shooting is ongoing, the arrest of a suspect marks the primary development in the case. The event is being treated as a criminal matter by Georgia law enforcement.",
+   "simple_summary": "A medical worker from Michigan was shot and killed while visiting Georgia. Police have arrested a person they believe is responsible for the crime. The hospital where the person worked has confirmed the death.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CBS News",
+    "ClickOnDetroit | WDIV Local 4"
+   ],
+   "links": [
+    {
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHZQeEY4eHhqRHlmNjV6U2NfUG02V0ZtSm15UmlMRVREbmdKdzVRZkFoTE1SQmFKb2wxd3BMZHJWaFRpUXpsUmRybFg5bVRUZ0dCSnlFMU9yVV9ZYTdaelZLTGVKWlFIRXQzYXZVOHJXZmNpX09HYjJURnkzTEN0dE42SGFab3ZwV1dES1EwTTR6VF9xcEhaS0JhcUROMVdRRkNKRA?oc=5",
+     "title": "Michigan Medicine clinician identified as victim in deadly Columbus, Georgia, shooting",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CBS News",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTC1YMTlNZGlMbUVZRU8zanlwNkcyeHFkMzVUQ0Fod3VYWDNGcFp1Zi1qb21jN3BDQ2MyUnpaVFc3alNncXJHc201TjJoWUgzcHZSUHpyZFNuLUY4T1JJRUZJeVhfR0FUREtrcFRVaTI4SDZvZlQtZHd4Wl83Q0JLZGlBZVBGbEU0VEtITTV2bjNpclRGY2hiTW1jd0hTXzVfOV84YS1rQWthd3BzbWc?oc=5",
+     "title": "Man arrested after Michigan Medicine clinician fatally shot in Georgia",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "ClickOnDetroit | WDIV Local 4",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM2pXZi1kUXkzMHB5cVVDanMwTlcwdW82S2w2T295dEJnaHlxeFJuckxPenJMaWZZc2pMdWJrb2t1SlF2WHZVV2pINnFNYUMxMnN0QS03SDk5NEdQdDRoS0JneGJYS1FaUU5hVjVTeVp5aDdFV2ZzTVpnM1dEZkp6cThDb3lQeGZESDBWWlQ0QjNldFlBRnZOWjl5MWVRclpKNzlOcllnX0ljTnpTd3BMb0VTZGJtd3EwUGxvQlNWN29vaTJ6WTVuTA?oc=5",
+     "title": "Georgia suspect arrested in fatal shooting of Michigan Medicine prosthetist",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeHZQeEY4eHhqRHlmNjV6U2NfUG02V0ZtSm15UmlMRVREbmdKdzVRZkFoTE1SQmFKb2wxd3BMZHJWaFRpUXpsUmRybFg5bVRUZ0dCSnlFMU9yVV9ZYTdaelZLTGVKWlFIRXQzYXZVOHJXZmNpX09HYjJURnkzTEN0dE42SGFab3ZwV1dES1EwTTR6VF9xcEhaS0JhcUROMVdRRkNKRA?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-24T23:05:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-24T23:05:00+00:00"
+  },
+  {
    "id": "e8f0ce4f73c5c605",
    "headline": "Financial analysts identify renewable energy firms positioned to meet AI-driven electricity demand",
    "consensus_summary": "Financial analysts have identified specific renewable energy companies expected to benefit from the surging electricity requirements of data centers supporting artificial intelligence infrastructure. The analysis highlights the growing strain on power grids caused by high-compute AI workloads and suggests that utility providers and renewable energy developers are increasingly essential to the technology sector's expansion.",
@@ -43512,11 +44141,12 @@
   "2026-12-24T15:14:47.342940+00:00",
   "2026-12-24T21:14:46.217591+00:00",
   "2026-12-24T22:58:54.545975+00:00",
-  "2026-12-25T02:16:09.168133+00:00"
+  "2026-12-25T02:16:09.168133+00:00",
+  "2026-12-25T06:04:33.444683+00:00"
  ],
  "funnel": {
-  "items_read": 143656,
-  "events_scored": 319,
+  "items_read": 168410,
+  "events_scored": 328,
   "above_bar": 20,
   "bar": 5.5
  }
