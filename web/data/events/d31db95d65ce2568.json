@@ -14,20 +14,22 @@
  "permanence": 2.0,
  "composite": 3.5,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 10,
- "outlet_count": 10,
+ "source_count": 15,
+ "outlet_count": 15,
  "lineage_count": 10,
  "news_source_count": 10,
  "news_lineage_count": 10,
  "analysis_sources": [],
- "item_count": 11,
+ "item_count": 16,
  "languages": [
   "es",
   "pt"
@@ -42,21 +44,40 @@
  "early_developing": false,
  "sources": [
   "ABC Color",
+  "Der Standard",
   "Deutsche Welle (Espa\u00f1ol)",
   "Deutsche Welle (Portugu\u00eas)",
   "El Heraldo",
   "El Universal",
+  "Frankfurter Allgemeine",
   "Gesti\u00f3n",
   "La Tercera",
+  "ORF",
   "Observador",
   "Poder360",
-  "RTP Not\u00edcias"
+  "RTP Not\u00edcias",
+  "ZDF heute",
+  "taz"
  ],
  "links": [
   {
    "source": "RTP Not\u00edcias",
    "url": "https://www.rtp.pt/noticias/mundo/trump-diz-que-decide-nas-proximas-semanas-eventual-intervencao-militar-em-cuba_n1787661",
    "title": "Trump diz que decide nas \"pr\u00f3ximas semanas\" eventual interven\u00e7\u00e3o militar em Cuba",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ORF",
+   "url": "https://orf.at/stories/3451977",
+   "title": "Trump schlie\u00dft Milit\u00e4reinsatz gegen Kuba nicht aus",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ZDF heute",
+   "url": "https://www.zdfheute.de/politik/ausland/trump-kuba-militaer-einsatz-entscheidung-100.html",
+   "title": "Kuba: Trump will bald \u00fcber Milit\u00e4reinsatz entscheiden",
    "tier": 1,
    "kind": "news"
   },
@@ -124,9 +145,30 @@
    "kind": "news"
   },
   {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-nbc-trumps-will-in-kommenden-wochen-ueber-militaereinsatz-in-kuba-entscheiden-faz-19444916.html",
+   "title": "USA unter Trump: NBC: Trump will in \u201ekommenden Wochen\u201c \u00fcber Milit\u00e4reinsatz in Kuba entscheiden",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000355879/trump-will-demn228chst-252ber-us-milit228reinsatz-in-kuba-entscheiden",
+   "title": "Trotz ungel\u00f6stem Iran-Krieg: Trump erw\u00e4gt US-Milit\u00e4reinsatz gegen Kuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Poder360",
    "url": "https://www.poder360.com.br/poder-internacional/trump-diz-que-decidira-sobre-acao-contra-cuba-nas-proximas-semanas",
    "title": "Trump diz que decidir\u00e1 sobre a\u00e7\u00e3o contra Cuba nas pr\u00f3ximas semanas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "taz",
+   "url": "https://taz.de/Drohung-mit-US-Militaereinsatz-gegen-Kuba/!6240949",
+   "title": "Drohung mit US-Milit\u00e4reinsatz gegen Kuba: Trump will in den \u201ekommenden Wochen\u201c Entscheidung treffen",
    "tier": 3,
    "kind": "news"
   }
@@ -141,5 +183,8 @@
    "composite": 3.5
   }
  ],
- "event_date": "2026-12-24T18:34:00+00:00"
+ "event_date": "2026-12-24T18:34:00+00:00",
+ "merged_event_ids": [
+  "ca4fe68059cb7ab1"
+ ]
 }

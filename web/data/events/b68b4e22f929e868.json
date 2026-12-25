@@ -1,19 +1,24 @@
 {
  "id": "b68b4e22f929e868",
- "headline": "Meta Spies on Muse Conversations",
- "consensus_summary": "Of course Meta is spying on your conversations with its AI models\u2014how could they resist? Now they\u2019ve made it official, with something called \u201cinterests\u201c: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta\u2019s other apps, including Instagram and Facebook.",
- "summary_long": "Of course Meta is spying on your conversations with its AI models\u2014how could they resist? Now they\u2019ve made it official, with something called \u201cinterests\u201c: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta\u2019s other apps, including Instagram and Facebook. This will help personalize your experience and show you better content, including more relevant ads and shopping recommendations.",
- "simple_summary": "Of course Meta is spying on your conversations with its AI models\u2014how could they resist? Now they\u2019ve made it official, with something called \u201cinterests\u201c: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta\u2019s other apps, including Instagram and Facebook.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Meta integrates AI agent data into advertising and social ecosystem",
+ "consensus_summary": "Meta has launched the 'Muse Network,' a system allowing AI agents to communicate with one another to coordinate schedules, alongside a new 'Interests' feature that shares user conversation data from these AI agents with Meta's broader advertising and social media platforms. While the company states that users can manage or opt out of these data-sharing settings, the feature is enabled by default for new users, effectively linking private AI interactions to the company's existing targeted advertising infrastructure.",
+ "summary_long": "Meta has introduced the Muse Network, a framework designed to enable AI agents to interact with each other to facilitate tasks like scheduling, while simultaneously rolling out an 'Interests' connector. This connector allows Meta to ingest data from a user's AI conversations to refine content recommendations and targeted advertising across its platforms, including Instagram and Facebook. Although Meta claims the system excludes sensitive categories like religious or sexual orientation and provides users with manual controls to edit or remove shared interests, the feature is set to 'on' by default for new users. This development marks a significant step in Meta's strategy to monetize AI interactions by bridging the gap between generative AI tools and its established data-driven advertising business model.",
+ "simple_summary": "Meta is letting its AI programs talk to each other to help people plan events. At the same time, the company is using what you tell these AI programs to show you more relevant ads on Facebook and Instagram. New users will have this data-sharing turned on automatically, though they can change their settings later.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Tech outlets focus on the utility of AI-to-AI communication, while security-focused commentary emphasizes the privacy implications of Meta accessing private AI conversations for ad targeting."
+  }
+ ],
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 4.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -63,9 +70,9 @@
  "score_history": [
   {
    "at": "2026-12-21T12:02:10+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-21T12:02:10+00:00"
