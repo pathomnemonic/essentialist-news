@@ -1,0 +1,79 @@
+{
+ "id": "b5898d16e0749b60",
+ "headline": "Kioxia to develop self-healing SSD firmware for space applications",
+ "consensus_summary": "Japanese memory manufacturer Kioxia has received funding from the Japan Aerospace Exploration Agency (JAXA) to develop firmware that allows commercial off-the-shelf solid-state drives (SSDs) to function reliably in low-Earth orbit. The project aims to mitigate data errors caused by cosmic radiation and utilize orbital temperature fluctuations to thermally restore flash memory cells that have degraded from write cycles.",
+ "summary_long": "Kioxia is partnering with Japanese space firms Axelspace and Space BD to adapt standard commercial SSDs for use in space environments. By developing specialized firmware, the company intends to address two primary challenges of orbital computing: soft errors induced by cosmic radiation and the physical degradation of flash memory over time. The research will specifically explore using the extreme temperature cycles of low-Earth orbit to 'self-heal' memory cells, potentially extending the lifespan of storage hardware in space. This approach seeks to replace expensive, custom-built space-grade hardware with more affordable, high-capacity commercial alternatives, which could facilitate more robust edge computing capabilities for future satellites and space stations.",
+ "simple_summary": "Kioxia is working on new software to help regular computer storage drives work better in space. The software will fix errors caused by space radiation and use the extreme heat of space to repair worn-out memory parts. This could make it cheaper and easier to store large amounts of data on satellites.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "While some outlets emphasize the 'self-healing' temperature aspect, others focus on the broader challenge of cosmic radiation fault tolerance."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 3.0,
+ "composite": 2.5,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "Asia"
+ ],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "DataCenterDynamics",
+  "EE News",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "EE News",
+   "url": "https://www.eenewseurope.com/en/kioxia-self-recovering-ssd-space",
+   "title": "Kioxia Explores Self-Recovering SSD Technology for Space",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/pc-components/ssds/kioxia-is-teaching-off-the-shelf-ssds-to-self-heal-at-up-to-150-c-in-orbit-japan-backed-project-targets-orbiting-data-centers-and-cosmic-ray-resilience",
+   "title": "Kioxia is teaching off-the-shelf SSDs to self-heal at up to 150\u00b0C in orbit",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "DataCenterDynamics",
+   "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit",
+   "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.eenewseurope.com/en/kioxia-self-recovering-ssd-space",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-23T09:00:49+00:00",
+   "scale": 2.0,
+   "permanence": 3.0,
+   "composite": 2.5
+  }
+ ],
+ "event_date": "2026-12-23T09:00:49+00:00"
+}
