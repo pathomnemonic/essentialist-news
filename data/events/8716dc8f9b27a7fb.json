@@ -1,0 +1,78 @@
+{
+ "id": "8716dc8f9b27a7fb",
+ "headline": "Immortal Protocols releases $99 Violet device with AI-driven app development",
+ "consensus_summary": "Immortal Protocols has launched the Violet Phone, a $99 hardware device based on repurposed Motorola components that runs on a custom seL4 microkernel-based operating system. The device ships with only six pre-installed applications and lacks native support for traditional cellular voice calls, text messaging, or emergency services, relying instead on LTE data. Users are intended to customize the device's functionality by using a companion Mac application to generate new software through AI-assisted 'vibe coding' using models like Inkling 2 Mini or OpenAI's Codex.",
+ "summary_long": "The Violet Phone, developed by Immortal Protocols, is a $99 device that eschews standard mobile operating systems like Android in favor of a custom environment built on the seL4 microkernel. The hardware is essentially a repurposed 2024 Motorola Moto G Play, featuring a Snapdragon 680 processor and 4GB of RAM. Because the device does not support standard telephony features\u2014including voice calls, SMS, or 911 access\u2014and lacks the ability to sideload common mobile apps, its utility is entirely dependent on the user's ability to create custom software. This is achieved through a 'vibe coding' process, which requires a Mac computer to interface with the phone and utilize AI models to generate new applications. The device is currently limited to T-Mobile LTE data and represents an experimental approach to mobile computing that prioritizes user-generated AI software over traditional smartphone functionality.",
+ "simple_summary": "A new $99 device called the Violet Phone has been released, but it cannot make regular phone calls or send text messages. It comes with only six basic apps and requires users to use a computer and artificial intelligence to build their own software for it. The device is an experiment that uses older phone parts to test if people want to create their own custom mobile tools.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets differ on whether to classify the device as a 'phone' given its inability to perform standard telephony functions."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Engadget",
+  "Golem.de",
+  "TechRepublic"
+ ],
+ "links": [
+  {
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest",
+   "title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-violet-phone-ai-apps",
+   "title": "$99 Violet Phone Ditches Android for AI-Built Apps",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/violet-phone-smartphone-kommt-mit-nur-6-apps-vibe-coding-soll-den-rest-erledigen-2612-216695.html",
+   "title": "Violet Phone: Smartphone kommt mit nur 6 Apps, Vibe-Coding soll den Rest erledigen",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-23T11:39:02+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-23T11:39:02+00:00"
+}
