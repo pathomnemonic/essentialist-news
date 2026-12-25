@@ -1,23 +1,25 @@
 {
  "id": "c4c1110372975ebc",
- "headline": "United States Enforces New Section 232 Tariffs and Price Floors on Imported Solar Materials",
- "consensus_summary": "The United States has officially enacted a new trade regime under Section 232, introducing mandatory price floors for imported polysilicon and precursor solar components alongside a baseline 15% tariff on most solar imports. The sweeping trade protections aim to bolster domestic U.S. solar manufacturing, though the measures are expected to significantly raise upfront costs for domestic renewable energy project developers reliant on global supply chains.",
- "summary_long": "The U.S. solar industry is adjusting to the implementation of Section 232 trade protections, which establish unprecedented import price floors for polysilicon and key upstream solar panel inputs, complemented by an additional 15% duty on most foreign-sourced solar equipment. The move represents a major pivot in U.S. trade and energy policy designed to incentivize domestic manufacturing capacity and reduce reliance on overseas supply chains, particularly from Asia. While domestic component makers stand to benefit from protection against low-cost foreign competition, developers of utility-scale U.S. solar projects face immediate upward price pressure and potential short-term component shortages as supply chains reorganize around the new regulations.",
- "simple_summary": "The U.S. government has started charging new taxes and setting minimum prices on imported solar panel parts. The goal is to encourage companies to build solar parts inside the United States. However, it will also make building new solar energy projects more expensive in the near future.",
- "sources_differ": null,
- "scale": 6.0,
- "permanence": 5.0,
- "composite": 5.5,
- "pre_score": 4.6,
- "score_flags": [
-  "intent_cap",
-  "plateau_reranked"
+ "headline": "United States Enacts Section 232 Tariffs and Price Floors on Solar Imports",
+ "consensus_summary": "A new trade regime under Section 232 has taken effect in the United States, imposing mandatory import price floors and an additional tariff of up to 15% on imported solar equipment and key upstream components like polysilicon. Designed to protect and incentivize domestic manufacturing across the solar supply chain, the policy increases hardware costs for developers of utility-scale and distributed solar projects. The rules mark a structural shift in federal trade policy toward clean energy hardware, requiring project developers to navigate higher import costs while domestic production scales up.",
+ "summary_long": "The United States has formally implemented Section 232 trade measures across the solar energy sector, establishing binding floor prices for imported polysilicon, wafers, cells, and panels, alongside a baseline 15% tariff on most imports. The federal policy aims to counter low-cost international supply\u2014primarily from Asian manufacturers\u2014and build out end-to-end solar supply chains within the United States. While domestic panel assembly has expanded in recent years, midstream and upstream supply such as ingots, wafers, and raw polysilicon remain heavily reliant on foreign supply chains. Consequently, the price floors and duties are anticipated to increase project capital expenditures in the near term, squeezing margins for project developers while domestic factories are built or expanded. Industry reactions remain divided between manufacturers who welcome shielding from foreign price competition and developers who warn that cost spikes could slow the pace of clean power installations.",
+ "simple_summary": "The United States started charging new taxes and minimum prices on solar panels and materials brought in from other countries. The government did this to help American factories build more solar parts at home. Because of the new rules, building solar farms may become more expensive in the short term.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets emphasize differing outcomes, with some highlighting the timeline for domestic factories to fill supply gaps while others focus on immediate cost pressures on project developers."
+  }
  ],
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
+ "pre_score": 4.6,
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Macroeconomics",
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -34,8 +36,7 @@
   "North America"
  ],
  "subtopics": [
-  "Renewables",
-  "Trade"
+  "Renewables"
  ],
  "single_source": false,
  "early_developing": false,
@@ -81,12 +82,6 @@
    "scale": 5.5,
    "permanence": 5.0,
    "composite": 5.2
-  },
-  {
-   "at": "2026-12-25T18:58:07.193265+00:00",
-   "scale": 6.0,
-   "permanence": 5.0,
-   "composite": 5.5
   }
  ],
  "event_date": "2026-12-02T10:37:54+00:00"
