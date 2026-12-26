@@ -1,18 +1,18 @@
 {
  "id": "7fcfeae1172e763f",
- "headline": "Ivanti takes cloud services offline following security breach",
- "consensus_summary": "IT software provider Ivanti has suspended its IT Service Management cloud services after discovering that attackers used stolen credentials to access customer environments. The company confirmed that hundreds of clients were targeted in the breach, prompting a temporary shutdown of the affected platforms to contain the incident.",
- "summary_long": "Ivanti has taken two of its cloud-based IT service management platforms offline following a security breach involving the theft of customer application credentials. The company detected the unauthorized access last week and subsequently confirmed that attackers utilized these stolen credentials to infiltrate the Microsoft environments of hundreds of its clients. While the company has initiated containment measures, it has not provided a specific timeline for when these services will be restored. This incident highlights ongoing vulnerabilities in enterprise software supply chains, where compromised credentials for management tools can grant attackers broad access to the internal systems of downstream customers.",
- "simple_summary": "A software company called Ivanti had to turn off some of its online services after hackers stole login information from its customers. The hackers used this information to get into the private computer systems of hundreds of businesses that use Ivanti's tools. The company is working to fix the problem, but those services remain unavailable for now.",
+ "headline": "Ivanti takes IT service management cloud offline following credential theft",
+ "consensus_summary": "Software provider Ivanti has suspended its IT Service Management (ITSM) cloud services after discovering that attackers used stolen credentials to access customer environments. The breach, which affected hundreds of clients, prompted the company to take the affected systems offline to contain the incident and prevent further unauthorized access to customer data.",
+ "summary_long": "Ivanti has taken its IT Service Management cloud services offline following a security breach involving the theft of application credentials. The attackers utilized these stolen credentials to gain unauthorized access to the Microsoft environments of hundreds of Ivanti customers. The company is currently working to contain the incident, though it has not provided a specific timeline for when these services will be restored. This event highlights the ongoing risks associated with supply chain security, as Ivanti's software is widely used by IT departments to manage internal infrastructure. While the company has confirmed the breach and the subsequent service suspension, the full extent of the data exposure remains under investigation.",
+ "simple_summary": "A company called Ivanti had to turn off some of its computer services because hackers stole passwords. These hackers used the passwords to look at information belonging to hundreds of Ivanti's customers. Ivanti is working to fix the problem, but their services will stay off until they are sure it is safe.",
  "sources_differ": [
   {
    "type": "fact",
-   "text": "Reports vary on whether the breach involved a database compromise or specifically the theft of application credentials used to access customer environments."
+   "text": "Reports vary on whether the breach involved a database of customer data or specifically the use of stolen credentials to access external Microsoft environments."
   }
  ],
- "scale": 2.5,
- "permanence": 2.0,
- "composite": 2.2,
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
  "pre_score": 4.0,
  "score_flags": [],
  "summary_kind": "llm",
@@ -71,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-22T07:47:00+00:00",
-   "scale": 2.5,
-   "permanence": 2.0,
-   "composite": 2.2
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-22T07:47:00+00:00"

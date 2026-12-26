@@ -1,18 +1,13 @@
 {
  "id": "b8a65b1294485aab",
- "headline": "OpenAI releases GPT-6.2 Cyber model for autonomous vulnerability research",
- "consensus_summary": "OpenAI has launched GPT-6.2 Cyber, a specialized artificial intelligence model designed to autonomously identify, analyze, and patch software vulnerabilities, including those in compiled binaries where source code is unavailable. The model demonstrates the ability to chain multiple security flaws to achieve remote code execution and can develop its own testing environments, such as emulators, to verify its patches. While the company frames the tool as a defensive asset for security researchers and software maintainers, the model's high success rate in exploit development has raised concerns regarding its potential dual-use nature.",
- "summary_long": "OpenAI has introduced GPT-6.2 Cyber, a new model optimized for cybersecurity tasks, including binary reverse engineering and the autonomous discovery of zero-day vulnerabilities. Unlike previous iterations, this model can operate with minimal human guidance, successfully chaining multiple vulnerabilities to gain root access on systems like routers and firewalls without needing access to original source code. OpenAI reports that the model significantly outperforms its predecessors on standardized cybersecurity benchmarks, maintaining high performance even when faced with hardened security mitigations. The company is providing access to the model through its 'Daybreak' platform, implementing enhanced monitoring and security controls to mitigate potential misuse. While the release is intended to help defenders address the backlog of vulnerability reports, the model's capability to generate functional exploit chains highlights the ongoing tension between AI-driven security automation and the risk of lowering the barrier for malicious actors.",
- "simple_summary": "OpenAI has created a new computer program that can automatically find and fix security holes in software. It is very good at finding ways to break into systems, even without seeing the original code used to build them. While this helps companies make their products safer, it also means the technology could be used to help hackers find new ways to attack computers.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "While OpenAI emphasizes the model's role in defensive patching, The Register highlights the inherent danger of releasing a tool that is equally proficient at creating exploit chains."
-  }
- ],
+ "headline": "OpenAI Releases GPT-6.2 Cyber and Cyber-Critical Models for Autonomous Vulnerability Research and Patching",
+ "consensus_summary": "OpenAI has released GPT-6.2 Cyber, an AI model specialized in autonomous vulnerability research, exploit generation, and binary patching without requiring source code. The model, along with related cyber-critical offerings like GPT-6.3 Astra, demonstrates significantly higher success rates on cybersecurity benchmarks compared to prior generations and competing systems. OpenAI is making these capabilities available to select customers through its Daybreak platform under tighter access controls and monitoring.",
+ "summary_long": "OpenAI has introduced GPT-6.2 Cyber, its most advanced cybersecurity model to date, designed to automate the discovery of software vulnerabilities, develop working exploits, and generate patches directly for compiled binaries and firmware. In testing, the model achieved high success rates on cybersecurity benchmarks such as ExploitBench Plus and Binary ExploitBench, outperforming previous AI systems and operating with minimal human guidance. Alongside the new model, OpenAI is expanding access to its Daybreak Red and Blue customer tiers, allowing vetted organizations to utilize cyber-critical capabilities under strict safety mitigations and monitoring frameworks. The release highlights the rapidly advancing capabilities of frontier AI models in offensive and defensive security operations, raising critical questions about the automated discovery and remediation of zero-day vulnerabilities at scale.",
+ "simple_summary": "OpenAI has released a new computer program that can automatically find security weaknesses in software and fix them. The program can work even when it does not have the original source code of the software. OpenAI is letting trusted customers use this tool to help protect computer systems from attacks.",
+ "sources_differ": null,
  "scale": 7.0,
- "permanence": 6.5,
- "composite": 6.8,
+ "permanence": 6.0,
+ "composite": 6.5,
  "pre_score": 4.3,
  "score_flags": [],
  "summary_kind": "llm",
@@ -71,8 +66,8 @@
   {
    "at": "2026-12-21T00:00:00+00:00",
    "scale": 7.0,
-   "permanence": 6.5,
-   "composite": 6.8
+   "permanence": 6.0,
+   "composite": 6.5
   }
  ],
  "event_date": "2026-12-21T00:00:00+00:00"
