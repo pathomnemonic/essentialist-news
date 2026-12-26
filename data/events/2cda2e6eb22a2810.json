@@ -15,6 +15,7 @@
  "composite": 2.0,
  "pre_score": 5.6,
  "score_flags": [
+  "median_of_2_judgments",
   "median_of_2_judgments"
  ],
  "summary_kind": "llm",
@@ -28,7 +29,7 @@
  "news_source_count": 7,
  "news_lineage_count": 7,
  "analysis_sources": [],
- "item_count": 14,
+ "item_count": 23,
  "languages": [
   "en"
  ],
@@ -77,6 +78,13 @@
    "kind": "news"
   },
   {
+   "source": "Observador",
+   "url": "https://observador.pt/2026/12/26/incendio-em-lar-de-idosos-no-brasil-no-dia-de-natal-faz-14-mortos",
+   "title": "Brasil. Fogo em lar de idosos no dia de Natal faz 14 mortos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Deutsche Welle (Portugu\u00eas)",
    "url": "https://www.dw.com/pt-br/inc\u00eandio-em-lar-de-idosos-deixa-mortos-no-litoral-de-santa-catarina/a-80297622?maca=bra-rss-br-all-1030-rdf",
    "title": "Inc\u00eandio em lar de idosos deixa mortos no litoral de Santa Catarina",
@@ -84,16 +92,16 @@
    "kind": "news"
   },
   {
-   "source": "BBC Brasil",
-   "url": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
-   "title": "Inc\u00eandio em lar de idosos deixa 14 mortos em Santa Catarina",
+   "source": "Observador",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2499",
+   "title": "4h. Inc\u00eandio em lar de idosos no Brasil faz 14 mortos",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "Observador",
-   "url": "https://observador.pt/programas/noticiario/as-noticias-das-4h-2499",
-   "title": "4h. Inc\u00eandio em lar de idosos no Brasil faz 14 mortos",
+   "source": "BBC Brasil",
+   "url": "https://www.bbc.com/portuguese/articles/cmx22y01ke2lo?at_medium=RSS&at_campaign=rss",
+   "title": "Inc\u00eandio em lar de idosos em Santa Catarina: seis das 14 v\u00edtimas s\u00e3o identificadas",
    "tier": 2,
    "kind": "news"
   },
@@ -140,16 +148,30 @@
    "kind": "news"
   },
   {
-   "source": "Metr\u00f3poles",
-   "url": "https://www.metropoles.com/brasil/sc-bombeiros-encerram-operacao-em-incendio-que-matou-14-em-casa-de-idosos",
-   "title": "SC: bombeiros encerram opera\u00e7\u00e3o em inc\u00eandio que matou 14 em casa de idosos",
+   "source": "Poder360",
+   "url": "https://www.poder360.com.br/poder-brasil/sobe-para-14-numero-de-mortos-em-incendio-em-casa-de-idosos-em-sc",
+   "title": "Sobe para 14 n\u00famero de mortos em inc\u00eandio em casa de idosos em SC",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "Poder360",
-   "url": "https://www.poder360.com.br/poder-brasil/sobe-para-14-numero-de-mortos-em-incendio-em-casa-de-idosos-em-sc",
-   "title": "Sobe para 14 n\u00famero de mortos em inc\u00eandio em casa de idosos em SC",
+   "source": "Metr\u00f3poles",
+   "url": "https://www.metropoles.com/brasil/imagens-mostram-destruicao-em-lar-de-idosos-apos-incendio-que-matou-14",
+   "title": "Imagens mostram destrui\u00e7\u00e3o em lar de idosos ap\u00f3s inc\u00eandio que matou 14",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Metr\u00f3poles",
+   "url": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-em-sc-deixou-10-sobreviventes-diz-bombeiros",
+   "title": "Inc\u00eandio em lar de idosos em SC deixou 10 sobreviventes, diz bombeiros",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Metr\u00f3poles",
+   "url": "https://www.metropoles.com/brasil/sc-bombeiros-encerram-operacao-em-incendio-que-matou-14-em-casa-de-idosos",
+   "title": "SC: bombeiros encerram opera\u00e7\u00e3o em inc\u00eandio que matou 14 em casa de idosos",
    "tier": 3,
    "kind": "news"
   }
@@ -166,6 +188,6 @@
  ],
  "event_date": "2026-12-26T05:27:33+00:00",
  "merged_event_ids": [
-  "da0bfa5138188bdf"
+  "b080f18068cdf77d"
  ]
 }
