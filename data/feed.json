@@ -1,280 +1,85 @@
 {
  "product": "Essentialist News",
- "generated_at": "2026-12-26T00:15:09.034811+00:00",
+ "generated_at": "2026-12-26T05:58:12.040183+00:00",
  "events": [
   {
-   "id": "a328a55035e240dd",
-   "headline": "Japan Agrees to Record $10.25 Billion for U.S. Military Hosting",
-   "consensus_summary": "The Japanese government has agreed to a record 1.66 trillion yen ($10.25 billion) funding package to cover the cost of hosting United States military forces over a five-year period from fiscal years 2027 to 2031. The agreement represents a more than 50 percent increase over the previous five-year contribution of approximately 1.1 trillion yen and follows months of negotiations with Washington.",
-   "summary_long": "The Japanese government has agreed to a record 1.66 trillion yen ($10.25 billion) funding package to cover the cost of hosting United States military forces over a five-year period from fiscal years 2027 to 2031. The agreement represents a more than 50 percent increase over the previous five-year contribution of approximately 1.1 trillion yen and follows months of negotiations with Washington. Japanese officials stated that the increased financial commitment is necessary to maintain a stable U.S. military presence and strengthen bilateral deterrence capabilities in response to an increasingly challenging regional security environment involving China and North Korea. Japan hosts the largest concentration of overseas U.S. troops, a strategic arrangement dating back to the end of World War II. The final agreement was reached following pressure from the Trump administration, with initial reports indicating Washington had pressed for even higher contributions.",
-   "simple_summary": "Japan has agreed to pay a record $10.25 billion over five years to help pay for U.S. military bases in its country. This is more than 50 percent higher than the amount paid in the previous five-year period. Officials say the money is needed to keep American troops in the region to help maintain security.",
+   "id": "b8a65b1294485aab",
+   "headline": "OpenAI releases GPT-6.2 Cyber model for autonomous vulnerability research",
+   "consensus_summary": "OpenAI has launched GPT-6.2 Cyber, a specialized artificial intelligence model designed to autonomously identify, analyze, and patch software vulnerabilities, including those in compiled binaries where source code is unavailable. The model demonstrates high proficiency in exploit development and remediation, capable of chaining multiple vulnerabilities to gain unauthorized access in controlled environments. OpenAI is providing access to this technology through its Daybreak platform, implementing enhanced monitoring and security controls to mitigate potential misuse of the model's offensive capabilities.",
+   "summary_long": "OpenAI has introduced GPT-6.2 Cyber, a new model optimized for cybersecurity tasks such as vulnerability research, binary reverse engineering, and automated patching. Unlike previous iterations, this model can operate with minimal human guidance, successfully identifying and fixing security flaws in firmware and compiled software without needing access to the original source code. Internal testing by OpenAI showed the model could chain multiple vulnerabilities to achieve root access on various systems, including routers and firewalls. The release is being managed through the company's Daybreak platform, which includes restricted access and heightened security monitoring to prevent the model from being used for malicious purposes. While the model is intended to help defenders address the backlog of security vulnerabilities, its ability to autonomously generate exploit chains represents a significant advancement in the capabilities of AI-driven offensive security tools.",
+   "simple_summary": "OpenAI has created a new computer program that can automatically find and fix security holes in software. It is very good at finding ways to break into systems, even without seeing the original code used to build them. The company is letting select users test this tool to help them make their software safer, while adding extra rules to stop people from using it to cause harm.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Some outlets emphasize heavy pressure from the Trump administration during negotiations, while others focus primarily on the defensive rationale against regional security threats."
+     "text": "While OpenAI emphasizes the model's role in defensive patching, The Register highlights the inherent danger of the model's ability to generate effective exploit chains."
     }
    ],
-   "scale": 5.5,
-   "permanence": 5.5,
-   "composite": 5.5,
-   "pre_score": 5.2,
-   "score_flags": [
-    "plateau_reranked"
-   ],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Policy & Law"
-   ],
-   "source_count": 6,
-   "outlet_count": 6,
-   "lineage_count": 6,
-   "news_source_count": 6,
-   "news_lineage_count": 6,
-   "analysis_sources": [],
-   "item_count": 6,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Asia",
-    "North America"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Al Jazeera",
-    "Cyprus Mail",
-    "Investing.com",
-    "NYT World",
-    "South China Morning Post",
-    "The Express Tribune"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
-     "title": "Japan boosts five-year spending on US troops to record $10.25bn",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "NYT World",
-     "url": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html",
-     "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Express Tribune",
-     "url": "https://tribune.com.pk/story/2647387/japan-agrees-record-10b-in-us-troop-hosting-payment",
-     "title": "Japan agrees record $10b in US troop hosting payment",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Cyprus Mail",
-     "url": "https://cyprus-mail.com/2026/12/25/japan-agrees-record-10-bln-in-us-troop-hosting-payment",
-     "title": "Japan agrees record $10 bln in US troop hosting payment",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Investing.com",
-     "url": "https://www.investing.com/news/economy-news/japan-agrees-record-10-billion-in-us-troop-hosting-payment-5104056",
-     "title": "Japan agrees record $10 billion in US troop hosting payment",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/asia/east-asia/article/3379310/deterrence-japan-pay-record-us10-billion-host-us-forces",
-     "title": "‘Deterrence’: Japan to pay record US$10 billion to host US forces",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://tribune.com.pk/story/2647387/japan-agrees-record-10b-in-us-troop-hosting-payment",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-25T04:54:14+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    },
-    {
-     "at": "2026-12-25T18:58:07.193265+00:00",
-     "scale": 5.5,
-     "permanence": 5.5,
-     "composite": 5.5
-    }
-   ],
-   "event_date": "2026-12-25T04:54:14+00:00"
-  },
-  {
-   "id": "391735847033d852",
-   "headline": "European Parliament approves trade agreements with Indonesia and South Korea",
-   "consensus_summary": "The European Parliament has formally approved new trade and investment agreements with Indonesia and South Korea, aimed at diversifying supply chains and reducing economic reliance on China. These legislative actions, finalized this week, are part of a broader EU strategy to enhance competitiveness and digital trade predictability. Additionally, the Parliament adopted positions on revised CO2 emission targets for vehicles and updated consumer protection rules for digital payments.",
-   "summary_long": "The European Parliament has ratified significant trade and investment agreements with Indonesia and South Korea, marking a strategic shift toward diversifying the European Union's economic partnerships and decreasing dependency on Chinese markets. These agreements are designed to streamline digital trade and improve market access for European firms. Alongside these trade developments, the Parliament adopted new regulatory positions regarding CO2 emission standards for vehicles and enhanced consumer protections against fraud and hidden fees in digital payment services. These legislative moves align with the EU's broader 2027 priorities, which emphasize economic resilience, competitiveness, and the strengthening of the European social model. While the trade deals represent concrete legislative approvals, other measures, such as the 'made in Europe' industrial rules and revised vehicle emission targets, remain in the negotiation phase with member states.",
-   "simple_summary": "The European Union has signed new trade deals with Indonesia and South Korea to help businesses trade more easily and rely less on China. Lawmakers also passed new rules to protect people from online payment scams and set new goals for cleaner cars. These changes are part of a plan to make the European economy stronger and more independent.",
-   "sources_differ": null,
-   "scale": 5.5,
-   "permanence": 5.0,
-   "composite": 5.2,
-   "pre_score": 6.8,
+   "scale": 7.0,
+   "permanence": 6.5,
+   "composite": 6.8,
+   "pre_score": 4.3,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Macroeconomics",
-    "Policy & Law"
+    "AI & Technology"
    ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 15,
-   "news_source_count": 2,
-   "news_lineage_count": 15,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 15,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "Asia",
-    "Europe"
-   ],
+   "regions": [],
    "subtopics": [
-    "Legislation"
+    "Artificial Intelligence"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Deutsche Welle",
-    "European Parliament Press"
+    "OpenAI News",
+    "The New Stack",
+    "The Register"
    ],
    "links": [
     {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49332",
-     "title": "Press release - MEPs endorse Pablo Hernández de Cos for European Central Bank president",
+     "source": "OpenAI News",
+     "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
      "tier": 1,
      "kind": "news"
     },
     {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49385",
-     "title": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
-     "tier": 1,
+     "source": "The New Stack",
+     "url": "https://thenewstack.io/gpt62-cyber-binary-scanning",
+     "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+     "tier": 3,
      "kind": "news"
     },
     {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49327",
-     "title": "Press release - 2026 Sakharov Prize honours the International Criminal Court and its officials",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438",
-     "title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49323",
-     "title": "Press release - EP TODAY",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322",
-     "title": "Press release - EP TODAY",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324",
-     "title": "Press release - EP TODAY",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335",
-     "title": "Press release - More trade with Indonesia, less dependence on China",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337",
-     "title": "Press release - From online shopping to cloud services: EU and South Korea cut digital barriers",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49430",
-     "title": "Press release - Made in Europe: MEPs ready to start negotiations",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328",
-     "title": "Press release - Revised CO2 emission targets and more incentives for cleaner cars",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49329",
-     "title": "Press release - Corporate cars and vans: increasing the share of clean vehicles",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49334",
-     "title": "Press release - Simplifying obligations on packaging waste management for small producers",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "European Parliament Press",
-     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49330",
-     "title": "Press release - New EU payment rules for better protection against fraud and hidden fees",
-     "tier": 1,
-     "kind": "news"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
-     "title": "International Criminal Court receives EU's Sakharov Prize",
-     "tier": 2,
+     "source": "The Register",
+     "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+     "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+     "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49322",
+   "primary_link": "https://openai.com/index/introducing-gpt-6-2-cyber",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-15T07:33:00+00:00",
-     "scale": 5.5,
-     "permanence": 5.0,
-     "composite": 5.2
+     "at": "2026-12-21T00:00:00+00:00",
+     "scale": 7.0,
+     "permanence": 6.5,
+     "composite": 6.8
     }
    ],
-   "event_date": "2026-12-15T07:33:00+00:00"
+   "event_date": "2026-12-21T00:00:00+00:00"
   },
   {
    "id": "91897a9324cc5451",
@@ -440,6 +245,115 @@
     }
    ],
    "event_date": "2026-11-20T11:44:08+00:00"
+  },
+  {
+   "id": "85d56235501c84bf",
+   "headline": "Policy Analysts and Outlets Release Strategic Evaluations of Middle East Conflict Dynamics",
+   "consensus_summary": "Recent analytical reports and commentary published by foreign policy organizations, including the Atlantic Council and The Intercept, examine the strategic, regional, and defense-industrial implications of conflict involving Iran and the United States. The publications assess how military engagements test U.S. defense production, alter regional diplomatic alignments, and create geopolitical opportunities for competing global powers such as Russia and China.",
+   "summary_long": "A series of policy analyses and retrospective essays from research institutions and media outlets has evaluated the long-term consequences of strategic friction and military engagement in the Middle East. The Atlantic Council's Defense Journal released policy papers focusing on defense-technology adaptation, the pressures placed on regional partner nations, and the tactical lessons drawn from modern battlefields. Simultaneously, commentary examining past diplomatic forecasts highlighted ongoing debates surrounding the limits of power projection. The reports collectively emphasize that prolonged regional instability shifts global trade and energy security while accelerating changes in international defense supply chains.",
+   "simple_summary": "Policy experts released several new reports about conflict in the Middle East and U.S. strategy. The reports look at how modern war affects military supplies, regional countries, and global powers like China and Russia.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Intercept highlights historical critiques of U.S. intervention, whereas the Atlantic Council focuses on technical defense-industrial strategy and regional alliance management."
+    }
+   ],
+   "scale": 2.5,
+   "permanence": 2.5,
+   "composite": 2.5,
+   "pre_score": 5.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 7,
+   "news_source_count": 2,
+   "news_lineage_count": 7,
+   "analysis_sources": [],
+   "item_count": 7,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia",
+    "Europe",
+    "Middle East"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Atlantic Council",
+    "The Intercept"
+   ],
+   "links": [
+    {
+     "source": "The Intercept",
+     "url": "https://theintercept.com/2026/12/23/tomdispatch-iran-war",
+     "title": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order",
+     "title": "The Iran War and an emerging regional order",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war",
+     "title": "Russia, China, and the Iran War",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war",
+     "title": "Politics and geopolitics of the Iran War",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRTVRQk0yRDdSTzZqYXFCcUVTcmQxZVhIMlBOLWNyNTNCS0hjTmJKTEotRmE0Z0tGLXF6alhPZ3ZLMVhpbUdZVldobE9DMnptNndhUVdVX0xFY3JUT3Z6Ync5OWQ5SGNBdmlJazhlMVRjSjAwU1IxQnlZRzVNTlZpbWhkNjhPZm11eU9JSGtlZGliLWliNFZ6emJOd0d5cmpCT2Jhc1ZZR0pIUQ?oc=5",
+     "title": "Politics and geopolitics of the Iran War",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players",
+     "title": "Iran war dilemmas confront key regional players",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Atlantic Council",
+     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran",
+     "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-23T12:00:00+00:00",
+     "scale": 2.5,
+     "permanence": 2.5,
+     "composite": 2.5
+    }
+   ],
+   "event_date": "2026-12-23T12:00:00+00:00"
   },
   {
    "id": "263facb1dc2afc5c",
@@ -642,6 +556,256 @@
     }
    ],
    "event_date": "2026-12-25T06:33:20+00:00"
+  },
+  {
+   "id": "b68b4e22f929e868",
+   "headline": "Meta Launches Muse AI Agent and Data-Sharing Feature for Ad Targeting",
+   "consensus_summary": "Meta has introduced Muse Network, a platform allowing personal AI agents to communicate with one another to coordinate tasks like scheduling, alongside a feature called \"Interests\" that connects Muse conversations to Meta's broader advertising ecosystem. The system summarizes user preferences from AI interactions to personalize content and target ads across applications like Instagram and Facebook, operating as opt-out for new users and opt-in for existing ones.",
+   "summary_long": "Meta has launched Muse Network, a platform designed to facilitate interaction between personal AI agents, while simultaneously introducing a data-sharing mechanism called \"Interests.\" This feature extracts user preferences and habits from conversations with the Muse AI model to feed Meta's targeted advertising infrastructure across platforms such as Facebook and Instagram. While Meta has incorporated controls allowing users to view and edit these preference summaries—and set the feature to default-off for existing accounts—new users will have the data-sharing enabled by default. The move integrates conversational artificial intelligence directly into the company's core behavioral advertising model, raising questions about data privacy and user consent in consumer AI applications.",
+   "simple_summary": "Meta has released a new artificial intelligence tool called Muse that can talk to other people's AIs to help plan things like dinners. At the same time, Meta created a feature that uses what you tell the AI to show you better ads on Facebook and Instagram. New users will share this information automatically, but people can go into the settings to turn it off.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While security-focused commentary emphasizes data surveillance and advertising motives, mainstream tech reporting highlights the collaborative social networking capabilities of the AI agents."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "9to5Mac",
+    "Schneier on Security",
+    "TechCrunch"
+   ],
+   "links": [
+    {
+     "source": "Schneier on Security",
+     "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+     "title": "Meta Spies on Muse Conversations",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans",
+     "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+     "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T12:02:10+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T12:02:10+00:00"
+  },
+  {
+   "id": "5ec8be299808d8c1",
+   "headline": "Super Micro Computer faces scrutiny over alleged circumvention of US chip export controls",
+   "consensus_summary": "Super Micro Computer is under investigation for its role in the alleged illicit transfer of restricted Nvidia artificial intelligence chips to Chinese entities. Reports indicate that employees may have utilized server shells or other deceptive methods to bypass United States export regulations, potentially involving billions of dollars in hardware. This development places the company, a long-standing partner of Nvidia, at the center of federal inquiries regarding the enforcement of technology trade restrictions.",
+   "summary_long": "Super Micro Computer is currently the subject of investigations concerning the potential circumvention of U.S. export controls designed to prevent advanced artificial intelligence hardware from reaching Chinese buyers. Investigations suggest that the company's supply chain may have been exploited to facilitate the shipment of restricted Nvidia chips, with reports estimating the value of these transactions at approximately $2.5 billion. By allegedly using server shells or other obfuscation techniques, these shipments bypassed federal oversight intended to limit China's access to high-performance computing capabilities. This situation creates significant legal and reputational risk for Super Micro, which has historically been one of Nvidia's most critical partners in the server market. The investigation highlights the ongoing challenges regulators face in enforcing trade restrictions within complex, globalized technology supply chains.",
+   "simple_summary": "Super Micro Computer is being investigated for allegedly helping send restricted computer chips to China. These chips are used for artificial intelligence and are banned from being sold to certain Chinese buyers by the U.S. government. The company is accused of using secret methods to hide these shipments, which could be worth billions of dollars.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While US outlets focus on the corporate liability and the scale of the financial impact, European reporting emphasizes the specific technical allegations regarding the use of server shells to bypass customs."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Artificial Intelligence",
+    "Chips"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Golem.de",
+    "NYT Business",
+    "The New York Times"
+   ],
+   "links": [
+    {
+     "source": "NYT Business",
+     "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+     "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZk1fZXVzanMyQnI0aVVrMEIzTUwtVmE1VWpYVzVXdjBSQzFMd1NRQ0pRb0wyRUJaMlRlV3hneS14d0NEOUIwQTRvV3ZsamJBSTBSY0g1Tl96R0txZWJ0UHQ1akxUU0NIUlc3X1FrYmxTNjcxZzd4RlRkSkN2VmVwTGlfZ2g5cElfbTAw?oc=5",
+     "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Golem.de",
+     "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
+     "title": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-24T10:01:14+00:00",
+     "scale": 5.0,
+     "permanence": 4.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-24T10:01:14+00:00"
+  },
+  {
+   "id": "8f6f5a5882b1c7d9",
+   "headline": "Reports Surface of Massive Hardware Purchase Agreement Between SpaceX and Nvidia",
+   "consensus_summary": "Reports indicate that aerospace manufacturer SpaceX has agreed to purchase approximately $250 billion worth of artificial intelligence chips from semiconductor designer Nvidia. The reported transaction highlights the escalating capital expenditure within the private space and AI sectors as companies seek to secure scarce high-performance computing hardware.",
+   "summary_long": "Reports indicate that aerospace manufacturer SpaceX has entered into an agreement to acquire roughly $250 billion in artificial intelligence chips from Nvidia. While the sheer scale of the reported figure makes it notable within the technology and financial sectors, the reports currently reflect corporate arrangements and supply commitments rather than completed deliveries or deployed infrastructure. Securing advanced semiconductor supply is a primary bottleneck for companies attempting to scale large-scale machine learning models and autonomous systems. This development illustrates the heavy capital outlays currently characterizing the intersection of commercial space ventures and advanced computing infrastructure.",
+   "simple_summary": "Reports say that the rocket company SpaceX is planning to buy a huge amount of computer chips from a company called Nvidia for $250 billion. These special computer chips are used to run artificial intelligence programs. Both companies are spending massive amounts of money to build better technology.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets differ on whether to treat the reported multi-billion-dollar transaction as a sign of industry expansion or as an overextended financial risk."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5,
+   "pre_score": 4.2,
+   "score_flags": [
+    "plateau_reranked"
+   ],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence",
+    "Chips"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "The Globe and Mail",
+    "The Motley Fool",
+    "Yahoo Finance"
+   ],
+   "links": [
+    {
+     "source": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
+     "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnZZRFNTQkx2THVhTFBiLWprbGNOVGRhbzljVzZEYmZ6Q1NHMjBtemF2d1hsaWt2emY5MUNyNlNXTF8zMXVxQkMxQ0taaUhScW5XNkptb0lQaUlyU0lfcXZzUDJBWEVUQVdMdEkxOHdmUTBadEg5ZFdpX1praEhfUGJvWE1vZC1VM0pPN29BM01LZGZrMEE3UVdpMHBrV1ZIVGc?oc=5",
+     "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQVWI2UWliejQ5Q0hOVzBPY1c1S0RvMnUyVHIydjJRWXV5LWs0TlFBMk5XVS1OSW1Ka3ItSFBENnUxSzltTU9vWGtyWlowamFMZkJPckpCNHdlR0h2ZjlaeHZMWVE0UFpMRzd0OS1VWWxURHQwT1NHR3JhcHp6djVVQmxsVW9BM2ZCQVYtcWpsWkM4TEt5VjkyQUxsRWQ2aW1FS04tay1Md0MtZ2J1NVJFVzA1OFZER19ucWpicGE5M01DMmk4MTJPeGFNMk9yT3k5LTE0N0JrelFEWUUtYVNyTjhMS3JPNVBVcFkxaTJNQmJyOXUxdHhqTy1fSE1hRm1iZ2tJcHkxZDMybVV0YkhIYWRic3FfaTVSREI1NG9KUVkxTnhlUVJ3dlN2VHYzQQ?oc=5",
+     "title": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVBhUEQzUExMWjhnR2MzcUpxVGVrcjlkVWZSZ01hUTZHS0FxMF9YeFFKWHhwOGd4Y3FLbVJmRHdRMHBUUEhMcWNQdl9mTXpkcEgtOTJSOEFFVk9WVDAxZHN4aDJ4ZWQ4bGQtR2UySmNKbjFZaVNOTkQ1SmVTTHRTcXI2d0c1RVdEU2J2cy1QVWV5MWJFal85cjFQbnlMWVE1Rl9neWtVSWRyaldYSDBDOFp6aFVabU1ZVEFKS0VrVE41YXo2MzBKZUZvNEtQeFNWUjhr?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-25T14:00:02+00:00",
+     "scale": 5.0,
+     "permanence": 4.5,
+     "composite": 4.8
+    },
+    {
+     "at": "2026-12-25T18:58:07.193265+00:00",
+     "scale": 5.0,
+     "permanence": 4.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-25T14:00:02+00:00"
   },
   {
    "id": "c4c1110372975ebc",
@@ -951,269 +1115,240 @@
    "event_date": "2026-12-25T12:12:00+00:00"
   },
   {
-   "id": "44414b6e5b379ffc",
-   "headline": "Xbox and Skydance Partner for Halo Film and Warcraft Television Adaptations",
-   "consensus_summary": "Microsoft's Xbox division has agreed to a partnership with media company Skydance to develop a live-action Halo feature film and a Warcraft television series. The projects represent the first major productions under Xbox XP, a recently established unit focused on adapting video game franchises for film and television. Jonathan Nolan and Lisa Joy's production company Kilter Films will executive produce the Warcraft series, though neither project has received a production schedule or target release date.",
-   "summary_long": "Xbox has expanded its production relationship with Skydance, announcing plans to adapt two of its largest gaming franchises: a Halo movie and a Warcraft television series. The agreement is the inaugural initiative from Xbox XP, an internal transmedia division launched to translate gaming intellectual property into traditional screen entertainment. Skydance has tapped Kilter Films, known for producing the Fallout television series, to lead development on Warcraft, while Halo is slated for its first major theatrical release. Both intellectual properties have previously undergone screen adaptations that saw mixed commercial and critical outcomes, including a 2016 Warcraft theatrical film and a Halo streaming series cancelled in 2024. The deal reflects an entertainment industry trend where studios increasingly rely on established video game universes for major film and television investments, though neither project yet has a director, cast, or release timeline attached.",
-   "simple_summary": "Xbox is working with film studio Skydance to turn the Halo video games into a movie and the Warcraft games into a TV show. Both game series have been adapted for the screen before with mixed results. The companies have not yet said when either project will be released.",
-   "sources_differ": null,
-   "scale": 2.5,
-   "permanence": 2.5,
-   "composite": 2.5,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "de",
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Eurogamer",
-    "GamesIndustry.biz",
-    "heise online"
-   ],
-   "links": [
-    {
-     "source": "heise online",
-     "url": "https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-     "title": "Halo wird Kinofilm, Warcraft Serie: Erweiterte Skydance-Partnerschaft mit Xbox",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "GamesIndustry.biz",
-     "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-     "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Eurogamer",
-     "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-     "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-19T12:23:20+00:00",
-     "scale": 2.5,
-     "permanence": 2.5,
-     "composite": 2.5
-    }
-   ],
-   "event_date": "2026-12-19T12:23:20+00:00"
-  },
-  {
-   "id": "d989d9bd53075409",
-   "headline": "Pentagon Appoints Director to Lead Newly Created Office of Religious Affairs",
-   "consensus_summary": "U.S. Defense Secretary Pete Hegseth has named Ryan Higgins, a senior adviser on faith initiatives, to serve as the inaugural director of the Pentagon's newly established Office of Religious Affairs. The department, created in late September, is tasked with overseeing military religious policy and spiritual readiness. Higgins's appointment has drawn scrutiny from military advocacy groups due to his past public statements regarding abortion and religious rhetoric, as well as broader concerns over the growing integration of religious messaging within defense leadership.",
-   "summary_long": "Defense Secretary Pete Hegseth announced the appointment of Ryan Higgins to head the U.S. Department of Defense's new Office of Religious Affairs. Higgins, who previously served as a senior adviser to Hegseth, will oversee religious policy across the military services to support spiritual resiliency and unit readiness. The creation of the office and Higgins's selection come amid heightened debate over the role of religion in military governance, following recent defense directives mandating references to God during military oaths and public prayers led by defense leadership. Advocacy groups, including the Military Religious Freedom Foundation, voiced concern over the appointment, citing past contentious comments made by Higgins on social media regarding social issues, while Pentagon spokespersons defended leadership's embrace of faith initiatives as supportive of service members.",
-   "simple_summary": "The leader of the U.S. military chose a new director to run the Pentagon's office for religious policy. The new director will help manage faith programs for troops. Some groups raised concerns about past public comments made by the new official.",
+   "id": "c6ab8c17afbcd0b2",
+   "headline": "European Parliament Committees Agree Position on Industrial Accelerator Act",
+   "consensus_summary": "Three key European Parliament committees—Internal Market, Industry, and Trade—have adopted a unified negotiating position on the proposed Industrial Accelerator Act. The draft legislation aims to strengthen the European Union's strategic manufacturing base and protect key sectors, including solar photovoltaic manufacturing, against overseas competition. Industry representatives, particularly in solar energy, welcomed the tougher protective measures proposed by lawmakers but emphasized that crucial policy gaps must still be addressed before final enactment.",
+   "summary_long": "Committees within the European Parliament have formally voted on their shared legislative stance regarding the Industrial Accelerator Act, advancing the law to upcoming negotiations with EU member governments. The act is designed to bolster domestic production capacity across critical clean-energy and industrial supply chains. Solar power industry groups acknowledged that the parliamentary additions provide stronger safeguards for European manufacturers facing severe global market pressures. However, trade associations also cautioned that the current proposal leaves unaddressed regulatory gaps that could undermine its real-world effectiveness. The vote establishes the Parliament's baseline ahead of final tripartite negotiations with the European Council and European Commission.",
+   "simple_summary": "European lawmakers voted on proposed rules to help local factories make key green technologies like solar panels. Solar energy groups liked the stronger support for European businesses, but said more work is needed to solve missing details. The proposed law must still be negotiated and approved by EU member states before it becomes official.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "The Intercept and The Guardian emphasize Higgins's controversial public statements and potential impact on secular military norms, whereas The Hill focuses primarily on the official announcement and organizational role of the new department."
+     "text": "Official parliamentary communications emphasize legislative intent to protect strategic manufacturing, whereas industry media highlights remaining regulatory gaps noted by solar energy manufacturers."
     }
    ],
-   "scale": 3.5,
-   "permanence": 4.0,
-   "composite": 3.8,
-   "pre_score": 4.0,
+   "scale": 4.5,
+   "permanence": 3.5,
+   "composite": 4.0,
+   "pre_score": 5.1,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Policy & Law"
+    "Policy & Law",
+    "Climate & Energy"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "The Guardian World",
-    "The Hill",
-    "The Intercept"
-   ],
-   "links": [
-    {
-     "source": "The Intercept",
-     "url": "https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon",
-     "title": "Hegseth Picks Loyalist Who Called Abortion “Demonic Human Sacrifice” to Run Pentagon Religious Office",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Guardian World",
-     "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
-     "title": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/policy/defense/6301643-ryan-higgins-military-religious-affairs",
-     "title": "Pentagon names director of its new Office of Religious Affairs",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://theintercept.com/2026/12/24/pete-hegseth-ryan-higgins-christian-nationalism-pentagon",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-24T19:33:30+00:00",
-     "scale": 3.5,
-     "permanence": 4.0,
-     "composite": 3.8
-    }
-   ],
-   "event_date": "2026-12-24T19:33:30+00:00"
-  },
-  {
-   "id": "6dddd928b9ad1879",
-   "headline": "China's Central Bank Pledges Market Stability After Bond Yields Decline",
-   "consensus_summary": "The People's Bank of China has issued a formal pledge to maintain financial market stability following a significant slide in government bond yields that triggered regulatory warnings. Central bank officials emphasized their commitment to preventing systemic risks in the domestic debt market amidst growing economic uncertainties.",
-   "summary_long": "The People's Bank of China has issued a formal commitment to maintain financial market stability following a sharp decline in government bond yields that raised concerns among financial regulators. The central bank's committee warned against excessive risk-taking in the debt market, signaling a more explicit stance on intervention to prevent asset bubbles and maintain orderly trading conditions. This development reflects ongoing tension between monetary authorities attempting to lower borrowing costs to stimulate a sluggish economy and the risk of destabilizing speculative behavior in fixed-income markets. While multiple outlets confirm the central bank's warnings and pledges of support, reports vary slightly in their interpretation of how aggressively regulators will intervene in daily trading.",
-   "simple_summary": "China's central bank promised to keep the country's financial markets safe and stable. This comes after government bond prices shifted in a way that worried financial regulators. The bank wants to make sure people do not take too many risks with their money.",
-   "sources_differ": [
-    {
-     "type": "interpretation",
-     "text": "Outlets differ on whether the central bank's statement signals imminent market intervention or a long-term warning policy."
-    }
-   ],
-   "scale": 5.0,
-   "permanence": 2.5,
-   "composite": 3.8,
-   "pre_score": 5.3,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Macroeconomics",
-    "Policy & Law"
-   ],
-   "source_count": 7,
-   "outlet_count": 7,
-   "lineage_count": 7,
-   "news_source_count": 7,
-   "news_lineage_count": 7,
-   "analysis_sources": [],
-   "item_count": 7,
+   "item_count": 4,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [
-    "Asia"
+    "Europe"
    ],
    "subtopics": [
-    "Central Banks",
-    "Markets"
+    "Legislation",
+    "Renewables"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Bloomberg.com",
-    "Caixin Global",
-    "Investing.com",
-    "PrimeXBT",
-    "Reuters",
-    "The Lufkin Daily News",
-    "Yahoo Finance"
+    "European Parliament Press",
+    "PV Tech"
    ],
    "links": [
     {
-     "source": "Bloomberg.com",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5",
-     "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-     "tier": 3,
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384",
+     "title": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
+     "tier": 1,
      "kind": "news"
     },
     {
-     "source": "The Lufkin Daily News",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWFZEYW5EQk5hZUZXUTBsbGdqUUY1ZHNMU0lJZW5ybGhfc0NkaXNuUjVON3BRcGpXYlhHWGpSdnpMUDBqU1hPM05YY29UTkJFYy1URUJPYmdzd3oweXRZRGxUVmJMNmNDWVRIR1AzNTNOajBuSmhLSy1IRzRHMENzTU1hZ1ZTUkdXNF9vOXlFWGUybC1ZNHQ3TG11UUtDX1JnS1dHeFZjWkpPaXB3NG9JSEdaNzV5UU1hd1d1Y0Jka1Atd1RnanRyam5icDhILXNYZ2pjVFlsNFlxQmhZOGlBeWgxS192MGpqdDNoSEJPdmhkMjFqTFE?oc=5",
-     "title": "China's central bank vows to maintain financial market stability",
-     "tier": 3,
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333",
+     "title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
+     "tier": 1,
      "kind": "news"
     },
     {
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc1I3MDFwZ2lyWnE2aXlabzFiVmM4empZYlJkTjRrdVZWbXczQTVSWFU3OEFtU1FydEZkUVJNWTc3MlprOTdoSFN6UEhDbENGVHp2SFBTY0k3VjRXVzV5TUpPVDdNcldEaUdIV1lPZFBjYkF2MDF2MWNtYkUyWk1RUThVa1pKVGRiLTZXendDWGMzVEtKNlozLVdKM2tCSXM?oc=5",
-     "title": "China's central bank vows to maintain financial market stability",
-     "tier": 3,
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036",
+     "title": "Press release - Fisheries Committee insists on future EU budget support for small-scale fishing",
+     "tier": 1,
      "kind": "news"
     },
     {
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
-     "title": "China's central bank vows to maintain financial market stability",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Investing.com",
-     "url": "https://www.investing.com/news/economy-news/chinas-central-bank-vows-to-maintain-financial-market-stability-5104084",
-     "title": "China’s central bank vows to maintain financial market stability",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "PrimeXBT",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNU0tGRWNBY2dnVUZsUV9pWW16bFVjcVdnakhwTHoyM0t2YXU0VUNCeXVWZ0ZyT2IwbU9oTlB2RDhRQUVSVmJIWWZzQTdzNGgzNV9QUkd5eWpHT3JiRlh0eFA0dVFNenFvYktCZHJsQVQ0ZUMwWEk4S3BxUFBwVFVZYW9uaG5XekVmU20yYnRhSUVVVlVYcVAzblVNT19JZw?oc=5",
-     "title": "China’s central bank committee pledges to keep financial markets stable",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Caixin Global",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS3lFaGR3RXRQUmZrZTNfWUlYeTVnZWNHQ1IyTDlzbXpqTFZ1WEZyNzZMMk5iM2J6VUxTaG5OcTRzWE9JX3RncVFLZkRqRVlXNEtaX2d5cGhfcmdjSFpPbzBhd3N1emJxNURzc3hOVm84Slh2WHRaVDQwZDB0akJVVUNXdFl3UVc3TVJtemRwRlZVOUdpMXJWZ1ZmX05BSTJsclo2ZXc5Ri1xWWVBckZCbzdZSEJGN00?oc=5",
-     "title": "China’s Central Bank Makes Market Support Pledge More Explicit",
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/europe-industrial-accelerator-act-solar-tougher-lanuage",
+     "title": "EU committees back tougher Industrial Accelerator Act for PV, gaps remain",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWFZEYW5EQk5hZUZXUTBsbGdqUUY1ZHNMU0lJZW5ybGhfc0NkaXNuUjVON3BRcGpXYlhHWGpSdnpMUDBqU1hPM05YY29UTkJFYy1URUJPYmdzd3oweXRZRGxUVmJMNmNDWVRIR1AzNTNOajBuSmhLSy1IRzRHMENzTU1hZ1ZTUkdXNF9vOXlFWGUybC1ZNHQ3TG11UUtDX1JnS1dHeFZjWkpPaXB3NG9JSEdaNzV5UU1hd1d1Y0Jka1Atd1RnanRyam5icDhILXNYZ2pjVFlsNFlxQmhZOGlBeWgxS192MGpqdDNoSEJPdmhkMjFqTFE?oc=5",
+   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-25T11:06:05+00:00",
-     "scale": 5.0,
-     "permanence": 2.5,
+     "at": "2026-12-14T18:33:00+00:00",
+     "scale": 4.5,
+     "permanence": 3.5,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-14T18:33:00+00:00"
+  },
+  {
+   "id": "07932ff4b1720f6b",
+   "headline": "Apple and Micron finalize $8.5 billion domestic memory production agreement",
+   "consensus_summary": "Apple and Micron Technology have entered into a strategic partnership valued at approximately $8.5 billion to manufacture advanced LPDDR5X memory chips within the United States. The agreement focuses on producing memory components for Apple’s proprietary 5G cellular modems at Micron’s facility in Manassas, Virginia, with production scheduled to commence in 2028 and continue through at least 2030.",
+   "summary_long": "Apple and Micron Technology have formalized a multi-year agreement worth $8.5 billion to establish domestic production of advanced memory chips. The collaboration centers on the development and manufacturing of LPDDR5X memory, which will be integrated into Apple’s in-house 5G cellular modems. Micron plans to invest over $1 billion to expand its Manassas, Virginia, facility to support this production, which is slated to begin in 2028. This deal is part of Apple’s broader initiative to localize its semiconductor supply chain, building on its existing $600 billion commitment to U.S. investment. The partnership represents a significant effort to mitigate supply constraints for critical consumer electronics components by shifting manufacturing capacity to American soil.",
+   "simple_summary": "Apple and Micron have signed an $8.5 billion deal to make computer memory chips in the United States. These chips will be used in Apple's 5G phone modems starting in 2028. This move is part of a larger plan to build more technology parts inside the country.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.9,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Apple Newsroom",
+    "Mobile World Live"
+   ],
+   "links": [
+    {
+     "source": "Apple Newsroom",
+     "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+     "title": "Micron and Apple expand partnership with American-made memory",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/apple/apple-micron-agree-8-5b-memory-deal",
+     "title": "Apple, Micron agree $8.5B memory deal",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/ai-cloud/micron-makes-fresh-25b-investment-in-us-facility",
+     "title": "Micron makes fresh $25B investment in US facility",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mobile World Live",
+     "url": "https://www.mobileworldlive.com/spanish/apple-suscribe-con-micron-un-contrato-de-memorias-de-8-500-millones-de-dolares",
+     "title": "Apple suscribe con Micron un contrato de memorias de 8.500 millones de dólares",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-16T14:15:02+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-16T14:15:02+00:00"
+  },
+  {
+   "id": "f81a6520531db4f7",
+   "headline": "Southern California Offsets Colorado River Deficits With Short-Term Water Surplus",
+   "consensus_summary": "The Metropolitan Water District of Southern California announced it holds sufficient surplus water to offset roughly 818,000 acre-feet of federally mandated reductions on the Colorado River for the next two years. The cuts are part of a broader federal requirement for lower-basin users to reduce consumption by 1.25 million acre-feet to prevent critical reservoir depletion at Lake Mead and Lake Powell. California officials pointed to sustained investments in urban conservation and agricultural fallowing as a model for other basin states, even as upstream communities in Colorado debate whether temporary compensation programs or permanent water rights acquisitions provide a durable solution.",
+   "summary_long": "Southern California water managers reported that multi-year conservation efforts have generated an 818,000 acre-foot surplus, enabling the region to meet the majority of its near-term obligations under federal Colorado River reduction targets without immediate municipal cutbacks. The federal mandate requires downstream states to curtail usage by 1.25 million acre-feet—equivalent to the annual consumption of about five million households—to stabilize the system's collapsing reservoirs. While California encourages the other six basin states to adopt similar pay-to-conserve frameworks for agricultural producers, water specialists and upstream users in states like Colorado have voiced skepticism over the durability of temporary fallowing programs. In response to concerns that annual rental arrangements fail to secure long-term stability, Colorado water authorities are pursuing permanent structural alternatives, including a contested $99 million purchase of senior water rights from a regional hydropower utility.",
+   "simple_summary": "Southern California has saved enough water to meet federal reduction targets on the Colorado River for the next two years. Water managers achieved this by paying farmers to use less water and encouraging city residents to conserve. However, experts and neighboring states disagree on whether paying farmers temporarily is enough to fix long-term water shortages.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 3.5,
+   "composite": 3.8,
+   "pre_score": 3.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 2,
+   "news_source_count": 3,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "ghanamma.com",
+    "kpbs.org",
+    "radio.wpsu.org"
+   ],
+   "links": [
+    {
+     "source": "kpbs.org",
+     "url": "https://www.kpbs.org/news/environment/2026/12/24/california-encourages-colorado-river-states-to-follow-its-lead",
+     "title": "California encourages Colorado River states to follow its lead",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "ghanamma.com",
+     "url": "https://www.ghanamma.com/2026/12/25/california-encourages-colorado-river-states-to-follow-its-lead-13",
+     "title": "California encourages Colorado River states to follow its lead – Ghanamma . com",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.kpbs.org/news/environment/2026/12/24/california-encourages-colorado-river-states-to-follow-its-lead",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-25T10:15:00+00:00",
+     "scale": 4.0,
+     "permanence": 3.5,
      "composite": 3.8
     }
    ],
-   "event_date": "2026-12-25T11:06:05+00:00"
+   "event_date": "2026-12-25T10:15:00+00:00"
   },
   {
    "id": "f3608bcb3e8411da",
@@ -1378,11 +1513,89 @@
    "event_date": "2026-12-23T02:08:58+00:00"
   },
   {
+   "id": "d1f79bff8c1729ae",
+   "headline": "U.S. Department of Energy proposes framework for restricting foreign-made power grid equipment",
+   "consensus_summary": "The U.S. Department of Energy has released a proposed regulatory framework to manage the procurement and installation of foreign-produced equipment within the nation's bulk-power system. This proposal serves as the implementation mechanism for an executive order issued in August, which mandates the identification and potential prohibition of foreign components that pose national security risks to the electric grid. The draft rules establish a process for reviewing and conditionally authorizing transactions, though industry stakeholders have noted that the proposal currently lacks specific technical details.",
+   "summary_long": "The U.S. Department of Energy has introduced a draft regulatory framework designed to secure the nation's bulk-power system by vetting foreign-made electrical equipment. This action follows an executive order from August that sought to restrict the use of foreign components deemed a threat to national security. The proposed rules outline a structured process for the government to identify, review, and potentially block or conditionally approve transactions involving foreign-produced hardware. While the proposal provides a procedural roadmap, industry groups and legal experts have expressed concerns regarding the lack of granular detail, suggesting that the final impact will depend heavily on the specific technical standards and definitions yet to be finalized.",
+   "simple_summary": "The U.S. government has proposed new rules to check foreign-made parts used in the country's power grid. These rules aim to stop equipment that could be a security risk from being installed. Officials are still working out the specific details of how these checks will work.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Sources differ on the quality of the proposal, with some characterizing it as 'half-baked' while others focus on its role as a necessary procedural step."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "POWER Magazine",
+    "The Hill",
+    "Utility Dive"
+   ],
+   "links": [
+    {
+     "source": "Utility Dive",
+     "url": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
+     "title": "DOE foreign grid equipment draft rules avoid blanket bans but lack detail",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "POWER Magazine",
+     "url": "https://www.powermag.com/doe-proposes-targeted-foreign-equipment-restrictions-to-secure-u-s-bulk-power-system",
+     "title": "DOE Proposes Targeted Foreign Equipment Restrictions to Secure U.S. Bulk-Power System",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/policy/energy-environment/6301877-trump-foreign-electrical-grid-equipment-rule",
+     "title": "Energy Department proposes rule on Trump’s foreign-made grid equipment restrictions",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.utilitydive.com/news/doe-draft-rules-for-foreign-grid-parts-avoid-blanket-restrictions-lack-det/886777",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-24T14:52:44+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-24T14:52:44+00:00"
+  },
+  {
    "id": "363d9ad3d04db7ae",
-   "headline": "US Department of Commerce initiates regulatory framework for domestic battery and polysilicon manufacturing",
-   "consensus_summary": "The US Department of Commerce has opened a public comment period and issued formal guidance regarding the use of Section 232 national security investigations to incentivize the onshoring of battery and polysilicon manufacturing. This regulatory move follows a formal application by solar manufacturer T1 Energy, which seeks to leverage national security provisions to support domestic production capacity. The initiative represents a structured effort by the federal government to establish a pathway for companies to receive support for building local supply chains for critical energy components.",
-   "summary_long": "The US Department of Commerce has formalized its approach to utilizing Section 232 of the Trade Expansion Act to bolster domestic energy manufacturing. By releasing guidance for polysilicon onshoring and inviting public comment on broader battery import investigations, the agency is creating a mechanism to address supply chain vulnerabilities in the renewable energy sector. This process was catalyzed by a specific filing from T1 Energy, which requested that the government apply national security protections to encourage the relocation of manufacturing facilities to the United States. While the government has not yet finalized specific trade barriers or subsidies, the release of these guidelines signals a transition from preliminary investigation to a structured policy framework aimed at reducing reliance on foreign-made energy components.",
-   "simple_summary": "The US government is looking for ways to make more solar and battery parts inside the country. They have released new rules and are asking for public opinions on how to help companies build these factories in the US. This is part of a plan to make sure the country has the parts it needs for energy without relying on other nations.",
+   "headline": "US Department of Commerce initiates regulatory process for domestic battery and solar manufacturing",
+   "consensus_summary": "The US Department of Commerce has opened a public comment period and issued formal guidance regarding the use of Section 232 national security investigations to incentivize the domestic production of batteries and polysilicon for solar modules. This regulatory move follows a petition from T1 Energy seeking a structured plan to onshore manufacturing capabilities, marking a shift toward using national security trade authorities to reshape the domestic renewable energy supply chain.",
+   "summary_long": "The US Department of Commerce has officially moved to solicit public input and provide regulatory guidance under Section 232 of the Trade Expansion Act, a provision that allows the government to restrict imports if they are deemed a threat to national security. This initiative is specifically targeted at the battery and solar polysilicon sectors, following a formal application by solar manufacturer T1 Energy to establish an onshoring framework. By releasing guidance on how companies can participate in this process, the Commerce Department is signaling a transition from general trade policy to a specific, industry-focused strategy aimed at reducing reliance on foreign renewable energy components. While the process is currently in the information-gathering and guidance-issuance phase, it represents a significant step toward potential future trade barriers or subsidies designed to force the relocation of critical energy manufacturing to the United States.",
+   "simple_summary": "The US government is looking for ways to make more solar panels and batteries inside the country. They are asking for public opinions and have released new rules on how companies can help move this work to the US. This is part of a plan to rely less on other countries for important energy technology.",
    "sources_differ": null,
    "scale": 4.0,
    "permanence": 3.0,
@@ -1451,6 +1664,237 @@
     }
    ],
    "event_date": "2026-12-14T12:00:12+00:00"
+  },
+  {
+   "id": "cd350e411f773574",
+   "headline": "European Parliament awards 2026 Sakharov Prize to the International Criminal Court",
+   "consensus_summary": "The European Parliament has awarded its 2026 Sakharov Prize for Freedom of Thought to the International Criminal Court (ICC), recognizing the institution's role in international justice. The award was presented by European Parliament President Roberta Metsola to ICC representatives amid ongoing diplomatic friction between the court and the United States administration.",
+   "summary_long": "The European Parliament has officially conferred the 2026 Sakharov Prize upon the International Criminal Court, a move that highlights the European Union's continued commitment to international legal frameworks. The ceremony, led by President Roberta Metsola, serves as a symbolic endorsement of the court's mandate to prosecute war crimes and crimes against humanity. This recognition arrives at a time of heightened geopolitical tension, as the ICC faces significant political pressure and criticism from the current United States administration. By selecting the ICC for this honor, the European Parliament is signaling its institutional support for the court's independence and its role in the global order, despite the diplomatic challenges posed by major non-member powers.",
+   "simple_summary": "The European Parliament gave its yearly human rights award to the International Criminal Court. This court is responsible for judging people accused of serious international crimes. The award shows that the European Union supports the court, even though the United States government currently disagrees with its work.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Deutsche Welle emphasizes the conflict between the ICC and the Trump administration, while the European Parliament press release focuses on the award as a continuation of the EU's legislative and diplomatic agenda."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Courts",
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Deutsche Welle",
+    "European Parliament Press"
+   ],
+   "links": [
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49327",
+     "title": "Press release - 2026 Sakharov Prize honours the International Criminal Court and its officials",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438",
+     "title": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/international-criminal-court-receives-eu-s-sakharov-prize/a-80229812?maca=en-rss-en-all-1573-rdf",
+     "title": "International Criminal Court receives EU's Sakharov Prize",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49327",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-15T12:41:43+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-15T12:41:43+00:00"
+  },
+  {
+   "id": "143e3f0cc4698e39",
+   "headline": "Apple Issues iOS Security Update Fixing Actively Exploited Flaw Alongside Minor Feature Changes",
+   "consensus_summary": "Apple released emergency software updates, including iOS 27.3.1 and macOS updates, to address a security vulnerability that the company indicated may have been targeted in sophisticated attacks against specific individuals. The patch addresses a flaw related to iPhone backups across supported devices. Alongside the security release, recent minor updates to the operating system introduced small feature adjustments across native applications such as Messages, Find My, and Photos, while technical reports noted that older operating system versions like iOS 26 are no longer receiving security patches.",
+   "summary_long": "Apple has pushed out emergency operating system updates, anchored by iOS 27.3.1, to patch a zero-day vulnerability in its mobile and desktop platforms. Apple confirmed the flaw, which was linked to system backups, may have been leveraged in targeted cyberattacks against high-profile individuals. Beyond security maintenance, the cluster of software updates includes subtle feature revisions, such as expanded emergency safety alerts in select regions, customizable sharing durations in Find My, and minor UI updates to Photos and Messages. Analysis of recent software builds also indicates that legacy iPhone operating systems have reached end-of-life support for security maintenance, requiring users to upgrade to the latest major software generation to remain fully protected.",
+   "simple_summary": "Apple released a computer update for iPhones and Mac computers to fix a dangerous security bug that hackers were using. The update also includes small changes to apps like Photos and Messages. People using older software will need to update their phones to stay safe.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "European coverage emphasizes critical security risks and end-of-life status for older operating systems, whereas North American outlets focus predominantly on feature upgrades and user interface changes."
+    }
+   ],
+   "scale": 4.5,
+   "permanence": 2.5,
+   "composite": 3.5,
+   "pre_score": 6.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 13,
+   "news_source_count": 2,
+   "news_lineage_count": 13,
+   "analysis_sources": [],
+   "item_count": 13,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Consumer Tech"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "9to5Mac",
+    "heise online"
+   ],
+   "links": [
+    {
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Apple-gibt-iOS-27-3-1-und-weitere-Updates-raus-Patch-fuer-ausgenutzte-Luecke-11568892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "iOS 27.3.1, macOS 27.3.1 & weitere Updates verfügbar: Apple warnt vor Exploit",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "heise online",
+     "url": "https://www.heise.de/news/iOS-26-Offenbar-Ende-der-Sicherheitsupdates-Umzug-auf-iOS-27-noetig-11570625.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "iOS 27 notwendig: iPhones mit iOS 26 bleiben wohl unsicher",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/21/messages-got-two-feature-upgrades-it-really-needed-in-ios-27",
+     "title": "Messages got two feature upgrades it really needed in iOS 27",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for",
+     "title": "iOS 27’s Find My app adds convenient feature I’ve long wished for",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like",
+     "title": "Apple Photos could soon get another app redesign, here’s what it looks like",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new",
+     "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more",
+     "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new",
+     "title": "iOS 27.3 makes Apple Photos more transparent about AI, here’s what’s new",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/ios-27-3-enhanced-safety-alerts-canada",
+     "title": "Apple expands Enhanced Safety Alerts to Canada with iOS 27.3",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw",
+     "title": "iOS 27.3.1 fixes iPhone flaw linked to ‘extremely sophisticated attack’",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/23/ios-27-4-release-date-heres-when-to-expect-new-iphone-features",
+     "title": "iOS 27.4 release date: Here’s when to expect new iPhone features",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/ios-27-3s-standby-redesign-leaves-users-missing-these-clock-faces",
+     "title": "iOS 27.3’s StandBy redesign leaves users missing these clock faces",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number",
+     "title": "iOS 27 lets you use two iPhones with the same phone number",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://9to5mac.com/2026/12/21/apple-photos-could-soon-get-another-app-redesign-heres-what-it-looks-like",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T14:30:13+00:00",
+     "scale": 4.5,
+     "permanence": 2.5,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-21T14:30:13+00:00"
   },
   {
    "id": "1e5bc01d11b7f740",
@@ -1596,116 +2040,159 @@
    "event_date": "2026-12-24T15:14:29+00:00"
   },
   {
-   "id": "75c9099ed9a0498b",
-   "headline": "Deadly Explosions at Serbian Defense Plant Prompt Sabotage Investigations and Political Debate",
-   "consensus_summary": "Deadly explosions at the Prva Iskra defense plant near Belgrade have drawn international attention, with Western intelligence pointing toward Russian military intelligence involvement while political leaders publicly question these findings.",
-   "summary_long": "Deadly explosions at the Prva Iskra explosives plant near Belgrade have triggered intense scrutiny surrounding potential foreign sabotage ahead of a national presidential election in Serbia. While Western intelligence officials attribute the incident to operations directed by Russia's GRU military intelligence using drones, political figures including U.S. President Donald Trump have publicly questioned Moscow's involvement. The event highlights the growing security pressures facing nations historically aligned with Russia, such as Serbia, Moldova, and Armenia, as covert operations and infrastructure attacks strain traditional geopolitical relationships.",
-   "simple_summary": "An explosion at a military factory in Serbia has killed people and caused concern. Western intelligence agencies think Russia caused the blast on purpose. However, some political leaders have publicly doubted that Russia was involved.",
+   "id": "2912ee4c6a232e46",
+   "headline": "Financial analysts project increased investment in renewable energy to meet AI-driven power demand",
+   "consensus_summary": "Financial analysts and market observers are increasingly highlighting renewable energy and energy storage companies as critical infrastructure providers for the expanding artificial intelligence sector. As data centers require massive, consistent power loads, the strain on existing electrical grids is driving a shift in investment strategies toward companies capable of providing scalable, clean energy solutions to support high-compute technology operations.",
+   "summary_long": "Financial analysts and market observers are increasingly highlighting renewable energy and energy storage companies as critical infrastructure providers for the expanding artificial intelligence sector. As data centers require massive, consistent power loads, the strain on existing electrical grids is driving a shift in investment strategies toward companies capable of providing scalable, clean energy solutions to support high-compute technology operations. This trend reflects a broader recognition that the physical infrastructure of the internet—specifically the power grid—is becoming a bottleneck for AI development. By focusing on renewable energy stocks, investors are betting that the energy transition will be accelerated by the specific, high-volume needs of technology firms rather than solely by government policy or environmental mandates. While these reports focus on market positioning and stock selection, they underscore a structural reality: the growth of AI is now inextricably linked to the capacity and reliability of the global energy grid.",
+   "simple_summary": "Companies that build renewable energy and battery storage are becoming more important because AI computers use a lot of electricity. Investors are now looking to buy shares in these energy companies to prepare for the high power needs of future technology. This shows that the growth of AI depends on having enough clean energy to keep data centers running.",
    "sources_differ": [
     {
-     "type": "fact",
-     "text": "Outlets differ on whether Western intelligence assessments of Russian involvement are treated as definitive or openly questioned by political leadership."
+     "type": "forecast",
+     "text": "Outlets vary in their specific stock recommendations and the projected timeline for when AI-driven energy demand will peak."
     }
    ],
-   "scale": 3.0,
-   "permanence": 2.5,
-   "composite": 2.8,
-   "pre_score": 5.3,
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Geopolitics"
+    "AI & Technology",
+    "Climate & Energy"
    ],
-   "source_count": 8,
-   "outlet_count": 8,
-   "lineage_count": 7,
-   "news_source_count": 8,
-   "news_lineage_count": 7,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 7,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
-   "regions": [
-    "Asia"
+   "regions": [],
+   "subtopics": [
+    "Artificial Intelligence",
+    "Batteries & Storage",
+    "Renewables"
    ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Nasdaq",
+    "The Motley Fool",
+    "Yahoo Finance"
+   ],
+   "links": [
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON21sWnRuWXowSzdJekFDajVkcmM1a01VYmw5eTBkZWZrYjExSVQwbjNaSVFmQ3ZIbUFKRmpqc2ltczRsbWFsTUdpcnVSYWVRcmpjb1JWRGlHVW5BM2RTNU5tOTJkel9uaG16bEhZa0xhWU1TY01pUU8zTGx6bnAwNWdnMmxXMFhsdzVhY2syNVlyTWhQUk9F?oc=5",
+     "title": "Renewable Energy & Storage Stocks to Buy Ahead of a Record '27 AI-Driven Surge",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUDQwenZmd3FjTWFqSXN1dnRNUFdsM003T2tjMkNsZ2pPcklxS0JxNng0ekVaY04wNWx0ZlltOFhtVm5hdU5VRGppaHB5OVZYczZlUEE2Q1Z4NnE4MFJyQlZxU2lhVjI2VE1EY2NTbzEzenpwdTMwemtXMFFhNUdlblEyX2wzeEhfSXloVmFGcll6bDlnMnpEclM1TWktRGdUdFdlY1RhclJ3c3Bmb2JqS0NoM0lsQTJFUXNHNDZn?oc=5",
+     "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGVnMnBTRkhFZnZqNENrR0k2dEo5cFEyZlhQVW1FanNCZ1BmQ09PRmhFOGcySGFnNjRNVHYzRnJqSmQ5QWR1LTBsR1phMnBxTGxoUnV0V3ZJRXBEeVM5bnV6RGstVmRkckJPVW5DRFJVT1NQczcwbndUNldDeVF3YWM2U2d0d2Q4Z0w3TUptMFVQbkdxTWp5X3o1enJ5R0gyVER3?oc=5",
+     "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON21sWnRuWXowSzdJekFDajVkcmM1a01VYmw5eTBkZWZrYjExSVQwbjNaSVFmQ3ZIbUFKRmpqc2ltczRsbWFsTUdpcnVSYWVRcmpjb1JWRGlHVW5BM2RTNU5tOTJkel9uaG16bEhZa0xhWU1TY01pUU8zTGx6bnAwNWdnMmxXMFhsdzVhY2syNVlyTWhQUk9F?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-23T14:40:00+00:00",
+     "scale": 3.5,
+     "permanence": 3.0,
+     "composite": 3.2
+    }
+   ],
+   "event_date": "2026-12-23T14:40:00+00:00"
+  },
+  {
+   "id": "44414b6e5b379ffc",
+   "headline": "Xbox Partners with Skydance to Develop Halo Film and Warcraft Television Series",
+   "consensus_summary": "Microsoft's Xbox media division has announced a partnership with production company Skydance to adapt two major video game franchises into linear entertainment. Under the agreement, the sci-fi franchise Halo will be adapted into a feature film, while the fantasy franchise Warcraft will become a television series. Skydance previously produced two Minecraft movies and is developing a Call of Duty film slated for 2028. No release windows or production schedules have been established for the new projects.",
+   "summary_long": "Xbox has expanded its partnership with Skydance Media to turn its Halo video game franchise into a feature film and Warcraft into a television series. The announcement marks the first major project under Xbox XP, a dedicated transmedia division formed in October to expand Microsoft's gaming intellectual property into traditional screen media. Kilter Films, the production company behind the television adaptation of Bethesda's Fallout, will executive produce the Warcraft series. Both franchises have had previous screen adaptations with mixed results: a 2016 Warcraft film failed to recoup its marketing costs despite strong global box office returns, and a Halo live-action series on Paramount+ was cancelled in 2024 after two seasons.",
+   "simple_summary": "Xbox is working with movie studio Skydance to turn the Halo video game into a movie and Warcraft into a TV show. The creators behind the Fallout TV series will help make the Warcraft show. No release dates have been announced yet.",
+   "sources_differ": null,
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "de",
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
    "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "Meduza (English)",
-    "NYT World",
-    "South China Morning Post",
-    "Stuff",
-    "Ukrainska Pravda (English)",
-    "idahostatejournal.com",
-    "isp.netscape.com",
-    "wgauradio.com"
+    "Eurogamer",
+    "GamesIndustry.biz",
+    "heise online"
    ],
    "links": [
     {
-     "source": "NYT World",
-     "url": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
-     "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+     "source": "heise online",
+     "url": "https://www.heise.de/news/Xbox-plant-mit-Skydance-Film-und-Serie-zu-Halo-und-Warcraft-11568172.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+     "title": "Halo wird Kinofilm, Warcraft Serie: Erweiterte Skydance-Partnerschaft mit Xbox",
      "tier": 2,
      "kind": "news"
     },
     {
-     "source": "Ukrainska Pravda (English)",
-     "url": "https://www.pravda.com.ua/eng/news/2026/12/25/8069375",
-     "title": "Trump questions Russia's involvement in factory explosions in Serbia",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Meduza (English)",
-     "url": "https://meduza.io/en/news/2026/12/25/why-would-it-be-russia-trump-questions-moscow-s-involvement-in-deadly-serbia-factory-explosions-despite-u-s-intelligence-pointing-to-russian-sabotage",
-     "title": "‘Why would it be Russia?’: Trump questions Moscow’s involvement in deadly Serbia factory explosions — despite U.S. intelligence pointing to Russian sabotage",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Stuff",
-     "url": "https://www.stuff.co.nz/world-news/361074797/trump-questions-suspected-russian-sabotage-behind-serbia-bla",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "South China Morning Post",
-     "url": "https://www.scmp.com/news/world/united-states-canada/article/3379355/trump-questions-suspected-russian-sabotage-behind-serbia-blasts",
-     "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+     "source": "GamesIndustry.biz",
+     "url": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
+     "title": "Xbox partners with Skydance for Halo movie and Warcraft TV series",
      "tier": 3,
      "kind": "news"
     },
     {
-     "source": "idahostatejournal.com",
-     "url": "http://www.idahostatejournal.com/news/serbias-presidential-vote-this-weekend-overshadowed-by-explosives-factory-blasts/article_fe034066-4ef3-5829-8180-77ebcc848dca.html",
-     "title": "Serbia presidential vote this weekend overshadowed by explosives factory blasts",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "wgauradio.com",
-     "url": "https://www.wgauradio.com/news/business/serbias-presidential/G5WI2K6UVU7DDH6QPTHACCJLHY",
-     "title": "Serbia presidential vote on Sunday overshadowed by explosives factory blasts",
+     "source": "Eurogamer",
+     "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
+     "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
      "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html",
+   "primary_link": "https://www.gamesindustry.biz/xbox-partners-with-skydance-for-halo-movie-and-warcraft-tv-series",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-25T05:01:28+00:00",
+     "at": "2026-12-19T12:23:20+00:00",
      "scale": 3.0,
-     "permanence": 2.5,
-     "composite": 2.8
+     "permanence": 3.0,
+     "composite": 3.0
     }
    ],
-   "event_date": "2026-12-25T05:01:28+00:00"
+   "event_date": "2026-12-19T12:23:20+00:00"
   },
   {
    "id": "2bf2621be9402938",
@@ -1778,6 +2265,89 @@
     }
    ],
    "event_date": "2026-12-22T18:42:17+00:00"
+  },
+  {
+   "id": "516a88f1f30f28e9",
+   "headline": "Democratic lawmakers propose Supreme Court ethics reforms",
+   "consensus_summary": "Democratic members of Congress have announced plans to introduce legislation aimed at imposing stricter ethics requirements on the United States Supreme Court. This initiative follows ongoing public and political scrutiny regarding the financial disclosures and personal conduct of certain justices. Simultaneously, state-level judicial developments have seen the Washington State Supreme Court decline to adopt proposed changes to bail reform rules, highlighting a broader trend of judicial oversight and procedural debate within the American legal system.",
+   "summary_long": "Democratic lawmakers are preparing to introduce legislation that would mandate new ethics standards for the U.S. Supreme Court, responding to recent controversies surrounding the justices' financial dealings and potential conflicts of interest. While the proposal seeks to increase transparency and accountability, it remains in the early stages of legislative drafting and faces significant hurdles in a divided Congress. In a separate but related development, the Washington State Supreme Court has opted to shelve proposed changes to the state's bail reform policies, maintaining current procedures for the time being. These events reflect a period of intense focus on the role and internal governance of judicial bodies at both the federal and state levels. While the federal proposal is framed as a necessary check on judicial power, it currently lacks the bipartisan support required for enactment, placing it firmly in the category of political discourse rather than established law.",
+   "simple_summary": "Democratic politicians want to create new ethics rules for Supreme Court justices because of recent concerns about their behavior. Meanwhile, the Washington State Supreme Court decided not to change its current rules for how bail works. These events show that people are paying close attention to how judges and courts operate.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Some reports emphasize the potential for federal court expansion as a political goal, while others focus specifically on the narrower scope of ethics legislation."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "North America"
+   ],
+   "subtopics": [
+    "Courts",
+    "Legislation",
+    "Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "FOX 9 Minneapolis-St. Paul",
+    "Newser",
+    "The Spokesman-Review"
+   ],
+   "links": [
+    {
+     "source": "FOX 9 Minneapolis-St. Paul",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmV2dkVzZKQkxsazlkZUVKNmtjWGZ5eGstcnl3aWJEakNpVkdISDFGem80dDYxWnpkQ05sYnNOTnNDSmZpZE03M3ZBbUxvX1ktRTEzbURIM2xfekHSAWBBVV95cUxQcW1mU0o5VUN3N1RlNUlxOFFMbkdxWnU4ODRVNWNsdC1tejNXLTZSUHhPSlBUNkhQRUlTYUZsQVoxYmpXWHpsVDY0RU1iU3JwN0JXZGpKRk9DLWx0TXJCQms?oc=5",
+     "title": "US Supreme Court expansion? Some Democrats see opening for reform",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Newser",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObnVMMnpEdGRId1NmUzdmSzlUS1FQeWN1bEJmZjVIcncxNmNpc2l0SUZ0bDFlRUFtN0R5TzY1Q05uLTFKWU9BWm9oUVRHOFFkbzl1aFFOdE9vcUZjZ1ZabmdFRzFfSzRXZ0NwaUd2c250NDBIT0JjMktNOElBazdGbzBlU21kSG1ZZ3Z2b3h0aDRBNmpJZUcwR01wS2w?oc=5",
+     "title": "Democrats Plan Changes in Supreme Court's Ethics Rules",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Spokesman-Review",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGZrNDc2Q0ZPc1dpVkJRV1pJQzlvcDl1S3dPYjhmeTlnY3ZjbFJYMjVUYWRIekJFbU16bDFEclNEOTFOTVVGR2hsM0xKQ05TY0lWZ1ZBb2hNTGl4ZnZBWW03OU9NQ01BUzlwMUFrTUNvRUJpMFVtbjh4Q3V3c0RlUEdCMnVpYmZVM0ZSQk5mVmhvTHhOQmUxRWJSN0RtQQ?oc=5",
+     "title": "Bail reform proposals shelved by state Supreme Court",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmV2dkVzZKQkxsazlkZUVKNmtjWGZ5eGstcnl3aWJEakNpVkdISDFGem80dDYxWnpkQ05sYnNOTnNDSmZpZE03M3ZBbUxvX1ktRTEzbURIM2xfekHSAWBBVV95cUxQcW1mU0o5VUN3N1RlNUlxOFFMbkdxWnU4ODRVNWNsdC1tejNXLTZSUHhPSlBUNkhQRUlTYUZsQVoxYmpXWHpsVDY0RU1iU3JwN0JXZGpKRk9DLWx0TXJCQms?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-25T19:14:42+00:00",
+     "scale": 3.0,
+     "permanence": 2.5,
+     "composite": 2.8
+    }
+   ],
+   "event_date": "2026-12-25T19:14:42+00:00"
   },
   {
    "id": "b5898d16e0749b60",
@@ -1857,211 +2427,6 @@
     }
    ],
    "event_date": "2026-12-23T09:00:49+00:00"
-  },
-  {
-   "id": "85d56235501c84bf",
-   "headline": "Policy Analysts and Outlets Release Strategic Evaluations of Middle East Conflict Dynamics",
-   "consensus_summary": "Recent analytical reports and commentary published by foreign policy organizations, including the Atlantic Council and The Intercept, examine the strategic, regional, and defense-industrial implications of conflict involving Iran and the United States. The publications assess how military engagements test U.S. defense production, alter regional diplomatic alignments, and create geopolitical opportunities for competing global powers such as Russia and China.",
-   "summary_long": "A series of policy analyses and retrospective essays from research institutions and media outlets has evaluated the long-term consequences of strategic friction and military engagement in the Middle East. The Atlantic Council's Defense Journal released policy papers focusing on defense-technology adaptation, the pressures placed on regional partner nations, and the tactical lessons drawn from modern battlefields. Simultaneously, commentary examining past diplomatic forecasts highlighted ongoing debates surrounding the limits of power projection. The reports collectively emphasize that prolonged regional instability shifts global trade and energy security while accelerating changes in international defense supply chains.",
-   "simple_summary": "Policy experts released several new reports about conflict in the Middle East and U.S. strategy. The reports look at how modern war affects military supplies, regional countries, and global powers like China and Russia.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "The Intercept highlights historical critiques of U.S. intervention, whereas the Atlantic Council focuses on technical defense-industrial strategy and regional alliance management."
-    }
-   ],
-   "scale": 2.5,
-   "permanence": 2.5,
-   "composite": 2.5,
-   "pre_score": 5.5,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Policy & Law"
-   ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 7,
-   "news_source_count": 2,
-   "news_lineage_count": 7,
-   "analysis_sources": [],
-   "item_count": 7,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Asia",
-    "Europe",
-    "Middle East"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Atlantic Council",
-    "The Intercept"
-   ],
-   "links": [
-    {
-     "source": "The Intercept",
-     "url": "https://theintercept.com/2026/12/23/tomdispatch-iran-war",
-     "title": "This Decades-Old Essay Predicted Everything That Would Go Wrong in Trump’s Iran War",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Atlantic Council",
-     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-iran-war-and-an-emerging-regional-order",
-     "title": "The Iran War and an emerging regional order",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Atlantic Council",
-     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/russia-china-and-the-iran-war",
-     "title": "Russia, China, and the Iran War",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Atlantic Council",
-     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/politics-and-geopolitics-of-the-iran-war",
-     "title": "Politics and geopolitics of the Iran War",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Atlantic Council",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRTVRQk0yRDdSTzZqYXFCcUVTcmQxZVhIMlBOLWNyNTNCS0hjTmJKTEotRmE0Z0tGLXF6alhPZ3ZLMVhpbUdZVldobE9DMnptNndhUVdVX0xFY3JUT3Z6Ync5OWQ5SGNBdmlJazhlMVRjSjAwU1IxQnlZRzVNTlZpbWhkNjhPZm11eU9JSGtlZGliLWliNFZ6emJOd0d5cmpCT2Jhc1ZZR0pIUQ?oc=5",
-     "title": "Politics and geopolitics of the Iran War",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Atlantic Council",
-     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/iran-war-dilemmas-confront-key-regional-players",
-     "title": "Iran war dilemmas confront key regional players",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Atlantic Council",
-     "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/the-defense-industrial-reset-of-tomorrows-battlefield-lessons-learned-from-the-war-with-iran",
-     "title": "The defense-industrial reset of tomorrow’s battlefield: Lessons learned from the war with Iran",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://theintercept.com/2026/12/23/tomdispatch-iran-war",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-23T12:00:00+00:00",
-     "scale": 2.5,
-     "permanence": 2.5,
-     "composite": 2.5
-    }
-   ],
-   "event_date": "2026-12-23T12:00:00+00:00"
-  },
-  {
-   "id": "2a1ee80c0c901882",
-   "headline": "Israeli National Security Council Convenes Amid Escalating Anti-Arab Violence and Political Tensions",
-   "consensus_summary": "Israel's National Security Council convened an emergency meeting to address a surge in anti-Arab violence and racist incidents during ongoing political demonstrations. The meeting follows reports of harassment and attacks against Arab citizens, alongside calls from opposition leader Benjamin Netanyahu for continued protests against the government coupled with warnings against violence.",
-   "summary_long": "Israel's National Security Council convened an emergency meeting to address a dangerous escalation of anti-Arab violence and racist incidents accompanying recent political demonstrations. The session comes in response to growing unrest, including documented attacks and harassment targeting Arab citizens and drivers during protests. Simultaneously, opposition leader Benjamin Netanyahu called upon his supporters to maintain demonstrations against the government while explicitly urging participants to avoid violence, racism, and unlawful behavior. The convergence of heightened political polarization and street-level hostility has prompted senior officials to intervene to curb civil unrest.",
-   "simple_summary": "Leaders in Israel held an emergency meeting because people at political protests have been attacking and threatening Arab citizens. At the same time, opposition politicians are telling their supporters to keep protesting the government but asking them to stop the violence and racism.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Some outlets emphasize Benjamin Netanyahu's call for protests, while others lead with the National Security Council's emergency response to anti-Arab violence."
-    }
-   ],
-   "scale": 2.5,
-   "permanence": 2.0,
-   "composite": 2.2,
-   "pre_score": 5.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Geopolitics",
-    "Policy & Law"
-   ],
-   "source_count": 5,
-   "outlet_count": 5,
-   "lineage_count": 5,
-   "news_source_count": 5,
-   "news_lineage_count": 5,
-   "analysis_sources": [],
-   "item_count": 5,
-   "languages": [
-    "es"
-   ],
-   "translated_from": "es",
-   "regions": [
-    "Middle East"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "20minutos",
-    "ABC Color",
-    "El Universal",
-    "Gestión",
-    "La Tercera"
-   ],
-   "links": [
-    {
-     "source": "Gestión",
-     "url": "https://gestion.pe/mundo/internacional/netanyahu-convoca-a-nuevas-protestas-en-israel-y-pide-evitar-actos-de-violencia-noticia",
-     "title": "Netanyahu convoca a nuevas protestas en Israel y pide evitar actos de violencia",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El Universal",
-     "url": "https://www.eluniversal.com.mx/mundo/eisenkot-convoca-reunion-del-consejo-de-seguridad-nacional-ante-violencia-antiarabe-informa-a-netanyahu-sobre-su-visita-a-trump",
-     "title": "Eisenkot convoca reunión del Consejo de Seguridad Nacional ante violencia antiárabe; informa a Netanyahu sobre su visita a Trump",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC Color",
-     "url": "https://www.abc.com.py/internacionales/2026/12/25/eisenkot-convoca-una-reunion-del-consejo-de-seguridad-nacional-ante-la-violencia-antiarabe",
-     "title": "Eisenkot convoca una reunión del Consejo de Seguridad Nacional ante la violencia antiárabe",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "La Tercera",
-     "url": "https://www.latercera.com/mundo/noticia/eisenkot-convoca-a-consejo-de-seguridad-nacional-y-arremete-contra-netanyahu-por-sus-declaraciones",
-     "title": "Eisenkot convoca a Consejo de Seguridad Nacional y arremete contra Netanyahu por sus declaraciones",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "20minutos",
-     "url": "https://www.20minutos.es/internacional/eisenkot-reune-su-consejo-seguridad-ante-violencia-antiarabe-israel-carga-contra-netanyahu_7077760_0.html",
-     "title": "Eisenkot reúne a su Consejo de Seguridad ante la violencia antiárabe en Israel y carga contra Netanyahu",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://gestion.pe/mundo/internacional/netanyahu-convoca-a-nuevas-protestas-en-israel-y-pide-evitar-actos-de-violencia-noticia",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-25T04:18:00+00:00",
-     "scale": 2.5,
-     "permanence": 2.0,
-     "composite": 2.2
-    }
-   ],
-   "event_date": "2026-12-25T04:18:00+00:00"
   },
   {
    "id": "1760e613fce96996",
@@ -2249,80 +2614,6 @@
    "event_date": "2026-12-14T14:57:15+00:00"
   },
   {
-   "id": "d00781f3fbb0e31f",
-   "headline": "Severe weather and landslides disrupt transport across Peru",
-   "consensus_summary": "Intense rainfall linked to the El Niño phenomenon has triggered landslides and flooding across Peru, resulting in the blockage of major transit routes including the Central Highway and the Panamericana Sur. The national meteorological service, Senamhi, issued extreme weather alerts for the northern regions of Tumbes, Piura, and Lambayeque, warning of heavy precipitation, electrical storms, and high winds during the Christmas period.",
-   "summary_long": "Intense rainfall linked to the El Niño phenomenon has triggered landslides and flooding across Peru, resulting in the blockage of major transit routes including the Central Highway and the Panamericana Sur. The national meteorological service, Senamhi, issued extreme weather alerts for the northern regions of Tumbes, Piura, and Lambayeque, warning of heavy precipitation, electrical storms, and high winds during the Christmas period. These weather events have caused significant infrastructure damage and transit delays, particularly affecting the connection between Lima and Arequipa. The National Institute of Civil Defense (Indeci) has advised residents to avoid riverbanks and flood-prone areas, urging families to activate emergency plans and reinforce housing structures. The current weather pattern is expected to impact the coast, highlands, and jungle regions with varying degrees of intensity, complicating travel and safety for the population during the holiday season.",
-   "simple_summary": "Heavy rains and landslides are causing floods and blocking roads across Peru. The government has issued emergency weather warnings for several regions, telling people to stay away from rivers and dangerous areas. These storms are making travel difficult and damaging local infrastructure during the holidays.",
-   "sources_differ": null,
-   "scale": 2.5,
-   "permanence": 2.0,
-   "composite": 2.2,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Climate & Energy"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "es"
-   ],
-   "translated_from": "es",
-   "regions": [
-    "Latin America"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "El Comercio (Perú)",
-    "Gestión",
-    "Infobae"
-   ],
-   "links": [
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre",
-     "title": "Huaicos en Perú EN VIVO: Carretera Central, Panamericana Sur y otras vías bloqueadas por intensas lluvias este 25 de diciembre",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Gestión",
-     "url": "https://gestion.pe/peru/senamhi-alerta-lluvias-extremas-en-tumbes-piura-y-lambayeque-durante-la-navidad-noticia",
-     "title": "Senamhi alerta lluvias extremas en Tumbes, Piura y Lambayeque durante la Navidad",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "El Comercio (Perú)",
-     "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-ultimas-noticias-zonas-afectadas-y-pronostico-del-clima-hoy-segun-el-senamhi-coen-indeci-piura-tumbes-indeci-lbposting-noticia",
-     "title": "Lluvias en Perú en vivo: reporte del clima, pronóstico y avisos meteorológicos del Senamhi",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://gestion.pe/peru/senamhi-alerta-lluvias-extremas-en-tumbes-piura-y-lambayeque-durante-la-navidad-noticia",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-25T02:58:00+00:00",
-     "scale": 2.5,
-     "permanence": 2.0,
-     "composite": 2.2
-    }
-   ],
-   "event_date": "2026-12-25T02:58:00+00:00"
-  },
-  {
    "id": "22493eb3e29c8e23",
    "headline": "Report details long-term impacts of federal immigration enforcement operation in Minnesota",
    "consensus_summary": "A collaborative investigation into the federal government's 'Operation Metro Surge' in Minnesota reveals that the year-old enforcement initiative resulted in the detention of over 3,700 individuals, including U.S. citizens, while frequently bypassing standard due process. Data analysis indicates that nearly two-thirds of those detained lacked criminal records, contradicting official claims that the operation focused on public safety threats. The report highlights systemic issues including the lack of transparency in detention locations, the use of out-of-state facilities that increased deportation likelihood, and ongoing legal challenges regarding the conduct of federal agents.",
@@ -2399,165 +2690,6 @@
     }
    ],
    "event_date": "2026-12-22T11:00:00+00:00"
-  },
-  {
-   "id": "620eae95cdc7ac3b",
-   "headline": "South African Sprinter Clarence Munyai Dies at 28",
-   "consensus_summary": "Clarence Munyai, South Africa's national record holder in the 200-meter sprint, has died at the age of 28. His family and Athletics South Africa confirmed his death on Friday, though the cause has not been publicly disclosed. Munyai represented South Africa at the 2016 and 2020 Olympic Games and set his national record of 19.69 seconds in 2018. In recent times, he had stepped away from traditional track and field events to participate in the Enhanced Games.",
-   "summary_long": "Clarence Munyai, the South African sprinter who held his country's national record for the 200-meter dash, has died at the age of 28. His death was announced by his family and Athletics South Africa, though no cause of death has been released. Munyai established himself as a prominent athlete by setting the national 200m record of 19.69 seconds in Pretoria in 2018 and winning a bronze medal in the same event at the 2022 African Championships, alongside competing in the 2016 and 2020 Olympic Games. Beyond his traditional athletic career, Munyai drew international attention this year when he transitioned to compete in the Enhanced Games, an alternative sporting event that permits the use of medically supervised performance-enhancing substances.",
-   "simple_summary": "Clarence Munyai, a famous runner from South Africa who set national records in the 200-meter race, has died at 28 years old. His family and athletic officials confirmed his passing, though they did not share how he died. He competed in two Olympic Games and recently joined a new, controversial athletic competition called the Enhanced Games.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 6.2,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 13,
-   "outlet_count": 13,
-   "lineage_count": 13,
-   "news_source_count": 13,
-   "news_lineage_count": 13,
-   "analysis_sources": [],
-   "item_count": 13,
-   "languages": [
-    "de",
-    "en",
-    "es",
-    "hu",
-    "pt"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Africa",
-    "Oceania"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "20minutos",
-    "ABC News Australia",
-    "CNA",
-    "Cyprus Mail",
-    "Der Standard",
-    "Die Welt",
-    "Frankfurter Allgemeine",
-    "HVG",
-    "Metrópoles",
-    "Observador",
-    "The Punch",
-    "Vanguard (Nigeria)",
-    "Ámbito"
-   ],
-   "links": [
-    {
-     "source": "Frankfurter Allgemeine",
-     "url": "https://www.faz.net/aktuell/sport/mehr-sport/clarence-munyai-olympia-sprinter-aus-suedafrika-stirbt-mit-28-jahren-accg-201805411.html",
-     "title": "Clarence Munyai: Südafrikanischer Sprinter stirbt mit 28 Jahren an Heiligabend",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Die Welt",
-     "url": "https://www.welt.de/sport/article6b2e75d723319f4a2a3112dd/clarence-munyai-suedafrikanischer-sprinter-stirbt-im-alter-von-28-jahren-an-heiligabend.html",
-     "title": "Südafrikanischer Sprinter stirbt im Alter von 28 Jahren an Heiligabend",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Der Standard",
-     "url": "https://www.derstandard.at/story/3000000355903/suedafrikanischer-sprinter-starb-mit-28-jahren",
-     "title": "Südafrikanischer Sprinter starb mit 28 Jahren",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "CNA",
-     "url": "https://www.channelnewsasia.com/sport/south-african-sprinter-munyai-dies-aged-28-6737006",
-     "title": "South African sprinter Munyai dies aged 28",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Cyprus Mail",
-     "url": "https://cyprus-mail.com/2026/12/25/south-african-sprinter-munyai-dies-aged-28",
-     "title": "South African sprinter Munyai dies aged 28",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Vanguard (Nigeria)",
-     "url": "https://www.vanguardngr.com/2026/12/south-african-200m-sprinter-clarence-munyai-dies-at-28",
-     "title": "South African 200m sprinter Clarence Munyai dies at 28",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Punch",
-     "url": "https://punchng.com/south-africas-200m-record-holder-munyai-dies-at-28",
-     "title": "South Africa’s 200m record holder Munyai dies at 28",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "ABC News Australia",
-     "url": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
-     "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Observador",
-     "url": "https://observador.pt/2026/12/25/velocista-sul-africano-clarence-munyai-morre-aos-28-anos",
-     "title": "Velocista sul-africano Clarence Munyai morre aos 28 anos",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/deportes/murio-los-28-anos-clarence-munyai-el-atleta-sudafricano-record-nacional-los-200-metros-n6359745",
-     "title": "Murió a los 28 años Clarence Munyai, el atleta sudafricano récord nacional de los 200 metros",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "HVG",
-     "url": "https://hvg.hu/elet/20261225_28-evesen-elhunyt-clarence-munyai-sprinter",
-     "title": "28 évesen elhunyt a „doppingolimpia” résztvevője",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Metrópoles",
-     "url": "https://www.metropoles.com/esportes/saiba-quem-e-clarence-munyai-recordista-dos-200m-que-morreu-aos-28-anos",
-     "title": "Saiba quem é Clarence Munyai, recordista dos 200m que morreu aos 28 anos",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "20minutos",
-     "url": "https://www.20minutos.es/deportes/conmocion-atletismo-por-muerte-clarence-munyai-velocista-28-anos-fue-un-talento-excepcional-deja-un-gran-vacio_7077750_0.html",
-     "title": "Conmoción en el atletismo por la muerte de Clarence Munyai, velocista de 28 años",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.channelnewsasia.com/sport/south-african-sprinter-munyai-dies-aged-28-6737006",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-25T11:59:47+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-25T11:59:47+00:00"
   },
   {
    "id": "4ff304d62bd1cf13",
@@ -2655,124 +2787,79 @@
    "event_date": "2026-12-25T10:51:45+00:00"
   },
   {
-   "id": "2dc1fab25a305161",
-   "headline": "Iranian Business Association Highlights Potential for Expanded Trade with China",
-   "consensus_summary": "Mahmoud Najafi-Arab, president of the Tehran Chamber of Commerce, Industries, Mines and Agriculture, has outlined potential areas for increased trade and economic cooperation between Iran and China, focusing on agriculture, pharmaceuticals, and logistics.",
-   "summary_long": "Mahmoud Najafi-Arab, president of the Tehran Chamber of Commerce, Industries, Mines and Agriculture, detailed opportunities for expanding bilateral trade between Iran and China in an interview. He pointed to potential growth in Iranian agricultural exports such as saffron, pistachios, and dried fruits, alongside petrochemicals and minerals, while noting that Iran imports significant quantities of chemical products, industrial machinery, and medical equipment from China. Najafi-Arab also emphasized the role of improved transport corridors, including land routes through the Khorgos port in Xinjiang and Caspian Sea links, in facilitating future commerce under the framework of long-term economic cooperation.",
-   "simple_summary": "An official from Iran's business community says his country wants to trade more goods with China. They discussed selling more food and chemicals to China while buying machinery and medical supplies in return.",
+   "id": "dc429a49d6ba2a2a",
+   "headline": "Octopus Energy expands US renewable portfolio with new solar and storage acquisitions",
+   "consensus_summary": "UK-based Octopus Energy has acquired two solar farms in California and Illinois totaling 250 megawatts of capacity, marking a significant step in the company's $2 billion investment plan for the US clean energy market. The California project includes the company's first US-based battery storage installation, reflecting a broader industry trend toward integrating energy storage with solar generation to improve grid reliability.",
+   "summary_long": "Octopus Energy has expanded its US footprint by purchasing a 67-megawatt solar farm in California and a 183-megawatt facility in Illinois. The California site is notable for incorporating 200 megawatt-hours of battery storage, representing the company's first foray into US energy storage assets. These acquisitions are part of a larger $2 billion commitment to US renewable energy infrastructure that the firm aims to fulfill by 2030. By combining solar generation with battery technology, the company is positioning itself to better manage the intermittency of renewable power. This move follows the company's previous investments in Ohio, Pennsylvania, and Texas, signaling a sustained effort to scale its operations within the competitive US energy sector.",
+   "simple_summary": "A British energy company called Octopus Energy has bought two large solar power farms in California and Illinois. One of these farms will also use big batteries to store electricity for when the sun isn't shining. This is part of the company's plan to spend $2 billion on clean energy projects in the United States by 2030.",
    "sources_differ": null,
    "scale": 2.0,
    "permanence": 2.0,
    "composite": 2.0,
-   "pre_score": 1.5,
+   "pre_score": 3.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Macroeconomics"
-   ],
-   "source_count": 4,
-   "outlet_count": 4,
-   "lineage_count": 1,
-   "news_source_count": 4,
-   "news_lineage_count": 1,
-   "analysis_sources": [],
-   "item_count": 1,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "Asia",
-    "Middle East"
-   ],
-   "subtopics": [],
-   "single_source": true,
-   "early_developing": false,
-   "sources": [
-    "afghanistannews.net",
-    "beijingbulletin.com",
-    "iranherald.com",
-    "southeastasiapost.com"
-   ],
-   "links": [
-    {
-     "source": "iranherald.com",
-     "url": "http://www.iranherald.com/news/279524287/interview-iranian-business-association-eyes-expanding-trade-with-china",
-     "title": "Interview : Iranian business association eyes expanding trade with China",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "http://www.iranherald.com/news/279524287/interview-iranian-business-association-eyes-expanding-trade-with-china",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-25T10:15:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-25T10:15:00+00:00"
-  },
-  {
-   "id": "83349970da1d1750",
-   "headline": "The growing social and regulatory tension over urban pet ownership",
-   "consensus_summary": "Public discourse is increasingly focused on the externalities of urban dog ownership, including noise pollution, public sanitation issues, and safety concerns. As pet populations have risen, particularly in dense metropolitan areas, calls for stricter regulation or limitations on pet ownership have moved from fringe complaints to mainstream editorial debate.",
-   "summary_long": "The rise in urban pet ownership has triggered a shift in public policy debates, moving beyond simple leash laws to broader questions about the compatibility of high-density living with large domestic animals. Critics argue that the cumulative impact of noise, waste, and public safety risks necessitates a re-evaluation of the social contract regarding pets in cities. While pet owners emphasize the mental health and social benefits of animal companionship, the increasing frequency of public nuisance complaints has prompted calls for more restrictive zoning, licensing, or outright bans in certain residential contexts. This debate reflects a broader tension between individual lifestyle choices and the collective management of shared urban spaces.",
-   "simple_summary": "More people living in cities own dogs, which has led to more noise and mess in public areas. Some people are now asking for stricter rules or limits on keeping pets in crowded neighborhoods. This has started a debate about how to balance the rights of pet owners with the needs of the community.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 1.5,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
+    "Climate & Energy"
    ],
    "source_count": 3,
    "outlet_count": 3,
-   "lineage_count": 1,
+   "lineage_count": 2,
    "news_source_count": 3,
-   "news_lineage_count": 1,
+   "news_lineage_count": 2,
    "analysis_sources": [],
-   "item_count": 1,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [],
-   "single_source": true,
+   "subtopics": [
+    "Batteries & Storage",
+    "Renewables"
+   ],
+   "single_source": false,
    "early_developing": false,
    "sources": [
-    "Der Standard",
-    "NRC",
-    "The Economist Leaders"
+    "Electrek",
+    "Energy-Storage.News",
+    "PV Tech"
    ],
    "links": [
     {
-     "source": "The Economist Leaders",
-     "url": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
-     "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
-     "tier": 2,
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push",
+     "title": "Octopus Energy snaps up two solar farms in its $2B US clean energy push",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Energy-Storage.News",
+     "url": "https://www.energy-storage.news/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage",
+     "title": "Making the Most of Every Ray: The Next Chapter of Solar and Energy Storage",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/making-the-most-of-every-ray-the-next-chapter-of-solar-and-energy-storage",
+     "title": "Making the most of every ray: the next chapter of solar and energy storage",
+     "tier": 3,
      "kind": "news"
     }
    ],
-   "primary_link": "https://www.economist.com/leaders/2026/12/17/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs",
+   "primary_link": "https://electrek.co/2026/12/16/octopus-energy-snaps-up-two-solar-farms-in-its-2b-us-clean-energy-push",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-17T15:02:40+00:00",
+     "at": "2026-12-16T22:35:13+00:00",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-12-17T15:02:40+00:00"
+   "event_date": "2026-12-16T22:35:13+00:00"
   },
   {
    "id": "fdee6215b04a1673",
@@ -2850,6 +2937,86 @@
     }
    ],
    "event_date": "2026-12-18T00:26:36+00:00"
+  },
+  {
+   "id": "42d2e988235b3160",
+   "headline": "Tesla faces wrongful death lawsuit over fatal 2025 Autopilot crash",
+   "consensus_summary": "The family of Dr. Syed Imam has filed a wrongful death lawsuit against Tesla, alleging that the company's Autopilot driver-assistance system failed to detect a tractor-trailer crossing a highway, resulting in a fatal collision in Illinois in May 2025. The litigation claims that the vehicle did not brake or stop for the obstruction, marking another instance of a recurring crash pattern involving Tesla vehicles and crossing semi-trucks that has been documented by federal investigators since 2016.",
+   "summary_long": "The family of Dr. Syed Imam has filed a wrongful death lawsuit against Tesla, alleging that the company's Autopilot driver-assistance system failed to detect a tractor-trailer crossing a highway, resulting in a fatal collision in Illinois in May 2025. The litigation claims that the vehicle did not brake or stop for the obstruction, marking another instance of a recurring crash pattern involving Tesla vehicles and crossing semi-trucks that has been documented by federal investigators since 2016. The National Transportation Safety Board previously warned that Level 2 driver-assist systems struggle to identify crossing traffic and recommended that manufacturers restrict their use to appropriate road types. While Tesla has historically argued that the driver retains responsibility for monitoring the vehicle's environment, the company has faced multiple lawsuits and significant legal judgments regarding the performance and marketing of its driver-assistance software. This new filing adds to a series of legal challenges that have forced Tesla to settle several cases out of court to avoid further jury scrutiny.",
+   "simple_summary": "A family is suing Tesla after a doctor died in a car crash while using the company's Autopilot system. The lawsuit claims the car failed to stop for a large truck crossing the road. This type of accident has happened before, and safety experts have previously warned that the technology may not be able to see trucks in these situations.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While all outlets report the lawsuit, CleanTechnica frames the event within the context of broader Tesla engineering challenges, whereas other outlets focus specifically on the legal liability of the Autopilot system."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Policy & Regulation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CleanTechnica",
+    "Electrek",
+    "The Hill"
+   ],
+   "links": [
+    {
+     "source": "Electrek",
+     "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death",
+     "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit",
+     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "CleanTechnica",
+     "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit",
+     "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-21T23:02:44+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-21T23:02:44+00:00"
   },
   {
    "id": "7fcfeae1172e763f",
@@ -2932,78 +3099,6 @@
    "event_date": "2026-12-22T07:47:00+00:00"
   },
   {
-   "id": "fd7dcf8b31cde465",
-   "headline": "Jarrod Agen appointed as White House communications director",
-   "consensus_summary": "President Donald Trump has selected Jarrod Agen, previously the executive director of the White House energy council, to serve as the new White House communications director.",
-   "summary_long": "President Donald Trump has appointed Jarrod Agen to lead the White House communications office. Agen, who most recently served as the executive director of the administration's energy council, will transition into this senior role to manage the president's messaging strategy. The communications director position is a central role within the executive branch, responsible for shaping the administration's public narrative and media engagement. This appointment follows a period of internal staffing adjustments within the administration's energy and policy teams.",
-   "simple_summary": "President Trump has chosen Jarrod Agen to be his new communications director. This person will be in charge of how the White House talks to the public and the media. Agen previously worked on the president's energy council.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Axios",
-    "Decode39",
-    "Rigzone"
-   ],
-   "links": [
-    {
-     "source": "Axios",
-     "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
-     "title": "Exclusive: Trump names Jarrod Agen as White House communications director",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Decode39",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT2h6eGRiVXl3YWVYc2Z6WUZOaDE5ZjJsaTYxa3g2V3h2U01mZW15X2M0eGlzTG1BaGhpT0xpOGtJdzdzdmhIQkhJNVJzM0hxblpKYUhVSmpIdjdrYnJnZEZYbFQyNUtYWkZFSDc4ZG90dzdHUjVSVU1MUnE3OFFBU1E0enR0a2d4bTF2elpxLWtja2tuUjhSVkxFNklKdTduX2RPaw?oc=5",
-     "title": "From energy diplomacy to White House Communications: Trump taps Jarrod Agen",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Rigzone",
-     "url": "https://www.rigzone.com/news/wire/trump_taps_agen_as_new_comms_chief-23-dec-2026-185390-article?rss=true",
-     "title": "Trump Taps Agen as New Comms Chief",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-22T18:32:43+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-22T18:32:43+00:00"
-  },
-  {
    "id": "543d1bc35068dad7",
    "headline": "European mistletoe genome sequenced as largest on record",
    "consensus_summary": "Researchers have successfully sequenced the genome of the European mistletoe, identifying it as the largest genome ever fully assembled. The plant contains 94 billion DNA base pairs, surpassing the previous record held by the South American lungfish. While the genome is 30 times larger than that of a human, the vast majority of its genetic material consists of non-functional 'junk DNA' rather than indicators of biological complexity.",
@@ -3081,163 +3176,6 @@
    "event_date": "2026-12-23T06:00:05+00:00"
   },
   {
-   "id": "2ab51762209cefc8",
-   "headline": "Tesla named in wrongful death lawsuit following fatal highway collision",
-   "consensus_summary": "The family of Dr. Syed Imam has expanded a wrongful death lawsuit to include Tesla, alleging that the company's driver-assistance technology failed to prevent a fatal 2025 collision with a tractor-trailer. The litigation, which originally targeted the truck driver involved in the incident, now seeks to hold the automaker accountable for the vehicle's performance during the crash.",
-   "summary_long": "The family of Dr. Syed Imam has filed a legal action against Tesla, claiming that the company's driver-assistance software was a contributing factor in a fatal accident involving a tractor-trailer on a highway in 2025. By adding Tesla to an existing wrongful death suit against the truck driver, the plaintiffs are challenging the reliability of the vehicle's automated safety systems in identifying large obstacles. This case highlights ongoing scrutiny regarding the capabilities of Tesla's driver-assistance features in real-world traffic conditions. While the lawsuit is currently in the discovery and filing phase, it represents a significant legal challenge regarding the liability of manufacturers for the performance of semi-autonomous driving technology.",
-   "simple_summary": "A family is suing Tesla after a fatal car crash involving one of the company's vehicles. They claim that Tesla's driver-assistance technology failed to stop the car from hitting a truck. The lawsuit aims to hold the car company responsible for the accident.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "CleanTechnica contrasts the crash with SpaceX's recent engineering successes to emphasize perceived failures in Tesla's vehicle recognition technology."
-    }
-   ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology",
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [
-    "Policy & Regulation"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "CleanTechnica",
-    "The Hill",
-    "WJTV"
-   ],
-   "links": [
-    {
-     "source": "The Hill",
-     "url": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit",
-     "title": "Tesla faces lawsuit over fatal crash involving driver-assistance technology",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "WJTV",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTkJObnprMUNiWjNBdnVBWDBITVdUbE5ndzZ6SnpIXzFMTHk2a3B3QXA1LWNYVlRyUFd6RWgxa0plQkstOVNXX3VLaTFsMUprSDA0UnNJOHNEdVkweVB0bGFJN1RaVXhyd3RDbE5YZnVIWXV5bUpDWUdTUWVnM2o2X1BGVG01NHZYaGVkRHd3LU5Wdm9XWk9xaUpfN183T2pWSloyY3A3dVBZNDlZMW5ZNtIBtgFBVV95cUxPX2xqWTh0VGIzLUdkN3p1NFpGemZ5bWJMQloxWWQ4anctNGw1YTVHVTlsV19NZjE3aGpOdkU0cHViRlo0VW55aTlVUkFYNUE0RjI1MTlUZmhfWWotTnJaM3JxOHd3U0FwTzk0VU00RnU2amx0enFTM2M0c3k3d083QXA4TUkwTjY0MzByUlMzb2JOeXN6RFBPWllnUXd1bXlhd3YtX29lT3NzM1lsWXZkMENFUnliZw?oc=5",
-     "title": "Tesla faces lawsuit over fatal crash involving driver assistance technology",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "CleanTechnica",
-     "url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit",
-     "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://thehill.com/policy/technology/6300354-tesla-autopilot-wrongful-death-suit",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-23T21:25:20+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-23T21:25:20+00:00"
-  },
-  {
-   "id": "e6e6e554e2040e99",
-   "headline": "HBO announces production details for upcoming Harry Potter television series",
-   "consensus_summary": "HBO has begun production on a new television adaptation of the Harry Potter book series, featuring a new cast and an emphasis on a distinct emotional tone compared to previous film iterations. The project aims to translate the source material into a long-form episodic format, with recent reports highlighting the development of elaborate sets and the selection of a young ensemble cast.",
-   "summary_long": "HBO is moving forward with a television adaptation of J.K. Rowling’s Harry Potter novels, marking a significant shift from the film franchise that concluded over a decade ago. The production is currently focused on set construction and casting, with creative leads aiming to differentiate the series through a unique emotional lens and a more expansive narrative structure allowed by the episodic format. While the project is a major investment for the network, it remains in the early stages of development. The adaptation seeks to re-introduce the wizarding world to a new generation of viewers while navigating the complex legacy of the original source material and its author.",
-   "simple_summary": "HBO is making a new TV show based on the Harry Potter books. They are building new sets and picking new actors to play the characters. The show will tell the story in a longer format than the original movies did.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Outlets vary between focusing on the economic and cultural challenges of the franchise and highlighting the technical production details of the new series."
-    }
-   ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Malay Mail",
-    "The Atlantic",
-    "The Economist Britain"
-   ],
-   "links": [
-    {
-     "source": "The Economist Britain",
-     "url": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
-     "title": "Harry Potter and the economist's nightmare",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "The Atlantic",
-     "url": "https://www.theatlantic.com/culture/2026/12/harry-potter-hbo-show-tv-review/689918",
-     "title": "The Surprising Thing About the New Harry Potter Series",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Malay Mail",
-     "url": "https://www.malaymail.com/news/showbiz/2026/12/26/hbos-harry-potter-series-brings-rowlings-magical-world-to-life-with-lavish-sets-and-promising-young-cast/248379",
-     "title": "HBO’s Harry Potter series brings Rowling’s magical world to life with lavish sets and promising young cast",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-24T09:44:34+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-24T09:44:34+00:00"
-  },
-  {
    "id": "582ba852a58615f3",
    "headline": "Maryland fails to meet 2026 climate emission reduction targets",
    "consensus_summary": "Maryland has officially missed its statutory climate goals for 2026, failing to achieve the required reductions in greenhouse gas emissions mandated by state law. Despite the implementation of various environmental policies, the state's current trajectory remains insufficient to meet the long-term decarbonization benchmarks established by the Climate Solutions Now Act.",
@@ -3309,159 +3247,6 @@
     }
    ],
    "event_date": "2026-12-24T11:50:02+00:00"
-  },
-  {
-   "id": "70eedb60c0b1bcf0",
-   "headline": "Global communities mark the arrival of Christmas 2026",
-   "consensus_summary": "As the calendar turned to December 25, 2026, nations across the Pacific, Oceania, and Asia began their annual Christmas celebrations, characterized by a diverse array of regional customs ranging from outdoor summer feasts in the Southern Hemisphere to specific cultural traditions in Japan, South Korea, and the Philippines.",
-   "summary_long": "The arrival of Christmas 2026 proceeded across time zones, beginning in the Pacific islands of Kiribati and moving westward through Samoa, Tonga, New Zealand, and Australia. While these regions share the date, their observances vary significantly; for instance, Australia experienced severe weather and storms alongside traditional summer-themed festivities, while New Zealanders incorporated local flora like the pohutukawa tree into their celebrations. In Asia, the holiday manifests differently: Japan emphasizes commercial and romantic traditions, such as eating fried chicken, whereas the Philippines maintains a lengthy, religiously focused season featuring dawn masses and star-shaped lanterns. These celebrations occur annually as a result of established cultural and religious calendars, with digital tracking tools now commonly used to monitor the progression of the holiday globally.",
-   "simple_summary": "People around the world are celebrating Christmas today. Different countries have their own special ways to mark the day, like having big outdoor meals in warm weather or following unique local customs. This holiday happens every year as the date moves across the globe.",
-   "sources_differ": [
-    {
-     "type": "framing",
-     "text": "Outlets vary between focusing on the global progression of the holiday, local human-interest stories, or the historical origins of the date."
-    }
-   ],
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "es"
-   ],
-   "translated_from": "es",
-   "regions": [
-    "Asia"
-   ],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "BBC Mundo",
-    "Infobae",
-    "Ámbito"
-   ],
-   "links": [
-    {
-     "source": "Ámbito",
-     "url": "https://www.ambito.com/mundo/navidad-2026-que-paises-ya-celebran-y-como-se-vive-la-fiesta-papa-noel-el-n6359549",
-     "title": "Navidad 2026: qué países ya celebran y cómo se vive la fiesta de Papá Noel en el mundo",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "Infobae",
-     "url": "https://www.infobae.com/peru/2026/12/26/mototaxista-lleva-la-navidad-sobre-ruedas-en-villa-el-salvador-convirtio-su-vehiculo-en-un-trineo-con-papa-noel-y-el-grinch",
-     "title": "Mototaxista lleva la Navidad sobre ruedas en Villa El Salvador: convirtió su vehículo en un trineo con Papá Noel y el Grinch",
-     "tier": 2,
-     "kind": "news"
-    },
-    {
-     "source": "BBC Mundo",
-     "url": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o?at_medium=RSS&at_campaign=rss",
-     "title": "Cómo el Imperio romano logró convertir una fiesta pagana en la Navidad",
-     "tier": 2,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.ambito.com/mundo/navidad-2026-que-paises-ya-celebran-y-como-se-vive-la-fiesta-papa-noel-el-n6359549",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-24T21:25:00+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-24T21:25:00+00:00"
-  },
-  {
-   "id": "d4d7a5971320ec73",
-   "headline": "Media outlets publish retrospective and educational primers on artificial intelligence",
-   "consensus_summary": "Multiple news organizations have recently published comprehensive overviews and retrospective analyses regarding the history, definitions, and practical applications of artificial intelligence. These reports serve as educational resources for the public, summarizing the rapid development of AI technologies and their increasing integration into various sectors of society throughout 2026.",
-   "summary_long": "Several news outlets, including the National Catholic Register, the Terre Haute Tribune-Star, and The Daily Star, have released coordinated or concurrent educational content focused on the evolution and current state of artificial intelligence. These reports provide a foundational overview of how AI is defined, its historical trajectory, and the diverse ways it is currently being utilized in modern society. By synthesizing the events of 2026, these publications aim to clarify the technical and social implications of AI for a general audience. This coverage reflects a broader trend of media institutions attempting to demystify complex technological shifts that have become central to public discourse and economic activity over the past year.",
-   "simple_summary": "News organizations have published guides to explain what artificial intelligence is and how it works. These reports look back at how AI has changed our world during 2026. They are meant to help people understand this new technology better.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.0,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "AI & Technology"
-   ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
-   "analysis_sources": [],
-   "item_count": 3,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [
-    "Artificial Intelligence"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "National Catholic Register",
-    "Terre Haute Tribune-Star",
-    "thedailystar.com"
-   ],
-   "links": [
-    {
-     "source": "National Catholic Register",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5",
-     "title": "Artificial Intelligence and Its Uses Dominated the Headlines in 2026",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Terre Haute Tribune-Star",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMHZYMW5HcnRaZ0hXUmlsSkVIOTFPZ2NkWlk3NVFGb3RMNWZyM0V0bmhMbTZxa3FDczYyeWFpT3ktMUZ3ZEJXLWZla2NhRFR5dkRZRkt3dmFVNEhPS0lubVlFNklnUzE0aHFta21ld0UzNEhZLVNNczNPUjhBUU5waGE4TzVONTVvWGZJRGxLNVJ1NHBfMUw0bk5Ma1NDU2lRQlQ0ckR2dkhfaVB1QzZGZzNWaWlKOFN1LThrRWxIbzI0X0ZtSlNRWXE4d2ViM2tvcXNVc3JPQXU?oc=5",
-     "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "thedailystar.com",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcGcyMVEzUXE2Sl9yQVlhRlhuLXpQT01aUFY3NVZabGN2TUU2akszSVg3RDFUQTQ0dEN4SEtEb1NFTDZTMVI0cVFZN0NNbEJZVmxOcWhTN0NyczhhTnBIdFZvS212cWJVLV9fZW1pcEdIRzFLdWJkbnZyTmEzS2FBVm9RUlp3WGlYZVFfbUNYTGtBTERobWVrc05OZTlJWDJZWmJvTlBUWVp1d0txcnhWRmhHWFN1SVlqT0x6MlBXSW9fb3JVU243b1B2R2pGbGxZVXdPRENNMFpIeGxKT3A1SXpFUnZlandyb0Q5d25XNDFHY3M?oc=5",
-     "title": "AI Q&A Part 1: Artificial intelligence history, definitions and uses",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hZFNEVVgydU1ldHg5N010Y0wyWjNCSUJQRVFUWncxVEZYbXRxQ0o3Z05MWHJwSTBEcXpadFFJeW5nX3hYSGU5RFR6TGEtSGlITXIyOXJRci03ZUxmVVNhNjFzZEU?oc=5",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-25T11:00:13+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-25T11:00:13+00:00"
   },
   {
    "id": "db20e765e5f0bcd5",
@@ -3636,6 +3421,156 @@
    "event_date": "2026-12-25T13:00:04+00:00"
   },
   {
+   "id": "c90f13e63a854480",
+   "headline": "Argentine musician Pity Álvarez hospitalized in intensive care",
+   "consensus_summary": "Cristian 'Pity' Álvarez, a prominent Argentine musician recently sentenced to 12 years in prison for homicide, has been transferred to an intensive care unit following a medical decompensation. The artist, who was serving his sentence under house arrest due to his health condition, was initially admitted to the Tornú Hospital before being moved to a specialized medical facility for further treatment.",
+   "summary_long": "Cristian 'Pity' Álvarez, the former leader of the bands Viejas Locas and Intoxicados, was rushed to the Tornú Hospital in Buenos Aires after suffering a medical crisis while under house arrest. Following his initial stabilization, he was transferred to the Instituto Médico de Alta Complejidad for specialized care. This hospitalization occurs just over a month after a court sentenced him to 12 years in prison for the 2018 murder of Cristian Díaz. The court had previously granted him house arrest, citing his complex psychophysical health and substance abuse issues as reasons to avoid traditional incarceration. His legal counsel has indicated that the current medical episode may be linked to withdrawal or ongoing health complications, though definitive diagnostic results are still pending.",
+   "simple_summary": "A famous Argentine musician named Pity Álvarez is in the hospital in serious condition. He was recently sentenced to prison for a crime but was allowed to stay at home because of his health. Doctors are now working to treat him after he suddenly became very ill.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Infobae",
+    "La Nación",
+    "Ámbito"
+   ],
+   "links": [
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/informacion-general/preocupacion-la-salud-del-pity-alvarez-sufrio-una-descompensacion-y-permanece-terapia-intensiva-n6359705",
+     "title": "Preocupación por la salud del Pity Álvarez: sufrió una descompensación y permanece en terapia intensiva",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "La Nación",
+     "url": "https://www.lanacion.com.ar/espectaculos/personajes/internaron-de-urgencia-al-pity-alvarez-tras-sufrir-una-descompensacion-nid25122026",
+     "title": "Pity Álvarez fue internado de urgencia tras sufrir una descompensación",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Infobae",
+     "url": "https://www.infobae.com/sociedad/policiales/2026/12/25/se-agravo-la-salud-de-pity-alvarez-lo-trasladaron-a-un-centro-de-alta-complejidad",
+     "title": "Se agravó la salud de Pity Álvarez: lo trasladaron a un centro de alta complejidad",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ambito.com/informacion-general/preocupacion-la-salud-del-pity-alvarez-sufrio-una-descompensacion-y-permanece-terapia-intensiva-n6359705",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-25T17:08:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-25T17:08:00+00:00"
+  },
+  {
+   "id": "dc9712519a6860f7",
+   "headline": "Hantavirus outbreak identified on cruise ship M/V Hondius",
+   "consensus_summary": "Public health authorities are monitoring a hantavirus outbreak associated with passengers aboard the cruise ship M/V Hondius. While the CDC has confirmed the situation is being actively managed, officials emphasize that the risk to the general American public remains extremely low.",
+   "summary_long": "The Centers for Disease Control and Prevention (CDC) is currently tracking a hantavirus outbreak linked to the cruise vessel M/V Hondius. Health officials are coordinating responses to manage the health of affected travelers and prevent further transmission. Hantavirus is a rare but serious viral disease typically transmitted through contact with infected rodent droppings, urine, or saliva, rather than person-to-person contact. While the situation has drawn attention from health experts and media outlets, the CDC maintains that the threat to the broader public is minimal. The investigation is ongoing to determine the specific circumstances of the exposure on the ship.",
+   "simple_summary": "Health officials are tracking a rare virus called hantavirus that was found on a cruise ship. This virus is usually spread by contact with rodents, not by people touching each other. Experts say the risk to the general public is very low.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The CDC focuses on administrative monitoring and risk assessment, while The Economist frames the event as a broader inquiry into the nature and danger of hantavirus."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Public Health"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "CDC Newsroom",
+    "The Economist Science & Technology"
+   ],
+   "links": [
+    {
+     "source": "CDC Newsroom",
+     "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=765383",
+     "title": "Statement on the M/V Hondius Cruise Ship",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "CDC Newsroom",
+     "url": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=765428",
+     "title": "CDC Provides Update on Hantavirus Outbreak Linked to M/V Hondius Cruise Ship",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "The Economist Science & Technology",
+     "url": "https://www.economist.com/science-and-technology/2026/05/06/how-worried-should-you-be-about-hantavirus",
+     "title": "How worried should you be about hantavirus?",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://tools.cdc.gov/api/embed/downloader/download.asp?m=132608&c=765383",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-05-06T18:18:16+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-05-06T18:18:16+00:00"
+  },
+  {
    "id": "6b06bf1a509130fd",
    "headline": "Speculation grows regarding the political future of British Prime Minister Keir Starmer",
    "consensus_summary": "The Economist has published a series of articles and editorial commentary questioning the viability of Keir Starmer’s leadership of the British Labour Party, citing perceived failures in governance and suggesting that a leadership transition may be necessary. While the publication is actively tracking potential successors and analyzing the political climate, Starmer remains in office and has indicated an intention to continue his tenure.",
@@ -3802,216 +3737,77 @@
    "event_date": "2026-06-23T18:06:26+00:00"
   },
   {
-   "id": "aed6f54f61e53677",
-   "headline": "Leaks suggest design and manufacturing shifts for upcoming iPhone models",
-   "consensus_summary": "Recent leaks and dummy models indicate that Apple is planning design adjustments for its upcoming iPhone 18 and 20 series, including the removal of the traditional camera plateau in favor of individual lens cutouts to reduce manufacturing costs. Reports also suggest potential hardware refinements for the iPhone 20, such as a thinner chassis and a redesigned MagSafe system, alongside ongoing development of the iPhone Duo and Air product lines.",
-   "summary_long": "Leaked dummy models and industry reports indicate that Apple is preparing to modify the design of its upcoming iPhone 18, potentially eliminating the raised camera plateau in favor of individual lens cutouts. Industry analysts suggest this change is primarily a cost-cutting measure, as it simplifies the manufacturing process by removing the need to sculpt the glass back of the device. Further reports regarding the iPhone 20 series, expected for the product's 20th anniversary, point to a thinner design, increased battery capacity, and a redesigned MagSafe system. While these details remain unconfirmed, they align with broader industry speculation regarding Apple's iterative hardware strategy and efforts to streamline production costs across its smartphone lineup.",
-   "simple_summary": "Leaked models show that Apple may change how iPhone cameras look to save money on manufacturing. Future iPhone models might also be thinner and have better batteries. These changes are based on early reports and have not been officially announced by the company.",
-   "sources_differ": [
-    {
-     "type": "interpretation",
-     "text": "Outlets differ on whether the reported 'spec reduction' for the iPhone 20 represents a significant strategic shift or a minor adjustment to product development."
-    }
-   ],
+   "id": "266fbfce03df93a8",
+   "headline": "Court suspends power of attorney for explorer Sir Ranulph Fiennes",
+   "consensus_summary": "A UK judge has suspended the lasting power of attorney held by the wife of 82-year-old explorer Sir Ranulph Fiennes, citing concerns regarding his welfare and isolation from family and friends. The Court of Protection issued the interim order following an application by four of Fiennes's relatives, who alleged that his wife, Louise Millington-Cotes, was making unilateral decisions and preventing contact with his social circle. While the judge emphasized that the allegations remain untested and that Fiennes appears to be physically well-cared for, the court determined that an investigation is necessary to ensure his dignity and access to his support network.",
+   "summary_long": "A UK judge has suspended the lasting power of attorney held by the wife of 82-year-old explorer Sir Ranulph Fiennes, citing concerns regarding his welfare and isolation from family and friends. The Court of Protection issued the interim order following an application by four of Fiennes's relatives, who alleged that his wife, Louise Millington-Cotes, was making unilateral decisions and preventing contact with his social circle. While the judge emphasized that the allegations remain untested and that Fiennes appears to be physically well-cared for, the court determined that an investigation is necessary to ensure his dignity and access to his support network. The case has drawn public attention due to reports that prominent friends, including King Charles, had been blocked from visiting the explorer, who has been diagnosed with Parkinson's and dementia. The court has ordered that Fiennes remain in his current accommodation while further inquiries are conducted, with a follow-up hearing scheduled for next month.",
+   "simple_summary": "A judge has temporarily taken away the legal power of explorer Sir Ranulph Fiennes's wife to make decisions for him. Family members were worried that she was keeping him away from his friends and family. The court will now investigate the situation to make sure he is being treated well.",
+   "sources_differ": null,
    "scale": 2.0,
    "permanence": 2.0,
    "composite": 2.0,
-   "pre_score": 5.9,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "AI & Technology"
+    "Policy & Law"
    ],
    "source_count": 2,
    "outlet_count": 2,
-   "lineage_count": 11,
+   "lineage_count": 3,
    "news_source_count": 2,
-   "news_lineage_count": 11,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 11,
+   "item_count": 3,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Consumer Tech"
+    "Courts"
    ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "9to5Mac",
-    "MacRumors"
+    "BBC Health",
+    "The Guardian Law"
    ],
    "links": [
     {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far",
-     "title": "iPhone Air 2 is coming, here’s everything we know so far",
-     "tier": 3,
+     "source": "BBC Health",
+     "url": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
+     "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/22/apple-explains-how-to-take-care-of-your-iphone-duo",
-     "title": "Apple explains how to take care of your iPhone Duo",
-     "tier": 3,
+     "source": "The Guardian Law",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
+     "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+     "tier": 2,
      "kind": "news"
     },
     {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/22/iphone-duo-apple-arcade-game-updates",
-     "title": "iPhone Duo keeps getting better with these Apple Arcade game updates",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/23/iphone-diary-setting-the-duo-aside-to-see-how-much-i-miss-it",
-     "title": "iPhone Diary: Setting the Duo aside to see how much I miss it",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/23/iphone-20-pro-three-new-features-coming-next-year",
-     "title": "iPhone 20 Pro: Three new features coming next year",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes",
-     "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker",
-     "title": "iPhone 18 camera changes intended to cut costs, says leaker",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "MacRumors",
-     "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe",
-     "title": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "MacRumors",
-     "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs",
-     "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs",
-     "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "9to5Mac",
-     "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter",
-     "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-     "tier": 3,
+     "source": "The Guardian Law",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+     "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+     "tier": 2,
      "kind": "news"
     }
    ],
-   "primary_link": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker",
+   "primary_link": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
    "story_arc_id": null,
    "score_history": [
     {
-     "at": "2026-12-22T12:15:11+00:00",
+     "at": "2026-12-18T16:58:07+00:00",
      "scale": 2.0,
      "permanence": 2.0,
      "composite": 2.0
     }
    ],
-   "event_date": "2026-12-22T12:15:11+00:00"
-  },
-  {
-   "id": "f6d28f2df83de117",
-   "headline": "Researchers identify potential cognitive benefits of plasmalogens in mice",
-   "consensus_summary": "A study involving researchers from Stanford and other institutions has demonstrated that supplementing aged mice with plasmalogens—fatty molecules extracted from sea squirts—can improve memory, reduce brain inflammation, and stimulate hair growth. The findings indicate that these compounds may support synaptic plasticity and neuroregeneration, offering a potential avenue for addressing age-related cognitive decline.",
-   "summary_long": "Researchers have observed that administering plasmalogens, a type of lipid found in high concentrations in the brain and heart, to older mice results in measurable improvements in cognitive function and physical markers of aging. The study, which utilized extracts from the edible marine animal known as the sea squirt, showed that treated mice performed better in spatial learning tasks and exhibited increased synaptic density compared to untreated counterparts. By reducing microglial activation and inflammation, the supplement appears to help maintain the structural integrity of neural connections. While these results in murine models are promising, they remain preliminary in the context of human health. The research highlights the role of plasmalogens in maintaining cell membrane health and suggests that their depletion during aging may be a key factor in neurodegenerative processes.",
-   "simple_summary": "Scientists found that a substance from a sea creature called a sea squirt helped older mice remember things better and grow thicker hair. This substance helps repair the tiny connections in the brain that usually get weaker as we get older. While this is exciting, it has only been tested in mice so far.",
-   "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Science & Medicine"
-   ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 4,
-   "news_source_count": 2,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [],
-   "subtopics": [],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Science Daily",
-    "ScienceDaily"
-   ],
-   "links": [
-    {
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-     "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Science Daily",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvZEI4aUVFRGppeG5xUTJzZTNIVWVCWUtZTmEzeUI3ZjhJWVFyOVByVFJZMS1DektBUlRaU3RROFhsSm1oek1TZ3psbWFfUHUzZzZWNFNoNnZZR2F0UGVWekI0N21VYy1zeTVpazJFOA?oc=5",
-     "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "ScienceDaily",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
-     "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Science Daily",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzYzB6UEpybkw2SW5GdzRVSHY3RE11VEU1WnZDZjA0Qkw3RTkwazdsNm5MSUEtS0x4VVE0VkR1RXJ2UFg1OXJEelluejZtN3pMNWc4aUUta0t0VkE0VHNTN0lRTDdTcXVselBUMUJpMA?oc=5",
-     "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-22T15:37:12+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
-    }
-   ],
-   "event_date": "2026-12-22T15:37:12+00:00"
+   "event_date": "2026-12-18T16:58:07+00:00"
   },
   {
    "id": "673820d77f53b86f",
@@ -4313,88 +4109,6 @@
     }
    ],
    "event_date": "2026-12-25T14:00:00+00:00"
-  },
-  {
-   "id": "bc6e58aad970d307",
-   "headline": "Historical retrospectives on United States Supreme Court milestones",
-   "consensus_summary": "Recent publications from Reason have provided historical context regarding the United States Supreme Court, specifically highlighting the birthdays of Chief Justice John Jay, the publication of the Virginia Resolution by James Madison, and anecdotal trivia regarding Justice Elena Kagan's activities on Christmas Day in 2009.",
-   "summary_long": "Reason has published a series of historical notes detailing specific events in the history of the United States Supreme Court. These entries include the birth of the first Chief Justice, John Jay, on December 23, 1745, and the 1798 publication of the Virginia Resolution, which was authored by James Madison to challenge the Alien and Sedition Acts. Additionally, the series includes a lighthearted historical note regarding Justice Elena Kagan's whereabouts on December 25, 2009. These entries serve as archival reflections on legal history rather than reports on current judicial proceedings or policy shifts.",
-   "simple_summary": "A news outlet published a series of articles about the history of the United States Supreme Court. These stories look back at the lives of past judges and important legal documents from the 1700s. They do not report on any new laws or current court cases.",
-   "sources_differ": null,
-   "scale": 1.0,
-   "permanence": 1.0,
-   "composite": 1.0,
-   "pre_score": 4.6,
-   "score_flags": [],
-   "summary_kind": "llm",
-   "scored_by": "gemini",
-   "domains": [
-    "Policy & Law"
-   ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 4,
-   "news_source_count": 2,
-   "news_lineage_count": 4,
-   "analysis_sources": [],
-   "item_count": 4,
-   "languages": [
-    "en"
-   ],
-   "translated_from": null,
-   "regions": [
-    "North America"
-   ],
-   "subtopics": [
-    "Courts"
-   ],
-   "single_source": false,
-   "early_developing": false,
-   "sources": [
-    "Reason",
-    "Reason Magazine"
-   ],
-   "links": [
-    {
-     "source": "Reason",
-     "url": "https://reason.com/volokh/2026/12/23/today-in-supreme-court-history-december-23-1745-8",
-     "title": "Today in Supreme Court History: December 23, 1745",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Reason",
-     "url": "https://reason.com/volokh/2026/12/24/today-in-supreme-court-history-december-24-1798-8",
-     "title": "Today in Supreme Court History: December 24, 1798",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Reason",
-     "url": "https://reason.com/volokh/2026/12/25/today-in-supreme-court-history-december-25-2009-10",
-     "title": "Today in Supreme Court History: December 25, 2009",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Reason Magazine",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWXFnRFB2LXVJSllCaTFlWndWVWJ4M3NPVFhJaUhETG1FWHFVRHlHX28xTFRoVmpyUVg0NjNyM253ckNhdGhpOGtzQk5hblVRaDl6cllOWmhsb3k3MEFqZUlqQk9FblBxM3p3X2xHMF9DNl9FODd4Q3Z6UnpLREdfVlhsUHJTM3ltWE5OUFlhanpIQQ?oc=5",
-     "title": "Today in Supreme Court History: December 25, 2009",
-     "tier": 3,
-     "kind": "news"
-    }
-   ],
-   "primary_link": "https://reason.com/volokh/2026/12/23/today-in-supreme-court-history-december-23-1745-8",
-   "story_arc_id": null,
-   "score_history": [
-    {
-     "at": "2026-12-23T12:00:16+00:00",
-     "scale": 1.0,
-     "permanence": 1.0,
-     "composite": 1.0
-    }
-   ],
-   "event_date": "2026-12-23T12:00:16+00:00"
   }
  ],
  "widely_discussed": [],
