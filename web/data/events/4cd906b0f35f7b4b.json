@@ -1,31 +1,21 @@
 {
  "id": "4cd906b0f35f7b4b",
- "headline": "U.S. Department of Energy Issues Multibillion-Dollar Loan Commitment for Enhanced Geothermal Project",
- "consensus_summary": "The United States Department of Energy has issued a conditional loan commitment of over four billion dollars to Fervo Energy to finance the expansion of an enhanced geothermal power project in Utah. The initiative, known as Project Cape, aims to construct a major geothermal facility intended to generate gigawatt-scale renewable energy using advanced drilling techniques adapted from the oil and gas sector.",
- "summary_long": "The United States Department of Energy has issued a conditional loan commitment ranging from $4.3 to $4.8 billion to Fervo Energy for the development of its Project Cape Expansion in southwestern Utah. The funding, facilitated through the agency's energy financing offices, is designed to help the company scale up its enhanced geothermal systems, which utilize hydraulic fracturing and horizontal drilling to capture heat from impermeable underground rock. By applying techniques pioneered in shale extraction, enhanced geothermal energy can potentially be deployed across a much wider geographic area than traditional hydrothermal resources. This financial commitment represents a substantial federal bet on next-generation geothermal technology as a reliable, dispatchable source of carbon-free electricity to support the expanding national grid.",
- "simple_summary": "The U.S. government is lending billions of dollars to a clean energy company named Fervo Energy. The money will help build a large geothermal power plant in Utah that uses deep drilling to turn underground heat into electricity. This project hopes to provide a steady supply of clean energy for homes and businesses.",
- "sources_differ": [
-  {
-   "type": "fact",
-   "text": "Outlets report slightly different loan amounts, citing figures between $4.3 billion and $4.8 billion."
-  },
-  {
-   "type": "framing",
-   "text": "Some outlets frame the announcement around the specific Trump administration branding of the funding office, while others focus on the project's capacity goals."
-  }
- ],
+ "headline": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
+ "consensus_summary": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
+ "summary_long": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
+ "simple_summary": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
+ "sources_differ": null,
  "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.5,
  "score_flags": [
-  "intent_cap"
+  "plateau_reranked"
  ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Climate & Energy",
-  "Policy & Law"
+  "Science & Medicine"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -38,13 +28,8 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
- "subtopics": [
-  "Fossil Fuels",
-  "Renewables"
- ],
+ "regions": [],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,9 +65,15 @@
  "score_history": [
   {
    "at": "2026-12-16T19:51:00+00:00",
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-26T22:23:30.376648+00:00",
    "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-16T19:51:00+00:00"

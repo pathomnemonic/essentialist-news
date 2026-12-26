@@ -1,19 +1,25 @@
 {
  "id": "7edec639821dde30",
- "headline": "Small Solar Hits a Big Roadblock",
- "consensus_summary": "New York\u2019s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
- "summary_long": "New York\u2019s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
- "simple_summary": "New York\u2019s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "New York Governor Vetoes Legislation Legalizing Plug-In Solar Panels",
+ "consensus_summary": "New York Governor Kathy Hochul vetoed a bill that would have legalized and established safety standards for plug-in solar panels, devices designed for residential balconies and outlets that allow apartment renters and homeowners to offset their electricity use. The legislation, which had passed the state legislature and was adopted in a small number of other states, aimed to broaden access to renewable energy generation for residents who cannot install traditional rooftop solar systems. Proponents and industry groups criticized the governor's decision, citing the setback for distributed renewable generation.",
+ "summary_long": "New York Governor Kathy Hochul has vetoed a bill that would have permitted the use of plug-in solar systems, marking a significant hurdle for the emerging technology in the United States. The legislation sought to allow residents, particularly apartment renters, to plug small solar panels directly into standard electrical outlets to feed self-generated electricity into their homes and lower utility bills. While similar distributed generation frameworks have been adopted in roughly ten other states, New York's decision effectively halts the market integration of balcony solar within the state. Supporters of the technology argue it democratizes access to clean energy, whereas regulatory and utility concerns often center on safety standards and grid management for uncertified generation devices connected behind the meter.",
+ "simple_summary": "New York's governor stopped a new law that would let people living in apartments plug small solar panels into wall outlets. The law was meant to help renters make their own clean energy and lower their power bills. Supporters are upset because the veto keeps renters from using these small solar devices.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the governor's veto as a broad rejection of renewable access, while others frame it within the broader national adoption trend of plug-in solar."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +33,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -52,16 +61,16 @@
    "kind": "news"
   },
   {
-   "source": "Electrek",
-   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no",
-   "title": "10 states have adopted plug-in solar \u2013 New York just said no",
+   "source": "Canary Media",
+   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
+   "title": "New York plug-in solar bill blocked by last-minute veto",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "Canary Media",
-   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
-   "title": "New York plug-in solar bill blocked by last-minute veto",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no",
+   "title": "10 states have adopted plug-in solar \u2013 New York just said no",
    "tier": 3,
    "kind": "news"
   }
@@ -71,9 +80,9 @@
  "score_history": [
   {
    "at": "2026-12-21T10:53:09+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-21T10:53:09+00:00"

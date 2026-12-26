@@ -1,17 +1,19 @@
 {
  "id": "3b8124301c0b0e33",
- "headline": "Researchers find marine compounds may counteract cognitive decline in mice",
- "consensus_summary": "Scientists studying compounds extracted from sea squirts have observed improvements in memory, reduced brain inflammation, and stimulated hair growth in aged mice. The research highlights plasmalogens, a type of fatty molecule found abundantly in these marine animals, as potential agents for supporting neural repair and combating age-related cognitive decline.",
- "summary_long": "Researchers investigating the biological effects of marine organisms have identified that plasmalogens extracted from sea squirts can significantly improve cognitive function and physical vitality in aged mice. In controlled experiments, older female mice receiving the purified compounds demonstrated enhanced spatial learning and memory after two months of supplementation, alongside visible physical changes such as thicker, darker hair growth. Laboratory analysis revealed that the treatments helped preserve and restore synapses, increased neurogenerative activity in the hippocampus, and reduced damaging activation of brain immune cells known as microglia. Plasmalogens are specialized fatty molecules crucial for maintaining cell membrane structure and facilitating communication between brain cells, but their natural levels typically decline with age and neurodegenerative conditions. While these promising results are currently limited to animal studies, the findings point toward potential new dietary or pharmaceutical approaches for addressing cognitive aging in humans.",
- "simple_summary": "Scientists found that natural chemicals from sea squirts can help older mice remember things better and grow thicker fur. These chemicals protect tiny connections in the brain and lower swelling that comes with getting old. Researchers hope this discovery might one day lead to ways of helping human brains stay healthy as people age.",
+ "headline": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+ "consensus_summary": "Date: December 22, 2026 - Source: ScienceDaily.com - Summary: Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice.",
+ "summary_long": "Date: December 22, 2026 - Source: ScienceDaily.com - Summary: Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration. - Share: An unusual sea creature prized as a delicacy in parts of Asia could help scientists uncover new ways to combat aging.",
+ "simple_summary": "Date: December 22, 2026 - Source: ScienceDaily.com - Summary: Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice.",
  "sources_differ": null,
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "scale": 4.0,
+ "permanence": 4.5,
+ "composite": 4.2,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
   "Science & Medicine"
  ],
@@ -70,9 +72,15 @@
  "score_history": [
   {
    "at": "2026-12-22T15:37:12+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-26T22:23:30.376648+00:00",
+   "scale": 4.0,
+   "permanence": 4.5,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-22T15:37:12+00:00"

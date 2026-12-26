@@ -1,15 +1,17 @@
 {
  "id": "9c2065f2b48cc219",
  "headline": "California Supreme Court Rules Dam Owners Must Maintain Kern River Flows",
- "consensus_summary": "The California Supreme Court unanimously ruled in favor of environmental advocates, deciding that dam owners and agricultural water districts must maintain sufficient water flow in the Kern River to protect fish populations rather than diverting the entirety of the water.",
- "summary_long": "The California Supreme Court has issued a unanimous ruling siding with environmental groups, specifically the coalition 'Bring Back the Kern,' in a long-standing legal battle over water rights and environmental protection in Bakersfield. The high court overturned a lower appellate decision, holding that holders of water diversion permits must comply with the public trust doctrine and ensure enough water remains in the river to support local fish populations. This decision establishes a definitive legal precedent regarding the balancing of agricultural water rights against environmental preservation mandates in the state's river systems. The ruling requires dam operators and local agricultural interests to alter long-standing diversion practices, directly impacting water management policies throughout the Kern River watershed.",
- "simple_summary": "California's highest court said that farmers and dam owners cannot take all the water out of the Kern River. They must leave enough water in the river so fish can live. This is a big win for people who want to protect nature.",
+ "consensus_summary": "The California Supreme Court has unanimously ruled that historical water rights do not exempt San Joaquin Valley dam owners from laws protecting fish, requiring them to maintain sufficient water flow in the Kern River to support local species.",
+ "summary_long": "The California Supreme Court issued a unanimous ruling in favor of environmental advocates and the group Bring Back the Kern, overturning a lower appellate decision that had favored local agricultural water districts. The court held that under the California Fish and Game Code, entities diverting water must leave enough behind to keep fish populations alive, prioritizing environmental protections over historical water extraction allocations. This decision addresses long-standing disputes over dry stretches of the Kern River caused by agricultural diversions, establishing a binding legal precedent on water management and environmental stewardship in the region.",
+ "simple_summary": "California's highest court decided that farms and cities cannot take all the water out of the Kern River. The judges said that enough water must stay in the river to keep local fish alive and healthy.",
  "sources_differ": null,
- "scale": 2.5,
- "permanence": 5.0,
- "composite": 3.8,
+ "scale": 4.5,
+ "permanence": 6.0,
+ "composite": 5.2,
  "pre_score": 5.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -97,9 +99,15 @@
  "score_history": [
   {
    "at": "2026-12-24T19:46:45+00:00",
-   "scale": 2.5,
-   "permanence": 5.0,
-   "composite": 3.8
+   "scale": 3.0,
+   "permanence": 6.5,
+   "composite": 4.8
+  },
+  {
+   "at": "2026-12-26T22:23:30.376648+00:00",
+   "scale": 4.5,
+   "permanence": 6.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-24T19:46:45+00:00"
