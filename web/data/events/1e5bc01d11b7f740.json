@@ -1,24 +1,18 @@
 {
  "id": "1e5bc01d11b7f740",
- "headline": "FCC Approves SpaceX Proposal for Up to One Million Orbital AI Data Center Satellites, Raising Astronomy Concerns",
- "consensus_summary": "The U.S. Federal Communications Commission has approved a proposal by SpaceX to deploy up to one million satellites designed as orbital data centers for artificial intelligence processing. Named Starmind, the planned constellation would represent an unprecedented expansion of active satellites in low Earth orbit. Astronomers have warned that such a massive increase in orbital infrastructure will severely disrupt ground-based optical and radio telescopes, generating light streaks and diffuse sky glow that could obscure faint cosmic phenomena. SpaceX has stated it is developing techniques to lessen satellite reflectivity, though experts highlight significant engineering and logistical hurdles before physical deployment can take place.",
- "summary_long": "The Federal Communications Commission has granted regulatory approval for SpaceX's ambitious Starmind project, which aims to launch up to one million solar-powered AI data center satellites into low Earth orbit by 2033. While the approval establishes a legal pathway for orbital supercomputing, it has heightened alarm across the global scientific community. Astronomers report that existing satellite constellations, which currently total around 17,000 active craft, already corrupt optical telescope images and hamper scientific research. Scientists caution that adding one million large structures could raise ambient night sky brightness by orders of magnitude, making it difficult or impossible to observe fleeting events like supernovae or track faint celestial bodies. In filings with regulators, SpaceX asserts it has invested heavily in reflectivity mitigation and spectrum management to protect observational science. However, aerospace engineers remain skeptical about the feasibility of constructing, powering, and deploying massive football-field-sized arrays within the timeframe required by regulators.",
- "simple_summary": "SpaceX has received government approval to launch up to one million large data center satellites into space to power artificial intelligence. Astronomers are worried that having so many bright objects in orbit will block views of stars, exploding suns, and asteroids. SpaceX says it will try to make the satellites less reflective, but building and launching them will take many years.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "NPR focuses on the scientific threats satellite light pollution poses to ground astronomy, whereas The Verge frames the initiative around public resistance to building physical data centers on land."
-  }
- ],
- "scale": 5.5,
- "permanence": 4.5,
- "composite": 5.0,
+ "headline": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+ "consensus_summary": "Dave Mitsky, an amateur astronomer, has been pointing telescopes and binoculars up at the night sky since nearly the time the first artificial satellite, the Soviet Sputnik, launched in 1957.",
+ "summary_long": "Dave Mitsky, an amateur astronomer, has been pointing telescopes and binoculars up at the night sky since nearly the time the first artificial satellite, the Soviet Sputnik, launched in 1957. A few years later, he remembers tracking an early U.S. effort \u2014 the bright star-like Echo 1.",
+ "simple_summary": "Dave Mitsky, an amateur astronomer, has been pointing telescopes and binoculars up at the night sky since nearly the time the first artificial satellite, the Soviet Sputnik, launched in 1957.",
+ "sources_differ": null,
+ "scale": 3.5,
+ "permanence": 3.5,
+ "composite": 3.5,
  "pre_score": 3.5,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
   "Science & Medicine"
  ],
  "source_count": 2,
@@ -33,15 +27,12 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Artificial Intelligence",
-  "Space"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
   "NPR Science",
-  "The Verge"
+  "The Verge (AI)"
  ],
  "links": [
   {
@@ -52,7 +43,7 @@
    "kind": "news"
   },
   {
-   "source": "The Verge",
+   "source": "The Verge (AI)",
    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
    "title": "The night sky is not your server farm",
    "tier": 2,
@@ -64,9 +55,9 @@
  "score_history": [
   {
    "at": "2026-12-24T10:01:00+00:00",
-   "scale": 5.5,
-   "permanence": 4.5,
-   "composite": 5.0
+   "scale": 3.5,
+   "permanence": 3.5,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-24T10:01:00+00:00"

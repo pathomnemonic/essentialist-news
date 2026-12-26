@@ -1,18 +1,18 @@
 {
  "id": "7fcfeae1172e763f",
- "headline": "Ivanti Takes IT Management Cloud Offline Following Cyberattack",
- "consensus_summary": "Software vendor Ivanti has temporarily shut down two of its IT service management cloud platforms after detecting a cyberattack. Hackers compromised a database storing customer information and used stolen credentials to gain unauthorized access to client Microsoft environments. The breach affects hundreds of corporate customers, and Ivanti has not yet established a timeline for fully restoring the offline services while security teams work to mitigate the incident.",
- "summary_long": "Software vendor Ivanti Inc. has pulled two of its IT Service Management cloud services offline following the discovery of a malicious intrusion. Hackers compromised an internal database holding customer credentials, subsequently using those stolen details to infiltrate the Microsoft cloud environments of affected organizations. The outage directly impacts hundreds of enterprise clients that rely on Ivanti software to manage daily IT infrastructure and service requests. System administrators are actively remediating affected accounts, but Ivanti has not disclosed a definite timeline for restoring the cloud platforms as investigations and containment efforts continue.",
- "simple_summary": "A major technology company called Ivanti turned off two of its online software services after hackers broke into a database. The hackers stole customer login information to sneak into corporate networks. Hundreds of businesses are affected, and the services remain turned off while technical teams fix the security issue.",
+ "headline": "Ivanti takes cloud services offline following security breach",
+ "consensus_summary": "IT software provider Ivanti has suspended its IT Service Management cloud services after discovering that attackers used stolen credentials to access customer environments. The company confirmed that hundreds of clients were targeted in the breach, prompting a temporary shutdown of the affected platforms to contain the incident.",
+ "summary_long": "Ivanti has taken two of its cloud-based IT service management platforms offline following a security breach involving the theft of customer application credentials. The company detected the unauthorized access last week and subsequently confirmed that attackers utilized these stolen credentials to infiltrate the Microsoft environments of hundreds of its clients. While the company has initiated containment measures, it has not provided a specific timeline for when these services will be restored. This incident highlights ongoing vulnerabilities in enterprise software supply chains, where compromised credentials for management tools can grant attackers broad access to the internal systems of downstream customers.",
+ "simple_summary": "A software company called Ivanti had to turn off some of its online services after hackers stole login information from its customers. The hackers used this information to get into the private computer systems of hundreds of businesses that use Ivanti's tools. The company is working to fix the problem, but those services remain unavailable for now.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Outlets place varying emphasis on the attack methods, with some highlighting the reported use of AI-assisted techniques while others focus on the theft of customer database credentials."
+   "type": "fact",
+   "text": "Reports vary on whether the breach involved a database compromise or specifically the theft of application credentials used to access customer environments."
   }
  ],
- "scale": 3.0,
- "permanence": 2.5,
- "composite": 2.8,
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
  "pre_score": 4.0,
  "score_flags": [],
  "summary_kind": "llm",
@@ -71,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-22T07:47:00+00:00",
-   "scale": 3.0,
-   "permanence": 2.5,
-   "composite": 2.8
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
   }
  ],
  "event_date": "2026-12-22T07:47:00+00:00"

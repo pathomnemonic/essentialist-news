@@ -1,19 +1,25 @@
 {
  "id": "ade4f8a97a0b444e",
- "headline": "There has never been a scandal like the Jensen Huang affair",
- "consensus_summary": "A journey through the annals of corporate crises",
- "summary_long": "A journey through the annals of corporate crises",
- "simple_summary": "A journey through the annals of corporate crises",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Nvidia CEO Jensen Huang Resigns Amid Security Scandal Involving Smuggled GPUs",
+ "consensus_summary": "Nvidia Chief Executive Jensen Huang has stepped down following revelations of a personal relationship with an alleged Chinese spy and GPU smuggler, a scandal that has directly implicated members of the incoming United States administration including Commerce Secretary Howard Lutnick. Reports indicate that hundreds of thousands of advanced graphics processing units were illicitly smuggled into China while the company's governance structure remained heavily centered on its former leader. The departure forces a major transition for the world's most valuable technology firm as it attempts to separate its corporate identity from its founding CEO.",
+ "summary_long": "Nvidia Chief Executive Jensen Huang has resigned from his position following a major security and corporate governance scandal involving an alleged Chinese spy and the illegal smuggling of approximately 240,000 advanced graphics processing units into China. The controversy, which has reached into Donald Trump\u2019s incoming cabinet through scrutiny of Commerce Secretary Howard Lutnick, exposes the extreme vulnerabilities of a multi-trillion-dollar enterprise built almost entirely around the cult of personality of a single founder. With Huang out, the company faces the unprecedented challenge of restructuring its leadership and navigating intense geopolitical friction between the United States and China over semiconductor export controls. While the immediate shock centers on the personal conduct of the CEO and the operational leaks of hardware, the long-term fallout forces a reckoning across Silicon Valley regarding the unchecked power of foundational founders and the security implications of advanced technology supply chains.",
+ "simple_summary": "The head of the giant computer chip company Nvidia has quit after a scandal involving secret information and smuggled computer parts sent to China. The sudden departure leaves the multi-billion-dollar company without the leader who built it. Experts are now watching to see how the firm will survive and run its business without him.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the personal misconduct and political cabinet fallout, while others frame the event as a systemic crisis of founder worship and semiconductor security in Silicon Valley."
+  }
+ ],
+ "scale": 7.0,
+ "permanence": 7.5,
+ "composite": 7.2,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology",
+  "Macroeconomics"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -26,8 +32,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia",
+  "North America"
+ ],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -84,9 +95,9 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.0,
+   "permanence": 7.5,
+   "composite": 7.2
   }
  ],
  "event_date": "2026-11-11T00:56:40+00:00"

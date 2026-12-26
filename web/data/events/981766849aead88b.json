@@ -1,0 +1,79 @@
+{
+ "id": "981766849aead88b",
+ "headline": "Meta Integrates AI Chat Data With Advertising Profiling Systems",
+ "consensus_summary": "Meta has launched a new feature allowing its Muse AI assistant to share user conversation topics with its broader application ecosystem, including Facebook and Instagram, to facilitate targeted advertising and content personalization. The capability, branded as \"Interests,\" is configured as disabled by default for existing users but enabled by default for new accounts. While company documentation indicates users can inspect and modify these interest profiles via application settings, privacy analysts note that the data extraction expands personal data harvesting from AI interactions directly into commercial marketing operations.",
+ "summary_long": "Meta has introduced a functionality connecting user interactions within its Muse AI assistant to its core advertising infrastructure across Facebook and Instagram. The new feature, termed \"Interests,\" extracts topics, hobbies, and personal preferences discussed during chat sessions to shape subsequent advertising and shopping recommendations. Meta states that highly sensitive categories such as religious beliefs and sexual orientation are excluded from these summaries, and provides interface controls allowing users to view and delete generated preference logs. However, privacy advocates observe that the default activation settings\u2014off for current accounts but enabled automatically for new users\u2014continue a pattern of aggressive data monetization in consumer AI products. This integration formalizes the commercial pipeline between generative dialogue systems and digital advertising networks, affecting millions of platform users.",
+ "simple_summary": "Meta is letting its AI chatbot share what you talk about with Facebook and Instagram to show you better ads. If you are a new user, this feature turns on automatically. You can go into the settings to see what the AI has saved and delete things you do not want advertisers to know.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets differ on whether to frame the update primarily as a product collaboration or as privacy-invasive user surveillance."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 4.0,
+ "composite": 4.5,
+ "pre_score": 4.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "Schneier on Security",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Meta-will-nun-doch-Muse-Chats-fuer-Werbung-auf-Facebook-und-Instagram-nutzen-11567822.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Meta will nun doch Muse-Chats f\u00fcr Werbung auf Facebook und Instagram nutzen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "title": "Meta Spies on Muse Conversations",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans",
+   "title": "Meta launches AI agent collaboration with Muse Network, WhatsApp support coming",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-21T10:20:00+00:00",
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5
+  }
+ ],
+ "event_date": "2026-12-21T10:20:00+00:00"
+}
