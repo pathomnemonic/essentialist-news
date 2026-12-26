@@ -1,18 +1,18 @@
 {
  "id": "7fcfeae1172e763f",
- "headline": "Ivanti takes IT management cloud services offline following security breach",
- "consensus_summary": "Software provider Ivanti has suspended its IT Service Management (ITSM) cloud services after detecting a cyberattack that involved the theft of customer credentials. The breach allowed unauthorized actors to access customer environments, prompting the company to take the affected systems offline to contain the incident. Ivanti is currently working to address the compromise, though no specific timeline for the restoration of services has been provided.",
- "summary_long": "Ivanti has taken its IT Service Management cloud services offline following a security breach that resulted in the theft of customer application credentials. The company confirmed that attackers utilized these stolen credentials to gain unauthorized access to the Microsoft environments of hundreds of its customers. While Ivanti has initiated containment measures, the services remain unavailable, and the company has not yet provided a definitive timeline for when operations will resume. This incident highlights ongoing vulnerabilities in enterprise software supply chains, where attackers target service providers to gain downstream access to their clients' internal systems. The situation remains fluid as the company investigates the full extent of the unauthorized access and works to secure its infrastructure.",
- "simple_summary": "A software company called Ivanti had to turn off some of its online services after hackers stole login information from its customers. The hackers used this information to get into the private computer systems of the companies that use Ivanti's software. Ivanti is now working to fix the problem, but it is not clear when their services will be back to normal.",
+ "headline": "Ivanti Takes IT Management Cloud Offline Following Cyberattack",
+ "consensus_summary": "Software vendor Ivanti has temporarily shut down two of its IT service management cloud platforms after detecting a cyberattack. Hackers compromised a database storing customer information and used stolen credentials to gain unauthorized access to client Microsoft environments. The breach affects hundreds of corporate customers, and Ivanti has not yet established a timeline for fully restoring the offline services while security teams work to mitigate the incident.",
+ "summary_long": "Software vendor Ivanti Inc. has pulled two of its IT Service Management cloud services offline following the discovery of a malicious intrusion. Hackers compromised an internal database holding customer credentials, subsequently using those stolen details to infiltrate the Microsoft cloud environments of affected organizations. The outage directly impacts hundreds of enterprise clients that rely on Ivanti software to manage daily IT infrastructure and service requests. System administrators are actively remediating affected accounts, but Ivanti has not disclosed a definite timeline for restoring the cloud platforms as investigations and containment efforts continue.",
+ "simple_summary": "A major technology company called Ivanti turned off two of its online software services after hackers broke into a database. The hackers stole customer login information to sneak into corporate networks. Hundreds of businesses are affected, and the services remain turned off while technical teams fix the security issue.",
  "sources_differ": [
   {
-   "type": "fact",
-   "text": "Reports vary on whether the breach involved a database of customer data or specifically the theft of application credentials used to access customer environments."
+   "type": "framing",
+   "text": "Outlets place varying emphasis on the attack methods, with some highlighting the reported use of AI-assisted techniques while others focus on the theft of customer database credentials."
   }
  ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "scale": 3.0,
+ "permanence": 2.5,
+ "composite": 2.8,
  "pre_score": 4.0,
  "score_flags": [],
  "summary_kind": "llm",
@@ -71,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-22T07:47:00+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-22T07:47:00+00:00"
