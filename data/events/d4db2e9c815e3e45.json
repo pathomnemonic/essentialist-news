@@ -1,24 +1,21 @@
 {
  "id": "d4db2e9c815e3e45",
- "headline": "OpenAI and Anthropic launch advanced AI models and partner programs amid tight capability safeguards",
- "consensus_summary": "OpenAI and Anthropic have introduced major new frontier AI offerings, including OpenAI's invite-only Voyager program featuring the GPT-Ada model and Anthropic's Claude Opus 5.6 and Sonnet 5.6 releases. These models demonstrate significant performance gains in complex hardware design, GPU kernel optimization, and 3D simulation. At the same time, the companies have implemented strict usage safeguards and throttles to restrict tasks involving automated cryptography research, biological engineering, and self-reinforcement.",
- "summary_long": "OpenAI and Anthropic have introduced major new frontier AI offerings, including OpenAI's invite-only Voyager program featuring the GPT-Ada model and Anthropic's Claude Opus 5.6 and Sonnet 5.6 releases. These models demonstrate significant performance gains in complex hardware design, GPU kernel optimization, and 3D simulation, with benchmarks showing substantial efficiency improvements over previous generations. At the same time, the companies have implemented strict usage safeguards and throttles to restrict tasks involving automated cryptography research, biological engineering, and self-reinforcement. While enterprise customers gain early access to high-performance capabilities through commercial programs and API updates, scientific researchers and developers have faced friction over new restrictions designed to prevent high-risk autonomous operations.",
- "simple_summary": "Major tech companies have released much faster and smarter artificial intelligence programs that can design computer chips and build 3D worlds. Because these new tools are so powerful, the companies have also added strict safety rules to block them from doing sensitive tasks like hacking or creating new code without human supervision.",
- "sources_differ": [
-  {
-   "type": "interpretation",
-   "text": "Some outlets interpret the new model safeguards as genuine caution regarding high-risk capabilities, while others view them as marketing strategies or coercive commercial tools."
-  }
- ],
- "scale": 7.5,
- "permanence": 6.5,
- "composite": 7.0,
+ "headline": "Introducing OpenAI Voyager",
+ "consensus_summary": "Resize the artwork.",
+ "summary_long": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.",
+ "simple_summary": "Resize the artwork.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 7.0,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Science & Medicine"
  ],
  "source_count": 11,
  "outlet_count": 11,
@@ -33,9 +30,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Chips"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -184,9 +179,15 @@
  "score_history": [
   {
    "at": "2026-12-21T13:45:22+00:00",
-   "scale": 7.5,
-   "permanence": 6.5,
-   "composite": 7.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-26T22:23:30.376648+00:00",
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-21T13:45:22+00:00"
