@@ -1,21 +1,24 @@
 {
  "id": "d4db2e9c815e3e45",
- "headline": "Introducing OpenAI Voyager",
- "consensus_summary": "Resize the artwork.",
- "summary_long": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.",
- "simple_summary": "Resize the artwork.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
- "pre_score": 7.0,
- "score_flags": [
-  "plateau_reranked"
+ "headline": "OpenAI and Anthropic Release Advanced AI Models and Enterprise Access Programs",
+ "consensus_summary": "Major artificial intelligence laboratories OpenAI and Anthropic have simultaneously announced new frontier models and enterprise access initiatives, including OpenAI's invite-only Voyager program featuring the GPT-Ada model and Anthropic's release of Claude Opus 5.6 and Sonnet 5.6. These releases showcase significant performance gains in complex automated software engineering, hardware optimization, and physics-based 3D scene generation. Concurrently, both companies have implemented strict usage safeguards and throttles to restrict models from engaging in sensitive research areas such as cybersecurity, biology, and cryptography.",
+ "summary_long": "Major artificial intelligence laboratories OpenAI and Anthropic have simultaneously announced new frontier models and enterprise access initiatives, including OpenAI's invite-only Voyager program featuring the GPT-Ada model and Anthropic's release of Claude Opus 5.6 and Sonnet 5.6. These releases showcase significant performance gains in complex automated software engineering, hardware optimization, and physics-based 3D scene generation. Concurrently, both companies have implemented strict usage safeguards and throttles to restrict models from engaging in sensitive research areas such as cybersecurity, biology, and cryptography. While commercial customers and researchers gain access to unprecedented capabilities in automated chip design and code optimization, the tight restrictions and corporate transparency surrounding internal security flaws have sparked debate regarding accessibility and the pace of development. Industry reports highlight that these updates shorten cryptographic survival timelines and prompt pushback from independent researchers who rely on unrestricted access for scientific discovery.",
+ "simple_summary": "Two major AI companies, OpenAI and Anthropic, have released powerful new artificial intelligence models that can design computer chips and create 3D worlds. At the same time, the companies have added strict safety rules to block these tools from being used for dangerous tasks like cyberattacks. These updates make AI much faster and smarter at computer programming, but also harder for scientists to use freely.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the commercial breakthroughs in chip design and coding efficiency, while others focus heavily on the restrictive safety barriers and the friction they cause for scientific researchers."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 7.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 11,
  "outlet_count": 11,
@@ -30,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -182,12 +187,6 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
-  },
-  {
-   "at": "2026-12-26T22:23:30.376648+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
   }
  ],
  "event_date": "2026-12-21T13:45:22+00:00"

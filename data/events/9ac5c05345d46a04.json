@@ -1,13 +1,13 @@
 {
  "id": "9ac5c05345d46a04",
- "headline": "Pakistan Shuts Down Al Jazeera Operations Following Reporting Dispute",
- "consensus_summary": "Pakistan has officially banned the operations of Qatari broadcaster Al Jazeera and closed its Islamabad bureau. The government stated that the action was taken due to regulatory violations and failure to submit required documentation, alongside strong objections to the network's terminology regarding a recent separatist attack on a major mining project in Balochistan.",
- "summary_long": "Pakistan authorities have halted all operations of Al Jazeera within the country and shuttered its Islamabad bureau, citing a combination of administrative non-compliance and contentious reporting. The decision follows government reprimands regarding the network's coverage of a deadly December 4 militant attack on the Reko Diq copper-gold mine project in Balochistan, where officials objected to the use of terms such as 'fighters' or 'separatists' to describe the attackers. While the information ministry emphasized that legal actions were pursued due to unmet registration and document submission requirements, Al Jazeera strongly condemned the shutdown as a severe escalation that undermines press freedom and journalistic independence. This move occurs amid tighter media regulations in Pakistan that have increasingly restricted foreign press operations and digital access over recent months.",
- "simple_summary": "The government of Pakistan has shut down the news organization Al Jazeera and closed its office in Islamabad. Officials say the network broke rules and used improper words to describe a recent violent attack. Al Jazeera says the ban is unfair and hurts freedom of the press.",
+ "headline": "Pakistan Shuts Down Al Jazeera Operations Over Coverage Disputes",
+ "consensus_summary": "Pakistan has ordered the suspension of Al Jazeera's operations and closed its Islamabad bureau, citing regulatory violations and the broadcaster's use of terminology regarding a deadly separatist attack on the Reko Diq mining project. Al Jazeera condemned the ban as a severe violation of press freedom and called for an immediate reversal of the decision.",
+ "summary_long": "Pakistan has suspended the operations of Qatari-based broadcaster Al Jazeera and shuttered its Islamabad bureau, halting its journalists from working indefinitely. Pakistani officials stated the action followed the network's failure to comply with administrative registration requirements, alongside official condemnation of Al Jazeera's reporting on a December 4 militant attack against the Reko Diq copper-and-gold mining project in Balochistan, which resulted in eight deaths. The government objected specifically to the network describing the attackers as 'fighters' or 'separatists' rather than terrorists, and noted that a demand for a correction went unanswered. Al Jazeera rejected the justification, calling the shutdown a serious escalation that undermines journalistic independence. The incident follows earlier restrictions implemented in August requiring international outlets to register journalists and obtain special permissions for reporting outside major urban centers.",
+ "simple_summary": "Pakistan has stopped the news network Al Jazeera from working in the country and closed its office. The government says the network broke rules and used the wrong words to describe a deadly attack. Al Jazeera says the ban is unfair and hurts freedom of the press.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Pakistani authorities emphasize regulatory and licensing violations as the primary cause, while Al Jazeera and international press freedom groups frame the closure as a direct assault on journalism and free speech."
+   "text": "Pakistani authorities emphasize regulatory non-compliance and disputed terminology, whereas Al Jazeera and international press bodies frame the action as an assault on press freedom."
   }
  ],
  "scale": 2.5,
@@ -18,8 +18,8 @@
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Geopolitics",
-  "Policy & Law"
+  "Policy & Law",
+  "Geopolitics"
  ],
  "source_count": 14,
  "outlet_count": 14,
@@ -85,13 +85,6 @@
    "kind": "news"
   },
   {
-   "source": "NYT World",
-   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-   "title": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "The Hindu (International)",
    "url": "https://www.thehindu.com/news/international/pakistan-closes-al-jazeeras-islamabad-bureau-over-regulatory-issues/article71857593.ece",
    "title": "Pakistan closes Al Jazeera\u2019s Islamabad bureau over regulatory issues",
@@ -102,6 +95,13 @@
    "source": "Al Jazeera",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
    "title": "Al Jazeera responds to Pakistan\u2019s closure of its Islamabad bureau",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+   "title": "Pakistan Shuts Down Al Jazeera\u2019s Islamabad Bureau",
    "tier": 2,
    "kind": "news"
   },
