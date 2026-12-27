@@ -1,24 +1,30 @@
 {
  "id": "2ff011470a2ffd1f",
- "headline": "Electrolux detects credit card skimming attack in Australia after nearly 4 months",
- "consensus_summary": "Payment services restored on 5 affected websites as investigation into potential data theft continues Halis Sunnetci 26 December 2026\u2022Update: 26 December 2026 ISTANBUL Swedish home appliance maker Electrolux Group said Saturday that malicious code designed to steal customers' credit card details affected five of its e-commerce websites in Australia for nearly four months, public broadcaster ABC re",
- "summary_long": "Payment services restored on 5 affected websites as investigation into potential data theft continues Halis Sunnetci 26 December 2026\u2022Update: 26 December 2026 ISTANBUL Swedish home appliance maker Electrolux Group said Saturday that malicious code designed to steal customers' credit card details affected five of its e-commerce websites in Australia for nearly four months, public broadcaster ABC reported. The company said its preliminary investigation indicated that the websites of Electrolux Australia, Westinghouse, AEG Australia, Beefeater BBQ and Unilux were affected between Sept. 1 and Dec.",
- "simple_summary": "Payment services restored on 5 affected websites as investigation into potential data theft continues Halis Sunnetci 26 December 2026\u2022Update: 26 December 2026 ISTANBUL Swedish home appliance maker Electrolux Group said Saturday that malicious code designed to steal customers' credit card details affected five of its e-commerce websites in Australia for nearly four months, public broadcaster ABC re",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Credit card skimming attack affects thousands of online shoppers in Australia",
+ "consensus_summary": "Malicious code placed on several e-commerce websites operated by Electrolux in Australia exposed the personal details and credit card information of approximately 18,000 customers over a nearly four-month period. The unauthorized script, which displayed fake payment forms to capture sensitive data, was discovered on Christmas Day and subsequently removed, while related hardware retailer Bunnings also issued customer warnings regarding a separate cyber incident.",
+ "summary_long": "An unauthorized malicious script embedded in several Australian e-commerce websites operated by appliance manufacturer Electrolux Group compromised the personal details and payment information of approximately 18,000 customers. The skimming code, which operated undetected from September 1 through December 25, utilized fake payment forms mimicking official checkout pages for brands including Electrolux, Westinghouse, AEG, Beefeater BBQ, and Unilux to harvest credit card numbers, names, and addresses. Electrolux disabled payment services upon discovery on Christmas Day and later reported that core databases remained uncompromised. Simultaneously, hardware giant Bunnings issued warnings to online shoppers regarding a separate cyber incident that occurred earlier in the month, highlighting broader vulnerabilities in digital retail infrastructure.",
+ "simple_summary": "Hackers placed fake payment forms on several Australian online shopping websites to steal the credit card details and personal information of about 18,000 customers. The malicious code ran for nearly four months before the company found it and fixed the websites on Christmas Day.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Outlets differ on whether 18,000 customers were confirmed affected or if that figure represents a broader estimate of potential exposure."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
- "source_count": 6,
- "outlet_count": 6,
+ "source_count": 7,
+ "outlet_count": 7,
  "lineage_count": 6,
- "news_source_count": 6,
+ "news_source_count": 7,
  "news_lineage_count": 6,
  "analysis_sources": [],
  "item_count": 6,
@@ -36,6 +42,7 @@
   "ABC News Australia",
   "Anadolu Agency",
   "CNA",
+  "Investing.com",
   "The Express Tribune",
   "The Guardian World",
   "The Sydney Morning Herald"
@@ -89,9 +96,9 @@
  "score_history": [
   {
    "at": "2026-12-26T16:13:55+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-26T16:13:55+00:00"

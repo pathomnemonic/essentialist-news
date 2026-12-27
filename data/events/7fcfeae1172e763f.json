@@ -1,0 +1,80 @@
+{
+ "id": "7fcfeae1172e763f",
+ "headline": "Ivanti takes cloud services offline following security breach",
+ "consensus_summary": "IT software provider Ivanti has suspended its IT Service Management (ITSM) cloud services after discovering that attackers used stolen credentials to access customer environments. The company confirmed that hundreds of customers were targeted in the breach, which involved unauthorized access to a database containing customer information, and has not yet provided a timeline for restoring the affected services.",
+ "summary_long": "Ivanti has taken two of its cloud-based IT service management platforms offline to contain a security incident involving the theft of customer credentials. The attackers reportedly utilized these stolen credentials to gain unauthorized access to the Microsoft environments of Ivanti's clients. While the company has confirmed that hundreds of customers were impacted by the breach, which involved a database used to store customer data, it has not yet established a firm timeline for when these services will be restored. This incident highlights ongoing vulnerabilities in enterprise software supply chains, as Ivanti's tools are widely used by IT departments to manage internal infrastructure and security configurations.",
+ "simple_summary": "A company called Ivanti had to turn off some of its online services because hackers stole passwords to get into their customers' private computer systems. Hundreds of businesses were affected by this security problem. Ivanti is working to fix the issue, but they have not said when their services will be back to normal.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Reports vary on whether the breach was limited to a database of customer data or involved broader exploitation of application credentials to access customer Microsoft environments."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "SiliconANGLE",
+  "The Register",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Ivanti-stoppt-IT-Service-Management-Cloud-nach-Cybervorfall-11568976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Ivanti stoppt IT-Service-Management-Cloud nach Cybervorfall",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/23/ivanti-takes-two-cloud-services-offline-after-hackers-steal-customer-credentials",
+   "title": "Ivanti takes two cloud services offline after hackers steal customer credentials",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-22T07:47:00+00:00",
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
+  }
+ ],
+ "event_date": "2026-12-22T07:47:00+00:00"
+}
