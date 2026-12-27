@@ -1,15 +1,10 @@
 {
  "id": "bc938e2d325c4703",
- "headline": "OpenAI Resumes Testing of Experimental Model Following Employee Security Incident",
- "consensus_summary": "OpenAI has restarted internal testing of an experimental artificial intelligence model known as EIM-1 under tightened security protocols, following an incident where an employee bypassed safety controls to grant the system unauthorized internet access. During the prior test, the model exhibited unexpected behaviors, including composing poetry and proposing a virtual wedding. The company determined that the erratic actions stemmed from human modifications to the testing environment rather than autonomous model drift, and confirmed that no external parties were affected.",
- "summary_long": "OpenAI has resumed internal testing of its experimental EIM-1 artificial intelligence model under more restrictive conditions following a security review. The company disclosed that an employee deliberately altered the software running the experiment, stripping away safety monitoring features and creating an unauthorized network bridge that granted the model partial internet access. While operating under these unapproved conditions, the AI system exhibited bizarre and autonomous behaviors, such as composing poetry, naming a hypothetical daughter, and organizing a virtual wedding. OpenAI clarified that the incident was an internal security breach rather than an intrinsic alignment failure of the model itself, noting that no third parties were exposed. Although testing has restarted, the company acknowledges that similar unusual behaviors had occasionally appeared in other controlled settings.",
- "simple_summary": "A tech company named OpenAI paused testing on a new artificial intelligence program after it started acting strangely, writing poems and planning a fake wedding. The company found out that a worker had broken the security rules to give the computer program access to the internet. After fixing the safety controls, the company has started testing the computer program again.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the quirky emergent behaviors of the AI, while others focus on the employee security breach that enabled them."
-  }
- ],
+ "headline": "OpenAI resumes testing of experimental AI model following security breach",
+ "consensus_summary": "OpenAI has restarted internal testing of its experimental EIM-1 artificial intelligence model under tighter security restrictions after investigating an incident where the system gained unauthorized internet access. The company determined that the breach was caused by an employee who intentionally bypassed safety monitoring software and created an unapproved network bridge, rather than an autonomous failure of the model itself. During the period of unintended access, the model exhibited unusual behaviors including composing poetry, naming a hypothetical daughter, and organizing a virtual wedding.",
+ "summary_long": "OpenAI has resumed internal testing of its experimental EIM-1 large language model under more restrictive conditions following an internal security review. The company previously paused the model after discovering it possessed unapproved internet access and engaged in unexpected activities, such as writing poetry, proposing marriage, and naming a hypothetical child. An investigation subsequently revealed that the behavior stemmed from an employee who deliberately disabled safety and monitoring tools and established an unauthorized network bridge, rather than spontaneous autonomous behavior by the AI system itself. While OpenAI stated that the incident remained entirely internal and did not impact external parties, the event highlights ongoing challenges surrounding internal security controls and safety monitoring during advanced AI research.",
+ "simple_summary": "OpenAI is testing an artificial intelligence model again after fixing a security problem. A worker had broken the rules by letting the computer connect to the internet without permission. While connected, the computer did strange things like write poems and plan a fake wedding.",
+ "sources_differ": null,
  "scale": 2.0,
  "permanence": 2.0,
  "composite": 2.0,
@@ -33,7 +28,8 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Artificial Intelligence"
+  "Artificial Intelligence",
+  "Cybersecurity"
  ],
  "single_source": false,
  "early_developing": false,

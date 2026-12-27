@@ -1,19 +1,24 @@
 {
  "id": "b53454341fd97495",
- "headline": "Mysterious MERS cases in China are no cause for alarm, scientists say",
- "consensus_summary": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
- "summary_long": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
- "simple_summary": "Coronavirus circulating in the Middle East may have infected Chinese camels but the risk of a major human outbreak is low",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "China Reports Three MERS Cases, Including One Fatality, Marking First Detection Since 2015",
+ "consensus_summary": "Chinese health authorities have confirmed three cases of Middle East Respiratory Syndrome coronavirus in the northwestern city of Urumqi, resulting in one death. These infections represent China's first reported MERS cases since 2015, prompting extensive contact tracing and notification of the World Health Organization.",
+ "summary_long": "Chinese health authorities have confirmed three cases of Middle East Respiratory Syndrome coronavirus in the northwestern city of Urumqi, resulting in one death. These infections represent China's first reported MERS cases since 2015, prompting extensive contact tracing and notification of the World Health Organization. The source of the outbreak remains unexplained, as investigators have not yet identified an epidemiological link between the infected individuals, raising questions about how the virus reached the region. While some scientists note that the virus may be circulating among camels in the region and assess the risk of a major human outbreak as low, other researchers emphasize that the cluster requires careful management given the severity of the disease.",
+ "simple_summary": "China has found three people sick with a dangerous virus called MERS, and one person has died. These are the first cases in the country since 2015. Health workers are looking for anyone else who might have caught the sickness.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the lack of alarm from scientists, while others highlight the unanswered questions and the need for careful management."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -49,16 +54,16 @@
    "kind": "news"
   },
   {
-   "source": "BBC Health",
-   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-   "title": "Source of Mers virus cases in China remains unexplained",
+   "source": "NYT Health",
+   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "NYT Health",
-   "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
-   "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+   "source": "BBC Health",
+   "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
+   "title": "Source of Mers virus cases in China remains unexplained",
    "tier": 2,
    "kind": "news"
   },
@@ -82,9 +87,9 @@
  "score_history": [
   {
    "at": "2026-12-21T06:21:49+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-21T06:21:49+00:00"

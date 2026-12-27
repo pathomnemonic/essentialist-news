@@ -1,19 +1,19 @@
 {
  "id": "cd82419dc91c3444",
- "headline": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
- "consensus_summary": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone.",
- "summary_long": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone. To be clear, this isn\u2019t an emulator, it\u2019s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations \u2026 Macworld\u2019s Filipe Esposito says that iOS 27 thinks it\u2019s running on an iPhone 14. iDroid is an app that essentially lets you run iOS on Android [running] just like any other app on your phone.",
- "simple_summary": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone.",
+ "headline": "Enthusiast app translates iOS to run natively on Android hardware via AI assistance",
+ "consensus_summary": "Developers have released an application that enables unmodified iOS firmware to run natively on an Android smartphone without emulation, utilizing an AI-assisted translation layer and a custom kernel translation mechanism.",
+ "summary_long": "An enthusiast development project has demonstrated the ability to run Apple's iOS operating system natively on Android hardware, specifically using a Samsung Galaxy S26 via a specialized application called iDroid. Rather than employing traditional CPU emulation or hypervisors, the software translates iOS code to execute directly on the phone's ARM64 architecture using an AI-assisted translation process and a lightweight compatibility kernel. While core functionalities such as the native camera interface operate, significant limitations remain, including the inability to access cloud services like iCloud or the official App Store.",
+ "simple_summary": "Some software developers made an app that lets an Android phone run Apple software without pretending to be a computer emulator. Even though the app translates the code so it runs directly on the phone, users still cannot use Apple's official app store or cloud services.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +27,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +72,9 @@
  "score_history": [
   {
    "at": "2026-12-22T12:44:16+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-22T12:44:16+00:00"

@@ -1,17 +1,17 @@
 {
  "id": "465b6d5ca243890b",
- "headline": "US storms disrupt Christmas travel plans for thousands",
- "consensus_summary": "Storms that forced hundreds of flight cancellations and disrupted holiday travel plans for thousands of travellers in the US continued into the long weekend.",
- "summary_long": "Storms that forced hundreds of flight cancellations and disrupted holiday travel plans for thousands of travellers in the US continued into the long weekend. The east and west coasts continued to be hit with the effects of storms that struck both coasts into the Christmas holiday - stranding travellers and forcing thousands of motorists to navigate around flooded roads even as new storms threatened to disrupt the year's final week. The flight-tracking site FlightAware listed nearly 10,000 delays and more than 700 cancellations in the US today, with nearly 1,000 flights delayed entering or leaving the country, and another 300 international flights cancelled.",
- "simple_summary": "Storms that forced hundreds of flight cancellations and disrupted holiday travel plans for thousands of travellers in the US continued into the long weekend.",
+ "headline": "Severe Winter Storms Disrupt Holiday Travel Across the United States",
+ "consensus_summary": "A combination of a powerful nor'easter on the East Coast and successive Pacific storms in the West caused widespread holiday travel disruptions across the United States, resulting in thousands of flight delays and cancellations, power outages affecting hundreds of thousands of customers, and localized states of emergency.",
+ "summary_long": "A powerful combination of winter weather systems struck both the East and West coasts of the United States during the peak Christmas travel period, grounding flights, closing roadways, and leaving hundreds of thousands of homes and businesses without power. Flight-tracking data recorded thousands of delays and hundreds of cancellations nationwide, while localized flooding, high winds, and heavy snowfall prompted states of emergency in multiple jurisdictions including New Jersey and parts of New York. The storms compounded risks for the millions of Americans journeying across the country for the holidays, leading to treacherous driving conditions and numerous weather-related vehicle incidents.",
+ "simple_summary": "Big winter storms hit the United States during the Christmas holiday. Strong winds, heavy rain, and snow caused thousands of flight cancellations and traffic accidents. Many homes also lost power because of the bad weather.",
  "sources_differ": null,
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
   "Climate & Energy"
  ],
@@ -33,7 +33,7 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
-  "BBC World",
+  "BBC Science",
   "Mint",
   "NPR News",
   "Phys.org",
@@ -49,7 +49,7 @@
    "kind": "news"
   },
   {
-   "source": "BBC World",
+   "source": "BBC Science",
    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
    "title": "US storm continues to disrupt holiday travel",
    "tier": 2,
@@ -90,8 +90,8 @@
   {
    "at": "2026-12-25T10:20:20+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-25T10:20:20+00:00"

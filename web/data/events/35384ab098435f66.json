@@ -1,19 +1,25 @@
 {
  "id": "35384ab098435f66",
- "headline": "Chip crunch expected to worsen in 2027 as Trump warns of \u201clarge-scale trade war\u201d",
- "consensus_summary": "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.",
- "summary_long": "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported. If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls. Two people familiar with the matter told Reuters that Beijing has raised the prospect of tightening rare earth export restrictions if the strict US export controls are implemented without any changes.",
- "simple_summary": "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.",
- "sources_differ": null,
- "scale": 5.0,
+ "headline": "US and China Edge Toward Escalating Trade Restrictions on Semiconductors and Critical Minerals",
+ "consensus_summary": "The United States and China have moved toward heightened trade tensions as lawmakers advance strict semiconductor export controls and Beijing considers retaliatory restrictions on rare earth minerals essential for chip manufacturing.",
+ "summary_long": "The United States and China have moved toward heightened trade tensions as lawmakers advance strict semiconductor export controls, prompting warnings from Beijing of potential global economic disruption. China, which dominates the refined rare earths market, has signaled it could restrict exports of critical materials used in chip fabrication if the US implements the new curbs. Although Donald Trump has warned that the legislation risks triggering a large-scale trade war, analysts note that bipartisan congressional support is strong enough to potentially override a presidential veto. The brewing conflict threatens to deepen global chip shortages and disrupt supply chains across the technology sector.",
+ "simple_summary": "The United States is planning new rules to limit chip exports to China. China might respond by stopping the sale of special minerals that factories need to build computer chips. This disagreement could make it harder to build electronics around the world.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets differ on whether the dispute will culminate in a formal trade war or remain a localized supply chain squeeze."
+  }
+ ],
+ "scale": 7.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 6.2,
  "pre_score": 4.8,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,15 +33,18 @@
  ],
  "translated_from": null,
  "regions": [
-  "Asia"
+  "Asia",
+  "North America"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
   "Ars Technica",
   "BBC",
-  "BBC World",
+  "BBC Technology",
   "FT Companies"
  ],
  "links": [
@@ -47,7 +56,7 @@
    "kind": "news"
   },
   {
-   "source": "BBC World",
+   "source": "BBC Technology",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
    "title": "China warns of global economic chaos over US chip law",
    "tier": 2,
@@ -73,9 +82,9 @@
  "score_history": [
   {
    "at": "2026-12-23T17:22:03+00:00",
-   "scale": 5.0,
+   "scale": 7.5,
    "permanence": 5.0,
-   "composite": 5.0
+   "composite": 6.2
   }
  ],
  "event_date": "2026-12-23T17:22:03+00:00"

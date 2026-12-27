@@ -1,19 +1,25 @@
 {
  "id": "5ac6000a60443153",
- "headline": "SpaceX successfully catches booster after Starship rocket launch",
- "consensus_summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
- "summary_long": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth. It's the first of two rocket stages SpaceX aims to catch and eventually reuse. The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad.",
- "simple_summary": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
- "sources_differ": null,
+ "headline": "SpaceX Completes First Full Recovery of Orbital Launch System Components",
+ "consensus_summary": "SpaceX successfully executed the first complete recovery of both the Super Heavy booster and the Starship upper stage using mechanical launch pad arms in Texas, marking a significant milestone in the development of fully reusable orbital rockets.",
+ "summary_long": "SpaceX successfully launched its Starship vehicle and executed a complete recovery of both the Super Heavy first stage booster and the Starship upper stage using the launch tower's mechanical arms in Texas. This event marks the first time every major component of an orbital launch system has been successfully caught and recovered intact on a single flight. The capability is a central pillar in the company's long-term strategy to dramatically reduce the per-flight cost of space access by eliminating the need to build disposable rockets or perform ocean landings. While the physical capture has been demonstrated, the system's economic and structural impact will depend on the successful refurbishment and relaunch of the recovered hardware.",
+ "simple_summary": "SpaceX caught both parts of its giant rocket using big metal arms on the ground after a space flight. This is the first time anyone has saved all the main pieces of a rocket that went into space so they can be used again.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets framed the milestone strictly around the booster catch, while others emphasized the complete double-catch system."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 6.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine",
+  "AI & Technology"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -77,15 +83,15 @@
   },
   {
    "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
-   "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
+   "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
    "tier": 3,
    "kind": "news"
   },
   {
    "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-landing-holy-grail-of-rocketry-success",
-   "title": "SpaceX achieves 'holy grail of rocketry' with back-to-back Starship landings, the 1st-ever full recovery of an orbital rocket (video)",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-super-heavy-catch-starlink-satellites",
+   "title": "SpaceX launches Starship Flight 16 megarocket, catches giant booster in double landing attempt (video)",
    "tier": 3,
    "kind": "news"
   },
