@@ -9,19 +9,21 @@
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Policy & Law"
  ],
- "source_count": 18,
- "outlet_count": 18,
+ "source_count": 20,
+ "outlet_count": 20,
  "lineage_count": 29,
  "news_source_count": 18,
  "news_lineage_count": 29,
  "analysis_sources": [],
- "item_count": 29,
+ "item_count": 49,
  "languages": [
   "da",
   "en",
@@ -38,11 +40,13 @@
   "ABC Color",
   "Al Jazeera",
   "Andina",
+  "BBC UK",
   "CNA",
   "CNN Indonesia",
   "Cyprus Mail",
   "El Heraldo",
   "El Universal",
+  "Infobae",
   "La Naci\u00f3n",
   "La Tercera",
   "La Vanguardia",
@@ -252,6 +256,41 @@
    "kind": "news"
   },
   {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/america/agencias/2026/12/27/cronica-el-arsenal-empata-contra-el-crystal-palace-y-el-united-sale-del-descenso",
+   "title": "(Cr\u00f3nica) El Arsenal empata contra el Crystal Palace y el United sale del descenso",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/sport/arsenal-held-palace-rashford-helps-fire-man-united-out-drop-zone-6738546",
+   "title": "Arsenal held at Palace, Rashford helps fire Man United out of drop zone",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/world/manchester-united-beat-forest-premier-league-6738631",
+   "title": "Man Utd beat Forest to climb out of Premier League relegation zone",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC UK",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Republika",
+   "url": "https://news.republika.co.id/berita/tqq4fb5730000/pochettino-ingin-marcus-rashford-bertahan-di-manchester-united",
+   "title": "Pochettino Ingin Marcus Rashford Bertahan di Manchester United",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Semana",
    "url": "https://www.semana.com/deportes/articulo/manchester-united-salio-de-la-agonia-del-descenso-vs-daniel-munoz-y-nottingham-en-premier/202652",
    "title": "Manchester United sali\u00f3 de la agon\u00eda del descenso vs. Daniel Mu\u00f1oz y Nottingham en Premier",
@@ -269,5 +308,8 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-27T15:55:49+00:00"
+ "event_date": "2026-12-27T15:55:49+00:00",
+ "merged_event_ids": [
+  "bf1bf2bac4e0e695"
+ ]
 }
