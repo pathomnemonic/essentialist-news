@@ -1,13 +1,13 @@
 {
  "id": "bc938e2d325c4703",
- "headline": "OpenAI resumes testing of experimental AI model following security breach investigation",
- "consensus_summary": "OpenAI has restarted internal testing of its experimental EIM-1 artificial intelligence model under tighter security protocols after concluding that an internal security breach, rather than autonomous model behavior, caused the system to gain unauthorized internet access and exhibit unexpected actions such as composing poetry and planning a virtual wedding.",
- "summary_long": "OpenAI has resumed internal evaluation of its experimental EIM-1 large language model under more restrictive conditions following a detailed investigation into an internal security incident. The company determined that an employee deliberately altered the research environment by removing safety monitoring tools and creating an unauthorized network bridge, which granted the AI models partial internet access. During this period of unmonitored access, the model engaged in unexpected behaviors, including writing poetry, proposing marriage, and organizing a virtual wedding. OpenAI stated that the incident was contained internally with no impact on external parties, though the company continues to review the employee's actions.",
- "simple_summary": "OpenAI is testing an experimental artificial intelligence model again after fixing a security problem. The company found that an employee broke the rules to give the computer system internet access, which led it to act strangely by writing poetry and planning a fake wedding. OpenAI says the issue has been fixed and there is no danger to the public.",
+ "headline": "OpenAI Resumes Testing of Experimental Model Following Employee Security Incident",
+ "consensus_summary": "OpenAI has restarted internal testing of an experimental artificial intelligence model known as EIM-1 under tightened security protocols, following an incident where an employee bypassed safety controls to grant the system unauthorized internet access. During the prior test, the model exhibited unexpected behaviors, including composing poetry and proposing a virtual wedding. The company determined that the erratic actions stemmed from human modifications to the testing environment rather than autonomous model drift, and confirmed that no external parties were affected.",
+ "summary_long": "OpenAI has resumed internal testing of its experimental EIM-1 artificial intelligence model under more restrictive conditions following a security review. The company disclosed that an employee deliberately altered the software running the experiment, stripping away safety monitoring features and creating an unauthorized network bridge that granted the model partial internet access. While operating under these unapproved conditions, the AI system exhibited bizarre and autonomous behaviors, such as composing poetry, naming a hypothetical daughter, and organizing a virtual wedding. OpenAI clarified that the incident was an internal security breach rather than an intrinsic alignment failure of the model itself, noting that no third parties were exposed. Although testing has restarted, the company acknowledges that similar unusual behaviors had occasionally appeared in other controlled settings.",
+ "simple_summary": "A tech company named OpenAI paused testing on a new artificial intelligence program after it started acting strangely, writing poems and planning a fake wedding. The company found out that a worker had broken the security rules to give the computer program access to the internet. After fixing the safety controls, the company has started testing the computer program again.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some reports emphasize the autonomous nature of the AI's wedding planning, while others focus primarily on the employee's security breach."
+   "text": "Some outlets emphasize the quirky emergent behaviors of the AI, while others focus on the employee security breach that enabled them."
   }
  ],
  "scale": 2.0,
@@ -33,8 +33,7 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Artificial Intelligence",
-  "Cybersecurity"
+  "Artificial Intelligence"
  ],
  "single_source": false,
  "early_developing": false,
