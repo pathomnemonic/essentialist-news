@@ -10,24 +10,26 @@
    "text": "Some outlets emphasize the political motivations and Netanyahu's rhetoric regarding the coalition, while others focus primarily on the physical violence and property destruction during the riots."
   }
  ],
- "scale": 5.0,
+ "scale": 3.5,
  "permanence": 2.0,
- "composite": 3.5,
+ "composite": 2.8,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 15,
- "outlet_count": 15,
+ "source_count": 20,
+ "outlet_count": 20,
  "lineage_count": 18,
  "news_source_count": 15,
  "news_lineage_count": 18,
  "analysis_sources": [],
- "item_count": 18,
+ "item_count": 23,
  "languages": [
   "en"
  ],
@@ -41,12 +43,17 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "ABC Color",
   "BBC World",
   "CBC Top Stories",
   "Cyprus Mail",
   "Deutsche Welle",
+  "Deutsche Welle (Espa\u00f1ol)",
+  "El Comercio (Per\u00fa)",
+  "El Pa\u00eds",
   "France 24",
   "Haaretz",
+  "La Tercera",
   "Malay Mail",
   "NYT World",
   "RT\u00c9 News",
@@ -178,6 +185,41 @@
    "kind": "news"
   },
   {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/internacional/2026-12-26/netanyahu-llama-a-luchar-hasta-que-caiga-el-gobierno-en-una-protesta-que-acaba-con-disturbios-y-una-autopista-cortada-en-tel-aviv.html",
+   "title": "Netanyahu llama a luchar \u201chasta que caiga el Gobierno\u201d en una protesta que acaba con disturbios y una autopista cortada en Tel Aviv",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/israel-nueva-jornada-de-protestas-contra-el-gobierno-de-eisenkot-deja-31-policias-heridos-en-tel-aviv",
+   "title": "Israel: nueva jornada de protestas contra el gobierno de Eisenkot deja 31 polic\u00edas heridos en Tel Aviv",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/protestas-en-israel-terminan-en-choques-y-con-31-polic\u00edas-heridos/a-80299515?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Protestas en Israel terminan en choques y con 31 polic\u00edas heridos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/27/israel-habla-de-31-policias-heridos-y-100-detenidos-en-protestas-pro-netanyahu-en-tel-aviv",
+   "title": "Israel habla de 31 polic\u00edas heridos y 100 detenidos en protestas pro-Netanyahu en Tel Aviv",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/oriente-medio/israel-disturbios-tras-protesta-en-tel-aviv-contra-el-gobierno-dejan-100-detenidos-y-31-policias-heridos-gadi-eisenkot-benjamin-netanyahu-ultimas-noticia",
+   "title": "Israel: disturbios tras protesta en Tel Aviv contra el gobierno dejan 100 detenidos y 31 polic\u00edas heridos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "jowhar.com",
    "url": "https://jowhar.com/pro-netanyahu-demonstrators-clash-with-israeli-police-amid-escalating-tensions",
    "title": "Pro - Netanyahu demonstrators clash with Israeli police amid escalating tensions - Jowhar News Leader",
@@ -195,5 +237,8 @@
    "composite": 3.5
   }
  ],
- "event_date": "2026-12-26T16:01:54+00:00"
+ "event_date": "2026-12-26T16:01:54+00:00",
+ "merged_event_ids": [
+  "4ca205f30c9b3774"
+ ]
 }

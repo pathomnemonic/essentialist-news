@@ -1,36 +1,27 @@
 {
  "id": "dbcae68b87d0b25a",
- "headline": "US Congress passes legislation tightening export controls on advanced AI chips to China",
- "consensus_summary": "The U.S. Congress has passed bipartisan legislation to restrict exports of advanced artificial intelligence chips and semiconductor manufacturing equipment to China. The legislative package, which combines several measures including the AI OVERWATCH Act and the Export Controls Modernization Act, aims to close enforcement gaps and increase congressional oversight of licensing decisions following scrutiny of chip diversions.",
- "summary_long": "The U.S. Congress has unanimously passed a sweeping legislative package designed to tighten restrictions on the export of advanced artificial intelligence semiconductors and manufacturing equipment to China. The measures, which now head to President Donald Trump's desk, include provisions from the AI OVERWATCH Act, the Chip Security Act, and the MATCH Act. The bill bars licenses for the most sophisticated processors, such as Nvidia's Blackwell-class chips, for buyers in China and other covered nations, while requiring the Commerce Department to notify congressional committees and verify the end-use location of less advanced hardware. Lawmakers advanced the package following bipartisan concern over how restricted chips had previously reached Chinese entities, prompting scrutiny of both industry practices and enforcement mechanisms. The legislation also directs the U.S. to better align its controls with allied nations like the Netherlands and Japan, potentially impacting major international equipment suppliers.",
- "simple_summary": "The United States Congress passed a new law to make it harder for China to buy advanced computer chips used for artificial intelligence. The law also gives lawmakers more power to track where these sensitive technologies end up.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some financial outlets emphasize immediate market reactions and trade tensions with Beijing, while general news sources focus on the legislative mechanics and bipartisan consensus."
-  }
- ],
- "scale": 7.5,
+ "headline": "US Senate passes bill to tighten AI chip exports to China",
+ "consensus_summary": "Editor's note: this story was translated from the original VOA Mandarin article.",
+ "summary_long": "Editor's note: this story was translated from the original VOA Mandarin article. The U.S. Senate passed bipartisan legislation early Sunday that would tighten restrictions on exports of advanced artificial intelligence chips and chipmaking equipment to China.",
+ "simple_summary": "Editor's note: this story was translated from the original VOA Mandarin article.",
+ "sources_differ": null,
+ "scale": 5.0,
  "permanence": 5.0,
- "composite": 6.2,
+ "composite": 5.0,
  "pre_score": 5.9,
- "score_flags": [
-  "intent_cap",
-  "median_of_2_judgments"
- ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology",
-  "Policy & Law"
+  "Climate & Energy"
  ],
- "source_count": 11,
- "outlet_count": 11,
+ "source_count": 7,
+ "outlet_count": 7,
  "lineage_count": 9,
  "news_source_count": 7,
  "news_lineage_count": 9,
  "analysis_sources": [],
- "item_count": 14,
+ "item_count": 9,
  "languages": [
   "en"
  ],
@@ -38,25 +29,16 @@
  "regions": [
   "Asia"
  ],
- "subtopics": [
-  "Artificial Intelligence",
-  "Chips",
-  "Legislation",
-  "Regulation"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
   "Axios",
-  "BBC Business",
-  "BBC Technology",
   "FT Global Economy",
   "Politico Congress",
   "Reuters",
-  "Roll Call",
   "The Guardian Business",
   "Voice of America",
-  "Wired",
   "Yahoo Finance"
  ],
  "links": [
@@ -103,34 +85,6 @@
    "kind": "news"
   },
   {
-   "source": "BBC Technology",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "BBC Business",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "title": "China and EU criticise US move to restrict AI chip exports",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Wired",
-   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "FT Global Economy",
-   "url": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
-   "title": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
    "title": "US Senate passes export-control legislation amid Nvidia concerns",
@@ -150,13 +104,6 @@
    "title": "US House approves broad chips export-control legislation, sends bill to Trump",
    "tier": 3,
    "kind": "news"
-  },
-  {
-   "source": "Roll Call",
-   "url": "https://rollcall.com/2026/12/21/this-week-house-seeks-to-wrap-up-its-year-with-curbs-on-chip-exports-to-china",
-   "title": "This week: House seeks to wrap up its year with curbs on chip exports to China",
-   "tier": 3,
-   "kind": "news"
   }
  ],
  "primary_link": "https://www.voanews.com/a/us-senate-passes-bill-to-tighten-ai-chip-exports-to-china-20261221/8238446.html",
@@ -164,13 +111,10 @@
  "score_history": [
   {
    "at": "2026-12-21T00:19:42+00:00",
-   "scale": 7.5,
-   "permanence": 3.0,
-   "composite": 5.2
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
- "event_date": "2026-12-21T00:19:42+00:00",
- "merged_event_ids": [
-  "514f97a4d930b4d1"
- ]
+ "event_date": "2026-12-21T00:19:42+00:00"
 }
