@@ -1,20 +1,22 @@
 {
  "id": "75f222da60ef59d9",
- "headline": "Dutch Court Bans Meta Smart Glasses Over Privacy Violations",
- "consensus_summary": "A Dutch court has banned the sale of Meta smart glasses in the Netherlands due to public privacy risks, citing features that record individuals without allowing them to opt out. The ruling accompanies broader public backlash and polling showing widespread discomfort with camera-equipped wearables across Europe.",
- "summary_long": "A Dutch court has banned the sale of Meta smart glasses within the Netherlands, ruling that the internet-connected wearables pose unacceptable public privacy risks because they record individuals without providing a clear way to opt out. This judicial action coincides with mounting public resistance and new polling data indicating that only a minority of the public feels comfortable with camera-equipped spectacles being used in everyday public spaces. The ban targets Meta's market dominance just as competing products, such as Google and Samsung's newly released Intelligent Eyewear platform, enter the market with stricter privacy controls. Legal experts note that regulatory friction and judicial interventions could reshape the commercial viability of camera and AI-integrated wearables across Europe.",
- "simple_summary": "A court in the Netherlands has banned the sale of Meta smart glasses because they record people without their permission. Many people are worried that these camera glasses violate their privacy. Other countries might also take action against the devices.",
+ "headline": "Dutch court bans Meta smart glasses sales amid mounting privacy backlash",
+ "consensus_summary": "A Dutch court has banned the sale of Meta smart glasses due to public privacy risks, aligning with widespread consumer discomfort and regulatory scrutiny across Europe regarding camera-equipped wearable technology.",
+ "summary_long": "A Dutch court has banned the sale of Meta smart glasses, citing severe public privacy risks and the lack of opt-out mechanisms for individuals captured on camera. The ruling coincides with broad consumer reluctance and emerging legislative pushes in Europe against continuous, ambient recording by wearable devices. While manufacturers like Meta and Google roll out increasingly capable AI agents integrated into eyewear, critics argue that the combination of cameras, passive listening, and automated data collection presents unprecedented surveillance challenges that existing privacy frameworks struggle to address.",
+ "simple_summary": "A court in the Netherlands has banned the sale of Meta smart glasses because people are worried about privacy. Many people do not want to be recorded or watched by strangers wearing smart glasses in public.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize consumer polling data on social discomfort, while others focus strictly on the Dutch court ruling and legal bans."
+   "text": "Some outlets emphasize consumer discomfort and poll results, while others focus on formal legal bans and regulatory actions."
   }
  ],
- "scale": 2.0,
+ "scale": 5.0,
  "permanence": 5.0,
- "composite": 3.5,
+ "composite": 5.0,
  "pre_score": 5.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -121,9 +123,15 @@
  "score_history": [
   {
    "at": "2026-12-23T10:00:00+00:00",
-   "scale": 2.0,
+   "scale": 5.0,
    "permanence": 5.0,
-   "composite": 3.5
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-27T21:43:44.298283+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-23T10:00:00+00:00"

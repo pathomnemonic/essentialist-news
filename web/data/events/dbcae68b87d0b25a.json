@@ -1,25 +1,23 @@
 {
  "id": "dbcae68b87d0b25a",
- "headline": "US Congress passes legislation tightening export controls on advanced AI chips and equipment to China",
- "consensus_summary": "Both chambers of the US Congress have passed bipartisan legislation to restrict exports of advanced artificial intelligence chips and semiconductor manufacturing equipment to China. The package, which includes provisions from the Export Controls Modernization Act, AI OVERWATCH Act, Chip Security Act, and MATCH Act, heads to President Trump's desk following unanimous approval. The measures mandate stricter licensing requirements, enhanced tracking of exported hardware, and alignment of export rules with allied supplier nations such as Japan and the Netherlands.",
- "summary_long": "The United States Congress has enacted a comprehensive legislative package designed to restrict China's access to advanced artificial intelligence semiconductors and manufacturing technology. Following unanimous votes in both the Senate and the House of Representatives, the measures now await President Donald Trump's signature. The legislation responds to bipartisan concerns over regulatory enforcement and the potential diversion of sensitive technology, catalyzed by recent congressional hearings involving industry and administration officials. Key components of the package bar export licenses for cutting-edge processors like Nvidia's Blackwell-class chips to specified destinations, introduce mandatory congressional review periods for certain license applications, and direct the Commerce Department to implement location verification standards. Additionally, the framework directs the alignment of U.S. export controls with allied nations including Japan and the Netherlands, while increasing civil penalties for violations and assessing foreign efforts to replicate proprietary U.S. AI models.",
- "simple_summary": "The United States Congress has passed new laws to stop advanced computer chips used for artificial intelligence from being sold to China. The rules also require better tracking of shipped technology and stricter reviews for companies exporting chipmaking equipment.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the immediate market reaction and trade tensions with Beijing, while others focus on bipartisan congressional efforts to close enforcement loopholes."
-  }
- ],
+ "headline": "US Congress passes legislation tightening export controls on advanced AI chips to China",
+ "consensus_summary": "The U.S. Congress has passed bipartisan legislation to tighten restrictions on the export of advanced artificial intelligence chips and semiconductor manufacturing equipment to China. The legislative package, which combines measures from several previously proposed bills including the AI OVERWATCH Act and the Chip Security Act, received unanimous approval in both the Senate and the House of Representatives, sending it to President Donald Trump's desk. The rules mandate stricter licensing requirements, increase congressional visibility into the Commerce Department's export decisions, and establish verification mechanisms to prevent advanced hardware from being diverted to unauthorized buyers or foreign military organizations.",
+ "summary_long": "The U.S. Congress has passed a bipartisan legislative package designed to restrict China's access to advanced artificial intelligence semiconductors and manufacturing tools. Approved unanimously by both the Senate and the House of Representatives following intense scrutiny over how high-end processors reached Chinese entities despite existing rules, the bill moves next to President Donald Trump. The legislation incorporates provisions from several distinct proposals, including the AI OVERWATCH Act and the Chip Security Act, effectively barring the export of cutting-edge processors like Nvidia's Blackwell-class chips to China and tightening oversight on older models such as the H200. Furthermore, the package mandates that the Commerce Department notify congressional committees ahead of certain license approvals, establishes standards to physically verify the location of exported hardware, and directs the government to align its export restrictions with allied suppliers in the Netherlands and Japan. Lawmakers pursued the stand-alone measure after broader defense legislation stalled, reflecting deepening bipartisan consensus on restricting technology transfers to strategic competitors.",
+ "simple_summary": "The United States Congress voted to pass new rules that make it much harder to sell advanced computer chips and technology to China. Lawmakers from both major political parties agreed on the plan to stop powerful processors from being used by foreign militaries. The bill now goes to the president to be signed into law.",
+ "sources_differ": null,
  "scale": 7.5,
- "permanence": 7.5,
- "composite": 7.5,
+ "permanence": 3.0,
+ "composite": 5.2,
  "pre_score": 5.9,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap",
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology",
-  "Policy & Law"
+  "Geopolitics",
+  "AI & Technology"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -33,13 +31,11 @@
  ],
  "translated_from": null,
  "regions": [
-  "Asia",
-  "Europe"
+  "Asia"
  ],
  "subtopics": [
   "Artificial Intelligence",
-  "Chips",
-  "Legislation"
+  "Chips"
  ],
  "single_source": false,
  "early_developing": false,
@@ -123,8 +119,14 @@
   {
    "at": "2026-12-21T00:19:42+00:00",
    "scale": 7.5,
-   "permanence": 7.5,
-   "composite": 7.5
+   "permanence": 3.0,
+   "composite": 5.2
+  },
+  {
+   "at": "2026-12-27T21:43:44.298283+00:00",
+   "scale": 7.5,
+   "permanence": 3.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-21T00:19:42+00:00"

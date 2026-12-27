@@ -1,20 +1,22 @@
 {
  "id": "5ac6000a60443153",
- "headline": "SpaceX Completes First Full Recovery of Orbital Launch System Components",
- "consensus_summary": "SpaceX successfully executed the first complete recovery of both the Super Heavy booster and the Starship upper stage using mechanical launch pad arms in Texas, marking a significant milestone in the development of fully reusable orbital rockets.",
- "summary_long": "SpaceX successfully launched its Starship vehicle and executed a complete recovery of both the Super Heavy first stage booster and the Starship upper stage using the launch tower's mechanical arms in Texas. This event marks the first time every major component of an orbital launch system has been successfully caught and recovered intact on a single flight. The capability is a central pillar in the company's long-term strategy to dramatically reduce the per-flight cost of space access by eliminating the need to build disposable rockets or perform ocean landings. While the physical capture has been demonstrated, the system's economic and structural impact will depend on the successful refurbishment and relaunch of the recovered hardware.",
- "simple_summary": "SpaceX caught both parts of its giant rocket using big metal arms on the ground after a space flight. This is the first time anyone has saved all the main pieces of a rocket that went into space so they can be used again.",
+ "headline": "SpaceX successfully completes first full recovery of an orbital launch system",
+ "consensus_summary": "SpaceX achieved the first complete recovery of both stages of an orbital rocket system, successfully catching both the Super Heavy booster and the Starship upper stage using mechanical launch tower arms in Texas.",
+ "summary_long": "SpaceX has successfully executed a full return and mechanical capture of both the Super Heavy booster and the Starship upper stage following an orbital test flight from its Texas launch site. This marks the first time in aerospace history that all major elements of a heavy-lift orbital launch vehicle have been successfully recovered intact using structural launch pad infrastructure. The milestone represents a major step forward in the company's long-term objective to achieve rapid, full reusability for its heavy-lift vehicle architecture, potentially reducing the marginal cost of orbital access. While the flight successfully demonstrated the capture mechanism's capability, future progress will depend on inspecting the recovered hardware and successfully relaunching the same vehicles.",
+ "simple_summary": "SpaceX caught both parts of its giant rocket using big mechanical arms in Texas. This is the first time anyone has safely brought back all the main parts of a big rocket after going into space. The company wants to use these parts again to make space travel cheaper.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets framed the milestone strictly around the booster catch, while others emphasized the complete double-catch system."
+   "text": "Some outlets emphasize the breakthrough as a milestone in reusable economics, while others focus on the technical mechanics of the launch pad catch."
   }
  ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -136,6 +138,12 @@
  "score_history": [
   {
    "at": "2026-12-21T21:48:39+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-27T21:43:44.298283+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
