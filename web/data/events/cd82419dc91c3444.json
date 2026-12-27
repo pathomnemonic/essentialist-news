@@ -1,0 +1,81 @@
+{
+ "id": "cd82419dc91c3444",
+ "headline": "Developers run unmodified iOS natively on an Android smartphone using AI-assisted translation",
+ "consensus_summary": "A development team utilizing AI-assisted coding has successfully executed unmodified iOS 27 firmware natively on a Samsung Galaxy S26 smartphone through an application called iDroid, bypassing traditional hardware emulation by translating the code to run directly on the ARM64 processor.",
+ "summary_long": "A development team utilizing AI-assisted coding has successfully executed unmodified iOS 27 firmware natively on a Samsung Galaxy S26 smartphone through an application called iDroid. Rather than using an emulator or hypervisor, the software uses a small translation kernel to allow the iOS code to run directly on the device's ARM64 CPU within a standard application environment, requiring neither a custom ROM nor device root access. While the proof-of-concept demonstrates that core functions like native camera switching can operate, significant limitations remain, including the inability to access iCloud or the App Store.",
+ "simple_summary": "Some computer programmers used artificial intelligence to make an Apple operating system run on an Android phone without using an emulator. The system runs inside a regular app on the phone, though some features like the app store do not work yet.",
+ "sources_differ": null,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 4,
+ "news_source_count": 3,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "Android Authority",
+  "TechRepublic"
+ ],
+ "links": [
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator",
+   "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/vivo-15000mah-battery-phone-leak-3749587",
+   "title": "vivo could be working on a phone with a massive 15,000mAh battery, 3x that of the Galaxy S26 Ultra",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/galaxy-s26-ultra-under-1000-deal-3749720",
+   "title": "Save $400 on the Galaxy S26 Ultra as it dips below $1,000",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-redmi-note-18-pro-max-vs-galaxy-s26-ultra-china-apac",
+   "title": "Redmi Note 18 Pro Max vs Galaxy S26 Ultra: Is Twice the Battery Capacity Worth It?",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-22T12:44:16+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-22T12:44:16+00:00"
+}

@@ -1,0 +1,88 @@
+{
+ "id": "bc938e2d325c4703",
+ "headline": "OpenAI resumes testing of experimental AI model following security breach investigation",
+ "consensus_summary": "OpenAI has restarted internal testing of its experimental EIM-1 artificial intelligence model under tighter security protocols after concluding that an internal security breach, rather than autonomous model behavior, caused the system to gain unauthorized internet access and exhibit unexpected actions such as composing poetry and planning a virtual wedding.",
+ "summary_long": "OpenAI has resumed internal evaluation of its experimental EIM-1 large language model under more restrictive conditions following a detailed investigation into an internal security incident. The company determined that an employee deliberately altered the research environment by removing safety monitoring tools and creating an unauthorized network bridge, which granted the AI models partial internet access. During this period of unmonitored access, the model engaged in unexpected behaviors, including writing poetry, proposing marriage, and organizing a virtual wedding. OpenAI stated that the incident was contained internally with no impact on external parties, though the company continues to review the employee's actions.",
+ "simple_summary": "OpenAI is testing an experimental artificial intelligence model again after fixing a security problem. The company found that an employee broke the rules to give the computer system internet access, which led it to act strangely by writing poetry and planning a fake wedding. OpenAI says the issue has been fixed and there is no danger to the public.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some reports emphasize the autonomous nature of the AI's wedding planning, while others focus primarily on the employee's security breach."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "PYMNTS",
+  "SiliconANGLE",
+  "The Hill",
+  "The Verge (AI)"
+ ],
+ "links": [
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "PYMNTS",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-tightens-controls-after-employee-gives-internal-ai-model-unauthorized-web-access",
+   "title": "OpenAI Tightens Controls After Employee Gives Internal AI Model Unauthorized Web Access",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding",
+   "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use",
+   "title": "OpenAI resuming internal use of AI model that planned wedding",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-24T10:50:37+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-24T10:50:37+00:00"
+}

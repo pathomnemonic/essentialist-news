@@ -1,19 +1,25 @@
 {
  "id": "19548b1b1d53dbc9",
- "headline": "Economic Analysts Outline Key Risks to Global Growth Heading Into 2027",
- "consensus_summary": "Global economic outlooks for 2027 highlight major potential risks to international economic stability following a tumultuous 2026. Financial analysts and international institutions point to a possible valuation correction in the artificial intelligence sector, ongoing volatility in energy markets linked to geopolitical conflicts, political uncertainty surrounding European elections, extreme weather disruptions driven by El Ni\u00f1o, and potential cyberattacks targeting financial infrastructure as primary threats to global growth over the coming year.",
- "summary_long": "Forecasters reviewing the global economic landscape for 2027 have identified five primary systemic risks that could disrupt international financial stability. Despite resilience in 2026 driven largely by tech sector investment, analysts warn that high valuations in artificial intelligence companies may face a sustained market correction. Other major concerns include energy supply disruptions caused by conflict in the Middle East, political and fiscal friction tied to upcoming national elections in Europe, severe weather patterns impacting global crop yields, and increasing cyber threats to critical financial infrastructure. While some financial institutions predict lower oil prices as alternative supply routes open, international energy groups warn that persistent conflict could re-ignify inflationary pressures.",
- "simple_summary": "Financial experts have listed the biggest potential threats to the world economy for the upcoming year. These risks include falling stock prices for tech companies, high energy costs caused by wars, bad weather harming farm harvests, and cyberattacks on banks.",
- "sources_differ": null,
- "scale": 3.0,
- "permanence": 2.0,
- "composite": 2.5,
+ "headline": "Global economic outlook for 2027 faces risks from AI, energy, and climate",
+ "consensus_summary": "Analysts and international organizations have identified five primary threats to the global economy in 2027: a potential correction in the AI-driven stock market, persistent energy price volatility linked to the conflict in Iran, political instability in France, climate-driven food inflation, and the rising risk of systemic financial cyber-attacks.",
+ "summary_long": "The global economy enters 2027 following a year of resilience, yet faces significant headwinds that could destabilize growth. The AI investment boom, which buoyed markets in 2026, is showing signs of cooling, with analysts debating whether a market correction will dampen consumer spending and trade. Simultaneously, the ongoing conflict in Iran continues to pressure energy markets, though some projections suggest increased supply could eventually lower prices. Political uncertainty in France, driven by upcoming presidential elections, poses a risk to eurozone fiscal stability, while the El Ni\u00f1o weather pattern threatens to exacerbate global food inflation. Finally, the integration of AI into cyber-criminal activities has raised concerns among central banks regarding the potential for systemic financial disruptions. While some institutions remain optimistic about continued growth, the convergence of these geopolitical, environmental, and technological factors creates a complex outlook for the coming year.",
+ "simple_summary": "The world economy is facing several big challenges in 2027. These include a possible drop in the value of technology companies, high energy costs from war, and bad weather hurting food supplies. Experts are also worried that hackers using new AI tools could cause problems for banks and financial systems.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Sources disagree on the future of oil prices, with Goldman Sachs predicting a decline while the International Energy Agency warns of continued upward pressure."
+  }
+ ],
+ "scale": 6.5,
+ "permanence": 4.0,
+ "composite": 5.2,
  "pre_score": 4.2,
  "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Macroeconomics"
+  "Macroeconomics",
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -26,8 +32,13 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Europe",
+  "Middle East"
+ ],
+ "subtopics": [
+  "Inflation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -63,9 +74,9 @@
  "score_history": [
   {
    "at": "2026-12-26T08:00:00+00:00",
-   "scale": 3.0,
-   "permanence": 2.0,
-   "composite": 2.5
+   "scale": 6.5,
+   "permanence": 4.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-26T08:00:00+00:00"
