@@ -1,13 +1,13 @@
 {
  "id": "0a9c93d277d57ae1",
- "headline": "Open-source tools enable macOS on ARM-based Raspberry Pi hardware",
- "consensus_summary": "Developers have released open-source software, specifically Project Malum and Pectin, that allows the macOS operating system to run natively on Raspberry Pi 5 hardware. By utilizing kernelcache translation and custom graphics drivers, these tools bypass traditional hardware restrictions to enable Apple's desktop environment on ARM-based single-board computers.",
- "summary_long": "New open-source projects, Project Malum and Pectin, have successfully enabled the native execution of macOS on Raspberry Pi 5 hardware. This development relies on kernelcache translation and custom Metal graphics drivers to bridge the gap between Apple's proprietary operating system and the Raspberry Pi's ARM architecture. While this demonstrates significant progress in cross-platform compatibility and hardware emulation, it remains a niche technical achievement rather than a mainstream computing shift. Separately, educational resources focusing on RISC-V assembly programming for the Raspberry Pi Pico 2 have been released, highlighting the ongoing interest in low-level hardware interaction and the versatility of the Raspberry Pi ecosystem.",
- "simple_summary": "Programmers have created tools that let Apple's computer software run on a small, inexpensive Raspberry Pi computer. This shows how flexible these tiny computers can be when using special software to translate instructions. It is a clever technical project that allows people to experiment with different operating systems on affordable hardware.",
+ "headline": "Open-source tools enable macOS to run on ARM hardware including the Raspberry Pi 5",
+ "consensus_summary": "Developers have released open-source utilities that allow Apple's desktop operating system to run natively on ARM-based hardware platforms such as the Raspberry Pi 5. Separately, technical publications have highlighted educational resources focused on low-level programming for emerging microcontroller architectures.",
+ "summary_long": "Recent technical releases demonstrate that Apple's desktop operating system can be executed on non-Apple ARM hardware platforms, specifically the Raspberry Pi 5 and related devices, utilizing translation layers and custom graphics drivers. In parallel, educational materials have been published to help developers program microcontroller hardware directly using reduced instruction set computer architectures. These developments reflect ongoing efforts by independent developers to bridge proprietary software environments with accessible hardware platforms, though such work remains experimental and tangential to mainstream computing ecosystems.",
+ "simple_summary": "Programmers have made Apple's computer system work on small computers like the Raspberry Pi. This lets people experiment with software on different hardware than it was built for. It is a neat technical trick done by hobbyists and developers.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "EE News focuses on the educational value of RISC-V assembly, while Tom's Hardware and Golem emphasize the technical novelty of running macOS on ARM hardware."
+   "text": "Some outlets focus on hobbyist virtualization of desktop operating systems, while others highlight low-level microcontroller education."
   }
  ],
  "scale": 2.0,
