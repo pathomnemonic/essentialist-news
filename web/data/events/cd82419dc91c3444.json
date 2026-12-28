@@ -1,19 +1,19 @@
 {
  "id": "cd82419dc91c3444",
- "headline": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
- "consensus_summary": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone.",
- "summary_long": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone. To be clear, this isn\u2019t an emulator, it\u2019s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations \u2026 Macworld\u2019s Filipe Esposito says that iOS 27 thinks it\u2019s running on an iPhone 14. iDroid is an app that essentially lets you run iOS on Android [running] just like any other app on your phone.",
- "simple_summary": "AI-assisted coding work is producing some impressive and sometimes surprising results \u2013 among them, managing to get iOS 27 running on an Android phone.",
+ "headline": "Enthusiast app translates iOS code to run natively on Android hardware using AI assistance",
+ "consensus_summary": "Developers utilizing AI-assisted coding have created an application called iDroid that translates iOS firmware to run natively on Android devices such as the Samsung Galaxy S26. Rather than using an emulator or hypervisor, the software employs a custom kernel component to execute unmodified iOS code on the device's ARM64 processor, though functionality remains restricted without access to Apple services like iCloud and the App Store.",
+ "summary_long": "Developers utilizing AI-assisted coding have created an application called iDroid that translates iOS firmware to run natively on Android devices such as the Samsung Galaxy S26. Rather than using an emulator or hypervisor, the software employs a custom kernel component to execute unmodified iOS code on the device's ARM64 processor, allowing the operating system to function inside an ordinary app without requiring device rooting or custom ROM installation. While core features such as the native camera interface operate, significant limitations persist, including the inability to access Apple services like iCloud or the App Store. This technical achievement highlights the expanding capabilities of AI tools in reverse engineering and cross-platform code translation.",
+ "simple_summary": "Some software developers used artificial intelligence to make an app that lets Android phones run Apple's operating system. The app translates the code so it works directly on the phone without needing special tools. However, users still cannot use Apple's app store or cloud services.",
  "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +27,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +72,9 @@
  "score_history": [
   {
    "at": "2026-12-22T12:44:16+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-22T12:44:16+00:00"

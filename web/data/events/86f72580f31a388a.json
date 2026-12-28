@@ -1,21 +1,25 @@
 {
  "id": "86f72580f31a388a",
- "headline": "CDC Releases Plan to Regain U.S. Measles Elimination Status",
- "consensus_summary": "Learn about CDC's plan to regain measles elimination in the U.S.",
- "summary_long": "Learn about CDC's plan to regain measles elimination in the U.S.",
- "simple_summary": "Learn about CDC's plan to regain measles elimination in the U.S.",
- "sources_differ": null,
+ "headline": "CDC Unveils Multi-Year Strategy to Restore U.S. Measles Elimination Status",
+ "consensus_summary": "The U.S. Centers for Disease Control and Prevention has released a strategic plan aimed at reversing the recent loss of the nation's measles elimination status following a resurgence of cases. The framework focuses on improving vaccination rates and rebuilding public health trust, though public health officials warn that achieving these goals will take years and face obstacles from funding constraints and vaccine hesitancy.",
+ "summary_long": "Following the official loss of the United States' measles elimination status due to a significant national resurgence of the virus, the Centers for Disease Control and Prevention has published a comprehensive strategy to regain it. The multi-year plan targets declining immunization coverage and eroded public trust in health institutions, outlining measures to improve vaccine access and public outreach. Public health experts note that many adults vaccinated decades ago may also require supplemental protection. However, analysts and health leaders caution that the initiative faces substantial hurdles, including potential funding reductions and persistent public skepticism surrounding immunizations. Because the agency's strategy relies on outreach and recommendations rather than immediate mandates or new funding commitments, its ultimate effectiveness remains contingent on long-term execution and public uptake.",
+ "simple_summary": "The United States recently lost its status as a country free of measles because the virus has started spreading again. Health officials have announced a new plan to get people vaccinated and stop the disease. Experts say it will take years of hard work to fix the problem.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize that the agency stopped short of directly urging new vaccinations in its public rollout, while others focus broadly on the multi-year timeline and structural trust-building goals."
+  }
+ ],
  "scale": 5.0,
  "permanence": 3.0,
  "composite": 4.0,
  "pre_score": 5.3,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Science & Medicine",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -29,14 +33,17 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Medicine",
+  "Public Health"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
   "Axios",
   "CDC Newsroom",
   "NYT Well/Health",
-  "STAT News"
+  "STAT Health"
  ],
  "links": [
   {
@@ -61,7 +68,7 @@
    "kind": "news"
   },
   {
-   "source": "STAT News",
+   "source": "STAT Health",
    "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles",
    "title": "STAT+: CDC releases plan to eliminate measles again \u2014 but says it will take years",
    "tier": 2,

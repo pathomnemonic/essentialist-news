@@ -1,18 +1,18 @@
 {
  "id": "7fcfeae1172e763f",
- "headline": "Ivanti takes cloud services offline following security breach",
- "consensus_summary": "IT management software provider Ivanti has suspended its IT Service Management (ITSM) cloud services after discovering that attackers used stolen credentials to access customer environments. The company detected the breach last week and confirmed that hundreds of customers were targeted, prompting a temporary shutdown of the affected cloud platforms to contain the incident.",
- "summary_long": "Ivanti has taken its IT Service Management (ITSM) cloud services offline following a security breach involving the theft of application credentials. The company, which provides infrastructure management software, identified that unauthorized actors used these stolen credentials to gain access to customer data and Microsoft environments. While Ivanti has confirmed that hundreds of customers were impacted by the intrusion, the company has not provided a specific timeline for when these services will be restored. This incident highlights the ongoing risks associated with centralized IT management platforms, which serve as high-value targets for attackers seeking broad access to enterprise networks.",
- "simple_summary": "A software company called Ivanti had to turn off some of its online services after hackers stole login information. The hackers used this information to look into the private computer systems of hundreds of Ivanti's customers. The company is currently working to fix the problem and secure its systems.",
+ "headline": "Ivanti takes IT management cloud services offline following credential breach",
+ "consensus_summary": "Software provider Ivanti has taken two of its cloud-based IT service management platforms offline after detecting a cyberattack that compromised customer credentials. The temporary shutdown was initiated to isolate the intrusion and prevent attackers from leveraging stolen administrative details to access customer environments. Ivanti has notified affected organizations and advised system administrators to take defensive measures while investigations and system remediations remain ongoing.",
+ "summary_long": "Ivanti suspended operation of two cloud-hosted IT service management platforms following the discovery that attackers compromised a database containing customer credentials. Threat actors utilized the stolen credentials to penetrate client environments, including connected enterprise software and cloud services. To limit further unauthorized access, Ivanti disconnected the impacted cloud infrastructure while working to patch vulnerabilities and secure the system. The outage forces customer IT teams to manually implement security mitigations, revoke compromised access tokens, and verify the integrity of their own networks while waiting for service restoration.",
+ "simple_summary": "A software company turned off two of its cloud systems after hackers stole customer passwords. The company stopped the services so the hackers could not use the stolen information to break into more business networks. IT managers are now resetting security credentials while the company fixes the problem.",
  "sources_differ": [
   {
-   "type": "fact",
-   "text": "Sources differ on the scope of the shutdown, with some reporting two cloud services were taken offline while others focus specifically on the IT Service Management cloud."
+   "type": "framing",
+   "text": "One outlet highlights the incident as an AI-driven attack specifically reaching into connected Microsoft environments, while others frame it more generally as a database credential theft requiring cloud service suspension."
   }
  ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "scale": 3.0,
+ "permanence": 2.5,
+ "composite": 2.8,
  "pre_score": 4.0,
  "score_flags": [],
  "summary_kind": "llm",
@@ -71,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-22T07:47:00+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 3.0,
+   "permanence": 2.5,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-22T07:47:00+00:00"

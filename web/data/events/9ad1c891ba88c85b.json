@@ -1,34 +1,27 @@
 {
  "id": "9ad1c891ba88c85b",
- "headline": "Severe winter storms disrupt holiday travel and infrastructure across North America",
- "consensus_summary": "A powerful, two-sided storm system spanning the United States and Canada has caused widespread travel chaos, power outages for nearly 200,000 customers, and localized flooding. The weather event, characterized by competing cold and warm air masses, resulted in thousands of flight cancellations and delays, while simultaneously triggering blizzard conditions in some regions and heavy rain in others.",
- "summary_long": "A major winter storm system has significantly disrupted holiday travel and infrastructure across North America, leading to over 1,200 flight cancellations and more than 6,800 delays in the United States alone. The system is driven by a collision of cold air producing blizzard conditions and warm, moist air from the Gulf of Mexico causing heavy rain and flooding along the East Coast. Power outages have affected approximately 185,000 customers, with utility crews working to restore service in states like Connecticut, New York, and Maine. Meanwhile, Canada has issued severe weather alerts across multiple provinces, including warnings for near-zero visibility and coastal flooding. While the immediate impact is concentrated on holiday transit and local utility grids, the event highlights the vulnerability of regional infrastructure to extreme weather fluctuations.",
- "simple_summary": "A big winter storm is causing major travel problems and power outages across the United States and Canada. Heavy snow, strong winds, and flooding have forced thousands of flights to be canceled during the busy holiday season. Many people are currently without electricity as crews work to fix the damage.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "While the BBC and Courthouse News focus on the immediate travel and infrastructure impact, The Guardian frames the event within the context of record-breaking warm temperatures in the UK."
-  }
- ],
- "scale": 2.0,
+ "headline": "Winter Storms Cause Holiday Travel Disruptions and Flooding Across North America and the UK",
+ "consensus_summary": "Heavy rain, high winds, and snow disrupted travel and caused localized power outages across parts of the United States, Canada, and the United Kingdom during the Christmas holiday period. Bad weather forced the cancellation of over 1,200 flights in the US alongside thousands of delays, while emergency management agencies issued flood warnings for coastal and low-lying areas. Municipal utility crews worked through the holiday to restore electricity to tens of thousands of affected households as conditions gradually cleared.",
+ "summary_long": "A major weather system combining warm moist air from the Gulf of Mexico with cold arctic air brought severe weather across large parts of North America and northern Europe over Christmas. In the United States, aviation tracking services reported thousands of flight delays and ground stops at major East Coast transit hubs, including New York and Newark. Strong winds downed trees and power lines, cutting electricity to roughly 185,000 customers in northeastern states, while heavy rainfall caused localized flash flooding in coastal Connecticut and New York City. Similar severe winter storm warnings were issued across multiple Canadian provinces and parts of the UK, where Boxing Day brought heavy rain following unusually warm holiday temperatures.",
+ "simple_summary": "Big winter storms brought heavy rain, snow, and strong winds to the US, Canada, and the UK over Christmas. The bad weather delayed thousands of flights and knocked out power for many homes. Local emergency teams worked to fix power lines and help clear flooded streets.",
+ "sources_differ": null,
+ "scale": 3.0,
  "permanence": 2.0,
- "composite": 2.0,
+ "composite": 2.5,
  "pre_score": 4.0,
- "score_flags": [
-  "median_of_2_judgments"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Climate & Energy"
  ],
- "source_count": 5,
- "outlet_count": 5,
+ "source_count": 3,
+ "outlet_count": 3,
  "lineage_count": 3,
  "news_source_count": 3,
  "news_lineage_count": 3,
  "analysis_sources": [],
- "item_count": 6,
+ "item_count": 3,
  "languages": [
   "en"
  ],
@@ -44,9 +37,7 @@
  "sources": [
   "BBC Science",
   "Courthouse News Service",
-  "Phys.org",
-  "The Guardian Climate Crisis",
-  "The Hill"
+  "The Guardian Climate Crisis"
  ],
  "links": [
   {
@@ -64,30 +55,9 @@
    "kind": "news"
   },
   {
-   "source": "BBC Science",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "title": "US storm continues to disrupt holiday travel",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "Courthouse News Service",
    "url": "https://www.courthousenews.com/christmas-eve-to-bring-rain-and-snow-in-northern-california-possible-flooding-in-the-south",
    "title": "Christmas Eve to bring rain and snow in Northern California, possible flooding in the south",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel",
-   "title": "Winter storms disrupt Christmas travel",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Phys.org",
-   "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
-   "title": "Wretched US weather prompts holiday travel chaos",
    "tier": 3,
    "kind": "news"
   }
@@ -97,13 +67,10 @@
  "score_history": [
   {
    "at": "2026-12-25T01:07:24+00:00",
-   "scale": 2.5,
+   "scale": 3.0,
    "permanence": 2.0,
-   "composite": 2.2
+   "composite": 2.5
   }
  ],
- "event_date": "2026-12-25T01:07:24+00:00",
- "merged_event_ids": [
-  "caccd383da9dfc36"
- ]
+ "event_date": "2026-12-25T01:07:24+00:00"
 }
