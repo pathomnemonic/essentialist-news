@@ -1,13 +1,13 @@
 {
  "id": "ca006b4dc5ac04ed",
- "headline": "United States Core Inflation Accelerates to a Three-Year High, Pressuring Federal Reserve",
- "consensus_summary": "Data from the Commerce Department indicates that U.S. core inflation measured by the personal consumption expenditures price index rose to an annualized rate of 3.4% in November, exceeding economist expectations and reaching a three-year high. Overall annual inflation climbed 3.8%, continuing to outpace the central bank's target and prompting market reactions including higher Treasury yields.",
- "summary_long": "Data released by the Commerce Department shows that the personal consumption expenditures price index rose at a seasonally adjusted annual rate of 3.8% in November, while core inflation\u2014excluding volatile food and energy costs\u2014accelerated to a three-year high of 3.4%. Both figures exceeded consensus expectations among economists, leading to upward revisions for October's data as well. The hotter-than-anticipated inflation metrics immediately impacted financial markets, driving down U.S. equity futures and pushing the 10-year Treasury note yield above 5.0%. This persistent upward pressure complicates the economic outlook as the Federal Reserve weighs potential further interest rate increases to bring inflation back to its two percent target.",
- "simple_summary": "Prices for everyday goods and services in the United States continued to rise faster than expected last month. This inflation makes things more expensive for families and puts pressure on the nation's central bank to raise interest rates again to slow the economy down.",
+ "headline": "US core inflation accelerates to three-year high in November",
+ "consensus_summary": "Data released by the Commerce Department shows the personal consumption expenditures price index rose 3.8% year over year in November, while core inflation excluding food and energy climbed to a three-year high of 3.4%. Both figures exceeded expectations among economists polled by Dow Jones, prompting higher Treasury yields and a decline in U.S. equity futures.",
+ "summary_long": "The personal consumption expenditures price index, which serves as the Federal Reserve's preferred inflation gauge, registered a 3.8% annual inflation rate for November, surpassing the 3.7% forecasted by economists. Concurrently, the core PCE index\u2014which strips out volatile food and energy prices\u2014increased to 3.4%, marking a three-year high and indicating that inflationary pressures remain entrenched in the broader economy. These hotter-than-expected readings immediately impacted financial markets, driving the 10-year Treasury note yield above 5.02% and pushing equity futures lower as investors recalibrated expectations for future monetary policy tightening. The persistent strength in core inflation complicates the central bank's path forward, arriving alongside third-quarter GDP growth figures that remained robust at an annualized rate of 4.3%.",
+ "simple_summary": "Prices in the United States rose faster than expected in November, and a key measure of inflation hit a three-year high. This means the cost of living remains high, which may cause the central bank to keep interest rates elevated.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the broader economic resilience of third-quarter GDP growth, while others highlight the persistent threat of a second inflationary wave requiring urgent monetary tightening."
+   "text": "Some outlets emphasize the broader PCE increase while others focus specifically on core services inflation as an ongoing systemic risk."
   }
  ],
  "scale": 5.0,
@@ -18,7 +18,8 @@
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "Macroeconomics"
+  "Macroeconomics",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -31,11 +32,8 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
+ "regions": [],
  "subtopics": [
-  "Central Banks",
   "Inflation",
   "Markets"
  ],

@@ -1,21 +1,25 @@
 {
  "id": "d9eb90582f68c6db",
- "headline": "Belgium's king uses Christmas message to call for end to political crisis",
- "consensus_summary": "- Published Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address.",
- "summary_long": "- Published Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address. It comes after Bart De Wever resigned as prime minister 12 days ago over his five-party coalition's failure to agree on an austerity budget. He remains in charge in a caretaker capacity.",
- "simple_summary": "- Published Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 3.0,
- "composite": 4.0,
- "pre_score": 5.5,
- "score_flags": [
-  "intent_cap"
+ "headline": "Belgian King Urges Resolution to Political Crisis While British Monarch Warns of AI Risks",
+ "consensus_summary": "European monarchs used their traditional Christmas addresses to comment on contemporary challenges, with Belgium's King Philippe calling for a swift resolution to his country's ongoing government crisis and Britain's King Charles III warning about the potential dangers of artificial intelligence.",
+ "summary_long": "During their annual holiday broadcasts, European heads of state addressed pressing domestic and technological concerns. In Belgium, King Philippe used his Christmas Eve address to urge politicians to overcome divisions following the resignation of Prime Minister Bart De Wever twelve days prior over an unresolved austerity budget. The Belgian monarch warned that the nation cannot afford a prolonged leadership vacuum amidst international instability. Meanwhile, in the United Kingdom, King Charles III delivered his Christmas broadcast from Highgrove House, focusing heavily on the societal implications of emerging technology. The British monarch cautioned that the rapid expansion of artificial intelligence must not be allowed to eclipse fundamental human values.",
+ "simple_summary": "European kings used their Christmas speeches to talk about current problems. The King of Belgium asked politicians to quickly end a government crisis in his country. The King of Britain warned that computers and artificial intelligence should never replace human kindness.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "British outlets focused primarily on King Charles's warnings regarding artificial intelligence and television ratings, while continental coverage centered on King Philippe's intervention in Belgium's political crisis."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.5,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Policy & Law",
+  "AI & Technology"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -28,8 +32,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Europe"
+ ],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -97,9 +105,9 @@
  "score_history": [
   {
    "at": "2026-12-24T16:58:08+00:00",
-   "scale": 5.0,
-   "permanence": 3.0,
-   "composite": 4.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-24T16:58:08+00:00"

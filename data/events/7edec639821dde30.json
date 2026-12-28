@@ -1,19 +1,25 @@
 {
  "id": "7edec639821dde30",
- "headline": "Small Solar Hits a Big Roadblock",
- "consensus_summary": "Welcome back.",
- "summary_long": "Welcome back. If there\u2019s been a hopeful solar energy story playing out across the country this year, it\u2019s come in the form of a wave of plug-in solar bills. But over the weekend the governor of New York vetoed her state\u2019s bill over safety concerns.",
- "simple_summary": "Welcome back.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "New York Governor Vetoes Legislation Enabling Plug-In Solar Deployment",
+ "consensus_summary": "New York Governor Kathy Hochul vetoed a bipartisan bill designed to legalize and regulate plug-in or balcony solar systems, which allow residents, including apartment renters, to generate electricity by plugging small panels directly into standard wall outlets. The veto makes New York an outlier among a growing group of states exploring or adopting the technology to reduce household energy bills and carbon emissions, drawing immediate criticism from clean energy advocates.",
+ "summary_long": "New York Governor Kathy Hochul has vetoed legislation that would have established a framework for plug-in solar panels, commonly known as balcony solar systems. The bill aimed to make home renewable energy generation accessible to renters and residents of multi-family housing by allowing them to offset their electricity use using small panels connected directly to ordinary household outlets. While approximately ten other states have moved to embrace or study the technology, Hochul's late-stage veto halts its implementation in New York, citing regulatory and safety concerns raised by utilities. Clean energy advocates and industry groups have expressed strong disappointment, arguing the decision delays cost savings for consumers and stalls distributed generation growth in a major energy market.",
+ "simple_summary": "New York's governor blocked a new law that would have let people use small, easy-to-install solar panels in apartments and homes. These small panels let renters plug them straight into wall outlets to make their own electricity and lower their power bills. While other states are allowing this technology, New York decided to wait, which has upset groups that support clean energy.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets frame the veto either as an isolated regulatory setback for renters or as a broader friction point within a rapidly growing national market."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 3.0,
+ "composite": 2.8,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +33,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Legislation",
+  "Renewables"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -52,16 +61,16 @@
    "kind": "news"
   },
   {
-   "source": "Canary Media",
-   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
-   "title": "New York plug-in solar bill blocked by last-minute veto",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no",
+   "title": "10 states have adopted plug-in solar \u2013 New York just said no",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "Electrek",
-   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no",
-   "title": "10 states have adopted plug-in solar \u2013 New York just said no",
+   "source": "Canary Media",
+   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
+   "title": "New York plug-in solar bill blocked by last-minute veto",
    "tier": 3,
    "kind": "news"
   }
@@ -71,9 +80,9 @@
  "score_history": [
   {
    "at": "2026-12-21T10:53:09+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8
   }
  ],
  "event_date": "2026-12-21T10:53:09+00:00"

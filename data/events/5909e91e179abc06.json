@@ -1,0 +1,87 @@
+{
+ "id": "5909e91e179abc06",
+ "headline": "Google Replaces Gemini Gems With Skills and Adds Cryptography Guardrails",
+ "consensus_summary": "Google has begun replacing its customizable Gemini Gems AI feature with a new system called Skills, rolling out the capability for both free and paid users. At the same time, the company introduced technical guardrails across its latest Gemini models to prevent the artificial intelligence from being utilized in cryptography-breaking attacks.",
+ "summary_long": "Google is systematically transitioning its customizable AI features from Gems to a new framework called Skills, which are now accessible to all Gemini users regardless of subscription tier. Unlike Gems, which operated in isolated chat silos, Skills can be integrated into any conversation, combined with other functions, and automatically invoked through trigger keywords or context. Concurrently, Google DeepMind announced the deployment of new safeguards designed to restrict the capability of its models\u2014specifically the Gemini 4 Carbon and Neon iterations\u2014from assisting with encryption-breaking procedures. This dual update reflects ongoing industry efforts to streamline user-facing AI customization while tightening safety parameters around potentially hazardous technical capabilities.",
+ "simple_summary": "Google is updating its Gemini assistant by replacing custom chat features called Gems with a new tool named Skills, which lets users easily set up specific helper functions. At the same time, Google added safety rules to stop the AI from helping people break computer encryption and security codes.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the consumer feature transition from Gems to Skills, while others lead with the implementation of cryptography safety guardrails."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 4,
+ "news_source_count": 4,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Malay Mail",
+  "SiliconANGLE",
+  "TechCrunch",
+  "Wired"
+ ],
+ "links": [
+  {
+   "source": "Wired",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+   "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Malay Mail",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/28/google-puts-gemini-ai-on-a-tighter-leash-over-fears-of-encryption-breaking-attacks/248737",
+   "title": "Google puts Gemini AI on a tighter leash over fears of encryption-breaking attacks",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography",
+   "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-26T10:30:00+00:00",
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
+  }
+ ],
+ "event_date": "2026-12-26T10:30:00+00:00"
+}
