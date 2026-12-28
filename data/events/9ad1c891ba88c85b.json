@@ -1,52 +1,39 @@
 {
  "id": "9ad1c891ba88c85b",
- "headline": "Severe winter storms disrupt holiday travel and infrastructure across North America",
- "consensus_summary": "A powerful, two-sided storm system spanning the United States and Canada has caused widespread travel chaos, power outages for nearly 200,000 customers, and localized flooding. The weather event, characterized by competing cold and warm air masses, resulted in thousands of flight cancellations and delays, while simultaneously triggering blizzard conditions in some regions and heavy rain in others.",
- "summary_long": "A major winter storm system has significantly disrupted holiday travel and infrastructure across North America, leading to over 1,200 flight cancellations and more than 6,800 delays in the United States alone. The system is driven by a collision of cold air producing blizzard conditions and warm, moist air from the Gulf of Mexico causing heavy rain and flooding along the East Coast. Power outages have affected approximately 185,000 customers, with utility crews working to restore service in states like Connecticut, New York, and Maine. Meanwhile, Canada has issued severe weather alerts across multiple provinces, including warnings for near-zero visibility and coastal flooding. While the immediate impact is concentrated on holiday transit and local utility grids, the event highlights the vulnerability of regional infrastructure to extreme weather fluctuations.",
- "simple_summary": "A big winter storm is causing major travel problems and power outages across the United States and Canada. Heavy snow, strong winds, and flooding have forced thousands of flights to be canceled during the busy holiday season. Many people are currently without electricity as crews work to fix the damage.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "While the BBC and Courthouse News focus on the immediate travel and infrastructure impact, The Guardian frames the event within the context of record-breaking warm temperatures in the UK."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+ "consensus_summary": "- Published Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
+ "summary_long": "- Published Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather. More than 1,200 flights within, into, or out of the US were cancelled on Thursday and more than 6,800 were delayed, according to the aviation tracking service FlightAware. Some of the busiest airports on the East Coast, including John F Kennedy International Airport in New York and Newark Liberty International in New Jersey, had ground stops due to high winds.",
+ "simple_summary": "- Published Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
+ "sources_differ": null,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 4.0,
- "score_flags": [
-  "median_of_2_judgments"
- ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
- "source_count": 5,
- "outlet_count": 5,
+ "source_count": 3,
+ "outlet_count": 3,
  "lineage_count": 3,
  "news_source_count": 3,
  "news_lineage_count": 3,
  "analysis_sources": [],
- "item_count": 6,
+ "item_count": 3,
  "languages": [
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
- "subtopics": [
-  "Extreme Weather"
- ],
+ "regions": [],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
   "BBC Science",
   "Courthouse News Service",
-  "Phys.org",
-  "The Guardian Climate Crisis",
-  "The Hill"
+  "The Guardian Climate Crisis"
  ],
  "links": [
   {
@@ -64,30 +51,9 @@
    "kind": "news"
   },
   {
-   "source": "BBC Science",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "title": "US storm continues to disrupt holiday travel",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "Courthouse News Service",
    "url": "https://www.courthousenews.com/christmas-eve-to-bring-rain-and-snow-in-northern-california-possible-flooding-in-the-south",
    "title": "Christmas Eve to bring rain and snow in Northern California, possible flooding in the south",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "The Hill",
-   "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel",
-   "title": "Winter storms disrupt Christmas travel",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Phys.org",
-   "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
-   "title": "Wretched US weather prompts holiday travel chaos",
    "tier": 3,
    "kind": "news"
   }
@@ -97,13 +63,10 @@
  "score_history": [
   {
    "at": "2026-12-25T01:07:24+00:00",
-   "scale": 2.5,
-   "permanence": 2.0,
-   "composite": 2.2
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
- "event_date": "2026-12-25T01:07:24+00:00",
- "merged_event_ids": [
-  "caccd383da9dfc36"
- ]
+ "event_date": "2026-12-25T01:07:24+00:00"
 }
