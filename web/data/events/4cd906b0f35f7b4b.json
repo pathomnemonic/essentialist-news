@@ -1,19 +1,27 @@
 {
  "id": "4cd906b0f35f7b4b",
- "headline": "Trump Administration Bets Billions on Geothermal Energy Start-Up Fervo",
- "consensus_summary": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
- "summary_long": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
- "simple_summary": "The Energy Department said it would lend up to $4.3 billion to help Fervo Energy build an enhanced geothermal plant in Utah.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "US Department of Energy Issues Conditional Loan Commitment to Fervo Energy for Utah Geothermal Project",
+ "consensus_summary": "The U.S. Department of Energy has issued a conditional loan commitment ranging between $4.3 billion and $4.8 billion to Fervo Energy. The funding aims to support the construction and expansion of an enhanced geothermal power project in southwestern Utah, targeting a capacity of one gigawatt.",
+ "summary_long": "The U.S. Department of Energy, through its Office of Energy Dominance Financing, has issued a conditional loan commitment ranging from $4.3 billion to $4.8 billion to Fervo Energy. This substantial capital allocation is designated for the company's Project Cape Expansion in Utah, which seeks to develop enhanced geothermal systems capable of generating up to one gigawatt of electricity. Enhanced geothermal technology utilizes hydraulic fracturing and horizontal drilling techniques\u2014largely adapted from the oil and gas industry\u2014to create artificial permeability in hot, dry rock formations, thereby circulating water to generate continuous, carbon-free baseload power. This financing decision represents a major federal investment in next-generation geothermal energy, shifting the technology closer to commercial viability at a utility scale.",
+ "simple_summary": "The United States government has promised a massive loan of over four billion dollars to a company called Fervo Energy. This money will help build a large clean energy project in Utah that uses heat from deep underground to make electricity.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "The outlets report slightly differing loan amounts, citing figures of either $4.3 billion or $4.8 billion."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 6.0,
+ "composite": 6.0,
  "pre_score": 4.5,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -65,9 +73,15 @@
  "score_history": [
   {
    "at": "2026-12-16T19:51:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 6.0,
+   "composite": 5.5
+  },
+  {
+   "at": "2026-12-28T23:00:39.659762+00:00",
+   "scale": 6.0,
+   "permanence": 6.0,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-16T19:51:00+00:00"

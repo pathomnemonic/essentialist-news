@@ -1,0 +1,80 @@
+{
+ "id": "f0e258ea0c7ba63f",
+ "headline": "Mistral AI reports unauthorized access to customer sandbox environments",
+ "consensus_summary": "Mistral AI has disclosed a security breach involving unauthorized third-party access to a limited number of its 'Vibe' sandbox environments, which occurred in early November 2026. The company has notified affected customers, advising them to rotate credentials and secrets that may have been stored within these temporary development spaces, though the exact scope of data exfiltration remains unconfirmed.",
+ "summary_long": "Mistral AI, a prominent European artificial intelligence firm, recently informed users of a security incident that compromised a subset of its Vibe sandbox environments on November 3 and 4, 2026. The company stated that the unauthorized access was contained within hours and that the affected environments were decommissioned. Because these sandboxes are used for development and testing, they may have contained sensitive information such as source code, uploaded files, or session histories. Mistral has urged customers to rotate any credentials or API keys that might have been exposed during the breach. This incident marks the second security disclosure for the company this year, following a separate supply-chain compromise involving its software development kits in May. While the company maintains that the breach affected only a minor portion of its infrastructure, the inability to verify exactly what data was accessed leaves the full impact on its customers uncertain.",
+ "simple_summary": "Mistral AI, a company that builds artificial intelligence, found that hackers accessed some of its private testing areas in November. The company is telling customers to change their passwords and security keys just in case their private code or data was stolen. It is not yet clear exactly what information the hackers were able to see or copy.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Sources vary on the level of detail regarding the specific nature of the compromised data, with some outlets emphasizing the potential loss of source code while others focus on the uncertainty of the exfiltration."
+  }
+ ],
+ "scale": 2.5,
+ "permanence": 2.0,
+ "composite": 2.2,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Golem.de",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Mistral-bestaetigt-Cyberangriff-auf-isolierte-Cloud-Umgebungen-von-Vibe-11572604.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Unbefugter Zugriff auf Mistral-Sandboxes: API-Schl\u00fcssel in Gefahr",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
+   "title": "KI: Mistral erleidet Hackerangriff auf Sandboxes von Kunden",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-28T12:44:02+00:00",
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2
+  }
+ ],
+ "event_date": "2026-12-28T12:44:02+00:00"
+}

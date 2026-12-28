@@ -1,19 +1,27 @@
 {
  "id": "f89906e3a2e2113b",
- "headline": "PJM Energy Auction Caps at Record High Energy Prices",
- "consensus_summary": "Support CleanTechnica's work through a Substack subscription, on Patreon, or on Stripe.",
- "summary_long": "Support CleanTechnica's work through a Substack subscription, on Patreon, or on Stripe. Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. Audubon, PA \u2014 Today, the country\u2019s largest electrical grid held its capacity auction for the 2029/2030 year.",
- "simple_summary": "Support CleanTechnica's work through a Substack subscription, on Patreon, or on Stripe.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "PJM Capacity Auction Hits Price Cap and Triples Supply Shortfall as Demand Surges",
+ "consensus_summary": "The PJM Interconnection, the largest electrical grid operator in the United States, concluded its capacity auction for the 2029/2030 delivery year with prices reaching the predetermined auction cap of $337.82 per megawatt-day. The auction revealed a supply shortfall of 16,313 megawatts, more than double the deficit recorded in the previous auction, driven heavily by increasing power demands from data centers and generation resources committing to outside service.",
+ "summary_long": "The PJM Interconnection completed its capacity auction for the 2029/2030 delivery period, with clearing prices hitting the regulatory auction ceiling of $337.82 per megawatt-day of unforced capacity. Alongside these maximum prices, the grid operator secured 16.3 gigawatts less capacity than required to reliably serve electricity demand across its multi-state footprint, representing a severe escalation from the 6.8-gigawatt shortfall registered during the prior auction in July. The shrinking supply is largely attributed to generation resources bypassing the auction to contract directly with external loads, notably energy-hungry data centers, while fossil fuels continue to dominate the cleared generation mix at over 81 percent. The persistent shortfalls and record-high price caps highlight ongoing structural pressures on regional grid reliability and consumer electricity affordability as demand growth outpaces new generation deployment.",
+ "simple_summary": "The company that runs the power grid for a large part of the United States held an auction for future electricity supplies. Prices hit the legal maximum limit, and the auction failed to secure enough power to meet expected needs, leaving a shortage that is more than twice as large as the previous one.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some reports emphasize the broad reliability and grid security risks of the shortfall, while others focus on the cost burden placed on households by data center demand."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Climate & Energy",
+  "Macroeconomics"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -26,7 +34,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [],
  "single_source": false,
  "early_developing": false,
@@ -71,9 +81,9 @@
  "score_history": [
   {
    "at": "2026-12-22T22:43:59+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-22T22:43:59+00:00"
