@@ -1,0 +1,79 @@
+{
+ "id": "b8a65b1294485aab",
+ "headline": "OpenAI Releases Autonomous Cybersecurity Model Capable of Binary Exploitation and Patching",
+ "consensus_summary": "OpenAI has released GPT-6.2 Cyber, a specialized artificial intelligence model designed to autonomously discover software vulnerabilities, execute exploit chains, and generate patches without requiring access to source code. Evaluated through the company's Daybreak platform, the model demonstrated high success rates in binary analysis and autonomous exploit development across various control environments. The release includes restricted access tiers intended for authorized defenders to identify and remediate high-risk security flaws in compiled software and firmware.",
+ "summary_long": "OpenAI has introduced GPT-6.2 Cyber, an advanced artificial intelligence model engineered specifically for automated vulnerability research, binary reverse engineering, and software patching. According to the company, the model can analyze compiled software and firmware, bypass standard security mitigations like address space layout randomization, and formulate working exploits and fixes with minimal human intervention. Alongside its offensive and defensive capabilities, OpenAI is expanding access to related cyber-critical models through its Daybreak service under tighter account monitoring and misuse controls. The technology marks a significant capability jump over previous generations in autonomous software manipulation, raising both defensive utility and systemic risk considerations for global digital infrastructure.",
+ "simple_summary": "A technology company has released a new computer program that can automatically find security holes in software and fix them without needing the original programming code. The program is very good at breaking into computer systems and creating defenses against those same attacks. Experts are testing it to help computer security defenders protect important digital networks.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets emphasize different aspects of the release, ranging from its dual capability as a threat and a fix to its specific proficiency in making root exploit chains."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.3,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "OpenAI News",
+  "The New Stack",
+  "The Register"
+ ],
+ "links": [
+  {
+   "source": "OpenAI News",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "title": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/gpt62-cyber-binary-scanning",
+   "title": "OpenAI\u2019s GPT-6.2 Cyber can now patch software without access to source code",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+   "title": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-21T00:00:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-21T00:00:00+00:00"
+}
