@@ -10,11 +10,13 @@
    "text": "Some international outlets emphasize the legal condemnation by global bodies, while others focus primarily on the strategic rationale provided by US officials."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.5,
- "composite": 5.2,
+ "composite": 5.5,
  "pre_score": 7.0,
  "score_flags": [
+  "median_of_10_judgments",
+  "plateau_reranked",
   "median_of_10_judgments"
  ],
  "summary_kind": "llm",
@@ -23,13 +25,13 @@
   "Geopolitics",
   "Policy & Law"
  ],
- "source_count": 60,
- "outlet_count": 60,
+ "source_count": 73,
+ "outlet_count": 73,
  "lineage_count": 20,
  "news_source_count": 17,
  "news_lineage_count": 20,
  "analysis_sources": [],
- "item_count": 133,
+ "item_count": 225,
  "languages": [
   "en"
  ],
@@ -47,14 +49,23 @@
   "ABC Color",
   "Al Jazeera",
   "Anadolu Agency",
+  "Andina",
   "Atlantic Council",
   "Axios",
   "BBC Mundo",
+  "BBC UK",
+  "Buenos Aires Times",
+  "Business Insider",
   "CNA",
+  "Clar\u00edn",
   "Cyprus Mail",
   "Dagens Nyheter",
   "Daily Maverick",
+  "Defense News",
+  "Deutsche Welle",
+  "Deutsche Welle (Espa\u00f1ol)",
   "Diplomacy and Law",
+  "ERR News",
   "El Comercio (Per\u00fa)",
   "El Heraldo",
   "El Mundo",
@@ -80,6 +91,9 @@
   "Mehr News",
   "Middle East Monitor",
   "NRK",
+  "NYT U.S.",
+  "NYT World",
+  "Politico Congress",
   "Politico Defense",
   "RT\u00c9 News",
   "SVT Nyheter",
@@ -92,6 +106,7 @@
   "The Guardian World",
   "The Hill",
   "The Hindu",
+  "The Indian Express",
   "The Jerusalem Post",
   "The Kathmandu Post",
   "The Korea Times",
@@ -232,6 +247,230 @@
    "kind": "news"
   },
   {
+   "source": "Andina",
+   "url": "https://andina.pe/agencia/noticia-macron-critica-ataque-estados-unidos-a-cuba-y-pide-actuar-moderacion-1105346.aspx",
+   "title": "Macron critica el ataque de Estados Unidos a Cuba y pide actuar con moderaci\u00f3n",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ERR News",
+   "url": "https://news.err.ee/1610234971/estonian-foreign-minister-us-attack-on-cuba-must-comply-with-international-law",
+   "title": "Estonian foreign minister: US attack on Cuba must comply with international law",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "RT\u00c9 News",
+   "url": "https://www.rte.ie/news/2026/1228/1604172-irish-reaction-cuba-us",
+   "title": "President says attack on Cuba a 'clear breach of law'",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "The Indian Express",
+   "url": "https://indianexpress.com/article/world/us-cuba-tensions-trump-strike-attack-military-action-latest-11023847",
+   "title": "\u2018Precision strikes on naval shipyard with F-35 jets\u2019: How US attacked Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds (English)",
+   "url": "https://english.elpais.com/international/2026-12-28/how-trumps-precision-strike-on-cuba-unfolded-f-35-fighter-jets-and-32-bombs-dropped-on-havana-port.html",
+   "title": "How Trump\u2019s \u2018precision strike\u2019 on Cuba unfolded: F-35 fighter jets and 32 bombs dropped on Havana port",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Business Insider",
+   "url": "https://www.businessinsider.com/how-us-bombed-cuba-stealth-jets-2026-12",
+   "title": "US F-35 stealth jets used glide bombs to strike Cuba drone facility, top general says",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Buenos Aires Times",
+   "url": "https://www.batimes.com.ar/news/world/trump-bombs-cuba-warns-leaders-us-could-go-all-the-way.phtml",
+   "title": "Trump bombs Cuba, warns leaders US could 'go all the way'",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle",
+   "url": "https://www.dw.com/en/why-cuba-s-economy-is-collapsing/a-80303624?maca=en-rss-en-all-1573-rdf",
+   "title": "Why Cuba's economy is collapsing",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Cyprus Mail",
+   "url": "https://cyprus-mail.com/2026/12/28/us-cuba-airstrikes-not-in-accordance-with-intl-law-cyprus-says",
+   "title": "US\u2019 Cuba airstrikes \u2018not in accordance with int\u2019l law\u2019, Cyprus says",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "France 24",
+   "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+   "title": "Cuba: Trump issues stark warning after US airstrikes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870249",
+   "title": "Trump launches airstrikes into Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/el-mundo/un-analista-internacional-explico-en-detalle-el-ataque-militar-de-estados-unidos-contra-cuba-y-si-nid28122026",
+   "title": "Un analista internacional explic\u00f3 en detalle el ataque militar de Estados Unidos contra Cuba y si puede volver a ocurrir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/internacional/20261228/11717964/eeuu-ataca-cuba-ultima-hora-ataque-militar-trump-diaz-canel-en-directo.html",
+   "title": "Ataque de Estados Unidos a Cuba, en directo | Miles de cubanos protestan en La Habana y D\u00edaz-Canel reivindica su derecho a defenderse",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
+   "title": "EEUU atac\u00f3 Cuba EN VIVO: Donald Trump defendi\u00f3 la intervenci\u00f3n: \"Queremos que Cuba sea abierta y libre\"",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/mundo/internacional/eeuu-lanza-ataque-en-la-habana-contra-el-programa-cubano-de-drones-noticia",
+   "title": "EE.UU. lanza ataque en La Habana contra el programa cubano de drones",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+   "title": "Estados Unidos lanza un \u201cataque de precisi\u00f3n\u201d contra Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/cuba-anuncia-ruptura-de-relaciones-diplomaticas-con-estados-unidos-busca-evitar-una-escalada-militar",
+   "title": "Cuba anuncia ruptura de relaciones diplom\u00e1ticas con Estados Unidos; busca evitar una escalada militar",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Nuevo D\u00eda",
+   "url": "https://www.elnuevodia.com/noticias/mundo/notas/cuba-rompe-relaciones-diplomaticas-con-estados-unidos-tras-el-ataque-militar",
+   "title": "Cuba rompe relaciones diplom\u00e1ticas con Estados Unidos tras el ataque militar",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+   "title": "Cuba rompe relaciones diplom\u00e1ticas con EE.UU. luego del ataque \"limitado\" que caus\u00f3 un herido",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana",
+   "title": "Cuba rompe relaciones diplom\u00e1ticas con EE.UU. tras el ataque contra La Habana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/donald-trump-confirma-ataque-de-precision-contra-cuba",
+   "title": "EU ataca Cuba; Trump informa de ataque a base militar en La Habana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/cuba/2026/12/28/cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras-la-operacion-militar-en-la-habana",
+   "title": "Cuba rompi\u00f3 relaciones diplom\u00e1ticas con Estados Unidos tras la operaci\u00f3n militar en La Habana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/cuba/2026/12/28/reunion-de-emergencia-en-la-onu-por-la-operacion-militar-de-estados-unidos-en-cuba",
+   "title": "Reuni\u00f3n de emergencia en la ONU por la operaci\u00f3n militar de Estados Unidos en Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/minuto-a-minuto-estados-unidos-lanza-ataque-contra-cuba",
+   "title": "Minuto a Minuto: Estados Unidos lanza ataque contra instalaciones en La Habana, Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-en-vivo-hoy-explosiones-en-la-habana-donald-trump-miguel-diaz-canel-y-mas-noticias-lbposting-noticia",
+   "title": "Estados Unidos ataca Cuba EN VIVO: todo lo que se sabe de las dos explosiones en La Habana y reacciones minuto a minuto",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026",
+   "title": "Estados Unidos atac\u00f3 a Cuba, EN VIVO: La Habana rompi\u00f3 relaciones con Washington",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/videos/noticia/eeuu-difunde-imagenes-de-armamento-cubano-tras-ataque-en-la-habana",
+   "title": "EE.UU. difunde im\u00e1genes de armamento cubano tras ataque en La Habana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba",
+   "title": "EN VIVO: El Consejo de Seguridad de la ONU convoc\u00f3 a una sesi\u00f3n extraordinaria por la operaci\u00f3n de EEUU en La Habana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/mundo/eeuu-mostro-las-imagenes-del-armamento-cubano-los-ataques-la-habana-n6360148",
+   "title": "EEUU mostr\u00f3 las im\u00e1genes del armamento cubano tras los ataques en La Habana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Nuevo D\u00eda",
+   "url": "https://www.elnuevodia.com/noticias/mundo/notas/republica-dominicana-sigue-con-atencion-acontecimientos-en-cuba-tras-el-ataque-de-estados-unidos",
+   "title": "Rep\u00fablica Dominicana \u201csigue con atenci\u00f3n\u201d acontecimientos en Cuba tras el ataque de Estados Unidos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-trump-anuncia-ataque-de-precision-contra-cuba-y-advierte-de-golpes-mas-severos-noticia",
+   "title": "Trump anuncia \u201cataque de precisi\u00f3n\u201d contra Cuba y advierte de golpes \u201cm\u00e1s severos\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/diaz-canel-denuncia-un-genocidio-contra-el-pueblo-cubano-y-encabeza-una-multitudinaria-protesta-en-la-habana",
+   "title": "D\u00edaz-Canel denuncia un \u201cgenocidio\u201d contra el pueblo cubano y encabeza una multitudinaria protesta en La Habana",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "El Heraldo",
    "url": "https://www.elheraldo.co/mundo/2026/12/28/diaz-canel-pide-a-los-cubanos-residentes-en-ee-uu-defender-la-isla-frente-a-la-barbarie",
    "title": "D\u00edaz-Canel pide a los cubanos residentes en EE. UU. defender la isla frente a \u201cla barbarie\u201d",
@@ -277,13 +516,6 @@
    "source": "BBC Mundo",
    "url": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o?at_medium=RSS&at_campaign=rss",
    "title": "\"No queremos la guerra, pero no la tememos\": D\u00edaz-Canel responde a la posible operaci\u00f3n militar de EE.UU. en Cuba",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "La Vanguardia",
-   "url": "https://www.lavanguardia.com/internacional/20261228/11717964/eeuu-ataca-cuba-ultima-hora-ataque-militar-trump-diaz-canel-en-directo.html",
-   "title": "Ataque de Estados Unidos a Cuba, en directo | Cuba asegura que \u201cnunca\u201d atacar\u00e1 a EE.UU., pero reivindica su derecho a defenderse",
    "tier": 2,
    "kind": "news"
   },
@@ -358,23 +590,9 @@
    "kind": "news"
   },
   {
-   "source": "El Nuevo D\u00eda",
-   "url": "https://www.elnuevodia.com/noticias/mundo/notas/republica-dominicana-sigue-con-atencion-acontecimientos-en-cuba-tras-el-ataque-de-estados-unidos",
-   "title": "Rep\u00fablica Dominicana \u201csigue con atenci\u00f3n\u201d acontecimientos en Cuba tras el ataque de Estados Unidos",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "El Heraldo",
    "url": "https://www.elheraldo.co/mundo/2026/12/28/ee-uu-restringe-vuelos-con-cuba-tras-operacion-militar",
    "title": "EE. UU. restringe vuelos con Cuba tras operaci\u00f3n militar",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "\u00c1mbito",
-   "url": "https://www.ambito.com/mundo/eeuu-ataque-cuba-la-habana-bombardeo-ofensiva-militar-donald-trump-en-vivo-minuto-a-minuto-28-diciembre",
-   "title": "EEUU atac\u00f3 Cuba EN VIVO: Donald Trump defendi\u00f3 la intervenci\u00f3n: \"Queremos que Cuba sea abierta y libre\"",
    "tier": 2,
    "kind": "news"
   },
@@ -400,23 +618,9 @@
    "kind": "news"
   },
   {
-   "source": "Gesti\u00f3n",
-   "url": "https://gestion.pe/mundo/internacional/eeuu-lanza-ataque-en-la-habana-contra-el-programa-cubano-de-drones-noticia",
-   "title": "EE.UU. lanza ataque en La Habana contra el programa cubano de drones",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "El Heraldo",
    "url": "https://www.elheraldo.co/mundo/2026/12/28/congresistas-de-ee-uu-de-origen-cubano-respaldan-el-ataque-de-washington-en-la-habana",
    "title": "Congresistas de EE. UU. de origen cubano respaldan el ataque de Washington en La Habana",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "El Pa\u00eds",
-   "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
-   "title": "Estados Unidos lanza un \u201cataque de precisi\u00f3n\u201d contra Cuba",
    "tier": 2,
    "kind": "news"
   },
@@ -428,30 +632,9 @@
    "kind": "news"
   },
   {
-   "source": "El Universal",
-   "url": "https://www.eluniversal.com.mx/mundo/donald-trump-confirma-ataque-de-precision-contra-cuba",
-   "title": "EU ataca Cuba; Trump informa de ataque a base militar en La Habana",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "El Universal",
-   "url": "https://www.eluniversal.com.mx/mundo/cuba-anuncia-ruptura-de-relaciones-diplomaticas-con-estados-unidos-busca-evitar-una-escalada-militar",
-   "title": "Cuba anuncia ruptura de relaciones diplom\u00e1ticas con Estados Unidos; busca evitar una escalada militar",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "El Nuevo D\u00eda",
    "url": "https://www.elnuevodia.com/noticias/mundo/notas/minuto-a-minuto-las-secuelas-del-ataque-de-estados-unidos-a-cuba",
    "title": "\ud83d\udd34Minuto a minuto: las secuelas del ataque de Estados Unidos a Cuba",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "El Comercio (Per\u00fa)",
-   "url": "https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-en-vivo-hoy-explosiones-en-la-habana-donald-trump-miguel-diaz-canel-y-mas-noticias-lbposting-noticia",
-   "title": "Estados Unidos ataca Cuba EN VIVO: todo lo que se sabe de las dos explosiones en La Habana y reacciones minuto a minuto",
    "tier": 2,
    "kind": "news"
   },
@@ -463,51 +646,9 @@
    "kind": "news"
   },
   {
-   "source": "La Tercera",
-   "url": "https://www.latercera.com/mundo/noticia/minuto-a-minuto-estados-unidos-lanza-ataque-contra-cuba",
-   "title": "Minuto a Minuto: Estados Unidos lanza ataque contra instalaciones en La Habana, Cuba",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
-   "title": "Cuba rompe relaciones diplom\u00e1ticas con EE.UU. luego del ataque \"limitado\" que caus\u00f3 un herido",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "El Pa\u00eds",
    "url": "https://elpais.com/us/2026-12-28/cuba-rompe-relaciones-con-estados-unidos-tras-el-ataque-militar-en-la-habana.html",
    "title": "Cuba rompe relaciones con Estados Unidos tras el ataque militar en La Habana",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "El Nuevo D\u00eda",
-   "url": "https://www.elnuevodia.com/noticias/mundo/notas/cuba-rompe-relaciones-diplomaticas-con-estados-unidos-tras-el-ataque-militar",
-   "title": "Cuba rompe relaciones diplom\u00e1ticas con Estados Unidos tras el ataque militar",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "La Tercera",
-   "url": "https://www.latercera.com/mundo/noticia/cuba-rompe-relaciones-diplomaticas-con-eeuu-tras-el-ataque-contra-la-habana",
-   "title": "Cuba rompe relaciones diplom\u00e1ticas con EE.UU. tras el ataque contra La Habana",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Infobae",
-   "url": "https://www.infobae.com/estados-unidos/2026/12/28/en-vivo-estados-unidos-lanzo-un-ataque-contra-cuba",
-   "title": "EN VIVO: Cuba rompi\u00f3 relaciones diplom\u00e1ticas con Estados Unidos tras la operaci\u00f3n militar en La Habana",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "La Naci\u00f3n",
-   "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-trump-ordeno-una-avanzada-contra-objetivos-militares-en-la-nid28122026",
-   "title": "Estados Unidos atac\u00f3 a Cuba, EN VIVO: La Habana rompi\u00f3 relaciones con Washington",
    "tier": 2,
    "kind": "news"
   },
@@ -529,13 +670,6 @@
    "source": "El Heraldo",
    "url": "https://www.elheraldo.co/mundo/2026/12/28/trump-compartio-imagenes-del-presunto-arsenal-cubano",
    "title": "Trump comparti\u00f3 im\u00e1genes del presunto arsenal cubano tras ataque en La Habana",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "La Tercera",
-   "url": "https://www.latercera.com/videos/noticia/eeuu-difunde-imagenes-de-armamento-cubano-tras-ataque-en-la-habana",
-   "title": "EE.UU. difunde im\u00e1genes de armamento cubano tras ataque en La Habana",
    "tier": 2,
    "kind": "news"
   },
@@ -585,13 +719,6 @@
    "source": "El Heraldo",
    "url": "https://www.elheraldo.co/colombia/2026/12/28/ataque-de-ee-uu-a-cuba-divide-a-la-politica-colombiana-uribe-y-duque-lo-respaldan-petro-lo-rechaza",
    "title": "Ataque de EE. UU. a Cuba divide a la pol\u00edtica colombiana: Uribe y Duque lo respaldan, Petro lo rechaza",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "La Naci\u00f3n",
-   "url": "https://www.lanacion.com.ar/el-mundo/un-analista-internacional-explico-en-detalle-el-ataque-militar-de-estados-unidos-contra-cuba-y-si-nid28122026",
-   "title": "Un analista internacional explic\u00f3 en detalle el ataque militar de Estados Unidos contra Cuba y si puede volver a ocurrir",
    "tier": 2,
    "kind": "news"
   },
@@ -669,27 +796,6 @@
    "source": "France 24",
    "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture",
    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Cyprus Mail",
-   "url": "https://cyprus-mail.com/2026/12/28/us-cuba-airstrikes-not-in-accordance-with-intl-law-cyprus-says",
-   "title": "US\u2019 Cuba airstrikes \u2018not in accordance with int\u2019l law\u2019, Cyprus says",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "France 24",
-   "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
-   "title": "Cuba: Trump issues stark warning after US airstrikes",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Taipei Times",
-   "url": "https://www.taipeitimes.com/News/front/archives/2026/12/29/2003870249",
-   "title": "Trump launches airstrikes into Cuba",
    "tier": 2,
    "kind": "news"
   },
@@ -883,6 +989,265 @@
    "kind": "news"
   },
   {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/espectaculos/roger-waters-jamie-lee-curtis-y-mas-artistas-repudiaron-el-ataque-estados-unidos-cuba-n6360252",
+   "title": "Roger Waters, Jamie Lee Curtis y m\u00e1s artistas repudiaron el ataque de Estados Unidos a Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/santiago-ford-y-el-ataque-de-estados-unidos-a-cuba-lo-que-paso-hoy-para-muchos-es-algo-muy-positivo",
+   "title": "Santiago Ford y el ataque de Estados Unidos a Cuba: \u201cLo que pas\u00f3 hoy para muchos es algo muy positivo\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/embajada-de-china-en-mexico-condena-ataque-militar-de-eu-contra-cuba-denuncia-grave-violacion-del-derecho-internacional",
+   "title": "Embajada de China en M\u00e9xico condena ataque militar de EU contra Cuba; denuncia grave violaci\u00f3n del derecho internacional",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/el-mundo/donald-trump-y-emmanuel-macron-se-cruzaron-en-redes-sociales-tras-el-ataque-de-estados-unidos-a-cuba-nid28122026",
+   "title": "Donald Trump y Emmanuel Macron se cruzaron en redes sociales tras el ataque de Estados Unidos a Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Nuevo D\u00eda",
+   "url": "https://www.elnuevodia.com/noticias/mundo/notas/el-ataque-de-estados-unidos-contra-cuba-es-completamente-ilegal",
+   "title": "\u201cEl ataque de Estados Unidos contra Cuba es completamente ilegal\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-replica-a-emmanuel-macron-por-cuestionar-el-ataque-a-cuba-y-le-pide-ocuparse-de-francia-estados-unidos-ultimas-noticia",
+   "title": "Trump replica a Macron por cuestionar el ataque a Cuba y le pide ocuparse de Francia",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/lifestyle/el-avion-de-combate-mas-letal-como-son-los-f-35-los-cazas-estadounidenses-que-protagonizaron-el-nid28122026",
+   "title": "\u201cEl avi\u00f3n de combate m\u00e1s letal\u201d: c\u00f3mo son los F-35, los cazas estadounidenses que protagonizaron el ataque sobre Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Clar\u00edn",
+   "url": "https://www.clarin.com/mundo/ataque-eeuu-cuba-lideres-cubanos-aceptan-negociar-bombardeos_0_8jjRgSirdB.html",
+   "title": "Ataque de EE.UU. a Cuba: si los l\u00edderes cubanos no aceptan negociar, habr\u00e1 m\u00e1s bombardeos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/fotos/20261228/11718330/ataque-ee-uu-cuba-regreso-sheikh-hasina-bangladesh-mas-imagenes-dia.html",
+   "title": "El ataque de EE.UU. en Cuba, el regreso de Sheikh Hasina a Bangladesh y m\u00e1s im\u00e1genes del d\u00eda",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/28/no-son-imagenes-del-ataque-de-eeuu-a-cuba-es-la-caida-de-una-avioneta-en-filadelfia",
+   "title": "No son im\u00e1genes del ataque de EE.UU. a Cuba, es la ca\u00edda de una avioneta en Filadelfia",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/politica/2026/12/28/paraguay-no-condena-agresion-militar-de-eeuu-a-cuba-y-reitera-critica-al-regimen-en-la-isla",
+   "title": "Paraguay no condena agresi\u00f3n militar de EE.UU. a Cuba y reitera cr\u00edtica al r\u00e9gimen en la isla",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/28/paraguay-expresa-preocupacion-por-ataque-de-eeuu-en-cuba-y-pide-proteger-a-la-poblacion",
+   "title": "Paraguay expresa preocupaci\u00f3n por ataque de EE.UU. en Cuba y pide proteger a la poblaci\u00f3n",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/internacional/20261228/11718057/italia-sobre-ataque-ee-uu-cuba-esperamos-haya-escalada.html",
+   "title": "China y Francia creen que el ataque de EE.UU. a Cuba \u201cviola el derecho internacional\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/28/el-ataque-de-eeuu-a-cuba-divide-al-espectro-politico-uruguayo",
+   "title": "El ataque de EE.UU. a Cuba divide al espectro pol\u00edtico uruguayo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/ataques-de-ee-uu-contra-cuba-claves-para-entender-lo-ocurrido/a-80309659?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Ataques de EE. UU. contra Cuba: claves para entender lo ocurrido",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cq6q15rdrqeo?at_medium=RSS&at_campaign=rss",
+   "title": "C\u00f3mo naci\u00f3 la hist\u00f3rica rivalidad entre EE.UU. y Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/28/el-petroleo-de-texas-baja-un-129-tras-el-ataque-de-eeuu-a-cuba",
+   "title": "El petr\u00f3leo de Texas baja un 1,29 % tras el ataque de EE.UU. a Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss",
+   "title": "Por qu\u00e9 EE.UU atac\u00f3 a Cuba y otras preguntas sobre la operaci\u00f3n militar contra la isla",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/28/oxfam-condena-el-ataque-de-eeuu-contra-cuba-y-alerta-de-una-mayor-crisis-humanitaria",
+   "title": "Oxfam condena el ataque de EE.UU. contra Cuba y alerta de una mayor crisis humanitaria",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+   "title": "Qu\u00e9 dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cu\u00e1l es la capacidad militar de la isla)",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/politica/20261228/11718429/viva-cuba-libre-espana-sale-calle-protestar-ataque-ee-uu-cuba.html",
+   "title": "\u201cViva Cuba libre\u201d, Espa\u00f1a sale a la calle para protestar contra el ataque de EE.UU. a Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
+   "title": "Por qu\u00e9 es tan significativo el ataque de EE.UU. a Cuba m\u00e1s all\u00e1 de los objetivos militares",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/28/sorpresa-y-desaprobacion-entre-los-cubanos-en-la-primera-jornada-tras-ataque-de-eeuu",
+   "title": "\"Sorpresa\" y \"desaprobaci\u00f3n\" entre los cubanos en la primera jornada tras ataque de EE.UU.",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/28/mexico-reporta-1592-connacionales-en-cuba-para-asistencia-consular-tras-ataque-de-eeuu",
+   "title": "M\u00e9xico reporta 1.592 connacionales en Cuba para asistencia consular, tras ataque de EE.UU.",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Indian Express",
+   "url": "https://indianexpress.com/article/world/united-states-attacks-cuba-russia-violates-international-law-yuri-ushakov-pete-hegseth-11024444",
+   "title": "Russia hits out at US for Cuba attack, says \u2018violates international law\u2019",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/28/experts-say-us-strike-on-cuba-violates-domestic-and-international-law?traffic_source=rss",
+   "title": "Experts say US strike on Cuba violates domestic and international law",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian World",
+   "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+   "title": "UK expresses \u2018concern\u2019 over US strike on Cuba without condemning Trump\u2019s actions",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC UK",
+   "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+   "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "France 24",
+   "url": "https://www.france24.com/en/video/20261228-us-cuba-marco-rubio-s-relationship-with-the-island",
+   "title": "US-Cuba: Marco Rubio's relationship with the island",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Politico Congress",
+   "url": "https://www.politico.com/live-updates/2026/12/28/congress/rubio-defends-us-strikes-in-cuba-01228399",
+   "title": "Rubio defends Cuba strikes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT U.S.",
+   "url": "https://www.nytimes.com/2026/12/28/us/politics/us-strike-cuba-marco-rubio.html",
+   "title": "Marco Rubio\u2019s Goal of Remaking Cuba Is Bolstered by U.S. Strikes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Politico Congress",
+   "url": "https://www.politico.com/live-updates/2026/12/28/congress/rubio-briefs-gang-of-8-01228813",
+   "title": "Rubio briefs Gang of 8",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/us-strike-cuba-marco-rubio-florida",
+   "title": "Cuba politics are personal for Rubio, and crucial for Florida Republicans.",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Defense News",
+   "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes",
+   "title": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Hacker News",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "title": "US launches airstrikes on Cuba",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Atlantic Council",
+   "url": "https://www.atlanticcouncil.org/content-series/fastthinking/whats-next-after-us-airstrikes-on-cuba",
+   "title": "What\u2019s next after US airstrikes on Cuba?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/gente/articulo/daniela-tapia-lanza-contundente-mensaje-contra-el-regimen-de-miguel-diaz-canel-tras-el-ataque-de-estados-unidos-en-cuba/202643",
+   "title": "Daniela Tapia lanza contundente mensaje contra el r\u00e9gimen de Miguel D\u00edaz-Canel tras el ataque de Estados Unidos en Cuba",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
    "source": "Semana",
    "url": "https://www.semana.com/mundo/articulo/miguel-diaz-canel-reaparece-vestido-de-militar-tras-ataque-de-ee-uu-en-la-habana-genocidio-y-exterminio/202616",
    "title": "Miguel D\u00edaz-Canel reaparece vestido de militar tras ataque de EE. UU. en La Habana: \u201cGenocidio y exterminio\u201d",
@@ -946,30 +1311,9 @@
    "kind": "news"
   },
   {
-   "source": "Semana",
-   "url": "https://www.semana.com/gente/articulo/daniela-tapia-lanza-contundente-mensaje-contra-el-regimen-de-miguel-diaz-canel-tras-el-ataque-de-estados-unidos-en-cuba/202643",
-   "title": "Daniela Tapia lanza contundente mensaje contra el r\u00e9gimen de Miguel D\u00edaz-Canel tras el ataque de Estados Unidos en Cuba",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
    "source": "The Hill",
    "url": "https://thehill.com/policy/international/6304188-cuba-expels-us-diplomats-strike",
    "title": "Cuba orders US diplomats out of the country",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Hacker News",
-   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-   "title": "US launches airstrikes on Cuba",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Atlantic Council",
-   "url": "https://www.atlanticcouncil.org/content-series/fastthinking/whats-next-after-us-airstrikes-on-cuba",
-   "title": "What\u2019s next after US airstrikes on Cuba?",
    "tier": 3,
    "kind": "news"
   },
@@ -1035,6 +1379,55 @@
    "title": "Foreign Friction: Cuba rejects US claims of weapons threat after strikes",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/mundo/articulo/trump-arremete-contra-macron-por-condenar-el-ataque-a-cuba-que-se-concentre-en-la-revolucion-francesa/202616",
+   "title": "Trump arremete contra Macron por condenar el ataque a Cuba: \u201cQue se concentre en la revoluci\u00f3n francesa\u201d",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/nacional/embajador-cuba-espana-tilda-accion-criminal-ilegal-ataque-anunciado-por-trump_7078188_0.html",
+   "title": "Marcelino Medina, embajador de Cuba en Espa\u00f1a, tilda de \"acci\u00f3n criminal e ilegal\" el ataque de Estados Unidos contra la isla",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/mundo/articulo/guterres-condena-ataque-de-ee-uu-a-cuba-y-pide-evitar-una-guerra-lo-ultimo-que-necesita-el-mundo/202625",
+   "title": "Guterres condena ataque de EE. UU. a Cuba y pide evitar una guerra: \u201cLo \u00faltimo que necesita el mundo\u201d",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/gente/articulo/periodista-yoani-sanchez-hace-delicada-denuncia-en-medio-de-tension-por-el-ataque-de-ee-uu-contra-cuba/202635",
+   "title": "Periodista Yoani S\u00e1nchez hace delicada denuncia en medio de tensi\u00f3n por el ataque de EE. UU. contra Cuba",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/confidenciales/articulo/zhu-jingyang-embajador-de-china-en-colombia-se-pronuncia-tras-el-ataque-de-ee-uu-a-cuba/202606",
+   "title": "Zhu Jingyang, embajador de China en Colombia, se pronuncia tras el ataque de EE. UU. a Cuba",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/6304903-mamdani-condemns-trump-cuba-strike",
+   "title": "Mamdani says he discussed \u2018illegal\u2019 Cuba attack with UN chief",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony",
+   "title": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.rte.ie/news/us/2026/1228/1604153-us-cuba",
@@ -1045,18 +1438,24 @@
    "scale": 7.5,
    "permanence": 6.5,
    "composite": 7.0
+  },
+  {
+   "at": "2026-12-28T23:00:39.659762+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-28T08:00:55+00:00",
  "merged_event_ids": [
-  "26e61df0e844b82a",
-  "3ac163676f371f65",
-  "8bdc7b46ba62b6b1",
-  "8bf5330408b31369",
-  "8fb137e06e75b7e4",
-  "ad0d0392ff2a495b",
-  "cd3b6878130dd7a1",
-  "d911a8d6444c64b7",
-  "fdb39009e59c2c9d"
+  "24c3fc834c2c5edb",
+  "27f0b8ba7d69a0f1",
+  "386d6a78c6e24717",
+  "53347af3a06f4032",
+  "55c0ac10b42f5539",
+  "ab807eed1eca55ef",
+  "b3afa93c2d97a002",
+  "b80c00edd43dc316",
+  "c99cf3cda6ab594a"
  ]
 }

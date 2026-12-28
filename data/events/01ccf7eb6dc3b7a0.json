@@ -1,21 +1,22 @@
 {
  "id": "01ccf7eb6dc3b7a0",
  "headline": "US Congress passes major bipartisan energy permitting reform legislation",
- "consensus_summary": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA) of 2026, a major energy permitting reform package aimed at accelerating infrastructure projects across the United States. The legislation modifies several bedrock environmental laws to streamline approvals for high-voltage transmission lines, fossil-fuel power plants, and pipelines. President Donald Trump has expressed support for the measure, which is expected to be signed into law.",
- "summary_long": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA) of 2026, a major energy permitting reform package aimed at accelerating infrastructure projects across the United States. The legislation modifies several bedrock environmental laws, including the Clean Water Act and the National Environmental Policy Act, to streamline approvals for high-voltage transmission lines, fossil-fuel power plants, and pipelines. President Donald Trump has praised the bill and is expected to sign it into law. The legislation has divided the environmental movement: clean-energy advocates and some climate-hawk lawmakers argue the provisions for transmission lines are essential to decarbonizing the power grid, while major green groups and tribal organizations oppose the rollbacks of environmental protections and potential benefits for fossil fuels.",
- "simple_summary": "The US Congress has passed a new law that makes it easier to build energy projects like power lines, power plants, and pipelines. The law changes some environmental rules to speed up construction. President Trump is expected to sign the bill, but it has divided environmental groups who disagree on whether it will help or hurt the climate.",
+ "consensus_summary": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA) of 2026, a sweeping energy permitting reform package aimed at accelerating infrastructure projects across the United States. The legislation, which cleared the House with bipartisan support following earlier passage in the Senate, is expected to be signed into law by President Donald Trump. The bill modifies several major environmental statutes to streamline approvals for power lines, fossil fuel infrastructure, and data centers.",
+ "summary_long": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA) of 2026, a sweeping energy permitting reform package aimed at accelerating infrastructure projects across the United States. The legislation cleared the House by a 249-176 vote following earlier passage in the Senate, and President Donald Trump is expected to sign it into law. BAAJA introduces significant changes to bedrock environmental statutes including the National Environmental Policy Act, Clean Water Act, and Endangered Species Act, seeking to speed up construction timelines for high-voltage transmission lines, fossil-fuel power plants, pipelines, and data centers. The bill has sharply divided environmental organizations and climate advocates. Supporters, including several prominent green groups and industry representatives, argue that easing the deployment of high-voltage transmission lines is essential for expanding renewable energy capacity and that the net effect will reduce carbon emissions. Opponents, however, contend that provisions weakening environmental oversight and protecting certain fossil-fuel permits will increase pollution and undermine long-term climate goals. Implementation of the new policies will depend heavily on upcoming federal rulemaking by regulatory agencies.",
+ "simple_summary": "The US Congress has passed a major new law to make it faster and easier to build energy projects like power lines and power plants. The bill has split environmental groups, with some supporting it because it helps build green energy lines, while others worry it will make it too easy to build fossil fuel projects. The bill now goes to President Trump to be signed into law.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Outlets differ on whether the net climate impact of the permitting reforms will reduce or increase greenhouse gas emissions."
+   "type": "forecast",
+   "text": "Independent modeling firms disagree on whether the net emissions outcome of the permitting reforms will be positive or negative."
   }
  ],
- "scale": 5.5,
+ "scale": 6.0,
  "permanence": 5.0,
- "composite": 5.2,
+ "composite": 5.5,
  "pre_score": 4.6,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -82,9 +83,15 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 5.5,
+   "scale": 5.0,
    "permanence": 5.0,
-   "composite": 5.2
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-28T23:00:39.659762+00:00",
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

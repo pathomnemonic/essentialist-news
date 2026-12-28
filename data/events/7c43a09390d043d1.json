@@ -1,27 +1,21 @@
 {
  "id": "7c43a09390d043d1",
- "headline": "US House Unanimously Passes Bipartisan Semiconductor Export Restrictions Targeting China",
- "consensus_summary": "The United States House of Representatives has unanimously approved legislation designed to restrict China's access to advanced semiconductor technology and cutting-edge artificial intelligence hardware. The vote prompted an immediate decline in global semiconductor stocks and drew critical responses from Beijing as well as international allies, raising new concerns over escalating trade tensions.",
- "summary_long": "The United States House of Representatives has unanimously passed legislation aimed at tightening export controls on cutting-edge semiconductor technology destined for China. Designed to impede Beijing's advancement in frontier artificial intelligence capabilities, the bill's passage led to an immediate drop in global semiconductor equities as markets reacted to renewed trade friction. The legislative action, coinciding with the final days of the congressional session, has introduced fresh uncertainty into global supply chains and drawn immediate pushback from Chinese officials and international trading partners who warn of potential retaliatory measures.",
- "simple_summary": "The United States House of Representatives voted to make it much harder for China to buy advanced computer chips used for artificial intelligence. This vote caused computer chip company stocks to drop in value. China and some other countries criticized the new rules.",
- "sources_differ": [
-  {
-   "type": "interpretation",
-   "text": "Outlets differ on whether the bills represent a routine end-of-session measure or a significant escalation that risks immediate trade retaliation."
-  }
- ],
- "scale": 5.5,
- "permanence": 5.0,
- "composite": 5.2,
+ "headline": "House unanimously sends chip export curbs to Trump",
+ "consensus_summary": "The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence.",
+ "summary_long": "The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence.",
+ "simple_summary": "The bill is intended to make it harder for China to obtain cutting-edge semiconductor technology used to power frontier artificial intelligence.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [
-  "intent_cap"
+  "plateau_reranked"
  ],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Geopolitics",
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -35,14 +29,9 @@
  ],
  "translated_from": null,
  "regions": [
-  "Asia",
-  "North America"
+  "Asia"
  ],
- "subtopics": [
-  "Artificial Intelligence",
-  "Chips",
-  "Elections"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -86,9 +75,15 @@
  "score_history": [
   {
    "at": "2026-12-21T06:24:20+00:00",
-   "scale": 5.5,
-   "permanence": 5.0,
-   "composite": 5.2
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-28T23:00:39.659762+00:00",
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-21T06:24:20+00:00"

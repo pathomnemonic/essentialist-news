@@ -18,11 +18,13 @@
    "text": "Analysts debate whether the strikes represent a genuine tactical countermeasure against new threats or a political display of force aimed at domestic audiences prior to a congressional power shift."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 5.5,
+ "composite": 5.5,
  "pre_score": 7.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -409,6 +411,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-28T23:00:39.659762+00:00",
+   "scale": 5.5,
+   "permanence": 5.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-28T07:33:00+00:00"
