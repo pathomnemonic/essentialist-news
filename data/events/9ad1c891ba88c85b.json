@@ -10,23 +10,25 @@
    "text": "While the BBC and Courthouse News focus on the immediate travel and infrastructure impact, The Guardian frames the event within the context of record-breaking warm temperatures in the UK."
   }
  ],
- "scale": 2.5,
+ "scale": 2.0,
  "permanence": 2.0,
- "composite": 2.2,
+ "composite": 2.0,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Climate & Energy"
  ],
- "source_count": 3,
- "outlet_count": 3,
+ "source_count": 5,
+ "outlet_count": 5,
  "lineage_count": 3,
  "news_source_count": 3,
  "news_lineage_count": 3,
  "analysis_sources": [],
- "item_count": 3,
+ "item_count": 6,
  "languages": [
   "en"
  ],
@@ -42,7 +44,9 @@
  "sources": [
   "BBC Science",
   "Courthouse News Service",
-  "The Guardian Climate Crisis"
+  "Phys.org",
+  "The Guardian Climate Crisis",
+  "The Hill"
  ],
  "links": [
   {
@@ -60,9 +64,30 @@
    "kind": "news"
   },
   {
+   "source": "BBC Science",
+   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+   "title": "US storm continues to disrupt holiday travel",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Courthouse News Service",
    "url": "https://www.courthousenews.com/christmas-eve-to-bring-rain-and-snow-in-northern-california-possible-flooding-in-the-south",
    "title": "Christmas Eve to bring rain and snow in Northern California, possible flooding in the south",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel",
+   "title": "Winter storms disrupt Christmas travel",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Phys.org",
+   "url": "https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html",
+   "title": "Wretched US weather prompts holiday travel chaos",
    "tier": 3,
    "kind": "news"
   }
@@ -77,5 +102,8 @@
    "composite": 2.2
   }
  ],
- "event_date": "2026-12-25T01:07:24+00:00"
+ "event_date": "2026-12-25T01:07:24+00:00",
+ "merged_event_ids": [
+  "caccd383da9dfc36"
+ ]
 }
