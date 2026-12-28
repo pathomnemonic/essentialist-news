@@ -1,24 +1,19 @@
 {
  "id": "b8a65b1294485aab",
- "headline": "OpenAI Releases GPT-6.2 Cyber for Autonomous Vulnerability Exploitation and Patching",
- "consensus_summary": "OpenAI has introduced GPT-6.2 Cyber, a specialized artificial intelligence model designed to conduct automated vulnerability research, execute binary reverse engineering, and patch software systems without needing access to source code. Evaluated across frameworks such as ExploitBench Plus and Binary ExploitBench, the model demonstrated high success rates in generating working exploits and locating complex vulnerability chains in compiled firmware and operating systems. Access to the system is being granted to select enterprise and defensive security customers through the Daybreak platform under controlled deployment conditions.",
- "summary_long": "OpenAI has officially released GPT-6.2 Cyber, a foundation model engineered specifically for autonomous cybersecurity tasks, including offensive vulnerability discovery and binary patching. According to the company's evaluations, the model significantly outperforms previous iterations and comparable commercial systems in achieving arbitrary code execution and bypassing standard production security mitigations like address space layout randomization with minimal human intervention. Alongside the cyber-focused model, OpenAI is expanding access to general-purpose variants such as GPT-6.3 Astra with reduced refusals for defensive tasks. The software is currently made available to vetted customers under restricted deployment parameters via the Daybreak Red and Blue services, with the stated intention of helping defenders identify and remediate complex exploit chains before malicious actors can leverage them.",
- "simple_summary": "OpenAI built a new computer model that can automatically find security flaws in software and fix them without seeing the original source code. The system is designed to help security experts find weaknesses quickly, though it also has advanced capabilities for launching digital attacks. The company is sharing this tool with approved business customers under strict safety rules.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "While OpenAI emphasizes defensive patching and vulnerability discovery, technical outlets highlight the model's high capability for generating complex exploits."
-  }
- ],
- "scale": 7.5,
- "permanence": 7.0,
- "composite": 7.2,
+ "headline": "Introducing GPT\u20116.2 Cyber and cyber-critical models in Daybreak",
+ "consensus_summary": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.",
+ "summary_long": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code. We are introducing GPT\u20116.2 Cyber, our strongest model for finding exploits, patching associated bugs, and redteaming the robustness of its own patches. We\u2019re also expanding access to three of our most capable general-purpose models with fewer refusals for cybersecurity tasks like finding, validating, and patching zero-day vulnerabilities.",
+ "simple_summary": "A leap forward in autonomous cybersecurity research, from working exploits to tested fixes, even without source code.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.3,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -32,9 +27,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Artificial Intelligence"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -70,9 +63,9 @@
  "score_history": [
   {
    "at": "2026-12-21T00:00:00+00:00",
-   "scale": 7.5,
-   "permanence": 7.0,
-   "composite": 7.2
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-21T00:00:00+00:00"

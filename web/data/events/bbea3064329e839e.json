@@ -1,0 +1,95 @@
+{
+ "id": "bbea3064329e839e",
+ "headline": "Google Replaces Gemini Custom Gems with Universal Skills and Adds Cryptography Guardrails",
+ "consensus_summary": "Google has begun replacing its custom Gemini chatbot features, known as Gems, with a new system called Skills, which are available to both free and paid users. At the same time, the company rolled out new safety guardrails for its Gemini models to prevent them from being utilized to break widely used cryptography standards.",
+ "summary_long": "Google is transitioning its customized chatbot features, formerly called Gems, into a new framework named Skills across personal and workspace accounts. Unlike Gems, which were previously siloed and initially restricted to paying subscribers, Skills can be integrated into any Gemini chat, combined with other functions, and invoked automatically based on context or manually via a backslash command. Concurrently, Google DeepMind has introduced technical guardrails to its flagship and midtier Gemini models to restrict capabilities that could potentially weaken or compromise standard encryption methods. This update addresses growing concerns regarding the safety implications of advanced language models possessing cryptographic utility, balancing user accessibility with security limitations.",
+ "simple_summary": "Google is updating its Gemini artificial intelligence to replace custom chat helpers, called Gems, with a new system named Skills that works for everyone. At the same time, Google is adding safety rules to stop the artificial intelligence from being used to break digital security and computer encryption.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the user-facing transition from Gems to Skills, while others focus primarily on the new cryptographic safety guardrails."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
+ "pre_score": 5.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 5,
+ "news_source_count": 5,
+ "news_lineage_count": 5,
+ "analysis_sources": [],
+ "item_count": 5,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Malay Mail",
+  "SiliconANGLE",
+  "TechCrunch",
+  "TechRepublic",
+  "Wired"
+ ],
+ "links": [
+  {
+   "source": "Wired",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+   "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Malay Mail",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/28/google-puts-gemini-ai-on-a-tighter-leash-over-fears-of-encryption-breaking-attacks/248737",
+   "title": "Google puts Gemini AI on a tighter leash over fears of encryption-breaking attacks",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography",
+   "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-google-gemini-cryptography-safeguards",
+   "title": "Gemini\u2019s New Cryptography Safeguards: What Researchers Need to Know",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-26T10:30:00+00:00",
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
+  }
+ ],
+ "event_date": "2026-12-26T10:30:00+00:00"
+}
