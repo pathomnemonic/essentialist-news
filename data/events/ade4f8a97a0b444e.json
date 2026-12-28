@@ -1,19 +1,25 @@
 {
  "id": "ade4f8a97a0b444e",
- "headline": "There has never been a scandal like the Jensen Huang affair",
- "consensus_summary": "A journey through the annals of corporate crises",
- "summary_long": "A journey through the annals of corporate crises",
- "simple_summary": "A journey through the annals of corporate crises",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Nvidia CEO Jensen Huang resigns following scandal involving alleged Chinese spy and GPU smuggling",
+ "consensus_summary": "Nvidia chief executive Jensen Huang has stepped down after a major scandal involving an alleged affair with a Chinese spy and the unauthorized smuggling of approximately 240,000 graphics processing units into China. The controversy has also drawn scrutiny toward the United States commerce secretary due to political briefings on the matter, forcing the foundational artificial intelligence chipmaker to navigate a sudden leadership transition.",
+ "summary_long": "Nvidia chief executive Jensen Huang has departed the company following revelations of a personal relationship with an alleged Chinese spy and GPU smuggler, a crisis that has also implicated members of the United States cabinet. Reports indicate that hundreds of thousands of high-performance artificial intelligence processors were smuggled into China despite export controls, raising severe national security and regulatory concerns. Because Nvidia's corporate identity and market dominance have been deeply intertwined with Huang's personal leadership, his sudden exit forces the firm into an unprecedented transition. The fallout threatens to permanently alter the governance and political standing of the world's most critical semiconductor manufacturer.",
+ "simple_summary": "The leader of Nvidia, the company that makes the most important computer chips for artificial intelligence, has resigned. He left his job after getting involved in a scandal about secret chips being sent to China. The company now has to find a way to run without the person who built it.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Business outlets focus primarily on corporate governance and Nvidia's succession crisis, while technology and political reporting emphasize national security breaches and silicon valley culture."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 7.0,
+ "composite": 7.2,
  "pre_score": 5.2,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -26,8 +32,14 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
- "subtopics": [],
+ "regions": [
+  "Asia",
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -84,9 +96,9 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 7.0,
+   "composite": 7.2
   }
  ],
  "event_date": "2026-11-11T00:56:40+00:00"

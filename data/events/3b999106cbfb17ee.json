@@ -1,27 +1,29 @@
 {
  "id": "3b999106cbfb17ee",
- "headline": "International Space Station experiences external cooling loop failure",
- "consensus_summary": "One of the two external cooling loops on the International Space Station unexpectedly shut down, prompting engineers to power down nonessential equipment to manage internal temperatures while the crew remains safe.",
- "summary_long": "One of the two external cooling loops on the International Space Station unexpectedly shut down, forcing NASA engineers to scramble and power down nonessential equipment to manage heat generation inside the orbiting laboratory. The station's life support systems, critical electrical components, and science hardware remain intact, and the crew of three Americans, three Russians, and one Canadian is safe and habitable. Attempts to restart the faulty loop have failed, leaving ground teams to assess options that may include spacewalks to replace the broken pump with an onboard spare. Similar cooling system failures occurred in 2010 and 2013 and were successfully resolved through extravehicular activities, though the timing presents logistical challenges for holiday staffing as engineers work toward a resolution.",
- "simple_summary": "A cooling system on the International Space Station broke unexpectedly. The astronauts are safe, and the crew turned off some equipment to keep the station from getting too hot. Engineers are working on a plan to fix the broken part.",
+ "headline": "Cooling System Malfunction Occurs on International Space Station",
+ "consensus_summary": "One of the two external thermal control loops on the International Space Station unexpectedly shut down, prompting NASA engineers to power down nonessential equipment and begin troubleshooting the hardware.",
+ "summary_long": "One of the two external thermal control loops on the International Space Station unexpectedly shut down, prompting NASA engineers to power down nonessential equipment and begin troubleshooting the hardware. The station's crew remains safe, and critical life support systems and science hardware are unaffected. Similar cooling loop failures occurred in 2010 and 2013 and were successfully resolved through spacewalks by astronauts to replace faulty components with spares already stored on the station.",
+ "simple_summary": "A machine that helps keep the International Space Station cool has broken down. The astronauts are safe, and engineers are working on a plan to fix the broken part.",
  "sources_differ": null,
  "scale": 2.0,
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 4.2,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Science & Medicine"
  ],
- "source_count": 3,
- "outlet_count": 3,
+ "source_count": 4,
+ "outlet_count": 4,
  "lineage_count": 3,
  "news_source_count": 3,
  "news_lineage_count": 3,
  "analysis_sources": [],
- "item_count": 3,
+ "item_count": 7,
  "languages": [
   "en"
  ],
@@ -31,6 +33,7 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
+  "BBC Science",
   "Popular Science",
   "Scientific American",
   "Space.com"
@@ -40,6 +43,20 @@
    "source": "Scientific American",
    "url": "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component",
    "title": "NASA\u2019s International Space Station reports serious malfunction in a critical component",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Science",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Science",
+   "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
+   "title": "Christmas Eve spacewalk crew encounters \u2018repeated problems\u2019 during urgent repair",
    "tier": 2,
    "kind": "news"
   },
@@ -56,6 +73,20 @@
    "title": "International Space Station faces unexpected trouble in critical system",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "Popular Science",
+   "url": "https://www.popsci.com/science/nasa-iss-repair-livestream-christmas-eve",
+   "title": "NASA will livestream ISS repairs this Christmas Eve",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
+   "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component",
@@ -68,5 +99,8 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-22T02:49:33+00:00"
+ "event_date": "2026-12-22T02:49:33+00:00",
+ "merged_event_ids": [
+  "888cb9ce06cc1451"
+ ]
 }
