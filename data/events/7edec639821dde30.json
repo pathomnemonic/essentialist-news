@@ -1,25 +1,19 @@
 {
  "id": "7edec639821dde30",
- "headline": "New York Governor Vetoes Legislation Enabling Plug-In Solar Deployment",
- "consensus_summary": "New York Governor Kathy Hochul vetoed a bill that would have established a regulatory framework for plug-in solar panels, also known as balcony solar, which allow residents and renters to generate electricity by plugging small photovoltaic units directly into standard household outlets.",
- "summary_long": "New York Governor Kathy Hochul has vetoed a piece of legislation designed to facilitate the adoption of plug-in solar technology across the state. The bill, which had passed through the state legislature, aimed to clear regulatory hurdles for small-scale photovoltaic systems that can be easily installed on balconies or porches and plugged directly into standard household outlets to offset electricity bills. While ten other states have moved to adopt or integrate these simplified solar options, New York's late-stage rejection leaves renters and urban residents without a standardized pathway to deploy the technology, creating a notable roadblock for distributed generation in the state's renewable energy landscape.",
- "simple_summary": "The governor of New York blocked a new law that would have let people use small, easy-to-install solar panels on their balconies. These panels let renters make their own electricity by plugging them right into wall outlets. Ten other states already allow this, but New York will not.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Outlets frame the veto either as an isolated regulatory setback for renters or as part of a broader friction point involving national climate policy discussions."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Small Solar Hits a Big Roadblock",
+ "consensus_summary": "New York\u2019s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+ "summary_long": "New York\u2019s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+ "simple_summary": "New York\u2019s governor vetoed a plug-in solar bill, a misleading video from Howard Lutnick, the commerce secretary, and more climate news.",
+ "sources_differ": null,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Climate & Energy",
-  "Policy & Law"
+  "Climate & Energy"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -34,7 +28,6 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Legislation",
   "Renewables"
  ],
  "single_source": false,
@@ -61,16 +54,16 @@
    "kind": "news"
   },
   {
-   "source": "Electrek",
-   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no",
-   "title": "10 states have adopted plug-in solar \u2013 New York just said no",
+   "source": "Canary Media",
+   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
+   "title": "New York plug-in solar bill blocked by last-minute veto",
    "tier": 3,
    "kind": "news"
   },
   {
-   "source": "Canary Media",
-   "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
-   "title": "New York plug-in solar bill blocked by last-minute veto",
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no",
+   "title": "10 states have adopted plug-in solar \u2013 New York just said no",
    "tier": 3,
    "kind": "news"
   }
@@ -80,9 +73,9 @@
  "score_history": [
   {
    "at": "2026-12-21T10:53:09+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-21T10:53:09+00:00"
