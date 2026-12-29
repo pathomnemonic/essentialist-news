@@ -1,24 +1,19 @@
 {
  "id": "d3b73f85ae7897ce",
- "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS with expanded capabilities and safety controls",
- "consensus_summary": "Anthropic has launched its Claude Opus 5.6 and Claude Sonnet 5.6 AI models, making them available on Amazon Bedrock and the Claude Platform on AWS. The new models feature improvements in coding, visual and spatial reasoning, and agentic workflows, alongside built-in security safeguards that handle sensitive requests in domains such as biology, cryptography, and cybersecurity by routing them or applying restrictions.",
- "summary_long": "Anthropic has officially launched Claude Opus 5.6 and Claude Sonnet 5.6, rolling them out immediately on Amazon Bedrock and the Claude Platform on AWS. The release introduces substantial performance gains over previous versions, particularly in complex coding, multi-step agent execution, and visual-spatial reasoning tasks like 3D prototyping and simulation building. Alongside these updates, the models incorporate automated safeguards designed to detect sensitive prompts involving cryptography, biology, and cybersecurity, occasionally restricting queries or falling back to older model versions. Additionally, the release coincides with broader client-side features enabling automated website sign-ins on desktop and mobile operating systems.",
- "simple_summary": "An artificial intelligence company named Anthropic has released two new computer models called Claude Opus 5.6 and Claude Sonnet 5.6. These new models are better at writing computer code, reading pictures, and helping people finish complicated tasks. They also include built-in safety rules to prevent users from asking for dangerous information.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the commercial availability on cloud platforms, while others highlight the new cryptographic and cybersecurity safety restrictions."
-  }
- ],
+ "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+ "consensus_summary": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS.",
+ "summary_long": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS. Claude Opus 5.6 is the most intelligent Opus model for complex coding and professional work. Claude Sonnet 5.6 is a step up for the coding, agent, and knowledge work teams run on every day.",
+ "simple_summary": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS.",
+ "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 6,
  "outlet_count": 6,

@@ -1,19 +1,23 @@
 {
  "id": "5c83078432d3ea52",
- "headline": "US House Panel Schedules February Hearing with Major AI Executives",
- "consensus_summary": "The incoming Democratic leadership of the US House Energy and Commerce Committee has scheduled a February hearing featuring the chief executives of leading artificial intelligence companies, including Anthropic, Alphabet, Meta, OpenAI, and SpaceX. Committee leaders stated the session is intended to lay the groundwork for establishing formal federal regulations and enforceable guardrails on the rapidly developing technology.",
- "summary_long": "The US House Energy and Commerce Committee has announced a February 9 hearing that will bring together the chief executive officers of several prominent artificial intelligence firms, such as Anthropic's Dario Amodei, Alphabet's Sundar Pichai, Meta's Mark Zuckerberg, OpenAI's Sam Altman, and SpaceX's Elon Musk. This development follows a shift in congressional control, with incoming Democratic leaders aiming to increase federal oversight and introduce binding legislative rules for the sector. While lawmakers have repeatedly signaled intentions to regulate artificial intelligence amid concerns over safety, employment, and intellectual property, the upcoming hearing represents an organizational step toward potential future policymaking rather than the enactment of new laws.",
- "simple_summary": "Leaders in the US House of Representatives have invited the heads of major technology and artificial intelligence companies to a meeting in February. Lawmakers want to talk about new rules and safety limits for artificial intelligence technology as it continues to grow.",
- "sources_differ": null,
+ "headline": "US Supreme Court schedules oral arguments for February on Trump administration's no-bond immigration detention policy",
+ "consensus_summary": "The United States Supreme Court has scheduled oral arguments for February 2027 to review the legality of the Trump administration's policy denying bond hearings to certain detained immigrants. The legal challenge forms part of a broader docket addressing executive branch immigration directives.",
+ "summary_long": "The United States Supreme Court has set oral arguments for February 2027 to determine the constitutionality of the Trump administration's policy denying bond hearings to specific categories of detained immigrants. This case represents a major judicial test of executive authority over immigration enforcement and detention standards. The outcome of the Supreme Court's review will directly shape federal detention practices and determine the legal bounds within which the administration can execute its enforcement agenda. Multiple legal analysts note that this case is among the most prominent immigration disputes scheduled for the court's current term, carrying significant implications for administrative law and individual rights.",
+ "simple_summary": "The Supreme Court will hold a hearing in February to decide if the government can keep certain immigrants in jail without giving them a chance to ask for bail. This court case will decide the rules for how the government handles immigration detention.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the broader administration agenda, while others focus specifically on the procedural timeline of the bond hearings."
+  }
+ ],
  "scale": 5.0,
- "permanence": 2.5,
- "composite": 3.8,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 5.0,
  "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology",
   "Policy & Law"
  ],
  "source_count": 5,
@@ -27,9 +31,12 @@
   "en"
  ],
  "translated_from": null,
- "regions": [],
+ "regions": [
+  "North America"
+ ],
  "subtopics": [
-  "Artificial Intelligence"
+  "Courts",
+  "Immigration"
  ],
  "single_source": false,
  "early_developing": false,
@@ -56,13 +63,6 @@
    "kind": "news"
   },
   {
-   "source": "Bloomberg Law News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEIwSzFWZ21sTjIxaThjVDNGaG81bjZ2bkRDOWpJUmRfa18xV19NOWpoSWwwV3lJSnBPWGhLSGpfR3RSbXRKbm05bEU0Zjg0eDlaZGhWd05NU1JlaTFQZm41dEo2RDlNTDZmM1ZRelRzdDRnMWNHSVlJbTdadkVjX1VnRnFleHY5NkZQazVDLWJNN3IwRUVpZEZWQkYyQ0pnUXVzaEpLOHY?oc=5",
-   "title": "Trump Priorities Driving Supreme Court\u2019s Busy Immigration Docket",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
    "source": "Law Commentary",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObHZFLVVnVkFEMEZuaUxDZy1COVJFYXl5Y3g4V2pGbnY4RDNtQmFydE9JTEN1QnJvYUhnQ2Y0YnJYMHIxcDE0S09LS3NvYjhHWlVsd0s3QmJia1hFeEZBWmlBX0doOWRkUmxkWmU5MFNJTzhNS0tWbTZBSkhmMVZLYURrRWtsQnFNdmVsdGMzTUtCOGtSY1Vr?oc=5",
    "title": "Supreme Court Sets February Hearing on Trump\u2019s No-Bond Immigration Policy",
@@ -75,17 +75,24 @@
    "title": "Supreme Court Sets Feb. 22 Argument on Immigration Bond Hearings",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "Bloomberg Law News",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeEIwSzFWZ21sTjIxaThjVDNGaG81bjZ2bkRDOWpJUmRfa18xV19NOWpoSWwwV3lJSnBPWGhLSGpfR3RSbXRKbm05bEU0Zjg0eDlaZGhWd05NU1JlaTFQZm41dEo2RDlNTDZmM1ZRelRzdDRnMWNHSVlJbTdadkVjX1VnRnFleHY5NkZQazVDLWJNN3IwRUVpZEZWQkYyQ0pnUXVzaEpLOHY?oc=5",
+   "title": "Trump Priorities Driving Supreme Court\u2019s Busy Immigration Docket",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.channelnewsasia.com/business/us-house-panel-sets-february-hearing-leading-ai-executives-6741771",
  "story_arc_id": null,
  "score_history": [
   {
-   "at": "2026-12-28T14:00:00+00:00",
+   "at": "2026-12-28T14:00:41+00:00",
    "scale": 5.0,
-   "permanence": 2.5,
-   "composite": 3.8
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
- "event_date": "2026-12-28T14:00:00+00:00"
+ "event_date": "2026-12-28T14:00:41+00:00"
 }
