@@ -1,19 +1,25 @@
 {
  "id": "9d3e5ad8a05ead19",
- "headline": "SpaceX says it throttled Ukraine\u2019s drone forces",
- "consensus_summary": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
- "summary_long": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
- "simple_summary": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
- "sources_differ": null,
+ "headline": "SpaceX acknowledges restricting Starlink connectivity for Ukrainian drone operations",
+ "consensus_summary": "SpaceX has formally acknowledged that it intentionally throttled Starlink satellite internet access for Ukrainian military forces to prevent unauthorized drone usage. The confirmation follows months of scrutiny and congressional inquiries regarding disruptions to Ukrainian defense communications.",
+ "summary_long": "SpaceX has publicly confirmed that it restricted Starlink satellite speeds for Ukrainian military forces, attributing the action to unauthorized drone operations that violated contractual terms. The admission provides official clarity on operational disruptions experienced by Ukraine's defense forces earlier in the conflict, which had previously been the subject of speculation and congressional concern in the United States. While SpaceX defended the restrictions as a necessary measure to curb unauthorized use of its network for offensive drone deployment, the disclosure has intensified political debate regarding the geopolitical influence wielded by private commercial satellite operators in active war zones.",
+ "simple_summary": "SpaceX admitted that it slowed down its internet service for the Ukrainian military. The company said it did this because the service was being used for military drones in ways that were not allowed. This admission comes after months of questions from politicians about why the internet service had slowed down.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the technical contract violations cited by SpaceX, while others focus on the political fallout and congressional inquiries facing CEO Elon Musk."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 5.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "AI & Technology"
  ],
  "source_count": 9,
  "outlet_count": 9,
@@ -27,9 +33,7 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "Europe"
- ],
+ "regions": [],
  "subtopics": [],
  "single_source": false,
  "early_developing": false,
@@ -115,8 +119,8 @@
   {
    "at": "2026-12-23T20:10:34+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-23T20:10:34+00:00"
