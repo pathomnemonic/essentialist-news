@@ -1,0 +1,105 @@
+{
+ "id": "9adb258183e44350",
+ "headline": "Google Implements Safeguards in Gemini AI Models to Restrict Cryptography-Breaking Capabilities",
+ "consensus_summary": "Google has begun rolling out policy updates and technical guardrails for its Gemini artificial intelligence models to prevent users from leveraging the technology to break standard cryptographic protocols. The deployment follows joint warnings issued in December by the U.S. National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the National Cyber Director regarding artificial intelligence security risks, as well as similar safety measures adopted by rival AI developers Anthropic and OpenAI.",
+ "summary_long": "Google has begun rolling out policy updates and technical guardrails for its Gemini artificial intelligence models to prevent users from leveraging the technology to break standard cryptographic protocols. The deployment follows joint warnings issued in December by the U.S. National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the National Cyber Director regarding artificial intelligence security risks, as well as similar safety measures adopted by rival AI developers Anthropic and OpenAI. Google stated that the delay in implementing its own restrictions compared to competitors was intended to preserve legitimate access for security researchers and developers performing tasks such as post-quantum cryptography migration, though the company acknowledges the new measures may occasionally produce unnecessary refusals.",
+ "simple_summary": "Google is updating its Gemini artificial intelligence to stop people from using it to break computer security codes. This comes after U.S. government agencies warned that advanced AI could threaten standard digital security. Other AI companies like OpenAI and Anthropic have recently taken similar steps to lock down their software.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize competitive pressure from rival AI firms like Anthropic and Claude, while others focus on direct compliance with U.S. government cybersecurity warnings."
+  }
+ ],
+ "scale": 4.5,
+ "permanence": 4.0,
+ "composite": 4.2,
+ "pre_score": 5.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 6,
+ "outlet_count": 6,
+ "lineage_count": 6,
+ "news_source_count": 6,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Regulation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Engadget",
+  "SiliconANGLE",
+  "TechCrunch",
+  "TechRepublic",
+  "ibtimes.co.uk",
+  "timesofindia.indiatimes.com"
+ ],
+ "links": [
+  {
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+   "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+   "title": "Google says it\u2019s adding guardrails to prevent Gemini from weakening cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "ibtimes.co.uk",
+   "url": "https://www.ibtimes.co.uk/google-gemini-safeguards-nsa-ai-encryption-warning-1841317",
+   "title": "Google Adds Gemini Encryption Safeguards After NSA Warns of a  Significant Threat  to Cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography",
+   "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-google-gemini-cryptography-safeguards",
+   "title": "Gemini\u2019s New Cryptography Safeguards: What Researchers Need to Know",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "timesofindia.indiatimes.com",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-google-announces-gemini-will-refuse-cryptography-breaking-work-it-makes-a-promise-to-developers-researchers-and-why-they-can-thank-claude-troubles-for-this/articleshow/137127369.cms",
+   "title": "Google Gemini Encryption Safeguards : As Google announces Gemini will refuse cryptography - breaking work ; it makes a  promise  to developers , researchers ; and why they can thank  Claude trouble for this",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-27T19:32:22+00:00",
+   "scale": 4.5,
+   "permanence": 4.0,
+   "composite": 4.2
+  }
+ ],
+ "event_date": "2026-12-27T19:32:22+00:00"
+}
