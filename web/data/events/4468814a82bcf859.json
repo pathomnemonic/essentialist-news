@@ -5,11 +5,13 @@
  "summary_long": "Researchers at Wakefield discovered a critical security flaw in the GNU C Library (glibc) that has persisted for over two decades, affecting major Linux distributions including Debian, Ubuntu, RHEL, and Fedora. The vulnerability allows a local user to escalate privileges to root by manipulating the 'OUTPUT_CHARSET' environment variable, which was originally introduced in 1999 to handle character set overrides. The issue arises because glibc fails to sanitize this variable in setuid programs, leading to an out-of-bounds memory read and a subsequent format string vulnerability when error messages are processed. While the vulnerability was theoretically possible for years, recent changes to how glibc handles character set parsing in 2020 inadvertently made the exploit more reliable. The glibc security team has released a patch that adds 'OUTPUT_CHARSET' to the list of restricted environment variables and ensures that gettext ignores the variable when running in secure mode.",
  "simple_summary": "A security flaw found in a core part of the Linux operating system has existed for 26 years. This bug allows a regular user on a computer to trick the system into giving them full administrative control. Developers have now released a fix to close this security hole.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -67,6 +69,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T20:08:49.363523+00:00",
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-29T20:01:30+00:00"

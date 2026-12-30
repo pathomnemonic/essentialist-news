@@ -5,11 +5,13 @@
  "summary_long": "The James Webb Space Telescope has identified numerous 'little red dots' and massive quasars dating back to within 500 million years of the Big Bang, which possess masses millions to billions of times that of the sun. Traditional astrophysical models previously held that supermassive black holes grew gradually from the remnants of collapsed stars, but the sheer size and early appearance of these objects indicate that this growth mechanism is insufficient. Researchers are now investigating alternative theories, including the direct collapse of massive gas clouds and the existence of quasi-stars, to explain how these gravitational giants formed so rapidly. These observations represent a significant shift in cosmology, as they force scientists to reconsider the timeline and mechanisms governing the evolution of the early universe.",
  "simple_summary": "The James Webb Space Telescope has found giant black holes that formed much earlier in the universe's history than scientists thought possible. These black holes are so big that they could not have grown from regular stars in the time available. This discovery means experts must now rethink how the universe and its galaxies first began.",
  "sources_differ": null,
- "scale": 3.0,
- "permanence": 6.0,
- "composite": 4.5,
+ "scale": 3.5,
+ "permanence": 6.5,
+ "composite": 5.0,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -67,6 +69,12 @@
    "scale": 3.0,
    "permanence": 6.0,
    "composite": 4.5
+  },
+  {
+   "at": "2026-12-30T20:08:49.363523+00:00",
+   "scale": 3.5,
+   "permanence": 6.5,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-23T17:02:26+00:00"

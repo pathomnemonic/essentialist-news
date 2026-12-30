@@ -1,19 +1,24 @@
 {
  "id": "63c3d6f564248d42",
- "headline": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
- "consensus_summary": "ZDNET\u2019s power user brief - Windows provides a useful but confusing array of backup and recovery tools.",
- "summary_long": "ZDNET\u2019s power user brief - Windows provides a useful but confusing array of backup and recovery tools. - Rely on a mix of manual backup tools and automated recovery methods. - That means OneDrive, Image Backup, Point-in-time restore, and Cloud rebuild.",
- "simple_summary": "ZDNET\u2019s power user brief - Windows provides a useful but confusing array of backup and recovery tools.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Tech Media Advises Users on Navigating Built-in Windows Backup Tools",
+ "consensus_summary": "Technology publications have recently published guidance and reviews regarding the various built-in backup and recovery tools available in Windows 10 and Windows 11. The coverage outlines options ranging from cloud-based synchronization via OneDrive and the native Windows Backup utility to legacy features such as Backup and Restore, File History, and system image creation. Reports highlight that while the operating system provides numerous pathways for data protection and system recovery, the collection of tools remains fragmented, with certain legacy components continuing to face reliability issues or maintenance neglect.",
+ "summary_long": "Technology publications have recently published guidance and reviews regarding the various built-in backup and recovery tools available in Windows 10 and Windows 11. The coverage outlines options ranging from cloud-based synchronization via OneDrive and the native Windows Backup utility to legacy features such as Backup and Restore, File History, and system image creation. Reports highlight that while the operating system provides numerous pathways for data protection and system recovery, the collection of tools remains fragmented, with certain legacy components continuing to face reliability issues or maintenance neglect. This advice arrives as users frequently encounter difficulties navigating Microsoft's overlapping backup mechanisms, which combine modern cloud storage solutions with older Control Panel utilities. Industry reporting notes that while some older features like File History and system imaging remain functional for local backups, they often lack active support or suffer from persistent bugs, prompting experts to recommend diversified backup strategies adhering to standard data protection principles.",
+ "simple_summary": "Computer experts are explaining how to use the different backup tools built into Windows computers. Because Microsoft offers many different ways to save your files and fix system problems, users often get confused about which tool to use. The reports help people figure out how to protect their important documents and photos safely.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "While some outlets focus on standard user guides, others report that specific built-in utilities like File History have experienced persistent operational failures."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -79,9 +84,9 @@
  "score_history": [
   {
    "at": "2026-12-29T14:30:12+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-29T14:30:12+00:00"

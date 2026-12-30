@@ -1,19 +1,27 @@
 {
  "id": "de6fe7970a6454a8",
- "headline": "Crude Falls as Stronger Dollar Limits Gains",
- "consensus_summary": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
- "summary_long": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East. West Texas Intermediate edged down to settle below $80 a barrel, with low liquidity leaving prices vulnerable to sharp swings. More tankers caught fire in the Strait of Hormuz over the weekend, Iran said, while regional conflicts flared in Lebanon and Saudi Arabia.",
- "simple_summary": "Oil dipped in thin trading as a stronger dollar tempered geopolitical risks that included a US airstrike on a military site in Cuba and ongoing tanker attacks in the Middle East.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "US Conducts Airstrike on Cuban Naval Shipyard Amid Broader Geopolitical Tensions",
+ "consensus_summary": "The United States executed a targeted airstrike on a naval shipyard in Cuba, stating the action eliminated offensive military capabilities that posed a threat to national security. The strike drew condemnation from domestic lawmakers and foreign leaders concerned about regional stability. Despite the military action taking place alongside persistent conflict and shipping threats in the Middle East, global crude oil prices declined slightly as strong physical supplies and a rising U.S. dollar outweighed geopolitical risk concerns.",
+ "summary_long": "U.S. military forces carried out an airstrike against a naval shipyard in Cuba, aimed at destroying specific offensive weapons systems. Defense analysts suggest the targeted nature of the operation indicates an effort to degrade military assets rather than launch a sustained campaign. The strike occurs against a backdrop of continuing regional turmoil in the Middle East, including tanker disruptions in the Strait of Hormuz and clashes in Lebanon and Saudi Arabia. Despite these escalating security events, global oil benchmarks dipped as markets remained focused on resilient physical oil supply, expected global surpluses, and a stronger U.S. dollar limiting commodity price gains.",
+ "simple_summary": "The United States launched a military strike on a shipyard in Cuba to destroy weapons it identified as security threats. The attack occurred during ongoing conflict and shipping disruptions in the Middle East. Despite the tensions, global oil prices dropped slightly because world oil supplies remain steady.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Rigzone focuses on immediate commodity price movements and market supply resilience, whereas CounterPunch frames the events within long-term U.S. foreign policy and energy strategy."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 4.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Geopolitics",
+  "Macroeconomics"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -28,9 +36,12 @@
  "translated_from": null,
  "regions": [
   "Latin America",
-  "Middle East"
+  "Middle East",
+  "North America"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Conflict"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -65,9 +76,15 @@
  "score_history": [
   {
    "at": "2026-12-28T20:35:27+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
+  },
+  {
+   "at": "2026-12-30T20:08:49.363523+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-28T20:35:27+00:00"

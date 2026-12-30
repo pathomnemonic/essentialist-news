@@ -1,19 +1,24 @@
 {
  "id": "65b32c259afcec66",
- "headline": "Tesla still doesn\u2019t know how much compute self-driving needs",
- "consensus_summary": "Tesla has applied for two patents on a self-driving computer that can lose a chip and still bring the car to a safe stop.",
- "summary_long": "Tesla has applied for two patents on a self-driving computer that can lose a chip and still bring the car to a safe stop. Tesla says AI4, the computer in the cars it sells today, already has \u201cfull fail-over redundancy.\u201d The original idea behind Tesla\u2019s two-chip computers was simple: one chip is enough to run the car, and the other one is the backup. On HW3, the software outgrew that plan.",
- "simple_summary": "Tesla has applied for two patents on a self-driving computer that can lose a chip and still bring the car to a safe stop.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Tesla Files Self-Driving Redundancy Patents as Cybercab Details and Restrictions Emerge",
+ "consensus_summary": "Tesla has applied for two patents detailing a specialized hardware circuit and fail-safe routing system for dual-chip autonomous driving computers. The filings outline how control is managed if a primary processing unit fails during driverless operation. At the same time, reports from early owners of Tesla's two-seater Cybercab have revealed specific operational boundaries for the vehicle, including a 50 mph top speed, restrictions against highway driving or sub-freezing temperatures, and strict contractual terms preventing unauthorized resales.",
+ "summary_long": "Patent applications published in late December detail a hardware referee system designed to monitor dual autonomous driving chips on Tesla circuit boards, switching control or initiating safe pull-over maneuvers if a primary chip encounters an error. The filings indicate an evolving approach to compute redundancy, where processing loads are shared and a dedicated safety system executes saved pull-over routes if a chip fails. Meanwhile, real-world reports from early Cybercab owners highlight substantial operational limits set by Tesla, including geofenced boundaries, a maximum speed of 50 mph, prohibitions on highway driving and heavy rain operation, and a lower temperature limit of 28\u00b0F. Additionally, purchase agreements for the vehicle impose strict resale controls, requiring written permission from Tesla to transfer ownership and authorizing the company to remotely disable vehicles sold in violation of the contract.",
+ "simple_summary": "Tesla applied for patents on a safety system that helps self-driving cars pull over if a computer chip breaks. At the same time, early reports show that Tesla's Cybercab has strict limits, including a top speed of 50 mph, no highway driving, and rules stopping owners from selling the car without permission.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Electrek emphasizes the engineering challenges behind Tesla's computer redundancy and patent filings, whereas InsideEVs focuses on early owner experiences and practical driving limits."
+  }
+ ],
+ "scale": 3.0,
+ "permanence": 3.0,
+ "composite": 3.0,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -76,9 +83,9 @@
  "score_history": [
   {
    "at": "2026-12-28T16:51:36+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0
   }
  ],
  "event_date": "2026-12-28T16:51:36+00:00"
