@@ -14,19 +14,21 @@
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 5.5,
- "score_flags": [],
+ "score_flags": [
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Macroeconomics"
  ],
- "source_count": 16,
- "outlet_count": 16,
+ "source_count": 17,
+ "outlet_count": 17,
  "lineage_count": 6,
  "news_source_count": 6,
  "news_lineage_count": 6,
  "analysis_sources": [],
- "item_count": 16,
+ "item_count": 27,
  "languages": [
   "de"
  ],
@@ -53,6 +55,7 @@
   "Stuff",
   "The Guardian Business",
   "The Guardian World",
+  "The Sydney Morning Herald",
   "taz"
  ],
  "links": [
@@ -155,6 +158,13 @@
    "kind": "news"
   },
   {
+   "source": "The Sydney Morning Herald",
+   "url": "https://www.smh.com.au/business/companies/gucci-faces-backlash-after-executive-says-big-spenders-were-milked-like-cows-20261231-p61pfi.html",
+   "title": "Gucci faces backlash after executive says big spenders were milked \u2018like cows\u2019",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "taz",
    "url": "https://taz.de/Konzernchef-nennt-reiche-Gucci-Kunden-Verrueckte/!6242189",
    "title": "Geleaktes Video: Konzernchef nennt reiche Gucci-Kunden \u201eVerr\u00fcckte\u201c",
@@ -181,6 +191,6 @@
  ],
  "event_date": "2026-12-29T21:54:30+00:00",
  "merged_event_ids": [
-  "4d682ca2901607dd"
+  "90c8c00d017d260b"
  ]
 }

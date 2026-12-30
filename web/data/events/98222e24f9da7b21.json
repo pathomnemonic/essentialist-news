@@ -1,19 +1,25 @@
 {
  "id": "98222e24f9da7b21",
- "headline": "Four predictions for cybersecurity in 2027",
- "consensus_summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack.",
- "summary_long": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered flaws\u2014hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide.",
- "simple_summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack.",
- "sources_differ": null,
+ "headline": "Cybersecurity Outlook Warns of AI-Driven Vulnerabilities and Infrastructure Strain",
+ "consensus_summary": "Industry analyses project that the integration of artificial intelligence into both defensive and offensive cybersecurity will accelerate vulnerabilities, software patching outages, and automated attacks targeting critical infrastructure through 2027.",
+ "summary_long": "Analysts and industry experts point to a rapid escalation in software vulnerabilities and automated cyberattacks driven by artificial intelligence throughout the past year. The widespread adoption of AI tools has significantly increased the volume of discovered code flaws and automated intrusions, straining enterprise security teams and leading to self-inflicted outages as organizations rush to patch aging infrastructure. Critical systems, particularly water utilities and industrial control networks, face heightened exposure as legacy firmware and limited resources make them prime targets for automated discovery tools. Meanwhile, sophisticated social engineering scams leveraging deepfakes and generative audio continue to bypass traditional security perimeters by targeting human gullibility.",
+ "simple_summary": "Experts warn that the use of artificial intelligence will make computer security harder in the coming year. Computers are finding more hidden software flaws, which causes companies to rush fixes and accidentally break their own systems. Critical services like water plants also face new risks from automated attacks.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets differ on whether the surge in automated vulnerabilities will lead to widespread systemic failures or manageable security adaptations."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [

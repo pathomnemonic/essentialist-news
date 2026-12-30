@@ -1,19 +1,29 @@
 {
  "id": "e8bde90f2b72a46d",
- "headline": "No change to Strait of Hormuz status possible",
- "consensus_summary": "Iran's Army Navy said a violating tanker caught fire and was halted after striking a naval mine in the prohibited zone east of the Strait of Hormuz hours earlier.",
- "summary_long": "Iran's Army Navy said a violating tanker caught fire and was halted after striking a naval mine in the prohibited zone east of the Strait of Hormuz hours earlier. The vessel had entered the prohibited zone without the necessary coordination and with its identification systems switched off when it struck the mine and caught fire, according to the Army Navy's public relations office. The Army Navy warned owners and operators of tankers to coordinate with Iran's armed forces and comply with the set regulations for transit in the area.",
- "simple_summary": "Iran's Army Navy said a violating tanker caught fire and was halted after striking a naval mine in the prohibited zone east of the Strait of Hormuz hours earlier.",
- "sources_differ": null,
+ "headline": "Multiple Oil Tankers Damaged by Explosions Near Strait of Hormuz",
+ "consensus_summary": "Multiple oil tankers have suffered explosions and caught fire in the waters near the Strait of Hormuz after striking naval mines, according to announcements by the Iranian Islamic Revolutionary Guard Corps Navy and the Iranian Army Navy. Iranian authorities stated the vessels were operating without proper coordination or authorization, while U.S. Central Command reported separately that its forces had recently destroyed an Iranian sea drone suspected of attempting to lay mines in the same strategic waterway.",
+ "summary_long": "Multiple oil tankers have suffered explosions and caught fire in the waters near the Strait of Hormuz after striking naval mines, according to announcements by the Iranian Islamic Revolutionary Guard Corps Navy and the Iranian Army Navy. Iranian military officials stated that the vessels were operating without proper authorization and warned that any unauthorized attempts to transit the strait or alter its status will be forcefully halted. Concurrently, U.S. Central Command reported that military forces destroyed an Iranian sea drone suspected of attempting to lay mines in the strategic waterway. Iranian leadership has emphasized the critical importance of the strait to the global economy, while military officials maintain full control over the passage.",
+ "simple_summary": "Several oil tanks ships have exploded and caught fire near a narrow sea passage in the Middle East after hitting underwater explosives. Iranian military forces say the ships did not follow local rules, while the United States military reported destroying a drone that may have been placing the explosives.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Iranian state media outlets report varying totals of damaged oil tankers, ranging from two to five vessels."
+  },
+  {
+   "type": "framing",
+   "text": "Iranian outlets emphasize military control and warnings against unauthorized transit, while Western and international coverage highlights the security threat to global oil shipping."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
  "pre_score": 6.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Geopolitics",
+  "Climate & Energy"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -26,10 +36,10 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "Middle East"
+ "regions": [],
+ "subtopics": [
+  "Fossil Fuels"
  ],
- "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -51,6 +61,13 @@
   },
   {
    "source": "Mehr News",
+   "url": "https://en.mehrnews.com/news/250483/Iran-holds-full-Hormuz-Strait-control-Rear-Admiral-Sayyari",
+   "title": "Iran holds full Hormuz Strait control: Rear Admiral Sayyari",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Mehr News",
    "url": "https://en.mehrnews.com/news/250469/2-violating-oil-tankers-catch-fire-near-Hormuz-IRGC-Navy",
    "title": "2 non-compliant oil tankers catch fire near Hormuz: IRGC Navy",
    "tier": 1,
@@ -67,13 +84,6 @@
    "source": "IRNA (English)",
    "url": "https://en.irna.ir/news/86363221/IRGC-reports-explosions-aboard-two-oil-tankers-in-Strait-of-Hormuz",
    "title": "IRGC reports explosions aboard two oil tankers in Strait of Hormuz",
-   "tier": 1,
-   "kind": "news"
-  },
-  {
-   "source": "Mehr News",
-   "url": "https://en.mehrnews.com/news/250483/Iran-holds-full-Hormuz-Strait-control-Rear-Admiral-Sayyari",
-   "title": "Iran holds full Hormuz Strait control: Rear Admiral Sayyari",
    "tier": 1,
    "kind": "news"
   },
@@ -119,8 +129,8 @@
   {
    "at": "2026-12-29T00:45:52+00:00",
    "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "permanence": 2.0,
+   "composite": 3.5
   }
  ],
  "event_date": "2026-12-29T00:45:52+00:00"
