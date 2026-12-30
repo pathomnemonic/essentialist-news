@@ -9,21 +9,19 @@
  "permanence": 2.0,
  "composite": 2.0,
  "pre_score": 4.2,
- "score_flags": [
-  "median_of_2_judgments"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Science & Medicine"
  ],
- "source_count": 4,
- "outlet_count": 4,
+ "source_count": 3,
+ "outlet_count": 3,
  "lineage_count": 3,
  "news_source_count": 3,
  "news_lineage_count": 3,
  "analysis_sources": [],
- "item_count": 6,
+ "item_count": 3,
  "languages": [
   "en"
  ],
@@ -33,7 +31,6 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
-  "BBC Science",
   "Popular Science",
   "Scientific American",
   "Space.com"
@@ -43,13 +40,6 @@
    "source": "Scientific American",
    "url": "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component",
    "title": "NASA\u2019s International Space Station reports serious malfunction in a critical component",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "BBC Science",
-   "url": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&at_campaign=rss",
-   "title": "Christmas Eve spacewalk crew encounters \u2018repeated problems\u2019 during urgent repair",
    "tier": 2,
    "kind": "news"
   },
@@ -66,20 +56,6 @@
    "title": "International Space Station faces unexpected trouble in critical system",
    "tier": 3,
    "kind": "news"
-  },
-  {
-   "source": "Popular Science",
-   "url": "https://www.popsci.com/science/nasa-iss-repair-livestream-christmas-eve",
-   "title": "NASA will livestream ISS repairs this Christmas Eve",
-   "tier": 3,
-   "kind": "news"
-  },
-  {
-   "source": "Space.com",
-   "url": "https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line",
-   "title": "Astronauts on Christmas Eve spacewalk begin ISS cooling system fix but are thwarted by stuck fluid line",
-   "tier": 3,
-   "kind": "news"
   }
  ],
  "primary_link": "https://www.scientificamerican.com/article/nasas-international-space-station-reports-serious-malfunction-in-a-critical-component",
@@ -92,8 +68,5 @@
    "composite": 2.0
   }
  ],
- "event_date": "2026-12-22T02:49:33+00:00",
- "merged_event_ids": [
-  "3b0711752c7a6ad0"
- ]
+ "event_date": "2026-12-22T02:49:33+00:00"
 }
