@@ -10,11 +10,13 @@
    "text": "Canary Media reports the loan commitment as $4.8 billion, while the New York Times and Renewable Energy World report it as $4.3 billion."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 4.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -74,6 +76,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T00:46:37.941786+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-16T19:51:00+00:00"

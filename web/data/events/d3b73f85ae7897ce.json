@@ -1,19 +1,26 @@
 {
  "id": "d3b73f85ae7897ce",
- "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
- "consensus_summary": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS.",
- "summary_long": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS. Claude Opus 5.6 is the most intelligent Opus model for complex coding and professional work. Claude Sonnet 5.6 is a step up for the coding, agent, and knowledge work teams run on every day.",
- "simple_summary": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS.",
- "sources_differ": null,
+ "headline": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 on AWS with expanded security controls",
+ "consensus_summary": "Anthropic has launched its Claude Opus 5.6 and Claude Sonnet 5.6 AI models on Amazon Bedrock and the Claude Platform on AWS, featuring improvements in coding, visual reasoning, and agentic workflows. The new releases include built-in safeguards that route sensitive requests regarding cybersecurity, cryptography, and biology away from the primary models or decline them, alongside expanded features such as automated login capabilities for desktop and mobile environments.",
+ "summary_long": "Anthropic has made its Claude Opus 5.6 and Claude Sonnet 5.6 models commercially available on Amazon Bedrock and the Claude Platform on AWS. The updated versions introduce enhanced capabilities in complex coding, multi-step agent execution, long-document comprehension, and spatial reasoning for 3D simulation and visual tasks. Alongside performance gains, the release incorporates stricter safety architectures, including automatic fallbacks or refusals for sensitive prompts involving cryptography, biological research, and cybersecurity. Furthermore, the deployment integrates with standard AWS management tools and brings new automated sign-in features for client environments on macOS and iOS.",
+ "simple_summary": "An artificial intelligence company named Anthropic has released two new versions of its computer assistant, called Claude 5.6. These new models are better at writing computer code, reading long documents, and handling complex visual tasks. The release also includes built-in safety rules that block or redirect certain sensitive questions about security and biology.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the general performance upgrades and cloud integration, while others focus primarily on the new cryptography and sensitivity safeguards."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 5.3,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -83,6 +90,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T00:46:37.941786+00:00",
+   "scale": 5.0,
+   "permanence": 4.5,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-21T19:42:34+00:00"

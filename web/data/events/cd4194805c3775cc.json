@@ -1,19 +1,26 @@
 {
  "id": "cd4194805c3775cc",
- "headline": "SK hynix\u2019s next-gen, eight-layer HBM4E memory chip enters mass production",
- "consensus_summary": "South Korean semiconductor giant SK hynix Inc.",
- "summary_long": "South Korean semiconductor giant SK hynix Inc. said today it has started mass producing its next-generation high-bandwidth memory chip HBM4E as it looks to get a head start on its local rival, Samsung Electronics Co. Ltd.",
- "simple_summary": "South Korean semiconductor giant SK hynix Inc.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "SK hynix Begins Mass Production of Eight-Layer HBM4E Memory Chips",
+ "consensus_summary": "South Korean semiconductor manufacturer SK hynix has initiated mass production of its 32-gigabyte, eight-layer HBM4E high-bandwidth memory chips ahead of its original roadmap and competitor timelines. The company accelerated production of the eight-layer configuration after determining that recent efficiency gains in artificial intelligence algorithms make 32GB sufficient for most current data center workloads, satisfying rising global demand for AI accelerators.",
+ "summary_long": "South Korean semiconductor manufacturer SK hynix has initiated mass production of its 32-gigabyte, eight-layer HBM4E high-bandwidth memory chips ahead of its original roadmap and competitor schedules. The company adjusted its product strategy after determining that recent efficiency gains in artificial intelligence algorithms make the 32GB capacity sufficient for most current data center workloads, avoiding the immediate need for larger 12-layer designs. This move allows SK hynix to deliver production-grade components for customer qualification early, though industry analysts forecast that competitor Samsung Electronics will capture a larger share of the high-bandwidth memory market in the coming years due to different pricing structures and manufacturing processes.",
+ "simple_summary": "A large tech company in South Korea has started making a new, faster kind of computer memory chip used for artificial intelligence. They changed their schedule to make these chips sooner because companies building AI systems need them right away.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets differ on whether SK hynix or Samsung will capture the dominant market share for high-bandwidth memory in the coming years."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 5.0,
+ "composite": 5.2,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +34,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,9 +81,15 @@
  "score_history": [
   {
    "at": "2026-12-28T02:08:52+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T00:46:37.941786+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-28T02:08:52+00:00"

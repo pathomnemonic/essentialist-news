@@ -1,20 +1,22 @@
 {
  "id": "ca006b4dc5ac04ed",
  "headline": "United States Core Inflation Accelerates to Three-Year High",
- "consensus_summary": "Data released by the Commerce Department indicates that the personal consumption expenditures price index rose 3.8 percent year over year in November, exceeding expectations and reflecting persistent inflationary pressures that challenge the Federal Reserve's target.",
- "summary_long": "Official economic data shows that U.S. core inflation climbed to a three-year high of 3.4 percent in November, while the broader personal consumption expenditures price index reached 3.8 percent annually. These figures surpassed analyst expectations and followed upward revisions to October data, signaling that inflationary pressures remain sticky across the broader economy. The persistent price increases place mounting pressure on the Federal Reserve regarding its future monetary policy path, particularly concerning benchmark interest rates. Following the report, U.S. equity futures declined and Treasury yields advanced, with the 10-year note yield rising above 5 percent.",
- "simple_summary": "Prices in the United States went up faster last month than experts expected. This shows that inflation is still a problem, which might force the government to keep raising interest rates.",
+ "consensus_summary": "Data from the Commerce Department indicates that the personal consumption expenditures price index rose 3.8% annually in November, exceeding expectations and reflecting ongoing pricing pressures across the broader United States economy.",
+ "summary_long": "The personal consumption expenditures price index, which serves as the Federal Reserve's preferred gauge for measuring price changes, increased by 3.8% on an annualized basis in November, coming in above the 3.7% increase anticipated by surveyed economists. Simultaneously, core inflation\u2014which strips out volatile food and energy costs\u2014climbed to a three-year high of 3.4%. These higher-than-expected figures arrived alongside strong third-quarter GDP growth of 4.3%, reinforcing expectations that central bank policymakers may maintain elevated benchmark interest rates for a longer duration to cool economic activity.",
+ "simple_summary": "Prices in the United States went up faster than experts expected last month. Because of this, the country's central bank may keep interest rates high to help slow down inflation.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the broader price index figures while others focus specifically on the acceleration of core services and the necessity of immediate rate hikes."
+   "text": "Some outlets emphasize the broader pressure on Federal Reserve interest rate policy, while others focus on specific underlying metrics like core services."
   }
  ],
- "scale": 5.0,
+ "scale": 5.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.2,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -36,7 +38,6 @@
   "North America"
  ],
  "subtopics": [
-  "Central Banks",
   "Inflation",
   "Markets"
  ],
@@ -86,6 +87,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T00:46:37.941786+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-23T13:33:39+00:00"
