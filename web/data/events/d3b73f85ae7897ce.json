@@ -1,19 +1,24 @@
 {
  "id": "d3b73f85ae7897ce",
- "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
- "consensus_summary": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS.",
- "summary_long": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS. Claude Opus 5.6 is the most intelligent Opus model for complex coding and professional work. Claude Sonnet 5.6 is a step up for the coding, agent, and knowledge work teams run on every day.",
- "simple_summary": "Today, we\u2019re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS.",
- "sources_differ": null,
+ "headline": "Anthropic releases Claude 5.6 models with updated capabilities and expanded safety safeguards",
+ "consensus_summary": "Anthropic has released the Claude Opus 5.6 and Claude Sonnet 5.6 artificial intelligence models, making them immediately available on Amazon Bedrock and the Claude Platform. The updated models feature improved coding, agentic workflow capabilities, and spatial awareness, alongside new operational safeguards that restrict certain sensitive requests related to biology, cryptanalysis, and cybersecurity, sometimes falling back to older model versions.",
+ "summary_long": "Anthropic has released its Claude Opus 5.6 and Claude Sonnet 5.6 AI models, deploying them across Amazon Bedrock and the Claude Platform with enhanced capabilities for professional tasks, complex coding, and visual data processing. Claude Opus 5.6 introduces deeper long-document comprehension, advanced spatial awareness for simulations, and automated computer use features, while Claude Sonnet 5.6 focuses on routine knowledge work, automated interface navigation, and multi-step task execution. Alongside these performance upgrades, the release incorporates new safeguards that restrict sensitive requests concerning cryptography and biology, occasionally redirecting queries to older model architectures. These models build on the ongoing commercial maturation of foundational AI systems, expanding their integration into enterprise cloud environments and daily productivity workflows.",
+ "simple_summary": "An artificial intelligence company called Anthropic has released two new versions of its smart computer assistant, named Claude Opus 5.6 and Claude Sonnet 5.6. These new models are better at writing computer code, reading complicated documents, and helping people with daily office work. They also include new safety rules that slow down or block certain sensitive requests about biology and secret codes.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the performance upgrades in coding and vision, while others highlight the new cryptographic safeguards and model fallback behaviors."
+  }
+ ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology"
  ],
  "source_count": 6,
  "outlet_count": 6,
@@ -27,7 +32,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
