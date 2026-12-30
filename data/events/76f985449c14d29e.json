@@ -1,0 +1,402 @@
+{
+ "id": "76f985449c14d29e",
+ "headline": "Google discloses theft of Gemini 4 AI model code in holiday cyberattack",
+ "consensus_summary": "Google reported that an unauthorized attacker used compromised employee credentials to access a cloud-based testing environment on Christmas Eve and Christmas Day, stealing code associated with two of its Gemini 4 artificial intelligence models, Hydrogen and Carbon. The company stated that no customer, user, or training data was compromised and that its core infrastructure and unreleased models remained unaffected, though law enforcement agencies are currently investigating the breach.",
+ "summary_long": "Google revealed that a cyber intrusion occurred over the Christmas holiday, during which an attacker exploited employee login credentials to breach a standalone cloud testing environment. The breach resulted in the theft of source code for two publicly available artificial intelligence models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google's security teams subsequently blocked the attacker's access and initiated an investigation alongside the FBI. The tech giant emphasized that no user data, customer records, or unreleased next-generation models were accessed during the incident, and noted a broader trend of targeted threats aimed at acquiring proprietary AI technology across the sector.",
+ "simple_summary": "A hacker used a stolen employee password to break into a Google computer system over Christmas. The attacker stole the computer code for two of Google's artificial intelligence programs called Gemini 4. Google says no personal information belonging to users was taken.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some financial and tech outlets emphasize potential market and security vulnerabilities, while others focus strictly on Google's official statements regarding the scope of the breach."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 7.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 43,
+ "outlet_count": 43,
+ "lineage_count": 40,
+ "news_source_count": 43,
+ "news_lineage_count": 40,
+ "analysis_sources": [],
+ "item_count": 43,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Al Jazeera",
+  "Anadolu Agency",
+  "Android Authority",
+  "BBC World",
+  "BleepingComputer",
+  "CBC Top Stories",
+  "CNA",
+  "CNBC Top News",
+  "Deutsche Welle",
+  "MacRumors",
+  "NPR News",
+  "RT\u00c9 News",
+  "Reuters",
+  "SiliconANGLE",
+  "Stuff",
+  "Taipei Times",
+  "The Guardian Business",
+  "The Hill",
+  "The Kathmandu Post",
+  "The New Stack",
+  "The Register",
+  "The Verge",
+  "Tom's Hardware",
+  "albeu.com",
+  "bankinfosecurity.com",
+  "bankingnews.gr",
+  "bdnews24.com",
+  "blueprint.ng",
+  "bravenewcoin.com",
+  "freepressjournal.in",
+  "globalnews.ca",
+  "jowhar.com",
+  "lhrtimes.com",
+  "lnt.ma",
+  "mprnews.org",
+  "nbr.co.nz",
+  "newsday.com",
+  "ottawasun.com",
+  "theepochtimes.com",
+  "thenews.com.pk",
+  "timesofoman.com",
+  "torontosun.com",
+  "wtxl.com"
+ ],
+ "links": [
+  {
+   "source": "RT\u00c9 News",
+   "url": "https://www.rte.ie/news/business/2026/1230/1604293-google-says-hacker-accessed-code-from-two-ai-models",
+   "title": "Google says AI code stolen in Christmas cyber attack",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/google-says-attacker-stole-code-from-2-gemini-ai-models-in-cyberattack/4174971",
+   "title": "Google says attacker stole code from 2 Gemini AI models in cyberattack",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/business/explainer-what-we-know-about-hack-hit-googles-ai-models-6743401",
+   "title": "Explainer-What we know about the hack that hit Google's AI models",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "title": "Google says the Gemini hack was material. It hasn\u2019t said why",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NPR News",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+   "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/31/2003870355",
+   "title": "Hackers access Google AI models",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle",
+   "url": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+   "title": "Google's Gemini AI code stolen by unknown hacker",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Verge",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Business",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/world/2026/12/30/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CBC Top Stories",
+   "url": "https://www.cbc.ca/news/business/google-gemini-hack-9.7477071?cmp=rss",
+   "title": "Google says hacker stole code of 2 Gemini AI models in data breach",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Stuff",
+   "url": "https://www.stuff.co.nz/world-news/361075785/hacker-stole-gemini-4-ai-code-christmas-intrusion-google",
+   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Stuff",
+   "url": "https://www.stuff.co.nz/business/361075466/google-ai-code-stolen-christmas-day-hack",
+   "title": "Google AI code stolen in Christmas Day hack",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "nbr.co.nz",
+   "url": "https://www.nbr.co.nz/morning-brew/template-morning-brew-change-url-24",
+   "title": "Alphabet wavers as a hacker accesses Google Gemini code",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+   "title": "Google cries thief as attacker steals code from two AI models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "mprnews.org",
+   "url": "https://www.mprnews.org/story/2026/12/30/npr-hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+   "title": "Hacker steals Google powerful AI code , feds search for attacker",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "albeu.com",
+   "url": "https://albeu.com/english/google-confirms-theft-of-code-for-two-gemini-models-after-cyberattack/1159303",
+   "title": "Google confirms theft of code for two Gemini models after cyberattack",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "timesofoman.com",
+   "url": "https://timesofoman.com/article/181010-google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed",
+   "title": "Google confirms theft of code from two Gemini AI models in cyberattack ; no customer data accessed",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "blueprint.ng",
+   "url": "https://blueprint.ng/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack",
+   "title": "Google confirms theft of code from two Gemini AI models in cyberattack - Blueprint Newspapers Limited",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838",
+   "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "bankinfosecurity.com",
+   "url": "https://www.bankinfosecurity.com/google-blocks-attempt-to-steal-gemini-ai-model-code-a-33840",
+   "title": "Google Blocks Attempt to Steal Gemini AI Model Code",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models",
+   "title": "Hackers steal code of Google\u2019s Carbon and Hydrogen models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+   "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code",
+   "title": "Hacker Stole Google Gemini AI Code",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "bdnews24.com",
+   "url": "https://bdnews24.com/technology/0f63k29r71",
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "theepochtimes.com",
+   "url": "https://www.theepochtimes.com/us/google-says-hacker-stole-code-of-2-ai-models-6142608",
+   "title": "Google Says Hacker Stole Code of 2 AI Models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "lhrtimes.com",
+   "url": "https://www.lhrtimes.com/2026/12/30/google-gemini-4-hydrogen-carbon-code-stolen-hacker-what-users-know",
+   "title": "Google says hacker stole code from two Gemini AI models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "newsday.com",
+   "url": "https://www.newsday.com/business/google-ai-hack-cyber-y15181",
+   "title": "Hacker stole Gemini 4 AI code in Christmas intrusion , Google says",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5",
+   "title": "Google says hackers stole code from Gemini AI models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6307914-google-gemini-ai-code-stolen",
+   "title": "Google: Gemini 4 AI code stolen in Christmas intrusion",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "bravenewcoin.com",
+   "url": "https://bravenewcoin.com/insights/google-gemini-ai-breach-hackers-steal-code-for-gemini-4-models",
+   "title": "Google Gemini AI Breach : Hackers Steal Code for Gemini 4 Models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "jowhar.com",
+   "url": "https://jowhar.com/google-reports-hacker-stole-source-code-from-two-ai-models",
+   "title": "Google Reports Hacker Stole Source Code From Two AI Models - Jowhar News Leader",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "freepressjournal.in",
+   "url": "https://www.freepressjournal.in/tech/google-discloses-cyberattack-hacker-steals-code-from-two-gemini-4-ai-models",
+   "title": "Google Discloses Cyberattack , Hacker Steals Code From Two Gemini 4 AI Models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "thenews.com.pk",
+   "url": "https://www.thenews.com.pk/latest/1429669-google-hacked-code-behind-advanced-gemini-ai-models-stolen-in-christmas-cyberattack",
+   "title": "Google hacked : Code behind advanced Gemini AI models stolen in Christmas cyberattack",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "globalnews.ca",
+   "url": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack",
+   "title": "Google Gemini AI code stolen in hack experts say is  chilling  - National",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "bankingnews.gr",
+   "url": "https://www.bankingnews.gr/diethni/articles/919960/heist-in-the-inner-sanctum-of-ai-hackers-stole-the-secrets-of-googles-gemini-alert-at-the-fbi",
+   "title": "Heist  in the inner sanctum of AI , hackers stole the secrets of Google Gemini",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/google-gemini-code-theft",
+   "title": "Google says Gemini 4 code was stolen. It hasn\u2019t said whether the weights were, too.",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "ottawasun.com",
+   "url": "https://ottawasun.com/news/google-codes-ai-models-swiped-cyberattack",
+   "title": "Google says codes linked to AI models were swiped in cyberattack",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "torontosun.com",
+   "url": "https://torontosun.com/entertainment/tech-gaming/google-codes-ai-models-swiped-cyberattack",
+   "title": "Google says codes linked to AI models were swiped in cyber attack",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.aa.com.tr/en/world/google-says-attacker-stole-code-from-2-gemini-ai-models-in-cyberattack/4174971",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-29T15:00:16+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-29T15:00:16+00:00"
+}

@@ -1,0 +1,182 @@
+{
+ "id": "620aec42cddd0fa8",
+ "headline": "Anthropic Removes Undisclosed Device-Scanning Module from Claude Software",
+ "consensus_summary": "Artificial intelligence company Anthropic has removed an unannounced device-scanning module, designated \"Umber Finch,\" from its Claude desktop and mobile applications after independent researchers uncovered the tool. Operating between December 15 and December 27, the module collected hardware specifications, system settings, and network configurations from a subset of personal accounts during what the company described as a fraud-prevention test. Anthropic acknowledged that the module's data collection capabilities exceeded what was necessary for the test, apologized for the lack of transparency, disabled the feature, and pledged to delete the collected data.",
+ "summary_long": "Artificial intelligence company Anthropic has removed an unannounced device-scanning module from its Claude desktop and mobile applications following public backlash. Independent security researchers discovered the hidden module, referred to as \"Umber Finch,\" operating inside the Windows and macOS versions of the Claude Desktop app. Anthropic stated that the tool operated as a fraud-prevention test between December 15 and December 27, targeting fewer than 10% of personal accounts to combat mass account creation and unauthorized access. The software gathered various system metrics, including hardware identifiers, security settings, and network configurations. Following widespread user criticism over the lack of disclosure, company representatives acknowledged that the code collected broader data than required for the test. Anthropic subsequently disabled the feature, promised to delete all gathered information, and stated it is reviewing its internal software release processes.",
+ "simple_summary": "An artificial intelligence company called Anthropic hid a tool inside its computer program to check details about users' devices. Some users found the hidden tool and worried it was invading their privacy. Anthropic apologized, turned the tool off, and promised to delete all the information it collected.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize user outrage and accusations of spyware, while others focus on the company's technical explanation regarding account fraud prevention."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 7.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 13,
+ "outlet_count": 13,
+ "lineage_count": 16,
+ "news_source_count": 13,
+ "news_lineage_count": 16,
+ "analysis_sources": [],
+ "item_count": 16,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Anadolu Agency",
+  "Android Authority",
+  "Axios",
+  "BleepingComputer",
+  "CNBC Top News",
+  "MacRumors",
+  "SiliconANGLE",
+  "The Guardian Technology",
+  "The New Stack",
+  "The Register",
+  "The Verge (AI)",
+  "Tom's Hardware",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/anthropic-removes-claude-desktop-data-collection-tool-following-privacy-concerns/4174884",
+   "title": "Anthropic removes Claude Desktop data collection tool following privacy concerns",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Claude: Anthropic zieht \u00dcberwachungsfunktion nach Spyware-Vorw\u00fcrfen zur\u00fcck",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Technology",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "title": "Anthropic turns off cybersecurity test after AI scanned users\u2019 desktops",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+   "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "title": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+   "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+   "title": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/claude-device-snooping-3750704",
+   "title": "Anthropic\u2019s device screening controversy extends to Claude\u2019s Android and iOS apps",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users",
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware",
+   "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data",
+   "title": "Anthropic removes Claude Desktop module that collected user device data",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-disables-hidden-claude-desktop-device-inspection-test-following-spyware-accusations-umber-finch-component-could-tally-keypresses-check-open-ports-and-scan-hardware-to-detect-misuse",
+   "title": "Anthropic disables hidden Claude Desktop device-inspection test following 'spyware' accusations",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308",
+   "title": "Claude\u2019s desktop app had a hidden tool capable of collecting extensive details about your PC",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/no-claude-license-mitnc",
+   "title": "The \u2018No Claude\u2019 license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.aa.com.tr/en/world/anthropic-removes-claude-desktop-data-collection-tool-following-privacy-concerns/4174884",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-28T15:05:00+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-28T15:05:00+00:00"
+}
