@@ -1,20 +1,22 @@
 {
  "id": "01ccf7eb6dc3b7a0",
  "headline": "US Congress passes major bipartisan energy permitting reform legislation",
- "consensus_summary": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act of 2026, a sweeping energy permitting reform bill aimed at accelerating infrastructure projects across the United States. The legislation modifies several major environmental laws to streamline construction for both renewable energy installations and fossil fuel infrastructure, and is expected to be signed into law by President Donald Trump.",
- "summary_long": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act of 2026, a sweeping energy permitting reform bill aimed at accelerating infrastructure projects across the United States. The legislation modifies several major environmental laws, including the Clean Water Act and the Endangered Species Act, to streamline construction for both renewable energy installations and fossil fuel infrastructure. While the bill received support from a coalition of Republican lawmakers and some climate-hawk Democrats who emphasize the urgent need to expand high-voltage transmission lines, it has drawn sharp opposition from major environmental organizations and tribal groups concerned about weakened environmental protections and potential long-term increases in carbon emissions. The bill now awaits the signature of President Donald Trump.",
- "simple_summary": "The US Congress has passed a new law to make it easier to build energy projects like power lines and power plants. Some people support the law because it helps build green energy faster, but others worry it will harm the environment and increase pollution.",
+ "consensus_summary": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), a major energy permitting and infrastructure reform bill awaiting President Donald Trump's signature. The legislation alters federal environmental reviews and aims to accelerate the construction of high-voltage power lines, fossil-fuel plants, and pipelines.",
+ "summary_long": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), a major energy permitting and infrastructure reform bill awaiting President Donald Trump's signature. The legislation modifies several bedrock environmental laws, including the Clean Water Act and the Endangered Species Act, to speed up infrastructure development. While proponents argue that the bill will clear the path for crucial renewable energy transmission lines, opponents contend that it grants excessive concessions to the fossil-fuel industry and risks increasing overall carbon emissions.",
+ "simple_summary": "The US Congress passed a new law to make it faster and easier to build big energy projects like power lines and oil pipelines. Supporters hope it will help clean energy grow, but critics worry it will harm the environment and increase pollution.",
  "sources_differ": [
   {
-   "type": "interpretation",
-   "text": "Independent modelers and environmental groups disagree on whether the legislation will ultimately reduce or increase greenhouse gas emissions."
+   "type": "forecast",
+   "text": "Outlets disagree on whether independent modeling shows the bill will ultimately increase or decrease net carbon emissions."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 5.5,
+ "permanence": 3.0,
+ "composite": 4.2,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -32,12 +34,9 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
+ "regions": [],
  "subtopics": [
-  "Legislation",
-  "Renewables"
+  "Legislation"
  ],
  "single_source": false,
  "early_developing": false,
@@ -81,9 +80,9 @@
  "score_history": [
   {
    "at": "2026-12-01T23:20:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 5.5,
+   "permanence": 3.0,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"
