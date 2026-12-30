@@ -5,15 +5,17 @@
  "summary_long": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world\u2019s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates\u2014some rushed out to fix AI-discovered flaws\u2014hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which grounded flights nationwide.",
  "simple_summary": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "extractive",
  "scored_by": "extractive",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -80,6 +82,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T00:46:37.941786+00:00",
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-29T10:00:00+00:00"

@@ -1,20 +1,22 @@
 {
  "id": "4718f574ed4e1c32",
- "headline": "OpenAI Launches Voyager Program to Provide Enterprises Early Access to Advanced Frontier Models",
- "consensus_summary": "OpenAI has introduced Voyager, an invite-only program designed to grant selected companies and research organizations early access to its latest frontier AI capabilities, including a new model designated GPT-Ada. The initiative focuses on collaborative development for complex technical applications such as automated chip design, GPU kernel optimization, and 3D environment generation.",
- "summary_long": "OpenAI has launched Voyager, an invite-only program intended to provide select corporate partners and research organizations with early access to its unreleased frontier artificial intelligence capabilities. The program centers around GPT-Ada, a new model that OpenAI states has demonstrated advanced proficiency in tasks ranging from designing complex 64-bit RISC-V CPU cores to optimizing GPU software kernels and generating fully editable 3D environments through code. While the program currently targets a limited group of enterprises for customized development, broader industry reports indicate that major labs are increasingly exploring commercial arrangements and early access models for advanced systems, raising discussions regarding enterprise deployment and security.",
- "simple_summary": "OpenAI has started a new program called Voyager to let select companies use its newest and most advanced artificial intelligence technology early. These advanced models can help businesses design computer chips, make software run faster, and create digital 3D worlds. The program is currently invite-only and limited to a small group of partners.",
+ "headline": "OpenAI launches Voyager program to provide enterprise access to frontier AI models",
+ "consensus_summary": "OpenAI has introduced 'Voyager,' an invite-only program that grants select corporate and research partners early access to its most advanced, unreleased AI models, including the new GPT-Ada. The initiative focuses on collaborative development of custom AI capabilities, with early applications demonstrating significant improvements in chip design, GPU kernel optimization, and 3D environment generation. While OpenAI frames the program as a way to solve complex technical problems through iterative deployment, reports indicate that the company and competitors like Anthropic are exploring high-value, multimillion-dollar commercial partnerships for these frontier technologies.",
+ "summary_long": "OpenAI has launched the Voyager program, an exclusive initiative designed to provide enterprise partners with early access to its most powerful, unreleased AI models. The first model available through this program, GPT-Ada, has already been utilized internally to optimize software and hardware, including significant gains in chip design and GPU kernel efficiency. By working directly with partners, OpenAI aims to refine these models through iterative deployment, potentially reducing infrastructure costs and accelerating development cycles for complex tasks like 3D world building. This move coincides with broader industry trends where leading AI firms are increasingly commercializing access to their most advanced, frontier-level capabilities through high-value, multimillion-dollar deals. While the program is presented as a collaborative effort to solve longstanding technical challenges, some industry observers have noted that these partnerships are being structured with significant financial commitments, reflecting the intense competition and high stakes surrounding the deployment of next-generation AI.",
+ "simple_summary": "OpenAI has started a new program called Voyager that gives certain companies early access to its most powerful, secret AI tools. These tools can help businesses design computer chips faster and create realistic 3D worlds more easily. The company plans to work closely with these partners to improve the technology before releasing it to the public.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "While OpenAI frames Voyager as a collaborative technological leap, business reports highlight concerns over the commercial pressure and high costs associated with accessing unreleased frontier models."
+   "text": "OpenAI presents the program as a collaborative research initiative, while other reports characterize the deals as potentially coercive, high-stakes commercial transactions."
   }
  ],
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -91,6 +93,12 @@
  "score_history": [
   {
    "at": "2026-12-21T13:45:22+00:00",
+   "scale": 5.5,
+   "permanence": 5.0,
+   "composite": 5.2
+  },
+  {
+   "at": "2026-12-30T00:46:37.941786+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

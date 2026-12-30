@@ -1,0 +1,107 @@
+{
+ "id": "245ba60a2e519f68",
+ "headline": "Google implements cryptography safeguards across flagship Gemini AI models",
+ "consensus_summary": "Google has begun deploying new software safeguards across its Gemini 4 Carbon and Gemini 4 Neon artificial intelligence models to prevent them from assisting users in breaking widely used cryptographic schemes. The policy update and technical restrictions follow recent industry-wide concerns regarding advanced cryptanalysis capabilities and align with coordinated warnings from United States security agencies regarding the transition to post-quantum encryption.",
+ "summary_long": "Google LLC has initiated the rollout of technical guardrails and updated its Generative AI Prohibited Use Policy to explicitly ban the use of its latest Gemini artificial intelligence models for weakening or breaking widely used cryptographic protocols. The update affects the Gemini 4 Carbon and Gemini 4 Neon models, restricting outputs that could accelerate attacks on encryption or reduce computational complexity barriers. Google stated the decision stems from recent progress in AI-driven cryptanalysis and follows similar policy measures and vulnerability disclosures by peer AI developers Anthropic and OpenAI. Concurrently, the U.S. National Security Agency and other cybersecurity authorities have urged faster adoption of post-quantum cryptography standards. Despite the restrictions, Google's implementation maintains exceptions for defensive security operations, code migration to post-quantum standards, academic study, and formal mathematical verification.",
+ "simple_summary": "Google has updated its smart computer models, Gemini, so people cannot use them to break computer security codes. This change comes after tech companies and government experts warned that artificial intelligence could make it easier to crack standard internet security.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 5.2,
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 6,
+ "news_source_count": 4,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [
+  "North America"
+ ],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Android Authority",
+  "SiliconANGLE",
+  "TechRepublic",
+  "timesofindia.indiatimes.com"
+ ],
+ "links": [
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography",
+   "title": "Google rolls out safeguards to stop Gemini from being used to break cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/news-google-gemini-cryptography-safeguards",
+   "title": "Gemini\u2019s New Cryptography Safeguards: What Researchers Need to Know",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "timesofindia.indiatimes.com",
+   "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-google-announces-gemini-will-refuse-cryptography-breaking-work-it-makes-a-promise-to-developers-researchers-and-why-they-can-thank-claude-troubles-for-this/articleshow/137127369.cms",
+   "title": "Google Gemini Encryption Safeguards : As Google announces Gemini will refuse cryptography - breaking work ; it makes a  promise  to developers , researchers ; and why they can thank  Claude trouble for this",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/gemini-chrome-style-dino-game-apk-teardown-3749974",
+   "title": "First look: Google is working on a hidden dino game for Gemini",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-offline-chat-apk-teardown-3750608",
+   "title": "Google could soon let you chat with Gemini even when your phone is offline",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-quick-share-files-apk-teardown-3750654",
+   "title": "Google Gemini could soon let you send files over Quick Share",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://siliconangle.com/2026/12/27/google-rolls-out-safeguards-to-stop-gemini-from-being-used-to-break-cryptography",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-27T22:33:17+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T00:46:37.941786+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-27T22:33:17+00:00"
+}
