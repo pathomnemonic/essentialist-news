@@ -1,0 +1,73 @@
+{
+ "id": "4468814a82bcf859",
+ "headline": "Critical 26-year-old vulnerability in GNU C Library allows local privilege escalation",
+ "consensus_summary": "Security researchers have identified a long-standing vulnerability in the GNU C Library (glibc) that permits unprivileged local users to gain root access on most major Linux distributions. The flaw stems from the improper handling of the 'OUTPUT_CHARSET' environment variable in setuid programs, a component that has been present in the library since 1999. By exploiting how glibc processes character set conversions, attackers can trigger a format string vulnerability to execute arbitrary code with elevated privileges.",
+ "summary_long": "Researchers at Wakefield discovered a critical security flaw in the GNU C Library (glibc) that has persisted for over two decades, affecting major Linux distributions including Debian, Ubuntu, RHEL, and Fedora. The vulnerability allows a local user to escalate privileges to root by manipulating the 'OUTPUT_CHARSET' environment variable, which was originally introduced in 1999 to handle character set overrides. The issue arises because glibc fails to sanitize this variable in setuid programs, leading to an out-of-bounds memory read and a subsequent format string vulnerability when error messages are processed. While the vulnerability was theoretically possible for years, recent changes to how glibc handles character set parsing in 2020 inadvertently made the exploit more reliable. The glibc security team has released a patch that adds 'OUTPUT_CHARSET' to the list of restricted environment variables and ensures that gettext ignores the variable when running in secure mode.",
+ "simple_summary": "A security flaw found in a core part of the Linux operating system has existed for 26 years. This bug allows a regular user on a computer to trick the system into giving them full administrative control. Developers have now released a fix to close this security hole.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Hacker News",
+  "SiliconANGLE"
+ ],
+ "links": [
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions",
+   "title": "26-year-old GNU C Library bug can give local users root on most major Linux distributions",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Hacker News",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros",
+   "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-29T20:01:30+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-29T20:01:30+00:00"
+}

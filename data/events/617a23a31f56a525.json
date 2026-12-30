@@ -1,21 +1,19 @@
 {
  "id": "617a23a31f56a525",
- "headline": "Citrix discloses breach, urges customers to rotate credentials",
- "consensus_summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
- "summary_long": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. Formerly known as XenMobile, Citrix Endpoint Management (CEM) is an enterprise solution that IT teams use to manage and deploy corporate-owned and employee-owned (BYOD) mobile devices and desktops. On Monday, Citrix said hackers gained access to its CEM cloud production environment (including service credentials, customer databases and backup data) after first breaching a CEM cloud server by exploiting an Apache Axis vulnerability tracked as CVE-2026-90436.",
- "simple_summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys.",
+ "headline": "Citrix Discloses Cloud Breach and Credential Theft Affecting Enterprise Management Service",
+ "consensus_summary": "Citrix announced that attackers breached its Endpoint Management cloud production environment on Christmas Eve and stole sensitive customer data, including authentication credentials, API keys, and device details. The intrusion occurred via an Apache Axis vulnerability. The company has revoked unauthorized access, rebuilt the affected cloud environment on new servers, and issued warnings advising enterprise customers to rotate credentials, renew certificates, and audit enrolled devices for suspicious activity.",
+ "summary_long": "Citrix has disclosed a security breach affecting its Endpoint Management cloud service, an enterprise platform formerly known as XenMobile that organizations use to manage corporate and employee-owned mobile devices and desktops. According to the company, attackers gained unauthorized access to the production environment on December 24 by exploiting a known Apache Axis security vulnerability. The intruders copied sensitive data stored within the platform, including user contact information, device location histories, gateway settings, API keys, certificates, and authentication tokens. In response, Citrix stated that it has revoked the attackers' access, rebuilt the environment on new servers, and rotated Citrix-managed secrets. The company has urged all affected enterprise customers to perform extensive mitigation steps, including rotating access tokens, renewing device certificates, resetting Active Directory and Microsoft Entra ID credentials, changing Wi-Fi and VPN passwords, and thoroughly reviewing all enrolled devices for potential unauthorized activity.",
+ "simple_summary": "Hackers broke into a cloud service run by the technology company Citrix that helps businesses manage phones and computers. The attackers stole security passwords, digital keys, and personal information belonging to the company's business customers. Citrix has fixed the security hole, rebuilt its servers, and told all affected businesses to change their passwords right away.",
  "sources_differ": null,
- "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 4.0,
- "score_flags": [
-  "intent_cap"
- ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -31,7 +29,7 @@
  "translated_from": null,
  "regions": [],
  "subtopics": [
-  "Public Health"
+  "Cybersecurity"
  ],
  "single_source": false,
  "early_developing": false,
@@ -69,9 +67,9 @@
  "score_history": [
   {
    "at": "2026-12-29T08:14:58+00:00",
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-29T08:14:58+00:00"
