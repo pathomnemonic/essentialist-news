@@ -1,25 +1,21 @@
 {
  "id": "dd23625d6a53edec",
- "headline": "SpaceX acknowledges restricting Starlink terminals in Ukraine to limit military drone operations",
- "consensus_summary": "SpaceX has formally acknowledged that it implemented speed restrictions and other technical limitations on Starlink satellite internet terminals used by the Ukrainian military. Company officials stated the measures were enacted following the detection of unauthorized drone operations that fell outside the scope of the service's intended use. The admission follows months of scrutiny from lawmakers and defense analysts regarding the operational reliability of commercial satellite links in an active combat zone.",
- "summary_long": "SpaceX has confirmed that it placed technical restrictions on Starlink satellite internet terminals deployed in Ukraine, a step taken after the company identified what it characterized as extensive unauthorized use of the network for military drone operations. The confirmation provides official acknowledgment of actions that had previously been tracked by military observers and reported by media outlets as unexpected connectivity disruptions for frontline Ukrainian forces. The situation highlights the growing and often controversial reliance of modern military forces on commercial dual-use infrastructure, where private corporate policies and national security needs can directly intersect. As members of the United States Congress press for further details regarding the decision-making process behind the throttling, the event underscores the unique position held by private satellite operators in shaping the operational capabilities of states engaged in armed conflict.",
- "simple_summary": "SpaceX admitted that it slowed down internet service for Ukrainian military terminals. The company said it did this because the internet was being used to control drones in ways that were not allowed. Lawmakers in the United States are now asking questions about how a private company can control communications in a war zone.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the technical details of the drone restrictions, while others focus primarily on the political fallout and impending congressional inquiries."
-  }
- ],
+ "headline": "SpaceX says it throttled Ukraine\u2019s drone forces",
+ "consensus_summary": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
+ "summary_long": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
+ "simple_summary": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
+ "sources_differ": null,
  "scale": 5.0,
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.3,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Geopolitics",
-  "AI & Technology"
+  "Climate & Energy"
  ],
  "source_count": 7,
  "outlet_count": 7,
@@ -104,6 +100,12 @@
  "score_history": [
   {
    "at": "2026-12-23T20:10:34+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T20:08:49.363523+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

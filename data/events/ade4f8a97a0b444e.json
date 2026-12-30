@@ -9,11 +9,13 @@
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.2,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "extractive",
  "scored_by": "extractive",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -84,6 +86,12 @@
  "score_history": [
   {
    "at": "2026-11-11T00:56:40+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-30T20:08:49.363523+00:00",
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0

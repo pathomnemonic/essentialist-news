@@ -1,0 +1,113 @@
+{
+ "id": "f274fb6e9fad80f5",
+ "headline": "SpaceX Engineers Allegedly Used Anthropic AI Models to Train Grok",
+ "consensus_summary": "Engineers at SpaceX covertly utilized artificial intelligence models from rival firm Anthropic to train the xAI chatbot Grok via distillation. Following a complaint from Anthropic, access to the models was revoked for employees at both SpaceX and Tesla, though some engineers subsequently attempted to bypass the restriction using personal accounts and third-party services.",
+ "summary_long": "Engineers working within Elon Musk's aerospace company SpaceX covertly utilized artificial intelligence models developed by rival firm Anthropic to train the xAI chatbot Grok. The practice, known as distillation, involves using output from one model to train another and is explicitly prohibited by the terms of service of Anthropic and most other major AI developers. After Anthropic leadership lodged a complaint, access to the models was cut off for staff across both SpaceX and Tesla. Some engineers reportedly attempted to circumvent the block by employing personal accounts and third-party services. The incident occurs against a backdrop of close commercial ties between the competing firms, including a massive computing-capacity agreement involving SpaceX infrastructure in Tennessee.",
+ "simple_summary": "Engineers at SpaceX secretly used an artificial intelligence program made by a rival company named Anthropic to help train their own chatbot, Grok. When Anthropic found out and complained, they turned off the engineers' access to the software. Some workers tried to get around the block using personal accounts.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Some outlets report that SpaceX shares fell following the news, while others omit market movement."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.5,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 7,
+ "outlet_count": 7,
+ "lineage_count": 6,
+ "news_source_count": 7,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 7,
+ "languages": [
+  "en",
+  "ru",
+  "tr"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Anadolu Ajans\u0131",
+  "CNA",
+  "Electrek",
+  "Engadget",
+  "Hacker News",
+  "H\u00fcrriyet",
+  "Meduza"
+ ],
+ "links": [
+  {
+   "source": "Anadolu Ajans\u0131",
+   "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-muhendislerinin-groku-egitmek-icin-anthropic-modellerini-gizlice-kullandigi-iddia-edildi/4176157",
+   "title": "SpaceX m\u00fchendislerinin Grok'u e\u011fitmek i\u00e7in Anthropic modellerini gizlice kulland\u0131\u011f\u0131 iddia edildi",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "H\u00fcrriyet",
+   "url": "https://www.hurriyet.com.tr/dunya/grokun-egitiminde-anthropic-iddiasi-gizlice-kullanildi-43432459",
+   "title": "Grok'un e\u011fitiminde Anthropic iddias\u0131: Gizlice kullan\u0131ld\u0131",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Meduza",
+   "url": "https://meduza.io/news/2026/12/30/anthropic-otklyuchila-inzheneram-spacex-i-tesla-dostup-k-claude-potomu-chto-oni-ispolzovali-ego-dlya-obucheniya-grok",
+   "title": "Anthropic \u043e\u0442\u043a\u043b\u044e\u0447\u0438\u043b\u0430 \u0438\u043d\u0436\u0435\u043d\u0435\u0440\u0430\u043c SpaceX \u0438 Tesla \u0434\u043e\u0441\u0442\u0443\u043f \u043a Claude \u2014 \u043f\u043e\u0442\u043e\u043c\u0443 \u0447\u0442\u043e \u043e\u043d\u0438 \u0438\u0441\u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u043b\u0438 \u0435\u0433\u043e \u0434\u043b\u044f \u043e\u0431\u0443\u0447\u0435\u043d\u0438\u044f Grok",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+   "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/business/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-6743541",
+   "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Hacker News",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "title": "SpaceX covertly used Anthropic AI to train Grok",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training",
+   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.channelnewsasia.com/business/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-6743541",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-30T16:08:42+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-30T16:08:42+00:00"
+}
