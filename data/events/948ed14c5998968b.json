@@ -1,19 +1,25 @@
 {
  "id": "948ed14c5998968b",
- "headline": "The Sky Today on Tuesday, December 29: Cruise to open cluster NGC 1662",
- "consensus_summary": "Looking for a sky event this week? Check out our full Sky This Week column.",
- "summary_long": "Looking for a sky event this week? Check out our full Sky This Week column. December 28: The Moon mingles with Mars and Jupiter Wait for the figure of Orion to rise this evening, then gaze toward the curve of his bow (sometimes also drawn as his shield) near his western border.",
- "simple_summary": "Looking for a sky event this week? Check out our full Sky This Week column.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Astronomical observations and lunar satellite proposals",
+ "consensus_summary": "Recent reports highlight the visibility of the open star cluster NGC 1662 in the constellation Orion and the occurrence of the Last Quarter Moon, while SpaceX has announced preliminary intentions to expand its satellite network to include lunar orbit.",
+ "summary_long": "Amateur astronomers are currently observing the open cluster NGC 1662, located in the constellation Orion, which is noted for its distinct shape and visibility through binoculars or telescopes. Simultaneously, the lunar cycle has reached its Last Quarter phase, providing optimal conditions for viewing craters such as Copernicus and Aristarchus due to the stark shadows along the terminator line. In a separate development, SpaceX has signaled an intent to extend its satellite deployment operations beyond Earth to include the Moon, though specific timelines or technical specifications for this lunar network remain unconfirmed.",
+ "simple_summary": "People are currently enjoying clear views of a star cluster in the Orion constellation and the Moon's craters. Meanwhile, the space company SpaceX has shared plans to send satellites to orbit the Moon in the future.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Astronomy Magazine focuses on current celestial viewing opportunities, while The Register reports on the corporate expansion plans of a private space firm."
+  }
+ ],
+ "scale": 1.0,
+ "permanence": 1.0,
+ "composite": 1.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Science & Medicine",
+  "AI & Technology"
  ],
  "source_count": 2,
  "outlet_count": 2,
@@ -27,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -69,9 +77,9 @@
  "score_history": [
   {
    "at": "2026-12-29T09:00:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0
   }
  ],
  "event_date": "2026-12-29T09:00:00+00:00"
