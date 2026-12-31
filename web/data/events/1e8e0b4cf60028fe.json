@@ -1,0 +1,86 @@
+{
+ "id": "1e8e0b4cf60028fe",
+ "headline": "Firmware bug in AirPods Pro 3 causes iPhone storage depletion",
+ "consensus_summary": "A software error in the latest firmware for Apple's AirPods Pro 3 is causing some connected iPhones to repeatedly download update files, leading to significant and unintended consumption of device storage. The issue stems from a malformed entry in Apple's firmware catalog that triggers a continuous update loop on affected handsets.",
+ "summary_long": "A technical glitch affecting the AirPods Pro 3 has been identified, where a malformed firmware catalog entry causes connected iPhones to repeatedly attempt to download an update that cannot be installed. This process consumes significant amounts of local storage on the user's device as the phone continuously caches the redundant data. While the issue is limited to a specific hardware model and firmware version, it highlights the potential for peripheral device software to negatively impact core system resources on smartphones. Apple has not yet issued a formal fix, leaving affected users to deal with the storage depletion until a corrected firmware catalog entry is deployed.",
+ "simple_summary": "A bug in the latest AirPods Pro 3 software is causing some iPhones to download the same update over and over again. This uses up a lot of space on the phone's storage. Apple will likely need to release a fix to stop the phones from trying to download the broken update.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Some reports identify the issue as a bad update version number, while others describe it as a malformed entry in the firmware catalog."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.6,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 4,
+ "news_source_count": 3,
+ "news_lineage_count": 4,
+ "analysis_sources": [],
+ "item_count": 4,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Consumer Tech"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "Android Authority",
+  "MacRumors"
+ ],
+ "links": [
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5",
+   "title": "My favorite tips and tricks for new AirPods users",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/airpods-update-bug-3750787",
+   "title": "AirPods Pro 3 update bug is filling phone storage with gigabytes of duplicate downloads",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "MacRumors",
+   "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug",
+   "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone",
+   "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-28T15:08:03+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-28T15:08:03+00:00"
+}
