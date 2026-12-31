@@ -1,19 +1,27 @@
 {
  "id": "5d6b5f3d317bcdaa",
- "headline": "Was math\u2019s \u2018grand unified theory\u2019 just solved by AI?",
- "consensus_summary": "An anonymous GitHub user who employed artificial intelligence has posted a claimed proof of an unprecedented swath of the Langlands program.",
- "summary_long": "An anonymous GitHub user who employed artificial intelligence has posted a claimed proof of an unprecedented swath of the Langlands program. This program is an expansive set of mathematical conjectures posed in the 1960s by mathematician Robert Langlands and is often referred to as the \u201cgrand unified theory of mathematics.\u201d Math results that were thought to be generations away from human reach have been dropping almost weekly, but the Langlands program is arguably more far-reaching and ambitious than any to date. It imagines a deep, sweeping connection between two vast fields of mathematics.",
- "simple_summary": "An anonymous GitHub user who employed artificial intelligence has posted a claimed proof of an unprecedented swath of the Langlands program.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "Anonymous researcher publishes AI-assisted proof of major Langlands program component",
+ "consensus_summary": "An anonymous GitHub user has published an 18-million-line, AI-assisted proof addressing a major part of the Langlands program, a foundational set of mathematical conjectures established in 1966. While initial preliminary audits by mathematicians like MIT's Andrew Sutherland have not yet uncovered errors, the massive proof remains subject to formal peer review and extensive verification.",
+ "summary_long": "An anonymous researcher has released an 18-million-line GitHub repository containing a claimed proof for a significant portion of the Langlands program, often called the grand unified theory of mathematics. The Langlands program connects number theory and automorphic forms, two vast and traditionally distinct mathematical fields. Resolving this portion of the conjectures\u2014specifically concerning general linear groups\u2014would grant mathematicians a powerful new tool for translating objects between these domains, surpassing the scale of breakthroughs like Andrew Wiles's 1995 proof of Fermat's last theorem. The scale and style of the release have fueled widespread speculation that an advanced internal artificial intelligence model was used, with social media commentary pointing toward researchers associated with leading AI labs. Although initial spot-checks by mathematicians such as MIT's Andrew Sutherland have turned up no immediate errors, verifying an automated proof of this magnitude will require extensive, ongoing independent audits by the global mathematical community.",
+ "simple_summary": "An unknown person used artificial intelligence to solve a huge and difficult math problem and posted the work online. The math problem tries to connect two very different areas of mathematics so scientists can use one to understand the other. Other mathematicians are now checking the millions of lines of computer code to see if the answer is actually correct.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets differ on whether to lead with the triumph of mathematics or the technological implications of AI involvement."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 6.5,
+ "composite": 6.0,
  "pre_score": 4.2,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Science & Medicine",
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,9 +35,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Public Health"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -65,9 +71,15 @@
  "score_history": [
   {
    "at": "2026-12-29T15:15:00+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 5.5,
+   "permanence": 6.5,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-29T15:15:00+00:00"

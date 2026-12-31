@@ -1,20 +1,22 @@
 {
  "id": "3acaed019c4e8171",
- "headline": "SpaceX acknowledges restricting Starlink terminals used by Ukrainian drone forces",
- "consensus_summary": "SpaceX has confirmed that it deliberately limited the speed and connectivity of Starlink satellite terminals utilized by the Ukrainian military, citing unauthorized tactical uses involving long-range drones. The company stated that while it initially restricted access to prevent misuse of the civilian communication network for offensive combat operations, it is now easing some of those limitations.",
- "summary_long": "SpaceX has publicly acknowledged that it implemented speed and connectivity restrictions on Starlink terminals deployed by the Ukrainian military, addressing months of speculation regarding disruptions to frontline communications. Company officials stated the measure was taken because the military allegedly stretched the satellite network beyond its intended civilian communication purpose by integrating terminals with offensive drone operations. The admission highlights the growing influence of private commercial infrastructure on active military conflicts, where state defense strategies rely heavily on commercial technology providers. While SpaceX has now lifted some of the restrictions following negotiations and changing battlefield dynamics, the episode underscores the geopolitical vulnerability inherent in depending on private corporate infrastructure for national defense.",
- "simple_summary": "A private company named SpaceX admitted it slowed down internet connections used by the Ukrainian military. The company said the military was using the internet service for things it was not meant for, like driving long-range drones. SpaceX has now lifted some of these limits.",
+ "headline": "SpaceX admits to restricting Starlink speeds for Ukrainian military drones",
+ "consensus_summary": "SpaceX has acknowledged that it deliberately throttled the Starlink satellite internet connections used by Ukrainian military forces to prevent what the company described as the unauthorized use of its network for drone operations. The admission confirms months of speculation regarding disruptions to Ukrainian communications near frontlines, prompting a partial rollback of the restrictions by the private operator.",
+ "summary_long": "SpaceX has publicly confirmed that it restricted the speed and access of Starlink satellite terminals utilized by the Ukrainian military, citing concerns over the unauthorized weaponization of the network for drone warfare. The company stated that it took action after observing extensive use of the commercial service for offensive drone operations that fell outside the scope of its humanitarian agreement with Kyiv. The confirmation brings official transparency to a contentious operational bottleneck that has periodically hampered Ukrainian battlefield communications. While SpaceX has now lifted some of the specific speed limits, the episode highlights the profound vulnerability of relying on private corporate infrastructure for sovereign defense and military logistics during active conflict.",
+ "simple_summary": "A private company named SpaceX admitted it slowed down internet connections used by Ukraine's military. The company said soldiers were using the internet to fly drones in ways that were not allowed. SpaceX has now removed some of these speed limits.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "Some outlets emphasize the immediate operational disruption to Ukraine's defense, while others focus on the corporate policy rationale provided by SpaceX."
+   "text": "Some outlets emphasize the operational disruption to Ukraine's defense, while others focus on SpaceX's corporate justification regarding terms of service."
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 4.0,
+ "composite": 4.5,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -34,9 +36,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Conflict"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -83,6 +83,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-23T20:10:34+00:00"

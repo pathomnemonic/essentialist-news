@@ -10,11 +10,13 @@
    "text": "Reports vary slightly on the exact number of tankers currently idling off the Norwegian coast, with counts ranging from six to seven vessels."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
+ "scale": 5.5,
+ "permanence": 4.5,
  "composite": 5.0,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -76,6 +78,12 @@
    "at": "2026-12-30T12:00:00+00:00",
    "scale": 5.0,
    "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 5.5,
+   "permanence": 4.5,
    "composite": 5.0
   }
  ],
