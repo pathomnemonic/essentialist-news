@@ -1,17 +1,22 @@
 {
  "id": "bc4853a1dadd1069",
- "headline": "Flooding and power outages as storms hit US coasts",
- "consensus_summary": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
- "summary_long": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
- "simple_summary": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "Severe winter storms impact US East and West Coasts",
+ "consensus_summary": "Powerful storm systems are currently impacting both the US East and West Coasts, resulting in widespread power outages, travel disruptions, and significant flooding. While the East Coast deals with the aftermath of heavy rain and wind, California is preparing for a series of intense atmospheric river events fueled by El Ni\u00f1o conditions, which are expected to bring further flooding, landslides, and heavy mountain snow.",
+ "summary_long": "Severe weather is affecting multiple regions of the United States, with the East Coast experiencing power outages and travel delays due to heavy rain and wind. Simultaneously, California is bracing for a series of back-to-back atmospheric river storms. These systems, intensified by El Ni\u00f1o, are forecasted to bring significant precipitation, including heavy snow in the Sierra Nevada and dangerous flooding at lower elevations. Residents in the West are currently preparing for potential landslides and infrastructure damage as these storms arrive. While the immediate impact involves localized power loss and transit issues, the event highlights the ongoing vulnerability of regional infrastructure to extreme weather patterns.",
+ "simple_summary": "Strong storms are hitting both sides of the United States. People are dealing with power outages, flooding, and travel problems. California is getting ready for more heavy rain and snow that could cause dangerous landslides.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Some reports emphasize the immediate impact of current storms, while others focus on the impending arrival of a series of atmospheric rivers in California."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
   "Climate & Energy"
  ],
@@ -72,9 +77,9 @@
  "score_history": [
   {
    "at": "2026-12-29T18:15:14+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-29T18:15:14+00:00"
