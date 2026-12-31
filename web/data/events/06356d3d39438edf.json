@@ -1,0 +1,136 @@
+{
+ "id": "06356d3d39438edf",
+ "headline": "SpaceX engineers used Anthropic models to train Grok, report reveals",
+ "consensus_summary": "A journalistic report revealed that engineers at SpaceX covertly utilized Anthropic's Claude artificial intelligence models to train the Grok chatbot, a practice known as distillation that violates Anthropic's terms of service. Following an inquiry from Anthropic executives, SpaceX temporarily suspended employee access, though engineers subsequently attempted to bypass restrictions using personal accounts and third-party services. SpaceX Chief Executive Elon Musk disputed the scale of the infringement while acknowledging the dispute, stating that he ultimately severed access over data ownership concerns before later resolving the matter and signing a new usage agreement.",
+ "summary_long": "A report detailed how engineers at SpaceX covertly used Anthropic's artificial intelligence models, specifically Claude, to train and improve the Grok chatbot over a period exceeding a year. This method, known as distillation, involves using outputs from one advanced model to train another and requires explicit authorization under Anthropic's policies. When Anthropic executives raised concerns in November, SpaceX initially suspended internal access, though engineers reportedly tried to circumvent the blocks via personal accounts and external services. SpaceX Chief Executive Elon Musk dismissed the significance of the data used, pointing to the massive scale of Grok's overall training dataset, and asserted that he personally cut off Anthropic rather than the reverse. Musk argued that utilizing third-party AI tools for engineering work should not grant those firms ownership rights over company intellectual property. The dispute was subsequently resolved, and access was restored alongside a new long-term usage agreement between the parties.",
+ "simple_summary": "Engineers at SpaceX used an artificial intelligence made by a company called Anthropic to help train their own AI chatbot, named Grok, without permission. When Anthropic found out and raised concerns, the two companies argued about data rules before quickly settling the disagreement and restoring access.",
+ "sources_differ": [
+  {
+   "type": "interpretation",
+   "text": "Outlets differ on whether Anthropic cut off SpaceX or if SpaceX CEO Elon Musk voluntarily terminated the relationship first."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 6.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 10,
+ "outlet_count": 10,
+ "lineage_count": 10,
+ "news_source_count": 10,
+ "news_lineage_count": 10,
+ "analysis_sources": [],
+ "item_count": 10,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Anadolu Agency",
+  "Electrek",
+  "Engadget",
+  "Golem.de",
+  "Malay Mail",
+  "NYT Business",
+  "SiliconANGLE",
+  "Space.com",
+  "The Hill",
+  "The New York Times"
+ ],
+ "links": [
+  {
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/musk-disputes-report-on-spacexs-covert-use-of-claude-to-train-grok/4176331",
+   "title": "Musk disputes report on SpaceX's covert use of Claude to train Grok",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NYT Business",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "title": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Engadget",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok",
+   "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Malay Mail",
+   "url": "https://www.malaymail.com/news/tech-gadgets/2026/12/31/grok-allegedly-learned-from-claude-musk-says-the-data-was-barely-a-blip/249118",
+   "title": "Grok allegedly learned from Claude \u2014 Musk says the data was barely a blip",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Space.com",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/what-has-spacex-become-how-elon-musks-company-changed-in-a-transformative-2026",
+   "title": "What has SpaceX become? How Elon Musk's company changed in a transformative 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+   "title": "How Elon Musk Copied Anthropic\u2019s A.I. and Got Caught",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training",
+   "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off",
+   "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation",
+   "title": "Report: SpaceX suspended employees\u2019 access to Anthropic models over AI distillation",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
+   "title": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.aa.com.tr/en/world/musk-disputes-report-on-spacexs-covert-use-of-claude-to-train-grok/4176331",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-29T13:00:00+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-29T13:00:00+00:00"
+}

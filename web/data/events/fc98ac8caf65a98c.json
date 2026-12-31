@@ -1,18 +1,24 @@
 {
  "id": "fc98ac8caf65a98c",
- "headline": "Household energy bills forecast to fall in spring - but by just 1%",
- "consensus_summary": "- Published Household gas and electricity bills are forecast to fall next April, according to new analysis, but energy costs will remain close to the highest level since 2023 because of a sharp rise on 1 January.",
- "summary_long": "- Published Household gas and electricity bills are forecast to fall next April, according to new analysis, but energy costs will remain close to the highest level since 2023 because of a sharp rise on 1 January. Energy consultancy Cornwall Insight predicts that bills will fall by less than 1%, or \u00a318, in spring, leaving a typical home paying \u00a32,148 a year. From Friday, energy costs will soar by 26% for millions of people in England, Scotland and Wales when the price cap - which is set by the regulator Ofgem every three months - comes into force.",
- "simple_summary": "- Published Household gas and electricity bills are forecast to fall next April, according to new analysis, but energy costs will remain close to the highest level since 2023 because of a sharp rise on 1 January.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "UK household energy bills expected to remain high through spring",
+ "consensus_summary": "Energy consultancy Cornwall Insight forecasts that UK household energy bills will see a negligible decrease of less than 1% in April, following a significant 26% increase scheduled for January. While wholesale energy costs have begun to stabilize, the savings are being offset by rising infrastructure and grid upgrade expenses, ensuring that costs for consumers remain near their highest levels since 2023.",
+ "summary_long": "Energy consultancy Cornwall Insight projects that typical UK household energy bills will drop by less than 1% in April, providing minimal relief after a sharp 26% price hike takes effect on January 1. Although wholesale energy prices have softened due to easing tensions in the Middle East, these potential savings are being absorbed by the increasing costs of maintaining and upgrading the national power grid to accommodate renewable energy sources. Consequently, bills are expected to remain at elevated levels for the foreseeable future. The government has introduced temporary support measures, including a \u00a3100 payment for eligible households in England, to mitigate the impact of these sustained high costs on consumers.",
+ "simple_summary": "Energy bills in the UK are going up by a large amount in January. Experts say they will stay very expensive through the spring, even with a tiny price drop expected in April. This is because the cost of fixing and updating the country's power lines is rising, which cancels out any savings from cheaper gas.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "The Guardian emphasizes the role of grid upgrade costs in keeping bills high, while the FT frames the news as a challenge to political pledges regarding the cost of living."
+  }
+ ],
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
  "pre_score": 4.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "Macroeconomics",
   "Climate & Energy"
  ],
  "source_count": 3,
@@ -32,8 +38,8 @@
  "early_developing": false,
  "sources": [
   "BBC Business",
-  "FT World",
-  "The Guardian World"
+  "FT Companies",
+  "The Guardian UK News"
  ],
  "links": [
   {
@@ -44,14 +50,14 @@
    "kind": "news"
   },
   {
-   "source": "FT World",
+   "source": "FT Companies",
    "url": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
    "title": "Energy bills forecast to drop by just 1% in spring after big rise in January",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "The Guardian World",
+   "source": "The Guardian UK News",
    "url": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
    "title": "Energy price cap expected to fall by just 1% in April due to cost of grid upgrades",
    "tier": 2,
@@ -63,9 +69,9 @@
  "score_history": [
   {
    "at": "2026-12-31T09:21:59+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-31T09:21:59+00:00"

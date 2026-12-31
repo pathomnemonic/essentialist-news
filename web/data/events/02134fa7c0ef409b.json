@@ -1,28 +1,19 @@
 {
  "id": "02134fa7c0ef409b",
- "headline": "Severe Winter Storms Strike US Coasts and Trigger California Flood Warnings",
- "consensus_summary": "A powerful storm system has disrupted travel, knocked out power, and downed trees across the US East Coast, while California prepares for a sequence of heavy rains, blizzards, and potential floods driven by El Ni\u00f1o conditions.",
- "summary_long": "A powerful weather system has swept across the United States East Coast, bringing torrential rain, high winds, and widespread travel disruptions alongside downed trees and power outages. At the same time, meteorological agencies report that California and the broader West Coast are bracing for an extended series of severe storms fueled by active El Ni\u00f1o patterns. These incoming weather events threaten the region with significant flooding at lower elevations, mudslides, and heavy mountain snowfalls, particularly in the Sierra Nevada range. While the immediate disruptions on the East Coast are transient, the compounding storm series in the West highlights ongoing seasonal vulnerabilities associated with strong Pacific climate drivers.",
- "simple_summary": "A big storm has caused power outages and travel delays on the East Coast. At the same time, California is getting ready for heavy rain, snow, and floods caused by weather patterns known as El Ni\u00f1o.",
- "sources_differ": [
-  {
-   "type": "framing",
-   "text": "Some outlets emphasize the ongoing East Coast damage, while others focus on the impending catastrophic weather threat in California."
-  },
-  {
-   "type": "forecast",
-   "text": "Reports vary on the exact timing and severity of the upcoming storms heading toward the West Coast."
-  }
- ],
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "headline": "Flooding and power outages as storms hit US coasts",
+ "consensus_summary": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+ "summary_long": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+ "simple_summary": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
+ "sources_differ": null,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 4.0,
  "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Climate & Energy"
+  "Science & Medicine"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -36,9 +27,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Extreme Weather"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -74,9 +63,9 @@
  "score_history": [
   {
    "at": "2026-12-29T18:15:14+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-29T18:15:14+00:00"
