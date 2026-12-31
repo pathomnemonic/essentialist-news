@@ -1,19 +1,21 @@
 {
  "id": "60d2b868a77b253b",
- "headline": "Research reveals zombie-ant fungus corpses persist for months",
- "consensus_summary": "A study published in the journal PeerJ has determined that ants infected and killed by Cordyceps fungi remain attached to vegetation for at least ten months, significantly longer than the remains of other arthropods. These persistent cadavers create localized 'graveyards' that may lead to an overestimation of the prevalence of fungal outbreaks in an environment.",
- "summary_long": "A study published in the journal PeerJ has determined that ants infected and killed by Cordyceps fungi remain attached to vegetation for at least ten months, significantly longer than the remains of other arthropods. These persistent cadavers create localized 'graveyards' that may lead to an overestimation of the prevalence of fungal outbreaks in an environment. The Cordyceps genus, which includes over 400 species, infects hosts by germinating spores that spread through the body via mycelia. The fungus manipulates the host's behavior, forcing it to climb to a high point and lock its jaws onto a leaf or twig before the fungus consumes the host and releases new spores. Previous research established that this process involves the fungus creating a 3D network that isolates the host's brain and triggers muscle contractions in the jaw, rather than directly controlling the brain itself.",
- "simple_summary": "A type of fungus can turn ants into 'zombies' by forcing them to climb plants and bite down before they die. Scientists found that these dead ants stay stuck to the plants for up to ten months. This can make it look like there are more fungal infections in an area than there actually are.",
+ "headline": "Why zombie-ant corpses linger longer",
+ "consensus_summary": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation, in which the fungi mutate to infect humans.",
+ "summary_long": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation, in which the fungi mutate to infect humans. The complex relationship between the two species\u2014and the role it plays in the broader ecosystem\u2014is of great interest to scientists. A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species.",
+ "simple_summary": "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation, in which the fungi mutate to infect humans.",
  "sources_differ": null,
- "scale": 2.0,
- "permanence": 2.0,
- "composite": 2.0,
+ "scale": 3.5,
+ "permanence": 3.0,
+ "composite": 3.2,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "llm",
- "scored_by": "gemini",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "extractive",
+ "scored_by": "extractive",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -70,9 +72,15 @@
  "score_history": [
   {
    "at": "2026-12-28T17:05:07+00:00",
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 3.5,
+   "permanence": 3.0,
+   "composite": 3.2
   }
  ],
  "event_date": "2026-12-28T17:05:07+00:00"

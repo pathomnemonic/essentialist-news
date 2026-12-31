@@ -1,18 +1,26 @@
 {
  "id": "054583d0e8b7375c",
- "headline": "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
- "consensus_summary": "For the first time ever, a rocket has gone to orbit and returned to Earth whole.",
- "summary_long": "For the first time ever, a rocket has gone to orbit and returned to Earth whole. At 2:45 P.M. EST on Tuesday, the upper stage of SpaceX\u2019s Starship plunged from the sky over South Texas, relit its engines and swiveled into the giant mechanical arms of the launch tower it had left a day earlier.",
- "simple_summary": "For the first time ever, a rocket has gone to orbit and returned to Earth whole.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "SpaceX completes first full recovery of both orbital rocket stages in a single mission",
+ "consensus_summary": "SpaceX successfully recovered both the Super Heavy booster and the Starship upper stage using its mechanical launch tower arms during a test flight in South Texas, marking the first time an entire orbital-class launch system has been retrieved intact.",
+ "summary_long": "SpaceX successfully captured both the Super Heavy booster and the Starship upper stage using the mechanical arms of its launch tower in South Texas during the program's 16th test flight. The milestone marks the first time an orbital rocket has been flown to space and completely recovered whole, as previous missions either discarded upper stages or failed to capture boosters. While the physical retrieval of both segments is unprecedented, the vehicles have not yet been refurbished and reflown, leaving the core economic promise of full reusability and rapid turnaround unproven. The technical capability is critical for upcoming NASA Artemis lunar missions requiring orbital propellant transfer as well as SpaceX's plans for deploying large satellite constellations.",
+ "simple_summary": "A private space company has successfully caught both halves of its giant rocket using tall metal arms as they returned from space. This is the first time an entire rocket designed to reach orbit has been brought back completely in one piece instead of being thrown away.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the immediate engineering spectacle of the double catch, while others focus on future flight schedules and orbital refueling milestones."
+  }
+ ],
+ "scale": 5.5,
+ "permanence": 6.0,
+ "composite": 5.8,
  "pre_score": 4.6,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
+  "AI & Technology",
   "Science & Medicine"
  ],
  "source_count": 4,
@@ -27,9 +35,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Space"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -73,9 +79,15 @@
  "score_history": [
   {
    "at": "2026-12-22T19:46:00+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 5.5,
+   "permanence": 6.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-22T19:46:00+00:00"

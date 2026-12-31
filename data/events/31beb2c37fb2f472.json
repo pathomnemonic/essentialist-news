@@ -16,6 +16,7 @@
  "pre_score": 7.0,
  "score_flags": [
   "median_of_3_judgments",
+  "median_of_3_judgments",
   "median_of_3_judgments"
  ],
  "summary_kind": "llm",
@@ -23,13 +24,13 @@
  "domains": [
   "Climate & Energy"
  ],
- "source_count": 38,
- "outlet_count": 38,
+ "source_count": 43,
+ "outlet_count": 43,
  "lineage_count": 30,
  "news_source_count": 24,
  "news_lineage_count": 30,
  "analysis_sources": [],
- "item_count": 57,
+ "item_count": 76,
  "languages": [
   "en",
   "it"
@@ -50,12 +51,15 @@
   "CBC Top Stories",
   "CNA",
   "Dawn",
+  "Der Spiegel",
   "Deutsche Welle",
   "Deutsche Welle (Deutsch)",
   "Deutsche Welle (Espa\u00f1ol)",
   "Die Welt",
+  "El Heraldo",
   "El Mundo",
   "El Pa\u00eds",
+  "El Universal",
   "Euronews",
   "Frankfurter Allgemeine",
   "Hindustan Times",
@@ -77,7 +81,9 @@
   "The Japan Times",
   "The Kathmandu Post",
   "The Sydney Morning Herald",
-  "tagesschau"
+  "ZDF heute",
+  "tagesschau",
+  "\u00c1mbito"
  ],
  "links": [
   {
@@ -112,6 +118,20 @@
    "source": "tagesschau",
    "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
    "title": "Mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ZDF heute",
+   "url": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html",
+   "title": "Dutzende Tote bei Lawinenungl\u00fcck in Indien",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ZDF heute",
+   "url": "https://www.zdfheute.de/panorama/kaschmir-lawine-mehrere-tote-100.html",
+   "title": "Dutzende Tote nach Lawinenungl\u00fcck in Kaschmir",
    "tier": 1,
    "kind": "news"
   },
@@ -361,6 +381,41 @@
    "kind": "news"
   },
   {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/avalancha-sepulta-aldea-en-el-himalaya-y-deja-65-muertos-recuperacion-de-cuerpos-es-dificil-tras-nevadas-dicen-autoridades",
+   "title": "Avalancha sepulta aldea en el Himalaya y deja 65 muertos; recuperaci\u00f3n de cuerpos es dif\u00edcil tras nevadas, dicen autoridades",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2026/12/31/tragedia-en-el-himalaya-alud-de-nieve-sepulta-una-aldea-en-india-y-deja-mas-de-65-muertos",
+   "title": "Tragedia en el Himalaya: alud de nieve sepulta una aldea en India y deja m\u00e1s de 65 muertos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/mundo/una-avalancha-arraso-un-pueblo-cachemira-un-temporal-extremo-el-himalaya-n6361372",
+   "title": "Una avalancha arras\u00f3 un pueblo de Cachemira tras un temporal extremo en el Himalaya",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC Color",
+   "url": "https://www.abc.com.py/internacionales/2026/12/31/panama-expresa-sus-condolencias-a-la-india-tras-un-alud-de-nieve-con-mas-de-65-muertos",
+   "title": "Panam\u00e1 expresa sus condolencias a la India tras un alud de nieve con m\u00e1s de 65 muertos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Spiegel",
+   "url": "https://www.spiegel.de/panorama/indien-behoerden-rechnen-mit-dutzenden-toten-bei-lawinenunglueck-a-7a31c11c-ec08-418a-8075-0b8af1bf48a1",
+   "title": "Indien: Beh\u00f6rden rechnen mit Dutzenden Toten bei Lawinenungl\u00fcck",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Il Fatto Quotidiano",
    "url": "https://www.ilfattoquotidiano.it/2026/12/31/valanga-kashmir-gurez-morti-notizie/8616751",
    "title": "Valanga nel Kashmir travolge una valle, decine di morti e feriti. Fonti locali: \u201cCentinaia i dispersi\u201d",
@@ -415,7 +470,7 @@
  ],
  "event_date": "2026-12-31T05:09:38+00:00",
  "merged_event_ids": [
-  "3bafbe7c4ccf4666",
-  "536a561d4639fafa"
+  "282f349c0ec348dc",
+  "724c9e539098ccbc"
  ]
 }

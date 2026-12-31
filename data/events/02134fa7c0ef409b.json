@@ -1,19 +1,24 @@
 {
  "id": "02134fa7c0ef409b",
- "headline": "Flooding and power outages as storms hit US coasts",
- "consensus_summary": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
- "summary_long": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
- "simple_summary": "A powerful storm has swept across the US East Coast, toppling trees and power lines, bringing torrential rain and disrupting travel.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "Severe Winter Storms Strike US Coasts, Bringing Flooding and Power Outages",
+ "consensus_summary": "Powerful storms have struck both the US East Coast and California, causing widespread power outages, toppling trees, and disrupting travel through heavy rain and snow.",
+ "summary_long": "A series of powerful winter storms has moved across the United States, bringing severe weather to both the East Coast and California. The storms have caused widespread power outages, downed trees, and significant travel disruptions due to torrential rain and high winds. Meanwhile, meteorological agencies report that central and northern California are preparing for additional severe weather fueled by El Ni\u00f1o conditions, raising concerns over potential flooding at lower elevations and heavy snowfall in mountain regions.",
+ "simple_summary": "Big storms are hitting the coasts of the United States with heavy rain, snow, and strong winds. The bad weather has knocked out power and made it hard to travel. More storms are expected to bring floods and snow to California soon.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Outlets differ on the expected severity and specific timing of upcoming storms in California."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 4.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -63,9 +68,9 @@
  "score_history": [
   {
    "at": "2026-12-29T18:15:14+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-29T18:15:14+00:00"

@@ -10,11 +10,13 @@
    "text": "Outlets differ on whether the tariff announcement leads economic coverage or shares space with corporate liveblogs and unrelated business news."
   }
  ],
- "scale": 5.0,
- "permanence": 4.5,
- "composite": 4.8,
+ "scale": 6.0,
+ "permanence": 5.0,
+ "composite": 5.5,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -77,6 +79,12 @@
    "scale": 5.0,
    "permanence": 4.5,
    "composite": 4.8
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 6.0,
+   "permanence": 5.0,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-31T07:19:53+00:00"

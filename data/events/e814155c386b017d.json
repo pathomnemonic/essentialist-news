@@ -9,20 +9,23 @@
  "permanence": 5.0,
  "composite": 5.0,
  "pre_score": 5.5,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked",
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
   "Policy & Law",
   "Geopolitics"
  ],
- "source_count": 11,
- "outlet_count": 11,
+ "source_count": 16,
+ "outlet_count": 16,
  "lineage_count": 6,
  "news_source_count": 11,
  "news_lineage_count": 6,
  "analysis_sources": [],
- "item_count": 6,
+ "item_count": 11,
  "languages": [
   "en"
  ],
@@ -36,6 +39,10 @@
  "early_developing": false,
  "sources": [
   "Al Jazeera",
+  "BBC Brasil",
+  "Deutsche Welle (Portugu\u00eas)",
+  "El Heraldo",
+  "La Jornada",
   "RT\u00c9 News",
   "arabnews.com",
   "bendigoadvertiser.com.au",
@@ -45,7 +52,8 @@
   "rte.ie",
   "standard.net.au",
   "theadvocate.com.au",
-  "upi"
+  "upi",
+  "\u00c1mbito"
  ],
  "links": [
   {
@@ -53,6 +61,41 @@
    "url": "https://www.rte.ie/news/2026/1231/1604375-bolsonaro-sentence-court",
    "title": "Brazil court rejects Bolsonaro sentence reduction",
    "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Portugu\u00eas)",
+   "url": "https://www.dw.com/pt-br/moraes-mant\u00e9m-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-rdf",
+   "title": "Moraes mant\u00e9m pena de Bolsonaro apesar da Lei da Dosimetria",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Brasil",
+   "url": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
+   "title": "Os argumentos de Alexandre de Moraes para negar redu\u00e7\u00e3o da pena de Jair Bolsonaro sob nova lei da dosimetria",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/colombia/2026/12/30/el-supremo-rechaza-rebajar-la-condena-de-bolsonaro-por-golpismo-y-la-mantiene-en-27-anos",
+   "title": "El Supremo rechaza rebajar la condena de Bolsonaro por golpismo y la mantiene en 27 a\u00f1os",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/mundo/el-supremo-brasil-rechazo-reducir-la-condena-jair-bolsonaro-golpismo-n6361253",
+   "title": "El Supremo de Brasil rechaz\u00f3 reducir la condena de Jair Bolsonaro por golpismo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/mundo/017n2mun?partner=rss",
+   "title": "Niega juez reducci\u00f3n de condena a Jair Bolsonaro",
+   "tier": 2,
    "kind": "news"
   },
   {
@@ -99,7 +142,16 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
- "event_date": "2026-12-30T21:18:01+00:00"
+ "event_date": "2026-12-30T21:18:01+00:00",
+ "merged_event_ids": [
+  "4c9499d2ec112be5"
+ ]
 }

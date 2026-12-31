@@ -11,10 +11,13 @@
   }
  ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 5.5,
+ "composite": 5.2,
  "pre_score": 6.0,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked",
+  "median_of_2_judgments"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -26,7 +29,7 @@
  "news_source_count": 10,
  "news_lineage_count": 10,
  "analysis_sources": [],
- "item_count": 10,
+ "item_count": 15,
  "languages": [
   "en",
   "es",
@@ -106,6 +109,13 @@
    "kind": "news"
   },
   {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/mundo/internacional/el-expresidente-martinelli-condenado-por-odebrecht-en-panama-dice-que-es-inocente-noticia",
+   "title": "\u201cSoy inocente\u201d: expresidente de Panam\u00e1, condenado por Odebrecht, acusa \u201cmano peluda\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
    "source": "Semana",
    "url": "https://www.semana.com/mundo/articulo/ricardo-martinelli-expresidente-de-panama-fue-condenado-a-prision-por-caso-odebrecht/202644",
    "title": "Ricardo Martinelli, expresidente de Panam\u00e1 asilado en Colombia, fue condenado a prisi\u00f3n por caso Odebrecht",
@@ -125,6 +135,13 @@
    "title": "Panama ex-president gets 10-year jail term in bribery scandal, but avoids prison",
    "tier": 3,
    "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/mundo/articulo/soy-inocente-ricardo-martinelli-responde-tras-condena-a-10-anos-de-carcel-por-caso-odebrecht/202619",
+   "title": "\u201cSoy inocente\u201d: Ricardo Martinelli responde tras condena a 10 a\u00f1os de c\u00e1rcel por caso Odebrecht",
+   "tier": 3,
+   "kind": "news"
   }
  ],
  "primary_link": "https://www.thehindu.com/news/international/ex-panama-president-hit-with-10-year-jail-term-for-money-laundering/article71875121.ece",
@@ -135,7 +152,16 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2026-12-31T18:48:37.199492+00:00",
+   "scale": 5.0,
+   "permanence": 5.5,
+   "composite": 5.2
   }
  ],
- "event_date": "2026-12-30T23:50:44+00:00"
+ "event_date": "2026-12-30T23:50:44+00:00",
+ "merged_event_ids": [
+  "bd40a8480e6abca3"
+ ]
 }

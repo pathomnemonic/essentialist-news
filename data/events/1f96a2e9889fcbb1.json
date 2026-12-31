@@ -1,0 +1,80 @@
+{
+ "id": "1f96a2e9889fcbb1",
+ "headline": "US agencies accelerate timeline for phasing out legacy encryption standards",
+ "consensus_summary": "The NSA and several other US federal agencies have issued updated guidance calling for the accelerated retirement of specific cryptographic algorithms, including the Digital Signature Algorithm and certain elliptic curves like P-256. While the government maintains that there is no immediate threat to current communications, the directive aims to preemptively secure digital infrastructure against future advancements in quantum computing and AI-driven decryption capabilities. Major technology firms, including Apple, are now under increased pressure to transition their systems to post-quantum cryptographic standards before the government's 2027 deadline.",
+ "summary_long": "The National Security Agency and partner federal agencies have formally updated their recommendations for cryptographic standards, urging a faster transition away from legacy methods such as the Digital Signature Algorithm (DSA) and specific elliptic curves like P-256. This move is a proactive measure to mitigate risks posed by the potential future development of quantum computers capable of breaking current encryption. Although the agencies clarified that there is no evidence of an immediate compromise of existing systems, they have set a clear deadline of December 31, 2027, after which these older standards will no longer be approved for new digital signatures. This shift directly impacts major tech companies like Apple, which currently utilize these older curves for key verification and message signing in services like iMessage. While Apple has already begun integrating post-quantum protections, the new guidance necessitates a more rapid overhaul of their underlying security architecture to maintain compliance with federal standards.",
+ "simple_summary": "US government agencies are telling technology companies to stop using older, less secure methods for protecting private data. These older methods could eventually be broken by powerful future computers. Companies must now update their systems to newer, stronger security standards by the end of 2027.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets focus on the specific implications for Apple's iMessage, while others emphasize the broader, industry-wide mandate for all technology sectors."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 4.0,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "CEO Economy",
+  "CoinDesk"
+ ],
+ "links": [
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning",
+   "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+   "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "CEO Economy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTzEwbm94cFF3TEtrcXdrRnk2bGVpUmpJY0VMbnBfRkpqTnhSWUxPNVBQWDZqMGZkTVk3d2xja2JhU1I0NHRHM182OENhZUF4M1dydUNfdUJMdXVVbTg0eVZMODV3SVpZZUhfZ054SGg4bjM0Sk9XZThSdkNZVXJKSlVnb3Fhb2VsbnNlRUlFcmg3eGRvN1JGVmJlQmZuclRfV1J3?oc=5",
+   "title": "US agencies list specific encryption methods for urgent replacement amid quantum-era risk",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-30T22:56:06+00:00",
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-30T22:56:06+00:00"
+}
