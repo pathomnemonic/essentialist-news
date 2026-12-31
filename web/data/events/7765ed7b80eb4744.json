@@ -1,0 +1,96 @@
+{
+ "id": "7765ed7b80eb4744",
+ "headline": "Microsoft Windows operating system relies on outdated timekeeping methods",
+ "consensus_summary": "Recent technical analysis highlights that Microsoft Windows continues to use single-source time synchronization across more than a billion devices, utilizing an architecture that has remained largely unchanged since 1992. This approach leaves modern operating systems vulnerable to synchronization drift and security risks associated with legacy time protocols.",
+ "summary_long": "Recent technical analysis reveals that Microsoft Windows relies on single-source timekeeping infrastructure for over a billion active devices, maintaining a design architecture that dates back to 1992. While modern computing environments require robust, multi-sourced, and cryptographically secure time synchronization to prevent spoofing and ensure accurate event logging, the Windows operating system continues to depend on legacy synchronization methods. Experts note that this reliance introduces avoidable vulnerabilities into enterprise and consumer networks alike, highlighting a broader challenge of technical debt within widely deployed commercial operating systems.",
+ "simple_summary": "Microsoft Windows uses a very old way to keep time on computers that was made in 1992. Because it relies on only one source for time, it can be less secure and less accurate than modern systems need.",
+ "sources_differ": null,
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 5.2,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 5,
+ "outlet_count": 5,
+ "lineage_count": 6,
+ "news_source_count": 5,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "de",
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Computerworld",
+  "Golem.de",
+  "TechRepublic",
+  "The Register",
+  "ZDNet"
+ ],
+ "links": [
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options",
+   "title": "How to back up and recover your Windows PC for free: 9 built-in tools to try",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/microsoft-windows-11-home",
+   "title": "Upgrade to Microsoft Windows 11 Home for Just $10",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "TechRepublic",
+   "url": "https://www.techrepublic.com/article/microsoft-windows-11-pro-deal",
+   "title": "Price Drop: Upgrade to Windows 11 Pro for Only $10",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/1642121/how-to-handle-windows-10-and-11-updates.html",
+   "title": "How to manage Windows 11 updates",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Register",
+   "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847",
+   "title": "Microsoft Windows woefully behind the times at keeping time",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/dateiversionverlauf-in-windows-integriertes-backup-ist-seit-monaten-kaputt-2612-216826.html",
+   "title": "Dateiversionverlauf: In Windows integriertes Backup ist seit Monaten kaputt",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/tech/windows-pc-backup-recovery-tools-best-options",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-29T14:30:12+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-29T14:30:12+00:00"
+}
