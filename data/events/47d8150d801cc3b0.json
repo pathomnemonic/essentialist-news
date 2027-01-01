@@ -1,19 +1,20 @@
 {
  "id": "47d8150d801cc3b0",
- "headline": "What happened to AI that made it so good at math this year?",
- "consensus_summary": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes.",
- "summary_long": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes. While the University of California, Los Angeles, professor was nominally there to promote his new book, the conversation very quickly turned to artificial intelligence and its rampage through the math world. Tao claimed that there were two words that explained how AI got so good at math: \u201creinforcement learning.\u201d Reinforcement learning, often abbreviated RL, is a very old technique in AI\u2014much older than the large language models from the likes of OpenAI and Anthropic.",
- "simple_summary": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes.",
+ "headline": "Reinforcement learning drives major breakthroughs by artificial intelligence in advanced mathematics",
+ "consensus_summary": "Artificial intelligence systems have achieved unprecedented success in solving research-level mathematical problems, aided by reinforcement learning paired with automated proof-checking software. Researchers and developers at leading artificial intelligence labs applied techniques previously used in programming and complex board games, training models against definitive logical verification signals provided by formal proof systems such as Lean. This approach has allowed models to identify counterexamples, link disparate mathematical disciplines, and assist mathematicians in resolving long-standing open conjectures across theoretical mathematics.",
+ "summary_long": "Over the past year, artificial intelligence has rapidly transitioned from struggling with elementary arithmetic to assisting in the resolution of significant open mathematical problems, including long-standing conjectures in algebra and logic. The primary technical catalyst is reinforcement learning, a training method that rewards models as they iteratively attempt to reach unambiguous goals. While early large language models struggled with hallucinated reasoning, researchers coupled reinforcement learning with formal proof assistants like Lean, which act as automated judges providing clear verification signals whenever a logical step is valid. This mirrors earlier developments in automated computer programming, where code execution provides an immediate binary test of correctness. Prominent mathematicians now report that using these models has shifted from a novelty to a critical research tool, transforming how professional mathematicians discover proofs, test hypotheses, and navigate formal logic.",
+ "simple_summary": "Computer programs have suddenly become very good at solving difficult math puzzles that puzzled humans for decades. Scientists taught the computers by giving them points every time their math steps were proven correct by a checking tool. Now, top mathematicians are using these smart computer helpers to discover new mathematical rules.",
  "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "scale": 4.5,
+ "permanence": 6.5,
+ "composite": 5.5,
  "pre_score": 4.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Science & Medicine"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +28,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -63,9 +66,9 @@
  "score_history": [
   {
    "at": "2026-12-30T12:00:00+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 4.5,
+   "permanence": 6.5,
+   "composite": 5.5
   }
  ],
  "event_date": "2026-12-30T12:00:00+00:00"

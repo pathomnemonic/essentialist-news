@@ -1,19 +1,25 @@
 {
  "id": "788f3dfc46dde1e3",
- "headline": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
- "consensus_summary": "China's stock market is on course to clock its worst annual performance since pandemic-hit 2022, missing out on much of the technology-driven rally that has lifted other markets, despite Beijing emerging as a key challenger to the U.S.",
- "summary_long": "China's stock market is on course to clock its worst annual performance since pandemic-hit 2022, missing out on much of the technology-driven rally that has lifted other markets, despite Beijing emerging as a key challenger to the U.S. in the field of artificial intelligence. The divergence underscores a growing disconnect between China's industrial prowess and its ability to translate that into shareholder returns, as a protracted property slump, weak domestic demand and geopolitical headwinds weigh on corporate profitability.",
- "simple_summary": "China's stock market is on course to clock its worst annual performance since pandemic-hit 2022, missing out on much of the technology-driven rally that has lifted other markets, despite Beijing emerging as a key challenger to the U.S.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "Chinese equity markets face worst annual performance since 2022",
+ "consensus_summary": "Chinese stock markets are on track for their most significant annual decline since 2022, with the MSCI China Index down 22.2% and the Hang Seng Tech Index falling 36% this year. Despite China's rapid expansion in artificial intelligence and advanced manufacturing, these industrial gains have failed to translate into shareholder returns due to a persistent property sector crisis, weak domestic consumer demand, and geopolitical pressures.",
+ "summary_long": "Chinese equity markets are concluding 2026 with their worst performance since the pandemic-impacted year of 2022. While regional neighbors like Taiwan and South Korea have seen significant gains driven by the global AI infrastructure boom, Chinese markets have struggled to mirror this success. Analysts attribute this divergence to a combination of a six-year property market downturn, which has severely impacted household wealth, and the difficulty of converting industrial AI progress into corporate profitability. Furthermore, U.S. export controls and intense domestic competition have squeezed margins for Chinese tech firms. While some analysts suggest that depressed valuations and potential future government stimulus could lead to a recovery in 2027, the fundamental disconnect between China's industrial output and its stock market performance remains a significant hurdle for investors.",
+ "simple_summary": "China's stock market is having its worst year since 2022. Even though China is making progress in technology and AI, its companies are not making enough money to satisfy investors. This is happening because people in China are spending less money and the country's housing market is in a long-term slump.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "While some analysts see potential for a 2027 recovery through policy intervention, others remain skeptical that current measures are sufficient to generate a sustained rally."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
  "pre_score": 4.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Macroeconomics",
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -29,12 +35,15 @@
  "regions": [
   "Asia"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Markets"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
   "CNBC Top News",
-  "Financial Times",
+  "FT Markets",
   "MarketWatch"
  ],
  "links": [
@@ -46,7 +55,7 @@
    "kind": "news"
   },
   {
-   "source": "Financial Times",
+   "source": "FT Markets",
    "url": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
    "title": "US stocks post slim gains in worst year since 2022",
    "tier": 2,
@@ -65,9 +74,9 @@
  "score_history": [
   {
    "at": "2026-12-30T04:51:27+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-30T04:51:27+00:00"
