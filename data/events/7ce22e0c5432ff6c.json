@@ -1,19 +1,27 @@
 {
  "id": "7ce22e0c5432ff6c",
- "headline": "Here are the climate highs and lows of 2026",
- "consensus_summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks.",
- "summary_long": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We\u2019re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year.",
- "simple_summary": "Covering climate change in any given year requires making sense of a mishmash of advances and setbacks.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "Global Emissions See Slight Dip in 2026 as Clean Energy Expands Amid Corporate Rollbacks",
+ "consensus_summary": "Global greenhouse gas emissions are projected to decline by approximately 0.4 percent in 2026, largely driven by energy market shocks and high fossil fuel prices following conflict in Iran. While clean energy installations hit record levels and low-carbon technologies offset significant growth in power demand, overall climate progress was constrained by corporate retreats from voluntary targets, rising electricity consumption from artificial intelligence data centers, and persistent geopolitical friction.",
+ "summary_long": "Worldwide greenhouse gas emissions fell marginally in 2026, dropping an estimated 0.4 percent. Analysts attribute much of the immediate reduction to fuel price surges and reduced fossil energy demand caused by the war in Iran, rather than a permanent structural transition away from hydrocarbons. At the same time, renewable energy deployment continued at a record pace, with clean generation projected to supply half of global electricity by 2030, and next-generation geothermal and nuclear projects advanced toward commercial readiness. Offsetting these gains, major technology firms reported substantial emission increases\u2014some exceeding twenty percent\u2014due to rapid expansion of artificial intelligence infrastructure and accompanying natural gas development. Simultaneously, financial institutions and oil majors rolled back voluntary emissions commitments, while political polarization and nationalist resistance weakened international climate policy consensus.",
+ "simple_summary": "World carbon pollution dropped a tiny bit in 2026, mostly because fuel became very expensive during a war. Clean energy like wind, solar, and advanced power plants grew quickly, but pollution from large computer data centers also jumped, and many big companies gave up on their green promises.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "MIT Technology Review focuses on technological milestones and corporate emissions data, while CBC emphasizes public frustration and upcoming legal and summit strategies."
+  }
+ ],
+ "scale": 6.0,
+ "permanence": 5.5,
+ "composite": 5.8,
  "pre_score": 4.0,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Climate & Energy",
+  "Macroeconomics"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -29,6 +37,7 @@
  ],
  "translated_from": null,
  "regions": [
+  "Middle East",
   "North America"
  ],
  "subtopics": [],
@@ -75,9 +84,15 @@
  "score_history": [
   {
    "at": "2026-12-30T10:00:00+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 5.5,
+   "permanence": 4.5,
+   "composite": 5.0
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 6.0,
+   "permanence": 5.5,
+   "composite": 5.8
   }
  ],
  "event_date": "2026-12-30T10:00:00+00:00"

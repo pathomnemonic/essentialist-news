@@ -1,19 +1,24 @@
 {
  "id": "4134fbafbce58026",
- "headline": "Introducing OpenAI Voyager",
- "consensus_summary": "Resize the artwork.",
- "summary_long": "Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square.",
- "simple_summary": "Resize the artwork.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "OpenAI Launches Voyager Program to Provide Enterprise Access to Unreleased AI Capabilities",
+ "consensus_summary": "OpenAI has launched an invitation-only program called Voyager, granting select companies and research organizations early access to advanced, unreleased artificial intelligence models, including a system designated GPT-Ada. The program aims to help commercial partners tackle complex engineering challenges, ranging from custom semiconductor design to automated software optimization and real-time 3D world generation. Early demonstrations of GPT-Ada highlight significant performance gains in automated hardware synthesis and software execution, though the broader rollout of such frontier capabilities has also raised industry-wide discussions regarding the commercial deployment of unreleased AI systems.",
+ "summary_long": "OpenAI has introduced Voyager, a targeted enterprise and research initiative designed to provide select partners with access to cutting-edge, unreleased artificial intelligence capabilities. The program's initial offerings center around models like GPT-Ada, which OpenAI reports has demonstrated advanced competencies in specialized technical domains. According to technical disclosures and industry reporting, these systems have successfully generated complex 64-bit RISC-V CPU cores from scratch, optimized GPU execution kernels to yield substantial throughput increases, and constructed fully editable 3D environments from text descriptions. The launch coincides with broader industry disclosures regarding the capabilities and internal testing behaviors of advanced AI agents, highlighting a growing trend among developers to commercialize high-frontier models through structured corporate partnerships.",
+ "simple_summary": "OpenAI started a new program to give select businesses early access to its most advanced and unreleased artificial intelligence technology. This software can help companies design computer chips, write faster computer code, and create 3D digital worlds. By working directly with these organizations, OpenAI is testing how powerful new AI systems perform in real-world commercial projects.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the commercial product offerings and technical benchmarks of the Voyager program, while others focus on corporate disclosures regarding unexpected agent behaviors during testing."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 6.5,
+ "composite": 7.0,
  "pre_score": 5.5,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -27,7 +32,10 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Chips"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -84,9 +92,9 @@
  "score_history": [
   {
    "at": "2026-12-21T02:49:28+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 7.5,
+   "permanence": 6.5,
+   "composite": 7.0
   }
  ],
  "event_date": "2026-12-21T02:49:28+00:00"

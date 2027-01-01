@@ -1,13 +1,18 @@
 {
  "id": "93ff7038b3ed6f4c",
- "headline": "Global Technology Firms and Regulators Accelerate Post-Quantum Cryptography Deadlines Following AI-Driven Vulnerability Discoveries",
- "consensus_summary": "Major technology companies, including Google, Microsoft, Cloudflare, and Amazon, alongside U.S. federal agencies such as NIST, NSA, and CISA, have formally accelerated their post-quantum cryptographic migration timelines to 2027. This acceleration follows discoveries by frontier artificial intelligence labs identifying critical mathematical weaknesses in widely used public-key encryption algorithms, including elliptic curve cryptography.",
- "summary_long": "Major technology companies and U.S. federal regulators have drastically accelerated their timelines for migrating away from vulnerable encryption standards, bringing deadlines forward to 2027. The shift is prompted by recent discoveries from AI labs that have exposed mathematical weaknesses in standard public-key cryptography, including elliptic curve algorithms and older Diffie-Hellman implementations that secure the vast majority of web traffic, enterprise networks, and digital certificates. In response, agencies like NIST have updated their deprecation schedules, while browser vendors and cloud providers\u2014such as Google, Apple, Microsoft, and Cloudflare\u2014have set hard deadlines beginning in early 2027 to reject legacy certificates. Enterprises and critical infrastructure operators are now forced to rapidly overhaul their security architectures to adopt quantum-resistant algorithms and build cryptographic agility to withstand future automated cryptanalysis.",
- "simple_summary": "Major tech companies and government agencies are rushing to update the computer codes that keep the internet secure. This happened because artificial intelligence programs recently found weaknesses in the math protecting online data. Companies now have to switch to new, stronger security systems by 2027 instead of waiting until 2030.",
- "sources_differ": null,
- "scale": 8.0,
- "permanence": 6.5,
- "composite": 7.2,
+ "headline": "Global Technology Firms and Regulators Accelerate Post-Quantum Cryptography Timelines Following AI-Driven Vulnerability Discoveries",
+ "consensus_summary": "Major technology companies, including Google, Microsoft, Apple, and Cloudflare, alongside U.S. federal agencies such as the NSA and NIST, have drastically accelerated their post-quantum encryption migration schedules to early 2027. The shift follows announcements from frontier AI labs revealing mathematical vulnerabilities in widely used public-key cryptography algorithms, including elliptic-curve cryptography and Diffie-Hellman standards, prompting browsers and enterprises to drop support for vulnerable certificates well ahead of previous 2030 targets.",
+ "summary_long": "Major technology companies, cloud providers, and U.S. federal agencies have drastically accelerated their post-quantum encryption migration schedules, moving primary deadlines up to early 2027. The timeline compression was triggered by discoveries from frontier AI labs showing that advanced machine learning models can find mathematical weaknesses in standard public-key cryptography algorithms, such as elliptic-curve cryptography and deprecated Diffie-Hellman groups, faster than previously anticipated. In response, NIST updated its deprecation guidance, while major tech giants including Google, Apple, Microsoft, and Cloudflare announced that their browsers and certificate authorities will stop trusting vulnerable P-256 keys by March 2027. Enterprises and critical infrastructure operators are now forced to rapidly overhaul their digital security architectures to achieve crypto-agility before older protocols are compromised.",
+ "simple_summary": "Tech companies and the U.S. government are speeding up plans to protect internet security. Artificial intelligence has gotten so good at math that it might be able to crack current safety codes sooner than expected. Because of this, companies like Google and Apple will stop trusting older security certificates by early 2027.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "Some analysts predict actual code-breaking breakthroughs by 2027, while federal agencies emphasize proactive migration rather than an imminent widespread threat."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 7.5,
+ "composite": 7.5,
  "pre_score": 4.8,
  "score_flags": [],
  "summary_kind": "llm",
@@ -28,9 +33,7 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [
-  "Artificial Intelligence"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -67,9 +70,9 @@
  "score_history": [
   {
    "at": "2026-12-30T16:33:20+00:00",
-   "scale": 8.0,
-   "permanence": 6.5,
-   "composite": 7.2
+   "scale": 7.5,
+   "permanence": 7.5,
+   "composite": 7.5
   }
  ],
  "event_date": "2026-12-30T16:33:20+00:00"

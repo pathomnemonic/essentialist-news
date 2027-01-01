@@ -5,11 +5,13 @@
  "summary_long": "Mexico has successfully revived its utility-scale solar energy market through a new public-private partnership framework managed by the state-owned Federal Electricity Commission (CFE). Under this mixed-investment model, the state retains majority control while private developers provide financing, resulting in multiple gigawatts of newly approved photovoltaic and storage projects throughout the year. This shift follows several years of regulatory uncertainty and restrictions on private investment under prior policies. The new structure mitigates offtake risk by having CFE hold a majority stake and commit to purchasing the majority of the generated power, thereby attracting billions in private capital and re-establishing a robust pipeline of solar-plus-storage facilities across the country.",
  "simple_summary": "Mexico has made a new deal to let private companies build large solar power stations again. The government's electricity company partners with these businesses to fund and build the projects while keeping overall control. This change has led to billions of dollars in new solar investments across the country.",
  "sources_differ": null,
- "scale": 5.0,
+ "scale": 4.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 4.8,
  "pre_score": 5.4,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -93,6 +95,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 4.5,
+   "permanence": 5.0,
+   "composite": 4.8
   }
  ],
  "event_date": "2027-01-01T09:15:00+00:00"

@@ -1,19 +1,27 @@
 {
  "id": "245c62cf7f57d6ab",
- "headline": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
- "consensus_summary": "President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would .",
- "summary_long": "President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would . But he did not say he plans to veto the bill, which means it would still become law. The big picture: The White House believes that the legislation could lead to World War III, according to a message recently sent on Trump's behalf and obtained by Axios .",
- "simple_summary": "President Trump on Sunday said he will not sign an export control bill aimed at China, just days after saying that he would .",
- "sources_differ": null,
+ "headline": "Trump Declines to Sign Semiconductor Export Control Bill While Allowing It to Become Law",
+ "consensus_summary": "President Donald Trump announced he will not sign a congressional bill restricting advanced semiconductor exports to China, stating it could harm bilateral relations and potentially lead to conflict, though he will allow the legislation to proceed without his signature so it can become law. The White House privately warned Republican lawmakers that the export restrictions risk provoking a Chinese response regarding Taiwan. Meanwhile, Taipei issued a formal rebuke against the reported remarks concerning an inevitable invasion.",
+ "summary_long": "President Donald Trump stated that he will withhold his signature from a congressional bill designed to impose tight limits on artificial intelligence and semiconductor exports to China, though he will permit the legislation to advance without his endorsement, allowing it to become law automatically. According to communications obtained from the White House, the administration warned Republican legislators that the strict export controls carry severe geopolitical risks, including the potential to provoke a major confrontation with Beijing over Taiwan. The administration's reservations center on the economic and strategic fallout of cutting off advanced technology transfers, while proponents in Congress argue the measures are necessary for national security. In response to the administration's reported warnings, the government in Taipei publicly rebuked the framing that aggressive export restrictions make a Chinese invasion inevitable.",
+ "simple_summary": "President Trump said he will not sign a new law that restricts selling advanced computer chips to China, because he worries it will hurt relations between the two countries. However, he will not veto the bill either, which means it will still become law. Leaders in Taiwan also spoke out against comments suggesting these rules would definitely lead to an invasion.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Outlets emphasize either the legislative maneuver regarding the unsigned bill or the administration's controversial warnings about potential military conflict."
+  }
+ ],
  "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "permanence": 5.5,
+ "composite": 5.2,
  "pre_score": 4.8,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Geopolitics",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -29,7 +37,11 @@
  "regions": [
   "Asia"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Conflict",
+  "Legislation",
+  "Trade"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -75,6 +87,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 5.0,
+   "permanence": 5.5,
+   "composite": 5.2
   }
  ],
  "event_date": "2026-12-27T21:49:17+00:00"
