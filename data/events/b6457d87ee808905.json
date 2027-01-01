@@ -1,21 +1,25 @@
 {
  "id": "b6457d87ee808905",
- "headline": "Sale of Meta smart glasses banned in Netherlands",
- "consensus_summary": "- Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
- "summary_long": "- Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled. The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said. The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.",
- "simple_summary": "- Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
- "pre_score": 4.0,
- "score_flags": [
-  "intent_cap"
+ "headline": "Dutch Court Bans Sales of Meta Smart Glasses Over Privacy Concerns",
+ "consensus_summary": "An Amsterdam district court has ordered Meta to halt sales of its smart glasses in the Netherlands, ruling that the camera-equipped devices lack sufficient privacy safeguards to protect bystanders. The injunction also prohibits Meta from using video recorded from Dutch residents to train its artificial intelligence models. Meta announced it will appeal the decision, maintaining that the hardware incorporates privacy features that comply with European data protection regulations. The ruling imposes potential daily fines for non-compliance but does not ban individuals from using previously purchased glasses.",
+ "summary_long": "An Amsterdam court has issued an interim injunction requiring Meta to immediately cease selling its Ray-Ban and Oakley smart glasses within the Netherlands. The court determined that Meta failed to implement adequate measures to prevent bystanders from being filmed without consent, and restricted the tech firm from utilizing video footage captured from Dutch residents for AI model training. Starting in mid-January, Meta faces fines of \u20ac100,000 per day for non-compliance, capped at \u20ac10 million. Existing owners are not barred from using their devices. Meta announced plans to appeal, arguing that its glasses include privacy features that go beyond standard smartphones and satisfy General Data Protection Regulation (GDPR) requirements. The legal action was brought by Dutch consumer and privacy advocacy groups following growing international scrutiny over non-consensual recording in sensitive public and private spaces.",
+ "simple_summary": "A court in the Netherlands ordered Meta to stop selling its smart glasses because the devices can film people without their permission. Meta says the glasses follow privacy rules and plans to appeal the decision. People who already own the glasses are still allowed to use them.",
+ "sources_differ": [
+  {
+   "type": "forecast",
+   "text": "9to5Mac predicts the ruling will force competitors like Apple to drop camera features from future smart glasses, while the BBC focuses on the legal specifics and Meta's pending appeal."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 4.5,
+ "permanence": 4.5,
+ "composite": 4.5,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -31,7 +35,12 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Courts",
+  "Policy & Regulation",
+  "Regulation"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -67,9 +76,9 @@
  "score_history": [
   {
    "at": "2026-12-24T13:22:14+00:00",
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-24T13:22:14+00:00"
