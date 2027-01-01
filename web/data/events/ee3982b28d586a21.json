@@ -1,0 +1,78 @@
+{
+ "id": "ee3982b28d586a21",
+ "headline": "Coinbase confirms $87.5 million loss from Solana deposit exploit",
+ "consensus_summary": "Coinbase has officially acknowledged an $87.5 million loss of corporate funds resulting from a security exploit on the Solana network that occurred on Christmas Day. The attacker leveraged a vulnerability in the exchange's deposit verification process to credit fraudulent deposits to 54 accounts, allowing for the withdrawal of legitimate assets. Coinbase detected the discrepancy within eight minutes and has since implemented new automated safeguards and ownership verification checks to prevent a recurrence.",
+ "summary_long": "Coinbase has confirmed that a security breach on Christmas Day resulted in the loss of approximately $87.5 million in corporate funds. The incident involved an attacker exploiting a flaw in how the exchange verified deposits on the Solana blockchain, enabling the crediting of 298 fraudulent deposits across 54 accounts. This allowed the perpetrator to withdraw legitimate assets before the exchange's monitoring systems fully halted the activity. Coinbase stated that the loss represents roughly 1% of its cash and cash equivalents as of the third quarter of 2025. In response, the company has introduced enhanced ownership verification protocols and an automated mechanism to suspend Solana processing if significant discrepancies are detected. Internal investigations revealed that the attacker had been preparing for the exploit for over a year, with initial testing activity dating back to June 2026.",
+ "simple_summary": "Coinbase lost $87.5 million after hackers found a way to trick the company's system into thinking they had deposited money. The hackers used this trick to take out real money from the exchange before they were caught. Coinbase has now updated its security systems to make sure this specific type of theft cannot happen again.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the impact on corporate funds, while others focus on the technical nature of the Solana deposit bug."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Macroeconomics"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "CoinDesk",
+  "Cointelegraph"
+ ],
+ "links": [
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+   "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+   "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-30T03:58:16+00:00",
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
+  }
+ ],
+ "event_date": "2026-12-30T03:58:16+00:00"
+}
