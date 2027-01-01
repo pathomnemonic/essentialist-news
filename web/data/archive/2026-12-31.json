@@ -13308,14 +13308,14 @@
   },
   {
    "id": "bbf88da51fdd1661",
-   "headline": "Historical Retrospectives on United States Supreme Court Anniversaries",
-   "consensus_summary": "Recent media coverage has highlighted historical anniversaries and events related to the United. States Supreme Court, including the death of Justice John Marshall Harlan II, the enactment of the Detainee Treatment Act, and the birth of Justice Stanley Forman Reed.",
-   "summary_long": "Recent commentary and historical features from legal analysis outlets have reviewed notable dates in the history of the United States Supreme Court. These retrospectives examine past milestones, such as the 1971 death of Justice John Marshall Harlan II, the 2005 passage of the Detainee Treatment Act which subsequently shaped detainee jurisprudence through cases like Hamdan v. Rumsfeld, and the birth anniversary of Justice Stanley Forman Reed in 1884. Such recurring historical summaries serve to contextualize the evolution of American constitutional law and judicial history.",
-   "simple_summary": "Legal websites published articles looking back at important dates in the history of the United States Supreme Court. These articles remembered past judges and old laws that helped shape the American legal system.",
+   "headline": "Historical review of Supreme Court milestones and judicial tenures",
+   "consensus_summary": "Recent reporting has highlighted historical anniversaries related to the United States Supreme Court, specifically noting the death of Justice John Marshall Harlan II in 1971, the birth of Justice Stanley Forman Reed in 1884, and the 2005 enactment of the Detainee Treatment Act.",
+   "summary_long": "Recent historical retrospectives have focused on three distinct events in the history of the United States Supreme Court. These include the passing of Justice John Marshall Harlan II on December 29, 1971, the birth of Justice Stanley Forman Reed on December 31, 1884, and the legislative passage of the Detainee Treatment Act on December 30, 2005. The Detainee Treatment Act is particularly noted for its role in precipitating the landmark legal challenge Hamdan v. Rumsfeld, which addressed the rights of detainees held at Guantanamo Bay. These accounts serve as archival reminders of the judicial figures and legislative actions that have shaped the American legal landscape over the past century.",
+   "simple_summary": "This report looks back at important dates in the history of the U.S. Supreme Court. It mentions the lives of two past justices and a 2005 law that changed how the court handles legal cases for detainees. These events are part of the long history of how American laws are made and interpreted.",
    "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 2.0,
-   "composite": 2.0,
+   "scale": 1.0,
+   "permanence": 1.0,
+   "composite": 1.0,
    "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "llm",
@@ -13382,9 +13382,9 @@
    "score_history": [
     {
      "at": "2026-12-29T12:00:57+00:00",
-     "scale": 2.0,
-     "permanence": 2.0,
-     "composite": 2.0
+     "scale": 1.0,
+     "permanence": 1.0,
+     "composite": 1.0
     }
    ],
    "event_date": "2026-12-29T12:00:57+00:00"
@@ -17877,29 +17877,29 @@
    "event_date": "2026-12-29T20:31:54+00:00"
   },
   {
-   "id": "8d9d6db40465b4d1",
+   "id": "afd01e105110b9e4",
    "headline": "Oil Falls as Middle East Crude Flows Hold",
    "consensus_summary": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust.",
    "summary_long": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust. Brent for February delivery, due to expire Thursday, closed near $89 a barrel amid subdued year-end trading and broader market weakness. While Middle Eastern crude flows remain strong, Iran has stepped up strikes on vessels in recent weeks.",
    "simple_summary": "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust.",
    "sources_differ": null,
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0,
-   "pre_score": 4.0,
+   "scale": 4.5,
+   "permanence": 4.5,
+   "composite": 4.5,
+   "pre_score": 4.6,
    "score_flags": [],
    "summary_kind": "extractive",
    "scored_by": "extractive",
    "domains": [
-    "Science & Medicine"
+    "Climate & Energy"
    ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 3,
-   "news_source_count": 2,
-   "news_lineage_count": 3,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 4,
+   "news_source_count": 3,
+   "news_lineage_count": 4,
    "analysis_sources": [],
-   "item_count": 3,
+   "item_count": 4,
    "languages": [
     "en"
    ],
@@ -17907,21 +17907,17 @@
    "regions": [
     "Middle East"
    ],
-   "subtopics": [],
+   "subtopics": [
+    "Fossil Fuels"
+   ],
    "single_source": false,
    "early_developing": false,
    "sources": [
-    "OilPrice.com",
-    "Rigzone"
+    "Rigzone",
+    "arabtimesonline.com",
+    "euronews.com"
    ],
    "links": [
-    {
-     "source": "OilPrice.com",
-     "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
-     "title": "US Petroleum Inventories See Major Growth As Year Ends",
-     "tier": 3,
-     "kind": "news"
-    },
     {
      "source": "Rigzone",
      "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article?rss=true",
@@ -17935,6 +17931,20 @@
      "title": "Oil Slides as US Crude Stockpiles Surge",
      "tier": 3,
      "kind": "news"
+    },
+    {
+     "source": "euronews.com",
+     "url": "https://www.euronews.com/2026/12/31/oil-prices-jump-more-than-5-as-crude-heads-for-biggest-annual-gain-in-five-years",
+     "title": "Oil prices jump more than 5 % as crude heads for biggest annual gain in five years",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "arabtimesonline.com",
+     "url": "https://www.arabtimesonline.com/news/how-oil-prices-and-capital-flows-move-the-rupee",
+     "title": "How Oil Prices and Capital Flows Move the Rupee",
+     "tier": 3,
+     "kind": "news"
     }
    ],
    "primary_link": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article?rss=true",
@@ -17942,9 +17952,9 @@
    "score_history": [
     {
      "at": "2026-12-29T20:48:51+00:00",
-     "scale": 4.0,
-     "permanence": 4.0,
-     "composite": 4.0
+     "scale": 4.5,
+     "permanence": 4.5,
+     "composite": 4.5
     }
    ],
    "event_date": "2026-12-29T20:48:51+00:00"
@@ -18742,14 +18752,14 @@
   },
   {
    "id": "af49e459a99d2830",
-   "headline": "Google deprecates Camera Coach and Daily Hub features on recent Pixel devices",
-   "consensus_summary": "Google has announced the removal of the AI-powered Camera Coach feature from Pixel 10 and Pixel 11 smartphones, citing limited user adoption. The feature, which offered real-time shooting suggestions via the camera application, is scheduled to be automatically uninstalled through an update on January 31, 2027. This follows the discontinuation of the Daily Hub content recommendation tool in the previous year, marking the second major AI feature retired from the Pixel 10 lineup.",
-   "summary_long": "Google is removing the Camera Coach feature from its Pixel 10 and Pixel 11 smartphone series, following low usage rates among consumers. Introduced as part of the Pixel 10 launch to provide on-screen AI photography suggestions, the tool will be automatically deleted from devices via a software update at the end of January 2027. This marks the second AI-driven feature from the Pixel 10 generation to be phased out, following the earlier removal of the Daily Hub information aggregator. While the hardware and core software remain functional, the progressive retirement of these marketed AI additions highlights ongoing challenges in maintaining niche software services.",
-   "simple_summary": "Google is removing a photography helper feature called Camera Coach from its newer phones because not enough people used it. The feature will disappear automatically from users' phones through a software update. This is the second AI tool that Google has removed from these phones shortly after launching them.",
+   "headline": "Google to discontinue AI-powered Camera Coach feature on Pixel devices",
+   "consensus_summary": "Google has announced it will remove the AI-driven Camera Coach feature from its Pixel 10 and Pixel 11 smartphones on January 31, 2027. The company stated that the decision to retire the tool, which provided real-time photography suggestions, was based on limited user engagement. This marks the second instance of Google removing a prominent AI feature from its recent flagship devices, following the earlier withdrawal of the Daily Hub service.",
+   "summary_long": "Google has confirmed that the Camera Coach feature, introduced as a key AI-powered capability for the Pixel 10 series, will be removed from both Pixel 10 and Pixel 11 devices on January 31, 2027. The feature, which offered users real-time AI suggestions for improving their photography, will be automatically deleted from the camera application. Google cited low usage rates as the primary reason for the discontinuation. This move follows the removal of the Daily Hub feature in September 2026, which was also pulled shortly after its launch. While Google has not provided further details on its long-term software support strategy, the recurring removal of hyped AI features has raised questions regarding the company's commitment to maintaining software services on its hardware products.",
+   "simple_summary": "Google is removing a photography tool called Camera Coach from its newer Pixel phones. The company says not enough people were using the feature. This is the second time recently that Google has taken away an AI tool it previously promoted for these phones.",
    "sources_differ": [
     {
-     "type": "framing",
-     "text": "Some reports emphasize the broader pattern of Google discontinuing software features, while others focus specifically on the user adoption metrics for this tool."
+     "type": "interpretation",
+     "text": "Outlets differ on whether this is a minor feature adjustment or a broader indicator of Google's unreliable software support lifecycle."
     }
    ],
    "scale": 2.0,
@@ -18826,23 +18836,21 @@
   },
   {
    "id": "5b327e199787299d",
-   "headline": "Federal Legislation Bans Disability-Based Discrimination in Organ Transplants",
-   "consensus_summary": "President Donald Trump signed the Charlotte Woodward Organ Transplant Discrimination Prevention Act into law as part of a federal funding package, prohibiting medical providers from denying or delaying organ transplants based on a patient's disability.",
-   "summary_long": "President Donald Trump signed the Charlotte Woodward Organ Transplant Discrimination Prevention Act into law as part of a federal funding bill, prohibiting healthcare providers and organ procurement organizations from denying or delaying organ transplants based on a patient's physical or mental disability. The legislation addresses longstanding advocacy efforts against systemic bias in transplant access for individuals with disabilities. Concurrently, separate congressional scrutiny has emerged regarding questionable practices at organ procurement facilities, while scientific research continues to advance xenotransplantation trials using pig organs, pointing toward longer-term shifts in transplant medicine.",
-   "simple_summary": "A new federal law makes it illegal for hospitals to deny organ transplants to people just because they have a disability. This protects patients who previously faced unfair barriers to receiving life-saving medical care.",
+   "headline": "Federal legislation and oversight reports address organ transplant system integrity",
+   "consensus_summary": "The U.S. government has enacted the Charlotte Woodward Organ Transplant Discrimination Prevention Act to prohibit denying organ transplants based on disability, while a separate congressional investigation has identified unethical practices within a New Jersey organ procurement organization and a New York hospital.",
+   "summary_long": "The Charlotte Woodward Organ Transplant Discrimination Prevention Act, signed into law as part of a federal funding package, establishes a legal framework to prevent medical providers from denying or delaying organ transplants based on a patient's disability. Simultaneously, a new congressional report has surfaced allegations of unethical conduct involving an organ procurement organization in New Jersey and a hospital in New York, highlighting ongoing concerns regarding the oversight and operational standards of the U.S. transplant system. These developments occur alongside broader advancements in xenotransplantation, with clinical trials for pig-to-human kidney transplants expected to accelerate by 2027. Together, these events reflect a dual focus on reforming the regulatory and ethical standards of current human-to-human transplant networks while preparing for future technological shifts in organ availability.",
+   "simple_summary": "A new law now makes it illegal to deny someone an organ transplant just because they have a disability. At the same time, a government report found that some hospitals and organ groups are not following proper rules. These changes aim to make the transplant system fairer and safer for patients.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Outlets emphasize different aspects of the transplant ecosystem, ranging from legislative civil rights protections to congressional oversight of procurement practices and future medical technologies."
+     "text": "NPR focuses on specific allegations of misconduct in regional organ procurement, while Mother Jones emphasizes the legislative victory for disability rights."
     }
    ],
-   "scale": 6.0,
-   "permanence": 6.5,
-   "composite": 6.2,
+   "scale": 4.0,
+   "permanence": 4.5,
+   "composite": 4.2,
    "pre_score": 4.3,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -18863,7 +18871,8 @@
    "regions": [],
    "subtopics": [
     "Civil Rights",
-    "Legislation"
+    "Legislation",
+    "Regulation"
    ],
    "single_source": false,
    "early_developing": false,
@@ -18900,15 +18909,9 @@
    "score_history": [
     {
      "at": "2026-12-29T22:08:49+00:00",
-     "scale": 5.0,
-     "permanence": 6.5,
-     "composite": 5.8
-    },
-    {
-     "at": "2026-12-31T18:48:37.199492+00:00",
-     "scale": 6.0,
-     "permanence": 6.5,
-     "composite": 6.2
+     "scale": 4.0,
+     "permanence": 4.5,
+     "composite": 4.2
     }
    ],
    "event_date": "2026-12-29T22:08:49+00:00"
@@ -20424,6 +20427,85 @@
    "event_date": "2026-12-30T01:18:31+00:00"
   },
   {
+   "id": "97fd816f7890ccae",
+   "headline": "US dollar strength and Japanese IPO stagnation mark 2024 financial trends",
+   "consensus_summary": "The US dollar concluded its strongest annual performance in over a decade, while the Tokyo Stock Exchange experienced its lowest volume of new public listings since 2013, with no companies debuting on the exchange's top-tier market.",
+   "summary_long": "The US dollar has recorded its most significant annual gains in more than ten years, reflecting a broader trend of currency strength that has influenced global market dynamics. Simultaneously, the Japanese equity market has faced a notable contraction in activity, with the Tokyo Stock Exchange reporting its lowest number of initial public offerings (IPOs) in over a decade. Most significantly, the exchange's prime market saw zero new listings throughout the year. These two developments highlight divergent paths in global capital markets, where the relative strength of the dollar has created a challenging environment for international equity issuance and liquidity, particularly within the Japanese corporate sector.",
+   "simple_summary": "The US dollar had its best year in over ten years, making it very strong compared to other currencies. At the same time, very few companies in Japan decided to sell shares to the public for the first time. This shows that global money markets are currently favoring the dollar while Japanese stock market growth has slowed down.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While all sources note the dollar's strength, the financial outlets emphasize the broader market implications of the currency's performance compared to the specific focus on Japanese listing data."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "FT Markets",
+    "livemint.com",
+    "thenationalnews.com"
+   ],
+   "links": [
+    {
+     "source": "FT Markets",
+     "url": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+     "title": "Japanese stock market suffers worst year for listings in over a decade",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/market/dollar-posts-best-year-in-a-decade-11798746827923.html",
+     "title": "Dollar posts best year in a decade | Stock Market News",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "thenationalnews.com",
+     "url": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade",
+     "title": "US dollar posts best year in more than a decade",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-30T01:36:40+00:00",
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
+    }
+   ],
+   "event_date": "2026-12-30T01:36:40+00:00"
+  },
+  {
    "id": "4c53173bc354c88d",
    "headline": "Washington State Supreme Court Maintains Injunction Against Restrictive Sports Initiative",
    "consensus_summary": "The Washington State Supreme Court has upheld a lower court's decision to maintain an injunction halting the implementation of Initiative 638, a measure that would mandate students wishing to participate in female athletic categories to provide verification of biological sex from a healthcare provider. The ruling keeps the policy on hold while legal challenges proceed through the state courts.",
@@ -21233,7 +21315,7 @@
    "summary_kind": "extractive",
    "scored_by": "extractive",
    "domains": [
-    "Science & Medicine"
+    "Climate & Energy"
    ],
    "source_count": 3,
    "outlet_count": 3,
@@ -22195,21 +22277,21 @@
    "event_date": "2026-12-30T08:00:00+00:00"
   },
   {
-   "id": "96a607ae155ca571",
-   "headline": "Nigeria reports stabilization in crude oil production",
-   "consensus_summary": "The Nigerian Upstream Petroleum Regulatory Commission reports that the country has maintained an average crude oil and condensate production of 1.66 million barrels per day throughout 2026, meeting its OPEC quota for seven consecutive months. This performance reflects a modest one percent annual growth, supported by regulatory efforts to streamline well-reentry approvals and increase active drilling rig counts.",
-   "summary_long": "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) has confirmed that Nigeria produced an average of 1.66 million barrels per day (bpd) of oil and condensate in 2026, marking a period of production stability. By meeting its OPEC-assigned quota for seven consecutive months, the country has improved upon its 2025 performance. The NUPRC attributes this steady output to internal reforms, including the reduction of well-reentry approval timelines from weeks to days and the facilitation of hundreds of new well projects. While the country has set ambitious production targets of 2 million bpd by 2027 and 3 million bpd by 2030, current growth remains modest at one percent. The government is attempting to scale output by incentivizing deepwater projects through new tax frameworks and focusing on the reactivation of shut-in wells, though the nation's state-owned refineries remain largely offline as of late 2026.",
-   "simple_summary": "Nigeria has kept its oil production steady this year, meeting international goals for seven months in a row. The government helped this happen by making it faster and easier for companies to get permits to drill. They hope to increase production even more in the coming years to boost the country's economy.",
+   "id": "7b91c8b624c140ff",
+   "headline": "Nigeria reports stabilization of national oil production",
+   "consensus_summary": "The Nigerian Upstream Petroleum Regulatory Commission reports that the country's oil and condensate production has stabilized at an average of 1.66 million barrels per day for the year to date. This output level has allowed Nigeria to meet its assigned OPEC production quotas for seven consecutive months, marking a significant improvement in consistency compared to the previous year. The commission attributes this stability to streamlined regulatory approval processes and increased focus on asset integrity, despite only a modest one percent growth in total production volume over the past twelve months.",
+   "summary_long": "The Nigerian Upstream Petroleum Regulatory Commission reports that the country's oil and condensate production has stabilized at an average of 1.66 million barrels per day for the year to date. This output level has allowed Nigeria to meet its assigned OPEC production quotas for seven consecutive months, marking a significant improvement in consistency compared to the previous year. The commission attributes this stability to streamlined regulatory approval processes and increased focus on asset integrity, despite only a modest one percent growth in total production volume over the past twelve months. To reach future production targets of two million barrels per day by 2027 and three million by 2030, the government is prioritizing the reactivation of shut-in wells and the development of deepwater projects, supported by a recent tax incentive framework. While the upstream sector shows signs of operational improvement, the downstream sector remains heavily reliant on the Dangote Refinery, as state-owned facilities continue to face delays in their reactivation programs.",
+   "simple_summary": "Nigeria has successfully kept its oil production steady this year, meeting its international goals for seven months in a row. The government achieved this by making it easier for companies to get permits and by fixing older oil wells. While production is stable, the country still needs to do more work to reach its higher goals for the coming years.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "While some reports emphasize the stabilization of current output, others focus on the ambitious future production targets set for 2027 and 2030."
+     "text": "Rigzone focuses on the technical stabilization and regulatory improvements, while OilPrice.com emphasizes the growth trajectory and the specific target of reaching two million barrels per day."
     }
    ],
-   "scale": 4.0,
-   "permanence": 3.5,
-   "composite": 3.8,
-   "pre_score": 4.2,
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0,
+   "pre_score": 3.2,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -22217,13 +22299,13 @@
     "Climate & Energy",
     "Macroeconomics"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 3,
-   "news_source_count": 3,
-   "news_lineage_count": 3,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
    "analysis_sources": [],
-   "item_count": 3,
+   "item_count": 2,
    "languages": [
     "en"
    ],
@@ -22238,8 +22320,7 @@
    "early_developing": false,
    "sources": [
     "OilPrice.com",
-    "Rigzone",
-    "allafrica.com"
+    "Rigzone"
    ],
    "links": [
     {
@@ -22255,13 +22336,6 @@
      "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
      "tier": 3,
      "kind": "news"
-    },
-    {
-     "source": "allafrica.com",
-     "url": "https://allafrica.com/stories/202612310149.html",
-     "title": "Nigeria : Five Major Issues That Shaped Nigeria Upstream Oil Sector in 2026",
-     "tier": 3,
-     "kind": "news"
     }
    ],
    "primary_link": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article?rss=true",
@@ -22269,9 +22343,9 @@
    "score_history": [
     {
      "at": "2026-12-30T08:13:57+00:00",
-     "scale": 4.0,
-     "permanence": 3.5,
-     "composite": 3.8
+     "scale": 5.0,
+     "permanence": 5.0,
+     "composite": 5.0
     }
    ],
    "event_date": "2026-12-30T08:13:57+00:00"
@@ -23901,6 +23975,78 @@
    "event_date": "2026-12-30T12:00:00+00:00"
   },
   {
+   "id": "47d8150d801cc3b0",
+   "headline": "What happened to AI that made it so good at math this year?",
+   "consensus_summary": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes.",
+   "summary_long": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes. While the University of California, Los Angeles, professor was nominally there to promote his new book, the conversation very quickly turned to artificial intelligence and its rampage through the math world. Tao claimed that there were two words that explained how AI got so good at math: “reinforcement learning.” Reinforcement learning, often abbreviated RL, is a very old technique in AI—much older than the large language models from the likes of OpenAI and Anthropic.",
+   "simple_summary": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Los Angeles Times",
+    "Mother Jones",
+    "Scientific American"
+   ],
+   "links": [
+    {
+     "source": "Scientific American",
+     "url": "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year",
+     "title": "What happened to AI that made it so good at math this year?",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Mother Jones",
+     "url": "https://www.motherjones.com/environment/2026/12/seven-good-things-that-happened-to-the-planet-in-2026-yes-really",
+     "title": "Seven Good Things That Happened to the Planet in 2026 (Yes, Really)",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Los Angeles Times",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkhld0REbmYxSURCZTEwb0kzYWxhbGVTRG1DclR1Q3hoWXZWQThPTEFOaEIxRXZ6cUdKaFpqa3piRXp1NmViQ2gzaGRWWWZaa3pBUGFtYzY2Skh3S2ttbnVwSjV2ZVRHelBUQlI3TWQ1TzMwNDd3THlySWxlZWF3cTlpVElTZzNtMzFEZjZNLWVxYllPRGM0?oc=5",
+     "title": "The good climate news that happened in 2026",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-30T12:00:00+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-30T12:00:00+00:00"
+  },
+  {
    "id": "4f49e8420c269f6e",
    "headline": "US President Signs Legislation Banning Prediction Market Wagers on War and Death",
    "consensus_summary": "President Donald Trump signed bipartisan legislation banning federally regulated prediction markets from offering wagers related to war, terrorism, assassinations, U.S. military activities, and human death. The legislation, known as the DEATH BETS Act, addresses growing concerns over the gamification of tragedy and insider trading vulnerabilities following recent high-profile wagers on military actions.",
@@ -25131,6 +25277,80 @@
     }
    ],
    "event_date": "2026-12-30T13:53:38+00:00"
+  },
+  {
+   "id": "a58a2552bebed65a",
+   "headline": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+   "consensus_summary": "The Democratic Socialists of America said Cuba’s government was an “example” for the world.",
+   "summary_long": "The Democratic Socialists of America said Cuba’s government was an “example” for the world.",
+   "simple_summary": "The Democratic Socialists of America said Cuba’s government was an “example” for the world.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Latin America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NYT Politics",
+    "The Hill",
+    "dailykos.com"
+   ],
+   "links": [
+    {
+     "source": "NYT Politics",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+     "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/homenews/house/6308747-democrats-reject-dsa-cuba-praise",
+     "title": "Democrats criticize DSA statement praising Cuban government",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "dailykos.com",
+     "url": "https://www.dailykos.com/stories/2026/12/30/800148571/community/are-the-democratic-socialists-of-america-insane",
+     "title": "Are the Democratic Socialists of America serious ?",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-30T13:54:42+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-30T13:54:42+00:00"
   },
   {
    "id": "e147790de3ca6864",
@@ -30214,21 +30434,21 @@
    "event_date": "2026-12-30T19:15:00+00:00"
   },
   {
-   "id": "3586f53720cf06b3",
-   "headline": "President Trump vetoes bipartisan permitting reform amendments and Colorado water project funding",
-   "consensus_summary": "President Trump has vetoed three pieces of legislation, most notably a bipartisan bill intended to make technical adjustments to a recently enacted energy permitting overhaul. The President argued that the proposed changes would undermine the core intent of the original law, specifically regarding federal review standards for infrastructure projects. Additionally, the President vetoed a measure aimed at financing a water pipeline project in Colorado, citing concerns over taxpayer costs and the precedent of federal involvement in local infrastructure.",
-   "summary_long": "President Trump issued a veto against a bipartisan bill designed to refine a major energy permitting law passed earlier in December. While proponents described the bill as a collection of noncontroversial technical fixes, the President characterized these changes as a threat to the underlying legislation's goal of streamlining federal project reviews. The vetoed bill included provisions to clarify data center definitions and adjust land acquisition processes for transmission lines, as well as mechanisms to trigger historic preservation reviews. In the same action, the President vetoed a separate measure intended to assist with the completion of a Colorado water pipeline, rejecting the extension of loan repayment terms for the project. Although the President expressed opposition to the broader amendment package, he indicated a willingness to sign a standalone bill addressing specific landowner protections for farmers and ranchers. The vetoes arrive as the 120th Congress prepares to convene with new Democratic majorities, prompting calls from some lawmakers for a veto-proof override.",
-   "simple_summary": "President Trump blocked a new law that would have changed how energy projects are approved. He said the changes would make the original law too weak. He also stopped a plan to give more money to a water project in Colorado because he did not want taxpayers to pay for it.",
+   "id": "72883a3a15d505cb",
+   "headline": "President Trump vetoes bipartisan permitting reform amendments and Colorado water project bill",
+   "consensus_summary": "President Trump has vetoed three pieces of legislation, including a bipartisan bill intended to make technical adjustments to a recently enacted energy permitting overhaul and a measure aimed at financing a water infrastructure project in Colorado. The President argued that the permitting amendments would undermine the core objectives of the original law by weakening federal oversight, while characterizing the Colorado water project as a poor use of taxpayer funds. Lawmakers from both parties have expressed opposition to the vetoes, with some calling for a legislative override as the new Congress prepares to convene.",
+   "summary_long": "President Trump has vetoed three bills, most notably a bipartisan measure designed to refine a major energy permitting law passed earlier in December. While proponents described the bill as a collection of noncontroversial technical fixes—including provisions to address tribal concerns regarding historic preservation and to clarify land-use definitions for data centers—the President rejected the legislation, asserting that it would substantively weaken the original law's ability to streamline infrastructure development. Additionally, the President vetoed a bill that would have modified loan repayment terms for a Colorado water project, citing a refusal to burden taxpayers with the costs of a local project he deemed mismanaged. The vetoes have drawn bipartisan criticism from members of Congress, who argue the changes were necessary for effective implementation. With the 120th Congress set to begin its session, some legislators are already discussing the possibility of attempting to override the vetoes, though the President has signaled a willingness to sign a separate, narrower bill regarding farmer land rights if it is presented to him independently.",
+   "simple_summary": "President Trump blocked three new laws, including one that was meant to fix small problems in a recent energy project law. He also stopped a plan to help pay for a water project in Colorado because he did not want taxpayers to cover the costs. Some members of Congress are unhappy with these decisions and may try to vote to overturn the President's vetoes.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "One outlet emphasizes the political fallout and criticism from former Representative Boebert, while another focuses on the President's stated policy rationale regarding federal oversight."
+     "text": "Some reports emphasize the bipartisan frustration and calls for an override, while others focus on the President's specific justifications for protecting the integrity of the original permitting law."
     }
    ],
-   "scale": 3.0,
+   "scale": 3.5,
    "permanence": 3.0,
-   "composite": 3.0,
-   "pre_score": 4.6,
+   "composite": 3.2,
+   "pre_score": 5.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
@@ -30238,19 +30458,19 @@
    ],
    "source_count": 2,
    "outlet_count": 2,
-   "lineage_count": 4,
+   "lineage_count": 5,
    "news_source_count": 2,
-   "news_lineage_count": 4,
+   "news_lineage_count": 5,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 5,
    "languages": [
     "en"
    ],
    "translated_from": null,
    "regions": [],
    "subtopics": [
-    "Fossil Fuels",
-    "Legislation"
+    "Legislation",
+    "Regulation"
    ],
    "single_source": false,
    "early_developing": false,
@@ -30286,6 +30506,13 @@
      "title": "Live updates: Trump vetoes 3 bills; DSA hails Cuba as ‘alternative’ to US imperialism as Dems prepare to take majorities",
      "tier": 3,
      "kind": "news"
+    },
+    {
+     "source": "The Hill",
+     "url": "https://thehill.com/policy/energy-environment/6310951-republicans-trump-veto-permitting-reform",
+     "title": "Key Republicans condemn Trump’s latest vetoes, eye overrides",
+     "tier": 3,
+     "kind": "news"
     }
    ],
    "primary_link": "https://rollcall.com/2026/12/30/trump-rejects-changes-to-energy-permitting-overhaul",
@@ -30293,9 +30520,9 @@
    "score_history": [
     {
      "at": "2026-12-30T19:17:38+00:00",
-     "scale": 3.0,
+     "scale": 3.5,
      "permanence": 3.0,
-     "composite": 3.0
+     "composite": 3.2
     }
    ],
    "event_date": "2026-12-30T19:17:38+00:00"
@@ -31418,6 +31645,86 @@
     }
    ],
    "event_date": "2026-12-30T20:45:00+00:00"
+  },
+  {
+   "id": "d4656484ec7755ab",
+   "headline": "WilmerHale attorney investigated for alleged espionage on behalf of China",
+   "consensus_summary": "A former attorney at the law firm WilmerHale has been terminated following allegations that she leveraged her professional access to cultivate and target U.S. diplomats in Beijing for Chinese intelligence services. The U.S. Department of Justice has been investigating the matter, which involved the attorney using her position to gain proximity to American officials and attempt to collect sensitive information.",
+   "summary_long": "A former lawyer at the international firm WilmerHale was fired in 2024 after federal authorities identified her as a participant in an alleged Chinese intelligence operation. The individual reportedly used her professional credentials and access to the U.S. Embassy in Beijing to build relationships with American diplomats, with the intent of gathering intelligence. The U.S. Department of Justice has been actively investigating the case, and the law firm has stated it is cooperating with federal authorities. While the incident highlights the ongoing risks of foreign intelligence efforts targeting private sector professionals with access to government officials, the specific scope of the information compromised remains under federal review.",
+   "simple_summary": "A lawyer working for a large firm was fired after being accused of spying for China. She allegedly used her job to get close to American diplomats in Beijing to steal secrets. The U.S. government is currently investigating her actions.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Legal industry publications focus on the professional and reputational fallout for the firm, while mainstream news outlets emphasize the national security implications of the espionage allegations."
+    }
+   ],
+   "scale": 3.0,
+   "permanence": 3.0,
+   "composite": 3.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Above the Law",
+    "FT Companies",
+    "NYT Politics"
+   ],
+   "links": [
+    {
+     "source": "NYT Politics",
+     "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+     "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "FT Companies",
+     "url": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
+     "title": "Law firm fired lawyer accused of targeting US diplomats for China",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Above the Law",
+     "url": "https://abovethelaw.com/2026/12/sex-spies-and-wilmerhale-see-also",
+     "title": "Sex, Spies, And WilmerHale — See Also",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-30T20:58:41+00:00",
+     "scale": 3.0,
+     "permanence": 3.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-30T20:58:41+00:00"
   },
   {
    "id": "440414b01cbc9c4f",
@@ -35070,6 +35377,80 @@
    "event_date": "2026-12-31T01:49:00+00:00"
   },
   {
+   "id": "1b608bdf52f8444f",
+   "headline": "North Carolina health officials confirm imported measles case",
+   "consensus_summary": "The North Carolina Department of Health and Human Services has confirmed a case of measles in a child who recently returned from international travel. Public health authorities in Mecklenburg County are currently working to identify and notify individuals who may have been exposed to the virus, which is highly contagious and can remain airborne for up to two hours. Officials are urging residents to verify their vaccination status and monitor for symptoms, which typically manifest within one to three weeks of exposure.",
+   "summary_long": "The North Carolina Department of Health and Human Services, in coordination with Mecklenburg County Public Health and Atrium Health, has identified a confirmed case of measles in a child following international travel. While specific details regarding the child's identity or travel history remain private, health officials have initiated contact tracing to mitigate potential community spread. Measles is a vaccine-preventable disease that spreads through respiratory droplets and can linger in the air long after an infected person has departed a space. The state is currently using this incident to emphasize the importance of the MMR vaccine, particularly for those who are unvaccinated or planning international travel. Residents who believe they may have been exposed are advised to check their immunity status and contact local health departments if symptoms arise.",
+   "simple_summary": "A child in North Carolina caught measles after traveling to another country. Health workers are now trying to find anyone who might have been near the child to keep the sickness from spreading. Doctors say the best way to stay safe from this disease is to get the standard measles vaccine.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.2,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Science & Medicine"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Public Health"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "abc11.com",
+    "wlos.com",
+    "wwaytv3.com"
+   ],
+   "links": [
+    {
+     "source": "abc11.com",
+     "url": "https://abc11.com/post/child-tests-positive-measles-charlotte-north-carolina-international-travel/20209772",
+     "title": "Child tests positive for measles in Charlotte , North Carolina , after international travel",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "wlos.com",
+     "url": "https://wlos.com/news/local/north-carolina-measles-case-charlotte-exposure-locations-mecklenburg-county-airport-hospital-2026-department-health-human-services",
+     "title": "Exposure alert issued after child tests positive for measles in North Carolina",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "wwaytv3.com",
+     "url": "https://www.wwaytv3.com/nc-child-tests-positive-for-measles-ncdhhs-says",
+     "title": "NC child tests positive for measles , NCDHHS says",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://abc11.com/post/child-tests-positive-measles-charlotte-north-carolina-international-travel/20209772",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-31T02:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-31T02:00:00+00:00"
+  },
+  {
    "id": "1a076822bd24d430",
    "headline": "Regional Weather Forecasts Predict Favorable Conditions for New Year's Eve Celebrations",
    "consensus_summary": "Meteorological services across parts of South America and the Caribbean issued regional forecasts for New Year's Eve, indicating generally stable weather for outdoor celebrations following earlier storms. In Argentina, the National Meteorological Service reported that the Buenos Aires metropolitan area will experience mild temperatures and no precipitation for the final hours of 2026, a notable shift from preceding stormy conditions.",
@@ -35357,6 +35738,80 @@
     }
    ],
    "event_date": "2026-12-31T03:30:19+00:00"
+  },
+  {
+   "id": "686d7778e1bd270b",
+   "headline": "RBI Warns of Inflation , Cyber Threats , and Emerging Financial Sector Risks",
+   "consensus_summary": "RBI Warns of Inflation, Cyber Threats, and Emerging Financial Sector Risks The RBI has flagged rising inflation, global uncertainties, cybersecurity threats, and stress in some gold loan portfolios while maintaining a positive outlook for India's financial system.",
+   "summary_long": "RBI Warns of Inflation, Cyber Threats, and Emerging Financial Sector Risks The RBI has flagged rising inflation, global uncertainties, cybersecurity threats, and stress in some gold loan portfolios while maintaining a positive outlook for India's financial system. The Reserve Bank of India (RBI) has warned of rising inflation, external economic pressures, cybersecurity threats, and emerging stress in some gold loan portfolios. However, the central bank said India's financial system remains resilient, supported by strong balance sheets, healthy credit growth, and adequate policy buffers.",
+   "simple_summary": "RBI Warns of Inflation, Cyber Threats, and Emerging Financial Sector Risks The RBI has flagged rising inflation, global uncertainties, cybersecurity threats, and stress in some gold loan portfolios while maintaining a positive outlook for India's financial system.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "extractive",
+   "scored_by": "extractive",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Asia"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "dailyexcelsior.com",
+    "livemint.com",
+    "siliconindia.com"
+   ],
+   "links": [
+    {
+     "source": "siliconindia.com",
+     "url": "https://www.siliconindia.com/finance/news/rbi-warns-of-inflation-cyber-threats-and-emerging-financial-sector-risks-nid-243652.html",
+     "title": "RBI Warns of Inflation , Cyber Threats , and Emerging Financial Sector Risks",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "livemint.com",
+     "url": "https://www.livemint.com/money/personal-finance/rbi-financial-stability-report-flags-inflation-risks-will-interest-rates-rise-further-in-2027-expert-weighs-in-11798731270751.html",
+     "title": "RBI Financial Stability Report flags inflation risks : Will interest rates rise further in 2027 ? Expert weighs in",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "dailyexcelsior.com",
+     "url": "https://www.dailyexcelsior.com/after-inflation-re-defence-in-2026-currency-cpi-cyber-to-be-key-focus-areas-for-rbi-in-2027",
+     "title": "After inflation , Re defence in 2026 ; currency ,   CPI , cyber to be key focus areas for RBI in 2027",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.siliconindia.com/finance/news/rbi-warns-of-inflation-cyber-threats-and-emerging-financial-sector-risks-nid-243652.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-31T03:45:00+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-31T03:45:00+00:00"
   },
   {
    "id": "85fe4cb997a46bb8",
@@ -37335,6 +37790,70 @@
     }
    ],
    "event_date": "2026-12-31T06:40:47+00:00"
+  },
+  {
+   "id": "f6d4c8b63e17925b",
+   "headline": "European wildcats successfully breed in English countryside for first time in over a century",
+   "consensus_summary": "European wildcats, a native species driven to extinction in England over 100 years ago, have successfully reproduced in the wild following a private reintroduction project in Somerset. Since late 2025, 36 captive-bred animals have been released into the Forest of Selwood area, where trailcams have now confirmed the presence of kittens, indicating the population is establishing itself in the local ecosystem.",
+   "summary_long": "European wildcats have successfully bred in the English countryside for the first time since the species was eradicated in the region over a century ago. The reintroduction, led by a group of private landowners, involved the release of 36 captive-bred animals near Bruton, Somerset, starting in late 2025. Recent trailcam footage confirms that these cats have produced offspring and are successfully hunting small mammals in the area. While the project has received support from local conservationists who view it as a vital step in restoring biodiversity, it has also faced minor friction from local farmers concerned about the loss of poultry. Experts involved in the project are managing a studbook to maintain genetic diversity and argue that the wildcats' preference for woodland habitats will minimize hybridization with domestic feral cats.",
+   "simple_summary": "A rare type of wild cat that disappeared from England over 100 years ago is back. People released 36 of these cats into the woods in Somerset, and they have now had kittens. This is a big step for bringing nature back to the English countryside.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 3.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 2,
+   "news_source_count": 2,
+   "news_lineage_count": 2,
+   "analysis_sources": [],
+   "item_count": 2,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "BBC Science",
+    "The Guardian Environment"
+   ],
+   "links": [
+    {
+     "source": "The Guardian Environment",
+     "url": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+     "title": "Wildcats breed in English countryside for first time in more than a century",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "BBC Science",
+     "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
+     "title": "Wildcats breed in England for first time in a century",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-31T07:00:45+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2026-12-31T07:00:45+00:00"
   },
   {
    "id": "07134b70c74117eb",
@@ -40229,6 +40748,86 @@
    "event_date": "2026-12-31T15:00:17+00:00"
   },
   {
+   "id": "01871d996f9509d4",
+   "headline": "Indian government maintains small savings interest rates for Q1 2027",
+   "consensus_summary": "The Indian Ministry of Finance has announced that interest rates for government-backed small savings schemes, including the Public Provident Fund and the Senior Citizen Savings Scheme, will remain unchanged for the January–March 2027 quarter. This decision maintains the status quo despite recent increases in inflation and rising yields on government securities and bank fixed deposits.",
+   "summary_long": "The Indian government has opted to keep interest rates on small savings instruments steady for the first quarter of 2027, continuing a policy of stability that has been in place since late 2023. Key schemes such as the Senior Citizen Savings Scheme and the Sukanya Samriddhi Account will continue to offer 8.2%, while the Public Provident Fund remains at 7.1%. This decision comes despite a backdrop of rising retail inflation and higher interest rates offered by commercial banks, which typically exert pressure on the government to adjust these benchmarked rates. While these schemes are theoretically linked to government security yields via the Shyamala Gopinath Committee formula, the government retains the discretion to override these recommendations. The current rates will remain in effect until the next quarterly review scheduled for the end of March 2027.",
+   "simple_summary": "The Indian government decided not to change the interest rates for its popular small savings accounts for the first three months of 2027. Even though prices for goods are rising and banks are offering higher interest, the government will keep the current rates the same for savers. This means people using these accounts will continue to earn the same amount of interest as they did in the previous quarter.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "While some reports attribute the decision to government confidence in steady inflows, others highlight the divergence between these rates and rising market bond yields."
+    }
+   ],
+   "scale": 4.0,
+   "permanence": 3.0,
+   "composite": 3.5,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Macroeconomics",
+    "Policy & Law"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Inflation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Mint",
+    "businesstoday.in",
+    "prokerala.com"
+   ],
+   "links": [
+    {
+     "source": "businesstoday.in",
+     "url": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31",
+     "title": "PPF at 7 . 1 %, SCSS and Sukanya Samriddhi at 8 . 2 %: Govt keeps small savings rates unchanged for Q4",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "prokerala.com",
+     "url": "https://www.prokerala.com/news/articles/a1855900.html",
+     "title": "Govt keeps small savings scheme interest rates unchanged for Jan - March 2027 quarter",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Mint",
+     "url": "https://www.livemint.com/news/small-savings-rates-unchanged-for-january-march-quarter-despite-rising-bond-yields-11798729670763.html",
+     "title": "Small savings rates unchanged for January-March quarter despite rising bond yields",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-31T16:00:00+00:00",
+     "scale": 4.0,
+     "permanence": 3.0,
+     "composite": 3.5
+    }
+   ],
+   "event_date": "2026-12-31T16:00:00+00:00"
+  },
+  {
    "id": "cd31f69d2973bfa4",
    "headline": "Peru begins distribution of emergency financial aid for El Niño mitigation",
    "consensus_summary": "The Peruvian Ministry of Development and Social Inclusion (Midis) has commenced the disbursement of a 200-sol extraordinary bonus to over 2.5 million low-income residents living in 344 districts identified as high-risk for climate-related disasters associated with the El Niño phenomenon. Payments are being processed through the Banco de la Nación, Interbank, and digital wallets like Yape, with a staggered schedule running from late December 2026 through early January 2027.",
@@ -41267,12 +41866,13 @@
   "2026-12-31T13:15:13.401548+00:00",
   "2026-12-31T14:43:28.428640+00:00",
   "2026-12-31T18:16:42.126784+00:00",
-  "2026-12-31T23:42:19.146685+00:00"
+  "2026-12-31T23:42:19.146685+00:00",
+  "2027-01-01T00:15:27.532080+00:00"
  ],
  "funnel": {
-  "items_read": 121119,
-  "events_scored": 336,
-  "above_bar": 30,
+  "items_read": 145416,
+  "events_scored": 344,
+  "above_bar": 29,
   "bar": 5.5
  }
 }
