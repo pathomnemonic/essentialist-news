@@ -1,15 +1,17 @@
 {
  "id": "47d8150d801cc3b0",
- "headline": "Reinforcement Learning Drives Breakthroughs in AI Mathematical Reasoning",
- "consensus_summary": "Artificial intelligence systems have demonstrated a sudden leap in their ability to solve complex mathematical problems and formal logic proofs. Researchers attribute this progress primarily to the reintroduction of reinforcement learning, a technique that iteratively grades and tunes models based on defined goals. Because mathematical logic offers clear verification criteria, automated proof checkers allow reinforcement learning algorithms to receive precise reward signals, enabling AI models to disproven decades-old conjectures and assist in high-level theoretical research.",
- "summary_long": "Artificial intelligence models have rapidly advanced from struggling with basic arithmetic to assisting in complex mathematical research and disproving long-standing conjectures. Experts identify reinforcement learning as the primary driver of this shift. Unlike open-ended language generation, mathematical proof verification provides unambiguous targets, allowing reinforcement learning algorithms to evaluate trial-and-error attempts effectively. By combining large language models with formal proof assistant software, developers can automatically generate crisp reward signals whenever a logical step is validated. Although leading tech companies keep their exact training pipelines proprietary, the integration of reinforcement learning into mathematical workflows represents a lasting shift in how computer science and theoretical mathematics are conducted.",
- "simple_summary": "Computers are becoming much better at solving high-level math problems that used to require human experts. Scientists achieved this by using reinforcement learning, which rewards an AI whenever it gets a step right in a math proof. This allows the computer to practice millions of times until it learns how to solve complex puzzles.",
+ "headline": "Reinforcement Learning Drives Major AI Breakthroughs in Advanced Mathematics",
+ "consensus_summary": "Researchers and technology developers are increasingly leveraging reinforcement learning to enable artificial intelligence systems to tackle open problems in advanced mathematics. By applying iterative feedback mechanisms to formal logic and automated proof checkers, recent AI models have successfully verified long-standing mathematical conjectures and complex proofs. The shift is transforming academic research workflows, as automated reasoning capabilities expand rapidly beyond simple counterexample searches into original mathematical problem-solving.",
+ "summary_long": "Artificial intelligence systems have achieved significant breakthroughs in theoretical mathematics, solving long-standing open problems and formal conjectures. Experts attribute much of this progress to reinforcement learning, a technique that trains models by rewarding successful outcomes against verifiable rules. Because mathematical proofs and logic statements can be systematically validated, models can iteratively test and refine proof strategies in a manner similar to how AI previously mastered board games and software development. While top AI developers keep their specific training pipelines proprietary, the integration of automated proof-checking systems has enabled models to discover novel algebraic constructions and logic pathways, marking a transition toward AI acting as a primary driver of scientific discovery.",
+ "simple_summary": "Scientists are using a training method called reinforcement learning to help computers solve really hard math puzzles. Because computer programs can quickly check if a math proof is correct, the AI learns by trying different ideas until it finds one that works. This new approach is helping researchers solve math problems that humans could not figure out for decades.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 7.0,
- "composite": 6.0,
+ "scale": 6.5,
+ "permanence": 7.5,
+ "composite": 7.0,
  "pre_score": 4.0,
- "score_flags": [],
+ "score_flags": [
+  "clamped_to_prescore"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -66,9 +68,9 @@
  "score_history": [
   {
    "at": "2026-12-30T12:00:00+00:00",
-   "scale": 5.0,
-   "permanence": 7.0,
-   "composite": 6.0
+   "scale": 6.5,
+   "permanence": 7.5,
+   "composite": 7.0
   }
  ],
  "event_date": "2026-12-30T12:00:00+00:00"
