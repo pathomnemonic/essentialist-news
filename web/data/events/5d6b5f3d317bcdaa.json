@@ -1,22 +1,20 @@
 {
  "id": "5d6b5f3d317bcdaa",
- "headline": "Anonymous researcher publishes AI-assisted proof of major Langlands program component",
- "consensus_summary": "An anonymous GitHub user has published an 18-million-line, AI-assisted proof addressing a major part of the Langlands program, a foundational set of mathematical conjectures established in 1966. While initial preliminary audits by mathematicians like MIT's Andrew Sutherland have not yet uncovered errors, the massive proof remains subject to formal peer review and extensive verification.",
- "summary_long": "An anonymous researcher has released an 18-million-line GitHub repository containing a claimed proof for a significant portion of the Langlands program, often called the grand unified theory of mathematics. The Langlands program connects number theory and automorphic forms, two vast and traditionally distinct mathematical fields. Resolving this portion of the conjectures\u2014specifically concerning general linear groups\u2014would grant mathematicians a powerful new tool for translating objects between these domains, surpassing the scale of breakthroughs like Andrew Wiles's 1995 proof of Fermat's last theorem. The scale and style of the release have fueled widespread speculation that an advanced internal artificial intelligence model was used, with social media commentary pointing toward researchers associated with leading AI labs. Although initial spot-checks by mathematicians such as MIT's Andrew Sutherland have turned up no immediate errors, verifying an automated proof of this magnitude will require extensive, ongoing independent audits by the global mathematical community.",
- "simple_summary": "An unknown person used artificial intelligence to solve a huge and difficult math problem and posted the work online. The math problem tries to connect two very different areas of mathematics so scientists can use one to understand the other. Other mathematicians are now checking the millions of lines of computer code to see if the answer is actually correct.",
+ "headline": "Anonymous researcher releases AI-assisted proof for major Langlands program conjecture",
+ "consensus_summary": "An anonymous author has published a massive 18-million-line code repository on GitHub claiming to provide a formal proof for a significant portion of the Langlands program, a foundational set of mathematical conjectures often described as a grand unified theory of mathematics. The proof, which utilizes artificial intelligence, is currently undergoing independent verification by mathematicians, with preliminary audits finding no immediate errors in the complex, multi-gigabyte dataset.",
+ "summary_long": "An anonymous researcher has released a 18-million-line GitHub repository that purports to solve a central pillar of the Langlands program, a series of conjectures that bridge number theory and automorphic forms. The Langlands program is considered one of the most ambitious frameworks in modern mathematics, and a successful proof would provide a powerful tool for translating complex problems between these two distinct fields. The release has sparked significant speculation regarding the author's identity, with many observers noting stylistic similarities to recent work by mathematician Levent Alp\u00f6ge. While initial audits by experts like MIT's Andrew Sutherland have not yet identified errors, the verification process for a proof of this scale is extensive and ongoing. If confirmed, the result would represent a historic milestone in both mathematics and the application of artificial intelligence to complex scientific discovery.",
+ "simple_summary": "A mysterious person used artificial intelligence to solve a very difficult and famous math puzzle. This puzzle is like a bridge connecting two different parts of math that were previously thought to be separate. Experts are currently checking the work to make sure the math is correct.",
  "sources_differ": [
   {
-   "type": "framing",
-   "text": "Outlets differ on whether to lead with the triumph of mathematics or the technological implications of AI involvement."
+   "type": "interpretation",
+   "text": "Sources vary on whether the proof is definitively a 'grand unified theory' solution or a specific, albeit major, step toward that broader goal."
   }
  ],
- "scale": 5.5,
- "permanence": 6.5,
- "composite": 6.0,
+ "scale": 6.5,
+ "permanence": 7.0,
+ "composite": 6.8,
  "pre_score": 4.2,
- "score_flags": [
-  "plateau_reranked"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -35,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,15 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-29T15:15:00+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
-  },
-  {
-   "at": "2026-12-31T18:48:37.199492+00:00",
-   "scale": 5.5,
-   "permanence": 6.5,
-   "composite": 6.0
+   "scale": 6.5,
+   "permanence": 7.0,
+   "composite": 6.8
   }
  ],
  "event_date": "2026-12-29T15:15:00+00:00"
