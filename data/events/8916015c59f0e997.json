@@ -1,0 +1,80 @@
+{
+ "id": "8916015c59f0e997",
+ "headline": "Google reports theft of Gemini AI model code",
+ "consensus_summary": "Google has confirmed that an unauthorized party accessed a test environment and copied source code related to two of its latest Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The breach, which occurred over the Christmas period, was facilitated by compromised employee credentials. While Google states there is no evidence that customer data or model weights\u2014the core parameters defining the AI's capabilities\u2014were stolen, the company has remained notably vague regarding the full extent of the exfiltrated data.",
+ "summary_long": "Google has confirmed that an unauthorized party accessed a test environment and copied source code related to two of its latest Gemini AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The breach, which occurred over the Christmas period, was facilitated by compromised employee credentials. While Google states there is no evidence that customer data or model weights\u2014the core parameters defining the AI's capabilities\u2014were stolen, the company has remained notably vague regarding the full extent of the exfiltrated data. The incident is being investigated by the FBI and is considered a significant cybersecurity event by Alphabet. Security experts emphasize that while the stolen source code provides insight into the model's architecture, the 'model weights' are the true intellectual property that would allow a third party to replicate or manipulate the AI's behavior. The potential theft of such technology poses risks, as advanced models could be repurposed for cyberattacks or biological research if stripped of their safety guardrails.",
+ "simple_summary": "Hackers broke into a Google computer system and stole the computer code used to build two of their newest artificial intelligence models. Google says they have stopped the hackers, but they have not confirmed if the most important parts of the AI, called 'weights,' were taken. If these parts were stolen, it could allow others to copy Google's technology or remove safety rules from the AI.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "While all outlets report the theft, some emphasize the uncertainty regarding the model weights more heavily as the primary unresolved risk."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 5.0,
+ "composite": 5.0,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 3,
+ "news_source_count": 3,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "de"
+ ],
+ "translated_from": "de",
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Cybersecurity"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Der Standard",
+  "Golem.de",
+  "heise online"
+ ],
+ "links": [
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000356349/google-bestaetigt-diebstahl-von-gemini-4-code-brisante-frage-bleibt-offen",
+   "title": "Google best\u00e4tigt Diebstahl von Gemini-4-Code \u2013 brisante Frage bleibt offen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "heise online",
+   "url": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "title": "Angriff auf Google: Code zweier KI-Modelle entwendet",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Golem.de",
+   "url": "https://www.golem.de/news/gemini-code-gestohlen-google-laesst-nach-hack-die-wichtigste-frage-offen-2612-216822.html",
+   "title": "Gemini-Code gestohlen: Google l\ufffdsst nach Hack die wichtigste Frage offen",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.heise.de/news/Angriff-auf-Google-Code-zweier-KI-Modelle-entwendet-11573337.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-30T07:19:00+00:00",
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  }
+ ],
+ "event_date": "2026-12-30T07:19:00+00:00"
+}
