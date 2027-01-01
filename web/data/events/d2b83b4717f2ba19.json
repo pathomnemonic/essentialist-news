@@ -5,12 +5,13 @@
  "summary_long": "A generational ban on tobacco sales has officially taken effect in the United Kingdom, making it illegal to sell cigarettes or tobacco products to anyone born on or after January 1, 2009. The measure, which follows legislative approval, implements a sliding legal age requirement that rises by one year annually, ensuring that affected cohorts will never reach the legal age to purchase tobacco. Government officials and health advocates championed the policy to curtail nicotine addiction among youth and reduce smoking-related healthcare burdens, which account for tens of thousands of deaths annually. While the law restricts commercial sales rather than the act of smoking itself, it establishes a novel regulatory framework that other nations have begun to explore.",
  "simple_summary": "The United Kingdom has started a new rule that makes it illegal to sell cigarettes to anyone born after January 1, 2009. As these children grow up, they will never reach an age where they are legally allowed to buy tobacco. The goal is to stop young people from starting to smoke.",
  "sources_differ": null,
- "scale": 5.0,
+ "scale": 6.5,
  "permanence": 5.0,
- "composite": 5.0,
+ "composite": 5.8,
  "pre_score": 5.2,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -93,6 +94,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 6.5,
+   "permanence": 5.0,
+   "composite": 5.8
   }
  ],
  "event_date": "2027-01-01T10:13:58+00:00"

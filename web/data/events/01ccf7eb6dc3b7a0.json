@@ -1,21 +1,22 @@
 {
  "id": "01ccf7eb6dc3b7a0",
- "headline": "US Congress passes major energy permitting and infrastructure reform bill",
- "consensus_summary": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA), a sweeping energy permitting and infrastructure reform bill. The legislation aims to accelerate the construction of high-voltage transmission lines and energy projects by modifying federal environmental laws, drawing mixed reactions from environmental groups and industry stakeholders alike.",
- "summary_long": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA), a major energy permitting and infrastructure reform bill that awaits expected signature by President Donald Trump. The legislation enacts sweeping changes to bedrock environmental laws such as the Clean Water Act and the National Environmental Policy Act to expedite the construction of energy projects, particularly high-voltage transmission lines necessary for renewable energy integration. While clean energy advocates and certain climate-hawk lawmakers supported the bill for its potential to accelerate decarbonization, major environmental organizations opposed it, arguing that its provisions would weaken environmental protections and provide lasting advantages to fossil fuel infrastructure.",
- "simple_summary": "The US Congress passed a new law to make it easier to build energy projects and power lines across the country. Supporters say this will help bring more clean energy to the power grid, but critics worry it will weaken important environmental protections and help fossil fuels.",
+ "headline": "US Congress Passes Bipartisan Energy Permitting Reform Legislation",
+ "consensus_summary": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA) of 2026, a major energy permitting reform bill expected to be signed into law by President Donald Trump. The legislation overhauls several federal environmental laws and establishes new policies designed to expedite high-voltage transmission lines and infrastructure projects, while simultaneously dividing environmental organizations over its potential impact on fossil fuel development and carbon emissions.",
+ "summary_long": "Both chambers of Congress have passed the Bipartisan American Affordability and Jobs Act (BAAJA) of 2026, a major energy permitting reform bill expected to be signed into law by President Donald Trump. The legislation overhauls several environmental laws, including the Clean Water Act and the National Environmental Policy Act, to accelerate the construction of major infrastructure projects. While it provides critical regulatory backing to speed up the rollout of high-voltage power lines necessary for renewable energy integration, it also aids fossil-fuel power plants and pipelines. This dual focus has deeply divided the climate and environmental community, pitting groups that see the transmission provisions as essential against those who fear the weakening of bedrock protections and the expansion of fossil fuel infrastructure.",
+ "simple_summary": "The US Congress has passed a new law that changes how energy projects get permission to be built. The rules are designed to make it much faster to build power lines for wind and solar energy, but they also make it easier to build oil and gas projects. Because of this mix, some environmental groups like the new law while others strongly oppose it.",
  "sources_differ": [
   {
    "type": "forecast",
-   "text": "Independent modeling indicates the bill will reduce emissions, while opposing groups argue it may increase them under certain administrations."
+   "text": "Independent modeling from groups like the Rhodium Group suggests the bill will reduce emissions, whereas opposing models from the NRDC indicate it could increase them depending on future administration policies."
   }
  ],
- "scale": 6.5,
- "permanence": 3.0,
- "composite": 4.8,
+ "scale": 7.0,
+ "permanence": 5.0,
+ "composite": 6.0,
  "pre_score": 4.6,
  "score_flags": [
-  "intent_cap"
+  "intent_cap",
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -81,8 +82,14 @@
   {
    "at": "2026-12-01T23:20:00+00:00",
    "scale": 6.5,
-   "permanence": 3.0,
-   "composite": 4.8
+   "permanence": 5.0,
+   "composite": 5.8
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 7.0,
+   "permanence": 5.0,
+   "composite": 6.0
   }
  ],
  "event_date": "2026-12-01T23:20:00+00:00"

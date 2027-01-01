@@ -1,15 +1,17 @@
 {
  "id": "8c67b8214f1bc00b",
- "headline": "President Trump Appoints EPA Administrator Lee Zeldin as Acting U.N. Ambassador",
- "consensus_summary": "U.S. President Donald Trump has appointed Environmental Protection Agency Administrator Lee Zeldin to concurrently serve as the acting United States ambassador to the United Nations. Zeldin assumes the interim diplomatic post immediately, succeeding Mike Waltz, who is transitioning to the role of White House press secretary. Zeldin will continue his primary duties leading the EPA while handling the diplomatic portfolio at the international body.",
- "summary_long": "U.S. President Donald Trump has announced that Environmental Protection Agency Administrator Lee Zeldin will take on the role of acting U.S. ambassador to the United Nations, effective immediately. Zeldin replaces Mike Waltz, who is vacating the U.N. envoy post to assume duties as the White House press secretary. Zeldin will manage both positions concurrently, maintaining his leadership of the EPA while stepping into the diplomatic arena at the international organization. The appointment places a key figure from Trump's domestic regulatory overhaul directly into high-profile international diplomacy.",
- "simple_summary": "President Trump has chosen Lee Zeldin to be the temporary U.S. ambassador to the United Nations. Zeldin will also keep his current job running the Environmental Protection Agency. He takes over the new role immediately from Mike Waltz.",
+ "headline": "Trump Appoints EPA Administrator Lee Zeldin as Acting UN Ambassador",
+ "consensus_summary": "President Donald Trump announced that Environmental Protection Agency Administrator Lee Zeldin will simultaneously serve as the acting U.S. ambassador to the United Nations. Zeldin replaces Mike Waltz, who is transitioning to the role of White House press secretary. Zeldin will continue to lead the EPA while taking on the interim diplomatic responsibilities.",
+ "summary_long": "President Donald Trump has named Environmental Protection Agency Administrator Lee Zeldin to concurrently serve as the acting U.S. ambassador to the United Nations. Zeldin steps into the diplomatic post to replace Mike Waltz, who is leaving the UN assignment to assume duties as the White House press secretary. While taking on the high-profile international portfolio, Zeldin will maintain his leadership of the EPA, where he has been tasked with overseeing sweeping changes to federal environmental regulations. The dual appointment places a key domestic regulatory official at the center of U.S. foreign representation at the international body.",
+ "simple_summary": "President Trump has chosen Lee Zeldin to be the temporary U.S. ambassador to the United Nations. Zeldin already runs the U.S. Environmental Protection Agency and will keep doing that job at the same time. He is taking over the UN role from Mike Waltz, who is becoming the White House press secretary.",
  "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
  "pre_score": 6.8,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -27,9 +29,7 @@
   "en"
  ],
  "translated_from": null,
- "regions": [
-  "North America"
- ],
+ "regions": [],
  "subtopics": [
   "Diplomacy",
   "Regulation"
@@ -115,16 +115,16 @@
    "kind": "news"
   },
   {
-   "source": "The Guardian Environment",
-   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+   "source": "The Hindu (International)",
+   "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
+   "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "The Hindu (International)",
-   "url": "https://www.thehindu.com/news/international/trump-announces-lee-zeldin-as-acting-us-ambassador-to-the-un/article71878013.ece",
-   "title": "Trump announces Lee Zeldin as acting U.S. Ambassador to the UN",
+   "source": "The Guardian Environment",
+   "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+   "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
    "tier": 2,
    "kind": "news"
   },
@@ -186,6 +186,12 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
   }
  ],
  "event_date": "2026-12-30T06:05:17+00:00"

@@ -1,19 +1,24 @@
 {
  "id": "7436ec670ccf0016",
- "headline": "At Private Retreat, Meta A.I. Chief Called Humans \u2018Retards\u2019 Whom A.I. Will Supplant",
- "consensus_summary": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
- "summary_long": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
- "simple_summary": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
- "sources_differ": null,
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "headline": "Leaked Audio Reveals Meta AI Chief Calling Humans Stupid at Private Retreat",
+ "consensus_summary": "A leaked audio recording from a private summer gathering revealed Meta's chief AI officer, Alexandr Wang, using offensive language to describe human intelligence and predicting that artificial intelligence will eventually render human workers obsolete. Following the public emergence of the recording, Wang issued an apology for his choice of words, stating his comments had been taken out of context.",
+ "summary_long": "A leaked audio recording from a private summer gathering revealed Meta's chief AI officer, Alexandr Wang, using offensive language to describe human intelligence and predicting that artificial intelligence will eventually render human workers obsolete. Speaking to a room of startup founders, the 29-year-old executive argued that AI systems would inevitably outrun human capabilities and hollow out the economy, contrasting the optimistic public narratives typically promoted by tech companies with private assumptions about labor displacement. Following the public emergence of the recording through a media report, Wang issued an apology for his choice of words, stating his comments had been taken out of context.",
+ "simple_summary": "An executive at Meta was recorded on a private tape using mean words about people and saying that computers will eventually replace all human workers. After the tape was shared publicly, the executive said he was sorry for what he said.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Some outlets emphasize the internal contradiction between Meta's public sunny narratives and private pessimism, while others focus primarily on the personal apology and offensive terminology."
+  }
+ ],
+ "scale": 2.0,
+ "permanence": 2.0,
+ "composite": 2.0,
  "pre_score": 5.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "AI & Technology"
  ],
  "source_count": 9,
  "outlet_count": 9,
@@ -27,11 +32,13 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
-  "BBC World",
+  "BBC Technology",
   "Mother Jones",
   "NYT Science",
   "SiliconANGLE",
@@ -43,16 +50,16 @@
  ],
  "links": [
   {
-   "source": "Mother Jones",
-   "url": "https://www.motherjones.com/politics/2026/12/alexandr-wang-ai-meta-private-loser",
-   "title": "Only Losers Talk Like This",
+   "source": "BBC Technology",
+   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
    "tier": 2,
    "kind": "news"
   },
   {
-   "source": "BBC World",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "source": "Mother Jones",
+   "url": "https://www.motherjones.com/politics/2026/12/alexandr-wang-ai-meta-private-loser",
+   "title": "Only Losers Talk Like This",
    "tier": 2,
    "kind": "news"
   },
@@ -111,9 +118,9 @@
  "score_history": [
   {
    "at": "2026-12-29T20:42:51+00:00",
-   "scale": 5.0,
-   "permanence": 5.0,
-   "composite": 5.0
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0
   }
  ],
  "event_date": "2026-12-29T20:42:51+00:00"

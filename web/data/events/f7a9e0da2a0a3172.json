@@ -1,21 +1,21 @@
 {
  "id": "f7a9e0da2a0a3172",
- "headline": "United States Imposes Tariffs on Refined Copper Imports",
- "consensus_summary": "U.S. President Donald Trump has announced a 15 percent tariff on refined copper imports, taking effect on January 1, with the duty scheduled to increase to 30 percent in 2028. The policy is intended to decrease reliance on foreign refining and encourage domestic industrial capacity. Following the announcement, global copper prices experienced a sharp upward movement.",
- "summary_long": "U.S. President Donald Trump has announced a 15 percent tariff on refined copper imports, scheduled to take effect on January 1, with the levy set to double to 30 percent in 2028. The policy is designed to reduce American dependence on overseas supply chains and stimulate the domestic copper refining industry. The unexpected late-year announcement triggered a significant surge in global copper futures as markets reacted to the impending trade restrictions. Trump has consistently utilized tariffs as a central instrument of his economic and foreign policy, despite concerns from economists regarding potential inflationary pressures and previous legal challenges.",
- "simple_summary": "The United States is placing a 15 percent tax on refined copper brought in from other countries starting next year. This tax will go up to 30 percent in 2028. The rule is meant to make more copper products inside the United States instead of buying them from abroad.",
+ "headline": "U.S. Imposes Tariffs on Refined Copper Imports",
+ "consensus_summary": "United States President Donald Trump has announced a 15 percent tariff on imported refined copper taking effect on January 1, with the duty scheduled to increase to 30 percent in 2028. The administration stated the policy is intended to decrease reliance on foreign copper refiners and encourage domestic production. The announcement caused a significant jump in global copper futures and spot prices as markets reacted to the impending trade barriers.",
+ "summary_long": "United States President Donald Trump has announced a 15 percent tariff on imported refined copper taking effect on January 1, with the duty scheduled to increase to 30 percent in 2028. The administration stated the policy is intended to decrease reliance on foreign copper refiners and encourage domestic production. The announcement caused a significant jump in global copper futures and spot prices as markets reacted to the impending trade barriers. This measure represents a continuation of the administration's broader protectionist trade strategy, which has frequently utilized broad import duties despite concerns over potential inflationary pressures and previous legal challenges. While global metal prices surged in response to the surprise announcement, regional impacts are expected to vary, with some exporting nations experiencing minimal direct effects due to existing trade patterns.",
+ "simple_summary": "The United States government is putting a tax on copper brought in from other countries. This tax starts at 15 percent and will go up to 30 percent later. The goal is to make more copper inside the United States, but it caused the price of copper to go up around the world.",
  "sources_differ": [
   {
    "type": "forecast",
-   "text": "Some outlets emphasize potential inflationary concerns, while others highlight limited impacts on specific regional exporters like India."
+   "text": "Some regional analysts project minimal export impact for specific countries while global futures markets react immediately to supply cost increases."
   }
  ],
- "scale": 5.0,
- "permanence": 5.0,
- "composite": 5.0,
+ "scale": 6.5,
+ "permanence": 6.5,
+ "composite": 6.5,
  "pre_score": 5.2,
  "score_flags": [
-  "median_of_2_judgments"
+  "plateau_reranked"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -23,13 +23,13 @@
   "Macroeconomics",
   "Policy & Law"
  ],
- "source_count": 10,
- "outlet_count": 10,
+ "source_count": 6,
+ "outlet_count": 6,
  "lineage_count": 6,
  "news_source_count": 6,
  "news_lineage_count": 6,
  "analysis_sources": [],
- "item_count": 9,
+ "item_count": 6,
  "languages": [
   "en"
  ],
@@ -43,13 +43,9 @@
  "single_source": false,
  "early_developing": false,
  "sources": [
-  "ABC Color",
   "CNBC Top News",
   "DataCenterDynamics",
   "FT Global Economy",
-  "Gesti\u00f3n",
-  "Infobae",
-  "La Tercera",
   "The Hill",
   "The Hindu (International)",
   "The Japan Times"
@@ -84,27 +80,6 @@
    "kind": "news"
   },
   {
-   "source": "La Tercera",
-   "url": "https://www.latercera.com/pulso/noticia/mas-adelanta-posibles-negociaciones-con-estados-unidos-por-arancel-de-15-al-cobre-refinado-y-hace-llamado-a-la-calma",
-   "title": "Mas adelanta posibles negociaciones con EE.UU. por arancel de 15% al cobre refinado y hace \u201cun llamado a la calma\u201d",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "Gesti\u00f3n",
-   "url": "https://gestion.pe/mundo/internacional/chile-defiende-reglas-claras-en-comercio-tras-el-arancel-al-cobre-anunciado-por-eeuu-noticia",
-   "title": "Chile defiende \u201creglas claras\u201d en comercio tras arancel al cobre anunciado por EE.UU.",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
-   "source": "ABC Color",
-   "url": "https://www.abc.com.py/internacionales/2027/01/01/chile-anuncia-probable-negociacion-tras-arancel-al-cobre-impuesto-por-eeuu",
-   "title": "Chile anuncia \"probable\" negociaci\u00f3n tras arancel al cobre impuesto por EE.UU.",
-   "tier": 2,
-   "kind": "news"
-  },
-  {
    "source": "The Hill",
    "url": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs",
    "title": "Trump levels 15 percent tariffs on refined copper imports",
@@ -127,10 +102,13 @@
    "scale": 5.0,
    "permanence": 5.0,
    "composite": 5.0
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 6.5,
+   "permanence": 6.5,
+   "composite": 6.5
   }
  ],
- "event_date": "2026-12-31T10:13:00+00:00",
- "merged_event_ids": [
-  "b180d882de8ed130"
- ]
+ "event_date": "2026-12-31T10:13:00+00:00"
 }

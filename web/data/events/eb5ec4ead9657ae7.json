@@ -1,19 +1,22 @@
 {
  "id": "eb5ec4ead9657ae7",
- "headline": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
- "consensus_summary": "NHTSA has expanded its investigation into Tesla\u2019s electronic door handles from 174,290 cars to an estimated 3.7 million.",
- "summary_long": "NHTSA has expanded its investigation into Tesla\u2019s electronic door handles from 174,290 cars to an estimated 3.7 million. That\u2019s nearly every Tesla on US roads. The agency has 34 complaints about handles that stopped working, and 29 of them say someone got trapped.",
- "simple_summary": "NHTSA has expanded its investigation into Tesla\u2019s electronic door handles from 174,290 cars to an estimated 3.7 million.",
+ "headline": "US Safety Regulator Expands Tesla Door Handle Investigation to Nearly All Domestic Vehicles",
+ "consensus_summary": "The U.S. National Highway Safety Administration has upgraded its preliminary evaluation of Tesla door handles to an engineering analysis covering an estimated 3.7 million vehicles across five model lines. The investigation focuses on electronic exterior door handles that lack accessible mechanical overrides when the low-voltage battery loses power, which federal regulators note can potentially trap occupants inside or outside the vehicle.",
+ "summary_long": "The U.S. National Highway Safety Administration has upgraded its safety investigation into Tesla electronic door handles from a preliminary evaluation to an engineering analysis, expanding the scope to approximately 3.7 million vehicles manufactured between 2013 and 2026. The probe encompasses the Model S, Model X, Model 3, Model Y, and Cybertruck models, which share a design utilizing electronic exterior door handles without external mechanical overrides. When the vehicle's low-voltage battery fails, these handles can become entirely inoperable from the outside unless auxiliary power is supplied, raising entrapment concerns for occupants, particularly children in rear seats. While the current inquiry lists 34 consumer complaints resulting in one reported injury and no crashes or fires, the formal engineering analysis represents the procedural stage that frequently precedes a government-mandated vehicle recall.",
+ "simple_summary": "U.S. safety regulators are investigating Tesla car doors because the electronic handles can stop working if the battery dies. This can trap people inside or outside the car. The government has expanded the check to include almost every Tesla in the United States.",
  "sources_differ": null,
- "scale": 4.0,
+ "scale": 5.0,
  "permanence": 4.0,
- "composite": 4.0,
+ "composite": 4.5,
  "pre_score": 4.2,
- "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "score_flags": [
+  "plateau_reranked"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Science & Medicine"
+  "Policy & Law",
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -63,9 +66,15 @@
  "score_history": [
   {
    "at": "2026-12-29T14:14:55+00:00",
-   "scale": 4.0,
+   "scale": 5.0,
    "permanence": 4.0,
-   "composite": 4.0
+   "composite": 4.5
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5
   }
  ],
  "event_date": "2026-12-29T14:14:55+00:00"

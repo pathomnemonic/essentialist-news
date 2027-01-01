@@ -1,20 +1,22 @@
 {
  "id": "b19b6dcee5f02248",
- "headline": "Singapore files criminal charges against Megaspeed in Nvidia chip smuggling probe",
- "consensus_summary": "Singaporean authorities have formally charged the technology firm Megaspeed with two counts related to the illicit movement of criminal proceeds, marking the first time a nation has brought criminal charges against the company. The charges stem from an investigation into the alleged diversion of hundreds of millions of dollars worth of Nvidia AI chips to China, in violation of international export controls. Megaspeed, which was previously a major purchaser of Nvidia hardware in Southeast Asia, is currently under scrutiny by both Singaporean and U.S. officials for its role in a complex, transnational network accused of bypassing technology sanctions.",
- "summary_long": "Singaporean prosecutors have initiated criminal proceedings against Megaspeed, a technology firm at the center of a high-profile investigation into the illegal diversion of advanced Nvidia artificial intelligence chips. The charges, filed under anti-corruption and financial crime laws, allege that Megaspeed conspired with other entities to transfer servers containing restricted chips worth approximately $162 million. This legal action follows months of scrutiny regarding the company's supply chain practices and its alleged role as a conduit for shipping American technology to China. The case has gained additional international attention due to reports of a personal relationship between Nvidia CEO Jensen Huang and a former Megaspeed executive, who is suspected by U.S. officials of espionage. While Nvidia has maintained that it has found no evidence of Megaspeed's involvement in smuggling, U.S. investigators have publicly contested this assessment. The Singaporean police confirmed that this is part of a broader, ongoing investigation involving multiple companies and individuals across several jurisdictions.",
- "simple_summary": "Singapore has charged a company called Megaspeed with crimes related to the illegal shipping of powerful computer chips to China. These chips are used for artificial intelligence and are restricted by the U.S. government to prevent them from reaching certain countries. This is the first time a country has officially charged the company, which is also being investigated by the United States.",
+ "headline": "Singapore charges Megaspeed in criminal probe over diverted Nvidia chips",
+ "consensus_summary": "Singaporean prosecutors have filed criminal charges against the technology firm Megaspeed for allegedly conspiring to transfer criminal proceeds involving hundreds of advanced Nvidia AI chips destined for unauthorized markets. The action makes Singapore the first jurisdiction to formally charge the company, which has been under scrutiny regarding US export control violations.",
+ "summary_long": "Singaporean authorities have initiated criminal proceedings against technology firm Megaspeed, issuing charges under local anti-corruption and criminal proceeds laws. The case centers on an alleged 2024 conspiracy involving the transfer of hundreds of server units containing advanced Nvidia artificial intelligence hardware to another local entity, amid broader international investigations into the circumvention of US export restrictions. Megaspeed became a focal point of global attention following disclosures regarding its former executive and connections to semiconductor supply chains. The firm's legal representatives have been granted an adjournment to review the charges, while proceedings continue against multiple entities and individuals linked to the transnational chip diversion network.",
+ "simple_summary": "Singapore has charged a technology company with crimes related to moving computer chips illegally. The company is accused of helping send advanced American computer parts to China against the rules. This is the first time a country has officially charged the firm in this investigation.",
  "sources_differ": [
   {
-   "type": "fact",
-   "text": "Outlets differ on whether the charges are specifically for 'chip smuggling' or for the 'movement of criminal proceeds' related to the transfer of servers containing those chips."
+   "type": "framing",
+   "text": "Some outlets emphasize the personal scandal surrounding Nvidia's chief executive, while others focus strictly on the legal mechanics of the chip smuggling charges in Singapore."
   }
  ],
- "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
+ "scale": 4.5,
+ "permanence": 5.0,
+ "composite": 4.8,
  "pre_score": 4.6,
- "score_flags": [],
+ "score_flags": [
+  "plateau_reranked"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -35,9 +37,7 @@
  "regions": [
   "Asia"
  ],
- "subtopics": [
-  "Chips"
- ],
+ "subtopics": [],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -80,9 +80,15 @@
  "score_history": [
   {
    "at": "2026-12-28T03:37:58+00:00",
-   "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "scale": 5.0,
+   "permanence": 5.0,
+   "composite": 5.0
+  },
+  {
+   "at": "2027-01-01T22:47:39.582163+00:00",
+   "scale": 4.5,
+   "permanence": 5.0,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-28T03:37:58+00:00"
