@@ -1,19 +1,25 @@
 {
  "id": "c08822472ce75d68",
- "headline": "SpaceX says it throttled Ukraine\u2019s drone forces",
- "consensus_summary": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
- "summary_long": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
- "simple_summary": "Elon Musk's company insisted it found \u201cextensive\u201d unauthorized drone use by Kyiv.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 4.0,
- "composite": 4.0,
+ "headline": "SpaceX Acknowledges Restricting Starlink Access for Ukrainian Military Drones",
+ "consensus_summary": "SpaceX has confirmed that it throttled its Starlink satellite internet service in Ukraine to prevent military personnel from using the network for drone operations. The company stated that Ukrainian forces engaged in unauthorized integration of the commercial satellite service into unmanned combat systems, violating terms intended to limit the system to humanitarian and defensive communications. The restrictions, which were introduced roughly two months before the company's public acknowledgement, curbed connectivity previously used to pilot drones and coordinate strikes against Russian forces.",
+ "summary_long": "SpaceX publicly acknowledged that it imposed restrictions on its Starlink satellite internet network in Ukraine to curb its use in guiding military drones. Company leadership stated that while the satellite network was intended for civil defense, communications, and humanitarian support, Ukrainian forces had deployed it for extensive, offensive drone operations that breached Starlink's terms of service. The confirmation provides an official explanation for connectivity disruptions that Ukrainian troops reported experiencing along the front lines in late 2022 and early 2023. While SpaceX maintains that its commercial service must not be weaponized without regulatory and contractual authorization, the decision highlights the tactical vulnerabilities created when sovereign militaries rely heavily on private commercial infrastructure during an active war.",
+ "simple_summary": "SpaceX slowed down its Starlink satellite internet in Ukraine to stop soldiers from using it to fly attack drones. The company said its service was meant for regular communication and civil defense, not for steering weapons. This restriction made it harder for Ukraine's military to operate drones on the battlefield.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Axios centered its reporting on how the throttling disrupted Ukrainian defenses, whereas Politico and the BBC focused more on SpaceX's stated rationale regarding terms-of-service violations."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 4.5,
+ "composite": 4.8,
  "pre_score": 4.0,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "Geopolitics",
+  "AI & Technology"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -65,9 +71,9 @@
  "score_history": [
   {
    "at": "2026-12-23T20:10:34+00:00",
-   "scale": 4.0,
-   "permanence": 4.0,
-   "composite": 4.0
+   "scale": 5.0,
+   "permanence": 4.5,
+   "composite": 4.8
   }
  ],
  "event_date": "2026-12-23T20:10:34+00:00"

@@ -1,0 +1,2643 @@
+{
+ "id": "97be388a73b4286f",
+ "headline": "Kubernetes v1.38 Reduces API Server Memory Allocations to Scale Write Throughput",
+ "consensus_summary": "Kubernetes version 1.38 introduces major performance optimizations across SIG API Machinery and SIG Scalability, cutting per-request memory allocations by up to 40% for updates and 73% for watches. By addressing Go garbage collection bottlenecks caused by large object status propagation, the release increases the healthy write ceiling for Pod objects from 1,800 to 4,800 queries per second while reducing API server CPU usage.",
+ "summary_long": "Kubernetes version 1.38 addresses a critical performance bottleneck in large-scale cluster management by systematically cutting memory allocations across the request pipeline. Historically, whenever large Kubernetes clusters experienced slowdowns, etcd was blamed. However, optimizations over the years shifted the primary bottleneck to the kube-apiserver, where updating or patching objects required decoding, converting, merging, and encoding entire object payloads. In production environments where Pod manifests contain extensive metadata, sidecars, and status tracking, these operations allocated up to 150 times more bytes than the original object size, pushing the Go garbage collector against a contention ceiling and limiting control plane throughput. Version 1.38 implements zero-copy struct conversions, string interning for managed fields, optimized declarative validation, and improved watch list streaming. These changes reduce update and patch allocations by 40% and watch allocations by 73%, lifting the healthy write ceiling for Pod objects to 4,800 queries per second and enabling 5,000-node scale tests to support triple the previous volume of total Pod resources without changing underlying etcd infrastructure.",
+ "simple_summary": "Kubernetes is software used to manage large groups of computer servers. In this new update, engineers fixed a problem where the system wasted a lot of computer memory every time a small change was made. This update lets massive computer networks run much faster and handle more work without slowing down.",
+ "sources_differ": null,
+ "scale": 2.0,
+ "permanence": 5.0,
+ "composite": 3.5,
+ "pre_score": 7.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 84,
+ "outlet_count": 84,
+ "lineage_count": 356,
+ "news_source_count": 83,
+ "news_lineage_count": 347,
+ "analysis_sources": [
+  "IEEE Spectrum",
+  "La Jornada",
+  "Xataka",
+  "elDiario.es"
+ ],
+ "item_count": 357,
+ "languages": [
+  "de",
+  "en",
+  "es",
+  "hu",
+  "nl",
+  "pt",
+  "ro",
+  "sv"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "20minutos",
+  "ABC News Australia",
+  "Al Jazeera",
+  "Anadolu Agency",
+  "Andina",
+  "Antara News",
+  "Atlantic Council",
+  "Axios",
+  "BBC Brasil",
+  "BBC Latin America",
+  "BBC Mundo",
+  "BBC Science",
+  "BBC UK",
+  "BBC US & Canada",
+  "BBC World",
+  "CBC Top Stories",
+  "Computerworld",
+  "Cyprus Mail",
+  "Der Standard",
+  "Deutsche Welle",
+  "Deutsche Welle (Espa\u00f1ol)",
+  "Deutsche Welle (Portugu\u00eas)",
+  "Die Welt",
+  "Die Zeit",
+  "Digi24",
+  "El Comercio (Ecuador)",
+  "El Comercio (Per\u00fa)",
+  "El Heraldo",
+  "El Mundo",
+  "El Nuevo D\u00eda",
+  "El Pa\u00eds",
+  "El Pa\u00eds (English)",
+  "El Tiempo",
+  "El Universal",
+  "Euronews",
+  "Foreign Affairs",
+  "Foreign Policy",
+  "France 24",
+  "Gesti\u00f3n",
+  "HVG",
+  "Hindustan Times",
+  "IEEE Spectrum",
+  "InfoWorld",
+  "Infobae",
+  "InsideEVs",
+  "Kubernetes Blog",
+  "La Jornada",
+  "La Naci\u00f3n",
+  "La Tercera",
+  "La Vanguardia",
+  "Middle East Monitor",
+  "Mongabay (Espa\u00f1ol)",
+  "NOS",
+  "NRC",
+  "NU.nl",
+  "NYT World",
+  "ORF",
+  "Observador",
+  "Politico Defense",
+  "RT\u00c9 News",
+  "Rigzone",
+  "Roll Call",
+  "SVT Nyheter",
+  "Semana",
+  "South China Morning Post",
+  "Stack Overflow Blog",
+  "Stuff",
+  "Taipei Times",
+  "The Express Tribune",
+  "The Guardian Environment",
+  "The Guardian UK News",
+  "The Guardian US Politics",
+  "The Guardian World",
+  "The Indian Express",
+  "The Japan Times",
+  "The Kathmandu Post",
+  "The New Yorker (News)",
+  "Washington Post World",
+  "Wired",
+  "Xataka",
+  "Yonhap News",
+  "elDiario.es",
+  "tagesschau",
+  "\u00c1mbito"
+ ],
+ "links": [
+  {
+   "source": "SVT Nyheter",
+   "url": "https://www.svt.se/nyheter/utrikes/kubas-pastadda-dronarhot-sagas-kunde-ha-kopts-pa-ebay",
+   "title": "Kubas p\u00e5st\u00e5dda dr\u00f6narhot s\u00e5gas: \u201dKunde ha k\u00f6pts p\u00e5 Ebay\u201d",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Kubernetes Blog",
+   "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput",
+   "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Yonhap News",
+   "url": "https://en.yna.co.kr/view/AEN20261230008400320",
+   "title": "Samsung SDI to take full ownership of U.S. battery JV with Stellantis",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646072",
+   "title": "Jongetje na dagen gered uit sneeuw na lawine in Indiaas dorp Kashmir",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646068",
+   "title": "Dode na ongeval op A15, politie houdt vijf mensen aan",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646070",
+   "title": "Ook maatregelen Rabobank om cyberdreiging, tijdelijk geen spaarrekening openen of aanpassen",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646080",
+   "title": "Hack bij sollicitatieplatform treft ook politie: onderzoek gestart",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646109",
+   "title": "Louie P\u00e9rez (73) van Los Lobos overleden, bekend van hit La Bamba",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646079",
+   "title": "Dodelijkste aanvallen op Gaza sinds aantreden Eisenkot",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646075",
+   "title": "Geen nieuwjaarsduik, maar naar een clubfeest: 'Knallend het nieuwe jaar in'",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646099",
+   "title": "Istanbul begint het jaar met massale mars voor Gaza",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646127",
+   "title": "Jaar na exit Maduro: oliedeals met VS, minder repressie, maar geen verkiezingen",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646110",
+   "title": "Schade aan vernielde dorpsdino Boxtel ruim 30.000 euro: 'Dit is zo verdrietig'",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646085",
+   "title": "'Jaarwisseling met twee gezichten': minder incidenten, meer arrestaties",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646101",
+   "title": "Van Weel: bocht ingezet naar nieuwe, veiligere manier van Nieuwjaar vieren",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646111",
+   "title": "550.000 Franse huishoudens zonder stroom door storm Eric, vele bomen op spoor",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646115",
+   "title": "Eerste sneeuw van het jaar gevallen, al blijft het niet lang wit",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646124",
+   "title": "Kleurenfoto's teruggevonden van Opstand Warschau in 1944",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646071",
+   "title": "Man (40) uit Oldenzaal kwam om door mortierbom, stak hem zelf af",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646120",
+   "title": "Twee kinderen in Utrecht zwaargewond door vuurwerk",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NOS",
+   "url": "https://nos.nl/l/2646104",
+   "title": "Autoverkoop eindigt 2026 met eindsprint, elektrische auto populair",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Antara News",
+   "url": "https://en.antaranews.com/news/452359/indonesia-romania-trade-surges-152-percent-to-us6473-million-in-2026",
+   "title": "Indonesia-Romania trade surges 152 percent to US$647.3 million in 2026",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "ORF",
+   "url": "https://orf.at/stories/3452572",
+   "title": "Sturm in Frankreich: 400.000 Haushalte ohne Strom",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "tagesschau",
+   "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+   "title": "Sturmtief: Stromausf\u00e4lle in Frankreich - Unwetterwarnungen f\u00fcr Deutschland",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Andina",
+   "url": "https://andina.pe/agencia/noticia-seguridad-ciudadana-acciones-del-gobierno-y-desafios-para-2027-1104947.aspx",
+   "title": "Seguridad ciudadana: acciones del Gobierno y desaf\u00edos para el 2027",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "RT\u00c9 News",
+   "url": "https://www.rte.ie/news/world/2026/1231/1604415-avalanche-village-buried-kashmir",
+   "title": "At least 28 dead and 60 missing in Kashmir avalanche",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Anadolu Agency",
+   "url": "https://www.aa.com.tr/en/world/multiple-avalanches-kill-72-in-northern-kashmir-10-remain-missing/4178100",
+   "title": "Multiple avalanches kill 72 in northern Kashmir, 10 remain missing",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "RT\u00c9 News",
+   "url": "https://www.rte.ie/news/world/2027/0101/1604478-kashmir-avalanche-toll",
+   "title": "Death toll from avalanches in Kashmir rises to 72",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "NU.nl",
+   "url": "https://www.nu.nl/buitenland/6421558/jongen-overleeft-dagen-onder-sneeuw-na-zware-lawine-in-india.html",
+   "title": "Jongen overleeft dagen onder sneeuw na zware lawine in India",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NU.nl",
+   "url": "https://www.nu.nl/midden-oostenconflict/6421528/nieuwe-jaar-in-gaza-begint-met-doden-door-israelische-aanvallen.html",
+   "title": "Nieuwe jaar in Gaza begint met doden door Isra\u00eblische aanvallen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NRC",
+   "url": "https://www.nrc.nl/nieuws/2027/01/01/midden-oosten-a4944962",
+   "title": "Isra\u00eblische aanvallen op Gaza doden 18 Palestijnen, hoogste dodental op \u00e9\u00e9n dag sinds aantreden Eisenkot",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NU.nl",
+   "url": "https://www.nu.nl/binnenland/6421568/eerste-sneeuw-blijft-liggen-in-zuiden-rijkswaterstaat-waarschuwt-voor-gladheid.html",
+   "title": "Eerste sneeuw blijft liggen in zuiden, Rijkswaterstaat waarschuwt voor gladheid",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NRC",
+   "url": "https://www.nrc.nl/nieuws/2026/12/31/met-een-knal-het-jaar-uitzwaaien-het-geeft-een-enorme-kick-a4944978",
+   "title": "Met een knal het jaar uitzwaaien: \u2018Het geeft een enorme kick\u2019",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NRC",
+   "url": "https://www.nrc.nl/nieuws/2027/01/01/herhaling-wat-kan-het-minderheidskabinet-leren-van-scandinavie-a4945017",
+   "title": "Herhaling: Wat kan het minderheidskabinet leren van Scandinavi\u00eb?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NRC",
+   "url": "https://www.nrc.nl/nieuws/2027/01/01/wat-is-er-over-na-de-gouden-jaren-van-de-tv-serie-a4945016",
+   "title": "Wat is er over na de gouden jaren van de tv-serie?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Zeit",
+   "url": "https://www.zeit.de/news/2027-01/01/sturm-in-frankreich-400-000-haushalte-ohne-strom",
+   "title": "Wetter: Sturm in Frankreich: 550.000 Haushalte ohne Strom",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Der Standard",
+   "url": "https://www.derstandard.at/story/3000000356559/sturm-eric-in-frankreich-400000-haushalte-ohne-strom",
+   "title": "Sturm \"Eric\" in Frankreich: 400.000 Haushalte ohne Strom",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Welt",
+   "url": "https://www.welt.de/wirtschaft/article6b37ef9b5a25007e0a374358/tief-lotta-400-000-haushalte-in-frankreich-nach-sturm-ohne-strom-orkanartige-boeen-erreichen-deutschland.html",
+   "title": "400.000 Haushalte in Frankreich nach Sturm ohne Strom \u2013 \u201eorkanartige B\u00f6en\u201c erreichen Deutschland",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+   "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+   "tier": 2,
+   "kind": "analysis"
+  },
+  {
+   "source": "BBC Brasil",
+   "url": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+   "title": "Com Camilo e Fonteles, mas sem Haddad e Marina: como escolhas de Lula para minist\u00e9rios posicionam pe\u00e7as para sua sucess\u00e3o",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-marcheaza-20-de-ani-de-la-aderarea-romaniei-la-uniunea-europeana-avem-inca-multe-de-facut-acasa-4101433",
+   "title": "Ilie Bolojan marcheaz\u0103 20 de ani de la aderarea Rom\u00e2niei la Uniunea European\u0103: \u201eAvem \u00eenc\u0103 multe de f\u0103cut acas\u0103\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/ce-a-castigat-romania-in-20-de-ani-de-ue-si-ce-mai-are-de-recuperat-4101845",
+   "title": "Ce a c\u00e2\u015ftigat Rom\u00e2nia \u00een 20 de ani de UE \u015fi ce mai are de recuperat",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/economie/agricultura/romania-la-20-de-ani-de-la-aderarea-la-ue-ce-s-a-schimbat-in-agricultura-dupa-investitii-de-aproape-45-de-miliarde-de-euro-4101973",
+   "title": "Rom\u00e2nia, la 20 de ani de la aderarea la UE. Ce s-a schimbat \u00een agricultur\u0103 dup\u0103 investi\u021bii de aproape 45 de miliarde de euro",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/actualitate/romania-la-20-de-ani-in-ue-ce-am-castigat-cu-adevarat-din-cele-80-de-miliarde-de-euro-si-ce-mai-avem-de-facut-4101949",
+   "title": "Rom\u00e2nia la 20 de ani \u00een UE: Ce-am c\u00e2\u0219tigat cu adev\u0103rat din cele 80 de miliarde de euro \u0219i ce mai avem de f\u0103cut",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/actualitate/cum-au-schimbat-fondurile-europene-harta-infrastructurii-in-romania-si-ce-lipseste-inca-dupa-20-de-ani-in-ue-4102401",
+   "title": "Cum au schimbat fondurile europene harta infrastructurii \u00een Rom\u00e2nia \u0219i ce lipse\u0219te \u00eenc\u0103, dup\u0103 20 de ani \u00een UE",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/externe/ue/20-de-ani-in-ue-transformarile-spectaculoase-si-dezamagirile-care-marcheaza-romania-si-bulgaria-politico-4102297",
+   "title": "20 de ani \u00een UE: transform\u0103rile spectaculoase \u0219i dezam\u0103girile care marcheaz\u0103 Rom\u00e2nia \u0219i Bulgaria (POLITICO)",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/actualitate/politica/tariceanu-despre-momentul-in-care-romania-risca-sa-intre-in-sfera-de-influenta-a-rusiei-dezvaluiri-la-20-de-ani-de-la-aderarea-la-ue-4102237",
+   "title": "T\u0103riceanu, despre momentul \u00een care Rom\u00e2nia risca s\u0103 intre \u00een sfera de influen\u021b\u0103 a Rusiei. Dezv\u0103luiri la 20 de ani de la aderarea la UE",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/actualitate/politica/tariceanu-cere-un-nou-proiect-de-tara-ce-rol-ii-atribuie-lui-nicusor-dan-nu-putem-merge-dupa-cum-bate-vantul-4102647",
+   "title": "T\u0103riceanu cere un nou proiect de \u021bar\u0103. Ce rol \u00eei atribuie lui Nicu\u0219or Dan: \u201eNu putem merge dup\u0103 cum bate v\u00e2ntul\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/externe/ue/nicusor-dan-e-momentul-sa-nu-ne-limitam-la-preluarea-deciziilor-europene-ci-sa-participam-activ-la-definirea-lor-4101443",
+   "title": "Nicu\u0219or Dan: E momentul s\u0103 nu ne limit\u0103m la preluarea deciziilor europene, ci s\u0103 particip\u0103m activ la definirea lor",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/actualitate/romania-implineste-20-de-ani-in-ue-mesajele-liderilor-politici-nicusor-dan-este-momentul-sa-facem-un-pas-mai-departe-4102071",
+   "title": "Rom\u00e2nia \u00eempline\u0219te 20 de ani \u00een UE. Mesajele liderilor politici. Nicu\u0219or Dan: \u201eEste momentul s\u0103 facem un pas mai departe\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Digi24",
+   "url": "https://www.digi24.ro/stiri/actualitate/politica/interviu-cu-omul-care-a-negociat-intrarea-romaniei-in-ue-exista-impresia-ca-noi-suntem-yes-man-si-avem-capul-plecat-e-complet-fals-4102225",
+   "title": "Interviu cu omul care a negociat intrarea Rom\u00e2niei \u00een UE: Exist\u0103 impresia c\u0103 noi suntem \u201eyes man\u201d \u0219i avem capul plecat. E complet fals",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds (English)",
+   "url": "https://english.elpais.com/eps/2026-12-31/federico-garcia-lorcas-stellar-year.html",
+   "title": "Federico Garc\u00eda Lorca\u2019s stellar year",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/31/civil-rights-cold-cases-shutdown-trump",
+   "title": "Trump signs law extending search for answers in hundreds of civil rights cold cases",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/politica/adorni-pidio-autorizacion-judicial-vender-un-departamento-y-cancelar-una-hipoteca-el-juez-analizara-el-planteo-el-lunes-n6361585",
+   "title": "Manuel Adorni pidi\u00f3 autorizaci\u00f3n judicial para vender un departamento y cancelar una hipoteca: el juez analizar\u00e1 el planteo desde el lunes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/mundo/019n1mun?partner=rss",
+   "title": "La franja de Gaza cierra el a\u00f1o con ocupaci\u00f3n israel\u00ed en aumento",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/vida/20261231/11719733/ia-desatada-cambios-sociales-espana.html",
+   "title": "Entre la IA desatada y los cambios sociales en Espa\u00f1a",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/recuento-del-2026-a-traves-de-los-protagonistas-en-desde-la-redaccion-de-la-tercera",
+   "title": "Recuento del 2026 a trav\u00e9s de los protagonistas en \u2018Desde la Redacci\u00f3n\u2019 de La Tercera",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/cuba/2027/01/01/trump-o-bukele-tomen-el-control-el-relato-de-una-madre-cubana-entre-la-esperanza-politica-y-el-miedo-a-un-conflicto",
+   "title": "\u201cTrump o Bukele, tomen el control\u201d : El relato de una madre cubana entre la esperanza pol\u00edtica y el miedo a un conflicto",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/finanzas/bitcoin-busca-recuperar-los-us50000-la-ultima-jornada-un-ano-el-olvido-n6361545",
+   "title": "Bitcoin busca recuperar los u$s50.000 en la \u00faltima jornada de un a\u00f1o para el olvido",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/espana/2027-01-01/el-sector-del-trafico-entra-en-punto-muerto-tras-el-ciberataque-a-la-dgt.html",
+   "title": "El sector del tr\u00e1fico entra en punto muerto tras el ciberataque a la DGT",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/colombia/2026/12/31/los-23-fallos-de-la-corte-suprema-que-marcaron-el-ano-en-pensiones-y-trabajo",
+   "title": "Los 23 fallos de la Corte Suprema que marcaron el 2026 en pensiones y trabajo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/un-ano-perdido-carmona-pc-carga-contra-gobierno-de-kast-y-llama-a-la-unidad-opositora",
+   "title": "\u201cUn a\u00f1o perdido\u201d: Carmona (PC) carga contra gobierno de Kast y llama a la unidad opositora",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/us/2027-01-01/ubicuo-en-las-redes-y-una-sorprendente-sintonia-con-trump-el-ano-en-el-que-zohran-mamdani-revoluciono-nueva-york.html",
+   "title": "Zohran Mamdani, el alcalde que revolucion\u00f3 Nueva York, arras\u00f3 en las redes y sorprendi\u00f3 por su buena relaci\u00f3n con Trump",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2026/12/30/el-gobierno-de-cuba-asegura-que-en-estos-momentos-no-hay-una-negociacion-con-ee-uu",
+   "title": "El Gobierno de Cuba asegura que en estos momentos no hay una negociaci\u00f3n con EE. UU.",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/america/2027-01-01/2026-el-ano-perro-que-vivimos-en-venezuela.html",
+   "title": "2026: el a\u00f1o \u201cperro\u201d que vivimos en Venezuela",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/autos/los-ganadores-un-mercado-caida-las-marcas-que-desafiaron-la-crisis-y-cambiaron-el-mapa-automotor-n6361334",
+   "title": "Los ganadores de un mercado en ca\u00edda: las marcas que desafiaron la crisis y cambiaron el mapa automotor",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/economia/campo/retenciones-segun-la-rural-la-baja-del-impuesto-permitira-a-los-productores-recuperar-us380-millones-nid31122026",
+   "title": "US$380 millones: la Rural calcul\u00f3 el dinero que en 2027 recuperar\u00e1n los productores por la baja de retenciones que empieza hoy",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/estados/022n4est?partner=rss",
+   "title": "Recuperan cuerpo de alpinista que cay\u00f3 en el Pico de Orizaba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/vida/20261231/11719685/arranca-xacobeo-2027-xunta-espera-atraer-galicia-millon-caminantes.html",
+   "title": "Arranca el Xacobeo 2027 en el que la Xunta espera atraer a Galicia a un mill\u00f3n de caminantes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/participacion/las-fotos-de-los-lectores/20261231/11719369/salida-luna-torre-collserola.html",
+   "title": "Salida de la luna en la Torre de Collserola",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/estados/022n2est?partner=rss",
+   "title": "Desalojan a mil personas por fuga de gas en Veracruz",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/espectaculos/agustin-el-hijo-de-maru-botana-que-gana-protagonismo-en-redes-y-acompana-a-la-pastelera-en-la-nid30122026",
+   "title": "Agust\u00edn, el hijo de Maru Botana que gana protagonismo en redes y acompa\u00f1a a la pastelera en la temporada de Punta del Este",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/sociedad/2027/01/01/hay-que-hacer-mucho-por-la-educacion-en-este-2027-shakira-en-su-emotivo-mensaje-de-ano-nuevo",
+   "title": "\u201cHay que hacer mucho por la educaci\u00f3n en este 2027\u201d: Shakira en su emotivo mensaje de A\u00f1o Nuevo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/smoda/placeres/2027-01-01/manuela-calle-nominada-al-goya-por-el-retrato-del-patronato-de-proteccion-a-la-mujer-lo-que-contamos-en-la-pelicula-se-queda-corto.html",
+   "title": "Manuela Calle, nominada al Goya por el retrato del Patronato de Protecci\u00f3n a la Mujer: \u201cLo que contamos en la pel\u00edcula se queda corto\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/mundo/017n1mun?partner=rss",
+   "title": "Presidente espa\u00f1ol, Pedro S\u00e1nchez, reaparece tras su derrota electoral",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/magazine/lifestyle/20261231/11715276/dos-formas-crear-manera-entender-color-vino-moda.html",
+   "title": "Dos formas de crear, una misma manera de entender el color en el vino y en la moda",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/un-ano-de-maduro-en-prision-como-es-su-vida-tras-las-rejas-en-eeuu",
+   "title": "Un a\u00f1o de Maduro en prisi\u00f3n: \u00bfc\u00f3mo es su vida tras las rejas en EE.UU.?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/opinion/006o1eco?partner=rss",
+   "title": "Enrique Galv\u00e1n Ochoa: Dinero",
+   "tier": 2,
+   "kind": "analysis"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/economia/peru/el-nino-y-el-sistema-electrico-por-que-bajara-el-voltaje-de-la-electricidad-en-el-peru-y-que-pasara-con-los-electrodomesticos-fen-noticia",
+   "title": "El Ni\u00f1o y el sistema el\u00e9ctrico: \u00bfpor qu\u00e9 bajar\u00e1 el voltaje de la electricidad y c\u00f3mo impactar\u00e1 en los electrodom\u00e9sticos?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
+   "title": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/tecnologia/2026/12/31/las-tecnologias-que-marcaron-los-celulares-en-2026-y-el-mejor-del-ano-segun-eduartecno",
+   "title": "Las tecnolog\u00edas que marcaron los celulares en 2026 y el mejor del a\u00f1o, seg\u00fan Eduartecno",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Nuevo D\u00eda",
+   "url": "https://www.elnuevodia.com/noticias/mundo/notas/el-papa-leon-xiv-clama-por-la-paz-en-su-mensaje-de-ano-nuevo",
+   "title": "El papa Le\u00f3n XIV clama por la paz en su mensaje de A\u00f1o Nuevo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2027/01/01/papa-leon-xiv-agradece-a-los-diplomaticos-y-organizaciones-que-trabajan-para-superar-conflictos",
+   "title": "Papa Le\u00f3n XIV agradece a los diplom\u00e1ticos y organizaciones que trabajan para superar conflictos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/television/2027-01-01/campanadas-2026-en-la-1-el-consenso-en-antena-3-el-desfibrilador.html",
+   "title": "Campanadas 2026: en la 1, el consenso; en Antena 3, el desfibrilador",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/peru/deportes/2027/01/01/directivo-de-universitario-destaco-los-logros-alcanzados-en-el-2026-cerramos-el-ano-mas-exitoso-en-la-historia-del-polideportivo",
+   "title": "Directivo de Universitario destac\u00f3 los logros alcanzados en el 2026: \u201cCerramos el a\u00f1o m\u00e1s exitoso en la historia del Polideportivo\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/cambios-en-la-copa-de-la-liga-y-un-calendario-de-12-meses-asi-sera-la-temporada-2027-del-futbol-chileno",
+   "title": "Cambios en la Copa de la Liga y un calendario de 12 meses: as\u00ed ser\u00e1 la temporada 2027 del f\u00fatbol chileno",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html",
+   "title": "El 69% cree que el castrismo caer\u00e1 por la presi\u00f3n de EEUU, pero s\u00f3lo el 25% defiende apoyar a Trump",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/genera-un-dano-muy-grande-la-postura-de-colo-colo-la-u-y-la-uc-ante-la-ley-que-prohibe-las-apuestas-en-linea",
+   "title": "\u201cGenera un da\u00f1o muy grande\u201d: la postura de Colo Colo, la U y la UC ante la ley que proh\u00edbe las apuestas en l\u00ednea",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/economia/las-elecciones-el-evento-de-2027-para-los-mercados-por-que-preocupa-el-bolsillo-nid01012027",
+   "title": "Las elecciones, el evento de 2027 para los mercados: por qu\u00e9 preocupa el bolsillo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/internacional/20270101/11719549/recojo-basura-mundo-ataque-ee-uu-alcanza-cuba-pleno-colapso.html",
+   "title": "\u201cRecojo de la basura, como todo el mundo\u201d, el ataque de EE.UU. alcanza a Cuba en pleno colapso",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/ciencias/a07n1cie?partner=rss",
+   "title": "El auge de la IA incrementa los incidentes de ciberseguridad: acad\u00e9mica de la UNAM",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/finanzas/dolar-cuanto-puede-llegar-la-divisa-enero-que-intervenga-el-gobierno-la-demanda-record-noviembre-n6361700",
+   "title": "D\u00f3lar: a cu\u00e1nto puede llegar la divisa en enero sin que intervenga el Gobierno tras la demanda r\u00e9cord de noviembre",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/mundo/016n1mun?partner=rss",
+   "title": "Marchan miles en Espa\u00f1a en repudio al bombardeo estadunidense a Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+   "title": "Espa\u00f1a culmina tres lustros despu\u00e9s la reforma que retrasa la edad legal de jubilaci\u00f3n a los 67 a\u00f1os",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html",
+   "title": "La jubilaci\u00f3n cambia desde hoy en Espa\u00f1a: los a\u00f1os que tendr\u00e1s que cotizar para retirarte a los 65",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/cinco-riesgos-para-la-econom\u00eda-mundial-en-2027/a-80322883?maca=spa-rss-sp-all-1122-rdf",
+   "title": "Cinco riesgos para la econom\u00eda mundial en 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/columnas-de-opinion/2026/12/31/la-patetica-inoperancia-de-la-onu",
+   "title": "La pat\u00e9tica inoperancia de la ONU",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/iran-saluda-a-cuba-por-el-dia-de-la-liberacion-y-expresa-su-respaldo-ante-las-acciones-de-estados-unidos",
+   "title": "Ir\u00e1n saluda a Cuba por el D\u00eda de la Liberaci\u00f3n y expresa su respaldo ante las acciones de Estados Unidos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/seguridad/que-se-sabe-de-la-muerte-de-un-hombre-en-mar-del-plata-las-ultimas-noticias-de-la-investigacion-nid01012027",
+   "title": "Qu\u00e9 se sabe de la muerte de un hombre en Mar del Plata: las \u00faltimas noticias de la investigaci\u00f3n sobre la causa de la ca\u00edda",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/la-universidad-nacional-se-respeta-presidente-de-la-espriella-habla-sobre-ingreso-irregular-de-personas-al-campus-y-su-desalojo-por-la-undmo-3612958",
+   "title": "'La Universidad Nacional se respeta': Presidente De La Espriella habla sobre ingreso irregular de personas al campus y su desalojo por la UNDMO",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/colombia/2026/12/31/de-la-espriella-respaldo-ingreso-de-la-fuerza-publica-a-la-unal-por-caso-kokoa-la-universidad-nacional-se-respeta",
+   "title": "De la Espriella respald\u00f3 ingreso de la fuerza p\u00fablica a la UNAL por caso KOKOA: \u201c\u00a1La Universidad Nacional se respeta!\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/el-mundo-recibe-el-2027-entre-la-esperanza-y-la-incertidumbre/a-80329088?maca=spa-rss-sp-all-1122-rdf",
+   "title": "El mundo recibe el 2027 entre la esperanza y la incertidumbre",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/espectaculos/el-sector-audiovisual-alerta-comenzo-la-cuenta-regresiva-que-se-corten-los-fondos-del-incaa-n6361480",
+   "title": "El sector audiovisual en alerta: comenz\u00f3 la cuenta regresiva para que se corten los fondos del INCAA",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/eeuu/ultimatum-de-estados-unidos-a-cuba-en-vivo-donald-trump-ultima-hora-de-las-conversaciones-con-marco-rubio-miguel-diaz-canel-y-mas-noticias-lbposting-noticia",
+   "title": "La tensi\u00f3n entre Estados Unidos y Cuba y lo que se sabe de las supuestas conversaciones con Marco Rubio",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/economia/dia-1/hugo-perea-economista-jefe-para-peru-del-bbva-research-anticipamos-solo-un-ajuste-del-bcr-en-la-tasa-de-interes-en-enero-noticia",
+   "title": "Hugo Perea, economista jefe para Per\u00fa del BBVA Research: \u201cAnticipamos solo un ajuste del BCR en la tasa de inter\u00e9s en enero\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/espana/madrid/2026-12-31/ayuso-despide-el-ano-apuntandose-parte-de-la-victoria-de-feijoo.html",
+   "title": "Ayuso despide el a\u00f1o apunt\u00e1ndose parte de la victoria de Feij\u00f3o",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/luces/musica/no-defiendo-la-revolucion-aunque-fui-parte-los-artistas-de-cuba-entre-el-deseo-de-cambio-y-el-rechazo-a-la-violencia-miran-a-la-isla-desde-fuera-noticia",
+   "title": "\u201cNo defiendo la Revoluci\u00f3n, aunque fui parte\u201d: los artistas de Cuba, entre el deseo de cambio y el rechazo a la violencia, miran a la isla desde fuera",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html",
+   "title": "Lo que sube y lo que baja en 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/deportes/futbol/2027/01/01/6b37e1dd21efa03b0d8b45b1.html",
+   "title": "El comandante de la lancha en la que muri\u00f3 el portero del Santos acusa a la esposa superviviente: \"Volcamos por culpa suya\"",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/politica/010a2pol?partner=rss",
+   "title": "\u00c1ngel Ch\u00e1vez Mancilla*: Cuba y Vietnam: el derecho de vivir en paz",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/colombia/2027/01/01/ningun-criminal-esta-por-encima-del-estado-de-la-espriella-rechaza-atentado-en-pamplona-norte-de-santander",
+   "title": "\u201cNing\u00fan criminal est\u00e1 por encima del Estado\u201d: De la Espriella rechaza atentado en Pamplona, Norte de Santander",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Espa\u00f1ol)",
+   "url": "https://www.dw.com/es/\u200b\u200b\u200b\u200b\u200b\u200b\u200bguterres-se-despide-de-la-onu-sin-hacerse-muchas-ilusiones/a-80327681?maca=spa-rss-sp-all-1122-rdf",
+   "title": "\u200b\u200b\u200b\u200b\u200b\u200b\u200bGuterres se despide de la ONU sin hacerse muchas \"ilusiones\"",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/guterres-dice-que-deja-la-onu-sin-ilusiones-sobre-el-estado-del-mundo-los-conflictos-se-multiplican",
+   "title": "Guterres dice que deja la ONU sin \u201cilusiones\u201d sobre el estado del mundo: \u201cLos conflictos se multiplican\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/mundo/internacional/guterres-se-despide-de-la-onu-no-me-hago-ilusiones-sobre-el-estado-de-nuestro-mundo-noticia",
+   "title": "Guterres se despide de la ONU: \u201cNo me hago ilusiones sobre el estado de nuestro mundo\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/los-hechos-que-marcan-la-agenda-2027-en-chile-y-el-mundo",
+   "title": "Los hechos que marcan la agenda 2027 en Chile y el mundo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/cultura/cine/2026-12-31/2026-el-ano-historico-para-el-cine-espanol.html",
+   "title": "2026: el a\u00f1o hist\u00f3rico para el cine espa\u00f1ol",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/economia/2026-12-31/adif-limita-la-velocidad-en-un-nuevo-tramo-de-la-linea-madrid-sevilla-por-el-estado-de-la-via-segun-la-ser.html",
+   "title": "Adif limita la velocidad en un nuevo tramo de la l\u00ednea Madrid-Sevilla por \u201cel estado de la v\u00eda\u201d, seg\u00fan la SER",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/economia/012a1eco?partner=rss",
+   "title": "Orlando Delgado Selley: Expectativas y necesidades para 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/nacional/noticia/las-10-frases-politicas-que-marcaron-el-chile-2026",
+   "title": "Las 10 frases pol\u00edticas que marcaron el Chile 2026",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/el-deportivo/noticia/el-dia-en-que-alexis-sanchez-confeso-su-amor-por-la-u",
+   "title": "El d\u00eda en que Alexis S\u00e1nchez confes\u00f3 su amor por la U",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/economia/inflacion-diciembre-estiman-que-el-ipc-rondaria-el-15-el-menor-registro-ese-mes-una-decada-n6361254",
+   "title": "Inflaci\u00f3n de diciembre: estiman que el IPC rondar\u00eda el 1,5%, el menor registro para ese mes en una d\u00e9cada",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/mundo/como-llega-cuba-llega-otro-aniversario-la-revolucion-la-amenaza-eeuu-y-el-desgaste-del-modelo-n6361489",
+   "title": "C\u00f3mo llega Cuba a otro aniversario de la Revoluci\u00f3n: entre la amenaza de EEUU y el desgaste del modelo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/que-esperar-de-eu-en-2027-arranca-la-carrera-presidencial-los-democratas-ganan-terreno-y-cuba-sigue-en-la-agenda",
+   "title": "\u00bfQu\u00e9 esperar de EU en 2027?; arranca la carrera presidencial, los dem\u00f3cratas ganan terreno y Cuba sigue en la agenda",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2027/01/01/que-esperar-de-ee-uu-en-2027-inicia-la-carrera-presidencial-mas-poder-democrata-y-cuba",
+   "title": "Qu\u00e9 esperar de EE. UU. en 2027: inicia la carrera presidencial, m\u00e1s poder dem\u00f3crata y Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/politica/20261231/11719678/ano-pp-llego.html",
+   "title": "El a\u00f1o en el que el PP no lleg\u00f3 solo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/cultura/2027-01-01/concierto-de-ano-nuevo-2027-tugan-sokhiev-mas-ocupado-que-inspirado-en-los-valses-y-polcas.html",
+   "title": "Concierto de A\u00f1o Nuevo 2027: Tugan Sokhiev, m\u00e1s ocupado que inspirado en los valses y polcas",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/economia/economia-peruana-creceria-menos-de-3-en-el-verano-del-2027-pero-esta-a-la-espera-de-repunte-en-segunda-parte-del-2027-los-sectores-que-destacarian-noticia",
+   "title": "Econom\u00eda \u201cfr\u00eda\u201d en verano, pero espera repunte en segunda parte del 2027: un nuevo a\u00f1o",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html",
+   "title": "Ceuta: cronolog\u00eda del mayor colapso de la frontera",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/economia/economia-peruana-2027-7-claves-que-marcaran-el-rumbo-de-la-dinamica-de-peru-noticia",
+   "title": "7 claves que marcar\u00e1n el rumbo de la econom\u00eda peruana en 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/politica/009a1pol?partner=rss",
+   "title": "Il\u00e1n Semo / II: IA: \u00bfel ocaso del lector?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/espana/andalucia/2026-12-31/moreno-apela-al-dialogo-y-la-reconciliacion-en-su-primer-discurso-de-navidad-en-un-gobierno-con-vox-que-podria-reeditarse-en-espana.html",
+   "title": "Moreno apela al di\u00e1logo y la reconciliaci\u00f3n en su primer discurso de Navidad en un Gobierno con Vox, que podr\u00eda reeditarse en Espa\u00f1a",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/politica/010a1pol?partner=rss",
+   "title": "Jaime Ortega*: Cuba: la fruta que no cay\u00f3",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Gesti\u00f3n",
+   "url": "https://gestion.pe/economia/empresas/la-marca-australiana-de-lentes-de-sol-le-specs-puso-el-ojo-en-peru-que-planes-tiene-para-2027-noticia",
+   "title": "La australiana de lentes que puso un ojo en Per\u00fa: sus planes en el pa\u00eds para este 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Pa\u00eds",
+   "url": "https://elpais.com/america-colombia/2027-01-01/de-la-espriella-anuncia-un-bombardeo-contra-las-autodefensas-conquistadoras-de-la-sierra-nevada-que-deja-aproximadamente-29-bajas.html",
+   "title": "De la Espriella anuncia un bombardeo contra las Autodefensas Conquistadoras de la Sierra Nevada que deja \u201caproximadamente 29 bajas\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/colombia/2026/12/31/que-2027-sea-el-ano-de-la-seguridad-el-empleo-y-la-prosperidad-el-mensaje-de-fin-de-ano-del-presidente-de-la-espriella",
+   "title": "\u201cQue 2027 sea el a\u00f1o de la seguridad, el empleo y la prosperidad\u201d: el mensaje de fin de a\u00f1o del presidente De la Espriella",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/que-2027-sea-el-ano-de-la-seguridad-del-empleo-de-la-prosperidad-y-de-las-oportunidades-el-mensaje-de-ano-nuevo-del-presidente-de-la-espriella-3612999",
+   "title": "\u2018Que 2027 sea el a\u00f1o de la seguridad, del empleo, de la prosperidad y de las oportunidades\u2019: el mensaje de A\u00f1o Nuevo del presidente De La Espriella",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Jornada",
+   "url": "https://www.jornada.com.mx/2026/12/31/mundo/015n1mun?partner=rss",
+   "title": "Cuba alerta de otro ataque de EU ma\u00f1ana, durante el festejo de la revoluci\u00f3n",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Tiempo",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/abelardo-de-la-espriella-asegura-que-primer-bombardeo-del-ano-ejecutado-en-la-guajira-deja-29-miembros-de-los-conquistadores-de-la-sierra-muertos-3613139",
+   "title": "Presidente De La Espriella asegura que primer bombardeo del a\u00f1o, ejecutado en La Guajira, deja 29 miembros de los Conquistadores de la Sierra muertos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/colombia/2027/01/01/al-menos-29-miembros-de-los-conquistadores-de-la-sierra-murieron-en-medio-de-bombardeo-en-la-guajira",
+   "title": "Al menos 29 miembros de los Conquistadores de la Sierra murieron en medio de bombardeo en La Guajira",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/latinoamerica/colombia-ejecuta-su-primer-bombardeo-del-2027-abelardo-de-la-espriella-reporta-29-paramilitares-muertos-en-la-guajira-noticia",
+   "title": "Colombia ejecuta su primer bombardeo del 2027: Abelardo de la Espriella reporta 29 muertos en La Guajira",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Infobae",
+   "url": "https://www.infobae.com/colombia/2027/01/01/al-menos-29-muertos-confirmo-abelardo-de-la-espriella-tras-bombardeo-que-ordeno-en-la-guajira-contra-las-autodefensas-conquistadoras",
+   "title": "Al menos 29 muertos confirm\u00f3 Abelardo de la Espriella tras bombardeo que orden\u00f3 en La Guajira contra las Autodefensas Conquistadoras",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/colombia/2027/01/01/de-la-espriella-autorizo-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-durante-la-madrugada-de-ano-nuevo",
+   "title": "De la Espriella autoriz\u00f3 bombardeo contra objetivos narcoterroristas en La Guajira durante la madrugada de A\u00f1o Nuevo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/diaz-canel-advierte-que-la-revolucion-cubana-esta-bajo-las-peores-amenazas-y-riesgos-celebran-68-aniversario",
+   "title": "D\u00edaz-Canel advierte que la Revoluci\u00f3n cubana est\u00e1 \"bajo las peores amenazas y riesgos\"; celebran 68 aniversario",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Nuevo D\u00eda",
+   "url": "https://www.elnuevodia.com/noticias/mundo/notas/miguel-diaz-canel-dice-que-la-revolucion-cubana-esta-bajo-las-peores-amenazas-en-su-68-aniversario",
+   "title": "Miguel D\u00edaz-Canel dice que la revoluci\u00f3n cubana est\u00e1 \u201cbajo las peores amenazas\u201d en su 68 aniversario",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/politica/noticia/kast-destaca-avances-en-seguridad-y-fija-el-crecimiento-y-el-empleo-como-prioridades-para-2027",
+   "title": "Kast destaca avances en seguridad y fija el crecimiento y el empleo como prioridades para 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "HVG",
+   "url": "https://hvg.hu/kultura/20270101_meghalt-a-la-bamba-cimu-dallal-hiresse-valt-zenekart-alapito-louie-perez",
+   "title": "Meghalt a La Bamba c\u00edm\u0171 dallal vil\u00e1gh\u00edress\u00e9 v\u00e1lt Los Lobos alap\u00edt\u00f3ja, Louie P\u00e9rez",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC US & Canada",
+   "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+   "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/espectaculos/muere-louie-perez-fundador-de-los-lobos-y-figura-clave-del-exito-mundial-de-la-bamba-tenia-73-anos",
+   "title": "Muere Louie P\u00e9rez, fundador de Los Lobos y figura clave del \u00e9xito mundial de \"La Bamba\"; ten\u00eda 73 a\u00f1os",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Vanguardia",
+   "url": "https://www.lavanguardia.com/cultura/musica/20270101/11720549/muere-louie-perez-cofundador-lobos-versionaron-bamba-ritchie-valens.html",
+   "title": "Muere Louie P\u00e9rez, cofundador de Los Lobos, que versionaron 'La bamba' de Ritchie Valens",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Ecuador)",
+   "url": "https://www.elcomercio.com/tendencias/musica/de-que-murio-louie-perez-el-cofundador-de-los-lobos-a-los-73-anos",
+   "title": "\u00bfDe qu\u00e9 muri\u00f3 Louie P\u00e9rez, el cofundador de Los Lobos, a los 73 a\u00f1os?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Mundo",
+   "url": "https://www.elmundo.es/cultura/musica/2027/01/01/6b37dc63e85eceaf248b4579.html",
+   "title": "Muere Louie P\u00e9rez, cofundador de la banda Los Lobos, autora de la popular versi\u00f3n de La Bamba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "\u00c1mbito",
+   "url": "https://www.ambito.com/espectaculos/murio-louie-perez-cofundador-y-letrista-los-lobos-la-banda-que-llevo-la-bamba-al-numero-uno-n6361690",
+   "title": "Muri\u00f3 Louie P\u00e9rez, cofundador y letrista de Los Lobos, la banda que llev\u00f3 \"La Bamba\" al n\u00famero uno",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Naci\u00f3n",
+   "url": "https://www.lanacion.com.ar/espectaculos/musica/murio-louie-perez-uno-de-los-fundadores-de-los-lobos-grupo-famoso-por-su-version-de-la-bamba-nid01012027",
+   "title": "Muri\u00f3 Louie P\u00e9rez, uno de los fundadores de Los Lobos, grupo famoso por su versi\u00f3n de \u201cLa Bamba\u201d",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Observador",
+   "url": "https://observador.pt/programas/noticiario/as-noticias-das-12h-2543",
+   "title": "12h. Ant\u00f3nio Dam\u00e1sio. Ordem dos M\u00e9dicos elogia brilhantismo",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NU.nl",
+   "url": "https://www.nu.nl/film/6421348/lord-of-the-rings-en-shrek-keren-terug-dit-zijn-de-films-van-2027.html",
+   "title": "Lord of the Rings en Shrek keren terug: dit zijn de films van 2027",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Portugu\u00eas)",
+   "url": "https://www.dw.com/pt-br/ra\u00fal-castro-pede-uni\u00e3o-em-primeira-manifesta\u00e7\u00e3o-ap\u00f3s-ataque-dos-eua/a-80331756?maca=bra-rss-br-all-1030-rdf",
+   "title": "Ra\u00fal Castro pede uni\u00e3o em primeira manifesta\u00e7\u00e3o ap\u00f3s ataque dos EUA",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Brasil",
+   "url": "https://www.bbc.com/portuguese/articles/cmgjj82nz1wyo?at_medium=RSS&at_campaign=rss",
+   "title": "Ra\u00fal Castro afirma que Cuba 'superar\u00e1 os obst\u00e1culos', enquanto Trump diz que os Castros podem deixar o pa\u00eds",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "La Tercera",
+   "url": "https://www.latercera.com/mundo/noticia/raul-castro-rompe-el-silencio-tras-ataque-de-eeuu-a-cuba-venceremos-todos-los-obstaculos",
+   "title": "Ra\u00fal Castro rompe el silencio tras ataque de EEUU a Cuba: \u201cVenceremos todos los obst\u00e1culos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Mundo",
+   "url": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+   "title": "\"Saldremos adelante y venceremos todos los obst\u00e1culos\": las primeras declaraciones de Ra\u00fal Castro tras el ataque de EE.UU. a Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Universal",
+   "url": "https://www.eluniversal.com.mx/mundo/raul-castro-se-pronuncia-por-primera-vez-tras-ataque-de-eu-a-cuba-saldremos-adelante-y-venceremos-expresa",
+   "title": "Ra\u00fal Castro se pronuncia por primera vez tras ataque de EU a Cuba; \"Saldremos adelante y venceremos\", expresa",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Heraldo",
+   "url": "https://www.elheraldo.co/mundo/2027/01/01/saldremos-adelante-y-venceremos-raul-castro-se-pronuncia-por-primera-vez-tras-el-ataque-de-ee-uu-a-cuba",
+   "title": "\u201cSaldremos adelante y venceremos\u201d: Ra\u00fal Castro se pronuncia por primera vez tras el ataque de EE. UU. a Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "El Comercio (Per\u00fa)",
+   "url": "https://elcomercio.pe/mundo/centroamerica/raul-castro-afirma-que-cuba-vencera-todos-los-obstaculos-en-primer-mensaje-tras-ataque-de-estados-unidos-noticia",
+   "title": "Ra\u00fal Castro afirma que Cuba vencer\u00e1 \u201ctodos los obst\u00e1culos\u201d, en primer mensaje tras ataque de Estados Unidos",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "France 24",
+   "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+   "title": "France hit with travel disruptions as Storm Eric leaves half a million without power",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian UK News",
+   "url": "https://www.theguardian.com/uk-news/2027/jan/01/storm-eric-ushers-in-uk-new-year-with-snow-ice-and-wind-warnings",
+   "title": "Icy weather warnings in place across UK as Storm Eric leaves drivers stranded",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian UK News",
+   "url": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+   "title": "Cold health alert across England as Storm Eric to bring snow and high winds to UK",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC UK",
+   "url": "https://www.bbc.co.uk/news/videos/ck200x300lj1o?at_medium=RSS&at_campaign=rss",
+   "title": "Watch: New Year's Day snow brings people and pets outside",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Science",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Science",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Observador",
+   "url": "https://observador.pt/2027/01/01/novo-regulamento-da-nacionalidade-entra-em-vigor",
+   "title": "Novo regulamento da Nacionalidade entra em vigor",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC World",
+   "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+   "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+   "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Indian Express",
+   "url": "https://indianexpress.com/article/india/jammu-kashmir-gurez-avalanche-bandipore-rescue-11028834",
+   "title": "Kashmir avalanche: \u2018People have been buried under snow for days, government has failed us\u2019",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2027/01/01/search-operation-underway-after-avalanche-buries-village-in-kashmir-amid-conflicting-repor",
+   "title": "Search operation underway after avalanche buries village in Kashmir amid conflicting reports over death toll",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "France 24",
+   "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+   "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Washington Post World",
+   "url": "https://www.washingtonpost.com/world/2026/12/31/dozens-dead-after-avalanche-sweeps-into-village-india-administered-kashmir",
+   "title": "Dozens dead after avalanche sweeps into village in India-administered Kashmir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/world/2026/12/31/around-60-feared-dead-in-avalanche-in-indian-kashmir-amid-worst-snowfall-in-decades",
+   "title": "Around 60 feared dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian World",
+   "url": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+   "title": "Dozens feared dead after avalanche \u2018buries\u2019 Kashmir village",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Science",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle",
+   "url": "https://www.dw.com/en/india-news-race-to-find-dozens-missing-under-snow-in-kashmir/live-80329519?maca=en-rss-en-all-1573-rdf",
+   "title": "India news: Race to find dozens missing under snow in Kashmir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648450/deep-snow-bad-weather-hamper-rescue-efforts-at-iiojk-avalanche-site",
+   "title": "Deep snow, bad weather hamper rescue efforts at IIOJK avalanche site",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Kathmandu Post",
+   "url": "https://kathmandupost.com/world/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site",
+   "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Cyprus Mail",
+   "url": "https://cyprus-mail.com/2027/01/01/deep-snow-bad-weather-hamper-rescue-efforts-at-indian-kashmir-avalanche-site",
+   "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CBC Top Stories",
+   "url": "https://www.cbc.ca/news/world/kashmir-rescue-efforts-snow-avalanche-9.7478873?cmp=rss",
+   "title": "Deep snow, bad weather hamper rescue efforts after deadly avalanche in Kashmir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian World",
+   "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+   "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Environment",
+   "url": "https://www.theguardian.com/world/2027/jan/01/heavy-snow-hampers-rescue-efforts-after-deadly-kashmir-avalanche",
+   "title": "Heavy snow hampers rescue efforts after deadly Kashmir avalanche",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Taipei Times",
+   "url": "https://www.taipeitimes.com/News/front/archives/2027/01/02/2003870487",
+   "title": "Snow hampers avalanche rescue efforts in Kashmir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "France 24",
+   "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+   "title": "Avalache in Indian Kashmir buries Himalaya village",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Japan Times",
+   "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/india-kashmir-avalanche",
+   "title": "Around 60 feared killed in avalanche in Indian Kashmir, official says",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/31-dead-25-missing-in-remote-kashmir-village-as-reports-of-gurez-valley-avalanche-emerge-after-3-days-101798738240275.html",
+   "title": "65 feared killed as avalanche smothers remote Jammu and Kashmir village",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+   "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Stuff",
+   "url": "https://www.stuff.co.nz/world-news/361076201/rescuers-search-survivors-after-avalanche-buries-village",
+   "title": "Rescuers search for survivors after avalanche buries village in Kashmir, killing at least 65",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/days-after-avalanche-boy-found-alive-in-jammu-and-kashmirs-gurez-101798771298302.html",
+   "title": "Days after avalanche, 7-year-old boy found alive in Jammu and Kashmir's Gurez",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-01/indian-avalanche-worst-snowfall-kashmir-65-killed/107550254",
+   "title": "India's heaviest snowfall in decades claims 72 lives in Kashmir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
+   "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Science",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "title": "Kashmir avalanches kill at least 72 people",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Euronews",
+   "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+   "title": "Avalanche in Indian Kashmir kills at least 65, deputy chief minister says",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss",
+   "title": "Kashmiri man mourns 28 family members killed in avalanche",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Hindustan Times",
+   "url": "https://www.hindustantimes.com/india-news/threekilometre-trek-one-phone-call-alert-that-brought-kashmir-avalanche-devastation-to-light-101798782409623.html",
+   "title": "Three-kilometre trek, one phone call: Alert that brought Kashmir avalanche devastation to light",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/cuba-trump-attack-strike-weapons",
+   "title": "Trump cites Cuba's weapons development in defending U.S. strikes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Latin America",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/cuba-drone-program-us-strikes",
+   "title": "Photos show Cuba's \"somewhat crude\" drone arsenal",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The New Yorker (News)",
+   "url": "https://www.newyorker.com/news/the-lede/the-day-after-trumps-attack-in-cuba",
+   "title": "The Day After Trump\u2019s Attack in Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-congress-war-powers",
+   "title": "Trump, lawmakers clash over Cuba strike notifications",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response",
+   "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric",
+   "title": "Trump is talking about Cuba like he talked about Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-attack-strikes-drones",
+   "title": "Trump orders \"precision strikes\" on attack drone sites in Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change",
+   "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions",
+   "title": "Trump's Cuba strikes draw Republican cheers and rebukes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/28/cuba-democrats-trump-war-powers-congress-jeffries",
+   "title": "Inside Democrats' game plan to fight Trump on Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/local/miami/2026/12/28/why-cuban-americans-in-miami-are-celebrating-trump-strike-cuba",
+   "title": "Why Cuban Americans are celebrating Trump's Cuba strike",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian US Politics",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
+   "title": "Cuban Americans in Miami optimistic after US attack: \u2018A free Cuba will start new businesses\u2019",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian US Politics",
+   "url": "https://www.theguardian.com/world/video/2026/dec/29/cuban-president-says-country-wont-be-intimidated-into-talks-with-us-video",
+   "title": "Cuban president says country won\u2019t be intimidated into talks with US - video",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Politico Defense",
+   "url": "https://www.politico.com/news/2026/12/28/trump-announces-strike-on-cuba-01228208",
+   "title": "Trump announces 'precision' strike on Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Wired",
+   "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba",
+   "title": "Everything We Know About the US Attack on Cuba",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "InsideEVs",
+   "url": "https://insideevs.com/news/820425/stellantis-exits-starplus-battery-joint-venture-samsung-sdi-indiana",
+   "title": "Stellantis Pulls Out Of Two U.S. Battery Plants, Leaving Samsung SDI In Full Control",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Rigzone",
+   "url": "https://www.rigzone.com/news/wire/stellantis_offloads_stake_in_usa_battery_jv-01-jan-2027-185453-article?rss=true",
+   "title": "Stellantis Offloads Stake in USA Battery JV",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mongabay (Espa\u00f1ol)",
+   "url": "https://es.mongabay.com/2026/12/caqueta-putumayo-amazonia-colombia-plan-de-la-espriella-intereses-extractivos",
+   "title": "Colombia: la amenaza del Gobierno de sacar a Caquet\u00e1 y Putumayo de la Amazon\u00eda alerta sobre los intereses extractivos en esos departamentos",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mongabay (Espa\u00f1ol)",
+   "url": "https://es.mongabay.com/2026/12/amenazas-amazonia-2026-crimen-organizado-mineria-ilegal-deforestacion-sequias",
+   "title": "Las amenazas que sufri\u00f3 la Amazon\u00eda en 2026: crimen organizado, miner\u00eda ilegal, deforestaci\u00f3n y sequ\u00edas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mongabay (Espa\u00f1ol)",
+   "url": "https://es.mongabay.com/podcast/2026/12/balance-ambiental-de-latinoamerica-2026-retrocesos-en-la-proteccion-de-la-naturaleza-avance-del-extractivismo-y-violencia-contra-defensores",
+   "title": "Balance ambiental de Latinoam\u00e9rica 2026: retrocesos en la protecci\u00f3n de la naturaleza, avance del extractivismo y violencia contra defensores",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mongabay (Espa\u00f1ol)",
+   "url": "https://es.mongabay.com/2026/12/mujeres-conocimiento-tacana-gestionar-riesgos-climaticos-amazonia-bolivia",
+   "title": "Mujeres que leen el territorio: el conocimiento tacana ayuda a gestionar riesgos clim\u00e1ticos en la Amazon\u00eda de Bolivia",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mongabay (Espa\u00f1ol)",
+   "url": "https://es.mongabay.com/2026/12/pesca-ilegal-latinoamerica-2026-siete-historias",
+   "title": "La faena de la pesca ilegal en 2026: siete historias que dejaron en evidencia la falta de control en los oc\u00e9anos de Latinoam\u00e9rica",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/nacional/como-ano-que-fue_7079317_3.html",
+   "title": "Como el a\u00f1o que fue",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/mundo/articulo/la-advertencia-del-papa-leon-xiv-sobre-la-tecnologia-y-el-poder-que-marca-el-inicio-de-2027/202712",
+   "title": "La advertencia del papa Le\u00f3n XIV sobre la tecnolog\u00eda y el poder que marca el inicio de 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/lainformacion/economia-y-finanzas/luz-agua-gas-telefono-correos-transporte-gasolinas-todo-que-nos-subira-precio-2027_7079078_0.html",
+   "title": "Luz, agua, gas, tel\u00e9fono, correos, transporte, gasolinas... todo lo que nos subir\u00e1 de precio en 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mongabay (Espa\u00f1ol)",
+   "url": "https://es.mongabay.com/2026/12/10-videos-entender-medioambiente-latinoamerica-2026",
+   "title": "10 videos para entender qu\u00e9 pas\u00f3 con el medioambiente en Latinoam\u00e9rica en 2026: El Ni\u00f1o, tiburones, megaproyectos y m\u00e1s",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/adif-limita-velocidad-120-km-h-20-kilometros-linea-alta-velocidad-madrid-andalucia_1_13768193.html",
+   "title": "Adif limita a 120 km/h un tramo de 20 kil\u00f3metros de la l\u00ednea de alta velocidad Madrid-Andaluc\u00eda",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/motor/actualidad/ap66-punto-mira-union-europea-juzgara-espana-por-prorrogar-irregularmente-29-anos-peaje-huerna_7077269_0.html",
+   "title": "La continuidad de la AP-66 a juicio: la UE juzgar\u00e1 a Espa\u00f1a por prorrogar 29 a\u00f1os un peaje",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/energia/150-millones-euros-tres-plantas-cuatro-horas-autonomia-asi-gran-complejo-baterias-que-sungrow-prepara-castellon",
+   "title": "150 millones de euros, tres plantas y cuatro horas de autonom\u00eda: as\u00ed es el gran complejo de bater\u00edas que Sungrow prepara en Castell\u00f3n",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/aplicaciones/google-decide-que-apps-ves-android-auto-este-proyecto-open-source-permite-instalar-usar",
+   "title": "Google decide qu\u00e9 apps ves en Android Auto: este proyecto open source permite instalar y usar cualquiera",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/nacion/barranquilla/articulo/abelardo-de-la-espriella-confirma-que-bombardeo-en-la-guajira-deja-preliminarmente-29-muertos/202743",
+   "title": "Abelardo De La Espriella confirma que bombardeo en La Guajira deja, preliminarmente, 29 muertos",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/nacion/articulo/presidente-abelardo-de-la-espriella-ordena-bombardeo-aereo-en-la-guajira-durante-la-madrugada-de-ano-nuevo/202711",
+   "title": "Presidente Abelardo De La Espriella ordena bombardeo a\u00e9reo en La Guajira durante la madrugada de A\u00f1o Nuevo",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/motor/ecomovilidad/plan-auto-ayudas-coches-electricos-acaba-2026-126-millones-lista-espera_1_13764974.html",
+   "title": "El Plan Auto+ de ayudas a coches el\u00e9ctricos acaba 2026 con 126 millones en la lista de espera",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/motor/sector_y_mercado/stellantis-ingresara-680-millones-venta-samsung-49-filial-baterias-eeuu_1_13766626.html",
+   "title": "Stellantis ingresar\u00e1 765 millones por la venta a Samsung del 49% de su filial de bater\u00edas de EEUU",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/consumoclaro/experta-explica-no-debes-abusar-productos-desinfectantes-casa-suficiente-limpieza-agua-jabon-xp_1_13765908.html",
+   "title": "Una experta indica por qu\u00e9 no debes abusar de los productos de limpieza desinfectantes: \u201cEn casa es suficiente con agua y jab\u00f3n\u201d",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/theguardian/putin-pide-perdon-finlandia-entrada-misil-ruso-cielo-realmente-accidente_129_13766201.html",
+   "title": "Putin casi pide perd\u00f3n a Finlandia por la entrada de un misil ruso en su cielo, \u00bfpero fue realmente un accidente?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/comunitat-valenciana/the-boss-capitan-guardia-civil-procesado-narcotrafico-cayo-gracias-pericia-policia-encubierto_1_13767349.html",
+   "title": "'The Boss', el capit\u00e1n de la Guardia Civil procesado por narcotr\u00e1fico que cay\u00f3 gracias a la pericia de un polic\u00eda encubierto",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/canariasahora/tribunales/proceso-exjuez-alba-periodista-carlos-sosa-entra-bloqueo-procesal-incompatible-constitucion_1_13767836.html",
+   "title": "El proceso del exjuez Alba contra el periodista Carlos Sosa entra en \u201cbloqueo procesal\u201d incompatible con la Constituci\u00f3n",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/cia-contradice-trump-niega-drones-cubanos-pudieran-alcanzar-eeuu_1_13767891.html",
+   "title": "La CIA contradice a Trump y niega que los drones cubanos pudieran alcanzar EEUU",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/energia/electricidad-europa-cierra-2026-su-nivel-caro-crisis-energetica",
+   "title": "La electricidad en Europa cierra 2026 en su nivel m\u00e1s caro desde la crisis energ\u00e9tica",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/opinion/zona-critica/bueno-suceder-2027_129_13767901.html",
+   "title": "Algo muy bueno va a suceder en 2027",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/politica/supremo-avala-bolanos-llamase-denuncia-falsa-bulo-cuentas-gobierno-republica-dominicana_1_13767721.html",
+   "title": "El Supremo avala que Bola\u00f1os llamase \"denuncia falsa\" al bulo de las cuentas del Gobierno en Rep\u00fablica Dominicana",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/politica/armengol-citara-lideres-territoriales-psoe-cerrar-calendario-organico-feijoo-sea-presidente_1_13766679.html",
+   "title": "Armengol citar\u00e1 a los l\u00edderes territoriales del PSOE para cerrar el calendario org\u00e1nico en cuanto Feij\u00f3o sea presidente",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/motor/tecnologia/son-sistemas-avanzados-asistencia-conduccion-nuevos-coches_1_13726135.html",
+   "title": "As\u00ed son los sistemas avanzados de asistencia a la conducci\u00f3n de los nuevos coches",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/analisis/xteink-x4-classic-analisis-caracteristicas-precio-especificaciones",
+   "title": "XTEINK X4 Classic, an\u00e1lisis: qui\u00e9n me iba a decir que el accesorio perfecto para leer ven\u00eda pegado al m\u00f3vil",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/politica/seis-anos-carcel-anita-fantastica-estafadora-serie-engano-companera-prision_1_13757464.html",
+   "title": "Seis a\u00f1os de c\u00e1rcel para 'Anita la Fant\u00e1stica', la estafadora en serie que enga\u00f1\u00f3 hasta a su compa\u00f1era de prisi\u00f3n",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/doce-meses-records-pese-guerras-burbuja-ia-ibex-cierra-cuarto-ano-verde-sube-13_1_13768223.html",
+   "title": "Doce meses de r\u00e9cords pese a las guerras y la burbuja de la IA: el Ibex cierra su cuarto a\u00f1o en verde y sube un 13%",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/sevilla/romero-martinez-gran-desconocido-generacion-27-fusilaron-1936-merece-ocupar-lugar_1_13764733.html",
+   "title": "Romero Mart\u00ednez, el gran desconocido de la Generaci\u00f3n del 27 al que fusilaron en 1936: \"Merece ocupar su lugar entre ellos\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/eeuu-israel-ley-fuerte-apodera-esfera-internacional_129_13764242.html",
+   "title": "De EEUU a Israel: la ley del m\u00e1s fuerte se apodera de la esfera internacional",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/aragon/sociedad/conflicto-judicial-milmillonaria-herencia-luengo-sigue-abierto-cumplen-anos-recurso_1_13760548.html",
+   "title": "El conflicto judicial por la milmillonaria herencia de los Luengo sigue abierto cuando se cumplen dos a\u00f1os del recurso",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/era/hay-mujeres-renuncian-maternidad-supervivencia-alba-munoz-retrato-generacion-pausa_1_13763577.html",
+   "title": "\"Hay mujeres que renuncian a la maternidad por supervivencia\": Alba Mu\u00f1oz y el retrato de una generaci\u00f3n en pausa",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/era/ano-vivir-mejor-convirtio-trabajo-tendencias-han-marcado-2026_1_13766975.html",
+   "title": "El a\u00f1o en que vivir mejor se convirti\u00f3 en otro trabajo: las tendencias que han marcado 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/cultura/20-historias-leidas-eldiario-2026_1_13761777.html",
+   "title": "Las 20 historias m\u00e1s le\u00eddas de elDiario.es en 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/piedrasdepapel/libros-2026_132_13765470.html",
+   "title": "Nuestros libros del 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/cine-y-tv/16-mejores-peliculas-2026",
+   "title": "Las 16 mejores pel\u00edculas de 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/canariasahora/sociedad/petronila-condenada-comentarios-mercado-dolores-denuncia-falangista-represion-franquista-mujeres-puerto-cruz_1_13768581.html",
+   "title": "Petronila, condenada por comentarios en el mercado, y Dolores, por la denuncia de un falangista: la represi\u00f3n franquista a las mujeres en Puerto de la Cruz",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/mundo-avecina-2027-malestar-social-creciente-guerras-resolver-superciclo-electoral-europa_129_13765290.html",
+   "title": "El mundo que se avecina en 2027: malestar social creciente y guerras sin resolver ante un superciclo electoral en Europa",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/madrid/somos/almeida-atasca-gran-obra-falta-accesos-tunel-5-genera-desproposito-trafico-latina_1_13764343.html",
+   "title": "Almeida se atasca en su gran obra: la falta de accesos al t\u00fanel de la A-5 genera un \"desprop\u00f3sito\" con el tr\u00e1fico en Latina",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/desalambre/termina-mando-unico-ceuta-7-000-migrantes-centros-silencio-calles-choque-politico_1_13766903.html",
+   "title": "C\u00f3mo termina el mando \u00fanico en Ceuta: m\u00e1s de 7.000 migrantes en los centros, silencio en las calles y choque pol\u00edtico",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/novedades-fiscales-impuestos-2027-irpf-iva-autonomos-verifactu-recargo-pensiones_1_13764820.html",
+   "title": "Las novedades fiscales y en impuestos para 2027: IRPF, IVA de los aut\u00f3nomos, Verifactu y el recargo de las pensiones",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/visos-tregua-precio-luz-subidas-gas-telecos-tarifas-vienen-2027_1_13751839.html",
+   "title": "Sin visos de tregua en el precio de la luz y subidas en gas y \u2018telecos\u2019: las tarifas que vienen en 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/opinion/tribuna-abierta/israel-violencia-racista-disfrazada-protesta-politica_129_13768339.html",
+   "title": "Israel: violencia racista disfrazada de protesta pol\u00edtica",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/maria-ramirez-andres-gil-corresponsales-internacionales-eldiario-hay-despues-politica-llego-trump_1_13767559.html",
+   "title": "Mar\u00eda Ram\u00edrez y Andr\u00e9s Gil, corresponsales internacionales de elDiario.es: \u201cHay un antes y un despu\u00e9s de hacer pol\u00edtica desde que lleg\u00f3 Trump\u201d",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/opinion/tribuna-abierta/cuba-isla-codiciada-trump_129_13766882.html",
+   "title": "Cuba, la isla codiciada por Trump",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/politica/hegemonia-territorial-moncloa-ano-derechas_1_13767293.html",
+   "title": "De la hegemon\u00eda territorial a la Moncloa: el a\u00f1o en que las derechas lo tienen todo",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/opinion/tribuna-abierta/ia-no-asusta-humanos-querran_129_13768244.html",
+   "title": "La IA no me asusta. \u00bfPor qu\u00e9? Porque los humanos siempre querr\u00e1n m\u00e1s",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/primer-fracaso-trump-aplicar-cuba-modelo-venezolano_1_13768178.html",
+   "title": "Primer fracaso de Trump en el intento de aplicar a Cuba el modelo venezolano",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/democratas-cambiar-politica-exterior-trump-cuba-ucrania-e-iran-congreso_129_13767830.html",
+   "title": "\u00bfPueden los dem\u00f3cratas cambiar la pol\u00edtica exterior de Trump sobre Cuba, Ucrania e Ir\u00e1n desde el Congreso?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/opinion/espana-se-nos-esta-yendo-olla-turismo",
+   "title": "En Espa\u00f1a se nos est\u00e1 yendo la olla con el turismo",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/analisis/soy-usuario-iphone-dos-meses-iphone-duo-tengo-claro-que-me-compraria-samsung-galaxy-z-fold-8",
+   "title": "Soy usuario de iPhone y, tras dos meses con el iPhone Duo, tengo claro que me comprar\u00eda el Samsung Galaxy Z Fold 8",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/illes-balears/sociedad/reto-enderezar-buque-naufrago-ibiza-despues-extraer-7-000-toneladas-gasoil_1_13766964.html",
+   "title": "El reto de enderezar el buque que naufrag\u00f3 en Ibiza despu\u00e9s de extraer 7.000 toneladas de gasoil",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/era/movil-proposito-ano-nuevo-posible-mantenerlo-plazo_1_13768462.html",
+   "title": "Usar menos el m\u00f3vil como prop\u00f3sito de a\u00f1o nuevo: \u00bfes posible mantenerlo a largo plazo?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/madrid/ayuso-celebra-derrota-sanchez-deja-recado-profesores-huelga-discurso-final-ano_1_13768028.html",
+   "title": "Ayuso celebra la derrota de S\u00e1nchez y deja un recado a los profesores en huelga en su discurso de final de a\u00f1o",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/politica/acusaciones-ultras-aduenaron-tribunales-politica_1_13758053.html",
+   "title": "Cuando las acusaciones ultras se adue\u00f1aron de los tribunales y la pol\u00edtica",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/cultura/concierto-filarmonica-viena-visto-ojos-profanos_129_13769398.html",
+   "title": "El concierto de la Filarm\u00f3nica de Viena visto desde ojos profanos",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
+   "title": "Los ni\u00f1os que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo est\u00e1 aprovechando",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/galicia/viajar-coruna-vigo-ap-9-1-20-euros-caro-1-enero_1_13769066.html",
+   "title": "Viajar entre A Coru\u00f1a y Vigo por la AP-9 se eleva a un precio r\u00e9cord de 22,60 euros",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/catalunya/boheme-rutinaria-empezar-ano-liceu_129_13768203.html",
+   "title": "Una Boh\u00e8me rutinaria para empezar el a\u00f1o en el Liceu",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/andalucia/moreno-obvia-pacto-vox-mensaje-navideno-defender-modelo-moderacion-da-resultados_1_13768822.html",
+   "title": "Moreno obvia el pacto con Vox en su mensaje navide\u00f1o al defender que su modelo de \"moderaci\u00f3n\" da \"resultados\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/motor/sector_y_mercado/eeuu-choca-china-prohibir-coches-durante-15-anos-evitar-avalancha-sufre-ue_1_13767933.html",
+   "title": "EEUU choca con China al prohibir sus coches durante 15 a\u00f1os para evitar la \"avalancha\" que sufre la UE",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/motor/sector_y_mercado/grandes-fabricantes-vehiculos-pierden-350-000-millones-bolsa-2026_1_13768198.html",
+   "title": "Los grandes fabricantes de veh\u00edculos pierden casi 350.000 millones en bolsa en 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/viajes/12-meses-12-destinos-propuestas-viajero-experimentado-disfrutar-2027_1_13763885.html",
+   "title": "12 meses, 12 destinos: las propuestas de un viajero experimentado para disfrutar en 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/era/presion-psicologica-ano-librarse-culpa-metas-no-alcanzadas-xp_1_13767515.html",
+   "title": "La presi\u00f3n psicol\u00f3gica del fin de a\u00f1o: c\u00f3mo librarse de la culpa por las metas no alcanzadas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/gobierno-espriella-bombardea-grupo-paramilitares-deja-29-muertos_1_13769627.html",
+   "title": "El Gobierno de De la Espriella bombardea a un grupo de paramilitares y mata al menos a 29 personas en Colombia",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/espacio/estos-hitos-espaciales-que-marcaran-2027-artemis-iii-otro-eclipse-total-caza-mundos-como-tierra-mucho",
+   "title": "Estos son los hitos espaciales que marcar\u00e1n 2027: Artemis III, otro eclipse total, la caza de mundos como la Tierra y mucho m\u00e1s",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/cultura/cine/angry-birds-3-vuelve-videojuego-nadie-acuerda-reafirmar-animacion-aspiraciones_129_13765017.html",
+   "title": "\u2018Angry Birds 3\u2019 vuelve a un videojuego del que ya nadie se acuerda para reafirmar el poder de la animaci\u00f3n sin aspiraciones",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/medicina-y-salud/psiquiatra-infantil-explica-que-hay-que-decir-no-a-ninos-ceder-para-evitar-rabietas-genera-problemas-conducta",
+   "title": "Un psiquiatra infantil explica por qu\u00e9 hay que decir \"no\" a los ni\u00f1os: ceder para evitar rabietas genera m\u00e1s problemas de conducta",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/comunitat-valenciana/medio_ambiente/agua-l-albufera-perdio-45-transparencia-dana-lago-cierra-2026-visos-recuperacion_1_13768005.html",
+   "title": "El agua de l\u2019Albufera perdi\u00f3 un 45% de transparencia antes de la dana y el lago cierra 2026 sin visos de recuperaci\u00f3n",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/opinion/zona-critica/dia-angustia-amnesia_129_13768390.html",
+   "title": "D\u00eda uno: entre la angustia y la amnesia",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/andalucia/granada/lluvias-torrenciales-otono-destapan-necropolis-epoca-romana-provincia-granada_1_13719071.html",
+   "title": "Las lluvias torrenciales de oto\u00f1o destapan una necr\u00f3polis de \u00e9poca romana en la provincia de Granada",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/extremadura/politica/guardiola-pide-segunda-transicion-espana-defiende-blindar-servicios-publicos_1_13769242.html",
+   "title": "Guardiola pide una \"segunda transici\u00f3n\" en Espa\u00f1a y defiende blindar los servicios p\u00fablicos",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/galicia/no-cuenta-epitafio-vecino-pontevedra-instala-tumbas-codigos-qr-biografia-fallecidos_1_13769350.html",
+   "title": "Lo que no cuenta el epitafio: un vecino de Pontevedra instala en las tumbas c\u00f3digos QR con la biograf\u00eda de los fallecidos",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/tu-economia/cobra-paro-enero-2026-fechas-abono-banco_1_13761711.html",
+   "title": "Cu\u00e1ndo se cobra el paro en enero de 2027: las fechas de abono en cada banco",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/energia/china-esta-construyendo-aerogeneradores-gigantes-hay-algo-que-preocupa-a-cientificos-pueden-alterar-clima-local",
+   "title": "China est\u00e1 construyendo aerogeneradores gigantes y hay algo que preocupa a los cient\u00edficos: alterar el clima local",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/rastreador/pp-recupera-videos-ia-feijoo-felicitar-ano_132_13769531.html",
+   "title": "El PP recupera los v\u00eddeos con IA de Feij\u00f3o para felicitar el a\u00f1o",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+   "title": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alien\u00edgena\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/aragon/sociedad/deberia-moverse-zaragoza-2040-tres-lineas-tranvia-cinco-autobus-alta-capacidad-espacio-bici_1_13766022.html",
+   "title": "C\u00f3mo deber\u00eda moverse Zaragoza en 2040: tres l\u00edneas de tranv\u00eda, cinco de autob\u00fas de alta capacidad y m\u00e1s espacio para la bici",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/comunitat-valenciana/politica/perez-llorca-asegura-seguira-reclamando-firmeza-reforma-financiacion-nuevo-gobierno-feijoo_1_13768398.html",
+   "title": "P\u00e9rez Llorca asegura que \"seguir\u00e1 reclamando\" con \"firmeza\" la reforma de la financiaci\u00f3n al nuevo Gobierno de Feij\u00f3o",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/sociedad/segundo-deporte-jugado-mundo-abre-paso-espana-espacio-integracion_1_13444523.html",
+   "title": "C\u00f3mo el segundo deporte m\u00e1s jugado del mundo se abre paso en Espa\u00f1a: \"Somos un espacio de integraci\u00f3n\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+   "title": "China ya tiene sobre la mesa su gran ley de IA: 81 art\u00edculos para controlar una tecnolog\u00eda estrat\u00e9gica",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/opinion/soy-runner-odio-que-nos-hemos-convertido",
+   "title": "Soy runner y odio en lo que nos hemos convertido",
+   "tier": 3,
+   "kind": "analysis"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/consumoclaro/empiezan-rebajas-2027-descuentos-llegan-enero-zara-mango-resto-tiendas_1_13765867.html",
+   "title": "Cu\u00e1ndo empiezan las rebajas 2027: los descuentos que llegan en enero a Zara, Mango y el resto de tiendas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/sociedad/supremo-avala-absolver-joven-18-anos-abuso-sexual-menor-12-madurez-desborda-edad_1_13767767.html",
+   "title": "El Supremo avala absolver a un joven de 18 a\u00f1os por abuso sexual a una menor de 12 porque su madurez \"desborda su edad\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/viajes/ciudad-espanola-recibe-ano-nuevo-lluvia-caramelos-tradicion-siglo-xvi-pm_1_13768246.html",
+   "title": "La ciudad espa\u00f1ola que recibe el A\u00f1o Nuevo con una lluvia de caramelos y una tradici\u00f3n del siglo XVI",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/viajes/burgos-abrio-puertas-1850-considerada-libreria-antigua-espana-pm_1_13767725.html",
+   "title": "Est\u00e1 en Burgos, abri\u00f3 sus puertas en 1850 y es considerada la librer\u00eda m\u00e1s antigua de Espa\u00f1a",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/quedan-pensiones-partir-1-enero-2027-minimas-maxima-no-contributivas_1_13764105.html",
+   "title": "As\u00ed quedan todas las pensiones a partir del 1 de enero de 2027: m\u00ednimas, m\u00e1xima y no contributivas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/quedan-cuantias-ingreso-minimo-vital-2027_1_13757848.html",
+   "title": "As\u00ed quedan las cuant\u00edas del ingreso m\u00ednimo vital en 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/otros/1913-periodista-ingles-desato-adicciones-raras-historia-2026-xataka-se-suma-a-ella-para-celebrar-fin-ano",
+   "title": "En 1913, un periodista ingl\u00e9s desat\u00f3 una de las \"adicciones\" m\u00e1s raras de la historia. En 2026, Xataka se suma a ella para celebrar el fin de a\u00f1o",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/sociedad/feliz-gente-cientificos-creen-haberlo-descubierto-analizar-millon-datos_1_13764787.html",
+   "title": "\u00bfQu\u00e9 hace feliz a la gente? Estos cient\u00edficos creen haberlo descubierto tras analizar un mill\u00f3n de datos",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/magnet/ingleses-llevan-600-anos-utilizando-sendero-primera-regla-saber-cuando-salir-corriendo-equivocarse-hora-puede-salir-muy-caro",
+   "title": "Los ingleses llevan 600 a\u00f1os utilizando un sendero. La primera regla es saber cu\u00e1ndo salir corriendo: equivocarse de hora puede salir muy caro",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/energia/espana-produce-cada-vez-electricidad-renovable-estudio-advierte-que-puede-pasar-cuando-llega-tarde-sol-viento",
+   "title": "Espa\u00f1a produce cada vez m\u00e1s electricidad renovable, pero un estudio advierte de lo que puede pasar cuando llega una tarde sin sol ni viento",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/robotica-e-ia/empresa-ha-disenado-electrodomestico-dos-rtx-4090-idea-aprovechar-algo-que-solemos-desperdiciar",
+   "title": "Una empresa ha dise\u00f1ado un electrodom\u00e9stico con dos RTX 4090. La idea es aprovechar algo que solemos desperdiciar",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/espacio/a-11-5-anos-luz-tierra-hay-estrella-emitiendo-senal-radio-que-no-deberia-estar-ahi-apunta-a-planeta-oculto",
+   "title": "A 11,5 a\u00f1os luz de la Tierra hay una estrella emitiendo una se\u00f1al de radio que no deber\u00eda estar ah\u00ed: apunta a un planeta oculto",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/viajes/localidad-leonesa-visitar-castillo-gotico-casas-solariegas-edificio-recuerda-gaudi-pm_1_13767707.html",
+   "title": "La localidad leonesa en la que visitar su castillo g\u00f3tico, sus casas solariegas y hasta un edificio que recuerda a Gaud\u00ed",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/spin/leyenda-explica-vecinos-pequeno-pueblo-pirenaico-cuelgan-puertas-casas-flor-llamada-carlina-pm_1_13767728.html",
+   "title": "La leyenda que explica por qu\u00e9 los vecinos de este peque\u00f1o pueblo pirenaico cuelgan en las puertas de sus casas una flor llamada carlina",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/magnet/que-queria-decir-zhuangzi-arbol-torcido-vive-su-propia-vida-recto-acaba-convertido-tablas",
+   "title": "Qu\u00e9 quer\u00eda decir Zhuangzi: \"El \u00e1rbol torcido vive su propia vida; el recto acaba convertido en tablas\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+   "title": "La IA est\u00e1 cambiando el mapa energ\u00e9tico de Espa\u00f1a: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/energia/ciudades-pueden-tener-miles-pequenas-centrales-electricas-repartidas-construir-sola-nueva",
+   "title": "Las ciudades pueden tener miles de peque\u00f1as centrales el\u00e9ctricas repartidas sin construir una sola nueva",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/cuba-reconoce-fabricaba-drones-defensivos-instalacion-militar-atacada-eeuu_1_13769649.html",
+   "title": "Cuba reconoce que fabricaba drones \"defensivos\" en la instalaci\u00f3n militar atacada por EEUU",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/espacio/gmv-seguira-vigilando-basura-espacial-torrejon-nadie-se-ha-presentado-al-concurso",
+   "title": "GMV seguir\u00e1 vigilando la basura espacial desde Torrej\u00f3n: nadie m\u00e1s se ha presentado al concurso",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/castilla-y-leon/politica/consejeria-agricultura-ganaderia-vox-da-marcha-mantendra-centro-lobo-cambios-gestion_1_13768586.html",
+   "title": "La Consejer\u00eda de Agricultura y Ganader\u00eda de Vox da marcha atr\u00e1s: mantendr\u00e1 el Centro del Lobo sin cambios en la gesti\u00f3n",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/movilidad/mayor-fabricante-coches-mundo-cierra-sus-fabricas-historicas-estara-parada-cinco-anos",
+   "title": "El mayor fabricante de coches del mundo cierra una de sus f\u00e1bricas hist\u00f3ricas: estar\u00e1 parada cinco a\u00f1os",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/politica/psoe-acudira-ronda-feijoo-bng-erc-desmarcan_1_13768272.html",
+   "title": "El PSOE acudir\u00e1 a la ronda de Feij\u00f3o mientras BNG y ERC se desmarcan",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/movilidad/felipe-sacristan-mecanico-esta-averia-muy-cara-que-se-evita-siendo-tranquilos-manana",
+   "title": "Felipe Sacrist\u00e1n, mec\u00e1nico: \"Esta es una aver\u00eda muy cara que se evita siendo tranquilos por la ma\u00f1ana\"",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/spin/deportes/torneo-cuatro-trampolines-historica-competicion-saltos-esqui-estrena-categoria-femenina-pm_1_13767819.html",
+   "title": "As\u00ed es el Torneo de los Cuatro Trampolines, la hist\u00f3rica competici\u00f3n de saltos de esqu\u00ed que estrena categor\u00eda femenina",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/internacional/diaz-canel-advierte-revolucion-cubana-peores-amenazas-68-aniversario_1_13769538.html",
+   "title": "D\u00edaz-Canel advierte que la Revoluci\u00f3n cubana est\u00e1 \"bajo las peores amenazas\" en su 68 aniversario",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/consumoclaro/buena-guarnicion-cambia-plato-tres-ideas-ultima-hora-completar-cena-nochevieja_1_13757906.html",
+   "title": "Una buena guarnici\u00f3n cambia el plato: tres ideas de \u00faltima hora para completar tu cena de Nochevieja",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/viajes/nuevo-museo-sorolla-palacio-siglo-xviii-espacios-culturales-descubrir-espana-2027-pm_1_13767646.html",
+   "title": "Del nuevo museo de Sorolla a un palacio del siglo XVIII: los espacios culturales que descubrir en Espa\u00f1a en 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/magnet/hay-quien-paga-le-saquen-al-perro-china-tambien-hay-gente-paga-para-sacarle-perro-a-otro",
+   "title": "Hay quien paga para que le saquen al perro. En China tambi\u00e9n hay gente ahora que paga para sacarle el perro a otro",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/spin/cuadrantidas-inauguran-calendario-astronomico-2027-ver-primera-gran-lluvia-estrellas-ano-pm_1_13767654.html",
+   "title": "Las cuadr\u00e1ntidas inauguran el calendario astron\u00f3mico de 2027: cu\u00e1ndo y c\u00f3mo ver la primera gran lluvia de estrellas del a\u00f1o",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/sociedad/video-imagenes-destacadas-2026_1_13769117.html",
+   "title": "V\u00cdDEO | Las im\u00e1genes m\u00e1s destacadas de 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/sociedad/el-tiempo/tiempo-ano-nuevo-bajan-temperaturas-persisten-lluvias-viento-fuerte-norte-1-enero-pm_1_13768036.html",
+   "title": "El tiempo en A\u00f1o Nuevo: bajan las temperaturas y persisten las lluvias y el viento fuerte en el norte este 1 de enero",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/energia/alemania-quiere-despedirse-carbon-tiene-problema-necesitara-25-3-gw-nuevas-centrales-gas",
+   "title": "Alemania quiere despedirse del carb\u00f3n, pero tiene un problema: necesitar\u00e1 hasta 25,3 GW de nuevas centrales de gas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
+   "title": "El c\u00f3digo de Windows 3.1 aparece en internet 34 a\u00f1os despu\u00e9s. Estaba escondido en un disco de IBM",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/magnet/llaman-rey-llaveros-valladolid-74-anos-tiene-4-000-ejemplares-muchos-rescatados-calles-basura",
+   "title": "Lo llaman el rey de los llaveros, es de Valladolid y con 74 a\u00f1os tiene m\u00e1s de 4.000 ejemplares, muchos rescatados de las calles y la basura",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/cultura/muere-73-anos-louie-perez-fundadores-lobos-mitica-banda-triunfo-bamba_1_13769103.html",
+   "title": "Muere a los 73 a\u00f1os Louie P\u00e9rez, uno de los fundadores de Los Lobos, la m\u00edtica banda que triunf\u00f3 con 'La Bamba'",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/nacional/cuenta-atras-congreso-para-investir-feijoo-constitucion-los-grupos-4-enero-consultas-candidato-7-voto-13_7079641_0.html",
+   "title": "El Congreso prepara la cuenta atr\u00e1s de la investidura de Feij\u00f3o, que encara su ronda de contactos con cr\u00edticas del PSOE y el 'desaire' de los nacionalistas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/spin/cientificos-fabricar-principal-ingrediente-cemento-apenas-20-segundos-utilizando-microondas-alcanzan-2-400-grados-pm_1_13767489.html",
+   "title": "Los cient\u00edficos consiguen fabricar el principal ingrediente del cemento en apenas 20 segundos utilizando microondas que alcanzan los 2.400 grados",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Xataka",
+   "url": "https://www.xataka.com/telecomunicaciones/explicacion-que-sigues-recibiendo-llamadas-comerciales-prefijo-400",
+   "title": "La explicaci\u00f3n por la que sigues recibiendo llamadas comerciales sin el prefijo 400",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/un-tema-al-dia/podcast-acampada-sol-r_132_13751961.html",
+   "title": "\ud83c\udf99 PODCAST | Una acampada en Sol [R]",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/motor/novedades/cupra-raval-estrena-tecnologia-alta-precision-garantizar-calidad-piezas_1_13766099.html",
+   "title": "El Cupra Raval estrena tecnolog\u00eda de alta precisi\u00f3n para garantizar la calidad de sus piezas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/economia/calendario-laboral-2027-nueve-festivos-comunidades-cuatro-puentes-espana_1_13764072.html",
+   "title": "El calendario laboral de 2027: nueve festivos para todas las comunidades y cuatro puentes en toda Espa\u00f1a",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/andalucia/aaron-primer-bebe-andaluz-2027-nace-hospital-poniente-almeria-00-01-horas_1_13769116.html",
+   "title": "Aaron, primer beb\u00e9 andaluz de 2027, nace en el Hospital de Poniente de Almer\u00eda a las 00.01 horas",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/internacional/papa-afirma-primera-homilia-2027-que-culto-poder-aceleracion-tecnologica-no-da-salvacion_7079614_0.html",
+   "title": "El papa afirma en la primera homil\u00eda de 2027 que \"el culto al poder y la aceleraci\u00f3n tecnol\u00f3gica\" no da la salvaci\u00f3n",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "20minutos",
+   "url": "https://www.20minutos.es/viajes/destinos/doce-pasas-1-250-drones-los-pies-arena-asi-se-recibe-ano-nuevo-algarve_7073276_0.html",
+   "title": "Doce pasas, m\u00e1s de 1.250 drones y los pies en la arena: as\u00ed es como se recibe el A\u00f1o Nuevo en el Algarve",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "elDiario.es",
+   "url": "https://www.eldiario.es/cultura/lapiz-mejores-ilustraciones-2026-eldiario-cultura_3_13703233.html",
+   "title": "La actualidad, a vista de l\u00e1piz: las mejores ilustraciones de 2026 en elDiario.es",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/mundo/articulo/raul-castro-ruz-rompio-el-silencio-en-medio-de-la-crisis-de-cuba-y-estados-unidos-esto-dijo/202648",
+   "title": "Ra\u00fal Castro Ruz rompi\u00f3 el silencio en medio de la crisis entre Cuba y Estados Unidos; esto dijo",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Semana",
+   "url": "https://www.semana.com/mundo/noticias-estados-unidos/articulo/donald-trump-vaticina-lo-que-pasara-con-la-familia-de-raul-castro-y-el-regimen-cubano-lo-dijo-durante-la-cena-de-fin-de-ano/202719",
+   "title": "Donald Trump vaticina lo que pasar\u00e1 con la familia de Ra\u00fal Castro y el r\u00e9gimen cubano: lo dijo durante la cena de fin de a\u00f1o",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "South China Morning Post",
+   "url": "https://www.scmp.com/news/asia/south-asia/article/3380034/rescuers-search-avalanche-survivors-kashmir-where-dozens-are-feared-dead",
+   "title": "Rescuers search for avalanche survivors in Kashmir where dozens are feared dead",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4265131/the-one-worst-thing-about-seven-great-programming-languages.html",
+   "title": "The one worst thing about seven great programming languages",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Foreign Affairs",
+   "url": "https://www.foreignaffairs.com/cuba/trump-has-no-plan-cuba-ricardo-zuniga",
+   "title": "Trump Has No Plan for Cuba",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Foreign Policy",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1pUSXVWaXBSQlRzcHdZd3FHS1NydzRlczBuUm92aE1oZXV4YlgyOUFTN01RQ3FrX0RyM0Z3OF9MQVA1OGFQQ0pmT0ZsNlhSVnN4cnNwN1prV09Ba3gzVFdjN3pKQjhFejVfbFdWZXpzTGhNblBtcWZ5SDViQlQ1RkViX3FTdWk4V3ZSUEdyV0pDN0tybzdsb0tqc3ljRm83SmpmaHU4dXY?oc=5",
+   "title": "What Trump Really Wants From Cuba",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Roll Call",
+   "url": "https://rollcall.com/2026/12/28/president-donald-trump-launches-overnight-precision-strike-on-cuba",
+   "title": "President Donald Trump launches overnight \u2018precision strike\u2019 on Cuba",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Foreign Policy",
+   "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027",
+   "title": "What Trump\u2019s Cuba Attack Means for 2027",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Atlantic Council",
+   "url": "https://www.atlanticcouncil.org/dispatches/on-cuba-what-is-trumps-end-goal",
+   "title": "On Cuba, what is Trump\u2019s end goal?",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Stack Overflow Blog",
+   "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in",
+   "title": "What about Bob? The coding agent with governance baked in",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4263460/tech-luminaries-we-lost-in-2026.html",
+   "title": "16 tech luminaries we lost in 2026",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Middle East Monitor",
+   "url": "https://www.middleeastmonitor.com/20270101-5200-children-in-gaza-await-permission-to-travel-abroad-for-treatment",
+   "title": "5,200 children in Gaza await permission to travel abroad for treatment",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-28T06:09:59+00:00",
+   "scale": 2.0,
+   "permanence": 5.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-28T06:09:59+00:00"
+}

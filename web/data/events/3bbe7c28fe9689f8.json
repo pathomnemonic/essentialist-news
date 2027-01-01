@@ -1,19 +1,22 @@
 {
  "id": "3bbe7c28fe9689f8",
- "headline": "SpaceX proposes Lunarlink satellite network for Earth-Moon communications",
- "consensus_summary": "SpaceX has submitted a regulatory filing to the U.S. Federal Communications Commission detailing plans for a 605-satellite network named Lunarlink. The proposed constellation is designed to provide high-speed internet, navigation, and data relay services between Earth, cis-lunar space, and the lunar surface. The architecture includes 288 satellites in lunar orbit, 317 relay satellites, and camera-equipped orbiters intended to support future lunar missions, including NASA's Artemis program.",
- "summary_long": "SpaceX has filed an application with the U.S. Federal Communications Commission outlining a proposed lunar communication and navigation network called Lunarlink. The system would consist of 605 total satellites, featuring 288 spacecraft operating in lunar orbit and 317 relay satellites connecting the Moon to Earth's existing Starlink infrastructure. The network is intended to provide optical and radio-frequency data transmission, navigation telemetry, and near-real-time surface imaging to support upcoming lunar missions and permanent base operations. Because satellites in lunar orbit face harsher radiation environments than those within Earth's magnetosphere, the proposed system will require specialized engineering, including enhanced radiation shielding. While the filing represents a detailed design and a formal request for regulatory waivers, the deployment timeline remains subject to FCC approval and the broader schedule of crewed lunar exploration programs.",
- "simple_summary": "SpaceX wants to build a new satellite internet network for the Moon. The system would help spaceships and astronauts talk to Earth and navigate safely on the lunar surface. The company has asked American regulators for permission to launch the satellites.",
+ "headline": "SpaceX proposes Lunarlink satellite network to connect Earth and the Moon",
+ "consensus_summary": "SpaceX has submitted a regulatory filing to the U.S. Federal Communications Commission detailing plans for a 605-satellite constellation named Lunarlink. The proposed network is designed to provide high-speed internet, communications, and navigation data to lunar missions, spacecraft in transit, and future bases on the Moon. The system would use lunar orbiters communicating through relay satellites connected to the terrestrial Starlink network. SpaceX is requesting limited waivers from the FCC for components that do not fit existing orbital licensing templates.",
+ "summary_long": "SpaceX has submitted a regulatory filing to the U.S. Federal Communications Commission detailing plans for Lunarlink, a proposed constellation of 605 satellites designed to establish a dedicated communications and navigation network between Earth and the Moon. The system would consist of lunar orbiters to provide coverage for missions on and around the lunar surface, supported by relay satellites to route data back to the terrestrial Starlink network using optical signals and radio beams. The proposed infrastructure is intended to lower communication costs and support autonomous rovers and crewed missions, such as NASA's Artemis program. Because the satellites would operate outside the protection of Earth's magnetosphere, they would require specialized radiation shielding. SpaceX is currently seeking limited waivers from the FCC for specific components not fully covered by current licensing frameworks, with plans to begin deployment within the next few years.",
+ "simple_summary": "SpaceX wants to build a new satellite network in space to connect Earth and the Moon. The system would help spaceships talk to Earth and guide robotic rovers on the Moon. SpaceX has asked United States regulators for permission to start building the network.",
  "sources_differ": null,
  "scale": 3.0,
  "permanence": 3.0,
  "composite": 3.0,
  "pre_score": 5.0,
- "score_flags": [],
+ "score_flags": [
+  "intent_cap"
+ ],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
-  "AI & Technology"
+  "AI & Technology",
+  "Science & Medicine"
  ],
  "source_count": 5,
  "outlet_count": 5,
@@ -28,7 +31,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Space"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
