@@ -1,19 +1,25 @@
 {
  "id": "df37f6197dc18576",
- "headline": "What happened to AI that made it so good at math this year?",
- "consensus_summary": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes.",
- "summary_long": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes. While the University of California, Los Angeles, professor was nominally there to promote his new book, the conversation very quickly turned to artificial intelligence and its rampage through the math world. Tao claimed that there were two words that explained how AI got so good at math: \u201creinforcement learning.\u201d Reinforcement learning, often abbreviated RL, is a very old technique in AI\u2014much older than the large language models from the likes of OpenAI and Anthropic.",
- "simple_summary": "At a November talk in Brooklyn, N.Y., mathematician Terence Tao proclaimed to a room of colleagues that he knew the source of their woes.",
- "sources_differ": null,
- "scale": 4.5,
- "permanence": 4.5,
- "composite": 4.5,
+ "headline": "AI models achieve major breakthroughs in advanced mathematics driven by reinforcement learning",
+ "consensus_summary": "Artificial intelligence systems have solved multiple long-standing mathematical problems and proofs over the past year, aided heavily by a re-emergence of reinforcement learning techniques. Researchers and mathematicians attribute the sudden leap in mathematical capability to the effectiveness of verification-based reward signals, mirroring the earlier rapid adoption of AI in software programming.",
+ "summary_long": "Artificial intelligence systems have achieved unprecedented breakthroughs in advanced mathematics over the past year, successfully tackling centuries-old problems, Millennium Prize challenges, and complex proofs. Mathematicians and computer scientists attribute this rapid capability leap primarily to the application of reinforcement learning\u2014a technique that iteratively grades and tunes models based on predefined goals and verification signals. While leading AI firms keep their exact training methodologies proprietary, experts note that the crisp, verifiable nature of mathematical logic provides the ideal environment for reinforcement learning to operate, paralleling how AI transformed software development through automated coding assistants.",
+ "simple_summary": "Artificial intelligence is suddenly getting very good at solving difficult math problems. Computers are learning to do this by using a trial-and-error method called reinforcement learning, where they get rewarded when they find the right answer.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "While Scientific American focuses on the technical drivers of AI math capabilities, other reporting outlets emphasize concurrent environmental and climate victories."
+  }
+ ],
+ "scale": 7.5,
+ "permanence": 7.0,
+ "composite": 7.2,
  "pre_score": 4.6,
  "score_flags": [],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Science & Medicine"
  ],
  "source_count": 4,
  "outlet_count": 4,
@@ -27,7 +33,9 @@
  ],
  "translated_from": null,
  "regions": [],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -71,9 +79,9 @@
  "score_history": [
   {
    "at": "2026-12-29T19:00:29+00:00",
-   "scale": 4.5,
-   "permanence": 4.5,
-   "composite": 4.5
+   "scale": 7.5,
+   "permanence": 7.0,
+   "composite": 7.2
   }
  ],
  "event_date": "2026-12-29T19:00:29+00:00"
