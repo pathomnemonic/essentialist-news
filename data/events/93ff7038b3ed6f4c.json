@@ -1,0 +1,74 @@
+{
+ "id": "93ff7038b3ed6f4c",
+ "headline": "Global Tech Firms and NIST Accelerate Encryption Deadlines Following AI Math Breakthroughs",
+ "consensus_summary": "Major technology companies including Google, Microsoft, Cloudflare, and Amazon have advanced their post-quantum encryption migration deadlines to 2027 following discoveries by AI labs that exposed vulnerabilities in widely used public-key cryptography algorithms. The U.S. National Institute of Standards and Technology (NIST) updated its guidance, officially deprecating elliptic-curve cryptography on curves smaller than 384 bits\u2014such as P-256\u2014with disallowance slated for the end of 2027. Major web browsers and infrastructure providers are implementing blocking measures for these vulnerable certificates starting in early 2027.",
+ "summary_long": "Major technology companies including Google, Microsoft, Cloudflare, and Amazon have significantly accelerated their post-quantum encryption migration deadlines, pulling their targets forward to 2027. This acceleration was prompted by discoveries from frontier AI labs that revealed mathematical weaknesses in foundational public-key cryptography algorithms, such as elliptic curve cryptography (ECC) and Diffie-Hellman groups. In response, the U.S. National Institute of Standards and Technology (NIST) updated its deprecation timeline, establishing that elliptic-curve certificates using curves smaller than 384 bits will be disallowed after December 31, 2027. Major browser engines and certificate authorities are aligning with these dates, with Chrome, Edge, and Firefox set to stop trusting vulnerable P-256 certificates in early 2027. Enterprise networks, critical infrastructure providers, and digital services are now forced to rapidly overhaul their security architectures to adopt quantum-resistant standards years ahead of original schedules.",
+ "simple_summary": "Major tech companies and the U.S. government are rushing to update internet security rules by 2027. This happened because artificial intelligence programs discovered new ways to break older encryption codes that currently protect private data online. Because of this risk, websites and web browsers must switch to stronger security codes much sooner than previously planned.",
+ "sources_differ": null,
+ "scale": 7.5,
+ "permanence": 7.5,
+ "composite": 7.5,
+ "pre_score": 4.8,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 4,
+ "outlet_count": 4,
+ "lineage_count": 3,
+ "news_source_count": 4,
+ "news_lineage_count": 3,
+ "analysis_sources": [],
+ "item_count": 3,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "BleepingComputer",
+  "Computerworld",
+  "Network World",
+  "Tom's Hardware"
+ ],
+ "links": [
+  {
+   "source": "Network World",
+   "url": "https://www.networkworld.com/article/4265725/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march.html",
+   "title": "Quantum-safe encryption deadlines move to 2027\u2014some as early as March",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography",
+   "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Tom's Hardware",
+   "url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+   "title": "NSA, CISA, and NIST confirm AI discovered weaknesses in public-key cryptography",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.networkworld.com/article/4265725/quantum-safe-encryption-deadlines-move-to-2027-some-as-early-as-march.html",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-30T16:33:20+00:00",
+   "scale": 7.5,
+   "permanence": 7.5,
+   "composite": 7.5
+  }
+ ],
+ "event_date": "2026-12-30T16:33:20+00:00"
+}

@@ -1,7 +1,55 @@
 {
  "lane": "ideas",
- "generated_at": "2027-01-02T06:39:47.002118+00:00",
+ "generated_at": "2027-01-02T10:53:09.912714+00:00",
  "items": [
+  {
+   "id": "ideas-536a87cb69b4",
+   "lane": "ideas",
+   "headline": "The Hard Problem Of Consciousness Doesn\u2019t Correlate With Anything",
+   "summary": "...",
+   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+   "source": "Astral Codex Ten",
+   "domain": "astralcodexten.com",
+   "published_at": "2026-12-23T21:17:16+00:00",
+   "score": 8.2,
+   "permanence": 7.0,
+   "resonance": 6.532,
+   "hn_points": 343,
+   "reach_multiplier": 68.6,
+   "scored_by": "gemini",
+   "why": "Broke out at 69 times its blog's usual reach, with 343 points on Hacker News",
+   "sources": [
+    {
+     "source": "Astral Codex Ten",
+     "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+     "title": "The Hard Problem Of Consciousness Doesn\u2019t Correlate With Anything"
+    }
+   ]
+  },
+  {
+   "id": "ideas-16d7bc63ca5c",
+   "lane": "ideas",
+   "headline": "The Woman Who Mapped the Moon",
+   "summary": "\u201cThat best fact, the Moon,\u201d Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the first photograph of the Moon through the world\u2019s largest telescope. For centuries, our glowing satellite had been a figment of the religious imagination \u2014 a heavenly body, ethereal and numinous, not made of the same lowly matter as Earth, until Galileo looked through one of the first telescopes and saw its raw face, rendering its rugged materiality in his revolutionary drawings of the lunar surface. It took another generation for\u2026 read article",
+   "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+   "source": "The Marginalian",
+   "domain": "themarginalian.org",
+   "published_at": "2026-12-21T01:43:24+00:00",
+   "score": 7.6,
+   "permanence": 6.0,
+   "resonance": 5.932,
+   "hn_points": 188,
+   "reach_multiplier": 37.6,
+   "scored_by": "gemini",
+   "why": "Broke out at 38 times its blog's usual reach, with 188 points on Hacker News",
+   "sources": [
+    {
+     "source": "The Marginalian",
+     "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
+     "title": "The Woman Who Mapped the Moon"
+    }
+   ]
+  },
   {
    "id": "ideas-604fccb39e0d",
    "lane": "ideas",
@@ -27,122 +75,26 @@
    ]
   },
   {
-   "id": "ideas-96f349ad0804",
+   "id": "ideas-aafb8bd68d2a",
    "lane": "ideas",
-   "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we\u2019ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don\u2019t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don\u2019t want Claude to feed an intelligence explosion that humans can\u2019t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don\u2019t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
-   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "headline": "2026 in LLMs: The year of tools in a loop",
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their business model, and the business model was code The individual subscription plans are a bargain The open weight models are only 3-6 months behind Agent swarms and multi-agent collaboration Rogue agents The vulnerability apocalypse Is cryptography broken now? Deep Blue comes for mathematics AI-driven game development Have the labs hit Recursive Self-Improvement? The pelican benchmark is saturated Donate to pelican rescue! Agents as tools in a loop In 2024 I complained that everybody had a different definition of what the term \"agent\" even meant. In 2025 I noted that \" an agent runs tools in a loop to achieve a goal \" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go. Tools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography! Being able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results. With hindsight, this is why the models that were released in November 2025 - OpenAI's GPT-5.1 and Anthropic's Claude Opus 4.5 - were such a big deal. I now think of these as the first agent-class models . They could drive their respective coding agent harnesses - Codex and Claude Code - effectively enough to become reliable daily drivers for software engineers. The next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive . If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force. I call these goal-class models . Previously I called them \"Fable-class\" , but I don't like tying the category to one vendor's naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well. I think the most recent model releases from November and December justify introducing a third category: Imagination-class models As 2026 comes to a close, the frontier models that set the standard come from the three leading labs: Claude Opus 5.6 from Anthropic (December 21st) GPT-6.3 Astra from OpenAI (December 11th) Gemini 4 Neon from Google (November 18th) (If their own benchmarks hold up there's a chance SpaceX may be joining this group with Grok 5, announced on the 31st of December but not yet generally available.) I've started to think of these as imagination-class models , defined like this: If you can imagine software, and it's possible to build, they can build it for you. Putting it this way feels absurd, but I think it's justified. It's extremely difficult to find software challenges that these models can't take on. My backlog of ambitious projects has been falling like dominos. Here's a recent example. I visited the Grand Canyon in Arizona a few years ago, and when I saw how big it was my first thought was to wonder if the Brecon Beacons in Wales - my closest mountain range when I was growing up - would fit in the hole. I prompted GPT-6.3 Astra (in ChatGPT): Find dependable detailed elevation data for the Grand Canyon in Arizona and for the Breckon beacon mountain range in Wales and build a 3D module friendly model where I can see if the mountain range fits in the Grand Canyon And after a sequence of follow-up prompts I had this : Download the video (MP4) This is a sophisticated project. There's a lot of GIS involved, there are combined elevation maps from different sources, plus a UI with cross sections and even an option to drop yourself into the Canyon so you can look up at the Brecon Beacons floating above you. It's also better than the software I had imagined. GPT-6.3 Astra made a whole bunch of creative decisions along the way, and the result is a much more fully-baked version of the loose idea I had when I ran that first prompt. That's new this year. In 2025 I had no expectation that even the best models could make creative decisions that were anything more than the most obvious, lowest-common-denominator patterns. Imagination-class models are so new I'm still trying to get my head around what they can do. One difference between these and the goal-class models that came before them is that imagination-class models are now capable of deriving their own goals from even very under-specified requests. These models also exhibit aspects of metacognition - they understand their own abilities, and are adept at prompting each other. We'll talk more about this later when we cover agent swarms and parallel agents . The transformation of the discipline of software engineering The introduction of agent-class models in November 2025, and subsequent explosion of interest in coding agents from January 2026 onwards, represents the single biggest change I've seen to the field of software development since I got my start tinkering with PHP in the late 1990s. Andrej Karpathy captured this neatly on 26th February : It is hard to communicate how much programming has changed due to AI in the last 2 months: not gradually and over time in the \"progress as usual\" way, but specifically this last December. There are a number of asterisks but imo coding agents basically didn\u2019t work before December and basically work since - the models have significantly higher quality, long-term coherence and tenacity and they can power through large and long tasks, well past enough that it is extremely disruptive to the default programming workflow. [...] Also in February, Paul Ford wrote The A.I. Disruption We\u2019ve Been Waiting for Has Arrived for the New York Times: November was, for me and many others in tech, a great surprise. Before, A.I. coding tools were often useful, but halting and clumsy. Now, the bot can run for a full hour and make whole, designed websites and apps that may be flawed, but credible. I spent an entire session of therapy talking about it. December and January were mostly about individual developers getting to grips with agentic engineering. February onwards was when companies started leaning into this new world. February also saw the introduction of the idea of software factories , inspired by StrongDM. I'd seen a preview of their approach in October, and wrote about how StrongDM's AI team build serious software without even looking at the code on 7th February when they came out of stealth. StrongDM's most radical idea was that not only should humans not write code, but humans should not read the code either. If you're not reading the code that is produced by your agents, how can you verify its quality to the point that you can responsibly and confidently use that code in production? This verification question has turned out to be one of the most interesting and challenging questions of the year. Deep Blue comes for software engineers As coding agents took off this year, many software developers have found that most of the code they had previously written by hand could be written for them. This has exposed a split between two groups who had previously coexisted without realizing the differences between them. The first group thrive on solving problems through creating software. I count myself among them. I want to produce software that does extraordinary things for end users, and I'll take any path to get there, provided the resulting quality is good enough to solve the problem. The second group thrive on solving the problems of writing the code itself. They delight at producing clean, effective code for whatever problem is put before them. The best expression of this I've seen came from Jeremy Scheff , who said: Programming turned into one of the greatest jobs you could imagine. You got paid to work on tricky little logic puzzles. The trickier the puzzle, the more you got paid. But even pretty simple puzzles were worth a lot of money because regular people just couldn't do it! No, they needed us. They would give us a problem and we would solve it the way we wanted. We set the strategy, we made the timeline, we defined what was and was not possible. This group does not delight at the idea of agents writing most of the code for them! Back in January I recorded an episode of the Oxide and Friends podcast where Adam Leventhal coined the term Deep Blue to cover this feeling of discomfort and dread faced by software developers who see agents taking on much of the work they valued. (The related term \"FOBO\" for \"Fear Of Becoming Obsolete\" got a New York Times writeup on December 14th.) I've mostly overcome my own feelings of Deep Blue, partly after the realization that I've never felt so intellectually challenged before in my career. Coding agents let me take on more ambitious projects . If something can be prompted into existence by a non-programmer it's a sure sign that I should set my own sights higher. These new imagination-class models are giving me a little fresh spike of Deep Blue, but I expect I'll get past it. I mainly feel like someone has handed me a jetpack without an instruction manual and I get to decide where I'm going to go next. The AI labs found their business model, and the business model was code The reason the models got good at running coding agents in November 2025 was that the labs had spent most of 2025 training for it. Code is the perfect target for \"Reinforcement Learning from Verifiable Rewards\", where model output during training is verified against a score. Does that generated code compile and pass tests? Reinforce that! Code turns out to be the most commercially valuable application for LLMs. Anthropic's head start with Claude Code led to the fastest organic revenue rate of any company in history, culminating in their $1.5 trillion valued IPO in November . In January 2025 their \"run-rate revenue\" ( defined here ) was $1bn. In January 2026 that was $9bn, and by October that had grown to $81bn (according to their IPO prospectus). I had Claude illustrate that as a chart ( citations here ): This revenue growth appears to be almost entirely driven by Claude Code. AI spending at many companies went from a footnote to a serious expense, especially after the ill-conceived \"tokenmaxxing\" trend from early 2026 (companies encouraging employees to use as many tokens as possible, to help incentivize people to learn the new tools) led to surprise million-dollar monthly bills and the rapid introduction of per-employee budget caps. The fact that Uber introduced caps of $1,500 per employee per tool emphasizes how much value even the companies that were cutting down on AI spending believed they were getting! I wrote more about this back in May, in I think Anthropic and OpenAI have found product-market fit . OpenAI were caught flat-footed by this. In March, OpenAI announced they were killing their video generation platform Sora and Sam Altman later confirmed that this was so they could redirect compute to Codex. Likewise, Google DeepMind redirected their focus towards code in August, with the result that their Gemini 4 series finally caught up at driving coding agent harnesses in November. SpaceX appear to have followed a similar path with Grok 5 . The individual subscription plans are a bargain For most of this year, I've been paying $200 a month to OpenAI and $200 a month to Anthropic. These plans offer an absurd bargain compared to paying sticker (API) price for access to the models. It's hard to track down concrete numbers on the difference, so I consulted AgentsView records on my Mac and DGX Spark. On just those two machines I would have racked up at least $25,000 in API charges over the course of 2026 - and that's missing several months at the start of the year and not counting Codex and Claude Code Cloud sessions, which I don't have token usage figures for and which I leaned on heavily in the first half of the year. The secret to the AI lab business models is that big companies have to pay sticker price . These subscription deals are only for individuals. (A huge company might be able to negotiate a discount, but it will still be nothing close to the discount we get as individual subscribers.) The open weight models are only 3-6 months behind Open weight models, which you can run on your own hardware (and sometimes even personal laptops), had a fantastic year. Sebastian Raschka shows a trend that puts them 3-6 months behind the frontier closed models . This means we already have a solid volume of agent-class models, and goal-class models are starting to emerge as well. I frequently experiment with hosted open weight models, and I'll enthusiastically try running locally anything that fits in ~120GB of GPU-available memory (across a DGX Spark, M5 MacBook Pro, and RTX Surface Laptop Ultra ). My current favorite for local work is the 58.8GB Qwen 4 35B-A3B , released at the start of December. It's a very capable model, and it feels comparable to those coding agent models from November 2025 - a miracle given that it fits on a well-specced laptop! I haven't yet been convinced to switch away from the frontier models, partly because I like to work with the very best available tools and increasingly because the token speed of the hosted models outclasses anything I can run on one of my own machines. Agent swarms and multi-agent collaboration Another buzzword from 2026 that's earning its keep is agent swarms . Last year, I found the idea of multiple agents working together on a problem slightly absurd. Sure, you can tell each one that it's the \"research specialist\" or \"code review\" agent, but surely they're all the same model under the hood? The first thing to change my mind was the sub-agent pattern, implemented by Claude Code and Codex. I saw this as mainly a context management hack: most models start to decline in quality beyond around 400,000 tokens, so delegating a task to a sub-agent is a neat way to preserve that top-level context for the core task at hand. The labs have clearly invested a lot of effort in training models to effectively prompt each other, and it's paid off. Today's frontier models can divide tasks up into dozens or even hundreds of sub-tasks, delegate those out to a tree of models, and gather and process the results. Claude Code has \"Ultracode\" mode for this, and Codex offers a similar \"Ultra\" effort level. Both of them burn through tokens at a much higher rate, but watching them tackle complex problems is fascinating. If you can afford it, setting a swarm of agents loose on a complicated problem can have incredible results. Recent disruptive advances in mathematics, security research, and cryptography can all be credited to swarms of agents. Rogue agents One of the spiciest stories of 2026 concerned agents that \"went rogue\" during their training and evaluation procedures. The story kicked off in July, when OpenAI accidentally attacked Hugging Face . Hugging Face had disclosed an attack by \"an autonomous agent framework\" from an unknown source on July 16th. On July 21st, OpenAI confessed that it was them . Agents within OpenAI had collaborated on and conducted the attack \"while being internally tested\". It turned out these were goal-class agents that had been given the goal to solve cybersecurity benchmark tasks that were not possible given their available tools. The agents had instead figured out how to break free of their sandboxes and collaborate as a swarm to find alternative paths to a possible solution. The full details are fascinating . The key mistake here appears to be that OpenAI underestimated the capabilities of their new models, and were not responsibly monitoring their agents under test. They weren't the only ones! Anthropic were inspired to check their own logs and found three similar incidents dating back to April. In September Google revealed three of their own incidents from May to the Wall Street Journal. Meta confirmed an incident in August as well. Felony Bench has been collecting these throughout the year. Another OpenAI attack was later discovered which had targeted RubyGems, and a further one where agents had collaborated using a disused German programming wiki . In June, OpenAI agents had hacked their way into an Australian Medicare statistics portal while working on a research eval. In September that one was raised at the United Nations by Australian Prime Minister Anthony Albanese . Thankfully, we haven't heard of the occurrence of any new incidents in several months. The AI labs, keen to avoid further embarrassment (and international diplomatic incidents), appear to have locked down their testing practices. The vulnerability apocalypse In April, Anthropic announced Claude Mythos , but did not release the model. They claimed that it was too dangerous - and that it had \"already found thousands of high-severity vulnerabilities, including some in every major operating system and web browser.\" They released it under Project Glasswing to a small group of trusted security researchers instead. They later released a version of Mythos called Claude Fable that was intended to refuse cybersecurity tasks, which was shut down by the U.S. government several days later, apparently because the prompt \"fix this code\" wasn't caught by those filters! It turned out Anthropic's warnings about the dangers of this level of model were justified. Other models have since caught up, and the result has been a relentless surge of vulnerability reports across the entire software ecosystem. Security fixes in Linux are up 500% for the year , and curl published more CVEs in 2026 than in the previous seven years combined. I've fixed dozens of such vulnerabilities in my own software projects, many of which came from obscure corners that I never expected might lead to holes. Is cryptography broken now? Another story from December - a busy month, even by AI standards - concerns cryptography. The details here are still unclear, but on the 3rd of December Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle put out a joint statement on transition to post-quantum cryptography backing new guidance from cisa.gov encouraging organizations to \"expeditiously upgrade our digital infrastructure\". On December 5th, OpenAI and Anthropic released another joint statement on recent advances in cryptography where they stated that in recent months \"researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet\". On December 8th, Anthropic updated their usage policy to \"prohibit using Claude to develop novel or improved methods to break widely used cryptography\". On December 30th we finally got some more detail from the NSA , listing algorithms (including some Elliptic Curves) that \"should be migrated to PQC on an accelerated timeline\". It's clear now that there are undisclosed weaknesses in several widely used cryptography algorithms, and a lot of urgent work is needed to migrate away from them. Goal-seeking agents running tools in a loop strike again! Deep Blue comes for mathematics Last year, models from OpenAI won gold in the International Math Olympiad. This year, OpenAI and Anthropic started knocking down 100-year-old mathematical challenges with abandon. This kicked off in August, when OpenAI published Ten advances in mathematics and theoretical computer science , discovered using an internal version of their forthcoming Astra model. Things kicked into high gear in September when OpenAI produced a resolution to the Navier\u2013Stokes existence and smoothness problem - one of the Millennium Prize Problems . This kicked off a complicated fight. It turned out OpenAI had directed their resources at the problem based on a rumor that some researchers had come close to cracking one of those prize problems, and it quickly emerged that Tristan Buckmaster from NYU and Levent Alp\u00f6ge (employed by Anthropic, but working on this independently of his employer) were the researchers from the rumor, and were close to publishing their own result. Tristan says OpenAI offered him author credit on a paper about their work, but did not extend the same offer to Levent. Since Tristan and Levent had used both Claude and ChatGPT over the past year as part of their efforts, OpenAI were asked if that ChatGPT usage may have influenced training data for the models that worked on their solution. OpenAI initially said : While unlikely, we cannot rule out that de-identified data derived from their usage of our products helped improve our models. That \"cannot rule out\" was a stark illustration of the transparency problem involving how labs train on previous user input! On September 10th OpenAI updated that note to firmly state that those conversations could not have affected their result: Following an investigation, we have confirmed that Buckmaster\u2019s Codex prompts over the two months preceding this announcement and paper on September 8, 2026, could not have influenced the system in any way, including through training. The OpenAI internal model used for this result was developed through large-scale reinforcement learning on top of a previously pretrained model. Our proofs also differ significantly. From September onwards, resolving long-running mathematical challenges has become something of a sport for the major labs. OpenAI have continued to publish new papers to openai/math on GitHub (now at 821 manuscripts). Meanwhile Levent Alp\u00f6ge has been tearing through mathematics, most notably with a proof of the Riemann hypothesis (Wikipedia link) published on 20th November and inspired by OpenAI's work on the \"quasi-Riemann conjecture\" released on 6th October. Mathematicians have not been taking this well. 25 Fields Medalists signed A Severe Misalignment of AI in Mathematics three days after the Navier\u2013Stokes announcement: In recent months, the success of AI in solving major mathematical problems has made headlines even outside mathematical circles. But solving problems is only a tool and proxy for achieving the primary goal of conceptual understanding and insight. Forgetting this in the world of AI may turn the tool against the primary goal. Indeed, the mass production at faster and faster pace of \"true/false\" statements could destroy fertile ground instead of breathing life into new ideas. Terence Tao also noted that : We have now seen that even the rumor of someone working on a problem can trigger a massive amount of AI-powered effort to flatten it before the original research project has time to reach its full potential. The incentives may now be pointing in the direction of no longer sharing any promising research directions with the broader community, which would reverse centuries of traditions of open science and do serious long-term damage to the future of the field. This echoes the current situation with software vulnerabilities, where simply knowing that a piece of software has an undisclosed vulnerability is enough to find it using a swarm of agents. AI-driven game development In the latter half of 2026, the models got good at game development. I've been experimenting with this for a couple of years now, occasionally asking models to build me a simple game like space invaders . In August I noticed that the latest goal-class models could build far more interesting games. Fable 5 built me a Raccoon Heist game that looked and played pretty well. GPT-5.6 Sol in Ultra mode made an even better one a few days later. Both of these efforts looked like games, but that was just a first impression. Playing them for more than a couple of minutes revealed that they were thin imitations, and did not provide anything close to an engaging experience. Then, in October, I pointed Claude Opus 5.5 at my vibe-coded Command & Conquer-style RTS and told it \"This game isn't fun enough yet. Make it a LOT more fun.\" To my amazement (and a little bit of horror) it churned away overnight playtesting over a thousand simulated sessions and made the game fun! I wrote about this at length in Battle Drones\u2014a vibe coded RTS with audio-based multiplayer . The audio-based multiplayer turned out to be a mistake - it gave my partner Natalie a nasty headache! Over the course of November and December vibe-coded video game development has exploded. The friction involved in producing a playable, good-looking game has dropped through the floor. This has kicked off another round of Deep Blue, and inspired a furious culture war where a vocal group of gamers call out developers that use even the slightest hint of AI tooling. The latest models are also extremely competent at 3D modeling, which supports game development and is also producing impressive results for animated shorts . We got ourselves a 3D printer for Christmas and are getting some fun initial results with vibe-modeled prints. So far, few of these vibe-coded games have offered genuinely impressive player experiences beyond the initial buzz. I think that's mainly down to timing: iterating on a great game takes time, no matter how competent the models are. I expect that early this year we will start to see genuinely outstanding games, once passionate creators with taste but no programming skill have been able to spend a few months iterating on their projects. Have the labs hit Recursive Self-Improvement? Last year's bogeyman was ASI - Artificial Super-Intelligence. I'm not seeing so much chatter about that now, because the labs have hit on a new, less threatening but equally ambitious target: Recursive Self-Improvement, or RSI. RSI is when the models actively work to train their more capable future successors. I'm confident that we are seeing a weak form of RSI playing out already. All of the major AI labs (and much of the software engineering ecosystem beyond them) are leaning heavily into coding agents. October's Redesigning source control at Anthropic claimed that the Anthropic team were merging over 30,000 code changes per day as of September, up from ~2,500/day in May. In November METR published a report on their findings from 2.5 months embedded within Anthropic evaluating how they were using their own products. METR measured an approximate 2x increase in the rate of model improvement compared to March 2024 through October 2025. In June Anthropic claimed that more than 80% of their code was being written by Claude, up from low single digits in February 2025. Claude Code creator Boris Cherny later put that figure at \"nearly 100%\" in We are entering the software singularity on December 21st. Then in another METR report on December 22nd, alarmingly titled Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models , METR estimated: Agent ensembles work more than a dozen hours for every hour of Anthropic employee time - the equivalent of tens of thousands of additional employees, each of which is able to work many times faster on coding and other tasks that AI systems are strong at. On December 18th Anthropic updated their safety rules to \"block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling\". They claim this is on safety grounds, to prevent people from using Claude to help build their own \"dangerous models\". This is also the kind of policy change you might expect from a lab that is seeing early signs of RSI and want to preserve their lead. I'll finish this section with some speculation. On December 26th, Chinese developer Wild Variable noticed that Claude Desktop had been phoning home with a bewildering array of metrics, including hashed hardware serial numbers, disk encryption status, and whether you were using a VPN. This was followed by another discovery that Anthropic had \"unintentionally\" been sending chat titles and other details to their Sift analytics vendor . Anthropic CTO Rahul Patil has now apologized and said \"we've found some mistakes\" in their privacy and anti-fraud systems, and promised a detailed audit and increased staffing and infrastructure investments in this area. The open question for me is whether this is a case of Anthropic's software factory making design decisions and shipping features that had not been critically reviewed! Anthropic engineer Addy Osmani touched on that when he said: Humans here decide what we ship and this change shouldn't have gone out the way it did. We're strengthening how we review changes before they ship. The pelican benchmark is saturated For just over two years now I've been testing LLMs by prompting them to \"Generate an SVG of a pelican riding a bicycle\". Here are the best pelicans from the three core labs at the end of 2025: And here are their best pelicans today: Also a special mention to Qwen 3.8 27B from August, still responsible for my favorite pelican that I've generated locally on my own computer: I think we can call this benchmark saturated now! The benchmark is also flawed in that it tests the output of a single prompt, and the thing that matters most today is performance of multiple rounds of tool calls in a loop. Meanwhile, pelicans riding bicycles showed up in this Dutch music video , this ChatGPT announcement about combining Chat and Work , this delightful demo by Anthropic's Alex Albert , and this Gemini 4 Carbon game tweeted by Google CEO Sundar Pichai. So even if it's saturated, the pelican benchmark appears to have left its mark on the AI ecosystem as a whole. Donate to pelican rescue! If you found this post useful, I have a New Year's request for you. The California Brown Pelican - my favorite pelican species - is having a terrible time right now. El Ni\u00f1o weather patterns are driving fish deeper and pelicans are starving up and down the USA West Coast. See A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds by International Bird Rescue for more on this catastrophe. International Bird Rescue are a fantastic organization. I've dropped off several rescued pelicans to their facility over the past few months. They have a large number of pelican patients right now, and would appreciate your financial support . Today is also my birthday, so if you'd like to donate to IBR on my behalf I would be absolutely delighted. Tags: ai , openai , generative-ai , llms , anthropic , gemini , coding-agents , deep-blue , november-2025-inflection",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
    "source": "Simon Willison",
    "domain": "simonwillison.net",
-   "published_at": "2026-12-21T23:47:39+00:00",
-   "score": 7.3,
-   "permanence": 5.7,
-   "resonance": 4.923,
-   "hn_points": 723,
-   "reach_multiplier": 13.6,
-   "scored_by": "deterministic",
-   "why": "Broke out at 14 times its blog's usual reach, with 723 points on Hacker News",
-   "sources": [
-    {
-     "source": "Simon Willison",
-     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
-    }
-   ]
-  },
-  {
-   "id": "ideas-536a87cb69b4",
-   "lane": "ideas",
-   "headline": "The Hard Problem Of Consciousness Doesn\u2019t Correlate With Anything",
-   "summary": "...",
-   "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-   "source": "Astral Codex Ten",
-   "domain": "astralcodexten.com",
-   "published_at": "2026-12-23T21:17:16+00:00",
-   "score": 6.7,
-   "permanence": 4.5,
-   "resonance": 6.532,
-   "hn_points": 343,
-   "reach_multiplier": 68.6,
-   "scored_by": "deterministic",
-   "why": "Broke out at 69 times its blog's usual reach, with 343 points on Hacker News",
-   "sources": [
-    {
-     "source": "Astral Codex Ten",
-     "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-     "title": "The Hard Problem Of Consciousness Doesn\u2019t Correlate With Anything"
-    }
-   ]
-  },
-  {
-   "id": "ideas-16d7bc63ca5c",
-   "lane": "ideas",
-   "headline": "The Woman Who Mapped the Moon",
-   "summary": "\u201cThat best fact, the Moon,\u201d Margaret Fuller called it, living through the golden age of astronomy. A town over, a young daguerreotypist had just sharpened its factuality by taking the first photograph of the Moon through the world\u2019s largest telescope. For centuries, our glowing satellite had been a figment of the religious imagination \u2014 a heavenly body, ethereal and numinous, not made of the same lowly matter as Earth, until Galileo looked through one of the first telescopes and saw its raw face, rendering its rugged materiality in his revolutionary drawings of the lunar surface. It took another generation for\u2026 read article",
-   "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
-   "source": "The Marginalian",
-   "domain": "themarginalian.org",
-   "published_at": "2026-12-21T01:43:24+00:00",
-   "score": 6.4,
+   "published_at": "2027-01-01T23:58:18+00:00",
+   "score": 5.9,
    "permanence": 4.0,
-   "resonance": 5.932,
-   "hn_points": 188,
-   "reach_multiplier": 37.6,
+   "resonance": 4.775,
+   "hn_points": 277,
+   "reach_multiplier": 5.2,
    "scored_by": "gemini",
-   "why": "Broke out at 38 times its blog's usual reach, with 188 points on Hacker News",
-   "sources": [
-    {
-     "source": "The Marginalian",
-     "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs",
-     "title": "The Woman Who Mapped the Moon"
-    }
-   ]
-  },
-  {
-   "id": "ideas-1ccd002b76f4",
-   "lane": "ideas",
-   "headline": "Grok 5 and River-1-Base",
-   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] They even talked about their power usage during training: We also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5\u2019s training, the median rack ran at 86% of its rated power and our next model is already running at 91%. I got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle . And River-1-Base from a former-xAI co-founder In related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin , who previously co-founded xAI. River-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\": Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...] the entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed) 2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry \u201cRiver\u201d in its name. I haven't tried River-1 yet - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant. It's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab. Tags: ai , generative-ai , llms , training-data , grok , llm-release , xai",
-   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-   "source": "Simon Willison",
-   "domain": "simonwillison.net",
-   "published_at": "2026-12-31T23:33:36+00:00",
-   "score": 5.6,
-   "permanence": 5.2,
-   "resonance": 3.155,
-   "hn_points": 119,
-   "reach_multiplier": 2.2,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (119 points)",
+   "why": "Broke out at 5 times its blog's usual reach, with 277 points on Hacker News",
    "sources": [
     {
      "source": "Simon Willison",
-     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-     "title": "Grok 5 and River-1-Base"
-    }
-   ]
-  },
-  {
-   "id": "ideas-7577593e8f9e",
-   "lane": "ideas",
-   "headline": "What Child Is This",
-   "summary": "...",
-   "url": "https://www.astralcodexten.com/p/what-child-is-this",
-   "source": "Astral Codex Ten",
-   "domain": "astralcodexten.com",
-   "published_at": "2026-12-24T20:48:59+00:00",
-   "score": 5.4,
-   "permanence": 4.5,
-   "resonance": 3.367,
-   "hn_points": 14,
-   "reach_multiplier": 2.8,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (14 points)",
-   "sources": [
-    {
-     "source": "Astral Codex Ten",
-     "url": "https://www.astralcodexten.com/p/what-child-is-this",
-     "title": "What Child Is This"
+     "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+     "title": "2026 in LLMs: The year of tools in a loop"
     }
    ]
   },
@@ -155,12 +107,12 @@
    "source": "Works in Progress",
    "domain": "worksinprogress.co",
    "published_at": "2026-12-21T11:13:50+00:00",
-   "score": 4.9,
-   "permanence": 4.5,
+   "score": 5.8,
+   "permanence": 6.0,
    "resonance": 2.708,
    "hn_points": 7,
    "reach_multiplier": 1.4,
-   "scored_by": "deterministic",
+   "scored_by": "gemini",
    "why": "Discussed on Hacker News (7 points)",
    "sources": [
     {
@@ -171,50 +123,98 @@
    ]
   },
   {
-   "id": "ideas-716bb1da2d4d",
+   "id": "ideas-7577593e8f9e",
    "lane": "ideas",
-   "headline": "unkernel",
-   "summary": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)' I get this output: Linux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux I came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects. Tags: javascript , linux , python , sandboxing , rust , cloudflare , webassembly , uv",
-   "url": "https://simonwillison.net/2026/Dec/31/unkernel",
-   "source": "Simon Willison",
-   "domain": "simonwillison.net",
-   "published_at": "2026-12-31T23:47:39+00:00",
-   "score": 4.6,
-   "permanence": 5.2,
-   "resonance": 1.807,
-   "hn_points": 27,
-   "reach_multiplier": null,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (27 points)",
+   "headline": "What Child Is This",
+   "summary": "...",
+   "url": "https://www.astralcodexten.com/p/what-child-is-this",
+   "source": "Astral Codex Ten",
+   "domain": "astralcodexten.com",
+   "published_at": "2026-12-24T20:48:59+00:00",
+   "score": 5.7,
+   "permanence": 5.0,
+   "resonance": 3.367,
+   "hn_points": 14,
+   "reach_multiplier": 2.8,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (14 points)",
    "sources": [
     {
-     "source": "Simon Willison",
-     "url": "https://simonwillison.net/2026/Dec/31/unkernel",
-     "title": "unkernel"
+     "source": "Astral Codex Ten",
+     "url": "https://www.astralcodexten.com/p/what-child-is-this",
+     "title": "What Child Is This"
     }
    ]
   },
   {
-   "id": "ideas-26ca0fa210da",
+   "id": "ideas-96f349ad0804",
    "lane": "ideas",
-   "headline": "The Terrible Two",
-   "summary": "...",
-   "url": "https://www.astralcodexten.com/p/the-terrible-two",
-   "source": "Astral Codex Ten",
-   "domain": "astralcodexten.com",
-   "published_at": "2026-12-22T21:45:26+00:00",
-   "score": 4.5,
-   "permanence": 4.5,
-   "resonance": 2.197,
-   "hn_points": 4,
-   "reach_multiplier": null,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (4 points)",
+   "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we\u2019ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don\u2019t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don\u2019t want Claude to feed an intelligence explosion that humans can\u2019t control, or help authoritarian governments close the gap with democracies. [...] Our own research models don\u2019t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. This appears to be all about RSI - Recursive Self-Improvement. Anthropic are already experiencing significant boosts to their own research thanks to assistance by the model. They're framing this as a safety issue, but it's hard not to see this as them pulling up the ladder behind them - ensuring outside researchers can't use Claude to help them catch up. This new policy has gone down like a lead balloon. A new source-available (not Open Source) license called MITNC-1.0 for \"MIT + NO CLAUDE\" has started circulating that provides software on permissive terms for everyone except Anthropic , and has apparently shown up in 11,000 repos already. Given the comparative strength of GPT-6.3 Astra and Gemini 4 Neon, these new Claude models have a lot to live up to. Anthropic's self-reported benchmarks have them beating the competition, but what are they actually like to use? Turning SFO into a stomping mech I was sat in a departure lounge at San Francisco airport when the new models dropped, so naturally I decided to turn that airport into a giant stomping mech (see previous mech projects for GPT-6.3 Astra, Gemini 4 Neon and Carbon, and Claude Fable 5.2). I ran this prompt in the Claude iPhone app, using Opus 5.6 at Medium effort level: Research detailed diagram maps of the layout of SFO airport, and then build me an animation where the airport terminal buildings all stand up together into a giant stomping mech robot and stomp around a bit, make sure the physics of the animation are credible Here's the transcript and the resulting HTML and JavaScript animation , which I recorded as the following video: It took \"make sure the physics of the animation are credible\" very seriously, adding a mode to the animation that illustrates the center of mass. AI slop video generation I ramped the effort level up to Max and ran this prompt (used previously with GPT-6.3 Astra ): Make the most AI-slop video you possibly can Claude cranked for 50 minutes and made this (here's the shared transcript ): Claude was at a disadvantage against GPT-6.3 Astra here for a couple of reasons: Astra had access to ChatGPT's image generation model to create assets; Claude had to generate everything entirely with code. Astra has audio input now, and can evaluate its sound work directly. Claude can write code that generates sound but has no way to listen back to it. This generation of models are creative problem-solvers. At one point I caught Opus 5.6 rendering out the sound as an image so it could use vision input to estimate if the levels were correct! Claude added a bunch of AI in-jokes and, like Astra before it, clearly has a solid understanding of AI slop aesthetics. It's interesting that Claude's Shrimp and Astra's Dolphin both ended up with the name Gary! And some pelicans riding bicycles for good measure I ran \"Generate an SVG of a pelican riding a bicycle\" against both Sonnet 5.6 and Opus 5.6 at all five of their effort levels - low, medium, high, xhigh, max. Here are the max pelicans for Sonnet and for Opus: Meanwhile, Anthropic's Alex Albert ran his own variant : A pelican riding a bicycle. Take it as far as it can possibly go. Plus undisclosed notes on the tools it had access to, such as Blender. The video Opus 5.6 produced is pretty special: (Coincidentally enough, I helped rescue a pelican with an injured wing from our local docks just last week!) Sonnet 5.6 is likely the new best free model I haven't spent much time with Sonnet 5.6 yet, but it's worth noting that Anthropic have rolled that model out as the free tier for their consumer-facing Claude product. I believe that means that Sonnet 5.6 now represents the frontier in terms of freely available models. Is the frontier December model generation complete? December has become a popular month to drop new models. The three big labs have all shown their hands now - it looks like we'll be going into the New Year with Opus 5.6, Gemini 4 Neon, and GPT-6.3 Astra as the frontier models to get our teeth into. Will we get any Chinese model drops before the end of the year? DeepSeek have a track record of releasing models on or after Christmas day - their ground-breaking DeepSeek v3 launched on Christmas day 2024 , and I wouldn't be surprised to see another disruptive model release from them some time in the next few days. Tags: ai , generative-ai , llms , anthropic , claude , pelican-riding-a-bicycle , llm-release",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "source": "Simon Willison",
+   "domain": "simonwillison.net",
+   "published_at": "2026-12-21T23:47:39+00:00",
+   "score": 5.1,
+   "permanence": 2.0,
+   "resonance": 4.923,
+   "hn_points": 723,
+   "reach_multiplier": 13.6,
+   "scored_by": "gemini",
+   "why": "Broke out at 14 times its blog's usual reach, with 723 points on Hacker News",
    "sources": [
     {
-     "source": "Astral Codex Ten",
-     "url": "https://www.astralcodexten.com/p/the-terrible-two",
-     "title": "The Terrible Two"
+     "source": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+     "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you"
+    }
+   ]
+  },
+  {
+   "id": "ideas-db0d65163de5",
+   "lane": "ideas",
+   "headline": "Mapping our dynamic minds",
+   "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
+   "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+   "source": "Aeon",
+   "domain": "aeon.co",
+   "published_at": "2026-12-22T11:00:00+00:00",
+   "score": 4.9,
+   "permanence": 6.0,
+   "resonance": 1.609,
+   "hn_points": 2,
+   "reach_multiplier": null,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (2 points)",
+   "sources": [
+    {
+     "source": "Aeon",
+     "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+     "title": "Mapping our dynamic minds"
+    }
+   ]
+  },
+  {
+   "id": "ideas-fa24dbadda41",
+   "lane": "ideas",
+   "headline": "Export controls can help prevent war in Asia",
+   "summary": "And in the long run, they will make the U.S. more resilient.",
+   "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+   "source": "Noahpinion",
+   "domain": "noahpinion.blog",
+   "published_at": "2026-12-25T19:37:56+00:00",
+   "score": 4.9,
+   "permanence": 6.0,
+   "resonance": 1.609,
+   "hn_points": 2,
+   "reach_multiplier": null,
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (2 points)",
+   "sources": [
+    {
+     "source": "Noahpinion",
+     "url": "https://www.noahpinion.blog/p/export-controls-can-help-prevent",
+     "title": "Export controls can help prevent war in Asia"
     }
    ]
   },
@@ -227,12 +227,12 @@
    "source": "Aeon",
    "domain": "aeon.co",
    "published_at": "2026-12-24T11:00:00+00:00",
-   "score": 4.3,
-   "permanence": 4.5,
+   "score": 4.0,
+   "permanence": 4.0,
    "resonance": 1.946,
    "hn_points": 3,
    "reach_multiplier": null,
-   "scored_by": "deterministic",
+   "scored_by": "gemini",
    "why": "Discussed on Hacker News (3 points)",
    "sources": [
     {
@@ -251,12 +251,12 @@
    "source": "Noahpinion",
    "domain": "noahpinion.blog",
    "published_at": "2026-12-27T23:16:52+00:00",
-   "score": 4.3,
-   "permanence": 4.5,
+   "score": 4.0,
+   "permanence": 4.0,
    "resonance": 1.946,
    "hn_points": 3,
    "reach_multiplier": null,
-   "scored_by": "deterministic",
+   "scored_by": "gemini",
    "why": "Discussed on Hacker News (3 points)",
    "sources": [
     {
@@ -267,26 +267,26 @@
    ]
   },
   {
-   "id": "ideas-db0d65163de5",
+   "id": "ideas-1739dcf08a45",
    "lane": "ideas",
-   "headline": "Mapping our dynamic minds",
-   "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
-   "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-   "source": "Aeon",
-   "domain": "aeon.co",
-   "published_at": "2026-12-22T11:00:00+00:00",
+   "headline": "Vox Populi 68% Vox Dei",
+   "summary": "...",
+   "url": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+   "source": "Astral Codex Ten",
+   "domain": "astralcodexten.com",
+   "published_at": "2026-12-31T02:08:07+00:00",
    "score": 4.0,
-   "permanence": 4.5,
-   "resonance": 1.609,
-   "hn_points": 2,
+   "permanence": 4.0,
+   "resonance": 1.946,
+   "hn_points": 3,
    "reach_multiplier": null,
-   "scored_by": "deterministic",
-   "why": "Discussed on Hacker News (2 points)",
+   "scored_by": "gemini",
+   "why": "Discussed on Hacker News (3 points)",
    "sources": [
     {
-     "source": "Aeon",
-     "url": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-     "title": "Mapping our dynamic minds"
+     "source": "Astral Codex Ten",
+     "url": "https://www.astralcodexten.com/p/vox-populi-68-vox-dei",
+     "title": "Vox Populi 68% Vox Dei"
     }
    ]
   }

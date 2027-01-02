@@ -1,0 +1,102 @@
+{
+ "id": "4bb869b9ba025490",
+ "headline": "U.S. agencies name specific encryption algorithms vulnerable to AI breakthroughs",
+ "consensus_summary": "Multiple U.S. cybersecurity and intelligence agencies, led by the National Security Agency, have publicly identified four specific cryptographic algorithms that face heightened risk from recent advancements in artificial intelligence problem-solving capabilities. The guidance, supported by major tech and AI firms, urges organizations to prioritize upgrades to post-quantum encryption standards to protect digital networks from potential future exploits.",
+ "summary_long": "U.S. cybersecurity and intelligence agencies, including the National Security Agency, CISA, and NIST, have jointly identified four traditional encryption algorithms deemed most vulnerable to recent mathematical discoveries made by advanced artificial intelligence models. The public warning highlights the Digital Signature Algorithm, Diffie-Hellman groups, Elliptic Curve Pairing-based cryptography, and prime field elliptic curve cryptography as priority targets for migration to post-quantum standards. While the alert does not signal an immediate breach, officials emphasized the urgency of transitioning legacy systems to prevent low-resource attacks enabled by AI. Major artificial intelligence companies, including Anthropic, OpenAI, and Google, issued a rare joint statement supporting the federal guidance and urging organizations to update their systems promptly.",
+ "simple_summary": "U.S. security agencies told companies to quickly update certain secret codes used to protect computer networks. They warn that newer, smarter artificial intelligence could soon be powerful enough to crack these older security methods.",
+ "sources_differ": null,
+ "scale": 5.0,
+ "permanence": 3.0,
+ "composite": 4.0,
+ "pre_score": 5.2,
+ "score_flags": [
+  "intent_cap"
+ ],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology",
+  "Policy & Law"
+ ],
+ "source_count": 6,
+ "outlet_count": 6,
+ "lineage_count": 6,
+ "news_source_count": 6,
+ "news_lineage_count": 6,
+ "analysis_sources": [],
+ "item_count": 6,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Regulation"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "9to5Mac",
+  "CoinDesk",
+  "Cointelegraph",
+  "SiliconANGLE",
+  "The Hill",
+  "The Record"
+ ],
+ "links": [
+  {
+   "source": "The Record",
+   "url": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+   "title": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "9to5Mac",
+   "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning",
+   "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "CoinDesk",
+   "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out",
+   "title": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Cointelegraph",
+   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances",
+   "title": "NSA names cryptographic algorithms at risk from AI advances",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/30/us-agencies-name-the-cryptographic-algorithms-most-at-risk-from-ai-lab-discoveries",
+   "title": "US agencies name the cryptographic algorithms most at risk from AI lab discoveries",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks",
+   "title": "NSA identifies vulnerable cryptographic algorithms",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-30T22:00:00+00:00",
+   "scale": 5.0,
+   "permanence": 3.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-30T22:00:00+00:00"
+}
