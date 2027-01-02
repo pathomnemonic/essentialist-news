@@ -362,9 +362,7 @@
    "permanence": 5.0,
    "composite": 5.0,
    "pre_score": 4.0,
-   "score_flags": [
-    "plateau_reranked"
-   ],
+   "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
@@ -423,12 +421,6 @@
    "score_history": [
     {
      "at": "2026-11-20T11:44:08+00:00",
-     "scale": 5.0,
-     "permanence": 5.0,
-     "composite": 5.0
-    },
-    {
-     "at": "2027-01-01T22:47:39.582163+00:00",
      "scale": 5.0,
      "permanence": 5.0,
      "composite": 5.0
@@ -783,6 +775,94 @@
     }
    ],
    "event_date": "2026-12-14T12:00:12+00:00"
+  },
+  {
+   "id": "c6ab8c17afbcd0b2",
+   "headline": "European Parliament committees advance industrial policy and conclude Article 7 proceedings against Hungary",
+   "consensus_summary": "European Parliament committees have adopted negotiating positions on the Industrial Accelerator Act to bolster domestic manufacturing, while simultaneously voting to end the long-standing Article 7 procedure regarding the rule of law in Hungary following recent electoral reforms. Additionally, the Fisheries Committee has formally moved to maintain the current structure of the European Maritime Fisheries and Aquaculture Fund in upcoming budget negotiations.",
+   "summary_long": "The European Parliament's committees have taken several legislative steps this week, most notably concluding the Article 7 procedure against Hungary. MEPs determined that reforms implemented following the April 2026 elections have sufficiently addressed concerns regarding the breach of EU values that prompted the 2018 investigation. In parallel, the Parliament is advancing the Industrial Accelerator Act, a legislative package designed to protect and incentivize European strategic manufacturing, with specific focus on the solar energy sector. While industry groups acknowledge these measures as a strengthening of support for EU-made products, they caution that significant gaps remain in the current framework. Furthermore, the Fisheries Committee has signaled its intent to preserve the existing European Maritime Fisheries and Aquaculture Fund, setting the stage for broader budget negotiations with EU member states.",
+   "simple_summary": "European lawmakers have decided to stop a formal investigation into Hungary's government because the country has made recent improvements. At the same time, the Parliament is working on new laws to help European factories compete with other countries. They also voted to keep current funding programs for small-scale fishing businesses.",
+   "sources_differ": [
+    {
+     "type": "interpretation",
+     "text": "Industry stakeholders and parliamentary committees differ on whether the proposed Industrial Accelerator Act provides sufficient protection for solar manufacturers."
+    }
+   ],
+   "scale": 5.0,
+   "permanence": 4.0,
+   "composite": 4.5,
+   "pre_score": 5.1,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Policy & Law",
+    "Macroeconomics"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 4,
+   "news_source_count": 2,
+   "news_lineage_count": 4,
+   "analysis_sources": [],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [
+    "Legislation"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "European Parliament Press",
+    "PV Tech"
+   ],
+   "links": [
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384",
+     "title": "Press release - Made in EU: MEPs propose changes to landmark EU industry protection law",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49333",
+     "title": "Press release - Hungary: MEPs no longer see a clear risk of a serious breach of EU values",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Parliament Press",
+     "url": "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49036",
+     "title": "Press release - Fisheries Committee insists on future EU budget support for small-scale fishing",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "PV Tech",
+     "url": "https://www.pv-tech.org/europe-industrial-accelerator-act-solar-tougher-lanuage",
+     "title": "EU committees back tougher Industrial Accelerator Act for PV, gaps remain",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49384",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-14T18:33:00+00:00",
+     "scale": 5.0,
+     "permanence": 4.0,
+     "composite": 4.5
+    }
+   ],
+   "event_date": "2026-12-14T18:33:00+00:00"
   },
   {
    "id": "261133f43c2e35da",
@@ -1791,14 +1871,19 @@
   },
   {
    "id": "a2e254401b6bf155",
-   "headline": "Clint Eastwood, Iconic Hollywood Actor and Oscar-Winning Director, Dies at 96",
-   "consensus_summary": "American actor and filmmaker Clint Eastwood has died at the age of 96. Over a career spanning more than six decades, Eastwood became one of Hollywood's most recognizable figures, transitioning from television westerns to international stardom in Italian 'spaghetti westerns' before establishing himself as an acclaimed director. He directed nearly 40 feature films and starred in over 50, earning four Academy Awards, including Best Director and Best Picture for both Unforgiven (1992) and Million Dollar Baby (2004).",
-   "summary_long": "Clint Eastwood, one of the most prominent and enduring figures in American cinema history, has died at the age of 96. Eastwood first achieved widespread national recognition in the late 1950s on the television series Rawhide before gaining international fame through director Sergio Leone's trilogy of Italian westerns in the 1960s. He later expanded into production and directing, establishing Malpaso Productions in 1968 and making his directorial debut with Play Misty for Me in 1971.\n\nThroughout the 1970s and 1980s, Eastwood anchored major box-office successes, notably through the Dirty Harry franchise and popular action films. In the 1990s and 2000s, his directorial work received critical acclaim, earning 13 Academy Awards across his productions. His films grossed over $2 billion in North America alone. Eastwood continued producing and directing well into his nineties, releasing his final film, Juror #2, in 2024.",
-   "simple_summary": "Clint Eastwood, a famous movie star and director, has died at 96 years old. He starred in many famous cowboy and action movies before becoming an Oscar-winning director. He made dozens of popular films over a career that lasted more than 60 years.",
-   "sources_differ": null,
+   "headline": "Clint Eastwood, Iconic Actor and Oscar-Winning Director, Dies at 96",
+   "consensus_summary": "American filmmaker and actor Clint Eastwood has died at the age of 96. Over a career spanning more than six decades, Eastwood became a defining figure of Hollywood cinema, first gaining international fame through television westerns and Sergio Leone's spaghetti westerns before establishing himself as a prolific director and producer. Through his production company, Malpaso Productions, he directed nearly 40 feature films and acted in more than 50, earning four Academy Awards for directing and producing \"Unforgiven\" and \"Million Dollar Baby\" before retiring shortly before his death.",
+   "summary_long": "Clint Eastwood, who helped define the American cinematic landscape across the latter half of the 20th century and early 21st century, has died at age 96. Eastwood first achieved prominence on television in the late 1950s series \"Rawhide\" before achieving international stardom in Sergio Leone's \"Dollars\" trilogy, where his minimalist, taciturn style reshaped the Western genre. In the 1970s, he created another cultural archetype as inspector Harry Callahan in the \"Dirty Harry\" series, while concurrently establishing his own production vehicle, Malpaso Productions, and transitioning into directing. Over subsequent decades, Eastwood became one of cinema's most durable filmmakers, characterized by efficient shooting schedules and understated storytelling. His directorial work earned critical acclaim and extensive commercial success, highlighted by Best Director and Best Picture Oscar wins for \"Unforgiven\" in 1992 and \"Million Dollar Baby\" in 2004. While European obituaries emphasized his longevity and historic status as a Hollywood titan, retrospective commentary also highlighted how certain early depictions of violence have aged ambiguously against modern standards. His passing marks the close of one of the longest continuous careers in major studio filmmaking.",
+   "simple_summary": "Clint Eastwood, one of the most famous movie stars and directors in American history, has died at 96 years old. He became famous starring in cowboy movies and action films before directing award-winning movies like \"Unforgiven\" and \"Million Dollar Baby.\" He worked in the movie business for more than 60 years.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "The Conversation provides a critical appraisal of Eastwood's artistic risks and controversial early scenes, whereas Deutsche Welle focuses strictly on a commemorative overview of his commercial and award achievements."
+    }
+   ],
    "scale": 2.5,
-   "permanence": 3.5,
-   "composite": 3.0,
+   "permanence": 2.5,
+   "composite": 2.5,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -1857,8 +1942,8 @@
     {
      "at": "2026-12-23T02:19:34+00:00",
      "scale": 2.5,
-     "permanence": 3.5,
-     "composite": 3.0
+     "permanence": 2.5,
+     "composite": 2.5
     }
    ],
    "event_date": "2026-12-23T02:19:34+00:00"
@@ -2349,19 +2434,19 @@
   },
   {
    "id": "b6457d87ee808905",
-   "headline": "Dutch Court Orders Meta to Stop Selling Smart Glasses Over Privacy Concerns",
-   "consensus_summary": "A district court in Amsterdam has ordered Meta to immediately cease sales of its smart glasses in the Netherlands, citing inadequate safeguards to protect public privacy. The ruling also prohibits Meta from using videos recorded by residents of the country to train its artificial intelligence models. Meta has announced plans to appeal the interim decision, maintaining that its privacy protections comply with European regulations. While the court banned new sales, the decision does not prohibit individuals from using previously purchased devices.",
-   "summary_long": "The Amsterdam District Court ruled that Meta must suspend sales of its camera-equipped smart glasses in the Netherlands due to insufficient privacy protections for bystanders. The court also blocked the company from using video captured within the nation for artificial intelligence training. The legal action was brought by Dutch consumer and privacy advocacy groups following growing concerns regarding unauthorized filming in private and sensitive public areas. Meta stated it will appeal the decision, arguing that the court misassessed its privacy features and asserting that its products meet General Data Protection Regulation (GDPR) standards. The sales ban includes potential fines of up to €10 million for non-compliance, though existing owners are not barred from continuing to use their devices.",
-   "simple_summary": "A court in the Netherlands has told Meta to stop selling its smart glasses in the country because they can record people without their permission. Meta is also not allowed to use videos taken by people living in the country to teach its computers. Meta plans to fight the ruling and says its glasses already follow privacy laws.",
+   "headline": "Dutch court orders halt to sales of Meta smart glasses over privacy concerns",
+   "consensus_summary": "An Amsterdam district court has ordered Meta to halt sales of its camera-equipped smart glasses in the Netherlands, ruling that the devices do not provide adequate safeguards for bystander privacy. The preliminary judgment also prohibits Meta from using video recorded from Dutch residents to train artificial intelligence models, imposing potential penalties of up to 100,000 euros per day if the company fails to comply. Meta announced plans to appeal, arguing that the ruling misinterprets the product's privacy protections, while consumer groups praised the decision as a critical defense against unconsented recording in public spaces.",
+   "summary_long": "In an interim decision prompted by lawsuits from Dutch consumer and privacy organizations, the Amsterdam District Court ruled that Meta must immediately stop selling its camera-equipped smart glasses in the country. The court determined that Meta failed to provide adequate safeguards against the surreptitious recording of bystanders, whose privacy rights were disproportionately compromised by the devices. Alongside the retail injunction, the judgment bars Meta from training its artificial intelligence systems on footage captured from people in the Netherlands, backed by non-compliance fines reaching up to 10 million euros. Meta stated it will appeal the decision, asserting that the glasses feature protections exceeding those on typical smartphones and adhere to European Union data regulations. Existing owners are not barred from using their devices, but the ruling represents one of the strictest legal actions yet taken against commercial wearable cameras.",
+   "simple_summary": "A court in the Netherlands told Meta it cannot sell its smart camera glasses in the country anymore. The judges said the glasses do not do enough to protect the privacy of people who get recorded without knowing it. Meta plans to challenge the decision, but it could face big fines if it continues selling them there.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "Outlets frame the ruling differently, with technology sites emphasizing how public backlash could impact future products from competitors like Apple, while main outlets focus strictly on the immediate legal decision involving Meta."
+     "text": "Tech-focused coverage emphasized the decision's pressure on upcoming consumer wearable hardware from rivals, whereas general news outlets framed the ruling as a domestic privacy battle over unauthorized recording."
     }
    ],
-   "scale": 4.5,
+   "scale": 4.0,
    "permanence": 4.5,
-   "composite": 4.5,
+   "composite": 4.2,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -2423,9 +2508,9 @@
    "score_history": [
     {
      "at": "2026-12-24T13:22:14+00:00",
-     "scale": 4.5,
+     "scale": 4.0,
      "permanence": 4.5,
-     "composite": 4.5
+     "composite": 4.2
     }
    ],
    "event_date": "2026-12-24T13:22:14+00:00"
@@ -9779,6 +9864,101 @@
    "event_date": "2026-12-29T23:00:00+00:00"
   },
   {
+   "id": "7ceb3fc90bdf3dda",
+   "headline": "Bulgaria and Romania mark two decades of European Union membership",
+   "consensus_summary": "On January 1, 2027, Bulgaria and Romania officially reach the 20-year milestone of their accession to the European Union. The European Commission has issued commemorative statements and factsheets acknowledging the anniversary, reflecting on the integration of both nations into the European political and economic bloc since their entry in 2007.",
+   "summary_long": "Bulgaria and Romania are celebrating twenty years of membership in the European Union, a period that began on January 1, 2007. The European Commission has marked the occasion with official statements from President Ursula von der Leyen and the release of detailed factsheets summarizing the impact of two decades of integration. This anniversary highlights the transition of both nations from post-communist states to fully integrated members of the European single market and political framework. While the anniversary serves as a moment for institutional reflection on the progress made in governance, economic development, and regional stability, it also invites broader analysis regarding the long-term socio-economic shifts experienced by these countries since joining the union.",
+   "simple_summary": "Bulgaria and Romania have now been members of the European Union for twenty years. The European Union is celebrating this anniversary to mark the progress both countries have made since joining in 2007. This milestone highlights how the two nations have become more connected to the rest of Europe over the last two decades.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 2.0,
+   "composite": 3.0,
+   "pre_score": 5.3,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Geopolitics",
+    "Policy & Law"
+   ],
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 5,
+   "news_source_count": 2,
+   "news_lineage_count": 5,
+   "analysis_sources": [],
+   "item_count": 6,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [
+    "Europe"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Deutsche Welle",
+    "European Commission Press"
+   ],
+   "links": [
+    {
+     "source": "European Commission Press",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+     "title": "Video Message by President von der Leyen on the 20th anniversary of Bulgaria's membership in the European Union",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Commission Press",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2907",
+     "title": "Video Message by President von der Leyen on the 20th anniversary of Romania's membership in the European Union",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Commission Press",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2924",
+     "title": "Factsheet on the 20th anniversary of Romania's membership in the European Union",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Commission Press",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2923",
+     "title": "Factsheet on the 20th anniversary of Bulgaria's membership in the European Union",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "European Commission Press",
+     "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2913",
+     "title": "Commission marks 20 years of EU membership for Bulgaria and Romania",
+     "tier": 1,
+     "kind": "news"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-all-1573-rdf",
+     "title": "How has 20 years in the EU changed Bulgaria and Romania?",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2908",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-29T23:00:00+00:00",
+     "scale": 4.0,
+     "permanence": 2.0,
+     "composite": 3.0
+    }
+   ],
+   "event_date": "2026-12-29T23:00:00+00:00"
+  },
+  {
    "id": "493830441cecc350",
    "headline": "Researchers develop new method to power insulating nanoparticles for advanced light-emitting diodes",
    "consensus_summary": "Scientists at the University of Cambridge have successfully created light-emitting diodes (LEDs) using lanthanide-doped nanoparticles, a material previously considered unusable for electronics due to its inability to conduct electricity. By coating these nanoparticles with organic dye molecules that act as antennas, the team enabled an efficient energy transfer process that allows the particles to emit pure, stable infrared light when powered by low voltage. This breakthrough, published in Nature, potentially enables new applications in deep-tissue medical imaging, high-speed optical communications, and chemical sensing.",
@@ -14702,19 +14882,19 @@
   },
   {
    "id": "4be3f54f233f0c67",
-   "headline": "Texas Politician Gina Hinojosa Outlines Proposals on Family Stimulus and Charter School Restrictions",
-   "consensus_summary": "Texas politician Gina Hinojosa has put forward several policy proposals, including a pledged $1,500 payment to Texas households and a proposed pause on the expansion of public charter schools. The education proposal addresses declining student numbers in traditional public schools, which have lost enrollment since the pandemic while charter school attendance has grown. Because these ideas remain political pledges and campaign positions, no legislation has been enacted, and any actual policy changes would require legislative approval.",
-   "summary_long": "During political campaigning and policy debates in Texas, representative Gina Hinojosa has floated major state-level proposals, including a pledge to deliver $1,500 checks to Texas families and a call for a moratorium on charter school growth. The push to restrict charter expansion comes as traditional public school districts face financial strain from falling enrollment, driven in part by a long-term decline in birth rates as well as shift to charter schools. Education policy commentators argue that capping charter schools restricts parental options and does not resolve underlying demographic declines, suggesting instead that school districts share underutilized facilities. Neither the household payments nor the charter moratorium have passed into law, leaving both as unpromulgated political proposals.",
-   "simple_summary": "A Texas politician named Gina Hinojosa suggested giving $1,500 checks to families and pausing the growth of charter schools. These are only political promises right now and have not been made into laws.",
+   "headline": "Texas Governor-Elect Hinojosa Proposes Household Stimulus Checks and Charter School Moratorium",
+   "consensus_summary": "Texas Governor-elect Gina Hinojosa has put forward policy proposals that include delivering a $1,500 payment to Texas households and placing a temporary pause on the expansion of charter schools. The stimulus proposal faces procedural and legislative hurdles before any funds could be approved or distributed. Meanwhile, her call for a moratorium on charter schools has drawn scrutiny from education advocates and policy analysts, who argue that state public school infrastructure should adapt to demographic shifts rather than restrict charter enrollment.",
+   "summary_long": "Texas Governor-elect Gina Hinojosa has drawn public attention with several flagship policy pledges, notably a plan to distribute $1,500 stimulus checks to Texas families and a proposed moratorium on new charter schools. The direct payment proposal remains at the pledge stage, requiring legislative authorization, defined revenue sources, and administrative rules before any disbursements could occur. On public education, Hinojosa has argued that rapid charter school growth undermines the funding of traditional public school districts facing declining enrollments. Policy critics counter that falling birth rates, rather than charter transfers, drive school enrollment declines, and argue that state authorities should instead encourage co-locating charter schools within underused district facilities.",
+   "simple_summary": "A Texas political leader has suggested giving 1,500 dollars to families in the state and pausing the opening of new charter schools. These ideas are only proposals right now and would need approval by state lawmakers before anything actually changes. Critics and supporters are currently debating whether these plans will help or hurt local schools and communities.",
    "sources_differ": [
     {
      "type": "framing",
-     "text": "International outlets highlighted the promised $1,500 household stimulus payments, whereas domestic policy analysis focused on the proposed moratorium on charter school expansion."
+     "text": "International outlets focused on Hinojosa's proposed $1,500 household payments, while domestic commentary focused on her education policy targeting charter school expansion."
     }
    ],
-   "scale": 3.0,
-   "permanence": 2.5,
-   "composite": 2.8,
+   "scale": 2.5,
+   "permanence": 2.0,
+   "composite": 2.2,
    "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
@@ -14735,9 +14915,7 @@
    ],
    "translated_from": null,
    "regions": [],
-   "subtopics": [
-    "Legislation"
-   ],
+   "subtopics": [],
    "single_source": false,
    "early_developing": false,
    "sources": [
@@ -14773,9 +14951,9 @@
    "score_history": [
     {
      "at": "2026-12-30T17:45:34+00:00",
-     "scale": 3.0,
-     "permanence": 2.5,
-     "composite": 2.8
+     "scale": 2.5,
+     "permanence": 2.0,
+     "composite": 2.2
     }
    ],
    "event_date": "2026-12-30T17:45:34+00:00"
@@ -18600,11 +18778,11 @@
    "event_date": "2026-12-31T03:02:27+00:00"
   },
   {
-   "id": "8320de29fb9b5cb9",
-   "headline": "Argentina's ruling party suspends political activities until mid-January",
-   "consensus_summary": "The La Libertad Avanza political coalition in Argentina has paused all official meetings and public political activities until January 15, 2026, citing the summer vacation period and a lack of current parliamentary activity. While government officials are taking leave, President Javier Milei remains in the country to continue his duties, with the administration planning to resume its legislative agenda—including trade and financial reform bills—in the second half of the month.",
-   "summary_long": "The La Libertad Avanza (LLA) coalition has officially suspended its political meetings and press conferences until January 15, 2026, as key government officials enter a summer recess. During this period, the administration has designated specific points of contact to manage affairs, though the presidential spokesperson's office will be temporarily inactive. Despite the pause, President Javier Milei has opted not to take a vacation, remaining at the Quinta de Olivos to focus on his administration's goals for 2027. Once the recess concludes, the government intends to prioritize several legislative initiatives, including the Reciprocal Trade and Investment Agreement (ARTI) with the United States, the Sovereignty Defense Law, and a new financial competitiveness bill proposed by Minister Federico Sturzenegger.",
-   "simple_summary": "Argentina's ruling political party is taking a break from meetings and public events until January 15. Most government officials are on vacation, but President Milei is staying at work. The government plans to return to its legislative work in late January to discuss new trade and financial laws.",
+   "id": "b9884c0427ada56e",
+   "headline": "Argentine government pauses political operations until mid-January",
+   "consensus_summary": "The Argentine ruling party, La Libertad Avanza, has suspended its formal political meetings and press conferences until January 15, 2026, to accommodate the summer vacation period for government officials. While routine political activity is paused, President Javier Milei remains in the country and is not taking a vacation, focusing instead on preparations for the 2027 election cycle and upcoming legislative priorities.",
+   "summary_long": "The Argentine government has entered a period of reduced political activity, with the La Libertad Avanza political committee halting meetings and official press briefings until January 15, 2026. This pause is attributed to the parliamentary recess and the summer holiday season for staff. Despite the administrative slowdown, President Javier Milei has opted not to take a vacation, remaining at the Quinta de Olivos to oversee government strategy. Upon his return from a trip to the United States, where he met with President Donald Trump, Milei has continued to engage in international diplomacy, including discussions with the new Israeli Prime Minister, Gadi Eisenkot. The government intends to resume its legislative agenda in mid-January, with a focus on the Reciprocal Trade and Investment Agreement with the United States, the 'Malvinas Law,' and new financial competitiveness legislation.",
+   "simple_summary": "The Argentine government is taking a short break from meetings and press conferences for the summer holidays. They will start working again on January 15. President Milei is not taking a break and will keep working on his plans for the country.",
    "sources_differ": null,
    "scale": 2.0,
    "permanence": 2.0,
@@ -18629,9 +18807,7 @@
     "es"
    ],
    "translated_from": "es",
-   "regions": [
-    "Latin America"
-   ],
+   "regions": [],
    "subtopics": [
     "Courts"
    ],
@@ -18639,18 +18815,11 @@
    "early_developing": false,
    "sources": [
     "20minutos",
-    "El País",
+    "La Nación",
     "La Tercera",
     "Ámbito"
    ],
    "links": [
-    {
-     "source": "El País",
-     "url": "https://elpais.com/economia/2027-01-01/la-ia-provoca-la-mayor-avalancha-financiera-de-la-historia-con-un-futuro-incierto-de-cara-a-2027.html",
-     "title": "La IA provoca la mayor avalancha financiera de la historia con un futuro incierto de cara a 2027",
-     "tier": 2,
-     "kind": "news"
-    },
     {
      "source": "Ámbito",
      "url": "https://www.ambito.com/politica/el-gobierno-frena-su-actividad-el-15-enero-n6361538",
@@ -18664,6 +18833,13 @@
      "title": "La política y el futuro",
      "tier": 2,
      "kind": "analysis"
+    },
+    {
+     "source": "La Nación",
+     "url": "https://www.lanacion.com.ar/editoriales/el-futuro-de-cuba-y-su-dictadura-nid02012027",
+     "title": "El futuro de Cuba y su dictadura",
+     "tier": 2,
+     "kind": "news"
     },
     {
      "source": "20minutos",
@@ -25300,30 +25476,29 @@
    "event_date": "2026-12-31T17:00:00+00:00"
   },
   {
-   "id": "087a8504272c08f9",
-   "headline": "New Imaging Technique Identifies Genes Governing Soybean Root Development",
-   "consensus_summary": "Researchers have developed a novel imaging technology capable of identifying specific genes that shape soybean root systems. The advancement allows scientists to map root architecture with greater precision, providing tools to study how plants anchor themselves and absorb nutrients and water.",
-   "summary_long": "A team of researchers has introduced an advanced imaging technology designed to pinpoint the genetic drivers behind soybean root system formation. As global agricultural systems face increasing pressure from population growth and extreme weather events such as droughts and floods, optimizing crop resilience has become a major focus for agricultural science. Root architecture plays a critical role in determining a plant's ability to withstand environmental stress and access deep soil resources. By successfully visualizing and identifying the genes responsible for these root traits, the new imaging method opens pathways for breeding more resilient crop varieties that can maintain yields under adverse conditions.",
-   "simple_summary": "Scientists have built a new camera system that helps find the genes controlling how soybean roots grow. This tool can help farmers and researchers grow stronger crops that survive bad weather and dry spells.",
+   "id": "b7d963d2e0b48411",
+   "headline": "Advances in genetic imaging improve understanding of spinal development and crop resilience",
+   "consensus_summary": "Researchers have published two distinct studies utilizing advanced imaging techniques to map genetic functions in biological systems. One study identifies the role of HOX genes in human spinal development, while the other introduces a new imaging method to observe the genetic mechanisms governing soybean root architecture. These findings provide deeper insights into the fundamental biological processes that dictate structural growth in both humans and agricultural crops.",
+   "summary_long": "Two separate scientific reports have highlighted progress in genetic mapping and imaging technology. In human biology, researchers have clarified how the HOX gene family—a group of 39 genes recognized for their role in body patterning—determines the specific placement of vertebrae during embryonic development. Simultaneously, agricultural scientists have developed a new imaging technique capable of visualizing the genetic expression within soybean roots. This technology allows researchers to observe how specific genes influence root structure, which is critical for developing crops that can better withstand environmental stressors like drought or flooding. While these studies focus on different biological domains, both represent incremental improvements in our ability to observe and manipulate the genetic blueprints that define physical form and environmental adaptation.",
+   "simple_summary": "Scientists have found new ways to look at how genes work inside living things. One study shows how genes help build the human spine. Another study uses a new camera tool to see how genes help soybean roots grow. These discoveries help us understand how bodies are built and how to grow stronger food.",
    "sources_differ": null,
-   "scale": 2.0,
-   "permanence": 5.0,
-   "composite": 3.5,
-   "pre_score": 4.6,
+   "scale": 2.5,
+   "permanence": 3.0,
+   "composite": 2.8,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
-    "Science & Medicine",
-    "Climate & Energy"
+    "Science & Medicine"
    ],
-   "source_count": 3,
-   "outlet_count": 3,
-   "lineage_count": 4,
-   "news_source_count": 3,
-   "news_lineage_count": 4,
+   "source_count": 2,
+   "outlet_count": 2,
+   "lineage_count": 3,
+   "news_source_count": 2,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
@@ -25334,7 +25509,6 @@
    "early_developing": false,
    "sources": [
     "Medical Xpress",
-    "Mirage News",
     "Phys.org"
    ],
    "links": [
@@ -25358,13 +25532,6 @@
      "title": "New imaging technology spots genes that shape soybean roots",
      "tier": 3,
      "kind": "news"
-    },
-    {
-     "source": "Mirage News",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcTBQWHRER3pmc3hsRG5WbWJpYnMwdHhUMzM4YlhJbFNtZ0RBTktjODdtZDNqMGlpZGRfQUtoVTJ0Vk9YVG92VWVWNFJSWVRlT1JXQmVRLTRBcjQyX0dEMk9sd0g5NFhhd08zQ3VVcEg2WXRyWl9IRTB4MjJ5YzJHd0Z6Mml0RVk?oc=5",
-     "title": "New Imaging Technology Reveals Genes Shaping Soybean Roots",
-     "tier": 3,
-     "kind": "news"
     }
    ],
    "primary_link": "https://medicalxpress.com/news/2026-12-reveals-key-genes-human-spine.html",
@@ -25372,9 +25539,9 @@
    "score_history": [
     {
      "at": "2026-12-31T17:00:02+00:00",
-     "scale": 2.0,
-     "permanence": 5.0,
-     "composite": 3.5
+     "scale": 2.5,
+     "permanence": 3.0,
+     "composite": 2.8
     }
    ],
    "event_date": "2026-12-31T17:00:02+00:00"
@@ -27101,6 +27268,80 @@
     }
    ],
    "event_date": "2026-12-31T19:00:00+00:00"
+  },
+  {
+   "id": "9f2ef1fd53d87b47",
+   "headline": "Climate researchers link recent California storm intensity to long-term warming trends",
+   "consensus_summary": "Climate scientists have identified the recent severe weather patterns in California, exacerbated by El Niño, as a clear indicator of future climate instability. Researchers emphasize that the increased frequency and intensity of these storms align with projections for a warming planet, suggesting that current infrastructure and disaster preparedness models may be insufficient for the coming decades.",
+   "summary_long": "Climate scientists have identified the recent severe weather patterns in California, exacerbated by El Niño, as a clear indicator of future climate instability. Researchers emphasize that the increased frequency and intensity of these storms align with projections for a warming planet, suggesting that current infrastructure and disaster preparedness models may be insufficient for the coming decades. While El Niño is a natural cyclical phenomenon, the underlying warming of the atmosphere and oceans is amplifying the moisture-carrying capacity of these systems. This shift represents a transition from historical weather variability to a new, more volatile baseline that challenges existing urban planning and flood management strategies across the Western United States.",
+   "simple_summary": "Scientists say the recent heavy storms in California are a sign of how the weather is changing due to a warmer planet. These storms are becoming stronger and more frequent than in the past. This means that cities and towns will need to prepare for more dangerous weather in the future.",
+   "sources_differ": null,
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "NYT Climate",
+    "The New York Times",
+    "columbian.com"
+   ],
+   "links": [
+    {
+     "source": "NYT Climate",
+     "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+     "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUVozUUtwSHJoRnVxMWF2MHJjRXZPbXJzbWRVNTROaW5OdExSNGFqNzJSUk4zNGpTVFhicDdZVEFLdUVESEdzZnhyaXVNTV9UNVFPSzUwQ0RsRGhVbFVabVdHVjJ4clc2LVRDMWF5ckRleXdXeDg5d0E3dXdhVE91MXh2WTREckNhMlNVYzZVUUo3RWs?oc=5",
+     "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "columbian.com",
+     "url": "https://www.columbian.com/news/2027/jan/01/unsettled-weather-is-just-the-beginning-scientists-warn",
+     "title": "Unsettled weather is  just the beginning , scientists warn",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2026-12-31T19:00:04+00:00",
+     "scale": 4.0,
+     "permanence": 4.0,
+     "composite": 4.0
+    }
+   ],
+   "event_date": "2026-12-31T19:00:04+00:00"
   },
   {
    "id": "a8a955883a523f72",
@@ -32409,29 +32650,29 @@
    "event_date": "2027-01-01T05:44:37+00:00"
   },
   {
-   "id": "6d1c6d866adfc5eb",
-   "headline": "Quadrantid meteor shower reaches annual peak",
-   "consensus_summary": "The Quadrantid meteor shower, an annual celestial event, is reaching its peak activity during the first week of January 2027. This event involves the Earth passing through a stream of debris, resulting in increased meteor sightings for observers in the Northern Hemisphere.",
-   "summary_long": "The Quadrantid meteor shower is currently peaking, providing a predictable astronomical event for observers during the first week of January 2027. While the shower is a recurring annual phenomenon caused by Earth's orbit intersecting with debris trails, it remains a highlight for amateur astronomers. Alongside this event, planetary visibility continues to shift, with Mars becoming more prominent in the night sky while Mercury reaches superior conjunction, temporarily obscuring it from view. These observations are part of the standard monthly cycle of celestial mechanics tracked by astronomical institutions.",
-   "simple_summary": "The Quadrantid meteor shower is happening this week, which means more shooting stars are visible in the night sky. At the same time, planets like Mars and Saturn are moving into different positions that make them easier or harder to see. These are regular events that happen every year as the Earth moves through space.",
+   "id": "66b6c0becc0eb344",
+   "headline": "Annual Quadrantid meteor shower reaches peak activity",
+   "consensus_summary": "The Quadrantid meteor shower, an annual celestial event caused by the Earth passing through a trail of debris, is reaching its peak intensity this weekend. Stargazers in the Northern Hemisphere are expected to have favorable viewing conditions due to minimal lunar interference, allowing for the observation of increased meteor activity in the early morning hours.",
+   "summary_long": "The Quadrantid meteor shower is currently reaching its peak, providing a predictable astronomical event for observers. This shower occurs as the Earth moves through the orbital path of the asteroid 2003 EH1, resulting in a concentrated stream of debris entering the atmosphere and burning up as meteors. Unlike many other meteor showers that span several days, the Quadrantids are known for a relatively brief but intense peak period. Astronomers note that viewing conditions are particularly favorable this year due to the phase of the moon, which will provide a dark sky backdrop. While the event is a regular occurrence in the astronomical calendar, it remains a significant point of interest for both amateur and professional observers tracking planetary and debris movement in the solar system.",
+   "simple_summary": "The Quadrantid meteor shower is happening this weekend. It is a yearly event where space dust hits the Earth's atmosphere and creates bright streaks of light in the sky. Because the moon is not very bright right now, it will be easier for people to see the meteors.",
    "sources_differ": null,
-   "scale": 1.0,
-   "permanence": 1.0,
-   "composite": 1.0,
-   "pre_score": 4.6,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
    "score_flags": [],
    "summary_kind": "llm",
    "scored_by": "gemini",
    "domains": [
     "Science & Medicine"
    ],
-   "source_count": 2,
-   "outlet_count": 2,
-   "lineage_count": 4,
-   "news_source_count": 2,
-   "news_lineage_count": 4,
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
    "analysis_sources": [],
-   "item_count": 4,
+   "item_count": 3,
    "languages": [
     "en"
    ],
@@ -32442,9 +32683,17 @@
    "early_developing": false,
    "sources": [
     "Astronomy Magazine",
-    "BBC Science"
+    "BBC Science",
+    "The Guardian Science"
    ],
    "links": [
+    {
+     "source": "The Guardian Science",
+     "url": "https://www.theguardian.com/science/2027/jan/01/a-hidden-gem-quadrantid-meteor-shower-set-to-peak-on-sunday-night",
+     "title": "‘A hidden gem’: Quadrantid meteor shower set to peak on Sunday night",
+     "tier": 2,
+     "kind": "news"
+    },
     {
      "source": "BBC Science",
      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
@@ -32458,20 +32707,6 @@
      "title": "The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks",
      "tier": 3,
      "kind": "news"
-    },
-    {
-     "source": "Astronomy Magazine",
-     "url": "https://www.astronomy.com/observing/january-2027-whats-in-the-southern-hemisphere-sky-this-month",
-     "title": "January 2027: What’s in the Southern Hemisphere sky this month?",
-     "tier": 3,
-     "kind": "news"
-    },
-    {
-     "source": "Astronomy Magazine",
-     "url": "https://www.astronomy.com/observing/sky-this-month-january-2027",
-     "title": "January 2027: What’s in the sky this month?",
-     "tier": 3,
-     "kind": "news"
     }
    ],
    "primary_link": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
@@ -32479,9 +32714,9 @@
    "score_history": [
     {
      "at": "2027-01-01T06:00:00+00:00",
-     "scale": 1.0,
-     "permanence": 1.0,
-     "composite": 1.0
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
     }
    ],
    "event_date": "2027-01-01T06:00:00+00:00"
@@ -34061,6 +34296,93 @@
      "scale": 3.5,
      "permanence": 3.0,
      "composite": 3.2
+    }
+   ],
+   "event_date": "2027-01-01T09:00:00+00:00"
+  },
+  {
+   "id": "b6a4d03df4e104c1",
+   "headline": "Regional climate initiatives shift toward localized economic implementation",
+   "consensus_summary": "Recent reports indicate a transition in climate policy from broad international consensus-building toward localized, sector-specific economic implementation. Regional entities, such as those in Maine, are increasingly focusing on integrating climate-resilient infrastructure and green energy sectors into their local economic frameworks, reflecting a broader trend of sub-national actors prioritizing tangible industrial adaptation over waiting for unified global policy agreements.",
+   "summary_long": "The shift in climate strategy marks a departure from reliance on top-down international accords, which have historically struggled to achieve rapid, uniform implementation. Instead, regional and state-level actors are now prioritizing the development of climate-resilient economies as a matter of local competitive advantage. By focusing on specific sectors—such as renewable energy infrastructure, sustainable manufacturing, and climate-adapted agriculture—these regions are attempting to insulate their economies from the volatility of global climate policy delays. This trend suggests that the primary drivers of climate action are moving toward decentralized, market-oriented projects that offer immediate economic benefits, rather than waiting for the consensus-based frameworks that have characterized the last decade of climate diplomacy.",
+   "simple_summary": "Local governments are starting to build their own climate-friendly businesses and energy systems instead of waiting for countries to agree on global rules. They are doing this to help their own economies grow and to protect themselves from future environmental changes. This change means that climate action is becoming more about local jobs and technology than just international promises.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "While some reports frame this as a pragmatic economic evolution, others emphasize it as a necessary reaction to the failure of global consensus mechanisms."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy",
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [
+    "Anadolu Ajansı"
+   ],
+   "item_count": 4,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Anadolu Ajansı",
+    "Centralmaine.com",
+    "aa.com.tr"
+   ],
+   "links": [
+    {
+     "source": "Centralmaine.com",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xZjhBbklOZXpfNHR3WGthQnk5Ql9qRjFVc2o5UGRRbWdmZzVCWUp4eHliZ3EwaFBBa19FbWdFZzlaanF1QlVkVjlheVNsUWtN?oc=5",
+     "title": "From ambition to advantage: A look at Maine’s climate economy in 2027 | Opinion",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelVQZE9vanA2TFhFMkxoUzlsdEdGc1FEZ2owUXlFZXlVY1lELW5UaFgwNldpcU9qaXJ5MzNMa1dnTHJLOG1yNmJuWVJ3ZGhXSFNvNU5xeWNTby01QWNCSHVZckFjQVI2VEJWcENQUVh3RFhLdlNaTWN3YWRuOG9qbWJBT1NENEdEVVhjVEpkaVRPZmxYd1lodkpOdFc?oc=5",
+     "title": "In 2026, climate ambition stopped waiting for consensus",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "aa.com.tr",
+     "url": "https://aa.com.tr/en/opinion/-in-2026-climate-ambition-stopped-waiting-for-consensus/4177860",
+     "title": "In 2026 , climate ambition stopped waiting for consensus",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYXcxODJlNWVSR2RqM19tQWRBYXctTnNIU25KbG1aTy1WdndWR1VGMzdZaDRHR3RIcmVvWV9BTGZZM1VKdkJObjRHVU5xQXphUHlMTjh5SEdOQnJOX2xQUmllR1RjME1Xb3pVenZ5Y0NmVFl0T1VwZGR4Y0pLSHlEcGRmc29PUVlLSlcxakpjTUlnSTFYTkhXV29sZ3JyTGlyWXVxZg?oc=5",
+     "title": "OPINION - In 2026, climate ambition stopped waiting for consensus",
+     "tier": 3,
+     "kind": "analysis"
+    }
+   ],
+   "primary_link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xZjhBbklOZXpfNHR3WGthQnk5Ql9qRjFVc2o5UGRRbWdmZzVCWUp4eHliZ3EwaFBBa19FbWdFZzlaanF1QlVkVjlheVNsUWtN?oc=5",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2027-01-01T09:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
     }
    ],
    "event_date": "2027-01-01T09:00:00+00:00"
@@ -36640,6 +36962,81 @@
    "event_date": "2027-01-01T13:42:00+00:00"
   },
   {
+   "id": "c2ed5f40fc14ae10",
+   "headline": "Severe weather alerts issued across Argentina and Mexico",
+   "consensus_summary": "Meteorological services in Argentina and Mexico have issued weather alerts for the first days of 2027, warning of storms, hail, and cold temperatures in various regions. In Argentina, the National Meteorological Service has placed six provinces under yellow alert for heavy rain and hail, while in Mexico City, authorities have activated orange and yellow alerts for freezing temperatures across ten districts.",
+   "summary_long": "Meteorological agencies in Argentina and Mexico have issued weather alerts for the start of 2027, warning of localized severe conditions. In Argentina, the National Meteorological Service (SMN) has placed six provinces—Misiones, Jujuy, Mendoza, La Pampa, Neuquén, and Río Negro—under yellow alert due to expected heavy rainfall, frequent electrical activity, and hail. This follows a recent, intense storm in Córdoba that left significant hail accumulation. Meanwhile, in Mexico City, civil protection authorities have activated orange and yellow alerts for cold weather across ten alcaldías, advising residents to take precautions against freezing temperatures. These events represent standard seasonal weather fluctuations in both nations as they navigate the early days of the new year.",
+   "simple_summary": "Weather services in Argentina and Mexico have issued warnings for the start of the new year. Some parts of Argentina are expecting heavy rain and hail, while parts of Mexico City are preparing for very cold weather. People in these areas are being advised to stay safe and follow local weather updates.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "es"
+   ],
+   "translated_from": "es",
+   "regions": [
+    "Latin America",
+    "North America"
+   ],
+   "subtopics": [],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "El Universal",
+    "La Nación",
+    "Ámbito"
+   ],
+   "links": [
+    {
+     "source": "Ámbito",
+     "url": "https://www.ambito.com/informacion-general/alerta-amarilla-tormentas-y-granizo-seis-provincias-como-sigue-el-clima-el-amba-el-primer-dia-del-ano-n6361637",
+     "title": "Alerta amarilla por tormentas y granizo en seis provincias: cómo sigue el clima en el AMBA el primer día del año",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "El Universal",
+     "url": "https://www.eluniversal.com.mx/metropoli/activan-alerta-naranja-y-amarilla-por-frio-en-10-alcaldias-de-cdmx-preven-heladas-este-sabado-2-de-enero",
+     "title": "Activan alerta naranja y amarilla por frío en 10 alcaldías de CDMX; prevén heladas este sábado 2 de enero",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "La Nación",
+     "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-naranja-y-amarilla-por-tormentas-y-vientos-para-este-sabado-2-de-enero-las-provincias-nid02012027",
+     "title": "Hay alerta naranja y amarilla por tormentas y vientos para este sábado 2 de enero: las provincias afectadas",
+     "tier": 2,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.ambito.com/informacion-general/alerta-amarilla-tormentas-y-granizo-seis-provincias-como-sigue-el-clima-el-amba-el-primer-dia-del-ano-n6361637",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2027-01-01T14:06:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2027-01-01T14:06:00+00:00"
+  },
+  {
    "id": "7f47ed549755c7c2",
    "headline": "Peru declares state of emergency across 22 regions due to El Niño weather risks",
    "consensus_summary": "The Peruvian government has issued a 60-day state of emergency covering over 1,200 districts across 22 departments and the Callao province to prepare for and mitigate the impact of intense rainfall associated with the 2026-2027 El Niño phenomenon. This administrative action, formalized by Supreme Decree N.° 172-2026-PCM, acknowledges that regional response capacities have been exceeded, necessitating centralized technical and operational support from national ministries and the National Institute of Civil Defense (INDECI).",
@@ -37857,6 +38254,86 @@
    "event_date": "2027-01-01T17:30:11+00:00"
   },
   {
+   "id": "9e03f3d7527ff27b",
+   "headline": "Google increases prices across Pixel 11 smartphone lineup",
+   "consensus_summary": "Google has implemented significant price hikes for its Pixel 11 smartphone series, with some models seeing increases of up to $350. The adjustments affect the standard Pixel 11, Pro, Pro XL, and Fold variants, reflecting broader industry trends of rising costs for high-end mobile hardware.",
+   "summary_long": "Google has raised the retail prices for its Pixel 11 smartphone lineup, with some configurations seeing price jumps as high as $350. The increases apply to the base Pixel 11, the Pro, the Pro XL, and the Fold models, with the most significant hikes appearing on high-capacity storage versions. For example, the 1TB Pixel 11 Pro has increased from $1,449 to $1,799. These adjustments follow a period of rising costs across the consumer electronics sector, largely attributed to increased demand for memory and storage components driven by AI integration. While Google has not provided an official statement regarding the specific drivers of these price changes, the move signals a continued upward trend in the cost of flagship mobile devices.",
+   "simple_summary": "Google has raised the prices for its newest Pixel 11 phones. Some models now cost hundreds of dollars more than they did when they first launched. This change is happening because the parts needed to build these phones, especially those used for artificial intelligence, have become more expensive.",
+   "sources_differ": [
+    {
+     "type": "framing",
+     "text": "Outlets vary in their characterization of the price hike, ranging from neutral reporting to describing the move as a 'nasty surprise' for consumers."
+    }
+   ],
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 4.0,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "AI & Technology",
+    "Macroeconomics"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 3,
+   "news_source_count": 3,
+   "news_lineage_count": 3,
+   "analysis_sources": [],
+   "item_count": 3,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Consumer Tech"
+   ],
+   "single_source": false,
+   "early_developing": false,
+   "sources": [
+    "Android Authority",
+    "Android Police",
+    "The Verge"
+   ],
+   "links": [
+    {
+     "source": "The Verge",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "title": "Google raises Pixel 11 prices by up to $350",
+     "tier": 2,
+     "kind": "news"
+    },
+    {
+     "source": "Android Authority",
+     "url": "https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268",
+     "title": "Google quietly hikes Pixel 11 prices by up to $350!",
+     "tier": 3,
+     "kind": "news"
+    },
+    {
+     "source": "Android Police",
+     "url": "https://www.androidpolice.com/google-rings-2027-with-nasty-surprise-for-pixel-11-buyers",
+     "title": "Google rings in 2027 with a nasty surprise for Pixel 11 buyers",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2027-01-01T18:03:32+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2027-01-01T18:03:32+00:00"
+  },
+  {
    "id": "198b4c2c8d962615",
    "headline": "International Film Festivals Outline 2027 Programming and Retrospectives",
    "consensus_summary": "Major international and regional film festivals, including Berlin, Cannes, Venice, and several Arab film events, have announced their programming schedules and commemorative plans for the 2027 festival season. Highlights include the Berlin International Film Festival opening with an AI-themed drama and hosting a retrospective on technological anxiety, Cannes preparing its 80th edition, and various regional festivals scheduling selections and funding initiatives.",
@@ -39063,6 +39540,66 @@
    "event_date": "2027-01-01T23:20:11+00:00"
   },
   {
+   "id": "681873de032ba72c",
+   "headline": "Moderate drought conditions identified in Southern Sheboygan County",
+   "consensus_summary": "The NOAA Climate Prediction Center has designated the southern portion of Sheboygan County as being in a state of moderate drought, with current soil moisture levels falling into the bottom two percentile for this time of year.",
+   "summary_long": "The NOAA Climate Prediction Center has officially classified the southern half of Sheboygan County as experiencing moderate drought conditions. Despite 2026 being statistically one of the wettest years on record for the region, current soil moisture levels are critically low, ranking in the bottom two percentile for this season. These conditions are expected to persist for at least the next three months. While the impact on winter activities is minimal, the lack of soil moisture poses a potential risk for agricultural productivity in the upcoming spring planting season.",
+   "simple_summary": "A part of Sheboygan County is now in a moderate drought. Even though the year has been rainy overall, the ground is currently very dry. This could cause problems for farmers when they try to plant crops in the spring.",
+   "sources_differ": null,
+   "scale": 2.0,
+   "permanence": 2.0,
+   "composite": 2.0,
+   "pre_score": 1.5,
+   "score_flags": [],
+   "summary_kind": "llm",
+   "scored_by": "gemini",
+   "domains": [
+    "Climate & Energy"
+   ],
+   "source_count": 3,
+   "outlet_count": 3,
+   "lineage_count": 1,
+   "news_source_count": 3,
+   "news_lineage_count": 1,
+   "analysis_sources": [],
+   "item_count": 1,
+   "languages": [
+    "en"
+   ],
+   "translated_from": null,
+   "regions": [],
+   "subtopics": [
+    "Extreme Weather"
+   ],
+   "single_source": true,
+   "early_developing": false,
+   "sources": [
+    "b93radio.com",
+    "whbl.com",
+    "wxerfm.com"
+   ],
+   "links": [
+    {
+     "source": "wxerfm.com",
+     "url": "https://wxerfm.com/2027/01/01/moderate-drought-affects-southern-sheboygan-county-to-begin-27",
+     "title": "Moderate Drought Affects Southern Sheboygan County to Begin  27",
+     "tier": 3,
+     "kind": "news"
+    }
+   ],
+   "primary_link": "https://wxerfm.com/2027/01/01/moderate-drought-affects-southern-sheboygan-county-to-begin-27",
+   "story_arc_id": null,
+   "score_history": [
+    {
+     "at": "2027-01-02T00:00:00+00:00",
+     "scale": 2.0,
+     "permanence": 2.0,
+     "composite": 2.0
+    }
+   ],
+   "event_date": "2027-01-02T00:00:00+00:00"
+  },
+  {
    "id": "bfe67a04783aeb69",
    "headline": "North Korea's economy shows uneven growth driven by deepening ties with Russia and China",
    "consensus_summary": "North Korea's economy is experiencing modest, albeit highly uneven, growth as the nation strengthens its trade and political alliances with Russia and China. While increased cooperation with these partners has provided a degree of economic insulation and support, the benefits remain concentrated within specific sectors, failing to translate into broad-based prosperity for the general population.",
@@ -39145,11 +39682,12 @@
   "2027-01-01T19:57:07.264218+00:00",
   "2027-01-01T22:16:30.243176+00:00",
   "2027-01-02T03:15:27.115282+00:00",
-  "2027-01-02T04:15:27.659444+00:00"
+  "2027-01-02T04:15:27.659444+00:00",
+  "2027-01-02T06:17:46.686242+00:00"
  ],
  "funnel": {
-  "items_read": 144853,
-  "events_scored": 319,
+  "items_read": 168982,
+  "events_scored": 326,
   "above_bar": 39,
   "bar": 5.5
  }
