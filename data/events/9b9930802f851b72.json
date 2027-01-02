@@ -1,0 +1,70 @@
+{
+ "id": "9b9930802f851b72",
+ "headline": "Anthropic releases Claude 5.6 models with restricted capabilities for sensitive research",
+ "consensus_summary": "Anthropic has released updated versions of its Claude Opus and Sonnet models, designated 5.6, which feature enhanced performance alongside new, restrictive security guardrails. These models automatically flag or block queries related to cybersecurity, advanced biology, and cryptography, occasionally routing users to older, less capable model versions if a request triggers these safety filters. While the company maintains that these safeguards are necessary to prevent misuse, the decision has drawn criticism from researchers who argue that limiting access to these topics hinders legitimate safety and academic inquiry.",
+ "summary_long": "Anthropic has released updated versions of its Claude Opus and Sonnet models, designated 5.6, which feature enhanced performance alongside new, restrictive security guardrails. These models automatically flag or block queries related to cybersecurity, advanced biology, and cryptography, occasionally routing users to older, less capable model versions if a request triggers these safety filters. While the company maintains that these safeguards are necessary to prevent misuse, the decision has drawn criticism from researchers who argue that limiting access to these topics hinders legitimate safety and academic inquiry. The release follows a recent announcement by CEO Dario Amodei regarding a six-week pause in pretraining for future frontier models to improve alignment and security. Anthropic clarified that the 5.6 models were held back specifically to meet higher safety standards for biology and misuse classification, rather than being part of the broader pretraining delay. To mitigate the impact on professional users, the company has introduced a verification program for security and life science researchers to request fewer blocks.",
+ "simple_summary": "Anthropic has launched new, smarter versions of its AI models. These models are better at tasks like coding, but they now have strict rules that block questions about sensitive topics like computer security and biology. If you ask about these subjects, the AI might refuse to answer or switch to an older, less powerful version of itself.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "ZDNet focuses on the release as a product update with security improvements, while InfoWorld emphasizes the potential for the models to quietly downgrade user requests to older versions."
+  }
+ ],
+ "scale": 4.0,
+ "permanence": 4.0,
+ "composite": 4.0,
+ "pre_score": 3.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 3,
+ "outlet_count": 3,
+ "lineage_count": 2,
+ "news_source_count": 3,
+ "news_lineage_count": 2,
+ "analysis_sources": [],
+ "item_count": 2,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Computerworld",
+  "InfoWorld",
+  "ZDNet"
+ ],
+ "links": [
+  {
+   "source": "ZDNet",
+   "url": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown",
+   "title": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "InfoWorld",
+   "url": "https://www.infoworld.com/article/4264397/anthropics-claude-5-6-models-may-quietly-switch-to-older-versions-2.html",
+   "title": "Anthropic\u2019s Claude 5.6 models may quietly switch to older versions",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-21T19:42:34+00:00",
+   "scale": 4.0,
+   "permanence": 4.0,
+   "composite": 4.0
+  }
+ ],
+ "event_date": "2026-12-21T19:42:34+00:00"
+}

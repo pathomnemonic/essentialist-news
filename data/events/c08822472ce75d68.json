@@ -1,22 +1,20 @@
 {
  "id": "c08822472ce75d68",
- "headline": "SpaceX admits restricting Starlink access to limit Ukrainian drone operations",
- "consensus_summary": "SpaceX has acknowledged restricting the Ukrainian military's access to its Starlink satellite internet network to prevent the technology from being used to steer offensive combat drones. The company justified the throttling by stating that Starlink was intended for communications and humanitarian connectivity rather than weaponized applications, citing what it described as extensive unauthorized military drone activity by Kyiv.",
- "summary_long": "SpaceX publicly confirmed that it imposed speed and connectivity limits on its Starlink satellite network in Ukraine to curb its use in guiding military drones. The satellite service has been vital to Ukraine's civilian and military communications since Russia invaded and destroyed traditional telecommunications infrastructure. However, SpaceX leadership maintained that the service was never meant for offensive offensive combat operations. Ukrainian officials and military units had increasingly relied on low-latency satellite links to coordinate artillery strikes and pilot long-range surveillance and attack drones. While the restrictions were implemented months prior, the company's public explanation highlights growing geopolitical friction between private technology suppliers and national militaries dependent on their infrastructure during wartime.",
- "simple_summary": "SpaceX slowed down its Starlink satellite internet for the Ukrainian military. The company said its service was meant for normal communications, not for controlling flying attack drones in the war.",
+ "headline": "SpaceX confirms it restricted Starlink connectivity for Ukrainian military drones",
+ "consensus_summary": "SpaceX confirmed that it intentionally throttled Starlink satellite internet services in Ukraine to prevent military forces from using the network to pilot combat drones. The company stated that Starlink was supplied for humanitarian and defensive communications rather than weaponized offensive operations, alleging widespread unauthorized drone use by Ukrainian troops. The acknowledgment accounts for previously reported connectivity blackouts during Ukrainian counteroffensives and underscores the tactical complications of relying on private commercial infrastructure during armed conflict.",
+ "summary_long": "SpaceX confirmed that it imposed restrictions on Starlink satellite connections in Ukraine to prevent the country's armed forces from using the commercial satellite network to direct drone strikes. Company executives argued that the service had been provided for basic defensive and humanitarian communication rather than weaponization, saying they detected extensive drone integration that breached terms of service. Ukrainian forces had reported periodic, unexplained outages along front lines for several months, which hindered operational coordination. The admission highlights the growing friction between private technology providers and nation-states over the operational rules governing commercial technology deployed in active war zones.",
+ "simple_summary": "SpaceX said it slowed down its Starlink internet network in Ukraine to prevent soldiers from using it to fly attack drones. The company said the service was meant for everyday communications, not for controlling weapons. The cutbacks caused connection problems for Ukrainian units operating near the front line.",
  "sources_differ": [
   {
    "type": "framing",
-   "text": "SpaceX and European coverage emphasized company terms prohibiting weaponized use, whereas American coverage highlighted how the throttling disrupted Ukrainian defensive operations."
+   "text": "Axios leads by emphasizing the disruption to Ukraine's battlefield defenses, while Politico and the BBC lead with SpaceX's legal and policy justification regarding unauthorized use."
   }
  ],
- "scale": 6.5,
- "permanence": 5.0,
- "composite": 5.8,
+ "scale": 5.5,
+ "permanence": 4.5,
+ "composite": 5.0,
  "pre_score": 4.0,
- "score_flags": [
-  "plateau_reranked"
- ],
+ "score_flags": [],
  "summary_kind": "llm",
  "scored_by": "gemini",
  "domains": [
@@ -75,15 +73,9 @@
  "score_history": [
   {
    "at": "2026-12-23T20:10:34+00:00",
-   "scale": 5.0,
+   "scale": 5.5,
    "permanence": 4.5,
-   "composite": 4.8
-  },
-  {
-   "at": "2027-01-01T22:47:39.582163+00:00",
-   "scale": 6.5,
-   "permanence": 5.0,
-   "composite": 5.8
+   "composite": 5.0
   }
  ],
  "event_date": "2026-12-23T20:10:34+00:00"
