@@ -1,21 +1,25 @@
 {
  "id": "b6457d87ee808905",
- "headline": "Sale of Meta smart glasses banned in Netherlands",
- "consensus_summary": "- Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
- "summary_long": "- Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled. The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said. The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet.",
- "simple_summary": "- Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
- "sources_differ": null,
- "scale": 4.0,
- "permanence": 3.0,
- "composite": 3.5,
- "pre_score": 4.0,
- "score_flags": [
-  "intent_cap"
+ "headline": "Dutch court orders halt to sales of Meta smart glasses over privacy concerns",
+ "consensus_summary": "An Amsterdam district court has ordered Meta to halt sales of its camera-equipped smart glasses in the Netherlands, ruling that the devices do not provide adequate safeguards for bystander privacy. The preliminary judgment also prohibits Meta from using video recorded from Dutch residents to train artificial intelligence models, imposing potential penalties of up to 100,000 euros per day if the company fails to comply. Meta announced plans to appeal, arguing that the ruling misinterprets the product's privacy protections, while consumer groups praised the decision as a critical defense against unconsented recording in public spaces.",
+ "summary_long": "In an interim decision prompted by lawsuits from Dutch consumer and privacy organizations, the Amsterdam District Court ruled that Meta must immediately stop selling its camera-equipped smart glasses in the country. The court determined that Meta failed to provide adequate safeguards against the surreptitious recording of bystanders, whose privacy rights were disproportionately compromised by the devices. Alongside the retail injunction, the judgment bars Meta from training its artificial intelligence systems on footage captured from people in the Netherlands, backed by non-compliance fines reaching up to 10 million euros. Meta stated it will appeal the decision, asserting that the glasses feature protections exceeding those on typical smartphones and adhere to European Union data regulations. Existing owners are not barred from using their devices, but the ruling represents one of the strictest legal actions yet taken against commercial wearable cameras.",
+ "simple_summary": "A court in the Netherlands told Meta it cannot sell its smart camera glasses in the country anymore. The judges said the glasses do not do enough to protect the privacy of people who get recorded without knowing it. Meta plans to challenge the decision, but it could face big fines if it continues selling them there.",
+ "sources_differ": [
+  {
+   "type": "framing",
+   "text": "Tech-focused coverage emphasized the decision's pressure on upcoming consumer wearable hardware from rivals, whereas general news outlets framed the ruling as a domestic privacy battle over unauthorized recording."
+  }
  ],
- "summary_kind": "extractive",
- "scored_by": "extractive",
+ "scale": 4.0,
+ "permanence": 4.5,
+ "composite": 4.2,
+ "pre_score": 4.0,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
  "domains": [
-  "Climate & Energy"
+  "AI & Technology",
+  "Policy & Law"
  ],
  "source_count": 3,
  "outlet_count": 3,
@@ -31,7 +35,10 @@
  "regions": [
   "Europe"
  ],
- "subtopics": [],
+ "subtopics": [
+  "Artificial Intelligence",
+  "Courts"
+ ],
  "single_source": false,
  "early_developing": false,
  "sources": [
@@ -68,8 +75,8 @@
   {
    "at": "2026-12-24T13:22:14+00:00",
    "scale": 4.0,
-   "permanence": 3.0,
-   "composite": 3.5
+   "permanence": 4.5,
+   "composite": 4.2
   }
  ],
  "event_date": "2026-12-24T13:22:14+00:00"
