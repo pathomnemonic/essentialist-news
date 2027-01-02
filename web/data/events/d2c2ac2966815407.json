@@ -11,11 +11,12 @@
   }
  ],
  "scale": 8.0,
- "permanence": 7.0,
- "composite": 7.5,
+ "permanence": 6.5,
+ "composite": 7.2,
  "pre_score": 7.0,
  "score_flags": [
-  "median_of_2_judgments"
+  "median_of_2_judgments",
+  "median_of_5_judgments"
  ],
  "summary_kind": "llm",
  "scored_by": "gemini",
@@ -23,13 +24,13 @@
   "Geopolitics",
   "Macroeconomics"
  ],
- "source_count": 24,
- "outlet_count": 24,
+ "source_count": 49,
+ "outlet_count": 49,
  "lineage_count": 43,
  "news_source_count": 14,
  "news_lineage_count": 43,
  "analysis_sources": [],
- "item_count": 58,
+ "item_count": 104,
  "languages": [
   "es"
  ],
@@ -46,11 +47,19 @@
  "sources": [
   "20minutos",
   "ABC Color",
+  "ABC News Australia",
+  "Al Jazeera",
   "Andina",
+  "Axios",
   "BBC Mundo",
+  "CNA",
+  "CNBC Top News",
+  "CNN Indonesia",
   "Clar\u00edn",
+  "Cyprus Mail",
   "Der Spiegel",
   "Der Standard",
+  "Deutsche Welle (Deutsch)",
   "Deutsche Welle (Espa\u00f1ol)",
   "Die Welt",
   "Die Zeit",
@@ -60,13 +69,30 @@
   "El Nuevo D\u00eda",
   "El Pa\u00eds",
   "Frankfurter Allgemeine",
+  "Haaretz",
   "Handelsblatt",
   "Infobae",
   "La Vanguardia",
+  "Mint",
+  "NDTV News",
+  "NYT World",
   "ORF",
+  "Radio Free Europe/Radio Liberty",
   "S\u00fcddeutsche Zeitung",
+  "The Express Tribune",
+  "The Hill",
+  "The Hindu (International)",
+  "The Jerusalem Post",
+  "The Korea Times",
+  "The Punch",
+  "The Sydney Morning Herald",
+  "Ukrainska Pravda (English)",
+  "Vanguard (Nigeria)",
   "ZDF heute",
+  "dailysabah.com",
+  "news.webindia123.com",
   "tagesschau",
+  "taz",
   "\u00c1mbito"
  ],
  "links": [
@@ -124,6 +150,41 @@
    "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
    "title": "USA und Israel greifen Iran an - Luftalarm in Israel",
    "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "Radio Free Europe/Radio Liberty",
+   "url": "https://www.rferl.org/a/blasts-reported-tehran-israel-us/33931815.html",
+   "title": "US Renews Strikes On Iran As Escalation Fears Spread Across Middle East",
+   "tier": 1,
+   "kind": "news"
+  },
+  {
+   "source": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648538/us-israel-launch-fresh-strikes-on-iran",
+   "title": "Iran\u2019s response to US-Israeli attacks will be \u2018crushing\u2019: Iranian president",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/irans-military-says-it-has-launched-a-crushing-response",
+   "title": "Iran\u2019s military says it has launched a \u2018crushing\u2019 response.",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+   "title": "US-Israeli \u2018brutal aggression\u2019 won\u2019t force Iran into surrender: Pezeshkian",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Jerusalem Post",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920100",
+   "title": "Iran's Pezeshkian vows 'crushing' response to renewed US-Israeli strikes",
+   "tier": 2,
    "kind": "news"
   },
   {
@@ -470,9 +531,261 @@
    "kind": "news"
   },
   {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/iran-krieg-iran-krieg-flammt-wieder-auf-oberster-fuehrer-im-visier/100281425.html",
+   "title": "Iran-Krieg: Iran-Krieg flammt wieder auf - Oberster F\u00fchrer im Visier",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/politik/ausland/irankrieg-flammt-wieder-auf-oberster-fuehrer-im-visier-accg-201820559.html",
+   "title": "Angriff vor MItternacht: Irankrieg flammt wieder auf \u2013 Oberster F\u00fchrer im Visier",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Frankfurter Allgemeine",
+   "url": "https://www.faz.net/aktuell/politik/ausland/khamenei-getoetet-was-die-usa-und-israel-in-iran-erreichen-wollen-accg-201820563.html",
+   "title": "Krieg mit Iran: Wieder ist der Oberste F\u00fchrer im Visier",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Zeit",
+   "url": "https://www.zeit.de/video/2027-01/iran-angriff-usa-israel-maschhad",
+   "title": "Iran: USA und Israel greifen erneut Iran an",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Die Zeit",
+   "url": "https://www.zeit.de/politik/deutschland/2027-01/usa-israel-angriffe-iran-atomprogramm-gadi-eisenkot-gxe",
+   "title": "Irankrieg: USA und Israel greifen Iran an, Luftalarm in Israel",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Handelsblatt",
+   "url": "https://www.handelsblatt.com/politik/international/naher-osten-israel-und-die-usa-starten-neue-angriffswelle-gegen-den-iran/100281432.html",
+   "title": "Naher Osten: Israel und die USA greifen den Iran massiv an \u2013 Oberster religi\u00f6ser F\u00fchrer im Visier",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Deutsche Welle (Deutsch)",
+   "url": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerst\u00f6rungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-rdf",
+   "title": "Irankrieg flammt wieder auf: Tote, Zerst\u00f6rungen und Drohungen",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNN Indonesia",
+   "url": "https://www.cnnindonesia.com/internasional/20270102104415-120-1445401/as-jatuhkan-bom-terbesar-mother-of-all-bombs-untuk-serang-iran",
+   "title": "AS Jatuhkan Bom Terbesar 'Mother of All Bombs' untuk Serang Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNN Indonesia",
+   "url": "https://www.cnnindonesia.com/internasional/20270102111825-122-1445405/foto-mother-of-all-bombs-dijatuhkan-as-lanjut-gempur-iran",
+   "title": "FOTO: 'Mother of All Bombs' Dijatuhkan, AS Lanjut Gempur Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "ABC News Australia",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "title": "Live: Iran warns of 'crushing' response after US drops 'mother of all bombs'",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Ukrainska Pravda (English)",
+   "url": "https://www.pravda.com.ua/eng/news/2027/01/02/8070422",
+   "title": "\"Mother of All Bombs\" strike on Iranian island: US releases footage",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Punch",
+   "url": "https://punchng.com/us-military-confirms-dropping-mother-of-all-bombs-on-iranian-island",
+   "title": "US military confirms dropping \u2018mother of all bombs\u2019 on Iranian island",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Axios",
+   "url": "https://www.axios.com/2027/01/02/us-iran-island-moab-c130",
+   "title": "What to know about the \"Mother of All Bombs\" the U.S. dropped on Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Vanguard (Nigeria)",
+   "url": "https://www.vanguardngr.com/2027/01/us-using-mother-of-all-bombs-against-iran-us-media",
+   "title": "US using \u2018mother of all bombs\u2019 against Iran \u2013 US media",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+   "title": "Three reasons the US used the \u2018Mother of All Bombs\u2019 on Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Hindu (International)",
+   "url": "https://www.thehindu.com/news/international/a-look-at-mother-of-all-bombs-that-us-military-says-it-used-against-iran/article71882658.ece",
+   "title": "A look at \u2018mother of all bombs\u2019 that U.S. Military says it used against Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/world/us-iran-war-mother-all-bombs-gbu-43-massive-ordnance-6746551",
+   "title": "A look at the \u2018mother of all bombs\u2019 that the US military says it used against Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20270102/what-to-know-about-the-mother-of-all-bombs-that-the-us-military-says-it-used-against-iran",
+   "title": "What to know about the 'mother of all bombs' that the US military says it used against Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NYT World",
+   "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+   "title": "What to Know about MOAB, the Massive Bomb Trump Says the U.S. Dropped on Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/world/dubai-airport-says-some-flights-are-delayed-or-cancelled-6746561",
+   "title": "Dubai Airport says some flights are delayed or cancelled",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Sydney Morning Herald",
+   "url": "https://www.smh.com.au/national/scores-of-flights-cancelled-delayed-after-us-israel-strikes-against-iran-20270102-p61pr4.html",
+   "title": "Scores of flights cancelled, delayed after US-Israel strikes against Iran",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
+   "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNA",
+   "url": "https://www.channelnewsasia.com/world/us-iran-strikes-middle-east-live-6746586",
+   "title": "CNA Now: US-Iran strikes - Middle East on edge as conflict escalates",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Haaretz",
+   "url": "https://www.haaretz.com/middle-east-news/2027-01-02/ty-article/.premium/gulf-states-on-alert-amid-renewed-iranian-strikes-call-for-deescalation/000001a2-d572-d304-a5e7-fdf7cd490000",
+   "title": "Middle East on alert amid renewed Iranian strikes, call for de-escalation",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Express Tribune",
+   "url": "https://tribune.com.pk/story/2648555/air-travel-disrupted-across-middle-east-after-renewed-us-iran-hostilities",
+   "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "Cyprus Mail",
+   "url": "https://cyprus-mail.com/2027/01/02/air-travel-disrupted-across-middle-east-after-renewed-us-iran-hostilities",
+   "title": "Air travel disrupted across Middle East after renewed US-Iran hostilities",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Punch",
+   "url": "https://punchng.com/british-airways-cancels-flights-to-four-middle-east-cities",
+   "title": "British Airways cancels flights to four Middle East cities",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "NDTV News",
+   "url": "https://www.ndtv.com/world-news/us-israel-iran-war-news-air-traffic-hit-as-mideast-tensions-flare-airlines-issue-advisories-12540746",
+   "title": "IndiGo, Air India Cancel Flights To Middle East As US-Iran War Resumes",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "news.webindia123.com",
+   "url": "https://news.webindia123.com/news/Articles/World/20270102/4539511.html",
+   "title": "Iran military spokesperson says  crushing and decisive response  to US - Israeli strikes has begun",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "dailysabah.com",
+   "url": "https://www.dailysabah.com/world/mid-east/pezeshkian-vows-crushing-response-to-us-israeli-aggression-on-iran",
+   "title": "Pezeshkian vows crushing response to US , Israeli aggression on Iran",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
    "source": "20minutos",
    "url": "https://www.20minutos.es/internacional/eeuu-israel-lanzan-nuevos-ataques-gran-escala-contra-iran_7079705_0.html",
    "title": "EEUU e Israel lanzan una nueva ofensiva a gran escala contra Ir\u00e1n",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "taz",
+   "url": "https://taz.de/Israel-und-USA-greifen-Iran-an/!6242681",
+   "title": "Israel und USA greifen Iran an: Explosionen im Iran, in Israel und arabischen Staaten",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "taz",
+   "url": "https://taz.de/Krieg-zwischen-USA-Israel-und-Iran/!6242682",
+   "title": "Krieg zwischen USA, Israel und Iran: \u201eDa sind wir wieder\u201c, sagen die Leute im Schutzraum",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mint",
+   "url": "https://www.livemint.com/news/world/what-is-mother-of-all-bombs-all-about-the-powerful-non-nuclear-weapon-reportedly-used-by-us-against-iran-11798866735350.html",
+   "title": "What is \u2018Mother of All Bombs\u2019? All about the powerful non-nuclear weapon reportedly used by US against Iran",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The Hill",
+   "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc",
+   "title": "US military drops \u2018Mother of All Bombs\u2019 for first time against Iran",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mint",
+   "url": "https://www.livemint.com/news/india/air-india-issues-travel-advisory-amid-fresh-west-asia-tensions-international-flights-may-face-delays-cancellations-11798860025180.html",
+   "title": "Air India, IndiGo issue travel advisories amid US-Iran tensions; international flights may face delays, cancellations",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Mint",
+   "url": "https://www.livemint.com/news/india/air-india-reroutes-10-international-flights-amid-middle-east-tensions-is-your-flight-affected-check-full-list-here-11798864818014.html",
+   "title": "Air India reroutes 10 international flights amid Middle East tensions: Is your flight affected? Check full list here",
    "tier": 3,
    "kind": "news"
   }
@@ -489,6 +802,9 @@
  ],
  "event_date": "2027-01-01T21:37:38+00:00",
  "merged_event_ids": [
-  "e6703c92e333cff8"
+  "0e2d327f98c9533b",
+  "50fb18779c43c00c",
+  "69da6140d5d4af1f",
+  "db67f0ca0e496f5d"
  ]
 }

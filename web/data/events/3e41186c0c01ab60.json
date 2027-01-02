@@ -1,0 +1,143 @@
+{
+ "id": "3e41186c0c01ab60",
+ "headline": "Hackers steal core code for Google's Gemini AI models",
+ "consensus_summary": "Cyberattackers breached Google's internal testing environment using stolen employee credentials on Christmas Day, successfully exfiltrating the source code for two advanced Gemini artificial intelligence models, Carbon and Hydrogen. Alphabet disclosed the security incident via regulatory filings, confirming that code was taken while asserting that no user data was compromised.",
+ "summary_long": "On Christmas Day, unauthorized actors breached Google's systems by exploiting compromised employee login credentials to access an internal testing environment. The attackers successfully made off with the underlying source code for two prominent large language models, Gemini 4 Carbon and Gemini 4 Hydrogen. Alphabet, Google's parent company, formally disclosed the breach as material through SEC filings, though it has not elaborated on the exact reasons for this materiality designation or clarified whether the model weights were part of the stolen material. The FBI is currently investigating the incident alongside the tech giant. Meanwhile, rival AI developer Anthropic confirmed it was targeted in parallel, though unsuccessful, cyberattacks around the same timeframe, highlighting sector-wide vulnerabilities as competition in advanced artificial intelligence accelerates.",
+ "simple_summary": "Hackers broke into Google using stolen worker passwords on Christmas Day. They stole the computer code for two of Google's advanced artificial intelligence programs called Gemini. Google says no personal user information was taken, and the FBI is investigating the break-in.",
+ "sources_differ": [
+  {
+   "type": "fact",
+   "text": "Outlets differ on whether the stolen files included the critical model weights alongside the source code."
+  }
+ ],
+ "scale": 5.0,
+ "permanence": 2.0,
+ "composite": 3.5,
+ "pre_score": 5.9,
+ "score_flags": [],
+ "summary_kind": "llm",
+ "scored_by": "gemini",
+ "domains": [
+  "AI & Technology"
+ ],
+ "source_count": 11,
+ "outlet_count": 11,
+ "lineage_count": 11,
+ "news_source_count": 11,
+ "news_lineage_count": 11,
+ "analysis_sources": [],
+ "item_count": 11,
+ "languages": [
+  "en"
+ ],
+ "translated_from": null,
+ "regions": [],
+ "subtopics": [
+  "Artificial Intelligence"
+ ],
+ "single_source": false,
+ "early_developing": false,
+ "sources": [
+  "Android Authority",
+  "BBC Technology",
+  "BleepingComputer",
+  "CNBC Top News",
+  "Computerworld",
+  "SiliconANGLE",
+  "Stuff",
+  "The Guardian Business",
+  "The Guardian Technology",
+  "The New Stack",
+  "The Verge (AI)"
+ ],
+ "links": [
+  {
+   "source": "Stuff",
+   "url": "https://www.stuff.co.nz/business/361075466/google-ai-code-stolen-christmas-day-hack",
+   "title": "Google AI code stolen in Christmas Day hack",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "BBC Technology",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Business",
+   "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+   "title": "Cyber-attackers steal code linked to Google\u2019s Gemini AI models",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Verge (AI)",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "title": "Google\u2019s Gemini AI code breach is being investigated by the FBI",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "CNBC Top News",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "title": "Google says the Gemini hack was material. It hasn\u2019t said why",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "The Guardian Technology",
+   "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+   "title": "Google treated consent as a \u2018speed bump\u2019 in the AI race \u2013 a $1bn miscalculation",
+   "tier": 2,
+   "kind": "news"
+  },
+  {
+   "source": "SiliconANGLE",
+   "url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models",
+   "title": "Hackers steal code of Google\u2019s Carbon and Hydrogen models",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Android Authority",
+   "url": "https://www.androidauthority.com/google-gemini-4-hydrogen-carbon-code-stolen-3750838",
+   "title": "Google says an attacker made off with Gemini 4 Hydrogen and Carbon code",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "The New Stack",
+   "url": "https://thenewstack.io/google-gemini-code-theft",
+   "title": "Google says Gemini 4 code was stolen. It hasn\u2019t said whether the weights were, too.",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "BleepingComputer",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "tier": 3,
+   "kind": "news"
+  },
+  {
+   "source": "Computerworld",
+   "url": "https://www.computerworld.com/article/4265030/top-google-workspace-features-from-2026.html",
+   "title": "10 top Google Workspace features from 2026",
+   "tier": 3,
+   "kind": "news"
+  }
+ ],
+ "primary_link": "https://www.stuff.co.nz/business/361075466/google-ai-code-stolen-christmas-day-hack",
+ "story_arc_id": null,
+ "score_history": [
+  {
+   "at": "2026-12-29T17:24:04+00:00",
+   "scale": 5.0,
+   "permanence": 2.0,
+   "composite": 3.5
+  }
+ ],
+ "event_date": "2026-12-29T17:24:04+00:00"
+}
